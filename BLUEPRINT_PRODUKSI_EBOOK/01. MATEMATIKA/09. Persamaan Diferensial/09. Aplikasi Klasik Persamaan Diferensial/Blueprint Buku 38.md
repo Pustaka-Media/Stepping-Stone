@@ -2,4370 +2,1368 @@
 
 <h2>Daftar Bab Buku 38</h2>
 
-<p><strong>Batas Cakupan:</strong> pendulum sederhana serta tak-linear, massa-pegas teredam-terpaksa, dan reduksi model gerak ke persamaan orde satu serta orde dua; teori stabilitas serta analisis nonliniernya menjadi milik rumpun 06, penyelesaian numeriknya menjadi milik cabang Ilmu Komputer, model pertumbuhan serta laju perubahannya menjadi milik cabang Matematika Terapan Buku 09.</p>
+<p><strong>Batas Cakupan:</strong> pendulum sederhana serta tak-linear, massa-pegas teredam-terpaksa, resonansi mekanis, energi osilator, dan reduksi model orde dua ke sistem orde satu; teori stabilitas serta analisis nonliniernya menjadi milik rumpun 06, dan penyelesaian numeriknya menjadi milik cabang Ilmu Komputer.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan pemodelan mekanika</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui hukum Newton sebagai dasar; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan pemodelan mekanika sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membangun hukum gerak Newton, gaya pegas Hooke, dan gaya redam viskos ke dalam persamaan diferensial orde dua.</p>
 
   <details>
   <summary><h3>A. Hukum Newton sebagai dasar</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Newton sebagai dasar secara tepat dalam rangkaian gagasan pemodelan mekanika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hukum Newton sebagai dasar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hukum Newton sebagai dasar dalam gagasan pemodelan mekanika</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Newton sebagai dasar, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — hukum Newton sebagai dasar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pemodelan mekanika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Newton sebagai dasar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Newton sebagai dasar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pemodelan mekanika yang memuat hukum Newton sebagai dasar: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada hukum Newton sebagai dasar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Newton sebagai dasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Newton sebagai dasar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pemodelan mekanika. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hukum Newton sebagai dasar meletakkan bekal bagi seluruh rangkaian gagasan pemodelan mekanika. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir hukum newton sebagai dasar pada bahasan gagasan pemodelan mekanika secara tepat dan terukur (unit 1.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip hukum newton sebagai dasar dalam konteks gagasan pemodelan mekanika, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada hukum newton sebagai dasar selalu bekerja melawan arah simpangan atau kecepatan dalam gagasan pemodelan mekanika (Teschl, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada hukum newton sebagai dasar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.1: Fenomena pelayangan (beat) muncul saat ω dekat namun tidak sama dengan ω₀ tanpa redaman, membentuk selubung amplitudo berfrekuensi |ω − ω₀|/2 (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi hukum newton sebagai dasar menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman hukum newton sebagai dasar memperkuat fondasi Bab 1 dan menyiapkan langkah pemodelan pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di hukum newton sebagai dasar ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>B. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan pemodelan mekanika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan pemodelan mekanika</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pemodelan mekanika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pemodelan mekanika diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pemodelan mekanika. Ruang subbab sebelumnya ("Hukum Newton sebagai dasar") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Newton sebagai dasar" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan pemodelan mekanika dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis contoh kasus pada bahasan gagasan pemodelan mekanika secara tepat dan terukur (unit 1.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip contoh kasus dalam konteks gagasan pemodelan mekanika, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam contoh kasus meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.2: Pada getaran terpaksa dengan ω jauh di atas ω₀, amplitudo tunak mendekati F₀/(mω²) dan fasa respons tertinggal hampir π radian dari gaya dorong (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Redaman gesekan kering Coulomb dan pegas nonlinier Duffing lanjut berada di luar ruang lingkup dasar contoh kasus.</p>
+  <h4>Keterkaitan</h4><p>Kajian contoh kasus memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada contoh kasus: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>C. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan pemodelan mekanika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan pemodelan mekanika</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan pemodelan mekanika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pemodelan mekanika yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pemodelan mekanika. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis memeriksa hasil pada bahasan gagasan pemodelan mekanika secara tepat dan terukur (unit 1.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip memeriksa hasil dalam konteks gagasan pemodelan mekanika, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum memeriksa hasil mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.3: Untuk m = 1 kg dan k = 9 N/m, konstanta redaman kritis bernilai c_crit = 2√(mk) = 6 N·s/m; nilai c = 6 memberi kembalinya posisi tercepat tanpa osilasi (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan memeriksa hasil diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan memeriksa hasil menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum memeriksa hasil ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan pemodelan mekanika. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan pemodelan mekanika.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan pemodelan mekanika</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan pemodelan mekanika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pemodelan mekanika. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan pemodelan mekanika. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah menyimpulkan pada bahasan gagasan pemodelan mekanika secara tepat dan terukur (unit 1.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip menyimpulkan dalam konteks gagasan pemodelan mekanika, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan menyimpulkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.4: Sistem massa-pegas tanpa redaman m = 2 kg dan k = 18 N/m memenuhi 2x″ + 18x = 0 dengan ω₀ = 3 rad/s dan periode T = 2π/3 ≈ 2.0944 s (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman menyimpulkan memperkuat fondasi Bab 1 dan menyiapkan langkah pemodelan pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada menyimpulkan: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian gagasan pemodelan mekanika. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun gaya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam gagasan pemodelan mekanika</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gaya, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pemodelan mekanika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pemodelan mekanika yang memuat latihan menyusun gaya: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada latihan menyusun gaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pemodelan mekanika. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis latihan menyusun gaya pada bahasan gagasan pemodelan mekanika secara tepat dan terukur (unit 1.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip latihan menyusun gaya dalam konteks gagasan pemodelan mekanika, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam latihan menyusun gaya meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak latihan menyusun gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.5: Pendulum taklinear penuh θ″ + (g/L) sin θ = 0 tidak lagi memiliki periode yang bebas dari simpangan awal θ₀ (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan latihan menyusun gaya berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman latihan menyusun gaya memperkuat fondasi Bab 1 dan menyiapkan langkah pemodelan pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum latihan menyusun gaya ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian gagasan pemodelan mekanika. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal gerak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan pemodelan mekanika.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam gagasan pemodelan mekanika</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal gerak dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Istilah penyusunnya — memeriksa syarat awal gerak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pemodelan mekanika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal gerak bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal gerak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pemodelan mekanika diambil kasus yang memuat memeriksa syarat awal gerak, lalu memeriksa syarat awal gerak dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal gerak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pemodelan mekanika. Ruang subbab sebelumnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gaya" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan pemodelan mekanika untuk dipakai pada bab berikutnya, "Massa pegas tanpa redaman". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan gagasan pemodelan mekanika dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa syarat awal gerak, kekeliruan khas pembaca adalah tertukar antara memeriksa syarat awal gerak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi memeriksa syarat awal gerak pada bahasan gagasan pemodelan mekanika secara tepat dan terukur (unit 1.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip memeriksa syarat awal gerak dalam konteks gagasan pemodelan mekanika, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam memeriksa syarat awal gerak meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model memeriksa syarat awal gerak berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 1.6: Pada simpangan awal θ₀ = 60°, koreksi deret periode T/T₀ ≈ 1 + ¼ sin²(30°) + (9/64) sin⁴(30°) ≈ 1.0713 (lebih lambat sekitar 7,1%) (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Analisis memeriksa syarat awal gerak membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan memeriksa syarat awal gerak terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di memeriksa syarat awal gerak ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Massa pegas tanpa redaman</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa pegas tanpa redaman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas getaran harmonik bebas tanpa redaman beserta amplitudo, frekuensi sudut alami, dan fase awal.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian massa pegas tanpa redaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam massa pegas tanpa redaman</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pegas tanpa redaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pegas tanpa redaman yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pegas tanpa redaman. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian massa pegas tanpa redaman. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan contoh kasus pada bahasan massa pegas tanpa redaman secara tepat dan terukur (unit 2.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip contoh kasus dalam konteks massa pegas tanpa redaman, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada contoh kasus selalu bekerja melawan arah simpangan atau kecepatan dalam massa pegas tanpa redaman (Perko, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hukum II Newton ΣF = m x″ lalu kumpulkan seluruh suku posisi serta kecepatan di ruas kiri guna merampungkan model contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.1: Fenomena pelayangan (beat) muncul saat ω dekat namun tidak sama dengan ω₀ tanpa redaman, membentuk selubung amplitudo berfrekuensi |ω − ω₀|/2 (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Kajian contoh kasus memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada contoh kasus: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian massa pegas tanpa redaman. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa pegas tanpa redaman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam massa pegas tanpa redaman</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pegas tanpa redaman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pegas tanpa redaman. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi memeriksa hasil pada bahasan massa pegas tanpa redaman secara tepat dan terukur (unit 2.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa hasil dalam konteks massa pegas tanpa redaman, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada memeriksa hasil terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.2: Pendulum taklinear penuh θ″ + (g/L) sin θ = 0 tidak lagi memiliki periode yang bebas dari simpangan awal θ₀ (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Analisis memeriksa hasil membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Taksiran memeriksa hasil menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di memeriksa hasil ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian massa pegas tanpa redaman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam massa pegas tanpa redaman</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada massa pegas tanpa redaman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pegas tanpa redaman. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan menyimpulkan pada bahasan massa pegas tanpa redaman secara tepat dan terukur (unit 2.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip menyimpulkan dalam konteks massa pegas tanpa redaman, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian menyimpulkan tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model menyimpulkan berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.3: Pada getaran terpaksa dengan ω jauh di atas ω₀, amplitudo tunak mendekati F₀/(mω²) dan fasa respons tertinggal hampir π radian dari gaya dorong (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan menyimpulkan diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Taksiran menyimpulkan menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa menyimpulkan menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian massa pegas tanpa redaman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam massa pegas tanpa redaman</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pegas tanpa redaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pegas tanpa redaman yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pegas tanpa redaman. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis mencatat hasil pada bahasan massa pegas tanpa redaman secara tepat dan terukur (unit 2.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip mencatat hasil dalam konteks massa pegas tanpa redaman, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam mencatat hasil meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.4: Energi total osilator E(t) = ½mv² + ½kx² memenuhi dE/dt = −c v² ≤ 0 sehingga energi mekanik selalu menyusut ketika redaman c positif (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Analisis mencatat hasil membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Konsep mencatat hasil langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada mencatat hasil.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian massa pegas tanpa redaman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat awal gerak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam massa pegas tanpa redaman</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal gerak dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa syarat awal gerak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pegas tanpa redaman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal gerak bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal gerak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa pegas tanpa redaman diambil kasus yang memuat memeriksa syarat awal gerak, lalu memeriksa syarat awal gerak dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal gerak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pegas tanpa redaman. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal massa pegas tanpa redaman untuk dipakai pada bab berikutnya, "Massa pegas teredam". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan massa pegas tanpa redaman dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan memeriksa syarat awal gerak pada bahasan massa pegas tanpa redaman secara tepat dan terukur (unit 2.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip memeriksa syarat awal gerak dalam konteks massa pegas tanpa redaman, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons memeriksa syarat awal gerak di massa pegas tanpa redaman.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada memeriksa syarat awal gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 2.5: Fenomena pelayangan (beat) muncul saat ω dekat namun tidak sama dengan ω₀ tanpa redaman, membentuk selubung amplitudo berfrekuensi |ω − ω₀|/2 (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa syarat awal gerak mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan memeriksa syarat awal gerak menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Pada memeriksa syarat awal gerak, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 3: Massa pegas teredam</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa pegas teredam sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menambahkan gaya redaman sebanding kecepatan dan mengkaji peluruhan eksponensial amplitudo gerak.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian massa pegas teredam. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam massa pegas teredam</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pegas teredam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pegas teredam yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pegas teredam. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian massa pegas teredam. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis contoh kasus pada bahasan massa pegas teredam secara tepat dan terukur (unit 3.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip contoh kasus dalam konteks massa pegas teredam, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian contoh kasus tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.1: Aproksimasi sin θ ≈ θ pada θ = 0,2 rad (11,5°) memiliki galat relatif hanya sekitar 0,67%, tetapi pada θ = 1 rad (57,3°) galatnya melebar menjadi 18,8% (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Konsep contoh kasus langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada contoh kasus: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian massa pegas teredam. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam massa pegas teredam</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pegas teredam. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pegas teredam yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pegas teredam. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi memeriksa hasil pada bahasan massa pegas teredam secara tepat dan terukur (unit 3.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip memeriksa hasil dalam konteks massa pegas teredam, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan memeriksa hasil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.2: Substitusi v = x′ mengubah m x″ + c x′ + k x = 0 menjadi sistem orde satu x′ = v dan v′ = −(k/m)x − (c/m)v (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Analisis memeriksa hasil membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman memeriksa hasil memperkuat fondasi Bab 2 dan menyiapkan langkah pemodelan pada Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum memeriksa hasil ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian massa pegas teredam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam massa pegas teredam</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada massa pegas teredam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pegas teredam yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini massa pegas teredam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi menyimpulkan pada bahasan massa pegas teredam secara tepat dan terukur (unit 3.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip menyimpulkan dalam konteks massa pegas teredam, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum menyimpulkan mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.3: Pada kasus lebih kritis x″ + 10x′ + 9x = 0, akar karakteristik r₁ = −1 dan r₂ = −9 menghasilkan solusi x(t) = A e⁻ᵗ + B e⁻⁹ᵗ yang tidak pernah berosilasi (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menyimpulkan mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Taksiran menyimpulkan menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada menyimpulkan: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian massa pegas teredam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam massa pegas teredam</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada massa pegas teredam umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pegas teredam yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam massa pegas teredam. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi mencatat hasil pada bahasan massa pegas teredam secara tepat dan terukur (unit 3.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mencatat hasil dalam konteks massa pegas teredam, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada mencatat hasil selalu bekerja melawan arah simpangan atau kecepatan dalam massa pegas teredam (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.4: Pada beban pegas yang ditarik diam hingga setimbang statis x_st = mg/k, gaya gravitasi saling meniadakan dengan peregangan awal sehingga persamaan tetap homogen (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mencatat hasil berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Kajian mencatat hasil memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Pada mencatat hasil, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian massa pegas teredam. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun gaya — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam massa pegas teredam</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun gaya sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pegas teredam, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun gaya diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun gaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun gaya dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada latihan menyusun gaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun gaya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun gaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini massa pegas teredam dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal massa pegas teredam untuk dipakai pada bab berikutnya, "Peredaman kurang kritis dan lebih kritis". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun gaya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun gaya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam massa pegas teredam. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan latihan menyusun gaya pada bahasan massa pegas teredam secara tepat dan terukur (unit 3.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip latihan menyusun gaya dalam konteks massa pegas teredam, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase latihan menyusun gaya memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal latihan menyusun gaya melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 3.5: Rasio redaman takberdimensi ζ = c/(2√(mk)) memisahkan gerak kurang kritis (ζ kurang dari 1), kritis (ζ = 1), dan lebih kritis (ζ lebih dari 1) (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Struktur latihan menyusun gaya melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di latihan menyusun gaya ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Peredaman kurang kritis dan lebih kritis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peredaman kurang kritis dan lebih kritis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan respons kurang kritis (underdamped), kritis, dan lebih kritis (overdamped) dari diskriminan karakteristik.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian peredaman kurang kritis dan lebih kritis. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peredaman kurang kritis dan lebih kritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam peredaman kurang kritis dan lebih kritis</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peredaman kurang kritis dan lebih kritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peredaman kurang kritis dan lebih kritis. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian peredaman kurang kritis dan lebih kritis. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi contoh kasus pada bahasan peredaman kurang kritis dan lebih kritis secara tepat dan terukur (unit 4.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip contoh kasus dalam konteks peredaman kurang kritis dan lebih kritis, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada contoh kasus terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.1: Pendulum linear panjang L = 0,98 m dengan g = 9,8 m/s² memiliki ω₀ = √(g/L) = √10 ≈ 3,1623 rad/s dan periode T₀ ≈ 1,9869 s (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Struktur contoh kasus melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa contoh kasus menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian peredaman kurang kritis dan lebih kritis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam peredaman kurang kritis dan lebih kritis</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peredaman kurang kritis dan lebih kritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peredaman kurang kritis dan lebih kritis. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir memeriksa hasil pada bahasan peredaman kurang kritis dan lebih kritis secara tepat dan terukur (unit 4.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip memeriksa hasil dalam konteks peredaman kurang kritis dan lebih kritis, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan memeriksa hasil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal memeriksa hasil melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.2: Pendulum taklinear penuh θ″ + (g/L) sin θ = 0 tidak lagi memiliki periode yang bebas dari simpangan awal θ₀ (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan memeriksa hasil berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan memeriksa hasil menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di memeriksa hasil ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian peredaman kurang kritis dan lebih kritis. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peredaman kurang kritis dan lebih kritis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam peredaman kurang kritis dan lebih kritis</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peredaman kurang kritis dan lebih kritis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peredaman kurang kritis dan lebih kritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji menyimpulkan pada bahasan peredaman kurang kritis dan lebih kritis secara tepat dan terukur (unit 4.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip menyimpulkan dalam konteks peredaman kurang kritis dan lebih kritis, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam menyimpulkan meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.3: Menguji simpangan awal x(0) = 0,2 m dan x′(0) = 0 pada x″ + 16x = 0 menghasilkan x(t) = 0,2 cos(4t) dengan energi total konstan (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan menyimpulkan diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Hasil menyimpulkan membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada menyimpulkan.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian peredaman kurang kritis dan lebih kritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam peredaman kurang kritis dan lebih kritis</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada peredaman kurang kritis dan lebih kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peredaman kurang kritis dan lebih kritis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan mencatat hasil pada bahasan peredaman kurang kritis dan lebih kritis secara tepat dan terukur (unit 4.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip mencatat hasil dalam konteks peredaman kurang kritis dan lebih kritis, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam mencatat hasil meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.4: Untuk m = 1 kg dan k = 9 N/m, konstanta redaman kritis bernilai c_crit = 2√(mk) = 6 N·s/m; nilai c = 6 memberi kembalinya posisi tercepat tanpa osilasi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mencatat hasil berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Struktur mencatat hasil melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Pada mencatat hasil, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian peredaman kurang kritis dan lebih kritis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun gaya — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam peredaman kurang kritis dan lebih kritis</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun gaya sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (latihan menyusun gaya) diurai lebih dulu, sebab kekeliruan pada peredaman kurang kritis dan lebih kritis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun gaya diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun gaya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun gaya dari awal sampai akhir: rumusan soal, penerapan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde pada latihan menyusun gaya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun gaya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun gaya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peredaman kurang kritis dan lebih kritis. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun gaya sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun gaya rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peredaman kurang kritis dan lebih kritis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir latihan menyusun gaya pada bahasan peredaman kurang kritis dan lebih kritis secara tepat dan terukur (unit 4.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip latihan menyusun gaya dalam konteks peredaman kurang kritis dan lebih kritis, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons latihan menyusun gaya di peredaman kurang kritis dan lebih kritis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada latihan menyusun gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.5: Amplitudo tunak terpaksa A(ω) = F₀ / √((k − mω²)² + c²ω²) mencapai puncak di frekuensi resonansi teredam ω_r = √(ω₀² − c²/(2m²)) bila c² kurang dari 2mk (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi latihan menyusun gaya menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Taksiran latihan menyusun gaya menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa latihan menyusun gaya menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian peredaman kurang kritis dan lebih kritis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat awal gerak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam peredaman kurang kritis dan lebih kritis</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal gerak dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat awal gerak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peredaman kurang kritis dan lebih kritis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal gerak bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal gerak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peredaman kurang kritis dan lebih kritis diambil kasus yang memuat memeriksa syarat awal gerak, lalu memeriksa syarat awal gerak dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal gerak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peredaman kurang kritis dan lebih kritis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gaya" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peredaman kurang kritis dan lebih kritis untuk dipakai pada bab berikutnya, "Massa pegas terpaksa". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan peredaman kurang kritis dan lebih kritis dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan memeriksa syarat awal gerak pada bahasan peredaman kurang kritis dan lebih kritis secara tepat dan terukur (unit 4.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa syarat awal gerak dalam konteks peredaman kurang kritis dan lebih kritis, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada memeriksa syarat awal gerak selalu bekerja melawan arah simpangan atau kecepatan dalam peredaman kurang kritis dan lebih kritis (Teschl, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hukum II Newton ΣF = m x″ lalu kumpulkan seluruh suku posisi serta kecepatan di ruas kiri guna merampungkan model memeriksa syarat awal gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 4.6: Untuk suspensi mobil m = 400 kg dan k = 16.000 N/m, redaman kritis adalah c_crit = 2√(6.400.000) ≈ 5.059,6 N·s/m (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan memeriksa syarat awal gerak diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan memeriksa syarat awal gerak menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum memeriksa syarat awal gerak ke sistem orde satu dua dimensi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 5: Massa pegas terpaksa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan massa pegas terpaksa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis getaran terpaksa dengan gaya dorong sinusoid, respons transien, dan respons tunak.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian massa pegas terpaksa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam massa pegas terpaksa</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pegas terpaksa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pegas terpaksa yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pegas terpaksa. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian massa pegas terpaksa. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi contoh kasus pada bahasan massa pegas terpaksa secara tepat dan terukur (unit 5.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip contoh kasus dalam konteks massa pegas terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase contoh kasus memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.1: Pada getaran terpaksa dengan ω jauh di atas ω₀, amplitudo tunak mendekati F₀/(mω²) dan fasa respons tertinggal hampir π radian dari gaya dorong (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Kajian contoh kasus mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan contoh kasus terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di contoh kasus ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian massa pegas terpaksa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam massa pegas terpaksa</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pegas terpaksa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa pegas terpaksa diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini massa pegas terpaksa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan massa pegas terpaksa dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis memeriksa hasil pada bahasan massa pegas terpaksa secara tepat dan terukur (unit 5.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip memeriksa hasil dalam konteks massa pegas terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian memeriksa hasil tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.2: Persamaan teredam x″ + 2x′ + 5x = 0 (m = 1, c = 2, k = 5) memiliki akar r = −1 ± 2i sehingga gerak kurang kritis meluruh dengan faktor e⁻ᵗ dan frekuensi kuasi ω_d = 2 rad/s (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan memeriksa hasil terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa memeriksa hasil menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian massa pegas terpaksa. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa pegas terpaksa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam massa pegas terpaksa</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pegas terpaksa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang massa pegas terpaksa yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pegas terpaksa. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi menyimpulkan pada bahasan massa pegas terpaksa secara tepat dan terukur (unit 5.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip menyimpulkan dalam konteks massa pegas terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada menyimpulkan terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal menyimpulkan melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.3: Aproksimasi sin θ ≈ θ pada θ = 0,2 rad (11,5°) memiliki galat relatif hanya sekitar 0,67%, tetapi pada θ = 1 rad (57,3°) galatnya melebar menjadi 18,8% (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan menyimpulkan diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Struktur menyimpulkan melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada menyimpulkan, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian massa pegas terpaksa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam massa pegas terpaksa</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam massa pegas terpaksa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa pegas terpaksa diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini massa pegas terpaksa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan massa pegas terpaksa dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan mencatat hasil pada bahasan massa pegas terpaksa secara tepat dan terukur (unit 5.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip mencatat hasil dalam konteks massa pegas terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase mencatat hasil memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hukum II Newton ΣF = m x″ lalu kumpulkan seluruh suku posisi serta kecepatan di ruas kiri guna merampungkan model mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.4: Energi total osilator E(t) = ½mv² + ½kx² memenuhi dE/dt = −c v² ≤ 0 sehingga energi mekanik selalu menyusut ketika redaman c positif (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Hasil mencatat hasil membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa mencatat hasil menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian massa pegas terpaksa. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal gerak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam massa pegas terpaksa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam massa pegas terpaksa</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal gerak dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat awal gerak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di massa pegas terpaksa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal gerak bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal gerak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi massa pegas terpaksa diambil kasus yang memuat memeriksa syarat awal gerak, lalu memeriksa syarat awal gerak dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal gerak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam massa pegas terpaksa. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal massa pegas terpaksa untuk dipakai pada bab berikutnya, "Resonansi mekanis". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan massa pegas terpaksa dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi memeriksa syarat awal gerak pada bahasan massa pegas terpaksa secara tepat dan terukur (unit 5.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip memeriksa syarat awal gerak dalam konteks massa pegas terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada memeriksa syarat awal gerak selalu bekerja melawan arah simpangan atau kecepatan dalam massa pegas terpaksa (Boyce et al., 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model memeriksa syarat awal gerak berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 5.5: Pada beban pegas yang ditarik diam hingga setimbang statis x_st = mg/k, gaya gravitasi saling meniadakan dengan peregangan awal sehingga persamaan tetap homogen (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi memeriksa syarat awal gerak menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Konsep memeriksa syarat awal gerak langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada memeriksa syarat awal gerak.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Resonansi mekanis</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan resonansi mekanis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas resonansi murni tanpa redaman serta puncak frekuensi resonansi praktis pada sistem teredam.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian resonansi mekanis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam resonansi mekanis</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi mekanis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi mekanis diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi mekanis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian resonansi mekanis. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan resonansi mekanis dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi contoh kasus pada bahasan resonansi mekanis secara tepat dan terukur (unit 6.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip contoh kasus dalam konteks resonansi mekanis, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam contoh kasus meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.1: Fenomena pelayangan (beat) muncul saat ω dekat namun tidak sama dengan ω₀ tanpa redaman, membentuk selubung amplitudo berfrekuensi |ω − ω₀|/2 (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Struktur contoh kasus melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di contoh kasus ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian resonansi mekanis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam resonansi mekanis</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada resonansi mekanis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi mekanis diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam resonansi mekanis. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan resonansi mekanis dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan memeriksa hasil pada bahasan resonansi mekanis secara tepat dan terukur (unit 6.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip memeriksa hasil dalam konteks resonansi mekanis, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan memeriksa hasil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.2: Untuk suspensi mobil m = 400 kg dan k = 16.000 N/m, redaman kritis adalah c_crit = 2√(6.400.000) ≈ 5.059,6 N·s/m (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Redaman gesekan kering Coulomb dan pegas nonlinier Duffing lanjut berada di luar ruang lingkup dasar memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Struktur memeriksa hasil melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian resonansi mekanis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam resonansi mekanis</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi mekanis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi mekanis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam resonansi mekanis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji menyimpulkan pada bahasan resonansi mekanis secara tepat dan terukur (unit 6.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip menyimpulkan dalam konteks resonansi mekanis, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase menyimpulkan memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.3: Amplitudo tunak terpaksa A(ω) = F₀ / √((k − mω²)² + c²ω²) mencapai puncak di frekuensi resonansi teredam ω_r = √(ω₀² − c²/(2m²)) bila c² kurang dari 2mk (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi menyimpulkan menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Hasil menyimpulkan membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada menyimpulkan, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian resonansi mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam resonansi mekanis</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi mekanis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resonansi mekanis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan mencatat hasil pada bahasan resonansi mekanis secara tepat dan terukur (unit 6.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mencatat hasil dalam konteks resonansi mekanis, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada mencatat hasil selalu bekerja melawan arah simpangan atau kecepatan dalam resonansi mekanis (Perko, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.4: Menguji simpangan awal x(0) = 0,2 m dan x′(0) = 0 pada x″ + 16x = 0 menghasilkan x(t) = 0,2 cos(4t) dengan energi total konstan (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan mencatat hasil menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum mencatat hasil ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian resonansi mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun gaya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam resonansi mekanis</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun gaya dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (latihan menyusun gaya) diurai lebih dulu, sebab kekeliruan pada resonansi mekanis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun gaya bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun gaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi mekanis diambil kasus yang memuat latihan menyusun gaya, lalu latihan menyusun gaya dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun gaya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun gaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi mekanis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal resonansi mekanis untuk dipakai pada bab berikutnya, "Pendulum sederhana linearisasi". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan resonansi mekanis dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun gaya, kekeliruan khas pembaca adalah tertukar antara latihan menyusun gaya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis latihan menyusun gaya pada bahasan resonansi mekanis secara tepat dan terukur (unit 6.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip latihan menyusun gaya dalam konteks resonansi mekanis, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan latihan menyusun gaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model latihan menyusun gaya berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 6.5: Fenomena pelayangan (beat) muncul saat ω dekat namun tidak sama dengan ω₀ tanpa redaman, membentuk selubung amplitudo berfrekuensi |ω − ω₀|/2 (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Kajian latihan menyusun gaya mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan latihan menyusun gaya terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa latihan menyusun gaya menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Pendulum sederhana linearisasi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendulum sederhana linearisasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan model pendulum sederhana melalui aproksimasi sudut kecil sin θ ≈ θ.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pendulum sederhana linearisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pendulum sederhana linearisasi</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendulum sederhana linearisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendulum sederhana linearisasi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian pendulum sederhana linearisasi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendulum sederhana linearisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan contoh kasus pada bahasan pendulum sederhana linearisasi secara tepat dan terukur (unit 7.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip contoh kasus dalam konteks pendulum sederhana linearisasi, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada contoh kasus terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.1: Pada simpangan awal θ₀ = 60°, koreksi deret periode T/T₀ ≈ 1 + ¼ sin²(30°) + (9/64) sin⁴(30°) ≈ 1.0713 (lebih lambat sekitar 7,1%) (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan contoh kasus berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan contoh kasus terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada contoh kasus.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pendulum sederhana linearisasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pendulum sederhana linearisasi</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pendulum sederhana linearisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendulum sederhana linearisasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi memeriksa hasil pada bahasan pendulum sederhana linearisasi secara tepat dan terukur (unit 7.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip memeriksa hasil dalam konteks pendulum sederhana linearisasi, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase memeriksa hasil memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.2: Energi total osilator E(t) = ½mv² + ½kx² memenuhi dE/dt = −c v² ≤ 0 sehingga energi mekanik selalu menyusut ketika redaman c positif (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Kajian memeriksa hasil memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada memeriksa hasil: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pendulum sederhana linearisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pendulum sederhana linearisasi</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada pendulum sederhana linearisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendulum sederhana linearisasi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendulum sederhana linearisasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan pendulum sederhana linearisasi dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan menyimpulkan pada bahasan pendulum sederhana linearisasi secara tepat dan terukur (unit 7.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip menyimpulkan dalam konteks pendulum sederhana linearisasi, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons menyimpulkan di pendulum sederhana linearisasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model menyimpulkan berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.3: Resonansi murni x″ + 9x = 6 cos(3t) menghasilkan solusi partikular x_p(t) = t sin(3t) sehingga amplitudo tumbuh linear tanpa batas seiring waktu (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menyimpulkan berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Struktur menyimpulkan melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum menyimpulkan ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pendulum sederhana linearisasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam pendulum sederhana linearisasi</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendulum sederhana linearisasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendulum sederhana linearisasi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendulum sederhana linearisasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir mencatat hasil pada bahasan pendulum sederhana linearisasi secara tepat dan terukur (unit 7.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip mencatat hasil dalam konteks pendulum sederhana linearisasi, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum mencatat hasil mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hukum II Newton ΣF = m x″ lalu kumpulkan seluruh suku posisi serta kecepatan di ruas kiri guna merampungkan model mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.4: Amplitudo tunak terpaksa A(ω) = F₀ / √((k − mω²)² + c²ω²) mencapai puncak di frekuensi resonansi teredam ω_r = √(ω₀² − c²/(2m²)) bila c² kurang dari 2mk (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan mencatat hasil diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan mencatat hasil menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada mencatat hasil.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian pendulum sederhana linearisasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun gaya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam pendulum sederhana linearisasi</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gaya, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gaya — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendulum sederhana linearisasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendulum sederhana linearisasi yang memuat latihan menyusun gaya: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada latihan menyusun gaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendulum sederhana linearisasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah latihan menyusun gaya pada bahasan pendulum sederhana linearisasi secara tepat dan terukur (unit 7.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip latihan menyusun gaya dalam konteks pendulum sederhana linearisasi, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons latihan menyusun gaya di pendulum sederhana linearisasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak latihan menyusun gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.5: Persamaan teredam x″ + 2x′ + 5x = 0 (m = 1, c = 2, k = 5) memiliki akar r = −1 ± 2i sehingga gerak kurang kritis meluruh dengan faktor e⁻ᵗ dan frekuensi kuasi ω_d = 2 rad/s (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan latihan menyusun gaya diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Struktur latihan menyusun gaya melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Pada latihan menyusun gaya, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian pendulum sederhana linearisasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal gerak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendulum sederhana linearisasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam pendulum sederhana linearisasi</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa syarat awal gerak, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (memeriksa syarat awal gerak) diurai lebih dulu, sebab kekeliruan pada pendulum sederhana linearisasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa syarat awal gerak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa syarat awal gerak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendulum sederhana linearisasi yang memuat memeriksa syarat awal gerak: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa syarat awal gerak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa syarat awal gerak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa syarat awal gerak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendulum sederhana linearisasi. Ruang subbab sebelumnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gaya" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendulum sederhana linearisasi untuk dipakai pada bab berikutnya, "Pendulum tak linear". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah memeriksa syarat awal gerak pada bahasan pendulum sederhana linearisasi secara tepat dan terukur (unit 7.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip memeriksa syarat awal gerak dalam konteks pendulum sederhana linearisasi, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase memeriksa syarat awal gerak memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model memeriksa syarat awal gerak berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 7.6: Rasio redaman takberdimensi ζ = c/(2√(mk)) memisahkan gerak kurang kritis (ζ kurang dari 1), kritis (ζ = 1), dan lebih kritis (ζ lebih dari 1) (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan memeriksa syarat awal gerak diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Hasil memeriksa syarat awal gerak membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada memeriksa syarat awal gerak, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Pendulum tak linear</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendulum tak linear sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mempertahankan suku taklinear sin θ dalam persamaan pendulum penuh untuk simpangan besar.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pendulum tak linear. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pendulum tak linear</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada pendulum tak linear umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendulum tak linear yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendulum tak linear. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian pendulum tak linear. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan contoh kasus pada bahasan pendulum tak linear secara tepat dan terukur (unit 8.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip contoh kasus dalam konteks pendulum tak linear, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase contoh kasus memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.1: Untuk m = 1 kg dan k = 9 N/m, konstanta redaman kritis bernilai c_crit = 2√(mk) = 6 N·s/m; nilai c = 6 memberi kembalinya posisi tercepat tanpa osilasi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi contoh kasus menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman contoh kasus memperkuat fondasi Bab 7 dan menyiapkan langkah pemodelan pada Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa contoh kasus menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pendulum tak linear. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pendulum tak linear</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada pendulum tak linear umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendulum tak linear dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan memeriksa hasil pada bahasan pendulum tak linear secara tepat dan terukur (unit 8.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip memeriksa hasil dalam konteks pendulum tak linear, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian memeriksa hasil tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model memeriksa hasil berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.2: Pendulum linear panjang L = 0,98 m dengan g = 9,8 m/s² memiliki ω₀ = √(g/L) = √10 ≈ 3,1623 rad/s dan periode T₀ ≈ 1,9869 s (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Redaman gesekan kering Coulomb dan pegas nonlinier Duffing lanjut berada di luar ruang lingkup dasar memeriksa hasil.</p>
+  <h4>Keterkaitan</h4><p>Kajian memeriksa hasil memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada memeriksa hasil.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pendulum tak linear. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pendulum tak linear</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendulum tak linear. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendulum tak linear. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah menyimpulkan pada bahasan pendulum tak linear secara tepat dan terukur (unit 8.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip menyimpulkan dalam konteks pendulum tak linear, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada menyimpulkan terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.3: Energi total osilator E(t) = ½mv² + ½kx² memenuhi dE/dt = −c v² ≤ 0 sehingga energi mekanik selalu menyusut ketika redaman c positif (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Analisis menyimpulkan membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan menyimpulkan terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa menyimpulkan menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pendulum tak linear. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam pendulum tak linear</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendulum tak linear. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendulum tak linear yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendulum tak linear. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan mencatat hasil pada bahasan pendulum tak linear secara tepat dan terukur (unit 8.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mencatat hasil dalam konteks pendulum tak linear, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian mencatat hasil tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.4: Resonansi murni x″ + 9x = 6 cos(3t) menghasilkan solusi partikular x_p(t) = t sin(3t) sehingga amplitudo tumbuh linear tanpa batas seiring waktu (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Analisis mencatat hasil membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan mencatat hasil terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di mencatat hasil ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian pendulum tak linear. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat awal gerak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam pendulum tak linear</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat awal gerak sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (memeriksa syarat awal gerak) diurai lebih dulu, sebab kekeliruan pada pendulum tak linear umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat awal gerak diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat awal gerak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat awal gerak dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa syarat awal gerak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat awal gerak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat awal gerak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendulum tak linear. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendulum tak linear untuk dipakai pada bab berikutnya, "Periode pendulum untuk simpangan besar". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat awal gerak sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis memeriksa syarat awal gerak pada bahasan pendulum tak linear secara tepat dan terukur (unit 8.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip memeriksa syarat awal gerak dalam konteks pendulum tak linear, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada memeriksa syarat awal gerak terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak memeriksa syarat awal gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 8.5: Pada kasus lebih kritis x″ + 10x′ + 9x = 0, akar karakteristik r₁ = −1 dan r₂ = −9 menghasilkan solusi x(t) = A e⁻ᵗ + B e⁻⁹ᵗ yang tidak pernah berosilasi (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Analisis memeriksa syarat awal gerak membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Kajian memeriksa syarat awal gerak memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Pada memeriksa syarat awal gerak, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 9: Periode pendulum untuk simpangan besar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan periode pendulum untuk simpangan besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menaksir koreksi periode pendulum terhadap simpangan awal besar melalui pendekatan integral eliptik.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian periode pendulum untuk simpangan besar. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam periode pendulum untuk simpangan besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam periode pendulum untuk simpangan besar</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di periode pendulum untuk simpangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi periode pendulum untuk simpangan besar diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini periode pendulum untuk simpangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian periode pendulum untuk simpangan besar. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan periode pendulum untuk simpangan besar dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan contoh kasus pada bahasan periode pendulum untuk simpangan besar secara tepat dan terukur (unit 9.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip contoh kasus dalam konteks periode pendulum untuk simpangan besar, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian contoh kasus tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.1: Pendulum taklinear penuh θ″ + (g/L) sin θ = 0 tidak lagi memiliki periode yang bebas dari simpangan awal θ₀ (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan contoh kasus diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan contoh kasus menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada contoh kasus, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian periode pendulum untuk simpangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam periode pendulum untuk simpangan besar</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam periode pendulum untuk simpangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang periode pendulum untuk simpangan besar yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam periode pendulum untuk simpangan besar. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan memeriksa hasil pada bahasan periode pendulum untuk simpangan besar secara tepat dan terukur (unit 9.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip memeriksa hasil dalam konteks periode pendulum untuk simpangan besar, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons memeriksa hasil di periode pendulum untuk simpangan besar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.2: Aproksimasi sin θ ≈ θ pada θ = 0,2 rad (11,5°) memiliki galat relatif hanya sekitar 0,67%, tetapi pada θ = 1 rad (57,3°) galatnya melebar menjadi 18,8% (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa hasil mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Hasil memeriksa hasil membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa memeriksa hasil menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian periode pendulum untuk simpangan besar. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam periode pendulum untuk simpangan besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam periode pendulum untuk simpangan besar</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada periode pendulum untuk simpangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang periode pendulum untuk simpangan besar yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam periode pendulum untuk simpangan besar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan menyimpulkan pada bahasan periode pendulum untuk simpangan besar secara tepat dan terukur (unit 9.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip menyimpulkan dalam konteks periode pendulum untuk simpangan besar, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum menyimpulkan mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.3: Pada getaran terpaksa dengan ω jauh di atas ω₀, amplitudo tunak mendekati F₀/(mω²) dan fasa respons tertinggal hampir π radian dari gaya dorong (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Analisis menyimpulkan membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Konsep menyimpulkan langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum menyimpulkan ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian periode pendulum untuk simpangan besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam periode pendulum untuk simpangan besar</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam periode pendulum untuk simpangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi periode pendulum untuk simpangan besar diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam periode pendulum untuk simpangan besar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan periode pendulum untuk simpangan besar dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis mencatat hasil pada bahasan periode pendulum untuk simpangan besar secara tepat dan terukur (unit 9.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip mencatat hasil dalam konteks periode pendulum untuk simpangan besar, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian mencatat hasil tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal mencatat hasil melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.4: Fenomena pelayangan (beat) muncul saat ω dekat namun tidak sama dengan ω₀ tanpa redaman, membentuk selubung amplitudo berfrekuensi |ω − ω₀|/2 (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Analisis mencatat hasil membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Struktur mencatat hasil melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada mencatat hasil: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian periode pendulum untuk simpangan besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun gaya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam periode pendulum untuk simpangan besar</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun gaya dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (latihan menyusun gaya) diurai lebih dulu, sebab kekeliruan pada periode pendulum untuk simpangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun gaya bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun gaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi periode pendulum untuk simpangan besar diambil kasus yang memuat latihan menyusun gaya, lalu latihan menyusun gaya dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun gaya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun gaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam periode pendulum untuk simpangan besar. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal periode pendulum untuk simpangan besar untuk dipakai pada bab berikutnya, "Mengubah model orde dua ke sistem orde satu". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan periode pendulum untuk simpangan besar dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun gaya, kekeliruan khas pembaca adalah tertukar antara latihan menyusun gaya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan latihan menyusun gaya pada bahasan periode pendulum untuk simpangan besar secara tepat dan terukur (unit 9.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip latihan menyusun gaya dalam konteks periode pendulum untuk simpangan besar, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada latihan menyusun gaya terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hukum II Newton ΣF = m x″ lalu kumpulkan seluruh suku posisi serta kecepatan di ruas kiri guna merampungkan model latihan menyusun gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 9.5: Pada beban pegas yang ditarik diam hingga setimbang statis x_st = mg/k, gaya gravitasi saling meniadakan dengan peregangan awal sehingga persamaan tetap homogen (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Struktur latihan menyusun gaya melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum latihan menyusun gaya ke sistem orde satu dua dimensi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Mengubah model orde dua ke sistem orde satu</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengubah model orde dua ke sistem orde satu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengubah persamaan gerak orde dua menjadi sistem orde satu dua dimensi untuk analisis bidang fase.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian mengubah model orde dua ke sistem orde satu. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengubah model orde dua ke sistem orde satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam mengubah model orde dua ke sistem orde satu</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengubah model orde dua ke sistem orde satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengubah model orde dua ke sistem orde satu yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengubah model orde dua ke sistem orde satu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian mengubah model orde dua ke sistem orde satu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi contoh kasus pada bahasan mengubah model orde dua ke sistem orde satu secara tepat dan terukur (unit 10.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip contoh kasus dalam konteks mengubah model orde dua ke sistem orde satu, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam contoh kasus meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal contoh kasus melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.1: Resonansi murni x″ + 9x = 6 cos(3t) menghasilkan solusi partikular x_p(t) = t sin(3t) sehingga amplitudo tumbuh linear tanpa batas seiring waktu (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Konsep contoh kasus langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada contoh kasus, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian mengubah model orde dua ke sistem orde satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam mengubah model orde dua ke sistem orde satu</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengubah model orde dua ke sistem orde satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengubah model orde dua ke sistem orde satu diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengubah model orde dua ke sistem orde satu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan mengubah model orde dua ke sistem orde satu dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan memeriksa hasil pada bahasan mengubah model orde dua ke sistem orde satu secara tepat dan terukur (unit 10.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip memeriksa hasil dalam konteks mengubah model orde dua ke sistem orde satu, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada memeriksa hasil terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.2: Pada beban pegas yang ditarik diam hingga setimbang statis x_st = mg/k, gaya gravitasi saling meniadakan dengan peregangan awal sehingga persamaan tetap homogen (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa hasil mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman memeriksa hasil memperkuat fondasi Bab 9 dan menyiapkan langkah pemodelan pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di memeriksa hasil ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian mengubah model orde dua ke sistem orde satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam mengubah model orde dua ke sistem orde satu</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengubah model orde dua ke sistem orde satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengubah model orde dua ke sistem orde satu diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengubah model orde dua ke sistem orde satu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan mengubah model orde dua ke sistem orde satu dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi menyimpulkan pada bahasan mengubah model orde dua ke sistem orde satu secara tepat dan terukur (unit 10.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip menyimpulkan dalam konteks mengubah model orde dua ke sistem orde satu, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam menyimpulkan meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.3: Sistem massa-pegas tanpa redaman m = 2 kg dan k = 18 N/m memenuhi 2x″ + 18x = 0 dengan ω₀ = 3 rad/s dan periode T = 2π/3 ≈ 2.0944 s (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan menyimpulkan diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan menyimpulkan menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di menyimpulkan ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian mengubah model orde dua ke sistem orde satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam mengubah model orde dua ke sistem orde satu</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengubah model orde dua ke sistem orde satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengubah model orde dua ke sistem orde satu diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengubah model orde dua ke sistem orde satu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan mengubah model orde dua ke sistem orde satu dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji mencatat hasil pada bahasan mengubah model orde dua ke sistem orde satu secara tepat dan terukur (unit 10.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mencatat hasil dalam konteks mengubah model orde dua ke sistem orde satu, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons mencatat hasil di mengubah model orde dua ke sistem orde satu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model mencatat hasil berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.4: Pada kasus lebih kritis x″ + 10x′ + 9x = 0, akar karakteristik r₁ = −1 dan r₂ = −9 menghasilkan solusi x(t) = A e⁻ᵗ + B e⁻⁹ᵗ yang tidak pernah berosilasi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Analisis mencatat hasil membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Konsep mencatat hasil langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum mencatat hasil ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian mengubah model orde dua ke sistem orde satu. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun gaya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengubah model orde dua ke sistem orde satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam mengubah model orde dua ke sistem orde satu</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gaya, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (latihan menyusun gaya) diurai lebih dulu, sebab kekeliruan pada mengubah model orde dua ke sistem orde satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengubah model orde dua ke sistem orde satu yang memuat latihan menyusun gaya: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada latihan menyusun gaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengubah model orde dua ke sistem orde satu. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan latihan menyusun gaya pada bahasan mengubah model orde dua ke sistem orde satu secara tepat dan terukur (unit 10.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip latihan menyusun gaya dalam konteks mengubah model orde dua ke sistem orde satu, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan latihan menyusun gaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada latihan menyusun gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.5: Pendulum linear panjang L = 0,98 m dengan g = 9,8 m/s² memiliki ω₀ = √(g/L) = √10 ≈ 3,1623 rad/s dan periode T₀ ≈ 1,9869 s (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan latihan menyusun gaya diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Taksiran latihan menyusun gaya menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada latihan menyusun gaya, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian mengubah model orde dua ke sistem orde satu. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal gerak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengubah model orde dua ke sistem orde satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam mengubah model orde dua ke sistem orde satu</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa syarat awal gerak, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — memeriksa syarat awal gerak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengubah model orde dua ke sistem orde satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa syarat awal gerak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa syarat awal gerak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengubah model orde dua ke sistem orde satu yang memuat memeriksa syarat awal gerak: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada memeriksa syarat awal gerak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa syarat awal gerak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa syarat awal gerak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mengubah model orde dua ke sistem orde satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gaya" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengubah model orde dua ke sistem orde satu untuk dipakai pada bab berikutnya, "Energi pada osilator". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi memeriksa syarat awal gerak pada bahasan mengubah model orde dua ke sistem orde satu secara tepat dan terukur (unit 10.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip memeriksa syarat awal gerak dalam konteks mengubah model orde dua ke sistem orde satu, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase memeriksa syarat awal gerak memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal memeriksa syarat awal gerak melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 10.6: Pada getaran terpaksa dengan ω jauh di atas ω₀, amplitudo tunak mendekati F₀/(mω²) dan fasa respons tertinggal hampir π radian dari gaya dorong (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa syarat awal gerak mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Taksiran memeriksa syarat awal gerak menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum memeriksa syarat awal gerak ke sistem orde satu dua dimensi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Energi pada osilator</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan energi pada osilator sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menganalisis kekekalan energi mekanik pada osilator bebas dan laju disipasi daya pada osilator teredam.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian energi pada osilator. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam energi pada osilator</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam energi pada osilator. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang energi pada osilator yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam energi pada osilator. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian energi pada osilator. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji contoh kasus pada bahasan energi pada osilator secara tepat dan terukur (unit 11.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip contoh kasus dalam konteks energi pada osilator, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum contoh kasus mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada contoh kasus.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.1: Pada beban pegas yang ditarik diam hingga setimbang statis x_st = mg/k, gaya gravitasi saling meniadakan dengan peregangan awal sehingga persamaan tetap homogen (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi contoh kasus menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Kajian contoh kasus memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada contoh kasus, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian energi pada osilator. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam energi pada osilator.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam energi pada osilator</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada energi pada osilator umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang energi pada osilator yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam energi pada osilator. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan memeriksa hasil pada bahasan energi pada osilator secara tepat dan terukur (unit 11.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip memeriksa hasil dalam konteks energi pada osilator, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons memeriksa hasil di energi pada osilator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hukum II Newton ΣF = m x″ lalu kumpulkan seluruh suku posisi serta kecepatan di ruas kiri guna merampungkan model memeriksa hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.2: Resonansi murni x″ + 9x = 6 cos(3t) menghasilkan solusi partikular x_p(t) = t sin(3t) sehingga amplitudo tumbuh linear tanpa batas seiring waktu (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Konsep memeriksa hasil langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di memeriksa hasil ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian energi pada osilator. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam energi pada osilator.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam energi pada osilator</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam energi pada osilator. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi energi pada osilator diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam energi pada osilator. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan energi pada osilator dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah menyimpulkan pada bahasan energi pada osilator secara tepat dan terukur (unit 11.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip menyimpulkan dalam konteks energi pada osilator, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan menyimpulkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.3: Menguji simpangan awal x(0) = 0,2 m dan x′(0) = 0 pada x″ + 16x = 0 menghasilkan x(t) = 0,2 cos(4t) dengan energi total konstan (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menyimpulkan berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman menyimpulkan memperkuat fondasi Bab 10 dan menyiapkan langkah pemodelan pada Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada menyimpulkan, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian energi pada osilator. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam energi pada osilator</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam energi pada osilator. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang energi pada osilator yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam energi pada osilator. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan mencatat hasil pada bahasan energi pada osilator secara tepat dan terukur (unit 11.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip mencatat hasil dalam konteks energi pada osilator, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons mencatat hasil di energi pada osilator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.4: Pada simpangan awal θ₀ = 60°, koreksi deret periode T/T₀ ≈ 1 + ¼ sin²(30°) + (9/64) sin⁴(30°) ≈ 1.0713 (lebih lambat sekitar 7,1%) (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan mencatat hasil menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa mencatat hasil menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian energi pada osilator. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal gerak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam energi pada osilator.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam energi pada osilator</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat awal gerak sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (memeriksa syarat awal gerak) diurai lebih dulu, sebab kekeliruan pada energi pada osilator umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat awal gerak diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat awal gerak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat awal gerak dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada memeriksa syarat awal gerak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat awal gerak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat awal gerak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam energi pada osilator. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal energi pada osilator untuk dipakai pada bab berikutnya, "Tabel parameter getaran". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat awal gerak sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan memeriksa syarat awal gerak pada bahasan energi pada osilator secara tepat dan terukur (unit 11.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip memeriksa syarat awal gerak dalam konteks energi pada osilator, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons memeriksa syarat awal gerak di energi pada osilator.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak memeriksa syarat awal gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 11.5: Pendulum taklinear penuh θ″ + (g/L) sin θ = 0 tidak lagi memiliki periode yang bebas dari simpangan awal θ₀ (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Taksiran memeriksa syarat awal gerak menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada memeriksa syarat awal gerak.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 12: Tabel parameter getaran</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui kolom parameter; Kolom arti fisis; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel parameter getaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum parameter massa, redaman, kekakuan, dan rasio redaman dalam tabel referensi getaran.</p>
 
   <details>
   <summary><h3>A. Kolom parameter</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom parameter secara tepat dalam rangkaian tabel parameter getaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom parameter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom parameter dalam tabel parameter getaran</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom parameter dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — kolom parameter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel parameter getaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom parameter bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom parameter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel parameter getaran diambil kasus yang memuat kolom parameter, lalu kolom parameter dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom parameter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom parameter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel parameter getaran. Ruang subbab berikutnya ("Kolom arti fisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom parameter meletakkan bekal bagi seluruh rangkaian tabel parameter getaran. Ke depan, hasilnya diteruskan ke "Kolom arti fisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel parameter getaran dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah kolom parameter pada bahasan tabel parameter getaran secara tepat dan terukur (unit 12.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip kolom parameter dalam konteks tabel parameter getaran, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada kolom parameter selalu bekerja melawan arah simpangan atau kecepatan dalam tabel parameter getaran (Teschl, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung kolom parameter.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.1: Pendulum taklinear penuh θ″ + (g/L) sin θ = 0 tidak lagi memiliki periode yang bebas dari simpangan awal θ₀ (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Kajian kolom parameter mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Konsep kolom parameter langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Pada kolom parameter, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
   <details>
   <summary><h3>B. Kolom arti fisis</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom arti fisis secara tepat dalam rangkaian tabel parameter getaran. Pada akhir subbab, pembaca sanggup membedakan kolom arti fisis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel parameter getaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom arti fisis dalam tabel parameter getaran</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom arti fisis, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (kolom arti fisis) diurai lebih dulu, sebab kekeliruan pada tabel parameter getaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom arti fisis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom arti fisis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel parameter getaran yang memuat kolom arti fisis: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada kolom arti fisis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom arti fisis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom arti fisis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel parameter getaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom parameter") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom parameter" sebagai bekal masuk; tanpa bekal itu, kolom arti fisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan kolom arti fisis pada bahasan tabel parameter getaran secara tepat dan terukur (unit 12.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip kolom arti fisis dalam konteks tabel parameter getaran, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada kolom arti fisis terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model kolom arti fisis berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.2: Resonansi murni x″ + 9x = 6 cos(3t) menghasilkan solusi partikular x_p(t) = t sin(3t) sehingga amplitudo tumbuh linear tanpa batas seiring waktu (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi kolom arti fisis menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan kolom arti fisis terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada kolom arti fisis: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>C. Contoh pengisian</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel parameter getaran. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel parameter getaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel parameter getaran</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel parameter getaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel parameter getaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom arti fisis") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom arti fisis" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi contoh pengisian pada bahasan tabel parameter getaran secara tepat dan terukur (unit 12.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip contoh pengisian dalam konteks tabel parameter getaran, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase contoh pengisian memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada contoh pengisian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.3: Persamaan teredam x″ + 2x′ + 5x = 0 (m = 1, c = 2, k = 5) memiliki akar r = −1 ± 2i sehingga gerak kurang kritis meluruh dengan faktor e⁻ᵗ dan frekuensi kuasi ω_d = 2 rad/s (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Konsep contoh pengisian langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum contoh pengisian ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>D. Memeriksa hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel parameter getaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel parameter getaran</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel parameter getaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel parameter getaran. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi memeriksa hasil pada bahasan tabel parameter getaran secara tepat dan terukur (unit 12.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip memeriksa hasil dalam konteks tabel parameter getaran, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum memeriksa hasil mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal memeriksa hasil melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.4: Substitusi v = x′ mengubah m x″ + c x′ + k x = 0 menjadi sistem orde satu x′ = v dan v′ = −(k/m)x − (c/m)v (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi memeriksa hasil menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Hasil memeriksa hasil membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada memeriksa hasil, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tabel parameter getaran. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel parameter getaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tabel parameter getaran</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada tabel parameter getaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel parameter getaran diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel parameter getaran. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel parameter getaran untuk dipakai pada bab berikutnya, "Kesalahan umum model mekanika". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel parameter getaran dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan mencatat hasil pada bahasan tabel parameter getaran secara tepat dan terukur (unit 12.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip mencatat hasil dalam konteks tabel parameter getaran, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam mencatat hasil meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 12.5: Resonansi murni x″ + 9x = 6 cos(3t) menghasilkan solusi partikular x_p(t) = t sin(3t) sehingga amplitudo tumbuh linear tanpa batas seiring waktu (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Kajian mencatat hasil mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Hasil mencatat hasil membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada mencatat hasil.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Kesalahan umum model mekanika</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui salah tanda gaya redam; Lupa satuan massa; Menyamakan frekuensi alami dan paksa; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum model mekanika sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah kekeliruan umum seperti salah satuan SI, lupa tanda gaya pemulih, atau memakai aproksimasi sudut kecil terlalu jauh.</p>
 
   <details>
   <summary><h3>A. Salah tanda gaya redam</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda gaya redam secara tepat dalam rangkaian kesalahan umum model mekanika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah tanda gaya redam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tanda gaya redam dalam kesalahan umum model mekanika</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah tanda gaya redam dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — salah tanda gaya redam — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum model mekanika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah tanda gaya redam bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah tanda gaya redam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum model mekanika diambil kasus yang memuat salah tanda gaya redam, lalu salah tanda gaya redam dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah tanda gaya redam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah tanda gaya redam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum model mekanika. Ruang subbab berikutnya ("Lupa satuan massa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah tanda gaya redam meletakkan bekal bagi seluruh rangkaian kesalahan umum model mekanika. Ke depan, hasilnya diteruskan ke "Lupa satuan massa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum model mekanika dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji salah tanda gaya redam pada bahasan kesalahan umum model mekanika secara tepat dan terukur (unit 13.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip salah tanda gaya redam dalam konteks kesalahan umum model mekanika, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum salah tanda gaya redam mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi salah tanda gaya redam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.1: Pendulum taklinear penuh θ″ + (g/L) sin θ = 0 tidak lagi memiliki periode yang bebas dari simpangan awal θ₀ (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan salah tanda gaya redam diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan salah tanda gaya redam terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa salah tanda gaya redam menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>B. Lupa satuan massa</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa satuan massa secara tepat dalam rangkaian kesalahan umum model mekanika. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lupa satuan massa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa satuan massa dalam kesalahan umum model mekanika</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa satuan massa sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (lupa satuan massa) diurai lebih dulu, sebab kekeliruan pada kesalahan umum model mekanika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa satuan massa diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa satuan massa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa satuan massa dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada lupa satuan massa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa satuan massa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa satuan massa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum model mekanika. Ruang subbab sebelumnya ("Salah tanda gaya redam") dan subbab berikutnya ("Menyamakan frekuensi alami dan paksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda gaya redam" sebagai bekal masuk; tanpa bekal itu, lupa satuan massa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyamakan frekuensi alami dan paksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa satuan massa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada lupa satuan massa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum model mekanika. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi lupa satuan massa pada bahasan kesalahan umum model mekanika secara tepat dan terukur (unit 13.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaplikasikan prinsip lupa satuan massa dalam konteks kesalahan umum model mekanika, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons lupa satuan massa di kesalahan umum model mekanika.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal lupa satuan massa melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.2: Untuk suspensi mobil m = 400 kg dan k = 16.000 N/m, redaman kritis adalah c_crit = 2√(6.400.000) ≈ 5.059,6 N·s/m (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Analisis lupa satuan massa membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Kajian lupa satuan massa memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di lupa satuan massa ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyamakan frekuensi alami dan paksa</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyamakan frekuensi alami dan paksa secara tepat dalam rangkaian kesalahan umum model mekanika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyamakan frekuensi alami tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyamakan frekuensi alami dalam kesalahan umum model mekanika</li>
-    <li>Pokok paksa pada subbab ini</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyamakan frekuensi alami dan paksa sebagaimana dirumuskan pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — menyamakan frekuensi alami; paksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum model mekanika, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyamakan frekuensi alami dan paksa diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyamakan frekuensi alami dan paksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyamakan frekuensi alami dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada menyamakan frekuensi alami dan paksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyamakan frekuensi alami yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyamakan frekuensi alami dan paksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum model mekanika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa satuan massa") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa satuan massa" sebagai bekal masuk; tanpa bekal itu, menyamakan frekuensi alami dan paksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyamakan frekuensi alami dan paksa sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyamakan frekuensi alami dan paksa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum model mekanika. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis menyamakan frekuensi alami dan paksa pada bahasan kesalahan umum model mekanika secara tepat dan terukur (unit 13.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip menyamakan frekuensi alami dan paksa dalam konteks kesalahan umum model mekanika, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian menyamakan frekuensi alami dan paksa tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model menyamakan frekuensi alami dan paksa berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.3: Energi total osilator E(t) = ½mv² + ½kx² memenuhi dE/dt = −c v² ≤ 0 sehingga energi mekanik selalu menyusut ketika redaman c positif (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman menyamakan frekuensi alami dan paksa memperkuat fondasi Bab 12 dan menyiapkan langkah pemodelan pada Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di menyamakan frekuensi alami dan paksa ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>D. Cara memperbaiki</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum model mekanika. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum model mekanika</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum model mekanika umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum model mekanika diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum model mekanika. Ruang subbab sebelumnya ("Menyamakan frekuensi alami dan paksa") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyamakan frekuensi alami dan paksa" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum model mekanika dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada cara memperbaiki, kekeliruan khas pembaca adalah tertukar antara cara memperbaiki dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir cara memperbaiki pada bahasan kesalahan umum model mekanika secara tepat dan terukur (unit 13.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip cara memperbaiki dalam konteks kesalahan umum model mekanika, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan cara memperbaiki.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi cara memperbaiki.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.4: Pada getaran terpaksa dengan ω jauh di atas ω₀, amplitudo tunak mendekati F₀/(mω²) dan fasa respons tertinggal hampir π radian dari gaya dorong (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Konsep cara memperbaiki langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada cara memperbaiki.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian kesalahan umum model mekanika. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun gaya — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam kesalahan umum model mekanika</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gaya, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Istilah penyusunnya — latihan menyusun gaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum model mekanika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gaya.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gaya, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum model mekanika yang memuat latihan menyusun gaya: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada latihan menyusun gaya baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gaya diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gaya, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum model mekanika. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gaya ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis latihan menyusun gaya pada bahasan kesalahan umum model mekanika secara tepat dan terukur (unit 13.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip latihan menyusun gaya dalam konteks kesalahan umum model mekanika, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada latihan menyusun gaya selalu bekerja melawan arah simpangan atau kecepatan dalam kesalahan umum model mekanika (Teschl, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi latihan menyusun gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.5: Pendulum linear panjang L = 0,98 m dengan g = 9,8 m/s² memiliki ω₀ = √(g/L) = √10 ≈ 3,1623 rad/s dan periode T₀ ≈ 1,9869 s (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi latihan menyusun gaya menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Hasil latihan menyusun gaya membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada latihan menyusun gaya, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian kesalahan umum model mekanika. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat awal gerak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam kesalahan umum model mekanika</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat awal gerak sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — memeriksa syarat awal gerak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum model mekanika. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat awal gerak diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat awal gerak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat awal gerak dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada memeriksa syarat awal gerak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat awal gerak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat awal gerak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum model mekanika dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gaya" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum model mekanika untuk dipakai pada bab berikutnya, "Latihan getaran bebas". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat awal gerak sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji memeriksa syarat awal gerak pada bahasan kesalahan umum model mekanika secara tepat dan terukur (unit 13.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip memeriksa syarat awal gerak dalam konteks kesalahan umum model mekanika, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan memeriksa syarat awal gerak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung memeriksa syarat awal gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 13.6: Aproksimasi sin θ ≈ θ pada θ = 0,2 rad (11,5°) memiliki galat relatif hanya sekitar 0,67%, tetapi pada θ = 1 rad (57,3°) galatnya melebar menjadi 18,8% (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Redaman gesekan kering Coulomb dan pegas nonlinier Duffing lanjut berada di luar ruang lingkup dasar memeriksa syarat awal gerak.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan memeriksa syarat awal gerak menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di memeriksa syarat awal gerak ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan getaran bebas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui soal tanpa redaman; Soal teredam; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan getaran bebas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memuat latihan terstruktur bagi sistem massa-pegas getaran bebas tanpa maupun dengan redaman.</p>
 
   <details>
   <summary><h3>A. Soal tanpa redaman</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tanpa redaman secara tepat dalam rangkaian latihan getaran bebas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal tanpa redaman tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tanpa redaman dalam latihan getaran bebas</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal tanpa redaman sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (soal tanpa redaman) diurai lebih dulu, sebab kekeliruan pada latihan getaran bebas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal tanpa redaman diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal tanpa redaman pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal tanpa redaman dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada soal tanpa redaman, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal tanpa redaman yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal tanpa redaman dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan getaran bebas. Ruang subbab berikutnya ("Soal teredam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tanpa redaman meletakkan bekal bagi seluruh rangkaian latihan getaran bebas. Ke depan, hasilnya diteruskan ke "Soal teredam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal tanpa redaman sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir soal tanpa redaman pada bahasan latihan getaran bebas secara tepat dan terukur (unit 14.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip soal tanpa redaman dalam konteks latihan getaran bebas, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada soal tanpa redaman selalu bekerja melawan arah simpangan atau kecepatan dalam latihan getaran bebas (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model soal tanpa redaman berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.1: Amplitudo tunak terpaksa A(ω) = F₀ / √((k − mω²)² + c²ω²) mencapai puncak di frekuensi resonansi teredam ω_r = √(ω₀² − c²/(2m²)) bila c² kurang dari 2mk (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Analisis soal tanpa redaman membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Taksiran soal tanpa redaman menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di soal tanpa redaman ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
   <details>
   <summary><h3>B. Soal teredam</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal teredam secara tepat dalam rangkaian latihan getaran bebas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal teredam dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal teredam dalam latihan getaran bebas</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal teredam dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — soal teredam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan getaran bebas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal teredam bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal teredam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan getaran bebas diambil kasus yang memuat soal teredam, lalu soal teredam dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal teredam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal teredam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan getaran bebas. Ruang subbab sebelumnya ("Soal tanpa redaman") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tanpa redaman" sebagai bekal masuk; tanpa bekal itu, soal teredam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan getaran bebas dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis soal teredam pada bahasan latihan getaran bebas secara tepat dan terukur (unit 14.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip soal teredam dalam konteks latihan getaran bebas, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum soal teredam mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model soal teredam berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.2: Untuk suspensi mobil m = 400 kg dan k = 16.000 N/m, redaman kritis adalah c_crit = 2√(6.400.000) ≈ 5.059,6 N·s/m (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Konsep soal teredam langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa soal teredam menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>C. Soal campuran</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan getaran bebas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan getaran bebas</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan getaran bebas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan getaran bebas. Ruang subbab sebelumnya ("Soal teredam") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal teredam" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan soal campuran pada bahasan latihan getaran bebas secara tepat dan terukur (unit 14.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip soal campuran dalam konteks latihan getaran bebas, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase soal campuran memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal soal campuran melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.3: Sistem massa-pegas tanpa redaman m = 2 kg dan k = 18 N/m memenuhi 2x″ + 18x = 0 dengan ω₀ = 3 rad/s dan periode T = 2π/3 ≈ 2.0944 s (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi soal campuran menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman soal campuran memperkuat fondasi Bab 13 dan menyiapkan langkah pemodelan pada Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada soal campuran.</p>
   </details>
 
   <details>
   <summary><h3>D. Pembahasan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan getaran bebas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan getaran bebas</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan getaran bebas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan getaran bebas yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan getaran bebas. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan pembahasan pada bahasan latihan getaran bebas secara tepat dan terukur (unit 14.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyoroti prinsip pembahasan dalam konteks latihan getaran bebas, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons pembahasan di latihan getaran bebas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi pembahasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.4: Untuk m = 1 kg dan k = 9 N/m, konstanta redaman kritis bernilai c_crit = 2√(mk) = 6 N·s/m; nilai c = 6 memberi kembalinya posisi tercepat tanpa osilasi (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan pembahasan terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada pembahasan, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian latihan getaran bebas. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal gerak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan getaran bebas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam latihan getaran bebas</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal gerak dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (memeriksa syarat awal gerak) diurai lebih dulu, sebab kekeliruan pada latihan getaran bebas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal gerak bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal gerak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan getaran bebas diambil kasus yang memuat memeriksa syarat awal gerak, lalu memeriksa syarat awal gerak dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal gerak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan getaran bebas. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan getaran bebas untuk dipakai pada bab berikutnya, "Latihan getaran terpaksa". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan getaran bebas dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa syarat awal gerak, kekeliruan khas pembaca adalah tertukar antara memeriksa syarat awal gerak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan memeriksa syarat awal gerak pada bahasan latihan getaran bebas secara tepat dan terukur (unit 14.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip memeriksa syarat awal gerak dalam konteks latihan getaran bebas, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada memeriksa syarat awal gerak terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak memeriksa syarat awal gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 14.5: Menguji simpangan awal x(0) = 0,2 m dan x′(0) = 0 pada x″ + 16x = 0 menghasilkan x(t) = 0,2 cos(4t) dengan energi total konstan (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan memeriksa syarat awal gerak diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Konsep memeriksa syarat awal gerak langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada memeriksa syarat awal gerak: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 15: Latihan getaran terpaksa</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui soal tanpa resonansi; Soal resonansi; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan getaran terpaksa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penentuan amplitudo tunak dan sudut fase pada sistem getaran terpaksa.</p>
 
   <details>
   <summary><h3>A. Soal tanpa resonansi</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tanpa resonansi secara tepat dalam rangkaian latihan getaran terpaksa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal tanpa resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tanpa resonansi dalam latihan getaran terpaksa</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal tanpa resonansi dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (soal tanpa resonansi) diurai lebih dulu, sebab kekeliruan pada latihan getaran terpaksa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal tanpa resonansi bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal tanpa resonansi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan getaran terpaksa diambil kasus yang memuat soal tanpa resonansi, lalu soal tanpa resonansi dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal tanpa resonansi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal tanpa resonansi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan getaran terpaksa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal resonansi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal tanpa resonansi meletakkan bekal bagi seluruh rangkaian latihan getaran terpaksa. Ke depan, hasilnya diteruskan ke "Soal resonansi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan getaran terpaksa dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis soal tanpa resonansi pada bahasan latihan getaran terpaksa secara tepat dan terukur (unit 15.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelusuri prinsip soal tanpa resonansi dalam konteks latihan getaran terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam soal tanpa resonansi meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Konversikan variabel keadaan dengan mendefinisikan x₁ = x dan x₂ = x′ sehingga model soal tanpa resonansi berwujud sistem linear orde satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.1: Pada beban pegas yang ditarik diam hingga setimbang statis x_st = mg/k, gaya gravitasi saling meniadakan dengan peregangan awal sehingga persamaan tetap homogen (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman soal tanpa resonansi memperkuat fondasi Bab 14 dan menyiapkan langkah pemodelan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di soal tanpa resonansi ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>B. Soal resonansi</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal resonansi secara tepat dalam rangkaian latihan getaran terpaksa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal resonansi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal resonansi dalam latihan getaran terpaksa</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal resonansi sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — soal resonansi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan getaran terpaksa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal resonansi diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal resonansi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal resonansi dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada soal resonansi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal resonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal resonansi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan getaran terpaksa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal tanpa resonansi") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tanpa resonansi" sebagai bekal masuk; tanpa bekal itu, soal resonansi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal resonansi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal resonansi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan getaran terpaksa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi soal resonansi pada bahasan latihan getaran terpaksa secara tepat dan terukur (unit 15.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip soal resonansi dalam konteks latihan getaran terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan soal resonansi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan seluruh besaran massa (kg), kekakuan (N/m), dan redaman (N·s/m) telah berada dalam satuan SI sebelum menghitung soal resonansi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.2: Fenomena pelayangan (beat) muncul saat ω dekat namun tidak sama dengan ω₀ tanpa redaman, membentuk selubung amplitudo berfrekuensi |ω − ω₀|/2 (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Taksiran soal resonansi menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan sistem lebih kritis selalu kembali lebih cepat ke kesetimbangan dibanding redaman kritis keliru pada soal resonansi.</p>
   </details>
 
   <details>
   <summary><h3>C. Soal campuran</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan getaran terpaksa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan getaran terpaksa</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan getaran terpaksa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan getaran terpaksa diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan getaran terpaksa. Ruang subbab sebelumnya ("Soal resonansi") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal resonansi" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan getaran terpaksa dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjabarkan soal campuran pada bahasan latihan getaran terpaksa secara tepat dan terukur (unit 15.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip soal campuran dalam konteks latihan getaran terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada soal campuran terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hukum II Newton ΣF = m x″ lalu kumpulkan seluruh suku posisi serta kecepatan di ruas kiri guna merampungkan model soal campuran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.3: Pendulum taklinear penuh θ″ + (g/L) sin θ = 0 tidak lagi memiliki periode yang bebas dari simpangan awal θ₀ (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan soal campuran diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Hasil soal campuran membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada soal campuran, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>D. Pembahasan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan getaran terpaksa. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan getaran terpaksa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan getaran terpaksa</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan getaran terpaksa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan getaran terpaksa. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan getaran terpaksa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi pembahasan pada bahasan latihan getaran terpaksa secara tepat dan terukur (unit 15.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menekankan prinsip pembahasan dalam konteks latihan getaran terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada pembahasan selalu bekerja melawan arah simpangan atau kecepatan dalam latihan getaran terpaksa (Perko, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada pembahasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.4: Substitusi v = x′ mengubah m x″ + c x′ + k x = 0 menjadi sistem orde satu x′ = v dan v′ = −(k/m)x − (c/m)v (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan pembahasan berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Konsep pembahasan langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di pembahasan ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan getaran terpaksa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan getaran terpaksa</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan getaran terpaksa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan getaran terpaksa. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan getaran terpaksa untuk dipakai pada bab berikutnya, "Soal cerita ayunan taman". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan mencatat hasil pada bahasan latihan getaran terpaksa secara tepat dan terukur (unit 15.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mencatat hasil dalam konteks latihan getaran terpaksa, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada mencatat hasil terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 15.5: Energi total osilator E(t) = ½mv² + ½kx² memenuhi dE/dt = −c v² ≤ 0 sehingga energi mekanik selalu menyusut ketika redaman c positif (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Redaman gesekan kering Coulomb dan pegas nonlinier Duffing lanjut berada di luar ruang lingkup dasar mencatat hasil.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan mencatat hasil menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada mencatat hasil, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Soal cerita ayunan taman</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui membaca data; Menyusun model; Menyelesaikan; Menafsirkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita ayunan taman sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memodelkan ayunan taman sebagai pendulum teredam dan menguji kewajaran periode geraknya.</p>
 
   <details>
   <summary><h3>A. Membaca data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita ayunan taman. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita ayunan taman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita ayunan taman</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita ayunan taman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita ayunan taman yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita ayunan taman dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita ayunan taman. Ke depan, hasilnya diteruskan ke "Menyusun model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir membaca data pada bahasan soal cerita ayunan taman secara tepat dan terukur (unit 16.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menautkan prinsip membaca data dalam konteks soal cerita ayunan taman, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada membaca data selalu bekerja melawan arah simpangan atau kecepatan dalam soal cerita ayunan taman (Perko, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak membaca data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.1: Rasio redaman takberdimensi ζ = c/(2√(mk)) memisahkan gerak kurang kritis (ζ kurang dari 1), kritis (ζ = 1), dan lebih kritis (ζ lebih dari 1) (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Analisis membaca data membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Taksiran membaca data menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada membaca data, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>B. Menyusun model</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun model secara tepat dalam rangkaian soal cerita ayunan taman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun model dalam soal cerita ayunan taman</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun model sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — menyusun model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita ayunan taman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun model diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun model dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyusun model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita ayunan taman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun model sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun model rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita ayunan taman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi menyusun model pada bahasan soal cerita ayunan taman secara tepat dan terukur (unit 16.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip menyusun model dalam konteks soal cerita ayunan taman, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan menyusun model.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak menyusun model.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.2: Fenomena pelayangan (beat) muncul saat ω dekat namun tidak sama dengan ω₀ tanpa redaman, membentuk selubung amplitudo berfrekuensi |ω − ω₀|/2 (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan menyusun model diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Hasil menyusun model membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di menyusun model ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyelesaikan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian soal cerita ayunan taman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyelesaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan dalam soal cerita ayunan taman</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyelesaikan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — menyelesaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita ayunan taman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyelesaikan diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyelesaikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyelesaikan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyelesaikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyelesaikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyelesaikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita ayunan taman. Ruang subbab sebelumnya ("Menyusun model") dan subbab berikutnya ("Menafsirkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun model" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyelesaikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyelesaikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita ayunan taman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan menyelesaikan pada bahasan soal cerita ayunan taman secara tepat dan terukur (unit 16.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip menyelesaikan dalam konteks soal cerita ayunan taman, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian menyelesaikan tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi menyelesaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.3: Untuk suspensi mobil m = 400 kg dan k = 16.000 N/m, redaman kritis adalah c_crit = 2√(6.400.000) ≈ 5.059,6 N·s/m (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menyelesaikan mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman menyelesaikan memperkuat fondasi Bab 15 dan menyiapkan langkah pemodelan pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada menyelesaikan, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
   <details>
   <summary><h3>D. Menafsirkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan secara tepat dalam rangkaian soal cerita ayunan taman. Pada akhir subbab, pembaca sanggup membedakan menafsirkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita ayunan taman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menafsirkan dalam soal cerita ayunan taman</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menafsirkan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — menafsirkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita ayunan taman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menafsirkan diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menafsirkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menafsirkan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menafsirkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menafsirkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menafsirkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita ayunan taman. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menafsirkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gaya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menafsirkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan menafsirkan pada bahasan soal cerita ayunan taman secara tepat dan terukur (unit 16.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengurai prinsip menafsirkan dalam konteks soal cerita ayunan taman, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Representasi ruang fase menafsirkan memasangkan posisi dan kecepatan (x, v) sebagai vektor keadaan sistem orde satu ekivalen.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan karakteristik m r² + c r + k = 0 dan periksa tanda diskriminan Δ = c² − 4mk untuk menentukan bentuk solusi menafsirkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.4: Substitusi v = x′ mengubah m x″ + c x′ + k x = 0 menjadi sistem orde satu x′ = v dan v′ = −(k/m)x − (c/m)v (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi menafsirkan menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Taksiran menafsirkan menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum menafsirkan ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>E. Latihan menyusun gaya</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gaya secara tepat dalam rangkaian soal cerita ayunan taman. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun gaya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita ayunan taman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gaya dalam soal cerita ayunan taman</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun gaya dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — latihan menyusun gaya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita ayunan taman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun gaya bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun gaya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita ayunan taman diambil kasus yang memuat latihan menyusun gaya, lalu latihan menyusun gaya dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun gaya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun gaya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita ayunan taman. Ruang subbab sebelumnya ("Menafsirkan") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gaya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita ayunan taman dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun gaya, kekeliruan khas pembaca adalah tertukar antara latihan menyusun gaya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi latihan menyusun gaya pada bahasan soal cerita ayunan taman secara tepat dan terukur (unit 16.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip latihan menyusun gaya dalam konteks soal cerita ayunan taman, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Resonansi mekanis pada latihan menyusun gaya terjadi ketika frekuensi gaya luar berimpit atau mendekati frekuensi alami sehingga amplitudo melonjak tajam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan metode koefisien tak tentu A cos ωt + B sin ωt atau bentuk amplitudo-fase R cos(ωt − δ) saat mencari respons tunak latihan menyusun gaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.5: Pendulum linear panjang L = 0,98 m dengan g = 9,8 m/s² memiliki ω₀ = √(g/L) = √10 ≈ 3,1623 rad/s dan periode T₀ ≈ 1,9869 s (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Kajian latihan menyusun gaya mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan latihan menyusun gaya menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengabaikan perubahan tanda percepatan saat mengonversi pendulum latihan menyusun gaya ke sistem orde satu dua dimensi.</p>
   </details>
 
   <details>
   <summary><h3>F. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian soal cerita ayunan taman. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal gerak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita ayunan taman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam soal cerita ayunan taman</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal gerak dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (memeriksa syarat awal gerak) diurai lebih dulu, sebab kekeliruan pada soal cerita ayunan taman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal gerak bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal gerak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita ayunan taman diambil kasus yang memuat memeriksa syarat awal gerak, lalu memeriksa syarat awal gerak dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal gerak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita ayunan taman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun gaya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gaya" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita ayunan taman untuk dipakai pada bab berikutnya, "Menaksir amplitudo dan periode". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita ayunan taman dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir memeriksa syarat awal gerak pada bahasan soal cerita ayunan taman secara tepat dan terukur (unit 16.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip memeriksa syarat awal gerak dalam konteks soal cerita ayunan taman, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum memeriksa syarat awal gerak mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak memeriksa syarat awal gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 16.6: Resonansi murni x″ + 9x = 6 cos(3t) menghasilkan solusi partikular x_p(t) = t sin(3t) sehingga amplitudo tumbuh linear tanpa batas seiring waktu (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Redaman gesekan kering Coulomb dan pegas nonlinier Duffing lanjut berada di luar ruang lingkup dasar memeriksa syarat awal gerak.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman memeriksa syarat awal gerak memperkuat fondasi Bab 15 dan menyiapkan langkah pemodelan pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada memeriksa syarat awal gerak, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Menaksir amplitudo dan periode</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir amplitudo dan periode sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menaksir amplitudo puncak dan periode nyata dari data kekakuan, massa, serta redaman terukur.</p>
 
   <details>
   <summary><h3>A. Contoh pembanding</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir amplitudo dan periode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir amplitudo dan periode</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir amplitudo dan periode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir amplitudo dan periode. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir amplitudo dan periode. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pembanding rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir amplitudo dan periode. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis contoh pembanding pada bahasan menaksir amplitudo dan periode secara tepat dan terukur (unit 17.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip contoh pembanding dalam konteks menaksir amplitudo dan periode, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons contoh pembanding di menaksir amplitudo dan periode.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak contoh pembanding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.1: Rasio redaman takberdimensi ζ = c/(2√(mk)) memisahkan gerak kurang kritis (ζ kurang dari 1), kritis (ζ = 1), dan lebih kritis (ζ lebih dari 1) (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan contoh pembanding diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Pendekatan contoh pembanding menjembatani model orde dua mekanika dengan visualisasi bidang fase pada rumpun 06.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di contoh pembanding ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir amplitudo dan periode. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir amplitudo dan periode</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir amplitudo dan periode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir amplitudo dan periode diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir amplitudo dan periode dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir amplitudo dan periode dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kewajaran, kekeliruan khas pembaca adalah tertukar antara memeriksa kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah memeriksa kewajaran pada bahasan menaksir amplitudo dan periode secara tepat dan terukur (unit 17.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip memeriksa kewajaran dalam konteks menaksir amplitudo dan periode, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada memeriksa kewajaran selalu bekerja melawan arah simpangan atau kecepatan dalam menaksir amplitudo dan periode (Strogatz, 2018).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan hukum II Newton ΣF = m x″ lalu kumpulkan seluruh suku posisi serta kecepatan di ruas kiri guna merampungkan model memeriksa kewajaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.2: Persamaan teredam x″ + 2x′ + 5x = 0 (m = 1, c = 2, k = 5) memiliki akar r = −1 ± 2i sehingga gerak kurang kritis meluruh dengan faktor e⁻ᵗ dan frekuensi kuasi ω_d = 2 rad/s (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Kajian memeriksa kewajaran mengasumsikan pegas mematuhi hukum Hooke linear tanpa kelelahan material maupun tumbukan kering.</p>
+  <h4>Keterkaitan</h4><p>Taksiran memeriksa kewajaran menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati pada memeriksa kewajaran, menyamakan frekuensi resonansi teredam ω_r dengan frekuensi alami ω₀ tanpa mengurangi suku redaman.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir amplitudo dan periode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir amplitudo dan periode</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir amplitudo dan periode umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir amplitudo dan periode yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir amplitudo dan periode dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji menyimpulkan pada bahasan menaksir amplitudo dan periode secara tepat dan terukur (unit 17.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian merangkai prinsip menyimpulkan dalam konteks menaksir amplitudo dan periode, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Respons transien dalam menyimpulkan meluruh secara eksponensial akibat redaman, sedangkan respons tunak bertahan mengikuti frekuensi gaya dorong.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal menyimpulkan melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.3: Pada beban pegas yang ditarik diam hingga setimbang statis x_st = mg/k, gaya gravitasi saling meniadakan dengan peregangan awal sehingga persamaan tetap homogen (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Koreksi udara apung dan peregangan tali pada ayunan menyimpulkan diabaikan agar struktur matematis tetap transparan.</p>
+  <h4>Keterkaitan</h4><p>Taksiran menyimpulkan menjadi tolok ukur cepat sebelum melakukan perhitungan amplitudo serta periode di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada menyimpulkan, lupa mengalikan tebakan solusi partikular dengan faktor t saat terjadi resonansi murni membuat metode gagal.</p>
   </details>
 
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir amplitudo dan periode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir amplitudo dan periode</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir amplitudo dan periode. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir amplitudo dan periode diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir amplitudo dan periode. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat awal gerak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal gerak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir amplitudo dan periode dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan mencatat hasil pada bahasan menaksir amplitudo dan periode secara tepat dan terukur (unit 17.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip mencatat hasil dalam konteks menaksir amplitudo dan periode, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada mencatat hasil selalu bekerja melawan arah simpangan atau kecepatan dalam menaksir amplitudo dan periode (Teschl, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung turunan dE/dt di sepanjang lintasan gerak guna membuktikan kekekalan atau laju disipasi energi mekanik pada mencatat hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.4: Pada kasus lebih kritis x″ + 10x′ + 9x = 0, akar karakteristik r₁ = −1 dan r₂ = −9 menghasilkan solusi x(t) = A e⁻ᵗ + B e⁻⁹ᵗ yang tidak pernah berosilasi (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Simulasi numerik integrasi waktu pendulum taklinear menggunakan metode Runge–Kutta dibahas di cabang Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan mencatat hasil terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada mencatat hasil: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>E. Memeriksa syarat awal gerak</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal gerak secara tepat dalam rangkaian menaksir amplitudo dan periode. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal gerak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir amplitudo dan periode.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal gerak dalam menaksir amplitudo dan periode</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal gerak dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat awal gerak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir amplitudo dan periode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal gerak bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal gerak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir amplitudo dan periode diambil kasus yang memuat memeriksa syarat awal gerak, lalu memeriksa syarat awal gerak dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal gerak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal gerak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir amplitudo dan periode dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal gerak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir amplitudo dan periode untuk dipakai pada bab berikutnya, "Kajian kasus suspensi kendaraan". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir amplitudo dan periode dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan memeriksa syarat awal gerak pada bahasan menaksir amplitudo dan periode secara tepat dan terukur (unit 17.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip memeriksa syarat awal gerak dalam konteks menaksir amplitudo dan periode, menautkan intuisi fisis dengan ketepatan matematis (Perko, 2001).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada memeriksa syarat awal gerak selalu bekerja melawan arah simpangan atau kecepatan dalam menaksir amplitudo dan periode (Perko, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak memeriksa syarat awal gerak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 17.5: Sistem massa-pegas tanpa redaman m = 2 kg dan k = 18 N/m memenuhi 2x″ + 18x = 0 dengan ω₀ = 3 rad/s dan periode T = 2π/3 ≈ 2.0944 s (Perko, 2001).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan memeriksa syarat awal gerak berfokus pada pemodelan mekanika klasik orde dua; teori bifurkasi dan kekacauan berada di rumpun 06.</p>
+  <h4>Keterkaitan</h4><p>Hasil memeriksa syarat awal gerak membantu membedakan kesalahan satuan maupun tanda gaya pemulih yang diulas pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di memeriksa syarat awal gerak ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus suspensi kendaraan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Mekanika: Pendulum, Pegas, dan Getaran Teredam" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui membaca data; Menyelesaikan; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus suspensi kendaraan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menutup buku dengan kajian kasus perancangan sistem suspensi kendaraan bermotor terhadap guncangan jalan.</p>
 
   <details>
   <summary><h3>A. Membaca data</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus suspensi kendaraan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus suspensi kendaraan</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus suspensi kendaraan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus suspensi kendaraan diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus suspensi kendaraan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus suspensi kendaraan. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus suspensi kendaraan dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi membaca data pada bahasan kajian kasus suspensi kendaraan secara tepat dan terukur (unit 18.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip membaca data dalam konteks kajian kasus suspensi kendaraan, menautkan intuisi fisis dengan ketepatan matematis (Teschl, 2009).</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi sudut alami ω₀ = √(k/m) menyatakan laju osilasi murni tanpa redaman maupun gaya luar pada pembahasan membaca data.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal membaca data melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.1: Energi total osilator E(t) = ½mv² + ½kx² memenuhi dE/dt = −c v² ≤ 0 sehingga energi mekanik selalu menyusut ketika redaman c positif (Teschl, 2009).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi membaca data menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Penguasaan membaca data terpakai nyata dalam soal cerita ayunan taman (Bab 16) dan kajian suspensi kendaraan (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum pada membaca data: menghilangkan tanda minus pada gaya pemulih −kx sehingga solusi menjadi tumbuh eksponensial.</p>
   </details>
 
   <details>
   <summary><h3>B. Menyelesaikan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian kajian kasus suspensi kendaraan. Pada akhir subbab, pembaca sanggup membedakan menyelesaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus suspensi kendaraan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan dalam kajian kasus suspensi kendaraan</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyelesaikan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — menyelesaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus suspensi kendaraan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyelesaikan diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyelesaikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyelesaikan dari awal sampai akhir: rumusan soal, penerapan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac pada menyelesaikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyelesaikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyelesaikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus suspensi kendaraan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyelesaikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyelesaikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus suspensi kendaraan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan menyelesaikan pada bahasan kajian kasus suspensi kendaraan secara tepat dan terukur (unit 18.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengupas prinsip menyelesaikan dalam konteks kajian kasus suspensi kendaraan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Gaya pemulih Hooke F_s = −kx dan gaya redam viskos F_d = −cx′ pada menyelesaikan selalu bekerja melawan arah simpangan atau kecepatan dalam kajian kasus suspensi kendaraan (Boyce et al., 2017).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak menyelesaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.2: Pendulum linear panjang L = 0,98 m dengan g = 9,8 m/s² memiliki ω₀ = √(g/L) = √10 ≈ 3,1623 rad/s dan periode T₀ ≈ 1,9869 s (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Sistem getaran banyak derajat kebebasan berbasis matriks modal hanya dibahas pada buku lanjutan terpisah.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman menyelesaikan memperkuat fondasi Bab 17 dan menyiapkan langkah pemodelan pada Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan sering terjadi di menyelesaikan ketika memakai rumus T = 2π√(L/g) untuk simpangan awal besar 60° atau 90°.</p>
   </details>
 
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus suspensi kendaraan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus suspensi kendaraan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus suspensi kendaraan</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus suspensi kendaraan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus suspensi kendaraan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus suspensi kendaraan. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menelaah menyimpulkan pada bahasan kajian kasus suspensi kendaraan secara tepat dan terukur (unit 18.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip menyimpulkan dalam konteks kajian kasus suspensi kendaraan, menautkan intuisi fisis dengan ketepatan matematis (Strogatz, 2018).</p>
+  <h4>Definisi &amp; notasi</h4><p>Energi mekanik total E pada kajian menyimpulkan tersusun dari energi kinetik ½mv² dan energi potensial pegas ½kx² atau gravitasi mgL(1 − cos θ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak menyimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.3: Amplitudo tunak terpaksa A(ω) = F₀ / √((k − mω²)² + c²ω²) mencapai puncak di frekuensi resonansi teredam ω_r = √(ω₀² − c²/(2m²)) bila c² kurang dari 2mk (Strogatz, 2018).</p>
+  <h4>Batas Cakupan</h4><p>Redaman gesekan kering Coulomb dan pegas nonlinier Duffing lanjut berada di luar ruang lingkup dasar menyimpulkan.</p>
+  <h4>Keterkaitan</h4><p>Konsep menyimpulkan langsung dimanfaatkan dalam pengisian tabel parameter getaran (Bab 12) dan latihan Bab 14–15.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa menyimpulkan menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
   <details>
   <summary><h3>D. Menyusun laporan</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus suspensi kendaraan. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus suspensi kendaraan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus suspensi kendaraan</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus suspensi kendaraan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus suspensi kendaraan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus suspensi kendaraan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir menyusun laporan pada bahasan kajian kasus suspensi kendaraan secara tepat dan terukur (unit 18.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip menyusun laporan dalam konteks kajian kasus suspensi kendaraan, menautkan intuisi fisis dengan ketepatan matematis (Simmons, 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio redaman ζ = c/c_crit menjadi parameter takberdimensi kunci untuk mengelompokkan jenis respons menyusun laporan di kajian kasus suspensi kendaraan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi nilai maksimum fungsi transfer amplitudo dengan menurunkan penyebut terhadap ω² saat menyelidiki puncak menyusun laporan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.4: Substitusi v = x′ mengubah m x″ + c x′ + k x = 0 menjadi sistem orde satu x′ = v dan v′ = −(k/m)x − (c/m)v (Simmons, 2017).</p>
+  <h4>Batas Cakupan</h4><p>Pemodelan suspensi menyusun laporan menyederhanakan bodi kendaraan menjadi model seperempat mobil satu derajat kebebasan.</p>
+  <h4>Keterkaitan</h4><p>Struktur menyusun laporan melanjutkan penerapan metode karakteristik orde dua yang telah dipelajari pada rumpun 02.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim di menyusun laporan ialah mencampur satuan berat (newton) dengan massa (kilogram) saat menghitung ω₀ = √(k/m).</p>
   </details>
 
   <details>
   <summary><h3>E. Mencatat hasil</h3></summary>
-
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus suspensi kendaraan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus suspensi kendaraan</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus suspensi kendaraan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Frobenius: selisih bulat memunculkan suku logaritma. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus suspensi kendaraan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus suspensi kendaraan. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 09. Aplikasi Klasik Persamaan Diferensial. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus suspensi kendaraan dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi mencatat hasil pada bahasan kajian kasus suspensi kendaraan secara tepat dan terukur (unit 18.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip mencatat hasil dalam konteks kajian kasus suspensi kendaraan, menautkan intuisi fisis dengan ketepatan matematis (Boyce et al., 2017).</p>
+  <h4>Definisi &amp; notasi</h4><p>Linearisasi pendulum mencatat hasil mengganti fungsi nonlinier sin θ dengan suku pertama deret Taylor θ untuk menjaga keabsahan simpangan kecil.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan koreksi deret periode T = T₀ (1 + ¼ sin²(θ₀/2) + (9/64) sin⁴(θ₀/2) + ...) bila simpangan awal mencatat hasil melampaui batas sudut kecil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kasus uji 18.5: Menguji simpangan awal x(0) = 0,2 m dan x′(0) = 0 pada x″ + 16x = 0 menghasilkan x(t) = 0,2 cos(4t) dengan energi total konstan (Boyce et al., 2017).</p>
+  <h4>Batas Cakupan</h4><p>Analisis mencatat hasil membatasi gaya luar pada bentuk harmonik tunggal atau superposisi sederhana.</p>
+  <h4>Keterkaitan</h4><p>Kajian mencatat hasil memperjelas hubungan antara energi mekanik (Bab 11) dan laju peluruhan respons teredam (Bab 3–4).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut fasa awal δ pada respons getaran terpaksa mencatat hasil menyebabkan nilai simpangan awal tidak cocok.</p>
   </details>
 
 </details>
+
+<h2>Daftar Pustaka Utama</h2><ul>
+<li>Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2017). <em>Elementary Differential Equations and Boundary Value Problems</em> (Edisi ke-11). Hoboken, NJ: John Wiley &amp; Sons.</li>
+<li>Perko, L. (2001). <em>Differential Equations and Dynamical Systems</em> (Edisi ke-3). New York: Springer.</li>
+<li>Simmons, G. F. (2017). <em>Differential Equations with Applications and Historical Notes</em> (Edisi ke-3). Boca Raton, FL: CRC Press.</li>
+<li>Strogatz, S. H. (2018). <em>Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering</em> (Edisi ke-2). Boca Raton, FL: CRC Press.</li>
+<li>Teschl, G. (2009). <em>Ordinary Differential Equations and Dynamical Systems</em> (Graduate Studies in Mathematics, Vol. 140). Providence, RI: American Mathematical Society.</li>
+</ul>
