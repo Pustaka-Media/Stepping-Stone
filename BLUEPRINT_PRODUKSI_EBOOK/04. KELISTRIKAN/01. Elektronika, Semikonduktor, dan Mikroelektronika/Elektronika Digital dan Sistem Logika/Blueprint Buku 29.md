@@ -39,7 +39,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Satu flip-flop menyimpan 1 bit keadaan Q(t). Rangkaian n flip-flop yang berbagi jalur clock membentuk register n-bit dengan 2^n kemungkinan keadaan. Jika transisi antar-keadaan mengikuti urutan numerik biner, rangkaian berfungsi sebagai counter; jika data berpindah antar-tahap berurutan pada setiap tepi clock, rangkaian berfungsi sebagai shift register. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Klasifikasikan empat kebutuhan sistem nyata (pembagi frekuensi jam tangan, buffer UART, penghitung pulsa sensor, penggerak LED 8-bit dengan 3 pin mikrokontroler) menjadi counter atau shift register serta jelaskan alasan jumlah jalur data.</p>
+  <p>Contoh: Sebuah sistem pewaktuan membutuhkan pencacah 0–255; karena setiap flip-flop D menyimpan 1 bit, jumlah tahap minimum adalah n = 8 (2^8 = 256 keadaan) dengan total 8 flip-flop D. Latihan: Klasifikasikan empat kebutuhan sistem nyata (pembagi frekuensi jam tangan, buffer UART, penghitung pulsa sensor, penggerak LED 8-bit dengan 3 pin mikrokontroler) menjadi counter atau shift register serta jelaskan alasan jumlah jalur data.</p>
   <h4>Batas Cakupan</h4>
   <p>Membatasi pembahasan pada klasifikasi fungsional tingkat blok dan tidak membahas perancangan internal latch atau flip-flop SR/JK/D.</p>
   <h4>Keterkaitan</h4>
@@ -64,7 +64,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada ripple counter n-bit, keluaran Q tahap sebelumnya menggerakkan clock tahap berikutnya sehingga tunda kumulatif mencapai n × tpd,ff. Pada synchronous counter, seluruh flip-flop menerima clock bersama secara serentak sehingga perubahan keluaran seragam dengan satu kali tpd,ff ditambah tunda gerbang logika kombinasi pencacah. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung perbedaan tunda keluaran bit paling signifikan (MSB) untuk pencacah biner 4-bit ketika tpd,ff = 15 ns pada arsitektur ripple (60 ns) dibandingkan arsitektur sinkron (15 ns plus satu gerbang AND).</p>
+  <p>Contoh: Jika 4 flip-flop masing-masing memiliki t_pd = 15 ns, tunda keluaran bit MSB pada ripple counter adalah 4 × 15 ns = 60 ns (f_max ≈ 16,7 MHz), sedangkan pada synchronous counter ideal hanya 15 ns (f_max ≈ 66,7 MHz, atau 4× lebih cepat). Latihan: Hitung perbedaan tunda keluaran bit paling signifikan (MSB) untuk pencacah biner 4-bit ketika tpd,ff = 15 ns pada arsitektur ripple (60 ns) dibandingkan arsitektur sinkron (15 ns plus satu gerbang AND).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup analisis timing metastability pada sinyal asinkron lintas domain clock.</p>
   <h4>Keterkaitan</h4>
@@ -76,7 +76,7 @@
   <summary><h3>C. Taksonomi Empat Topologi Shift Register</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membandingkan dan memetakan arsitektur SISO (Serial-In Serial-Out), serta sIPO (Serial-In Parallel-Out).</p>
+  <p>Pembaca mampu membandingkan arsitektur, kebutuhan pin I/O, dan jumlah siklus clock keempat topologi shift register (SISO, SIPO, PISO, dan PIPO).</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Arsitektur SISO (Serial-In Serial-Out)</li>
@@ -90,7 +90,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Keempat topologi dibedakan oleh cara masukan dimuat dan keluaran dibaca: SISO menerima dan mengeluarkan 1 bit per tepi clock (tunda n siklus); SIPO mengubah data serial menjadi n-bit paralel; PISO memuat n-bit serentak lalu menggesernya keluar satu per satu; PIPO memuat dan membaca n-bit serentak dalam satu siklus clock. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun tabel perbandingan jumlah pin data masukan, pin data keluaran, dan jumlah siklus clock minimum yang dibutuhkan untuk memindahkan 8 bit data pada masing-masing topologi SISO, SIPO, PISO, dan PIPO.</p>
+  <p>Contoh: Untuk memindahkan 8 bit data, SISO memerlukan 8 siklus muat + 7 siklus geser keluar (1 pin masuk, 1 pin keluar); SIPO memerlukan 8 siklus muat (1 pin masuk, 8 pin keluar); PISO memerlukan 1 siklus muat + 7 siklus geser (8 pin masuk, 1 pin keluar); PIPO memerlukan 1 siklus muat/baca (8 pin masuk, 8 pin keluar). Latihan: Susun tabel perbandingan jumlah pin data masukan, pin data keluaran, dan jumlah siklus clock minimum yang dibutuhkan untuk memindahkan 8 bit data pada masing-masing topologi SISO, SIPO, PISO, dan PIPO.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan terbatas pada definisi arsitektur dan perbandingan pin I/O, belum masuk ke IC komersial.</p>
   <h4>Keterkaitan</h4>
@@ -115,7 +115,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada simbol blok standar IEEE Std 91/91a, simbol segitiga pada pin CLK menandakan pemicu tepi positif, sedangkan lingkaran gelembung bersama segitiga menandakan pemicu tepi negatif. Pin kendali aktif-rendah seperti CLR, LOAD, dan OE ditulis dengan garis atas (atau notasi garis miring /CLR) dan hanya aktif pada level logika LOW (0). Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Terjemahkan label pin datasheet SN74HC161 (CLK, /CLR, /LOAD, ENP, ENT, RCO) dan SN74HC595 (SER, SRCLK, RCLK, /SRCLR, /OE) menjadi fungsi aktif-tinggi atau aktif-rendah.</p>
+  <p>Contoh: Pada blok IEEE Std 91/91a, simbol SRG8 dengan notasi C1/→ dan 1D menandakan register geser 8-bit: clock C1 memicu pergeseran ke kanan (→) dan masukan data bergantung pada kontrol 1. Latihan: Terjemahkan label pin datasheet SN74HC161 (CLK, /CLR, /LOAD, ENP, ENT, RCO) dan SN74HC595 (SER, SRCLK, RCLK, /SRCLR, /OE) menjadi fungsi aktif-tinggi atau aktif-rendah.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas tata letak fisik jejak PCB atau simbol skematik daya catu terpisah.</p>
   <h4>Keterkaitan</h4>
@@ -140,7 +140,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Setiap spesifikasi arus, tegangan, dan tunda propagasi mengacu pada datasheet resmi pabrikan pada kondisi uji terukur (biasanya VCC = 4,5 V atau 5,0 V, TA = 25 °C). Perancangan counter modulus-N custom (misalnya pencacah sekuens tak beraturan di luar biner dan BCD) secara eksplisit berada di luar cakupan buku ini. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Periksa daftar kebutuhan desain sebuah papan kontrol dan pisahkan fitur yang masuk dalam cakupan buku (biner 4-bit, BCD, shift register 8-bit) dari fitur yang memerlukan referensi counter modulus-N custom.</p>
+  <p>Contoh: Untuk spesifikasi VCC = 3,3 V dan batas arus diam SN74HC161, rujukan yang tepat adalah tabel Recommended Operating Conditions dan DC Electrical Characteristics pada datasheet TI SCLS297D (2003), bukan aturan umum TTL 5 V. Latihan: Periksa daftar kebutuhan desain sebuah papan kontrol dan pisahkan fitur yang masuk dalam cakupan buku (biner 4-bit, BCD, shift register 8-bit) dari fitur yang memerlukan referensi counter modulus-N custom.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang mesin keadaan berhingga (FSM) umum atau pencacah modulus-N bebas.</p>
   <h4>Keterkaitan</h4>
@@ -170,7 +170,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dengan menghubungkan Q' kembali ke masukan D pada flip-flop D berpemicu tepi, setiap tepi aktif clock membalik keadaan keluaran. Jika clock masukan memiliki frekuensi f_clk, maka frekuensi keluaran menjadi f_out = f_clk / 2 dengan siklus kerja mendekati 50% tanpa bergantung pada siklus kerja sinyal clock masukan. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gambar diagram pewaktuan untuk 6 siklus clock masukan bersiklus kerja 30% dan tunjukkan bahwa keluaran Q tetap memiliki siklus kerja 50% dengan periode tepat dua kali periode clock.</p>
+  <p>Contoh: Sinyal clock 1 MHz masuk ke flip-flop D dengan Q' terhubung ke D; pada keluaran Q dihasilkan gelombang persegi berfrekuensi f_out = 1.000.000 / 2 = 500 kHz dengan siklus kerja tepat 50%. Latihan: Gambar diagram pewaktuan untuk 6 siklus clock masukan bersiklus kerja 30% dan tunjukkan bahwa keluaran Q tetap memiliki siklus kerja 50% dengan periode tepat dua kali periode clock.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada operasi pembagian frekuensi tunggal; penyambungan banyak tahap dibahas pada subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
@@ -195,7 +195,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Saat kedua masukan J dan K dipertahankan pada logika 1 (HIGH), persamaan karakteristik Q(t+1) = JQ' + K'Q tereduksi menjadi Q(t+1) = Q'(t). Operasi toggle ini identik dengan flip-flop T dengan T = 1 dan bebas dari keadaan terlarang, sehingga banyak digunakan pada IC pencacah klasik seri 74LS93. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan jumlah pengawatan antara flip-flop D (membutuhkan jalur umpan balik Q' → D) dan flip-flop JK (J dan K ditarik ke VCC) untuk membangun tahap pembagi frekuensi dua.</p>
+  <p>Contoh: Pada flip-flop JK dengan J = K = 1 dan keadaan awal Q = 0, setelah 3 tepi aktif clock berturut-turut keluaran berubah 0 → 1 → 0 → 1 sehingga nilai akhir Q = 1. Latihan: Bandingkan jumlah pengawatan antara flip-flop D (membutuhkan jalur umpan balik Q' → D) dan flip-flop JK (J dan K ditarik ke VCC) untuk membangun tahap pembagi frekuensi dua.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas race-around condition pada latch JK berpemicu level karena buku ini memakai flip-flop berpemicu tepi.</p>
   <h4>Keterkaitan</h4>
@@ -204,7 +204,7 @@
   <p>Membiarkan masukan J atau K mengambang pada rangkaian CMOS dengan asumsi otomatis bernilai HIGH.</p>
   </details>
   <details>
-  <summary><h3>C. Kaskade Pembagi Frekuensi dan Hubungan f_n = f_clk / 2^n</h3></summary>
+  <summary><h3>C. Kaskade Pembagi Frekuensi dan Hubungan f_out = f_clk / 2^n</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung jumlah tahap flip-flop n dan frekuensi keluaran tiap tahap f_k pada kaskade pembagi frekuensi biner 2^n untuk menurunkan sinyal clock sistem.</p>
@@ -244,7 +244,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada flip-flop berpemicu tepi negatif, menghubungkan keluaran Q ke clock tahap berikutnya menghasilkan pencacah naik (up counter) karena tahap berikutnya hanya berubah saat Q turun dari 1 ke 0. Sebaliknya, menghubungkan Q' ke clock tahap berikutnya—atau memakai flip-flop tepi positif dengan umpan dari Q—menghasilkan pencacah turun (down counter). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Buktikan lewat tabel transisi 4 langkah bahwa 3 flip-flop berpemicu tepi negatif yang diumpan dari Q menghasilkan urutan 000 → 001 → 010 → 011 → 100.</p>
+  <p>Contoh: Rangkaian 2-bit dengan flip-flop tepi negatif (Q0 → CLK1) mencacah naik 00 → 01 → 10 → 11 → 00; bila sambungan diubah ke Q0' → CLK1, urutannya berubah menjadi pencacah turun 11 → 10 → 01 → 00 → 11. Latihan: Buktikan lewat tabel transisi 4 langkah bahwa 3 flip-flop berpemicu tepi negatif yang diumpan dari Q menghasilkan urutan 000 → 001 → 010 → 011 → 100.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup rangkaian pemilih arah up/down dinamis (dibahas di Bab 7 dan Bab 8).</p>
   <h4>Keterkaitan</h4>
@@ -268,7 +268,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Diagram pewaktuan yang akurat harus menandai tepi pemicu clock dengan panah vertikal dan menyusun sinyal Q0 (LSB) di bawah clock diikuti Q1 hingga MSB. Setiap perubahan bit biner dibaca secara vertikal pada kondisi mantap setelah tunda propagasi selesai. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun diagram pewaktuan 16 pulsa clock untuk pencacah biner 4-bit lengkap dengan baris nilai heksadesimal (0 hingga F) di bawah gelombang Q3.</p>
+  <p>Contoh: Pada pencacah naik 3-bit berawal 000, setelah tepi aktif clock ke-5 isi register adalah biner 101 (desimal 5), dengan Q2 = 1, Q1 = 0, dan Q0 = 1. Latihan: Susun diagram pewaktuan 16 pulsa clock untuk pencacah biner 4-bit lengkap dengan baris nilai heksadesimal (0 hingga F) di bawah gelombang Q3.</p>
   <h4>Batas Cakupan</h4>
   <p>Belum menyertakan glitch decoding yang dibahas mendalam pada Bab 4.</p>
   <h4>Keterkaitan</h4>
@@ -707,7 +707,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Menurut datasheet TI SN74HC161 (SCLS297D), IC ini merupakan pencacah biner sinkron 4-bit yang beroperasi pada tegangan 2 V hingga 6 V dengan konsumsi arus diam maksimum 80 µA dan kemampuan penggerak keluaran ±4 mA pada 5 V (hingga 10 beban LSTTL). Tepi positif CLK memicu seluruh perpindahan data sinkron. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun tabel prioritas fungsi SN74HC161 untuk 5 kombinasi kendali (/CLR, /LOAD, ENP, ENT): reset asinkron, muat paralel sinkron, tahan (hold) via ENP, tahan via ENT dengan RCO mati, dan cacah naik.</p>
+  <p>Contoh: Pada SN74HC161 (TI SCLS297D) dengan VCC = 4,5 V, jika ENP = ENT = 1, /CLR = /LOAD = 1, dan nilai awal Q = 1001, satu tepi naik CLK memajukan keluaran menjadi Q = 1010 (desimal 10). Latihan: Susun tabel prioritas fungsi SN74HC161 untuk 5 kombinasi kendali (/CLR, /LOAD, ENP, ENT): reset asinkron, muat paralel sinkron, tahan (hold) via ENP, tahan via ENT dengan RCO mati, dan cacah naik.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada varian SN74HC161 (reset asinkron); varian sinkron-reset SN74HC163 hanya disebut sebagai pembanding singkat.</p>
   <h4>Keterkaitan</h4>
@@ -731,7 +731,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Sinyal /CLR pada SN74HC161 bersifat asinkron aktif-rendah sehingga segera memaksa QA–QD = 0000 begitu /CLR turun ke LOW. Sebaliknya, /LOAD bersifat sinkron aktif-rendah: nilai pada pin masukan paralel A–D baru dimuat ke QA–QD pada tepi naik CLK berikutnya selama waktu setup terpenuhi. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan nilai keluaran QA–QD setelah dua tepi naik CLK bila /LOAD = LOW, data A–D = 1010, lalu pada tengah siklus kedua /CLR diturunkan sesaat ke LOW.</p>
+  <p>Contoh: Dengan /CLR = 0 (aktif-rendah asinkron), keluaran QA–QD langsung menjadi 0000 tanpa menunggu tepi CLK; sebaliknya, jika /LOAD = 0 dan D3–D0 = 0101, keluaran baru berubah menjadi 0101 tepat pada tepi naik CLK berikutnya. Latihan: Tentukan nilai keluaran QA–QD setelah dua tepi naik CLK bila /LOAD = LOW, data A–D = 1010, lalu pada tengah siklus kedua /CLR diturunkan sesaat ke LOW.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggunakan /LOAD atau /CLR untuk membuat urutan counter modulus-N bebas di luar standar biner.</p>
   <h4>Keterkaitan</h4>
@@ -755,7 +755,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pencacah hanya melakukan increment apabila ENP = 1 dan ENT = 1 secara bersamaan. Perbedaan vitalnya terletak pada keluaran Ripple Carry Output (RCO): RCO bernilai HIGH hanya ketika hitungan mencapai 1111 (15) DAN pin ENT bernilai HIGH. Pin ENP tidak mematikan RCO secara langsung. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Buktikan lewat tabel kebenaran bahwa saat hitungan berada di 1111, menurunkan ENP ke 0 menghentikan cacahan tetapi tetap mempertahankan RCO = 1, sedangkan menurunkan ENT ke 0 langsung memaksa RCO = 0.</p>
+  <p>Contoh: Pada keadaan QA–QD = 1111 (15), jika ENP = 0 dan ENT = 1, maka RCO = QD·QC·QB·QA·ENT = 1 sehingga RCO tetap HIGH walaupun pencacah berhenti mencacah. Latihan: Buktikan lewat tabel kebenaran bahwa saat hitungan berada di 1111, menurunkan ENP ke 0 menghentikan cacahan tetapi tetap mempertahankan RCO = 1, sedangkan menurunkan ENT ke 0 langsung memaksa RCO = 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Membatasi pada logika kendali standar SN74HC161.</p>
   <h4>Keterkaitan</h4>
@@ -780,7 +780,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memperluas pencacah menjadi 8-bit, RCO IC pertama dihubungkan ke ENT (dan ENP) IC kedua. Pada kaskade 12-bit atau lebih yang membutuhkan kecepatan tinggi, semua pin ENP dihubungkan ke sinyal enable global, RCO tahap 1 menggerakkan ENT tahap 2, dan gerbang AND tambahan mengumpan carry ke tahap 3 agar tunda antar-IC tetap minimal. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gambarkan pengawatan pin-ke-pin dua buah SN74HC161 untuk membentuk pencacah biner sinkron 8-bit lengkap dengan jalur CLK bersama dan /CLR bersama.</p>
+  <p>Contoh: Pada kaskade 3 IC SN74HC161 (12-bit, kapasitas 0–4095), pulsa ke-4096 memicu rollover dari 1111 1111 1111 (0xFFF) kembali ke 0000 0000 0000 (0x000). Latihan: Gambarkan pengawatan pin-ke-pin dua buah SN74HC161 untuk membentuk pencacah biner sinkron 8-bit lengkap dengan jalur CLK bersama dan /CLR bersama.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada kaskade lebar bit biner; pencacah dekade bertingkat dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
@@ -1235,7 +1235,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Keluarga SN74HC160 (reset asinkron) dan SN74HC162 (reset sinkron) adalah versi dekade (BCD) dari SN74HC161 dengan susunan pin yang identik. Pada kedua IC ini, keluaran RCO berubah menjadi HIGH tepat ketika cacahan mencapai 1001 (9) dan ENT bernilai HIGH, sehingga siap meneruskan carry ke digit berikutnya. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan nilai RCO saat hitungan = 1001 versus 1111 antara SN74HC160 dan SN74HC161 dalam satu tabel ringkas.</p>
+  <p>Contoh: SN74HC160 (reset asinkron) langsung kembali ke 0000 begitu /CLR ditarik LOW; SN74HC162 (reset sinkron) tetap di keadaan lama sampai tepi naik CLK berikutnya, sehingga bebas glitch reset di antara tepi clock. Latihan: Bandingkan nilai RCO saat hitungan = 1001 versus 1111 antara SN74HC160 dan SN74HC161 dalam satu tabel ringkas.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pencacah BCD dua arah (seperti SN74HC190/192) selain sebagai catatan kaki.</p>
   <h4>Keterkaitan</h4>
@@ -1247,7 +1247,7 @@
   <summary><h3>C. Kaskade Multi-Digit BCD Sinkron dengan RCO</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu merancang dan menguji semua digit berbagi satu jalur CLK global, serta rCO digit satuan ke ENT digit puluhan.</p>
+  <p>Pembaca mampu merancang pengawatan kaskade multi-digit BCD sinkron dengan jalur CLK global bersama serta sambungan RCO ke ENT antar-digit.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Semua digit berbagi satu jalur CLK global</li>
@@ -1260,7 +1260,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dalam kaskade dekade sinkron, seluruh IC menerima clock secara paralel. Digit puluhan hanya bertambah ketika RCO satuan bernilai HIGH (yakni saat satuan = 9 dan enable aktif), sedangkan digit ratusan bertambah ketika RCO satuan dan puluhan bersama-sama aktif melalui sambungan look-ahead ENP/ENT. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi apa yang terjadi pada transisi 0099 → 0100 pada kaskade 4-digit SN74HC160: pastikan hanya satu tepi clock yang menaikkan digit ratusan tanpa loncatan.</p>
+  <p>Contoh: Pada kaskade 3-digit BCD sinkron (000–999) berawal 099, pada tepi CLK berikutnya RCO satuan = 1 dan RCO puluhan = 0 sehingga satuan menjadi 0, puluhan menjadi 0, dan ratusan bertambah menjadi 1 (nilai akhir 100). Latihan: Verifikasi apa yang terjadi pada transisi 0099 → 0100 pada kaskade 4-digit SN74HC160: pastikan hanya satu tepi clock yang menaikkan digit ratusan tanpa loncatan.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada rangkaian penghitung desimal standar 0–9999.</p>
   <h4>Keterkaitan</h4>
@@ -1284,7 +1284,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tiga buah SN74HC160 yang dikaskade membagi frekuensi secara tepat sebesar 10 × 10 × 10 = 1.000, mengubah clock referensi kristal 1 kHz menjadi pulsa presisi 1 Hz untuk sistem pencacah detik atau stopwatch digital berketelitian tinggi. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung jumlah IC BCD sinkron yang diperlukan untuk menurunkan clock osilator 1 MHz menjadi pulsa tepat 1 Hz dan tentukan arus diam total (ICC maks = 80 µA per IC).</p>
+  <p>Contoh: Untuk menurunkan clock kristal 32.768 Hz menjadi 1 Hz bagi jam digital, gunakan prescaler biner 15-tahap (2^15 = 32.768); keluaran 1 Hz tersebut lalu menggerakkan 2 digit BCD detik (mod 60). Latihan: Hitung jumlah IC BCD sinkron yang diperlukan untuk menurunkan clock osilator 1 MHz menjadi pulsa tepat 1 Hz dan tentukan arus diam total (ICC maks = 80 µA per IC).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak merancang rangkaian pemotong 60 detik/menit berbasis counter modulus-N custom di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
@@ -1308,7 +1308,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Salah satu keunggulan desain pencacah sinkron adalah kemampuannya keluar dari keadaan tak sah (1010–1111) bila derau listrik sempat menyusup. Memeriksa persamaan eksitasi terhadap semua 6 keadaan don't-care memastikan pencacah selalu kembali ke lintasan sah 0–9 dalam beberapa siklus clock dan tidak terjebak dalam siklus mati (lock-up). Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Telusuri lintasan pemulihan keadaan 1010, 1011, 1100, 1101, 1110, dan 1111 menggunakan persamaan Bab 10A untuk membuktikan seluruhnya kembali masuk ke rentang 0–9.</p>
+  <p>Contoh: Jika derau listrik memaksa BCD sinkron SN74HC160 masuk ke keadaan tak sah 1011 (11), satu hingga beberapa tepi CLK berikutnya memulihkan urutan ke rentang sah 0000–1001 tanpa terkunci (lock-up). Latihan: Telusuri lintasan pemulihan keadaan 1010, 1011, 1100, 1101, 1110, dan 1111 menggunakan persamaan Bab 10A untuk membuktikan seluruhnya kembali masuk ke rentang 0–9.</p>
   <h4>Batas Cakupan</h4>
   <p>Membatasi analisis pada verifikasi keadaan tak terpakai BCD 8421.</p>
   <h4>Keterkaitan</h4>
@@ -1331,7 +1331,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Memilih pencacah yang tepat berarti menyeimbangkan tiga sumbu utama: kecepatan/bebas-glitch (sinkron menang), kesederhanaan/daya rendah (ripple memadai untuk prescaler), dan antarmuka manusia (BCD langsung mendukung tampilan desimal 7-segmen). Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pilih satu arsitektur pencacah paling tepat dan jelaskan alasannya untuk masing-masing: (1) stopwatch 0,01 detik, (2) pembagi frekuensi kristal RF, (3) pemantau antrean dua pintu.</p>
+  <p>Contoh: Untuk prescaler frekuensi radio 20 MHz menjadi 1,25 MHz (÷16), ripple counter 4-bit cukup dan paling hemat daya; untuk penghitung alamat bus 40 MHz yang didekode kombinasional, wajib gunakan synchronous counter agar bebas glitch. Latihan: Pilih satu arsitektur pencacah paling tepat dan jelaskan alasannya untuk masing-masing: (1) stopwatch 0,01 detik, (2) pembagi frekuensi kristal RF, (3) pemantau antrean dua pintu.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya merangkum arsitektur yang berada di dalam cakupan buku.</p>
   <h4>Keterkaitan</h4>
@@ -1489,7 +1489,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Shift register SIPO mengambil satu bit data serial setiap tepi aktif clock dan menampilkan seluruh isi tahap Q0–Q_(n-1) secara paralel melalui pin keluaran. Apabila keluaran paralel langsung terhubung ke beban (misalnya LED atau relai) tanpa latch penyangga, beban akan melihat bit bergeser melintas selama proses pemuatan berlangsung. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jelaskan perubahan status 8 LED yang terhubung ke SIPO tanpa latch selama pengiriman byte 10100101 secara serial bit demi bit.</p>
+  <p>Contoh: Data serial 8-bit 10110010 (MSB pertama) dimasukkan ke SIPO; setelah tepat 8 tepi naik SRCLK, isi register paralel adalah QH–QA = 10110010. Latihan: Jelaskan perubahan status 8 LED yang terhubung ke SIPO tanpa latch selama pengiriman byte 10100101 secara serial bit demi bit.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada konsep dasar SIPO sebelum menambahkan register penyimpanan terpisah pada subbab B.</p>
   <h4>Keterkaitan</h4>
@@ -1514,7 +1514,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Menurut datasheet TI SN74HC595 (SCLS041J), IC ini mengintegrasikan dua register 8-bit terpisah: shift register yang digerakkan oleh tepi naik SRCLK dan storage (latch) register yang digerakkan oleh tepi naik RCLK. Pemisahan ini memungkinkan data serial baru digeser di latar belakang sementara keluaran QA–QH tetap stabil bebas kedipan. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun urutan sinyal pada pin SER, SRCLK, dan RCLK untuk menampilkan byte 0xA5 (10100101) pada keluaran QA–QH tanpa mengganggu tampilan sebelumnya selama 8 pulsa SRCLK.</p>
+  <p>Contoh: Saat byte baru 11001100 digeser masuk ke shift register SN74HC595 dengan 8 tepi SRCLK tanpa memicu RCLK, keluaran fisik QA–QH tetap menampilkan byte lama (tidak berkedip) hingga 1 pulsa naik RCLK diberikan. Latihan: Susun urutan sinyal pada pin SER, SRCLK, dan RCLK untuk menampilkan byte 0xA5 (10100101) pada keluaran QA–QH tanpa mengganggu tampilan sebelumnya selama 8 pulsa SRCLK.</p>
   <h4>Batas Cakupan</h4>
   <p>Angka spesifikasi mengacu pada VCC = 4,5–5 V (arus keluaran ±6 mA pada 4,5 V, frekuensi geser 25 MHz tipikal).</p>
   <h4>Keterkaitan</h4>
@@ -1538,7 +1538,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pin /SRCLR pada SN74HC595 hanya mereset shift register internal, sehingga keluaran QA–QH baru ikut menjadi nol setelah tepi naik RCLK diberikan. Sementara itu, pin /OE (Output Enable aktif-rendah) mengubah seluruh keluaran QA–QH menjadi impedansi tinggi (Hi-Z) tanpa menghapus isi memori internal. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Buat tabel efek untuk keempat kombinasi (/SRCLR, /OE) terhadap isi shift register, isi storage register, dan keadaan fisik pin QA–QH.</p>
+  <p>Contoh: Menarik /OE = HIGH pada SN74HC595 menempatkan seluruh pin QA–QH ke kondisi impedansi tinggi (Hi-Z) tanpa menghapus isi latch; saat /OE kembali LOW, data lama langsung muncul kembali. Latihan: Buat tabel efek untuk keempat kombinasi (/SRCLR, /OE) terhadap isi shift register, isi storage register, dan keadaan fisik pin QA–QH.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pemakaian driver arus besar seperti ULN2803 selain sebagai catatan ekspansi beban.</p>
   <h4>Keterkaitan</h4>
@@ -1563,7 +1563,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pin QH' pada SN74HC595 mengeluarkan data langsung dari tahap ke-8 shift register (sebelum storage register dan sebelum gerbang tri-state /OE). Saat dikaskade, QH' IC pertama dihubungkan ke pin SER IC kedua, sedangkan SRCLK, RCLK, dan /OE diikat paralel. Data dikirim dari byte terjauh terlebih dahulu (MSB-first atau sesuai urutan papan). Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan urutan pengiriman 24 bit (3 byte: B1, B2, B3) untuk 3 buah SN74HC595 yang dikaskade agar B1 tampil di IC1, B2 di IC2, dan B3 di IC3 setelah satu pulsa RCLK.</p>
+  <p>Contoh: Pada kaskade 2 IC SN74HC595 (16-bit), pengiriman kata 0xA53C memerlukan 16 pulsa SRCLK (byte tinggi 0xA5 masuk terlebih dahulu sehingga terdorong ke IC ke-2 lewat QH') diikuti tepat 1 pulsa RCLK bersama. Latihan: Tentukan urutan pengiriman 24 bit (3 byte: B1, B2, B3) untuk 3 buah SN74HC595 yang dikaskade agar B1 tampil di IC1, B2 di IC2, dan B3 di IC3 setelah satu pulsa RCLK.</p>
   <h4>Batas Cakupan</h4>
   <p>Batas arus fan-out SRCLK/RCLK menjadi perhatian bila kaskade melebihi 8–10 IC tanpa buffer clock.</p>
   <h4>Keterkaitan</h4>
@@ -1617,7 +1617,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Shift register PISO menerima seluruh n bit data secara serentak ke dalam flip-flop internal ketika mode pemuatan (LOAD) aktif, kemudian memindahkannya keluar satu bit demi satu bit pada setiap tepi aktif clock saat mode geser (SHIFT) dipilih. Arsitektur ini memangkas n kabel sensor menjadi hanya 3 jalur kendali. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan jumlah jalur pengawatan PCB yang dibutuhkan untuk membaca 24 sakelar batas mesin menggunakan kabel paralel langsung versus 3 buah PISO berkaskade.</p>
+  <p>Contoh: Bila masukan paralel 8-bit bernilai 01101001 (H = 0, ..., A = 1), 1 pulsa muat paralel menyimpan seluruh 8 bit; kemudian 7 pulsa clock berikutnya menggeser seluruh bit keluar secara berurutan lewat QH. Latihan: Bandingkan jumlah jalur pengawatan PCB yang dibutuhkan untuk membaca 24 sakelar batas mesin menggunakan kabel paralel langsung versus 3 buah PISO berkaskade.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas antarmuka protokol diferensial jarak jauh seperti RS-485.</p>
   <h4>Keterkaitan</h4>
@@ -1644,7 +1644,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>IC SN74HC165 (TI SCLS116H) adalah shift register PISO 8-bit yang bekerja pada 2 V–6 V. Saat pin SH//LD ditarik ke LOW, data paralel pada A–H langsung dimuat ke dalam register secara asinkron tanpa menunggu tepi clock. Saat SH//LD kembali HIGH, tepi naik CLK (ketika CLK INH = LOW) menggeser bit keluar melalui QH. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tuliskan tabel fungsi pin kendali (SH//LD, CLK, CLK INH) SN74HC165 untuk kondisi: muat paralel asinkron, tahan (inhibit), dan geser kanan sinkron.</p>
+  <p>Contoh: Pada SN74HC165 (TI SCLS116H), begitu pin SH//LD ditarik LOW lalu dinaikkan HIGH, bit paralel H langsung terbaca di keluaran QH sebelum pulsa CLK pertama diberikan. Latihan: Tuliskan tabel fungsi pin kendali (SH//LD, CLK, CLK INH) SN74HC165 untuk kondisi: muat paralel asinkron, tahan (inhibit), dan geser kanan sinkron.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada SN74HC165; perbandingan dengan SN74HC166 (muat sinkron) hanya sebagai catatan singkat.</p>
   <h4>Keterkaitan</h4>
@@ -1668,7 +1668,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Di dalam SN74HC165, pin CLK dan CLK INH dihubungkan ke sebuah gerbang OR internal sehingga tepi aktif hanya diteruskan bila CLK INH bernilai LOW. Fitur ini memungkinkan banyak perangkat berbagi jalur clock utama sambil memilih hanya satu blok register yang aktif digeser. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gambarkan diagram pewaktuan saat pin CLK INH dinaikkan ke HIGH di tengah deretan 8 pulsa clock dan tunjukkan bahwa keluaran QH membeku pada bit terakhir.</p>
+  <p>Contoh: Jika CLK INH ditarik HIGH ketika clock sistem 1 MHz tetap berjalan, gerbang OR internal memblokir seluruh tepi CLK sehingga isi register SN74HC165 tertahan konstan tanpa kehilangan bit. Latihan: Gambarkan diagram pewaktuan saat pin CLK INH dinaikkan ke HIGH di tengah deretan 8 pulsa clock dan tunjukkan bahwa keluaran QH membeku pada bit terakhir.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup antarmuka chip-select SPI dengan keluaran tri-state eksternal (SN74HC165 tidak memiliki pin /OE tri-state).</p>
   <h4>Keterkaitan</h4>
@@ -1692,7 +1692,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk membaca 16 atau 24 masukan paralel, pin keluaran QH dari IC yang paling jauh dihubungkan ke pin masukan serial SER pada IC berikutnya, sementara SH//LD, CLK, dan CLK INH digabung bersama. Saat satu pulsa SH//LD = LOW diberikan, semua IC menangkap masukan secara serentak sebelum digeser keluar berurutan. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rancang diagram pengawatan dua buah SN74HC165 untuk membaca 16 sakelar DIP beserta resistor pull-down 10 kΩ agar tidak ada pin A–H yang mengambang.</p>
+  <p>Contoh: Untuk membaca 24 tombol dengan 3 IC SN74HC165 terkaskade, hanya diperlukan 3 pin kontrol bersama (SH//LD, CLK, CLK INH) ditambah 1 pin data masuk (QH IC paling dekat) = 4 pin I/O mikrokontroler. Latihan: Rancang diagram pengawatan dua buah SN74HC165 untuk membaca 16 sakelar DIP beserta resistor pull-down 10 kΩ agar tidak ada pin A–H yang mengambang.</p>
   <h4>Batas Cakupan</h4>
   <p>Penekanan pada arsitektur kaskade dan terminasi input CMOS yang aman.</p>
   <h4>Keterkaitan</h4>
@@ -1716,7 +1716,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Segera setelah SH//LD diturunkan ke LOW lalu dinaikkan ke HIGH, bit paralel H sudah langsung tersedia di keluaran QH sebelum pulsa clock pertama diberikan. Jika mikrokontroler memicu tepi naik CLK terlebih dahulu baru membaca QH, bit H akan langsung hilang tergeser oleh bit G. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tuliskan langkah baca 8-bit (pseudokode 5 baris) yang benar untuk SN74HC165 agar urutan bit H sampai A tertangkap lengkap tanpa bergeser satu posisi.</p>
+  <p>Contoh: Untuk masukan A–H = 10011010 (MSB = H = 0), urutan pembacaan 8 bit dari QH adalah H→G→F→E→D→C→B→A = 0, 1, 0, 1, 1, 0, 0, 1 (nilai 0x59). Latihan: Tuliskan langkah baca 8-bit (pseudokode 5 baris) yang benar untuk SN74HC165 agar urutan bit H sampai A tertangkap lengkap tanpa bergeser satu posisi.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada urutan pewaktuan logika; implementasi kode SPI spesifik bergantung pada platform.</p>
   <h4>Keterkaitan</h4>
@@ -1736,7 +1736,7 @@
   <p>Pembaca mampu membandingkan dan memetakan n buah flip-flop D dengan clock bersama, serta tanpa jalur geser serial antar-tahap.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>N buah flip-flop D dengan clock bersama</li>
+    <li>n buah flip-flop D dengan clock bersama</li>
     <li>Tanpa jalur geser serial antar-tahap</li>
     <li>Pemicu tepi versus transparan berbasis level</li>
     <li>Kestabilan selama satu periode clock</li>
@@ -1806,7 +1806,7 @@
   <summary><h3>D. Penggunaan Register PIPO sebagai Tahap Pipeline Digital</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menjelaskan secara teknis dan menerapkan memecah jalur kombinasional panjang menjadi dua tahap, serta peningkatan frekuensi clock sistem.</p>
+  <p>Pembaca mampu merancang pemecahan jalur kombinasional panjang menjadi dua tahap pipeline menggunakan register PIPO untuk meningkatkan frekuensi clock sistem.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Memecah jalur kombinasional panjang menjadi dua tahap</li>
@@ -1895,7 +1895,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Universal shift register menempatkan sebuah multiplexer 4:1 di depan masukan D setiap flip-flop. Pasangan pin kendali S1 dan S0 memilih sumber data berikutnya untuk seluruh bit serentak: S1S0 = 00 menahan data lama (Q), 01 menggeser ke kanan (menerima Q tahap kiri atau pin SR), 10 menggeser ke kiri (menerima Q tahap kanan atau pin SL), dan 11 memuat data paralel eksternal. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tuliskan tabel fungsi lengkap 4 baris untuk mode S1S0 dan telusuri perubahan pola 4-bit 0110 selama 4 pulsa clock berturut-turut: Load(1001), Shift Right(SR=1), Shift Left(SL=0), Hold.</p>
+  <p>Contoh: Pada universal shift register dengan kontrol S1 S0 = 10 (Shift Left) dan masukan serial SL = 1, isi awal Q3–Q0 = 0101 berubah setelah 1 tepi CLK menjadi 1011. Latihan: Tuliskan tabel fungsi lengkap 4 baris untuk mode S1S0 dan telusuri perubahan pola 4-bit 0110 selama 4 pulsa clock berturut-turut: Load(1001), Shift Right(SR=1), Shift Left(SL=0), Hold.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada arsitektur 4-bit standar; ekspansi lebih lebar dibahas pada subbab C.</p>
   <h4>Keterkaitan</h4>
@@ -1919,7 +1919,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>IC SN74HC194 merupakan universal bidirectional shift register 4-bit berkecepatan tinggi yang dilengkapi reset asinkron aktif-rendah (/CLR). Seluruh empat mode operasi (Hold, Shift Right, Shift Left, dan Parallel Load) bersifat sinkron terhadap tepi naik CLK, sehingga transisi antar-mode sangat bersih dari glitch. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007). (Rujukan tambahan: TI D2684, 1989).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi kondisi pin minimum agar SN74HC194 melakukan operasi geser kiri terus-menerus yang mengisi seluruh bit dengan angka 1.</p>
+  <p>Contoh: Pada SN74HC194 (TI D2684), jika /CLR = 1, S1 = 1, S0 = 1, dan paralel D–A = 1100, satu tepi naik CLK memuat QD–QA = 1100; jika S1 = 0 dan S0 = 0 pada tepi berikutnya, nilai tetap tertahan di 1100. Latihan: Verifikasi kondisi pin minimum agar SN74HC194 melakukan operasi geser kiri terus-menerus yang mengisi seluruh bit dengan angka 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada karakteristik fungsional standar seri 74HC194.</p>
   <h4>Keterkaitan</h4>
@@ -1943,7 +1943,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk memperluas SN74HC194 menjadi register geser dua arah 8-bit, diperlukan dua sambungan serial bersilangan antar-IC: keluaran paling kanan (QD) IC pertama terhubung ke masukan geser kanan (SR) IC kedua, dan keluaran paling kiri (QA) IC kedua terhubung ke masukan geser kiri (SL) IC pertama. Jalur S0, S1, CLK, dan /CLR dihubungkan paralel. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gambarkan diagram blok dua IC SN74HC194 yang membentuk register 8-bit dan tunjukkan jalur data saat berpindah dari bit ke-3 (QD IC1) ke bit ke-4 (QA IC2) maupun arah sebaliknya.</p>
+  <p>Contoh: Untuk mengkaskade 2 IC SN74HC194 menjadi 8-bit dua arah, pin QD (LSB kanan) IC tinggi disambung ke SR IC rendah untuk mode Shift Right, dan QA (MSB kiri) IC rendah disambung ke SL IC tinggi untuk mode Shift Left. Latihan: Gambarkan diagram blok dua IC SN74HC194 yang membentuk register 8-bit dan tunjukkan jalur data saat berpindah dari bit ke-3 (QD IC1) ke bit ke-4 (QA IC2) maupun arah sebaliknya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sirkuit barrel shifter kombinasional 1-siklus.</p>
   <h4>Keterkaitan</h4>
@@ -1967,7 +1967,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Karena seluruh mode dikendalikan secara dinamis oleh S1S0, satu jenis IC universal shift register dapat menggantikan empat IC terpisah dalam stok komponen prototipe: ia bekerja sebagai PIPO lewat mode 11, PISO lewat siklus 11 lalu 01, SIPO lewat siklus 01 lalu pembacaan QA–QD, serta SISO melalui pengamatan pin QD atau QA. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rancang urutan perubahan pin S1S0 selama 6 siklus clock untuk menerima 4 bit data serial dari pin SR lalu langsung memancarkannya kembali dalam urutan bit terbalik melalui pin QA.</p>
+  <p>Contoh: Dalam konversi PISO 4-bit menggunakan SN74HC194, set S1S0 = 11 selama 1 siklus untuk memuat data paralel, lalu ubah ke S1S0 = 01 selama 3 siklus berikutnya untuk menggeser sisa 3 bit keluar secara serial. Latihan: Rancang urutan perubahan pin S1S0 selama 6 siklus clock untuk menerima 4 bit data serial dari pin SR lalu langsung memancarkannya kembali dalam urutan bit terbalik melalui pin QA.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada pemanfaatan fungsional tunggal komponen.</p>
   <h4>Keterkaitan</h4>
@@ -1991,7 +1991,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mengumpan balik keluaran ujung register kembali ke masukan serial ujung sebaliknya mengubah pergeseran biasa menjadi rotasi melingkar (circular shift). Dengan mengaitkan deteksi bit di ujung kiri (QA) dan ujung kanan (QD) ke sinyal mode S1S0, nyala satu LED dapat memantul bolak-balik secara otomatis tanpa mikrokontroler. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan kondisi logika S1 dan S0 untuk menggeser satu bit HIGH (0001) menuju kiri hingga 1000 lalu otomatis memantulkannya kembali ke kanan hingga 0001.</p>
+  <p>Contoh: Pola lampu berjalan 1-LED pada 4-bit berawal 1000; setelah 3 tepi Shift Right (SR = 0) posisinya menjadi 0001, lalu dibalik dengan 3 tepi Shift Left (SL = 0) kembali ke 1000. Latihan: Tentukan kondisi logika S1 dan S0 untuk menggeser satu bit HIGH (0001) menuju kiri hingga 1000 lalu otomatis memantulkannya kembali ke kanan hingga 0001.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup PWM peredupan ekor LED (fading tail) yang memerlukan komponen analog.</p>
   <h4>Keterkaitan</h4>
@@ -2021,7 +2021,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ring counter n-bit dibentuk dengan menghubungkan keluaran tahap terakhir Q_(n-1) langsung kembali ke masukan serial tahap pertama D0 pada shift register. Jika diinisialisasi dengan satu bit 1 (misalnya 1000), bit 1 tersebut berputar melalui n keadaan sah (1000 → 0100 → 0010 → 0001). Karena tiap keadaan langsung mengaktifkan satu pin unik, keluaran dapat langsung menggerakkan beban tanpa decoder. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan jumlah flip-flop yang dibutuhkan untuk menghasilkan 8 pulsa kendali berurutan satu-aktif (one-hot) menggunakan Ring Counter versus pencacah biner + decoder 3-ke-8.</p>
+  <p>Contoh: Ring counter 4-bit satu-panas berawal 1000 berputar melalui 4 keadaan unik (1000 → 0100 → 0010 → 0001 → 1000), sehingga membagi frekuensi clock sebesar N = 4 (f_out = f_clk / 4). Latihan: Bandingkan jumlah flip-flop yang dibutuhkan untuk menghasilkan 8 pulsa kendali berurutan satu-aktif (one-hot) menggunakan Ring Counter versus pencacah biner + decoder 3-ke-8.</p>
   <h4>Batas Cakupan</h4>
   <p>Ring counter dibahas sebagai aplikasi langsung umpan balik shift register, bukan counter modulus-N umum.</p>
   <h4>Keterkaitan</h4>
@@ -2045,7 +2045,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ring counter murni n-bit memiliki 2^n - n keadaan tak terpakai. Bila terjadi gangguan listrik sehingga pola berubah menjadi 0000 atau 1100, rangkaian akan terus mengulang pola salah tersebut. Dengan mengganti umpan balik D0 menjadi NOR(Q0, Q1, ..., Q_(n-2)), angka 1 baru otomatis disuntikkan setiap kali semua tahap sebelumnya kosong, menjadikan pencacah self-correcting. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Telusuri lintasan 4-bit self-correcting ring counter yang sempat terjebak di keadaan salah 0000 hingga kembali membentuk pola 1000 → 0100 → 0010 → 0001.</p>
+  <p>Contoh: Jika ring counter 4-bit biasa tersesat ke 1100, ia terjebak dalam siklus salah 1100 → 0110 → 0011 → 1001; dengan umpan balik NOR(Q0, Q1, Q2) ke D0, pola tak sah otomatis tersapu menjadi 0001 dalam maksimum 3 siklus clock. Latihan: Telusuri lintasan 4-bit self-correcting ring counter yang sempat terjebak di keadaan salah 0000 hingga kembali membentuk pola 1000 → 0100 → 0010 → 0001.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada pencegahan lock-up pada ring counter 4-bit dan 8-bit.</p>
   <h4>Keterkaitan</h4>
@@ -2069,7 +2069,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Johnson counter (sering disebut twisted ring atau Mobius counter) menghubungkan keluaran komplemen Q'_(n-1) kembali ke masukan D0. Modifikasi satu inverter ini menggandakan jumlah keadaan menjadi 2n keadaan sah (untuk 4-bit terdapat 8 keadaan: 0000 → 1000 → 1100 → 1110 → 1111 → 0111 → 0011 → 0001). Setiap keluaran berfrekuensi f_clk / (2n) dengan siklus kerja tepat 50%. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tuliskan tabel lengkap 8 keadaan Johnson counter 4-bit dan tentukan perbedaan fase antar-gelombang Q0, Q1, Q2, dan Q3 (masing-masing bergeser 45 derajat).</p>
+  <p>Contoh: Johnson counter 4-bit menghasilkan tepat 2N = 8 keadaan unik (0000, 1000, 1100, 1110, 1111, 0111, 0011, 0001), sehingga frekuensi keluarannya adalah f_clk / 8. Latihan: Tuliskan tabel lengkap 8 keadaan Johnson counter 4-bit dan tentukan perbedaan fase antar-gelombang Q0, Q1, Q2, dan Q3 (masing-masing bergeser 45 derajat).</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada karakteristik gelombang dan efisiensi flip-flop Johnson counter.</p>
   <h4>Keterkaitan</h4>
@@ -2081,7 +2081,7 @@
   <summary><h3>D. Dekoding Bebas Glitch pada Johnson Counter</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendiagnosis dan menangani mengapa setiap transisi Johnson counter hanya mengubah tepat 1 bit (kode mirip Gray), serta dekoding tiap keadaan cukup dengan satu gerbang AND 2-masukan.</p>
+  <p>Pembaca mampu membuktikan sifat unit-distance coding pada Johnson counter dan merancang decoder 2-masukan bebas glitch untuk tiap keadaan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengapa setiap transisi Johnson counter hanya mengubah tepat 1 bit (kode mirip Gray)</li>
@@ -2093,7 +2093,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Salah satu keunggulan terbesar Johnson counter adalah fakta bahwa pada setiap tepi clock, hanya satu bit yang berubah nilai (unit-distance coding seperti kode Gray). Selain itu, setiap keadaan dari 2n keadaan dapat didekode secara unik dan bebas glitch hanya menggunakan satu gerbang AND atau NOR 2-masukan. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tentukan pasangan dua bit input gerbang AND untuk mendekode keadaan ke-0 (0000 → Q0'·Q3') hingga keadaan ke-7 (0001 → Q0'·Q3) pada Johnson counter 4-bit.</p>
+  <p>Contoh: Pada Johnson counter 4-bit, keadaan ke-2 (1100) hanya berubah 1 bit dari keadaan ke-1 (1000) dan unik dideteksi oleh gerbang 2-masukan AND(Q1, Q2') tanpa risiko glitch transisi. Latihan: Tentukan pasangan dua bit input gerbang AND untuk mendekode keadaan ke-0 (0000 → Q0'·Q3') hingga keadaan ke-7 (0001 → Q0'·Q3) pada Johnson counter 4-bit.</p>
   <h4>Batas Cakupan</h4>
   <p>Merupakan prinsip internal dari IC populer CD4017 / 74HC4017 (dekade 10-keluaran).</p>
   <h4>Keterkaitan</h4>
@@ -2116,7 +2116,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk menghasilkan M keadaan berurutan, Ring counter memakai M flip-flop (0 gerbang decoder), Johnson counter memakai M/2 flip-flop (gerbang 2-input bebas glitch), dan pencacah biner memakai log2(M) flip-flop (decoder multi-input yang rawan glitch bila asinkron). Pemilihan bergantung pada biaya flip-flop versus kesederhanaan dekoding. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun rekomendasi arsitektur terbaik untuk: (1) pembangkit 4 fase sinyal penggerak motor stepper, (2) pencacah 10 LED berurutan hemat daya, (3) penghitung 16-bit berkapasitas besar.</p>
+  <p>Contoh: Untuk 10 keluaran satu-panas (modulus 10), ring counter membutuhkan 10 flip-flop tanpa decoder, Johnson counter membutuhkan 5 flip-flop + 10 gerbang 2-masukan, sedangkan pencacah biner hanya membutuhkan 4 flip-flop + decoder 4-ke-10. Latihan: Susun rekomendasi arsitektur terbaik untuk: (1) pembangkit 4 fase sinyal penggerak motor stepper, (2) pencacah 10 LED berurutan hemat daya, (3) penghitung 16-bit berkapasitas besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Menutup bahasan inti shift register sebelum memasuki pertimbangan integritas sinyal &amp; listrik di Bab 17.</p>
   <h4>Keterkaitan</h4>
@@ -2182,7 +2182,7 @@
   <summary><h3>C. Kapasitor Decoupling dan Penekanan Ground Bounce</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendiagnosis dan menangani penyebab lonjakan arus dI/dt saat banyak bit berpindah bersamaan (1111→0000), serta kapasitor keramik 100 nF sedekat mungkin ke pin VCC/GND.</p>
+  <p>Pembaca mampu menganalisis penyebab lonjakan arus dI/dt (ground bounce) serta menentukan penempatan kapasitor decoupling keramik 100 nF di tiap IC.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Penyebab lonjakan arus dI/dt saat banyak bit berpindah bersamaan (1111→0000)</li>
@@ -2271,7 +2271,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mayoritas kegagalan perakitan pencacah di laboratorium bersumber dari lima hal sederhana: (1) pin kontrol aktif-rendah (/CLR atau /LOAD) tertahan LOW, (2) pin enable (ENP/ENT) lupa diikat HIGH, (3) kabel jembatan internal (seperti QA → B pada SN74LS93A) terlewat, (4) pantulan kontak tombol tanpa debounce, atau (5) catu daya tidak dilengkapi kapasitor decoupling. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Buat alur diagnosis cepat 4 langkah (decision tree) ketika sebuah pencacah SN74HC161 tetap menampilkan 0000 meskipun pulsa clock terus diberikan.</p>
+  <p>Contoh: Jika pencacah SN74HC161 tetap diam di 0000 walaupun clock 1 Hz sudah masuk, periksa tegangan pin /CLR, ENP, dan ENT: bila salah satu terbaca 0,1 V (LOW), penyebabnya langsung terisolasi pada jalur kontrol tersebut. Latihan: Buat alur diagnosis cepat 4 langkah (decision tree) ketika sebuah pencacah SN74HC161 tetap menampilkan 0000 meskipun pulsa clock terus diberikan.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada kegagalan fungsional dasar yang sering terjadi saat prototipe.</p>
   <h4>Keterkaitan</h4>
@@ -2295,7 +2295,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada shift register, kesalahan paling sering meliputi tertukarnya keluaran QH dan QH' saat mengkaskade SN74HC595, lupa memberi pulsa RCLK setelah menggeser 8 bit, serta pembacaan bit pertama sebelum atau sesudah tepi naik CLK yang salah pada SN74HC165. Gejala data yang hilang separuh biasanya menandakan masalah konektivitas atau clock skew. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Diagnosis kasus berikut: dua SN74HC595 dikaskade, IC pertama menampilkan byte kedua dengan benar, tetapi IC kedua selalu menampilkan data terlambat satu pembaruan.</p>
+  <p>Contoh: Pada rantai 2× SN74HC595, bila LED di IC ke-1 normal tetapi LED di IC ke-2 acak, periksa apakah jalur kaskade berasal dari QH' (pin 9, benar) atau QH (pin 7, salah karena melewati latch). Latihan: Diagnosis kasus berikut: dua SN74HC595 dikaskade, IC pertama menampilkan byte kedua dengan benar, tetapi IC kedua selalu menampilkan data terlambat satu pembaruan.</p>
   <h4>Batas Cakupan</h4>
   <p>Menyertakan contoh gejala spesifik untuk IC 595 dan 165.</p>
   <h4>Keterkaitan</h4>
@@ -2319,7 +2319,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Logic analyzer ideal untuk memverifikasi urutan bit biner, urutan keadaan pencacah, dan sinkronisasi sinyal kendali multi-kanal secara bersamaan. Namun, osiloskop analog tetap wajib digunakan ketika mencurigai masalah fisik seperti glitch sangat sempit, pantulan sinyal (ringing), tepi clock lambat, atau level tegangan logika yang tanggung. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun pengaturan trigger osiloskop untuk menangkap momen glitch saat ripple counter 4-bit beralih dari 0111 ke 1000.</p>
+  <p>Contoh: Saat mengukur keluaran Q pada ripple counter 4-bit menggunakan logic analyzer 100 MS/s (resolusi 10 ns), tunda transisi 0111 → 1000 sebesar 48 ns terlihat jelas sebagai 4 langkah pergeseran bertingkat. Latihan: Susun pengaturan trigger osiloskop untuk menangkap momen glitch saat ripple counter 4-bit beralih dari 0111 ke 1000.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penggunaan protokol dekoder tingkat lanjut pada logic analyzer USB.</p>
   <h4>Keterkaitan</h4>
@@ -2331,7 +2331,7 @@
   <summary><h3>D. Metode Isolasi Bertahap (Divide and Conquer)</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendiagnosis dan menangani memutus beban eksternal (LED/relai) untuk memisahkan masalah arus, serta menguji satu IC terlebih dahulu sebelum kaskade.</p>
+  <p>Pembaca mampu menerapkan metode divide-and-conquer untuk mengisolasi gangguan rangkaian multi-IC dengan memutus beban eksternal dan menguji tiap tahap pada clock 1 Hz.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Memutus beban eksternal (LED/relai) untuk memisahkan masalah arus</li>
@@ -2343,7 +2343,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Saat sistem multi-IC gagal, pendekatan paling efektif adalah menyederhanakan rangkaian: turunkan frekuensi clock ke mode langkah-tunggal (single-step 1 Hz ter-debounce), lepaskan beban arus besar, dan uji setiap IC secara terpisah dengan memeriksa kebenaran pin masukan langsung di kaki paket (bukan di ujung kabel). Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tuliskan skenario pengujian langkah-demi-langkah untuk melokalisasi apakah kerusakan berada pada mikrokontroler pengirim, kabel clock, atau IC SN74HC595 kedua.</p>
+  <p>Contoh: Jika panel 16-LED tidak menyala, putus beban LED terlebih dahulu lalu ukur arus VCC: jika arus diam turun dari 180 mA menjadi <1 mA, masalah ada pada hubung singkat di sisi beban, bukan di IC register. Latihan: Tuliskan skenario pengujian langkah-demi-langkah untuk melokalisasi apakah kerusakan berada pada mikrokontroler pengirim, kabel clock, atau IC SN74HC595 kedua.</p>
   <h4>Batas Cakupan</h4>
   <p>Merupakan metodologi praktis pengujian perangkat keras digital.</p>
   <h4>Keterkaitan</h4>
@@ -2367,7 +2367,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Simulasi logika digital sangat efisien untuk memverifikasi persamaan eksitasi, urutan cacahan, sambungan kaskade, dan dekoding sebelum komponen disolder. Meskipun demikian, perancang harus sadar bahwa sebagian besar simulator tingkat dasar mengabaikan waktu tunda aktual, kapasitansi parasitik, dan arus batas catu daya. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Daftar tiga jenis bug yang dapat ditemukan secara cepat di simulator logika dan tiga jenis bug fisik yang hanya terlihat di rangkaian perangkat keras nyata.</p>
+  <p>Contoh: Pada simulasi logika SN74HC161 dengan clock ideal 50 MHz, rangkaian tampak lulus di simulator; namun perhitungan timing nyata (t_pd = 14 ns + gerbang eksternal) menunjukkan margin setup kritis yang wajib diuji di perangkat keras. Latihan: Daftar tiga jenis bug yang dapat ditemukan secara cepat di simulator logika dan tiga jenis bug fisik yang hanya terlihat di rangkaian perangkat keras nyata.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menyajikan tutorial antarmuka perangkat lunak simulator tertentu secara panjang lebar.</p>
   <h4>Keterkaitan</h4>
@@ -2391,7 +2391,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Dokumentasi pengujian sederhana yang mencakup nilai arus diam terukur, hasil uji seluruh transisi batas, lebar pulsa clock minimum, dan bukti foto gelombang transisi kritis mempercepat audit kualitas dan memudahkan pemeliharaan jangka panjang oleh anggota tim lain. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Susun format checklist pengujian keberterimaan 6 baris untuk sebuah modul papan ekspansi 16-input (2× SN74HC165) dan 16-output (2× SN74HC595).</p>
+  <p>Contoh: Format log uji keberterimaan minimum memuat: VCC = 5,02 V, I_CC diam = 42 µA (<80 µA batas TI), lebar pulsa clock min = 20 ns, dan status transisi batas 0111 → 1000 = LULUS. Latihan: Susun format checklist pengujian keberterimaan 6 baris untuk sebuah modul papan ekspansi 16-input (2× SN74HC165) dan 16-output (2× SN74HC595).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sertifikasi kepatuhan EMC/EMI formal industri.</p>
   <h4>Keterkaitan</h4>
@@ -2504,7 +2504,7 @@
   <summary><h3>E. Rencana Pengujian Terpadu dari Modul ke Sistem Penuh</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mendiagnosis dan menangani tahap 1: uji catu daya tanpa IC, serta tahap 2: uji rantai input 165.</p>
+  <p>Pembaca mampu menyusun dan menjalankan rencana pengujian terpadu empat tahap, mulai dari verifikasi rel daya tanpa IC hingga uji integrasi pola penuh 0000–9999 dan 0x0000–0xFFFF.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tahap 1: uji catu daya tanpa IC</li>
@@ -2544,7 +2544,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Satu lembar matriks keputusan meringkas seluruh isi buku sehingga perancang dapat menentukan arsitektur hanya dalam tiga pertanyaan: (1) apakah rangkaian mencacah urutan numerik atau menggeser data; (2) apakah dibutuhkan operasi serentak bebas glitch; dan (3) apakah antarmuka berupa serial, paralel, atau keduanya. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan matriks keputusan untuk mencocokkan 6 kebutuhan desain baru dengan tipe rangkaian dan nomor seri IC 74HC yang paling sesuai.</p>
+  <p>Contoh: Untuk membaca 24 sakelar paralel dengan pin mikrokontroler minimum, matriks keputusan mengarahkan pemilihan ke 3× SN74HC165 (PISO) yang hanya memakai 4 pin I/O. Latihan: Gunakan matriks keputusan untuk mencocokkan 6 kebutuhan desain baru dengan tipe rangkaian dan nomor seri IC 74HC yang paling sesuai.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya merangkum blok yang dibahas dalam cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2566,7 +2566,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Menyimpan satu tabel perbandingan terpadu menghindarkan kekeliruan antar-keluarga yang mirip (seperti tertukarnya reset asinkron pada 161 dengan sinkron pada 163, atau perbedaan 74HC dan 74LS pada tegangan kerja dan arus diam). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pilih pasangan IC yang paling tepat dari tabel rujukan untuk membangun sistem hemat daya 3,3 V yang memuat 1 pencacah biner 4-bit dan 1 ekspander output 8-bit.</p>
+  <p>Contoh: Perbandingan cepat konsumsi arus statis: SN74HC161/595/165 memiliki I_CC maks 80 µA (CMOS), sedangkan SN74LS90A/93A (TTL Schottky daya rendah) menarik arus diam belasan mA (~100–200× lebih besar). Latihan: Pilih pasangan IC yang paling tepat dari tabel rujukan untuk membangun sistem hemat daya 3,3 V yang memuat 1 pencacah biner 4-bit dan 1 ekspander output 8-bit.</p>
   <h4>Batas Cakupan</h4>
   <p>Catatan: angka rujukan lengkap selalu diverifikasi kembali pada revisi datasheet terbaru dari pabrikan terkait.</p>
   <h4>Keterkaitan</h4>
@@ -2588,7 +2588,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Konsistensi terminologi memastikan dokumentasi skematik dan komunikasi lintas insinyur bebas salah tafsir. Istilah aktif-rendah selalu ditandai prefiks / atau garis atas (misalnya /CLR, /LOAD, /OE), dan perbedaan antara shift register dan storage/latch register ditegaskan secara konsisten. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji pemahaman dengan menjelaskan kembali perbedaan antara rollover vs overflow, serta perbedaan antara pin QH dan QH' tanpa melihat kembali bab sebelumnya.</p>
+  <p>Contoh: Notasi active-low /LOAD (atau SH//LD) selalu berarti fungsi aktif ketika tegangan berada pada logika LOW (0 V), dan non-aktif saat logika HIGH (VCC). Latihan: Uji pemahaman dengan menjelaskan kembali perbedaan antara rollover vs overflow, serta perbedaan antara pin QH dan QH' tanpa melihat kembali bab sebelumnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Daftar istilah dibatasi pada konsep yang digunakan aktif dalam buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -2612,7 +2612,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Setelah menguasai counter standar (biner, up/down, BCD) dan empat topologi shift register, langkah alami berikutnya dalam rumpun Elektronika Digital dan Sistem Logika adalah mempelajari perutean data melalui Multiplexer dan Demultiplexer. Untuk perancangan pencacah modulus-N custom atau logika jutaan gerbang, pembaca diarahkan ke literatur desain FSM dan FPGA/Verilog. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rancang peta belajar 3 tahap dari materi buku ini menuju proyek sistem digital lengkap berbasis FPGA sederhana.</p>
+  <p>Contoh: Untuk merancang pencacah modulus-N custom (misalnya mod-13 atau mod-7) atau FSM kompleks, lanjutkan ke buku lanjutan perancangan FSM dan VHDL/Verilog di rumpun yang sama. Latihan: Rancang peta belajar 3 tahap dari materi buku ini menuju proyek sistem digital lengkap berbasis FPGA sederhana.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memuat materi pengantar HDL atau perancangan modulus-N bebas.</p>
   <h4>Keterkaitan</h4>
@@ -2624,17 +2624,21 @@
   <summary><h3>E. Daftar Sumber Primer Terverifikasi</h3></summary>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu mengidentifikasi dan merujuk secara tepat daftar lengkap buku teks klasik (Mano &amp; Ciletti 2018; Harris &amp; Harris 2007), datasheet resmi Texas Instruments (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A), serta standar simbol IEEE Std 91/91a-1984.</p>
+  <p>Pembaca mampu mengidentifikasi dan merujuk secara tepat daftar lengkap buku teks klasik (Mano &amp; Ciletti 2018; Harris &amp; Harris 2007), seluruh 8 datasheet resmi Texas Instruments (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A, SCLS121D, SCLS148H, D2684, dan SCLS085L), serta standar simbol IEEE Std 91/91a-1984.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Daftar lengkap buku teks klasik (Mano &amp; Ciletti 2018; Harris &amp; Harris 2007), datasheet resmi Texas Instruments (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A), serta standar simbol IEEE Std 91/91a-1984</li>
+    <li>Buku teks klasik: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
+    <li>Datasheet TI pencacah: SN74HC161 (SCLS297D, 2003), SN74LS90A/93A (SDLS072 Rev. A, 1988), SN74HC191 (SCLS121D, 2003)</li>
+    <li>Datasheet TI shift register &amp; register: SN74HC595 (SCLS041J, 2021), SN74HC165 (SCLS116H, 2015), SN74HC574 (SCLS148H, 2022), SN74HC194 (D2684, 1989)</li>
+    <li>Datasheet TI pengkondisi sinyal: SN74HC14 Hex Schmitt-Trigger Inverter (SCLS085L, 2025)</li>
+    <li>Standar simbol grafis dan notasi ketergantungan: IEEE Std 91/91a-1984</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sumber primer terverifikasi mencakup Mano &amp; Ciletti (2018), Harris &amp; Harris (2007), datasheet TI (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A), serta IEEE Std 91/91a-1984.</p>
+  <p>Sumber primer terverifikasi mencakup Mano &amp; Ciletti (2018), Harris &amp; Harris (2007), 8 datasheet resmi Texas Instruments (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A, SCLS121D, SCLS148H, D2684, SCLS085L), serta standar IEEE Std 91/91a-1984.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Seluruh prinsip fungsional, persamaan keadaan, konvensi simbol, dan spesifikasi kelistrikan kunci dalam buku ini berakar pada sumber primer pabrikan dan literatur standar akademik. Pembaca dianjurkan mengunduh revisi terbaru datasheet resmi sebelum menyelesaikan perancangan PCB komersial. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Cari satu datasheet tambahan (misalnya SN74HC163 atau SN74HC193) dari situs resmi pabrikan dan bandingkan format tabel Function Table serta Switching Characteristics terhadap SN74HC161.</p>
+  <p>Contoh: Untuk verifikasi batas arus total VCC/GND SN74HC595 (±70 mA), kutip langsung Texas Instruments SCLS041J (Rev. J, October 2021), bagian Absolute Maximum Ratings, halaman 4. Latihan: Cari satu datasheet tambahan (misalnya SN74HC163 atau SN74HC193) dari situs resmi pabrikan dan bandingkan format tabel Function Table serta Switching Characteristics terhadap SN74HC161.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencantumkan sumber yang relevan dan telah terverifikasi pada isi buku.</p>
   <h4>Keterkaitan</h4>
