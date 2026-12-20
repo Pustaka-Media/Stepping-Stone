@@ -80,7 +80,7 @@
   <h4>Poin bahasan</h4><p>Turunan parsial orde dua; integral Gaussian; batas cakupan dengan Buku 35 (Laplace) dan Buku 36 (pemisahan variabel).</p>
   <h4>Definisi &amp; notasi</h4><p>Notasi indeks $u_t = \partial u/\partial t$ dan $u_{xx} = \partial^2 u/\partial x^2$ serta ruang fungsi $C^{2,1}$ (Evans, 2010).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan pembaca menguasai aturan rantai dua peubah, integrasi parsial, dan integral $\int_{-\infty}^\infty e^{-y^2}\,dy = \sqrt{\pi}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: periksa apakah $u(x,t)=e^{-\alpha t}\sin x$ memenuhi $u_t=\alpha u_{xx}$ dengan menghitung kedua ruas secara terpisah. Latihan: uji $u(x,t)=x^2+2\alpha t$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: periksa apakah $u(x,t)=e^{-\alpha t}\sin x$ memenuhi $u_t=\alpha u_{xx}$: diperoleh $u_t = -\alpha e^{-\alpha t}\sin x$ dan $\alpha u_{xx} = -\alpha e^{-\alpha t}\sin x$, sehingga kedua ruas sama identik. Latihan: uji $u(x,t)=x^2+2\alpha t$.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan teorema konvergensi deret Fourier (milik Calculus Buku 34) maupun persamaan Laplace 2D (milik Buku 35).</p>
   <h4>Keterkaitan</h4><p>Menjadi penghubung resmi antara pengantar fisis Bab 1 dan formulasi matematis Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Mengira setiap persamaan turunan parsial linier memiliki perilaku seperti persamaan panas.</p>
@@ -321,7 +321,7 @@
   <h4>Poin bahasan</h4><p>Tegangan $T$ (N); rapat massa linier $\mu$ (kg/m); analisis dimensi $\sqrt{[T]/[\mu]}=L T^{-1}$.</p>
   <h4>Definisi &amp; notasi</h4><p>Kecepatan gelombang pada dawai: $c = \sqrt{\frac{T}{\mu}}$ dalam $\text{m/s}$ (Haberman, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Konversikan seluruh satuan ke SI (g/m ke kg/m), hitung $T/\mu$, lalu ambil akar kuadrat positif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $T=70$ N dan $\mu=4{,}0\times 10^{-4}\,\text{kg/m}$, $c=\sqrt{70/0{,}0004}=\sqrt{175000}\approx 418{,}33$ m/s. Latihan: berapa tegangan agar $c=500$ m/s untuk $\mu$ sama?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk tali uji dengan $T=100$ N dan $\mu=2{,}5\times 10^{-3}\,\text{kg/m}$, diperoleh $c=\sqrt{100/0{,}0025}=200$ m/s. Latihan: berapa tegangan agar $c=300$ m/s untuk $\mu$ yang sama?</p>
   <h4>Batas Cakupan</h4><p>Asumsi $T$ dan $\mu$ konstan sepanjang dawai.</p>
   <h4>Keterkaitan</h4><p>Digunakan langsung pada kajian dawai gitar di Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengonversi rapat massa dari g/m ke kg/m sehingga $c$ meleset faktor $\sqrt{1000}$.</p>
@@ -671,7 +671,7 @@
   <h4>Poin bahasan</h4><p>Definisi $\tau_1$; hubungan kuadratik dengan panjang $L$; hubungan terbalik dengan difusivitas $\alpha$.</p>
   <h4>Definisi &amp; notasi</h4><p>Konstanta waktu fundamental: $\tau_1 = \frac{L^2}{\alpha\pi^2}$ (s) untuk batas Dirichlet nol kedua ujung (Boyce, DiPrima, &amp; Meade, 2017).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan $L$ dalam meter dan $\alpha$ dalam $\text{m}^2/\text{s}$, hitung $L^2/(\alpha\pi^2)$, lalu nyatakan dalam detik atau menit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk batang tembaga $L=1$ m ($\alpha=1{,}11\times 10^{-4}\,\text{m}^2/\text{s}$), $\tau_1\approx 912{,}80$ s ($15{,}21$ menit). Latihan: hitung $\tau_1$ bila panjang batang tembaga dipotong menjadi $L=0{,}5$ m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk batang ilustratif $L=0{,}5$ m dengan $\alpha=1{,}0\times 10^{-4}\,\text{m}^2/\text{s}$, diperoleh $\tau_1=0{,}25/(10^{-4}\pi^2)\approx 253{,}30$ s ($4{,}22$ menit). Latihan: hitung $\tau_1$ bila panjang batang diperbesar menjadi $L=1$ m.</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada syarat batas suhu tetap di kedua ujung dengan sisi lateral terisolasi.</p>
   <h4>Keterkaitan</h4><p>Digunakan langsung pada Bab 16 dan Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan $L$ atau melupakan faktor $\pi^2$ di penyebut.</p>
@@ -865,7 +865,7 @@
   <p><strong>Catatan:</strong> Mengatasi kekeliruan koefisien difusivitas dan kuadrat kecepatan gelombang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan peran dimensi dan nilai numerik $\alpha$ vs $c^2$ dalam PDP dan solusinya.</p>
-  <h4>Poin bahasan</h4><p>Dimensi keduanya $L^2 T^{-1}$; panas memakai $\sqrt{4\alpha t}$, gelombang memakai $ct$.</p>
+  <h4>Poin bahasan</h4><p>Dimensi $\alpha$ adalah $L^2 T^{-1}$, sedangkan dimensi $c^2$ adalah $L^2 T^{-2}$; akibatnya panas memakai skala difusi $\sqrt{4\alpha t}$ dan gelombang memakai skala rambat $ct$.</p>
   <h4>Definisi &amp; notasi</h4><p>Perbandingan faktor ruang-waktu: difusi berskala $x \sim \sqrt{\alpha t}$, sedangkan gelombang berskala $x \sim ct$ (Haberman, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu lakukan uji dimensi pada setiap argumen fungsi eksponensial, trigonometrik, atau fungsi galat $\operatorname{erf}$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: menulis $e^{-x^2/(4\alpha^2 t)}$ salah secara dimensi karena $\alpha^2 t$ berdimensi $L^4/T$, bukan $L^2$. Latihan: cek dimensi $u(x,t)=f(x-c^2 t)$.</p>
@@ -1172,7 +1172,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menaksir besarnya koreksi mode ke-3 ($n=3$) terhadap estimasi satu suku pada data awal konstan.</p>
   <h4>Poin bahasan</h4><p>Amplitudo Fourier untuk data konstan ($B_n \propto 1/n$); faktor redaman mode ke-3 sebesar $e^{-9t/\tau_1}$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada $t=t_{90}=\tau_1\ln 10$, mode ke-3 teredam sebesar $10^{-9}=10^{-9}$, jauh di bawah galat praktis (Haberman, 2013).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada $t=t_{90}=\tau_1\ln 10$, mode ke-3 teredam sebesar $e^{-9\ln 10} = 10^{-9}$, jauh di bawah galat praktis (Haberman, 2013).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai $e^{-9t/\tau_1}$ terhadap $e^{-t/\tau_1}$ untuk memeriksa dominasi mode dasar.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $t=\tau_1$, mode ke-3 hanya bernilai $e^{-9}\approx 1{,}23\times 10^{-4}$ dibanding $e^{-1}\approx 0{,}3679$ untuk mode pertama. Latihan: hitung rasio redaman mode ke-3 terhadap mode ke-1 pada $t=0{,}5\tau_1$.</p>
   <h4>Batas Cakupan</h4><p>Bentuk eksplisit koefisien $B_n=\frac{4T_0}{n\pi}$ hanya dikutip; penurunan penuh berada di Buku 36.</p>
