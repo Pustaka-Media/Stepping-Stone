@@ -2,4807 +2,2641 @@
 
 <h2>Daftar Bab Buku 29</h2>
 
-<p><strong>Batas Cakupan:</strong> Ripple counter (asynchronous); synchronous counter; up/down counter; BCD counter; shift register (SISO, SIPO, PISO, PIPO). TIDAK membahas counter modulus-N custom (belum dialokasikan — kandidat buku baru)</p>
+<p><strong>Batas Cakupan:</strong> Ripple counter (asynchronous); synchronous counter; up/down counter; BCD counter; shift register (SISO, SIPO, PISO, PIPO). TIDAK membahas counter modulus-N custom (belum dialokasikan — kandidat buku baru).</p>
+
+<p><strong>Sumber Rujukan Primer Buku:</strong></p>
+<ul>
+  <li>Mano, M. Morris &amp; Ciletti, Michael D. (2018). <em>Digital Design: With an Introduction to the Verilog HDL, VHDL, and SystemVerilog</em> (6th ed.). Pearson Education. ISBN 978-0-13-454989-7.</li>
+  <li>Harris, David Money &amp; Harris, Sarah L. (2007). <em>Digital Design and Computer Architecture</em>. Morgan Kaufmann / Elsevier (bab Sequential Logic Design).</li>
+  <li>Texas Instruments (2003). <em>SN54HC161, SN74HC161 4-Bit Synchronous Binary Counters</em>, Rev. D (SCLS297D, September 2003).</li>
+  <li>Texas Instruments (2021). <em>SNx4HC595 8-Bit Shift Registers With 3-State Output Registers</em>, Rev. J (SCLS041J, October 2021).</li>
+  <li>Texas Instruments (2015). <em>SN54HC165, SN74HC165 8-Bit Parallel-Load Shift Registers</em>, Rev. H (SCLS116H, December 2015).</li>
+  <li>Texas Instruments (1988). <em>SN54/7490A, SN54/7492A, SN54/7493A, SN54/74LS90, SN54/74LS92, SN54/74LS93 Decade, Divide-by-Twelve and Binary Counters</em> (SDLS072, Rev. A).</li>
+  <li>IEEE Std 91/91a-1984 (dan IEC 60617). <em>Graphic Symbols for Logic Functions</em>.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini; Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Peta Arsitektur Counter dan Shift Register dalam Sistem Sekuensial</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka yang memetakan klasifikasi pencacah asinkron hingga sinkron serta empat topologi register geser dalam sistem digital modern.</p>
   <details>
-  <summary><h3>A. Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah</h3></summary>
-
+  <summary><h3>A. Kedudukan Counter dan Shift Register di Atas Flip-Flop</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 1.A, pembaca mampu menjelaskan dan menerapkan kedudukan counter dan shift register di atas flip-flop secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme peta dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok kedudukan bahasan buku ini langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; dimensi hitung terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hubungan register dan counter dengan elemen penyimpan satu bit</li>
+    <li>pembedaan fungsi pencacahan versus pergeseran data</li>
+    <li>posisi modul pada hierarki MSI</li>
+    <li>peta alur data serial dan paralel</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Register n-bit adalah larik n flip-flop dengan satu clock bersama yang mampu menyimpan 2^n kombinasi keadaan. Counter mengubah keadaan menurut urutan numerik biner, sedangkan shift register memindahkan bit antar-tahap secara berurutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Satu flip-flop menyimpan 1 bit keadaan Q(t). Rangkaian n flip-flop yang berbagi jalur clock membentuk register n-bit dengan 2^n kemungkinan keadaan. Jika transisi antar-keadaan mengikuti urutan numerik biner, rangkaian berfungsi sebagai counter; jika data berpindah antar-tahap berurutan pada setiap tepi clock, rangkaian berfungsi sebagai shift register. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem tabel kebenaran mendahului penyederhanaan rangkaian pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Klasifikasikan empat kebutuhan sistem nyata (pembagi frekuensi jam tangan, buffer UART, penghitung pulsa sensor, penggerak LED 8-bit dengan 3 pin mikrokontroler) menjadi counter atau shift register serta jelaskan alasan jumlah jalur data.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membatasi pembahasan pada klasifikasi fungsional tingkat blok dan tidak membahas perancangan internal latch atau flip-flop SR/JK/D.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem NAND dan NOR adalah gerbang universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Berpijak pada buku Flip-Flop: SR, JK, dan D serta menjadi fondasi Bab 2 hingga Bab 20 buku ini.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peta Karnaugh menyederhanakan ekspresi Boolean, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan register penyimpan statis dengan shift register atau mengira setiap pencacah otomatis memiliki jalur geser data.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Taksonomi Counter: Ripple (Asinkron) versus Sinkron</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron.</p>
-
+  <p>Setelah menyelesaikan subbab 1.B, pembaca mampu menjelaskan dan menerapkan taksonomi counter: ripple (asinkron) versus sinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Distribusi sinyal clock pada pencacah asinkron dan sinkron</li>
+    <li>akumulasi tunda propagasi</li>
+    <li>konsumsi daya dan kesederhanaan pengawatan</li>
+    <li>kriteria pemilihan arsitektur</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ripple counter (asinkron) memicu clock tahap berikutnya dari keluaran Q tahap sebelumnya sehingga tunda kumulatif sebesar n × t_pd,ff (ns). Synchronous counter menyuplai satu clock bersama ke semua flip-flop secara paralel.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada ripple counter n-bit, keluaran Q tahap sebelumnya menggerakkan clock tahap berikutnya sehingga tunda kumulatif mencapai n × tpd,ff. Pada synchronous counter, seluruh flip-flop menerima clock bersama secara serentak sehingga perubahan keluaran seragam dengan satu kali tpd,ff ditambah tunda gerbang logika kombinasi pencacah. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder dan decoder saling berkebalikan fungsi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung perbedaan tunda keluaran bit paling signifikan (MSB) untuk pencacah biner 4-bit ketika tpd,ff = 15 ns pada arsitektur ripple (60 ns) dibandingkan arsitektur sinkron (15 ns plus satu gerbang AND).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup analisis timing metastability pada sinyal asinkron lintas domain clock.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem hukum De Morgan menukar AND-OR lewat inversi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendahului analisis mendalam ripple counter (Bab 3–4) dan synchronous counter (Bab 5–7).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta Karnaugh menyederhanakan ekspresi Boolean); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap kedua arsitektur memberikan frekuensi kerja maksimum yang sama karena sama-sama memakai flip-flop sejenis.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>C. Taksonomi Empat Topologi Shift Register</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 1.C, pembaca mampu menjelaskan dan menerapkan taksonomi empat topologi shift register secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Arsitektur SISO (Serial-In Serial-Out)</li>
+    <li>SIPO (Serial-In Parallel-Out)</li>
+    <li>PISO (Parallel-In Serial-Out)</li>
+    <li>PIPO (Parallel-In Parallel-Out)</li>
+    <li>arah geser kiri, kanan, dan dua arah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>SISO (Serial-In Serial-Out) menggeser bit masuk dan keluar secara seri. SIPO mengubah seri ke paralel n-bit, PISO mengubah paralel n-bit ke seri, dan PIPO memuat serta membaca n-bit serentak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Keempat topologi dibedakan oleh cara masukan dimuat dan keluaran dibaca: SISO menerima dan mengeluarkan 1 bit per tepi clock (tunda n siklus); SIPO mengubah data serial menjadi n-bit paralel; PISO memuat n-bit serentak lalu menggesernya keluar satu per satu; PIPO memuat dan membaca n-bit serentak dalam satu siklus clock. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder dan decoder saling berkebalikan fungsi diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Susun tabel perbandingan jumlah pin data masukan, pin data keluaran, dan jumlah siklus clock minimum yang dibutuhkan untuk memindahkan 8 bit data pada masing-masing topologi SISO, SIPO, PISO, dan PIPO.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan terbatas pada definisi arsitektur dan perbandingan pin I/O, belum masuk ke IC komersial.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan dasar teori bagi Bab 11–16 yang mengulas setiap topologi secara rinci beserta contoh IC seperti SN74HC595 dan SN74HC165.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta Karnaugh menyederhanakan ekspresi Boolean); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Tertukar antara SIPO dan PISO saat menentukan kebutuhan pin penggerak keluaran LED versus pembacaan sakelar paralel.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>D. Standar Simbol Grafis dan Notasi IC Logika</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron.</p>
-
+  <p>Setelah menyelesaikan subbab 1.D, pembaca mampu menjelaskan dan menerapkan standar simbol grafis dan notasi ic logika secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Notasi IEEE Std 91/91a dan IEC 60617</li>
+    <li>penanda aktif-rendah (garis atas atau prefiks garis miring)</li>
+    <li>penanda tepi clock (segitiga dinamis)</li>
+    <li>konvensi nama pin datasheet</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Standar IEEE Std 91/91a dan IEC 60617 menandai pemicu tepi dinamis dengan segitiga pada pin CLK dan polaritas aktif-rendah dengan lingkaran gelembung atau prefiks garis miring (/CLR, /LOAD, /OE).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada simbol blok standar IEEE Std 91/91a, simbol segitiga pada pin CLK menandakan pemicu tepi positif, sedangkan lingkaran gelembung bersama segitiga menandakan pemicu tepi negatif. Pin kendali aktif-rendah seperti CLR, LOAD, dan OE ditulis dengan garis atas (atau notasi garis miring /CLR) dan hanya aktif pada level logika LOW (0). Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem multiplexer memilih satu dari banyak masukan diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Terjemahkan label pin datasheet SN74HC161 (CLK, /CLR, /LOAD, ENP, ENT, RCO) dan SN74HC595 (SER, SRCLK, RCLK, /SRCLR, /OE) menjadi fungsi aktif-tinggi atau aktif-rendah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas tata letak fisik jejak PCB atau simbol skematik daya catu terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan peta dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; dimensi hitung terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem multiplexer memilih satu dari banyak masukan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem hukum De Morgan menukar AND-OR lewat inversi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
+  <p>Menjamin keseragaman pembacaan diagram blok dan tabel kebenaran di seluruh bab berikutnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem peta Karnaugh menyederhanakan ekspresi Boolean, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan lingkaran inversi pada pin aktif-rendah sehingga /CLR dibiarkan mengambang atau diberi logika LOW saat operasi normal.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
+  <summary><h3>E. Peta Sumber Primer, Datasheet, dan Batas Cakupan Buku</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron.</p>
-
+  <p>Setelah menyelesaikan subbab 1.E, pembaca mampu menjelaskan dan menerapkan peta sumber primer, datasheet, dan batas cakupan buku secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Posisi buku teks Mano &amp; Ciletti (2018) dan Harris &amp; Harris (2007)</li>
+    <li>datasheet TI seri 74HC dan 74LS</li>
+    <li>batas cakupan tanpa counter modulus-N custom</li>
+    <li>prasyarat pembaca</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Spesifikasi uji datasheet mengacu pada tegangan catu nominal VCC (V), suhu sekitar TA (°C), dan batas waktu propagasi t_pd (ns). Perancangan counter modulus-N custom secara eksplisit di luar cakupan buku ini.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: peta Karnaugh menyederhanakan ekspresi Boolean. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Setiap spesifikasi arus, tegangan, dan tunda propagasi mengacu pada datasheet resmi pabrikan pada kondisi uji terukur (biasanya VCC = 4,5 V atau 5,0 V, TA = 25 °C). Perancangan counter modulus-N custom (misalnya pencacah sekuens tak beraturan di luar biner dan BCD) secara eksplisit berada di luar cakupan buku ini. Rujukan: (Mano &amp; Ciletti, 2018; IEEE Std 91/91a-1984).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem hukum De Morgan menukar AND-OR lewat inversi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Periksa daftar kebutuhan desain sebuah papan kontrol dan pisahkan fitur yang masuk dalam cakupan buku (biner 4-bit, BCD, shift register 8-bit) dari fitur yang memerlukan referensi counter modulus-N custom.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merancang mesin keadaan berhingga (FSM) umum atau pencacah modulus-N bebas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron untuk dipakai pada bab berikutnya, "Synchronous counter". Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: counter dan Shift Register: Ripple hingga Sinkron dengan pakem multiplexer memilih satu dari banyak masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menetapkan kontrak cakupan agar pembaca tidak keliru mencari algoritma eksitasi pencacah urutan sembarang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur nilai tipikal (typ) dengan nilai maksimum (max) pada datasheet saat menetapkan batas frekuensi kerja.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Synchronous counter</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui besaran penentu dan hubungan dasar synchronous counter; Mekanisme synchronous counter langkah demi langkah; Bukti, data, dan contoh pendukung synchronous counter; Penerapan synchronous counter pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan synchronous counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Pembagi Frekuensi dan Mekanisme Toggle pada Pencacah</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan bagaimana flip-flop D dan JK dirangkai menjadi pembagi frekuensi dua, penyambungan berjenjang, dan diagram pewaktuan.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar synchronous counter</h3></summary>
-
+  <summary><h3>A. Flip-Flop D sebagai Pembagi Frekuensi Dua</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian synchronous counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil synchronous counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 2.A, pembaca mampu menjelaskan dan menerapkan flip-flop d sebagai pembagi frekuensi dua secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam synchronous counter</li>
-    <li>Pokok hubungan dasar synchronous counter pada subbab ini</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Umpan balik keluaran komplemen Q' ke masukan D</li>
+    <li>persamaan keadaan Q(t+1) = Q'(t)</li>
+    <li>pembagian frekuensi f_out = f_clk / 2</li>
+    <li>siklus kerja (duty cycle) 50%</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti synchronous counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (synchronous counter) diurai lebih dulu, sebab kekeliruan pada synchronous counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pembagi frekuensi dua menggunakan flip-flop D dengan umpan balik Q' ke D sehingga Q(t+1) = Q'(t). Frekuensi keluaran menjadi f_out = f_clk / 2 (Hz) dengan siklus kerja (duty cycle) mendekati 50%.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur synchronous counter diringkas oleh pakem kelompok berikut: tabel kebenaran mendahului penyederhanaan rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi synchronous counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Dengan menghubungkan Q' kembali ke masukan D pada flip-flop D berpemicu tepi, setiap tepi aktif clock membalik keadaan keluaran. Jika clock masukan memiliki frekuensi f_clk, maka frekuensi keluaran menjadi f_out = f_clk / 2 dengan siklus kerja mendekati 50% tanpa bergantung pada siklus kerja sinyal clock masukan. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus synchronous counter dari awal sampai akhir: rumusan soal, penerapan pakem encoder dan decoder saling berkebalikan fungsi pada synchronous counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data synchronous counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang synchronous counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Gambar diagram pewaktuan untuk 6 siklus clock masukan bersiklus kerja 30% dan tunjukkan bahwa keluaran Q tetap memiliki siklus kerja 50% dengan periode tepat dua kali periode clock.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam synchronous counter. Ruang subbab berikutnya ("Mekanisme synchronous counter langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada operasi pembagian frekuensi tunggal; penyambungan banyak tahap dibahas pada subbab berikutnya.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, synchronous counter meletakkan bekal bagi seluruh rangkaian synchronous counter. Ke depan, hasilnya diteruskan ke "Mekanisme synchronous counter langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem NAND dan NOR adalah gerbang universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil synchronous counter sebagai bahan mentahnya.</p>
-
+  <p>Menjadi blok bangunan utama seluruh ripple counter pada Bab 3 dan Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada synchronous counter rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam synchronous counter. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tabel kebenaran mendahului penyederhanaan rangkaian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira siklus kerja sinyal clock masukan yang timpang (misalnya 20%) otomatis menghasilkan siklus kerja 20% pada keluaran pembagi dua.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme synchronous counter langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Flip-Flop JK dan T dalam Mode Toggle</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian synchronous counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil synchronous counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 2.B, pembaca mampu menjelaskan dan menerapkan flip-flop jk dan t dalam mode toggle secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme synchronous counter langkah demi langkah dalam synchronous counter</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; dimensi hitung terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kondisi J = K = 1 pada flip-flop JK</li>
+    <li>ekuivalensi dengan T = 1 pada flip-flop T</li>
+    <li>pengaruh tunda propagasi terhadap lebar pulsa</li>
+    <li>stabilitas saat transisi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Mode toggle flip-flop JK tercapai saat J = K = 1, ekuivalen dengan flip-flop T pada T = 1. Persamaan karakteristik Q(t+1) = JQ' + K'Q tereduksi menjadi Q'(t) pada setiap tepi aktif clock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: peta Karnaugh menyederhanakan ekspresi Boolean. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Saat kedua masukan J dan K dipertahankan pada logika 1 (HIGH), persamaan karakteristik Q(t+1) = JQ' + K'Q tereduksi menjadi Q(t+1) = Q'(t). Operasi toggle ini identik dengan flip-flop T dengan T = 1 dan bebas dari keadaan terlarang, sehingga banyak digunakan pada IC pencacah klasik seri 74LS93. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem encoder dan decoder saling berkebalikan fungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bandingkan jumlah pengawatan antara flip-flop D (membutuhkan jalur umpan balik Q' → D) dan flip-flop JK (J dan K ditarik ke VCC) untuk membangun tahap pembagi frekuensi dua.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam synchronous counter. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar synchronous counter") dan subbab berikutnya ("Bukti, data, dan contoh pendukung synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas race-around condition pada latch JK berpemicu level karena buku ini memakai flip-flop berpemicu tepi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan synchronous counter dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan teori flip-flop sebelumnya dengan struktur internal IC pencacah asinkron seperti SN74LS93A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada synchronous counter, kekeliruan khas pembaca adalah tertukar antara synchronous counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membiarkan masukan J atau K mengambang pada rangkaian CMOS dengan asumsi otomatis bernilai HIGH.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung synchronous counter</h3></summary>
-
+  <summary><h3>C. Kaskade Pembagi Frekuensi dan Hubungan f_n = f_clk / 2^n</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian synchronous counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai synchronous counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 2.C, pembaca mampu menjelaskan dan menerapkan kaskade pembagi frekuensi dan hubungan f_n = f_clk / 2^n secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam synchronous counter</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung synchronous counter pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Penyambungan berjenjang n tahap toggle</li>
+    <li>rumus frekuensi tahap ke-n</li>
+    <li>hubungan periode T_n = 2^n × T_clk</li>
+    <li>penamaan bit LSB ke MSB</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti synchronous counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kaskade n tahap pembagi dua menghasilkan frekuensi f_n = f_clk / 2^(n+1) pada indeks tahap ke-n (LSB = 0) dan periode T_n = 2^n × T_clk (s) pada keluaran pembagi penuh n-bit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur synchronous counter diringkas oleh pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi synchronous counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk kaskade n tahap pembagi dua, frekuensi pada keluaran tahap ke-n (indeks 0 untuk LSB) adalah f_n = f_clk / 2^(n+1). Keluaran paling signifikan dari pencacah n-bit membagi frekuensi clock masukan sebesar 2^n, sehingga pencacah 4-bit membagi frekuensi sebesar 16. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus synchronous counter dari awal sampai akhir: rumusan soal, penerapan pakem tabel kebenaran mendahului penyederhanaan rangkaian pada synchronous counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data synchronous counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang synchronous counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tentukan jumlah tahap flip-flop minimum untuk menurunkan sinyal osilator kristal 32.768 Hz menjadi tepat 1 Hz, dan hitung frekuensi di keluaran tahap ke-8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini synchronous counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme synchronous counter langkah demi langkah") dan subbab berikutnya ("Penerapan synchronous counter pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya membahas pembagian pangkat dua (2^n); pembagian dekade (10) dibahas pada Bab 9–10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme synchronous counter langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan synchronous counter pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem encoder dan decoder saling berkebalikan fungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil synchronous counter sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Penerapan synchronous counter pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian synchronous counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil synchronous counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan synchronous counter pada kasus nyata dalam synchronous counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem tabel kebenaran mendahului penyederhanaan rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini synchronous counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung synchronous counter") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan synchronous counter dengan pakem encoder dan decoder saling berkebalikan fungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mendasari konsep modulo 2^n pada pencacah biner di Bab 3 hingga Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada synchronous counter, kekeliruan khas pembaca adalah tertukar antara synchronous counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah mengindeks tahap pertama sebagai pembagi 2^0 sehingga jumlah tahap yang dipasang kurang satu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam synchronous counter</h3></summary>
-
+  <summary><h3>D. Polaritas Tepi Clock dan Arah Cacahan Biner</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian synchronous counter. Pada akhir subbab, pembaca sanggup membedakan synchronous counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam synchronous counter.</p>
-
+  <p>Setelah menyelesaikan subbab 2.D, pembaca mampu menjelaskan dan menerapkan polaritas tepi clock dan arah cacahan biner secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam synchronous counter dalam synchronous counter</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kaitan tepi aktif (negatif vs positif) terhadap urutan naik/turun</li>
+    <li>efek menggerakkan clock tahap berikutnya dari Q versus Q'</li>
+    <li>pembuktian dengan diagram pewaktuan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Polaritas tepi aktif (negatif 1→0 atau positif 0→1) bersama pemilihan sumber clock (Q atau Q') menentukan arah cacahan biner naik (increment) atau turun (decrement) pada pencacah asinkron.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pada flip-flop berpemicu tepi negatif, menghubungkan keluaran Q ke clock tahap berikutnya menghasilkan pencacah naik (up counter) karena tahap berikutnya hanya berubah saat Q turun dari 1 ke 0. Sebaliknya, menghubungkan Q' ke clock tahap berikutnya—atau memakai flip-flop tepi positif dengan umpan dari Q—menghasilkan pencacah turun (down counter). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem tabel kebenaran mendahului penyederhanaan rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Buktikan lewat tabel transisi 4 langkah bahwa 3 flip-flop berpemicu tepi negatif yang diumpan dari Q menghasilkan urutan 000 → 001 → 010 → 011 → 100.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam synchronous counter. Ruang subbab sebelumnya ("Penerapan synchronous counter pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup rangkaian pemilih arah up/down dinamis (dibahas di Bab 7 dan Bab 8).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan synchronous counter pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal synchronous counter untuk dipakai pada bab berikutnya, "Mekanisme di balik shift register (SISO, SIPO, PISO, PIPO)". Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan synchronous counter dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi kunci pemahaman saat merancang pencacah naik atau turun asinkron di Bab 3 dan Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan flip-flop tepi positif dengan umpan langsung dari Q lalu heran ketika rangkaian mencacah mundur (7 → 6 → 5).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Diagram Pewaktuan dan Verifikasi Keadaan Transisi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 2.E, pembaca mampu menjelaskan dan menerapkan diagram pewaktuan dan verifikasi keadaan transisi secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan pembacaan gelombang clock dan keluaran Q0, Q1, Q2, Q3</li>
+    <li>identifikasi nilai desimal di setiap slot waktu</li>
+    <li>konvensi penandaan tepi transisi vertikal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diagram pewaktuan memplot tegangan logika terhadap waktu t (ns) dari CLK di baris teratas hingga MSB di terbawah. Nilai desimal atau heksadesimal dibaca vertikal pada kondisi mantap pasca-tunda t_pd.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Diagram pewaktuan yang akurat harus menandai tepi pemicu clock dengan panah vertikal dan menyusun sinyal Q0 (LSB) di bawah clock diikuti Q1 hingga MSB. Setiap perubahan bit biner dibaca secara vertikal pada kondisi mantap setelah tunda propagasi selesai. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Susun diagram pewaktuan 16 pulsa clock untuk pencacah biner 4-bit lengkap dengan baris nilai heksadesimal (0 hingga F) di bawah gelombang Q3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum menyertakan glitch decoding yang dibahas mendalam pada Bab 4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih keterampilan verifikasi yang akan dipakai kembali pada Bab 5, 7, 10, dan 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca kombinasi bit biner tepat di garis vertikal tepi clock sebelum tunda propagasi Q selesai sehingga tampak seperti keadaan salah.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 3: Mekanisme di balik shift register (SISO, SIPO, PISO, PIPO)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian shift register (SISO, SIPO, PISO, PIPO) dan kedudukannya dalam bab ini; Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata; Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO); Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Ripple Counter (Asinkron) Biner 2-Bit hingga 4-Bit</h2></summary>
+<p><strong>Catatan:</strong> Membahas konstruksi, urutan keadaan, serta pembagian frekuensi pada pencacah asinkron biner dari 2-bit sampai 4-bit beserta contoh SN74LS93A.</p>
   <details>
-  <summary><h3>A. Pengertian shift register (SISO, SIPO, PISO, PIPO) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Konstruksi Ripple Counter Naik 2-Bit dan 3-Bit</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shift register (SISO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 3.A, pembaca mampu menjelaskan dan menerapkan konstruksi ripple counter naik 2-bit dan 3-bit secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian shift register (SISO dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; dimensi hitung terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Skematik 2-bit dan 3-bit dengan flip-flop JK atau D</li>
+    <li>tabel urutan keadaan</li>
+    <li>jumlah keadaan unik 2^n</li>
+    <li>efek pengguliran (rollover)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shift register (SISO, SIPO, PISO, PIPO) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ripple counter biner 2-bit memiliki 4 keadaan (00–11, modulus 4) dan 3-bit memiliki 8 keadaan (000–111, modulus 8). Rollover adalah kembalinya cacahan dari nilai maksimum ke 000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shift register (SISO, SIPO, PISO, PIPO) bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shift register (SISO, SIPO, PISO, PIPO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ripple counter naik 2-bit memiliki 4 keadaan (00, 01, 10, 11) dan kembali ke 00 pada pulsa ke-4 (rollover). Versi 3-bit memiliki 8 keadaan (000 hingga 111) dengan satu jalur umpan Q1 → CLK2 tambahan; hanya flip-flop Q0 yang menerima clock eksternal secara langsung. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) diambil kasus yang memuat shift register (SISO, lalu shift register (SISO, SIPO, PISO, PIPO) dikerjakan mengikuti pakem NAND dan NOR adalah gerbang universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shift register (SISO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shift register (SISO, SIPO, PISO, PIPO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tuliskan tabel transisi lengkap 8 baris untuk ripple counter 3-bit yang diawali dari 000 dan tentukan pada pulsa clock keberapa terjadi transisi semua bit sekaligus (111 → 000).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada arsitektur biner naik tanpa kontrol reset eksternal.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shift register (SISO, SIPO, PISO, PIPO) meletakkan bekal bagi seluruh rangkaian mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Ke depan, hasilnya diteruskan ke "Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) dengan pakem encoder dan decoder saling berkebalikan fungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan shift register (SISO dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shift register (SISO, SIPO, PISO, PIPO) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shift register (SISO, SIPO, PISO, PIPO) bertumpu pada pakem kelompok ini: tabel kebenaran mendahului penyederhanaan rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shift register (SISO, SIPO, PISO, PIPO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) diambil kasus yang memuat shift register (SISO, lalu shift register (SISO, SIPO, PISO, PIPO) dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shift register (SISO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shift register (SISO, SIPO, PISO, PIPO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian shift register (SISO, SIPO, PISO, PIPO) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian shift register (SISO, SIPO, PISO, PIPO) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melanjutkan langsung ke analisis ripple counter 4-bit pada subbab B dan reset asinkron pada subbab D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada shift register (SISO, SIPO, PISO, PIPO), kekeliruan khas pembaca adalah tertukar antara shift register (SISO dan SIPO, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghubungkan jalur clock eksternal ke ketiga flip-flop sekaligus sambil berharap perilaku ripple.</p>
   </details>
-
   <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>B. Ripple Counter Naik 4-Bit dan Representasi Heksadesimal</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shift register (SISO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 3.B, pembaca mampu menjelaskan dan menerapkan ripple counter naik 4-bit dan representasi heksadesimal secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang shift register (SISO dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rentang cacahan 0000 sampai 1111 (0–15)</li>
+    <li>frekuensi pada Q0, Q1, Q2, Q3</li>
+    <li>penggunaan indikator 4-LED</li>
+    <li>transisi kritis 0111 ke 1000 dan 1111 ke 0000</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shift register (SISO, SIPO, PISO, PIPO), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — shift register (SISO; SIPO; PISO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pencacah biner 4-bit (modulus 16) menjangkau kode 0000 sampai 1111 (heksadesimal 0–F). Transisi kritis 0111→1000 dan 1111→0000 melibatkan pembalikan serentak seluruh 4 bit keluaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shift register (SISO, SIPO, PISO, PIPO).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada pencacah biner 4-bit (modulus 16), transisi terberat terjadi saat 0111 berubah menjadi 1000 dan saat 1111 kembali ke 0000, karena seluruh 4 flip-flop harus berubah keadaan secara berantai. Setiap perubahan satu tahap memicu tahap berikutnya setelah tunda tpd. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) yang memuat shift register (SISO: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada shift register (SISO, SIPO, PISO, PIPO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shift register (SISO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung urutan keadaan sementara (transient) saat transisi 0111 → 1000 berlangsung pada pencacah ripple 4-bit jika setiap flip-flop memiliki tpd = 12 ns (0111 → 0110 → 0100 → 0000 → 1000).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Ruang subbab sebelumnya ("Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup rangkaian sinkronisasi keluaran terhadap clock sistem.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem tabel kebenaran mendahului penyederhanaan rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan shift register (SISO dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shift register (SISO, SIPO, PISO, PIPO) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shift register (SISO, SIPO, PISO, PIPO) bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shift register (SISO, SIPO, PISO, PIPO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) diambil kasus yang memuat shift register (SISO, lalu shift register (SISO, SIPO, PISO, PIPO) dikerjakan mengikuti pakem encoder dan decoder saling berkebalikan fungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shift register (SISO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shift register (SISO, SIPO, PISO, PIPO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberikan data nyata bagi pembahasan glitch decoding pada Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada shift register (SISO, SIPO, PISO, PIPO), kekeliruan khas pembaca adalah tertukar antara shift register (SISO dan SIPO, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira keluaran biner langsung melompat dari 0111 ke 1000 tanpa melewati keadaan palsu sementara.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>C. Ripple Counter Turun (Down Counter) Asinkron</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 3.C, pembaca mampu menjelaskan dan menerapkan ripple counter turun (down counter) asinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam shift register (SISO dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Koneksi Q' ke CLK tahap berikutnya pada flip-flop tepi negatif</li>
+    <li>urutan mundur 1111 → 1110 → ... → 0000</li>
+    <li>kesetaraan fungsi dengan komplemen biner</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — shift register (SISO; SIPO; PISO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik shift register (SISO, SIPO, PISO, PIPO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Down counter asinkron mengurangi nilai biner sebesar 1 per pulsa clock (1111 → 1110 → ... → 0000), diperoleh lewat umpan Q'→CLK pada flip-flop tepi negatif atau Q→CLK pada tepi positif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Bila keluaran Q' (komplemen) setiap flip-flop tepi negatif diumpankan ke clock tahap berikutnya, nilai desimal keluaran Q berkurang 1 setiap pulsa clock. Alternatifnya, memakai flip-flop tepi positif dengan umpan dari Q juga menghasilkan urutan mundur yang identik. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem encoder dan decoder saling berkebalikan fungsi pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Buat tabel urutan 8 keadaan pertama untuk ripple down counter 4-bit mulai dari keadaan awal 0000 (0000 → 1111 → 1110 → 1101).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya mengulas pencacah turun asinkron tetap; pencacah up/down dibahas pada Bab 7 dan Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik shift register (SISO, SIPO, PISO, PIPO) untuk dipakai pada bab berikutnya, "Studi kasus: BCD counter pada sistem nyata". Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem peta Karnaugh menyederhanakan ekspresi Boolean; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
+  <p>Membandingkan trade-off arah cacahan asinkron terhadap pencacah turun sinkron.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur keluaran Q dan Q' secara tidak konsisten antar-tahap sehingga menghasilkan urutan acak bukan mundur.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Reset Asinkron dan Pemetaan Pin SN74LS93A</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 3.D, pembaca mampu menjelaskan dan menerapkan reset asinkron dan pemetaan pin sn74ls93a secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur internal SN74LS93A (1 bagian divide-by-2 dan 1 bagian divide-by-8)</li>
+    <li>pin input R0(1) dan R0(2)</li>
+    <li>cara menghubungkan QA ke B untuk mode 4-bit</li>
+    <li>batas kelistrikan seri LS</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>IC SN74LS93A memuat satu tahap bagi-2 (A→QA) dan satu tahap bagi-8 (B→QB,QC,QD). Pin R0(1) dan R0(2) merupakan reset asinkron aktif-tinggi melalui gerbang NAND internal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>IC SN74LS93A adalah pencacah biner ripple 4-bit yang terbagi menjadi satu flip-flop (clock A → QA) dan satu pencacah 3-bit (clock B → QB, QC, QD). Untuk beroperasi sebagai pencacah 4-bit penuh, QA wajib dihubungkan secara eksternal ke input B. Gerbang NAND internal pada R0(1) dan R0(2) mereset seluruh keluaran ke 0000 secara asinkron ketika keduanya bernilai HIGH. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gambarkan koneksi pengawatan SN74LS93A untuk membentuk pencacah biner 4-bit penuh yang selalu memulai dari 0000 saat tombol reset aktif-tinggi ditekan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggunakan R0(1)/R0(2) untuk merancang pencacah modulus-N custom di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi contoh implementasi nyata pencacah asinkron biner sebelum beralih ke dekade pada Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menghubungkan pin QA ke input B sehingga hanya bit QA yang berubah sementara QB, QC, QD diam.</p>
+  </details>
+  <details>
+  <summary><h3>E. Kaskade Multi-IC Ripple Counter untuk Lebar Bit Lebih Besar</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 3.E, pembaca mampu menjelaskan dan menerapkan kaskade multi-ic ripple counter untuk lebar bit lebih besar secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggabungan dua pencacah 4-bit menjadi pencacah 8-bit (modulus 256)</li>
+    <li>sinyal QD ke clock IC kedua</li>
+    <li>penghitungan tunda kumulatif 8 tahap</li>
+    <li>konsekuensi arus fan-out</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kaskade dua pencacah 4-bit membentuk pencacah 8-bit (modulus 256) dengan menghubungkan MSB IC pertama (QD) ke clock IC kedua. Tunda total mencapai 8 × t_pd,ff (ns).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dua IC ripple counter 4-bit dapat dikaskade menjadi pencacah 8-bit dengan menghubungkan keluaran MSB (QD) IC pertama ke masukan clock (A) IC kedua. Tunda propagasi total ke bit Q7 menjadi 8 × tpd,ff, dan jalur reset kedua IC harus diikat bersama agar reset berlangsung seragam. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung tunda maksimum dari tepi clock hingga stabilnya bit Q7 serta frekuensi kerja maksimum bila dua IC dengan tpd = 15 ns per flip-flop dikaskade menjadi 8-bit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kaskade sinkron berbasis carry look-ahead (dibahas pada Bab 6).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan alasan praktis mengapa desainer beralih ke arsitektur sinkron untuk lebar bit tinggi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan lonjakan tunda kumulatif saat memperluas pencacah ripple menjadi 12-bit atau 16-bit.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Studi kasus: BCD counter pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui besaran penentu dan hubungan dasar BCD counter; Mekanisme BCD counter langkah demi langkah; Bukti, data, dan contoh pendukung BCD counter; Salah tafsir yang lazim mengenai BCD counter. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: BCD counter pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Tunda Propagasi Kumulatif, Glitch, dan Batas Kecepatan Ripple</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis efek fisika tunda propagasi berantai pada ripple counter, terbentuknya pulsa palsu (glitch) saat dekoding, dan batas frekuensi maksimum.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar BCD counter</h3></summary>
-
+  <summary><h3>A. Model Akumulasi Tunda Propagasi Berantai</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian studi kasus: BCD counter pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: BCD counter pada sistem nyata.</p>
-
+  <p>Setelah menyelesaikan subbab 4.A, pembaca mampu menjelaskan dan menerapkan model akumulasi tunda propagasi berantai secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam studi kasus: BCD counter pada sistem nyata</li>
-    <li>Pokok hubungan dasar BCD counter pada subbab ini</li>
-    <li>Kerangka: flip-flop menyimpan satu bit; register dan counter dibangun darinya; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Persamaan t_total = n × tpd,ff</li>
+    <li>perbedaan tPLH dan tPHL pada flip-flop</li>
+    <li>skenario kasus terburuk (0111→1000 dan 1111→0000)</li>
+    <li>kurva pertumbuhan tunda terhadap n</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: BCD counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — BCD counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: BCD counter pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tunda propagasi kasus terburuk ripple counter n-bit adalah t_total = n × max(t_PLH, t_PHL) dalam satuan ns, tumbuh secara linear terhadap lebar bit n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada BCD counter bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal BCD counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Setiap tahap pada ripple counter menunggu keluaran tahap sebelumnya selesai berubah sebelum menerima tepi clock. Oleh karena itu, tunda total dari tepi clock masukan menuju perubahan MSB pada kasus terburuk adalah t_total = n × max(tPLH, tPHL), yang tumbuh secara linear terhadap jumlah bit n. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: BCD counter pada sistem nyata diambil kasus yang memuat BCD counter, lalu BCD counter dikerjakan mengikuti pakem peta Karnaugh menyederhanakan ekspresi Boolean sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data BCD counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga BCD counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bandingkan tunda kasus terburuk untuk pencacah ripple 4-bit, 8-bit, dan 16-bit jika tiap flip-flop mempunyai tpd maksimum 18 ns (72 ns, 144 ns, dan 288 ns).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini studi kasus: BCD counter pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme BCD counter langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada analisis tunda digital ideal; efek kapasitansi beban parasitik dibahas terpisah pada Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, BCD counter meletakkan bekal bagi seluruh rangkaian studi kasus: BCD counter pada sistem nyata. Ke depan, hasilnya diteruskan ke "Mekanisme BCD counter langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan studi kasus: BCD counter pada sistem nyata dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengkuantifikasi kelemahan yang disebut secara kualitatif pada Bab 1 dan Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada BCD counter, kekeliruan khas pembaca adalah tertukar antara BCD counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghitung tunda ripple counter hanya memakai nilai satu flip-flop tanpa mengalikannya dengan jumlah tahap n.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme BCD counter langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Batas Frekuensi Kerja Maksimum Ripple Counter</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian studi kasus: BCD counter pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: BCD counter pada sistem nyata.</p>
-
+  <p>Setelah menyelesaikan subbab 4.B, pembaca mampu menjelaskan dan menerapkan batas frekuensi kerja maksimum ripple counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme BCD counter langkah demi langkah dalam studi kasus: BCD counter pada sistem nyata</li>
-    <li>Kerangka: flip-flop menyimpan satu bit; register dan counter dibangun darinya; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus T_clk,min ≥ n × tpd,ff + t_comb + t_setup</li>
+    <li>perhitungan f_max = 1 / T_clk,min</li>
+    <li>margin suhu dan tegangan</li>
+    <li>perbandingan ripple 4-bit versus 8-bit</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: BCD counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — BCD counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: BCD counter pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Batas frekuensi kerja maksimum ditentukan oleh T_clk,min ≥ n × t_pd,ff + t_comb + t_setup (ns), sehingga f_max = 1 / T_clk,min (Hz).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada BCD counter bertumpu pada pakem kelompok ini: tabel kebenaran mendahului penyederhanaan rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal BCD counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Agar seluruh bit keluaran mencapai keadaan mantap sebelum tepi clock berikutnya tiba dan dibaca oleh rangkaian hilir (seperti decoder atau register), periode clock minimum wajib memenuhi T_clk,min ≥ n × tpd,ff + t_comb + t_setup. Dengan demikian, frekuensi maksimum f_max = 1 / T_clk,min turun tajam saat n meningkat. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: BCD counter pada sistem nyata diambil kasus yang memuat BCD counter, lalu BCD counter dikerjakan mengikuti pakem peta Karnaugh menyederhanakan ekspresi Boolean sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data BCD counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga BCD counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung f_max pencacah ripple 4-bit yang terhubung ke register penangkap dengan tpd,ff = 15 ns, t_comb = 10 ns, dan t_setup = 8 ns (T_min = 78 ns; f_max ≈ 12,82 MHz).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: BCD counter pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar BCD counter") dan subbab berikutnya ("Bukti, data, dan contoh pendukung BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup jitter sumber osilator atau variasi proses fabrikasi chip.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan studi kasus: BCD counter pada sistem nyata dengan pakem hukum De Morgan menukar AND-OR lewat inversi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi tolok ukur kuantitatif saat membandingkan f_max terhadap pencacah sinkron di Bab 5 dan Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada BCD counter, kekeliruan khas pembaca adalah tertukar antara BCD counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi 1 dengan tpd satu tahap saja sehingga mengestimasi f_max 4 kali lebih tinggi dari kemampuan nyata.</p>
   </details>
-
   <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung BCD counter</h3></summary>
-
+  <summary><h3>C. Mekanisme Terbentuknya Glitch pada Rangkaian Decoder</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian studi kasus: BCD counter pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: BCD counter pada sistem nyata.</p>
-
+  <p>Setelah menyelesaikan subbab 4.C, pembaca mampu menjelaskan dan menerapkan mekanisme terbentuknya glitch pada rangkaian decoder secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: BCD counter pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung BCD counter pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Munculnya keadaan antara (transient state) selama transisi multi-bit</li>
+    <li>pulsa sempit palsu (spike/glitch) pada keluaran gerbang decoder</li>
+    <li>durasi glitch sebanding tpd,ff</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — BCD counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: BCD counter pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Glitch adalah pulsa transien sempit palsu (durasi seorde t_pd,ff) yang muncul pada keluaran decoder kombinasional akibat keadaan antara sementara selama transisi multi-bit ripple counter.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ketika decoder kombinasional membaca keluaran ripple counter selama transisi 0111 → 1000, bit Q0–Q2 berubah ke 0 satu per satu sebelum Q3 menjadi 1. Akibatnya, decoder sementara mendeteksi keadaan 0110, 0100, dan 0000 dan mengeluarkan pulsa glitch selebar tpd,ff yang dapat memicu rangkaian hilir secara keliru. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: BCD counter pada sistem nyata yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem peta Karnaugh menyederhanakan ekspresi Boolean diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Identifikasi semua nilai desimal sementara yang terdeteksi oleh decoder 4-ke-16 selama transisi 0011 → 0100 pada ripple counter dengan tpd = 10 ns per tahap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: BCD counter pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme BCD counter langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membatasi analisis pada glitch akibat tunda ripple; hazard statis murni pada gerbang kombinasi hanya disinggung seperlunya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme BCD counter langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem multiplexer memilih satu dari banyak masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai BCD counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian studi kasus: BCD counter pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: BCD counter pada sistem nyata.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai BCD counter dalam studi kasus: BCD counter pada sistem nyata</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (BCD counter) diurai lebih dulu, sebab kekeliruan pada studi kasus: BCD counter pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: BCD counter pada sistem nyata yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem NAND dan NOR adalah gerbang universal diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: BCD counter pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung BCD counter") dan subbab berikutnya ("Pertanyaan terbuka terkait BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem hukum De Morgan menukar AND-OR lewat inversi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjelaskan masalah utama yang memotivasi penggunaan pencacah sinkron pada Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada BCD counter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta Karnaugh menyederhanakan ekspresi Boolean); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghubungkan keluaran decoder ripple counter langsung ke pin clock atau interrupt mikrokontroler tanpa penyaringan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait BCD counter</h3></summary>
-
+  <summary><h3>D. Teknik Strobing dan Penyaringan Glitch Sederhana</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian studi kasus: BCD counter pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil BCD counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 4.D, pembaca mampu menjelaskan dan menerapkan teknik strobing dan penyaringan glitch sederhana secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait BCD counter dalam studi kasus: BCD counter pada sistem nyata</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; dimensi hitung terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penggunaan sinyal enable/strobe aktif setelah t_total</li>
+    <li>pengikatan sinyal clock terbalik ke gerbang decoder</li>
+    <li>penangkapan keluaran memakai register sinkron</li>
+    <li>kompromi siklus kerja</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: BCD counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — BCD counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: BCD counter pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Strobing adalah teknik menggandeng keluaran decoder dengan sinyal enable/strobe yang baru aktif setelah t_total = n × t_pd,ff berlalu sehingga pulsa transien tidak diteruskan ke blok hilir.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada BCD counter bertumpu pada pakem kelompok ini: hukum De Morgan menukar AND-OR lewat inversi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal BCD counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menekan glitch tanpa mengganti arsitektur pencacah, sebuah sinyal strobe ditambahkan pada gerbang decoder agar keluaran hanya diaktifkan setelah t_total = n × tpd,ff berlalu sejak tepi aktif clock. Metode ini memastikan decoder hanya aktif selama fase stabil sinyal keluaran. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: BCD counter pada sistem nyata diambil kasus yang memuat BCD counter, lalu BCD counter dikerjakan mengikuti pakem peta Karnaugh menyederhanakan ekspresi Boolean sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data BCD counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga BCD counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tentukan lebar waktu penundaan strobe minimum yang aman untuk ripple counter 4-bit dengan tpd,ff = 15 ns dan decoder tpd = 12 ns saat f_clk = 4 MHz (T = 250 ns).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: BCD counter pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sirkuit DLL atau PLL kompleks untuk penyesuaian fase clock.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: BCD counter pada sistem nyata untuk dipakai pada bab berikutnya, "Studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata". Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan studi kasus: BCD counter pada sistem nyata dengan pakem encoder dan decoder saling berkebalikan fungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi solusi jembatan ketika ripple counter tetap harus dipakai karena keterbatasan biaya atau daya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan sinyal strobe tepat di tepi clock yang sama saat bit pencacah sedang berubah.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Evaluasi Kapan Ripple Counter Tetap Layak Dipakai</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 4.E, pembaca mampu menjelaskan dan menerapkan evaluasi kapan ripple counter tetap layak dipakai secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Aplikasi berkecepatan rendah dan indikator visual</li>
+    <li>pembagi frekuensi baterai daya sangat rendah</li>
+    <li>penghitung pulsa tanpa decoder paralel</li>
+    <li>matriks keputusan ripple versus sinkron</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prescaler adalah blok pembagi frekuensi awal (sering memakai ripple counter daya rendah) yang hanya mengekstrak satu keluaran periodik tanpa mendekode kombinasi paralel seluruh bit.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ripple counter tetap optimal pada sistem yang hanya mengambil satu keluaran pembagi frekuensi (seperti prescaler), indikator visual LED berkecepatan rendah, atau aplikasi daya sangat rendah di mana transisi bertahap menurunkan puncak arus lonjakan (switching spike) catu daya sekaligus. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Buat keputusan desain untuk tiga kasus: (1) pembagi 32.768 Hz ke 1 Hz pada jam dinding baterai, (2) pencacah alamat SRAM 20 MHz, (3) penghitung tombol tekan manual.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Evaluasi dibatasi pada aspek fungsional, kecepatan, dan daya tanpa analisis harga pasar komponen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pembahasan asinkron sebelum memasuki perancangan synchronous counter pada Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menolak ripple counter secara dogmatis pada aplikasi daya rendah yang sebenarnya tidak pernah melakukan dekoding paralel.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 5: Studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian shift register (SISO, SIPO, PISO, PIPO) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO); Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO); Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Prinsip Dasar Synchronous Counter dan Logika Look-Ahead</h2></summary>
+<p><strong>Catatan:</strong> Memperkenalkan arsitektur pencacah sinkron dengan clock bersama, syarat toggle setiap bit, serta peningkatan frekuensi kerja.</p>
   <details>
-  <summary><h3>A. Pengertian shift register (SISO, SIPO, PISO, PIPO) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Distribusi Clock Bersama dan Eliminasi Tunda Berantai</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Pada akhir subbab, pembaca sanggup membedakan shift register (SISO dari SIPO dan memilih pendekatan yang tepat untuk masing-masing di dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata.</p>
-
+  <p>Setelah menyelesaikan subbab 5.A, pembaca mampu menjelaskan dan menerapkan distribusi clock bersama dan eliminasi tunda berantai secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian shift register (SISO dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; dimensi hitung terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Semua pin CLK terhubung ke sumber clock tunggal</li>
+    <li>perubahan serentak seluruh keluaran Q</li>
+    <li>penyamaan fase keluaran</li>
+    <li>peran jaringan logika kombinasi input</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — shift register (SISO; SIPO; PISO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Synchronous counter menyatukan seluruh pin CLK ke satu jalur clock tunggal. Jalur kritis (critical path) diukur dari satu tepi aktif clock menuju masukan D/J/K/T flip-flop tujuan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada synchronous counter, setiap flip-flop menerima sinyal clock yang sama secara paralel. Karena semua flip-flop dipicu oleh tepi clock yang sama, tidak ada akumulasi tunda antar-tahap; setiap keluaran Q berubah hampir bersamaan pada tpd,ff setelah tepi clock tiba. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem multiplexer memilih satu dari banyak masukan pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Gambarkan perbandingan lintasan sinyal clock antara pencacah 4-bit ripple dan 4-bit sinkron lalu beri tanda jalur kritis (critical path) pada kedua diagram.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada konsep dasar; penurunan persamaan gerbang spesifik dibahas pada subbab B dan C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shift register (SISO, SIPO, PISO, PIPO) meletakkan bekal bagi seluruh rangkaian studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem NAND dan NOR adalah gerbang universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
+  <p>Menjadi landasan arsitektur untuk Bab 6 (SN74HC161), Bab 7 (Up/Down), dan Bab 10 (BCD sinkron).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa clock bersama otomatis menghilangkan kebutuhan gerbang logika tambahan di depan pin D/J/K/T.</p>
   </details>
-
   <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>B. Syarat Logika Toggle untuk Bit Q0 hingga Q3</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shift register (SISO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 5.B, pembaca mampu menjelaskan dan menerapkan syarat logika toggle untuk bit q0 hingga q3 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung shift register (SISO pada subbab ini</li>
-    <li>Kerangka: flip-flop menyimpan satu bit; register dan counter dibangun darinya; kerangka kerja terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Pola transisi biner naik</li>
+    <li>aturan bahwa bit Qk hanya toggle ketika seluruh bit yang lebih rendah bernilai 1</li>
+    <li>persamaan T0 = 1, T1 = Q0, T2 = Q0·Q1, T3 = Q0·Q1·Q2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shift register (SISO, SIPO, PISO, PIPO), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — shift register (SISO; SIPO; PISO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada pencacah biner naik sinkron, persamaan toggle setiap bit ke-k mengikuti T_k = Q0 · Q1 · ... · Q_(k-1), dengan bit LSB selalu aktif T0 = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder dan decoder saling berkebalikan fungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shift register (SISO, SIPO, PISO, PIPO).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Dalam urutan cacahan biner naik, bit ke-k berbalik nilai tepat ketika semua bit yang kurang signifikan (Q0 sampai Q_(k-1)) bernilai HIGH. Oleh sebab itu, dengan flip-flop T (atau JK dalam mode toggle), masukan kendali mengikuti pola berjenjang: T0 = 1, T1 = Q0, T2 = Q0·Q1, dan T3 = Q0·Q1·Q2. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata yang memuat shift register (SISO: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada shift register (SISO, SIPO, PISO, PIPO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shift register (SISO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Verifikasi tabel transisi dari 0110 hingga 1001 menggunakan persamaan T0–T3 untuk membuktikan bahwa seluruh bit berpindah ke nilai berikutnya secara tepat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Ruang subbab sebelumnya ("Pengertian shift register (SISO, SIPO, PISO, PIPO) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada pencacah biner naik; logika pencacah turun dibahas di Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian shift register (SISO, SIPO, PISO, PIPO) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Langsung diterapkan pada topologi serial-carry dan parallel-carry di subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan kondisi enable global sehingga bit Q0 tetap toggle saat pencacah seharusnya berhenti.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>C. Perbandingan Serial-Carry (Ripple-Enable) dan Parallel-Carry (Look-Ahead)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shift register (SISO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 5.C, pembaca mampu menjelaskan dan menerapkan perbandingan serial-carry (ripple-enable) dan parallel-carry (look-ahead) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata</li>
-    <li>Pokok kegagalan model shift register (SISO pada subbab ini</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Topologi serial-carry (gerbang AND 2-input berantai) versus parallel-carry (gerbang AND multi-input paralel)</li>
+    <li>perbedaan tunda gerbang</li>
+    <li>beban fan-out pada bit LSB</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Serial-carry merantai gerbang AND 2-masukan sehingga tunda kombinasi sebesar (n-2) × t_pd,AND; parallel-carry (look-ahead) memakai gerbang AND multi-input paralel dengan tunda konstan 1 × t_pd,AND.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada topologi serial-carry, sinyal enable dirantai melalui gerbang AND 2-masukan sehingga tunda kombinasi bertambah seiring jumlah bit: (n-2) × tpd,AND. Sebaliknya, pada topologi parallel-carry (look-ahead), setiap gerbang AND menerima langsung seluruh bit lebih rendah sehingga tunda kombinasi konstan sebesar satu kali tpd,AND dengan konsekuensi fan-out Q0 meningkat. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem NAND dan NOR adalah gerbang universal pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung jalur kritis (critical path) pencacah sinkron 4-bit pada kedua topologi jika tpd,ff = 12 ns, tpd,AND = 8 ns, dan t_setup = 6 ns.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup arsitektur CLA penjumlah aritmetika penuh yang berada pada buku ALU/Adder.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem encoder dan decoder saling berkebalikan fungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan mekanisme pin ENP, ENT, dan RCO pada IC SN74HC161 di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan batas fan-out keluaran Q0 saat merancang pencacah paralel lebar 8-bit atau lebih tanpa buffer.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>D. Persamaan Keadaan Berikutnya pada Flip-Flop D</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 5.D, pembaca mampu menjelaskan dan menerapkan persamaan keadaan berikutnya pada flip-flop d secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait shift register (SISO dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penurunan persamaan Dk = Qk XOR (Q0·Q1·...·Q_(k-1))</li>
+    <li>perbandingan efisiensi gerbang XOR versus flip-flop JK</li>
+    <li>kesesuaian untuk implementasi logika modern dan FPGA</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Implementasi pencacah sinkron berbasis flip-flop D menggunakan gerbang XOR: D_k = Q_k XOR (Q0 · Q1 · ... · Q_(k-1)) untuk membentuk aksi toggle bersyarat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Karena flip-flop D menyimpan apa pun nilai masukannya pada tepi clock, fungsi toggle Qk dapat ditulis memakai gerbang XOR: D0 = Q0', D1 = Q1 ⊕ Q0, D2 = Q2 ⊕ (Q0·Q1), dan D3 = Q3 ⊕ (Q0·Q1·Q2). Bentuk ini sangat populer pada sel logika modern yang umumnya hanya menyediakan flip-flop D. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem NAND dan NOR adalah gerbang universal pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Buktikan menggunakan tabel kebenaran bahwa ekspresi D1 = Q1 ⊕ Q0 identik dengan perilaku toggle bersyarat Q1 ketika Q0 = 1 dan tahan (hold) ketika Q0 = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Sintesis sementara mengenai shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menulis sintesis HDL penuh (Verilog/VHDL dibahas di rumpun VLSI dan FPGA).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem peta Karnaugh menyederhanakan ekspresi Boolean; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
+  <p>Menjembatani teori buku teks klasik berbasis JK dengan praktik desain digital modern berbasis D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan gerbang OR alih-alih XOR untuk membentuk fungsi flip bersyarat sehingga bit tidak pernah bisa kembali ke 0.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sintesis sementara mengenai shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>E. Perhitungan Frekuensi Kerja Maksimum Pencacah Sinkron</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai shift register (SISO — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 5.E, pembaca mampu menjelaskan dan menerapkan perhitungan frekuensi kerja maksimum pencacah sinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai shift register (SISO dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rumus T_clk,min ≥ tpd,ff + tpd,logic + t_setup + t_skew</li>
+    <li>pengaruh clock skew terhadap margin waktu</li>
+    <li>perbandingan langsung terhadap ripple counter 4-bit dan 8-bit</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shift register (SISO, SIPO, PISO, PIPO), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Periode clock minimum pencacah sinkron memenuhi T_clk,min ≥ t_pd,ff + t_pd,logic + t_setup + t_skew (ns), dengan t_skew menyatakan selisih waktu tiba clock antar-flip-flop.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shift register (SISO, SIPO, PISO, PIPO).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Frekuensi kerja maksimum synchronous counter ditentukan oleh T_clk,min ≥ tpd,ff + tpd,logic + t_setup + t_skew. Karena tpd,ff tidak lagi dikalikan dengan n, pencacah sinkron mampu bekerja jauh lebih cepat daripada ripple counter pada lebar bit yang sama, selama clock skew terjaga kecil. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata yang memuat shift register (SISO: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel kebenaran mendahului penyederhanaan rangkaian diterapkan pada shift register (SISO, SIPO, PISO, PIPO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shift register (SISO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan f_max ripple counter 8-bit versus synchronous counter 8-bit (look-ahead) dengan tpd,ff = 15 ns, tpd,AND = 8 ns, t_setup = 6 ns, dan t_skew = 2 ns.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum menyertakan ketidakstabilan catu daya atau derau lintas jalur (crosstalk) pada frekuensi sangat tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: shift register (SISO, SIPO, PISO, PIPO) pada sistem nyata untuk dipakai pada bab berikutnya, "Pendalaman: up/down counter". Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem peta Karnaugh menyederhanakan ekspresi Boolean dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi parameter verifikasi penting saat merancang kaskade multi-IC pada Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan kontribusi t_skew pada pencacah berkecepatan tinggi yang tersebar di beberapa IC terpisah.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Analisis Glitch Minimal pada Keluaran Sinkron</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 5.F, pembaca mampu menjelaskan dan menerapkan analisis glitch minimal pada keluaran sinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa keluaran sinkron berubah hampir serentak</li>
+    <li>sisa skew kecil antar-bit</li>
+    <li>kebutuhan register keluaran saat menghadapi perbedaan tPLH vs tPHL</li>
+    <li>verifikasi dengan penganalisis logika</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jendela ketidakpastian (skew window) antar-bit keluaran sinkron bernilai sekitar |t_PLH - t_PHL| + t_skew dalam orde beberapa nanodetik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Walaupun pencacah sinkron meniadakan kesalahan urutan bertahap akibat tunda ripple, perbedaan kecil antara tPLH dan tPHL serta variasi tunda jalur kabel masih dapat menimbulkan skew beberapa nanodetik antar-keluaran. Namun, durasi skew tersebut jauh lebih sempit daripada tpd,ff ripple dan mudah dikelola. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Perkirakan lebar jendela ketidakpastian maksimum pada transisi 0111 → 1000 sebuah pencacah sinkron jika selisih tPLH dan tPHL flip-flop adalah 2 ns dan clock skew 1 ns.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi pembahasan pada pencacah MSI tunggal dan kaskade lokal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 sekaligus menyiapkan studi IC komersial SN74HC161 di Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan zero-skew ideal pada papan prototipe sehingga menyambungkan keluaran langsung ke jalur reset asinkron sensitif.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Pendalaman: up/down counter</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian up/down counter dan kedudukannya dalam bab ini; Mekanisme up/down counter langkah demi langkah; Penerapan up/down counter pada kasus nyata; Salah tafsir yang lazim mengenai up/down counter. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: up/down counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Synchronous Binary Counter 4-Bit dan Kaskade (SN74HC161)</h2></summary>
+<p><strong>Catatan:</strong> Membahas secara mendalam datasheet dan pemanfaatan IC SN74HC161 sebagai standar pencacah biner sinkron 4-bit beserta teknik kaskade.</p>
   <details>
-  <summary><h3>A. Pengertian up/down counter dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Arsitektur Internal dan Fungsi Pin SN74HC161</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pendalaman: up/down counter. Pada akhir subbab, pembaca sanggup membedakan up/down counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: up/down counter.</p>
-
+  <p>Setelah menyelesaikan subbab 6.A, pembaca mampu menjelaskan dan menerapkan arsitektur internal dan fungsi pin sn74hc161 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian up/down counter dalam pendalaman: up/down counter</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rentang tegangan operasi 2–6 V</li>
+    <li>arus quiescent ICC maks 80 µA</li>
+    <li>tpd tipikal 14 ns</li>
+    <li>pin QA–QD, A–D, CLK, /CLR, /LOAD, ENP, ENT, dan RCO</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah up/down counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — up/down counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: up/down counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>SN74HC161 (TI SCLS297D) adalah pencacah biner sinkron 4-bit: VCC 2–6 V, I_CC maks 80 µA, arus keluaran rated ±4 mA pada 5 V (hingga 10 beban LSTTL), dan t_pd tipikal 14 ns.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks up/down counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada up/down counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Menurut datasheet TI SN74HC161 (SCLS297D), IC ini merupakan pencacah biner sinkron 4-bit yang beroperasi pada tegangan 2 V hingga 6 V dengan konsumsi arus diam maksimum 80 µA dan kemampuan penggerak keluaran ±4 mA pada 5 V (hingga 10 beban LSTTL). Tepi positif CLK memicu seluruh perpindahan data sinkron. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: up/down counter yang memuat up/down counter: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder dan decoder saling berkebalikan fungsi diterapkan pada up/down counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada up/down counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada up/down counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Susun tabel prioritas fungsi SN74HC161 untuk 5 kombinasi kendali (/CLR, /LOAD, ENP, ENT): reset asinkron, muat paralel sinkron, tahan (hold) via ENP, tahan via ENT dengan RCO mati, dan cacah naik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: up/down counter. Ruang subbab berikutnya ("Mekanisme up/down counter langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada varian SN74HC161 (reset asinkron); varian sinkron-reset SN74HC163 hanya disebut sebagai pembanding singkat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, up/down counter meletakkan bekal bagi seluruh rangkaian pendalaman: up/down counter. Ke depan, hasilnya diteruskan ke "Mekanisme up/down counter langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme up/down counter langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pendalaman: up/down counter. Pada akhir subbab, pembaca sanggup membedakan up/down counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: up/down counter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme up/down counter langkah demi langkah dalam pendalaman: up/down counter</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (up/down counter) diurai lebih dulu, sebab kekeliruan pada pendalaman: up/down counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: NAND dan NOR adalah gerbang universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem encoder dan decoder saling berkebalikan fungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: up/down counter. Ruang subbab sebelumnya ("Pengertian up/down counter dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan up/down counter pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian up/down counter dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan up/down counter pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan pendalaman: up/down counter dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi rujukan implementasi utama sebelum melakukan kaskade 8-bit dan 12-bit pada subbab D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada up/down counter, kekeliruan khas pembaca adalah tertukar antara up/down counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencampur perilaku reset asinkron SN74HC161 dengan reset sinkron SN74HC163 saat merancang rangkaian kendali.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan up/down counter pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Reset Asinkron (/CLR) versus Muat Paralel Sinkron (/LOAD)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pendalaman: up/down counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok up/down counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 6.B, pembaca mampu menjelaskan dan menerapkan reset asinkron (/clr) versus muat paralel sinkron (/load) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan up/down counter pada kasus nyata dalam pendalaman: up/down counter</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Prioritas absolut /CLR yang langsung mengosongkan QA–QD tanpa menunggu clock</li>
+    <li>mekanisme /LOAD sinkron yang menunggu tepi naik CLK</li>
+    <li>waktu setup dan hold data A–D</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pin /CLR (aktif-rendah asinkron) langsung mereset QA–QD = 0000 tanpa clock, sedangkan /LOAD (aktif-rendah sinkron) memuat data A–D pada tepi naik CLK berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: tabel kebenaran mendahului penyederhanaan rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Sinyal /CLR pada SN74HC161 bersifat asinkron aktif-rendah sehingga segera memaksa QA–QD = 0000 begitu /CLR turun ke LOW. Sebaliknya, /LOAD bersifat sinkron aktif-rendah: nilai pada pin masukan paralel A–D baru dimuat ke QA–QD pada tepi naik CLK berikutnya selama waktu setup terpenuhi. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem encoder dan decoder saling berkebalikan fungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tentukan nilai keluaran QA–QD setelah dua tepi naik CLK bila /LOAD = LOW, data A–D = 1010, lalu pada tengah siklus kedua /CLR diturunkan sesaat ke LOW.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: up/down counter. Ruang subbab sebelumnya ("Mekanisme up/down counter langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menggunakan /LOAD atau /CLR untuk membuat urutan counter modulus-N bebas di luar standar biner.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme up/down counter langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan pendalaman: up/down counter dengan pakem multiplexer memilih satu dari banyak masukan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memahami perbedaan ini krusial untuk inisialisasi nilai awal (preset) pada pencacah turun atau timer.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada up/down counter, kekeliruan khas pembaca adalah tertukar antara up/down counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menurunkan /LOAD sesaat di antara dua tepi clock sambil berharap data A–D langsung muncul tanpa adanya tepi naik CLK.</p>
   </details>
-
   <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai up/down counter</h3></summary>
-
+  <summary><h3>C. Perbedaan Kritis Pin Enable ENP dan ENT serta Sinyal RCO</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pendalaman: up/down counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil up/down counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 6.C, pembaca mampu menjelaskan dan menerapkan perbedaan kritis pin enable enp dan ent serta sinyal rco secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai up/down counter dalam pendalaman: up/down counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Persamaan RCO = QA · QB · QC · QD · ENT</li>
+    <li>mengapa kedua ENP dan ENT harus HIGH untuk mencacah</li>
+    <li>fungsi ENT untuk mematikan RCO saat tahan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>ENP dan ENT adalah dua pin enable aktif-tinggi yang keduanya wajib HIGH untuk mencacah. Keluaran Ripple Carry Output memenuhi persamaan RCO = QA · QB · QC · QD · ENT.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: tabel kebenaran mendahului penyederhanaan rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pencacah hanya melakukan increment apabila ENP = 1 dan ENT = 1 secara bersamaan. Perbedaan vitalnya terletak pada keluaran Ripple Carry Output (RCO): RCO bernilai HIGH hanya ketika hitungan mencapai 1111 (15) DAN pin ENT bernilai HIGH. Pin ENP tidak mematikan RCO secara langsung. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Buktikan lewat tabel kebenaran bahwa saat hitungan berada di 1111, menurunkan ENP ke 0 menghentikan cacahan tetapi tetap mempertahankan RCO = 1, sedangkan menurunkan ENT ke 0 langsung memaksa RCO = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: up/down counter. Ruang subbab sebelumnya ("Penerapan up/down counter pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membatasi pada logika kendali standar SN74HC161.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan up/down counter pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan pendalaman: up/down counter dengan pakem encoder dan decoder saling berkebalikan fungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi syarat mutlak agar kaskade multi-IC pada subbab D berjalan bebas kesalahan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada up/down counter, kekeliruan khas pembaca adalah tertukar antara up/down counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menukar sambungan ENP dan ENT saat merangkai kaskade multi-IC sehingga IC tingkat ketiga ikut maju sebelum waktunya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Pertanyaan terbuka terkait up/down counter</h3></summary>
-
+  <summary><h3>D. Kaskade 8-Bit dan 12-Bit dengan Look-Ahead Carry</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pendalaman: up/down counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil up/down counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 6.D, pembaca mampu menjelaskan dan menerapkan kaskade 8-bit dan 12-bit dengan look-ahead carry secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait up/down counter dalam pendalaman: up/down counter</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Koneksi RCO tahap 1 ke ENT tahap 2</li>
+    <li>penyambungan ENP bersama secara paralel</li>
+    <li>kaskade 3 IC menjadi 12-bit (modulus 4.096)</li>
+    <li>perbandingan skema ripple-carry vs look-ahead</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti up/down counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kaskade multi-IC sinkron membagi jalur CLK global ke semua SN74HC161, menghubungkan RCO tahap rendah ke ENT tahap berikutnya, dan menggabungkan ENP ke enable global.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur up/down counter diringkas oleh pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi up/down counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk memperluas pencacah menjadi 8-bit, RCO IC pertama dihubungkan ke ENT (dan ENP) IC kedua. Pada kaskade 12-bit atau lebih yang membutuhkan kecepatan tinggi, semua pin ENP dihubungkan ke sinyal enable global, RCO tahap 1 menggerakkan ENT tahap 2, dan gerbang AND tambahan mengumpan carry ke tahap 3 agar tunda antar-IC tetap minimal. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus up/down counter dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan menukar AND-OR lewat inversi pada up/down counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data up/down counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang up/down counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Gambarkan pengawatan pin-ke-pin dua buah SN74HC161 untuk membentuk pencacah biner sinkron 8-bit lengkap dengan jalur CLK bersama dan /CLR bersama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: up/down counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai up/down counter") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada kaskade lebar bit biner; pencacah dekade bertingkat dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem multiplexer memilih satu dari banyak masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil up/down counter sebagai bahan mentahnya.</p>
-
+  <p>Mengaplikasikan prinsip look-ahead dari Bab 5 langsung ke tingkat IC fisik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang keluaran RCO IC pertama ke pin CLK IC kedua, yang secara tidak sengaja mengubah pencacah sinkron kembali menjadi asinkron.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam up/down counter</h3></summary>
-
+  <summary><h3>E. Verifikasi Timing dan Fan-Out pada Kaskade SN74HC161</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pendalaman: up/down counter. Pada akhir subbab, pembaca sanggup membedakan up/down counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: up/down counter.</p>
-
+  <p>Setelah menyelesaikan subbab 6.E, pembaca mampu menjelaskan dan menerapkan verifikasi timing dan fan-out pada kaskade sn74hc161 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam up/down counter dalam pendalaman: up/down counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perhitungan f_max kaskade 2-IC</li>
+    <li>penjumlahan tpd(CLK→RCO) + t_setup(ENT) + margin skew</li>
+    <li>batas beban keluaran RCO</li>
+    <li>penggunaan dekoupling 100 nF</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jalur kritis kaskade SN74HC161 adalah t_pd(CLK→RCO) + t_setup(ENT) + t_skew (ns). Kapasitor decoupling keramik 100 nF dipasang dekat pin VCC–GND setiap paket IC.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pada kaskade sinkron SN74HC161, jalur kritis penentu frekuensi maksimum adalah tpd(CLK ke RCO) dari IC pertama ditambah waktu setup masukan ENT pada IC kedua (serta tunda gerbang AND bila memakai kaskade look-ahead 3+ IC). Setiap IC wajib dilengkapi kapasitor decoupling 100 nF di antara pin VCC dan GND sedekat mungkin. Rujukan: (Texas Instruments, 2003; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem NAND dan NOR adalah gerbang universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung periode clock minimum untuk kaskade dua SN74HC161 dengan asumsi tpd(CLK→RCO) = 25 ns, t_setup(ENT) = 15 ns, dan clock skew = 2 ns (T_min = 42 ns; f_max ≈ 23,8 MHz).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: up/down counter. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait up/down counter") dan subbab berikutnya ("Sintesis sementara mengenai up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Angka timing ilustrasi mengacu pada kondisi operasi standar 4,5–5 V; verifikasi akhir wajib merujuk tabel Switching Characteristics datasheet untuk suhu desain.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan pendalaman: up/down counter dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan dasar verifikasi bagi proyek rancangan pencacah lengkap pada Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan lonjakan arus transien saat seluruh 8 bit keluaran berpindah dari FF ke 00 secara serentak tanpa kapasitor bypass.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai up/down counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pendalaman: up/down counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai up/down counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai up/down counter dalam pendalaman: up/down counter</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem hukum De Morgan menukar AND-OR lewat inversi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: up/down counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: up/down counter untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar up/down counter". Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan pendalaman: up/down counter dengan pakem peta Karnaugh menyederhanakan ekspresi Boolean; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Pertanyaan terbuka seputar up/down counter</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui besaran penentu dan hubungan dasar up/down counter; Mekanisme up/down counter langkah demi langkah; Salah tafsir yang lazim mengenai up/down counter; Pertanyaan terbuka terkait up/down counter. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar up/down counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Synchronous Up/Down Binary Counter</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan perancangan pencacah biner sinkron yang dapat mencacah naik maupun turun secara dinamis melalui satu sinyal kendali arah.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar up/down counter</h3></summary>
-
+  <summary><h3>A. Persamaan Toggle untuk Arah Naik dan Arah Turun</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pertanyaan terbuka seputar up/down counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai up/down counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 7.A, pembaca mampu menjelaskan dan menerapkan persamaan toggle untuk arah naik dan arah turun secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar up/down counter</li>
-    <li>Pokok hubungan dasar up/down counter pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Syarat toggle turun (semua bit lebih rendah bernilai 0)</li>
+    <li>persamaan naik menggunakan Q sedangkan turun menggunakan Q'</li>
+    <li>penggabungan melalui sinyal arah U/D</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah up/down counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sinyal kendali arah M memilih kondisi toggle naik (M = 1, suku Q) atau toggle turun (M = 0, suku Q') untuk setiap bit Q_k pada pencacah up/down sinkron.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks up/down counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada up/down counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada pencacah biner turun sinkron, bit Qk berubah keadaan tepat ketika semua bit yang lebih rendah (Q0 sampai Q_(k-1)) bernilai 0 (LOW), atau ekivalen dengan produk komplemen Q0'·Q1'·...·Q_(k-1)'. Oleh karena itu, sinyal kendali tunggal M (M = 1 naik, M = 0 turun) memilih antara suku Q dan suku Q'. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar up/down counter yang memuat up/down counter: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada up/down counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada up/down counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada up/down counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tuliskan persamaan T0, T1, T2, dan T3 untuk pencacah up/down sinkron 4-bit lengkap dengan sinyal kendali arah M.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar up/down counter. Ruang subbab berikutnya ("Mekanisme up/down counter langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membatasi pembahasan pada arah naik dan turun biner sinkron 4-bit.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, up/down counter meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar up/down counter. Ke depan, hasilnya diteruskan ke "Mekanisme up/down counter langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem tabel kebenaran mendahului penyederhanaan rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memadukan konsep arah cacahan (Bab 3) dengan logika sinkron bersama (Bab 5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada up/down counter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta Karnaugh menyederhanakan ekspresi Boolean); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan suku Q·M' alih-alih Q'·M' saat mode turun sehingga pencacah berhenti di keadaan 0000.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mekanisme up/down counter langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Arsitektur Pengarah Arah dengan Multiplexer dan Gerbang AND-OR</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pertanyaan terbuka seputar up/down counter. Pada akhir subbab, pembaca sanggup membedakan up/down counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar up/down counter.</p>
-
+  <p>Setelah menyelesaikan subbab 7.B, pembaca mampu menjelaskan dan menerapkan arsitektur pengarah arah dengan multiplexer dan gerbang and-or secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme up/down counter langkah demi langkah dalam pertanyaan terbuka seputar up/down counter</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Struktur sel AND-OR untuk memilih jalur carry naik atau borrow turun</li>
+    <li>pengurangan gerbang menggunakan XOR</li>
+    <li>pemetaan logika ke IC MSI standar</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (up/down counter) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar up/down counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Blok AND-OR berfungsi sebagai multiplexer 2:1 sederhana untuk memilih jalur carry naik atau borrow turun sebelum memasuki masukan T atau XOR flip-flop berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Jalur pemilih carry dapat diimplementasikan dengan dua gerbang AND dan satu gerbang OR per tingkat (sebagai MUX 2:1) yang memilih Q saat M = 1 atau Q' saat M = 0. Alternatif yang lebih ringkas adalah memanfaatkan sifat gerbang XNOR/XOR terhadap bit Q dan sinyal M untuk menghasilkan satu sinyal pemungkin tunggal. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem NAND dan NOR adalah gerbang universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bandingkan jumlah gerbang logika diskrit yang dibutuhkan antara metode AND-OR terpisah dan metode XOR untuk membangun pencacah up/down 3-bit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar up/down counter. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar up/down counter") dan subbab berikutnya ("Salah tafsir yang lazim mengenai up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada perancangan tingkat gerbang dan pemilihan topologi tanpa merinci tata letak transistor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar up/down counter dengan pakem hukum De Morgan menukar AND-OR lewat inversi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menggunakan kembali logika MUX yang juga menjadi bahasan mendalam pada buku Multiplexer dan Demultiplexer.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada up/down counter, kekeliruan khas pembaca adalah tertukar antara up/down counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membalik nilai logika sinyal M hanya pada sebagian tahap sehingga bit bawah mencacah naik sementara bit atas mencacah turun.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai up/down counter</h3></summary>
-
+  <summary><h3>C. Mencegah Glitch saat Pergantian Sinyal Arah Up/Down</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pertanyaan terbuka seputar up/down counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil up/down counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 7.C, pembaca mampu menjelaskan dan menerapkan mencegah glitch saat pergantian sinyal arah up/down secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah tafsir yang lazim mengenai up/down counter dalam pertanyaan terbuka seputar up/down counter</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; kerangka kerja terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Aturan perubahan sinyal M hanya pada fase aman sebelum t_setup</li>
+    <li>bahaya mengubah arah tepat di sekitar tepi aktif clock</li>
+    <li>sinkronisasi masukan tombol arah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — up/down counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar up/down counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jendela terlarang perubahan sinyal arah M mencakup rentang waktu t_comb + t_su sebelum tepi aktif CLK hingga t_h setelah tepi aktif CLK (satuan ns).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Mengubah sinyal arah M secara asinkron tepat saat tepi aktif clock tiba dapat menyebabkan sebagian flip-flop membaca arah lama sementara sisanya membaca arah baru, merusak konsistensi cacahan. Solusi bakunya adalah memastikan M berubah hanya saat di luar jendela setup-hold atau menyinkronkannya melalui flip-flop D. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem peta Karnaugh menyederhanakan ekspresi Boolean sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tentukan jendela waktu terlarang perubahan sinyal M terhadap tepi naik CLK bila jalur pemilih arah memiliki tunda 10 ns dan flip-flop memiliki t_setup = 8 ns serta t_hold = 5 ns.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar up/down counter. Ruang subbab sebelumnya ("Mekanisme up/down counter langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas synchronizer dua tahap terhadap metastability (tercakup di rumpun VLSI/FPGA).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme up/down counter langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar up/down counter dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat disiplin pewaktuan sinkron yang dipelajari pada Bab 4 hingga Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada up/down counter, kekeliruan khas pembaca adalah tertukar antara up/down counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyambungkan sakelar mekanis pengubah arah langsung ke logika pencacah tanpa debounce dan tanpa menghormati t_setup.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait up/down counter</h3></summary>
-
+  <summary><h3>D. Pengenalan IC Up/Down Sinkron Standar (SN74HC191 / SN74HC193)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pertanyaan terbuka seputar up/down counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok up/down counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 7.D, pembaca mampu menjelaskan dan menerapkan pengenalan ic up/down sinkron standar (sn74hc191 / sn74hc193) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait up/down counter dalam pertanyaan terbuka seputar up/down counter</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Perbedaan arsitektur clock tunggal + pin U/D (SN74HC191) versus dual clock UP/DOWN terpisah (SN74HC193)</li>
+    <li>fungsi pin /LOAD, MAX/MIN, /BO, dan /CO</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>SN74HC191 memakai satu pin CLK dengan pin arah D/U' dan keluaran MAX/MIN, sedangkan SN74HC193 memakai dua pin clock terpisah (UP dan DOWN) dengan keluaran /CO dan /BO.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: tabel kebenaran mendahului penyederhanaan rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Di dunia industri terdapat dua konvensi utama IC up/down 4-bit: tipe satu-clock dengan pin arah (seperti SN74HC191, memakai CLK bersama, G' enable, dan D/U') serta tipe dua-clock (seperti SN74HC193, memakai pin UP dan DOWN terpisah dengan keluaran /CO dan /BO untuk kaskade). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Buat matriks perbandingan 4 parameter antara SN74HC191 dan SN74HC193 (jumlah pin clock, cara kaskade, mekanisme reset/clear, dan kemudahan antarmuka mikrokontroler).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar up/down counter. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai up/down counter") dan subbab berikutnya ("Sejarah singkat pemahaman tentang up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merupakan pengantar arsitektural; detail aplikasi antarmuka sensor dibahas di Bab 8 dan Bab 19.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar up/down counter dengan pakem encoder dan decoder saling berkebalikan fungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperluas referensi IC dari satu-arah (SN74HC161) menjadi dua-arah pada seri 74HC.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan kedua pin UP dan DOWN pada SN74HC193 ke LOW bersamaan saat memberi pulsa (keduanya harus HIGH saat tidak aktif).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang up/down counter</h3></summary>
-
+  <summary><h3>E. Verifikasi Transisi Batas: Rollover dan Underflow</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pertanyaan terbuka seputar up/down counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil up/down counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 7.E, pembaca mampu menjelaskan dan menerapkan verifikasi transisi batas: rollover dan underflow secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang up/down counter dalam pertanyaan terbuka seputar up/down counter</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; dimensi hitung terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji transisi kritis naik 1111 → 0000 (overflow/rollover)</li>
+    <li>uji transisi kritis turun 0000 → 1111 (underflow/borrow)</li>
+    <li>fungsi bendera carry/borrow untuk kendali sistem</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti up/down counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (up/down counter) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar up/down counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Overflow/rollover terjadi pada transisi naik 1111→0000 (carry aktif), sedangkan underflow/borrow terjadi pada transisi turun 0000→1111 (borrow aktif).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur up/down counter diringkas oleh pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi up/down counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pengujian pencacah up/down wajib memfokuskan perhatian pada dua titik batas: peralihan naik 15 → 0 yang membangkitkan sinyal carry/overflow dan peralihan turun 0 → 15 yang membangkitkan sinyal borrow/underflow. Kedua bendera inilah yang memicu penambahan atau pengurangan pada digit yang lebih tinggi. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus up/down counter dari awal sampai akhir: rumusan soal, penerapan pakem NAND dan NOR adalah gerbang universal pada up/down counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data up/down counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang up/down counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Susun urutan uji 6 langkah clock yang dimulai dari 1110 (naik 3 langkah hingga 0001, lalu ubah arah menjadi turun 3 langkah hingga 1110) dan catat keluaran carry/borrow di tiap langkah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar up/down counter. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait up/down counter") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup saturasi aritmetika (clamping di 0 atau 15) kecuali melalui logika eksternal tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem encoder dan decoder saling berkebalikan fungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil up/down counter sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar pengujian fungsional pencacah dua arah sebelum dipakai pada aplikasi nyata di Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menguji cacahan tengah (misalnya 4 → 5 → 6) tanpa memverifikasi transisi batas 15 ↔ 0.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam up/down counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian pertanyaan terbuka seputar up/down counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai up/down counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam up/down counter dalam pertanyaan terbuka seputar up/down counter</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti up/down counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (up/down counter) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar up/down counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur up/down counter diringkas oleh pakem kelompok berikut: tabel kebenaran mendahului penyederhanaan rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi up/down counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus up/down counter dari awal sampai akhir: rumusan soal, penerapan pakem NAND dan NOR adalah gerbang universal pada up/down counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data up/down counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang up/down counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar up/down counter. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar up/down counter untuk dipakai pada bab berikutnya, "Mekanisme di balik up/down counter". Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem multiplexer memilih satu dari banyak masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil up/down counter sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Mekanisme di balik up/down counter</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian up/down counter dan kedudukannya dalam bab ini; Mekanisme up/down counter langkah demi langkah; Penerapan up/down counter pada kasus nyata; Pertanyaan terbuka terkait up/down counter. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik up/down counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Aplikasi Up/Down Counter: Encoder, Antrean, dan Timer Mundur</h2></summary>
+<p><strong>Catatan:</strong> Menunjukkan penerapan praktis pencacah dua arah pada posisi mekanis, penghitung kapasitas ruang, serta penghitung mundur alarm.</p>
   <details>
-  <summary><h3>A. Pengertian up/down counter dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Penghitung Posisi Kuadratur (Rotary Encoder Sederhana)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian mekanisme di balik up/down counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai up/down counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 8.A, pembaca mampu menjelaskan dan menerapkan penghitung posisi kuadratur (rotary encoder sederhana) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian up/down counter dalam mekanisme di balik up/down counter</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; dimensi hitung terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sinyal dua kanal A dan B berbeda fase 90°</li>
+    <li>penentuan arah putar dari level B saat tepi naik A</li>
+    <li>pengumpanan arah ke pin U/D dan pulsa ke CLK</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah up/down counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Encoder kuadratur mengeluarkan dua gelombang kotak kanal A dan B berbeda fase 90°. Level logika B pada saat tepi naik A menentukan arah putar searah atau berlawanan jarum jam.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks up/down counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada up/down counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Encoder kuadratur menghasilkan dua gelombang persegi A dan B dengan selisih fase 90 derajat. Ketika berputar searah jarum jam, B bernilai LOW saat tepi naik A; saat berputar berlawanan arah, B bernilai HIGH. Sinyal A dapat memicu pulsa pencacah sementara sinyal B secara langsung menentukan arah pada pin U/D. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik up/down counter yang memuat up/down counter: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada up/down counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada up/down counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada up/down counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Gambarkan gelombang kanal A dan B selama 4 siklus maju diikuti 4 siklus mundur dan tentukan nilai biner pencacah 4-bit setelah langkah ke-8 (dimulai dari 0000).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik up/down counter dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme up/down counter langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada antarmuka encoder 1× dasar; penyaringan debounce digital lanjutan hanya dibahas ringkas.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, up/down counter meletakkan bekal bagi seluruh rangkaian mekanisme di balik up/down counter. Ke depan, hasilnya diteruskan ke "Mekanisme up/down counter langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem peta Karnaugh menyederhanakan ekspresi Boolean dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme up/down counter langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian mekanisme di balik up/down counter. Pada akhir subbab, pembaca sanggup membedakan up/down counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik up/down counter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme up/down counter langkah demi langkah dalam mekanisme di balik up/down counter</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah up/down counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — up/down counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik up/down counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks up/down counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada up/down counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik up/down counter yang memuat up/down counter: diketahui dan ditanyakan ditulis lebih dulu, pakem NAND dan NOR adalah gerbang universal diterapkan pada up/down counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada up/down counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada up/down counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik up/down counter. Ruang subbab sebelumnya ("Pengertian up/down counter dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan up/down counter pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian up/down counter dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan up/down counter pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem peta Karnaugh menyederhanakan ekspresi Boolean dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengaplikasikan pencacah up/down Bab 7 ke sensor gerak mekanis nyata.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada up/down counter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum De Morgan menukar AND-OR lewat inversi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghubungkan sinyal encoder mentah yang memantul (bounce) langsung ke clock pencacah sehingga hitungan melonjak tidak akurat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penerapan up/down counter pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Penghitung Jumlah Objek Masuk-Keluar (Bi-Directional Tracker)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian mekanisme di balik up/down counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil up/down counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 8.B, pembaca mampu menjelaskan dan menerapkan penghitung jumlah objek masuk-keluar (bi-directional tracker) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan up/down counter pada kasus nyata dalam mekanisme di balik up/down counter</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dua sensor gerbang (masuk dan keluar)</li>
+    <li>logika pencegah penghitungan serentak</li>
+    <li>deteksi kondisi penuh (MAX) dan kosong (MIN)</li>
+    <li>antarmuka tampilan desimal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti up/down counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — up/down counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik up/down counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Bi-directional tracker adalah pencacah dua arah yang terhubung ke sensor masuk (increment) dan keluar (decrement) dengan indikator batas penuh (MAX) dan kosong (MIN).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur up/down counter diringkas oleh pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi up/down counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Sistem pemantau kapasitas ruang atau antrean menambah nilai pencacah saat sensor pintu masuk aktif dan menguranginya saat sensor pintu keluar aktif. Pada penggunaan IC dua-clock seperti SN74HC193, masing-masing sensor terhubung ke jalur UP atau DOWN melalui gerbang pengondisi pulsa. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus up/down counter dari awal sampai akhir: rumusan soal, penerapan pakem tabel kebenaran mendahului penyederhanaan rangkaian pada up/down counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data up/down counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang up/down counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Rancang logika pendeteksi penuh dan kosong untuk area parkir berkapasitas 15 kendaraan memakai pencacah up/down 4-bit lengkap dengan dua indikator LED (HIJAU=tersedia, MERAH=penuh).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik up/down counter. Ruang subbab sebelumnya ("Mekanisme up/down counter langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kasus dua kendaraan melintas tepat dalam 1 nanodetik tanpa arbitrase mikrokontroler.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme up/down counter langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem peta Karnaugh menyederhanakan ekspresi Boolean; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil up/down counter sebagai bahan mentahnya.</p>
-
+  <p>Menjembatani teori carry/borrow Bab 7 dengan kebutuhan otomasi industri dan gedung.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada up/down counter rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik up/down counter. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan menukar AND-OR lewat inversi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membiarkan pencacah mengalami underflow saat tombol keluar ditekan ketika ruangan sudah kosong (0 melompat ke 15).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait up/down counter</h3></summary>
-
+  <summary><h3>C. Timer Hitung Mundur Berbasis Preset dan Zero-Detect</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian mekanisme di balik up/down counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai up/down counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 8.C, pembaca mampu menjelaskan dan menerapkan timer hitung mundur berbasis preset dan zero-detect secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait up/down counter dalam mekanisme di balik up/down counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pemuatan awal nilai detik/menit melalui /LOAD dan pin A–D</li>
+    <li>penghitungan turun 1 Hz</li>
+    <li>deteksi nol memakai gerbang NOR semua bit</li>
+    <li>penghentian otomatis di 0000</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — up/down counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik up/down counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Timer hitung mundur memuat nilai awal biner N melalui /LOAD lalu mendekremen tiap pulsa referensi (misalnya 1 Hz). Deteksi nol memakai gerbang NOR atas seluruh bit QA–QD.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Sebuah timer mundur memanfaatkan pin preset (/LOAD) untuk mengisi nilai awal N ke pencacah, lalu menghitung turun setiap pulsa 1 Hz. Ketika seluruh keluaran QA–QD mencapai 0000, gerbang NOR 4-masukan mengeluarkan logika HIGH yang mematikan enable pencacah sekaligus membunyikan alarm. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung nilai preset biner 8-bit untuk timer mundur 120 detik (0x78 = 0111 1000) dan tunjukkan sambungan gerbang penutup enable agar hitungan berhenti tepat di 0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik up/down counter. Ruang subbab sebelumnya ("Penerapan up/down counter pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengasumsikan basis waktu 1 Hz telah tersedia dari prescaler pembagi frekuensi (Bab 2).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan up/down counter pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan mekanisme di balik up/down counter dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan up/down counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian mekanisme di balik up/down counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok up/down counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan up/down counter dalam mekanisme di balik up/down counter</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah up/down counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder dan decoder saling berkebalikan fungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks up/down counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada up/down counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik up/down counter yang memuat up/down counter: diketahui dan ditanyakan ditulis lebih dulu, pakem peta Karnaugh menyederhanakan ekspresi Boolean diterapkan pada up/down counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada up/down counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada up/down counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik up/down counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait up/down counter") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam up/down counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperlihatkan kombinasi preset sinkron (Bab 6) dengan operasi turun (Bab 7).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada up/down counter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (encoder dan decoder saling berkebalikan fungsi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai sinyal rollover/borrow tanpa mengunci enable sehingga timer terus melompat kembali ke 15/255 dan membunyikan alarm berulang.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam up/down counter</h3></summary>
-
+  <summary><h3>D. Pengaturan Kecerahan dan Volume Digital Tanpa Mikrokontroler</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan up/down counter secara tepat dalam rangkaian mekanisme di balik up/down counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil up/down counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 8.D, pembaca mampu menjelaskan dan menerapkan pengaturan kecerahan dan volume digital tanpa mikrokontroler secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam up/down counter dalam mekanisme di balik up/down counter</li>
-    <li>Kerangka: flip-flop menyimpan satu bit; register dan counter dibangun darinya; dimensi hitung terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penggunaan pencacah up/down dengan dua tombol tekan (NAIK/TURUN)</li>
+    <li>keluaran biner ke DAC R-2R atau pembanding PWM</li>
+    <li>pembatasan di ujung atas dan bawah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: up/down counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — up/down counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik up/down counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tangga resistor R-2R atau pembanding PWM mengubah kode biner 4-bit (16 tingkat, 0–15) menjadi tegangan atau lebar pulsa analog untuk mengatur kecerahan atau volume.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada up/down counter bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal up/down counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pasangan tombol NAIK/TURUN dapat menggerakkan pencacah up/down 4-bit untuk menyediakan 16 tingkat kecerahan LED atau volume audio. Untuk mencegah lonjakan mendadak dari volume maksimum ke nol (atau sebaliknya), sinyal carry/borrow dipakai memblokir pulsa lanjutan pada nilai 0 dan 15. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik up/down counter diambil kasus yang memuat up/down counter, lalu up/down counter dikerjakan mengikuti pakem hukum De Morgan menukar AND-OR lewat inversi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data up/down counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga up/down counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Susun rangkaian gerbang sederhana yang mencegah pencacah naik melampaui 1111 dan mencegah pencacah turun melampaui 0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik up/down counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan up/down counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada pembangkitan kode digital 4-bit; perancangan penguat audio dan jaringan DAC R-2R dibahas pada rumpun Elektronika Analog.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan up/down counter" sebagai bekal masuk; tanpa bekal itu, up/down counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik up/down counter untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang synchronous counter". Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan mekanisme di balik up/down counter dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menampilkan aplikasi antarmuka pengguna klasik yang andal tanpa memerlukan firmware.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan rangkaian debounce tombol tekan sehingga satu kali tekan menghasilkan kenaikan 5 hingga 10 langkah sekaligus.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Pengujian Batas dan Penanganan Pulsa Asinkron dari Tombol</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 8.E, pembaca mampu menjelaskan dan menerapkan pengujian batas dan penanganan pulsa asinkron dari tombol secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rangkaian RC + Schmitt trigger (misalnya 74HC14) untuk debounce</li>
+    <li>pencegahan double-trigger</li>
+    <li>verifikasi kestabilan logika menggunakan osiloskop</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Contact bounce mekanis berlangsung 1–20 ms. Tapis RC (konstanta waktu τ = R × C dalam ms) diikuti Schmitt trigger berhisteresis (74HC14) menghasilkan satu tepi clock bersih.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tombol mekanis mengalami pantulan kontak (contact bounce) selama 1 ms hingga 20 ms yang terlihat sebagai puluhan pulsa clock palsu oleh pencacah berkecepatan MHz. Pemasangan tapis RC diikuti gerbang Schmitt trigger berhisteresis membersihkan pantulan tersebut menjadi satu tepi bersih. Rujukan: (Harris &amp; Harris, 2007; Texas Instruments, 2003).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung nilai resistor R dan kapasitor C minimum agar konstanta waktu τ = R × C ≈ 10 ms cukup meredam pantulan tombol 8 ms sebelum memasuki input Schmitt trigger.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup metode debounce berbasis perangkat lunak (polling/interrupt mikrokontroler).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup aplikasi up/down sebelum memasuki sistem pencacah desimal BCD pada Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengumpan sinyal RC lambat langsung ke pin clock CMOS standar tanpa Schmitt trigger sehingga memicu osilasi dan konsumsi arus berlebih.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 9: Batas keabsahan uraian tentang synchronous counter</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian synchronous counter dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar synchronous counter; Mekanisme synchronous counter langkah demi langkah; Penerapan synchronous counter pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang synchronous counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: BCD Counter (Dekade) Asinkron dan Aplikasi Pembagi-10</h2></summary>
+<p><strong>Catatan:</strong> Mengulas konsep Binary Coded Decimal (BCD 8421), modifikasi pencacah 4-bit menjadi modulus-10, serta studi IC SN74LS90A.</p>
   <details>
-  <summary><h3>A. Pengertian synchronous counter dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Representasi BCD 8421 dan Rentang Keadaan Sah</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian batas keabsahan uraian tentang synchronous counter. Pada akhir subbab, pembaca sanggup membedakan synchronous counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang synchronous counter.</p>
-
+  <p>Setelah menyelesaikan subbab 9.A, pembaca mampu menjelaskan dan menerapkan representasi bcd 8421 dan rentang keadaan sah secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian synchronous counter dalam batas keabsahan uraian tentang synchronous counter</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Kode 4-bit untuk digit desimal 0 (0000) hingga 9 (1001)</li>
+    <li>enam keadaan tak terpakai (1010–1111)</li>
+    <li>alasan manusiawi BCD pada tampilan 7-segmen</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — synchronous counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang synchronous counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>BCD 8421 (Binary Coded Decimal) mengodekan tiap digit desimal 0–9 ke dalam 4 bit berbobot 8, 4, 2, dan 1. Enam kombinasi 1010–1111 tidak terpakai dalam cacahan dekade.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Binary Coded Decimal (BCD 8421) mewakili setiap digit desimal 0 sampai 9 dengan empat bit biner berbobot 8, 4, 2, dan 1. Enam kombinasi teratas (1010 hingga 1111) tidak dipakai dalam cacahan normal, sehingga pencacah BCD disebut juga pencacah dekade (modulus-10). Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel kebenaran mendahului penyederhanaan rangkaian diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Konversikan angka desimal 59 dan 248 ke format BCD 8421 dan bandingkan jumlah bit yang dibutuhkan terhadap representasi biner murni.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang synchronous counter. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya membahas BCD 8421 standar; kode Excess-3 atau Aiken berada di luar cakupan bab.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, synchronous counter meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang synchronous counter. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem encoder dan decoder saling berkebalikan fungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar synchronous counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian batas keabsahan uraian tentang synchronous counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil synchronous counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang synchronous counter</li>
-    <li>Pokok hubungan dasar synchronous counter pada subbab ini</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: hukum De Morgan menukar AND-OR lewat inversi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem encoder dan decoder saling berkebalikan fungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang synchronous counter. Ruang subbab sebelumnya ("Pengertian synchronous counter dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme synchronous counter langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian synchronous counter dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme synchronous counter langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang synchronous counter dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempersiapkan dasar untuk tampilan jam digital dan pencacah desimal bertingkat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada synchronous counter, kekeliruan khas pembaca adalah tertukar antara synchronous counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira angka 10 dalam BCD adalah 1010 bukan 0001 0000 (dua digit terpisah).</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme synchronous counter langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Mekanisme Pemotongan Siklus 1010 pada Ripple Counter</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian batas keabsahan uraian tentang synchronous counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai synchronous counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 9.B, pembaca mampu menjelaskan dan menerapkan mekanisme pemotongan siklus 1010 pada ripple counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme synchronous counter langkah demi langkah dalam batas keabsahan uraian tentang synchronous counter</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Deteksi kombinasi 1010 (QD = 1 dan QB = 1)</li>
+    <li>pengumpanan gerbang NAND ke pin reset asinkron</li>
+    <li>kembalinya keluaran ke 0000 secara seketika</li>
+    <li>sifat pulsa sempit 1010</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (synchronous counter) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang synchronous counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pemotongan siklus dekade asinkron memakai gerbang NAND pada bit QD dan QB (mendeteksi kemunculan pertama angka 10 = 1010) untuk memicu jalur reset asinkron ke 0000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membentuk pencacah dekade dari pencacah biner 4-bit asinkron, sebuah gerbang NAND mendeteksi kemunculan pertama angka 10 (1010, di mana QD = 1 dan QB = 1) lalu langsung mengaktifkan jalur reset asinkron. Keadaan 1010 hanya bertahan beberapa puluh nanodetik (cukup untuk mereset flip-flop) sebelum melompat ke 0000. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem tabel kebenaran mendahului penyederhanaan rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tunjukkan mengapa cukup memeriksa dua bit (QD dan QB) tanpa menyertakan QC dan QA untuk mendeteksi keadaan 1010 pada urutan naik 0000 sampai 1010.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang synchronous counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar synchronous counter") dan subbab berikutnya ("Penerapan synchronous counter pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus khusus pada modulus-10 standar BCD; tidak membahas perancangan counter modulus-N bebas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan synchronous counter pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang synchronous counter dengan pakem peta Karnaugh menyederhanakan ekspresi Boolean; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjelaskan prinsip kerja internal di balik chip klasik SN74LS90A pada subbab C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada synchronous counter, kekeliruan khas pembaca adalah tertukar antara synchronous counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mendeteksi angka 9 (1001) alih-alih angka 10 (1010) sebagai pemicu reset sehingga rangkaian malah menjadi pencacah modulus-9 (0–8).</p>
   </details>
-
   <details>
-  <summary><h3>D. Penerapan synchronous counter pada kasus nyata</h3></summary>
-
+  <summary><h3>C. Arsitektur Internal dan Mode Kerja IC SN74LS90A</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian batas keabsahan uraian tentang synchronous counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai synchronous counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 9.C, pembaca mampu menjelaskan dan menerapkan arsitektur internal dan mode kerja ic sn74ls90a secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan synchronous counter pada kasus nyata dalam batas keabsahan uraian tentang synchronous counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pembagian bagian divide-by-2 (CLKA → QA) dan divide-by-5 (CLKB → QB, QC, QD)</li>
+    <li>koneksi QA ke B untuk mode BCD</li>
+    <li>koneksi QD ke A untuk keluaran simetris 50% (bi-quinary)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (synchronous counter) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang synchronous counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>SN74LS90A (TI SDLS072 Rev. A) memuat blok bagi-2 (CLKA→QA) dan bagi-5 (CLKB→QB,QC,QD). Mode BCD menyambung QA→B (siklus kerja QD 20%); mode bi-quinary menyambung QD→A (50%).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>IC SN74LS90A berisi dua bagian independen: satu pembagi-2 dan satu pembagi-5. Menghubungkan QA ke B menghasilkan pencacah BCD 8421 (0–9) dengan siklus kerja QD tidak simetris (20%). Sebaliknya, menghubungkan QD ke A menghasilkan mode bi-quinary yang memberikan keluaran pembagi-10 bersiklus kerja tepat 50% pada QA. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder dan decoder saling berkebalikan fungsi diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan diagram pewaktuan keluaran MSB selama 10 siklus clock untuk konfigurasi BCD 8421 versus konfigurasi bi-quinary pada SN74LS90A.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang synchronous counter. Ruang subbab sebelumnya ("Mekanisme synchronous counter langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Merujuk keluarga SN7490A/LS90 pada datasheet TI SDLS072 Rev. A.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme synchronous counter langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem multiplexer memilih satu dari banyak masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memberikan contoh nyata penggunaan satu IC yang sama untuk dua tujuan berbeda: tampilan desimal vs pembagi clock simetris.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada synchronous counter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (NAND dan NOR adalah gerbang universal); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa menarik pin reset set-to-9 (R9(1), R9(2)) ke GND saat mengoperasikan SN74LS90A dalam mode cacah normal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model synchronous counter</h3></summary>
-
+  <summary><h3>D. Kaskade Multi-Digit Desimal (Satuan, Puluhan, Ratusan)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian batas keabsahan uraian tentang synchronous counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok synchronous counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 9.D, pembaca mampu menjelaskan dan menerapkan kaskade multi-digit desimal (satuan, puluhan, ratusan) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang synchronous counter</li>
-    <li>Pokok kegagalan model synchronous counter pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penyambungan QD (MSB) digit satuan ke clock digit puluhan</li>
+    <li>penggunaan transisi 9 → 0 (1001 → 0000) yang turun dari 1 ke 0</li>
+    <li>perluasan ke 3 atau 4 digit</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — synchronous counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang synchronous counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kaskade BCD asinkron mengikat keluaran MSB (QD) digit satuan ke masukan CLKA digit puluhan karena transisi 9→0 (1001→0000) menyediakan tepi turun aktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada transisi BCD dari 9 (1001) ke 0 (0000), bit MSB QD turun dari HIGH ke LOW. Karena flip-flop pertama pencacah asinkron umumnya berpemicu tepi negatif, menghubungkan QD digit satuan langsung ke masukan CLKA digit puluhan otomatis menambah digit puluhan tepat saat satuan kembali ke 0. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem NAND dan NOR adalah gerbang universal diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Gambarkan diagram blok 3 digit pencacah desimal (000 sampai 999) memakai tiga buah SN74LS90A lengkap dengan jalur reset bersama untuk tombol CLEAR.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang synchronous counter. Ruang subbab sebelumnya ("Penerapan synchronous counter pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada kaskade asinkron; kaskade dekade sinkron dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan synchronous counter pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem encoder dan decoder saling berkebalikan fungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan arsitektur pembagi desimal untuk instrumen pengukur frekuensi dan jam digital.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan keluaran QA digit satuan ke clock digit puluhan sehingga digit puluhan berputar terlalu cepat.</p>
   </details>
-
   <details>
-  <summary><h3>F. Pertanyaan terbuka terkait synchronous counter</h3></summary>
-
+  <summary><h3>E. Pengaruh Glitch Reset pada Pencacah Dekade Asinkron</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian batas keabsahan uraian tentang synchronous counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil synchronous counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 9.E, pembaca mampu menjelaskan dan menerapkan pengaruh glitch reset pada pencacah dekade asinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait synchronous counter dalam batas keabsahan uraian tentang synchronous counter</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kemunculan spike 1010 yang sangat singkat</li>
+    <li>keterbatasan kecepatan pencacah BCD ripple</li>
+    <li>bahaya membaca keluaran menggunakan logic analyzer atau mikrokontroler saat transisi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (synchronous counter) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang synchronous counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Spike reset 1010 adalah pulsa sangat sempit (puluhan ns) pada jalur reset dan keluaran MSB/QB yang timbul sesaat sebelum pencacah dekade ripple kembali ke 0000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel kebenaran mendahului penyederhanaan rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Karena reset dipicu oleh kemunculan sesaat keadaan 1010, pulsa glitch muncul pada jalur reset dan keluaran QB/QD setiap sepuluh pulsa clock. Jika nilai BCD dikirim ke pengemudi tampilan 7-segmen, mata manusia tidak menangkap kilatan puluhan nanodetik tersebut, tetapi rangkaian digital berkecepatan tinggi dapat salah membacanya. Rujukan: (Texas Instruments, 1988; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem multiplexer memilih satu dari banyak masukan diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Uraikan mengapa pencacah BCD sinkron (seperti SN74HC160/162) menggantikan pencacah BCD ripple pada instrumen frekuensi tinggi modern.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang synchronous counter. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model synchronous counter") dan subbab berikutnya ("Sintesis sementara mengenai synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sirkuit latch tambahan untuk pembekuan tampilan (dibahas singkat di Bab 19).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi alasan logis perpindahan dari Bab 9 (BCD Asinkron) ke Bab 10 (BCD Sinkron).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan sinyal reset 1010 pada SN74LS90A untuk langsung memicu interrupt prosesor tanpa pengondisian.</p>
   </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai synchronous counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian batas keabsahan uraian tentang synchronous counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil synchronous counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai synchronous counter dalam batas keabsahan uraian tentang synchronous counter</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; dimensi hitung terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — synchronous counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang synchronous counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem peta Karnaugh menyederhanakan ekspresi Boolean diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang synchronous counter. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang synchronous counter untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang BCD counter". Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem encoder dan decoder saling berkebalikan fungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Batas keabsahan uraian tentang BCD counter</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian BCD counter dan kedudukannya dalam bab ini; Penerapan BCD counter pada kasus nyata; Batas keabsahan dan kegagalan model BCD counter; Salah tafsir yang lazim mengenai BCD counter. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang BCD counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: BCD Counter Sinkron dan Pembentukan Digit Jam/Penghitung</h2></summary>
+<p><strong>Catatan:</strong> Membahas desain pencacah dekade sinkron, IC SN74HC160/162, serta perakitan sistem penghitung multi-digit bebas glitch.</p>
   <details>
-  <summary><h3>A. Pengertian BCD counter dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Tabel Keadaan dan Persamaan Eksitasi BCD Sinkron</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian batas keabsahan uraian tentang BCD counter. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang BCD counter.</p>
-
+  <p>Setelah menyelesaikan subbab 10.A, pembaca mampu menjelaskan dan menerapkan tabel keadaan dan persamaan eksitasi bcd sinkron secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian BCD counter dalam batas keabsahan uraian tentang BCD counter</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Transisi wajib 0000 sampai 1001 lalu kembali ke 0000</li>
+    <li>kondisi don't-care untuk 1010–1111</li>
+    <li>persamaan toggle T0 = 1, T1 = Q0·Q3', T2 = Q0·Q1, T3 = Q0·Q1·Q2 + Q0·Q3</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (BCD counter) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang BCD counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Persamaan toggle BCD sinkron hasil peta Karnaugh adalah T0 = 1, T1 = Q0·Q3', T2 = Q0·Q1, dan T3 = Q0·Q1·Q2 + Q0·Q3, memaksa transisi langsung 1001→0000.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pada pencacah BCD sinkron, transisi 1001 (9) → 0000 (0) dijadwalkan langsung pada tepi clock ke-10 tanpa melewati keadaan palsu 1010. Persamaan toggle flip-flop yang diperoleh dari peta Karnaugh adalah T0 = 1, T1 = Q0·Q3', T2 = Q0·Q1, dan T3 = Q0·Q1·Q2 + Q0·Q3. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang BCD counter yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem NAND dan NOR adalah gerbang universal diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Buktikan dengan substitusi nilai bahwa pada keadaan 1001 (Q3=1, Q2=0, Q1=0, Q0=1), persamaan di atas menghasilkan T0=1, T1=0, T2=0, T3=1 sehingga keadaan berikutnya tepat 0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang BCD counter. Ruang subbab berikutnya ("Penerapan BCD counter pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada arsitektur sinkron modulus-10 (BCD 8421).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, BCD counter meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang BCD counter. Ke depan, hasilnya diteruskan ke "Penerapan BCD counter pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem tabel kebenaran mendahului penyederhanaan rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan BCD counter pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian batas keabsahan uraian tentang BCD counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok BCD counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan BCD counter pada kasus nyata dalam batas keabsahan uraian tentang BCD counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti BCD counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — BCD counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang BCD counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur BCD counter diringkas oleh pakem kelompok berikut: encoder dan decoder saling berkebalikan fungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi BCD counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus BCD counter dari awal sampai akhir: rumusan soal, penerapan pakem tabel kebenaran mendahului penyederhanaan rangkaian pada BCD counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data BCD counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang BCD counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang BCD counter. Ruang subbab sebelumnya ("Pengertian BCD counter dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian BCD counter dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem multiplexer memilih satu dari banyak masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil BCD counter sebagai bahan mentahnya.</p>
-
+  <p>Menghapus masalah glitch reset 1010 yang sebelumnya diulas pada Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada BCD counter rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang BCD counter. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem encoder dan decoder saling berkebalikan fungsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan suku Q3' pada persamaan T1 sehingga setelah angka 9 (1001) rangkaian malah melompat ke 1010.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model BCD counter</h3></summary>
-
+  <summary><h3>B. Arsitektur dan Pemakaian IC SN74HC160 / SN74HC162</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian batas keabsahan uraian tentang BCD counter. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang BCD counter.</p>
-
+  <p>Setelah menyelesaikan subbab 10.B, pembaca mampu menjelaskan dan menerapkan arsitektur dan pemakaian ic sn74hc160 / sn74hc162 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam batas keabsahan uraian tentang BCD counter</li>
-    <li>Pokok kegagalan model BCD counter pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kesamaan pinout dengan SN74HC161</li>
+    <li>perbedaan reset asinkron (160) vs reset sinkron (162)</li>
+    <li>pembangkitan RCO tepat pada angka 9 (1001) saat ENT = 1</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — BCD counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang BCD counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>SN74HC160 (reset asinkron) dan SN74HC162 (reset sinkron) memiliki pinout identik dengan SN74HC161, tetapi membangkitkan RCO = HIGH tepat pada hitungan 9 (1001) saat ENT = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Keluarga SN74HC160 (reset asinkron) dan SN74HC162 (reset sinkron) adalah versi dekade (BCD) dari SN74HC161 dengan susunan pin yang identik. Pada kedua IC ini, keluaran RCO berubah menjadi HIGH tepat ketika cacahan mencapai 1001 (9) dan ENT bernilai HIGH, sehingga siap meneruskan carry ke digit berikutnya. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang BCD counter yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan nilai RCO saat hitungan = 1001 versus 1111 antara SN74HC160 dan SN74HC161 dalam satu tabel ringkas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang BCD counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan BCD counter pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pencacah BCD dua arah (seperti SN74HC190/192) selain sebagai catatan kaki.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan BCD counter pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem peta Karnaugh menyederhanakan ekspresi Boolean dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai BCD counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian batas keabsahan uraian tentang BCD counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok BCD counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai BCD counter dalam batas keabsahan uraian tentang BCD counter</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti BCD counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — BCD counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang BCD counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur BCD counter diringkas oleh pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi BCD counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus BCD counter dari awal sampai akhir: rumusan soal, penerapan pakem peta Karnaugh menyederhanakan ekspresi Boolean pada BCD counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data BCD counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang BCD counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang BCD counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model BCD counter") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem encoder dan decoder saling berkebalikan fungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil BCD counter sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan secara langsung keterampilan pengawatan SN74HC161 (Bab 6) ke sistem angka desimal.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada BCD counter rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang BCD counter. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAND dan NOR adalah gerbang universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan SN74HC161 (biner) sebagai pengganti langsung SN74HC160 (BCD) sehingga tampilan 7-segmen memunculkan simbol aneh setelah angka 9.</p>
   </details>
-
   <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan BCD counter</h3></summary>
-
+  <summary><h3>C. Kaskade Multi-Digit BCD Sinkron dengan RCO</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian batas keabsahan uraian tentang BCD counter. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang BCD counter.</p>
-
+  <p>Setelah menyelesaikan subbab 10.C, pembaca mampu menjelaskan dan menerapkan kaskade multi-digit bcd sinkron dengan rco secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan BCD counter dalam batas keabsahan uraian tentang BCD counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Semua digit berbagi satu jalur CLK global</li>
+    <li>RCO digit satuan ke ENT digit puluhan</li>
+    <li>RCO digit puluhan ke ENT digit ratusan</li>
+    <li>kaskade 4 digit (0000–9999)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — BCD counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang BCD counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kaskade multi-digit BCD sinkron membagi satu clock global ke semua digit dan meneruskan carry melalui pasangan pin RCO→ENT serta sinyal enable global ENP.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel kebenaran mendahului penyederhanaan rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Dalam kaskade dekade sinkron, seluruh IC menerima clock secara paralel. Digit puluhan hanya bertambah ketika RCO satuan bernilai HIGH (yakni saat satuan = 9 dan enable aktif), sedangkan digit ratusan bertambah ketika RCO satuan dan puluhan bersama-sama aktif melalui sambungan look-ahead ENP/ENT. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang BCD counter yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem multiplexer memilih satu dari banyak masukan diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Verifikasi apa yang terjadi pada transisi 0099 → 0100 pada kaskade 4-digit SN74HC160: pastikan hanya satu tepi clock yang menaikkan digit ratusan tanpa loncatan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang BCD counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai BCD counter") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada rangkaian penghitung desimal standar 0–9999.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi jantung dari pengukur frekuensi digital, stopwatch, dan counter produksi pabrik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada BCD counter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tabel kebenaran mendahului penyederhanaan rangkaian); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa menggabungkan sinyal enable global (ENP) sehingga digit ketiga ikut berdetak setiap kali digit kedua bernilai 9 terlepas dari digit pertama.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam BCD counter</h3></summary>
-
+  <summary><h3>D. Penggabungan dengan Pembagi Prescaler dan Jam Digital</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian batas keabsahan uraian tentang BCD counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok BCD counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 10.D, pembaca mampu menjelaskan dan menerapkan penggabungan dengan pembagi prescaler dan jam digital secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam BCD counter dalam batas keabsahan uraian tentang BCD counter</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Pembagian sinyal 1 kHz atau 100 Hz menuju 1 Hz memakai beberapa SN74HC160</li>
+    <li>arsitektur pemrosesan pulsa detik menuju tampilan</li>
+    <li>stabilitas osilator kuarsa</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti BCD counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — BCD counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang BCD counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Prescaler dekade membagi frekuensi oleh pangkat 10 (10^m), misalnya tiga buah SN74HC160 menurunkan osilator 1 kHz menjadi pulsa presisi 1 Hz.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur BCD counter diringkas oleh pakem kelompok berikut: encoder dan decoder saling berkebalikan fungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi BCD counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tiga buah SN74HC160 yang dikaskade membagi frekuensi secara tepat sebesar 10 × 10 × 10 = 1.000, mengubah clock referensi kristal 1 kHz menjadi pulsa presisi 1 Hz untuk sistem pencacah detik atau stopwatch digital berketelitian tinggi. Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus BCD counter dari awal sampai akhir: rumusan soal, penerapan pakem multiplexer memilih satu dari banyak masukan pada BCD counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data BCD counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang BCD counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung jumlah IC BCD sinkron yang diperlukan untuk menurunkan clock osilator 1 MHz menjadi pulsa tepat 1 Hz dan tentukan arus diam total (ICC maks = 80 µA per IC).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang BCD counter. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak merancang rangkaian pemotong 60 detik/menit berbasis counter modulus-N custom di luar cakupan buku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang BCD counter untuk dipakai pada bab berikutnya, "Mekanisme di balik synchronous counter". Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem peta Karnaugh menyederhanakan ekspresi Boolean; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil BCD counter sebagai bahan mentahnya.</p>
-
+  <p>Menutup bagian pertama buku (Counter, Bab 1–10) sebelum beralih ke bagian kedua (Shift Register, Bab 11–16).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan clock RC tidak stabil sebagai referensi waktu jam digital sehingga akurasi meleset beberapa menit per hari.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Penanganan Keadaan Tak Terpakai (Lock-Up Prevention)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 10.E, pembaca mampu menjelaskan dan menerapkan penanganan keadaan tak terpakai (lock-up prevention) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Apa yang terjadi jika derau/power-on mendorong BCD sinkron ke 1010–1111</li>
+    <li>verifikasi jalur pemulihan otomatis (self-correcting) dari persamaan Bab 10A</li>
+    <li>pentingnya Power-On Reset</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Self-correcting counter menjamin setiap keadaan tak terpakai (1010–1111 pada BCD) selalu kembali masuk ke siklus sah 0–9 tanpa terjebak dalam lock-up.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Salah satu keunggulan desain pencacah sinkron adalah kemampuannya keluar dari keadaan tak sah (1010–1111) bila derau listrik sempat menyusup. Memeriksa persamaan eksitasi terhadap semua 6 keadaan don't-care memastikan pencacah selalu kembali ke lintasan sah 0–9 dalam beberapa siklus clock dan tidak terjebak dalam siklus mati (lock-up). Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Telusuri lintasan pemulihan keadaan 1010, 1011, 1100, 1101, 1110, dan 1111 menggunakan persamaan Bab 10A untuk membuktikan seluruhnya kembali masuk ke rentang 0–9.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membatasi analisis pada verifikasi keadaan tak terpakai BCD 8421.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menambah keandalan sistem di lingkungan industri berderau tinggi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kondisi don't-care peta Karnaugh disederhanakan tanpa pernah memeriksa apakah terbentuk siklus tertutup palsu.</p>
+  </details>
+  <details>
+  <summary><h3>F. Ringkasan Komparatif Arsitektur Counter (Bab 1–10)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 10.F, pembaca mampu menjelaskan dan menerapkan ringkasan komparatif arsitektur counter (bab 1–10) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan ripple biner, sinkron biner, up/down sinkron, BCD ripple, dan BCD sinkron</li>
+    <li>kriteria pemilihan cepat berdasarkan kecepatan, pin, dan konsumsi daya</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks seleksi arsitektur counter menimbang tiga sumbu: kecepatan &amp; bebas glitch (sinkron), efisiensi daya prescaler (ripple), dan tampilan manusia langsung (BCD).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Memilih pencacah yang tepat berarti menyeimbangkan tiga sumbu utama: kecepatan/bebas-glitch (sinkron menang), kesederhanaan/daya rendah (ripple memadai untuk prescaler), dan antarmuka manusia (BCD langsung mendukung tampilan desimal 7-segmen). Rujukan: (Mano &amp; Ciletti, 2018; Texas Instruments, 2003).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pilih satu arsitektur pencacah paling tepat dan jelaskan alasannya untuk masing-masing: (1) stopwatch 0,01 detik, (2) pembagi frekuensi kristal RF, (3) pemantau antrean dua pintu.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya merangkum arsitektur yang berada di dalam cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan penutup bagian Counter menuju bagian Shift Register yang dimulai pada Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih arsitektur tanpa terlebih dahulu mengecek apakah keluaran akan didekode secara paralel atau hanya diambil sebagai frekuensi tunggal.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 11: Mekanisme di balik synchronous counter</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian synchronous counter dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung synchronous counter; Penerapan synchronous counter pada kasus nyata; Sejarah singkat pemahaman tentang synchronous counter. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik synchronous counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Shift Register SISO (Serial-In Serial-Out)</h2></summary>
+<p><strong>Catatan:</strong> Membahas konsep pergeseran data bit demi bit pada rantai flip-flop D serta fungsi tunda waktu digital dan buffer serial.</p>
   <details>
-  <summary><h3>A. Pengertian synchronous counter dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Struktur Rantai Flip-Flop D pada SISO</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian mekanisme di balik synchronous counter. Pada akhir subbab, pembaca sanggup membedakan synchronous counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik synchronous counter.</p>
-
+  <p>Setelah menyelesaikan subbab 11.A, pembaca mampu menjelaskan dan menerapkan struktur rantai flip-flop d pada siso secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian synchronous counter dalam mekanisme di balik synchronous counter</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Koneksi seri Q0 → D1, Q1 → D2, Q2 → D3</li>
+    <li>distribusi clock bersama</li>
+    <li>arah geser kanan (LSB ke MSB atau sebaliknya)</li>
+    <li>kebutuhan pin minimal</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rantai SISO n-bit menyambungkan Q tahap k ke D tahap k+1 dengan clock bersama. Setiap tepi aktif clock menggeser seluruh bit satu posisi tanpa merusak urutan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Shift register SISO n-bit tersusun dari n buah flip-flop D yang berbagi satu sinyal clock. Keluaran Q tahap ke-k disambungkan langsung ke masukan D tahap ke-(k+1). Pada setiap tepi aktif clock, seluruh bit berpindah serentak satu posisi ke kanan tanpa mengganggu tatanan bit lainnya. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel kebenaran mendahului penyederhanaan rangkaian diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Telusuri isi register 4-bit (awalnya 0000) selama 8 pulsa clock ketika urutan bit serial 1, 0, 1, 1 dimasukkan mulai dari tepi pertama hingga keluar sepenuhnya di Q3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik synchronous counter. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada topologi geser satu arah (unidirectional); geser dua arah dibahas di Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, synchronous counter meletakkan bekal bagi seluruh rangkaian mekanisme di balik synchronous counter. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem encoder dan decoder saling berkebalikan fungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung synchronous counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian mekanisme di balik synchronous counter. Pada akhir subbab, pembaca sanggup membedakan synchronous counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik synchronous counter.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik synchronous counter</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung synchronous counter pada subbab ini</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti synchronous counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur synchronous counter diringkas oleh pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi synchronous counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus synchronous counter dari awal sampai akhir: rumusan soal, penerapan pakem encoder dan decoder saling berkebalikan fungsi pada synchronous counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data synchronous counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang synchronous counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik synchronous counter. Ruang subbab sebelumnya ("Pengertian synchronous counter dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan synchronous counter pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian synchronous counter dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan synchronous counter pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem tabel kebenaran mendahului penyederhanaan rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil synchronous counter sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan synchronous counter pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian mekanisme di balik synchronous counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai synchronous counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan synchronous counter pada kasus nyata dalam mekanisme di balik synchronous counter</li>
-    <li>Kerangka: flip-flop menyimpan satu bit; register dan counter dibangun darinya; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem NAND dan NOR adalah gerbang universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik synchronous counter. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung synchronous counter") dan subbab berikutnya ("Sejarah singkat pemahaman tentang synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan mekanisme di balik synchronous counter dengan pakem hukum De Morgan menukar AND-OR lewat inversi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Membuka rangkaian bahasan empat topologi shift register (Bab 11–15).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada synchronous counter, kekeliruan khas pembaca adalah tertukar antara synchronous counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira keluaran Q3 sudah menampilkan bit pertama tepat pada tepi clock pertama padahal baru muncul setelah tepi ke-4.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang synchronous counter</h3></summary>
-
+  <summary><h3>B. Fungsi Tunda Waktu Digital (Time Delay Line)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian mekanisme di balik synchronous counter. Pada akhir subbab, pembaca sanggup membedakan synchronous counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik synchronous counter.</p>
-
+  <p>Setelah menyelesaikan subbab 11.B, pembaca mampu menjelaskan dan menerapkan fungsi tunda waktu digital (time delay line) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang synchronous counter dalam mekanisme di balik synchronous counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Persamaan t_delay = n × T_clk</li>
+    <li>presisi tunda berbasis kristal</li>
+    <li>keunggulan dibandingkan rangkaian tunda RC analog</li>
+    <li>penskalaan jumlah tahap</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (synchronous counter) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik synchronous counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Waktu tunda digital diskrit pada SISO memenuhi t_delay = n × T_clk (s atau µs), ditentukan eksak oleh jumlah tahap flip-flop n dan periode clock T_clk.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Karena sebuah bit yang masuk pada tahap pertama baru muncul di keluaran tahap terakhir setelah n tepi clock, register SISO berfungsi sebagai jalur tunda waktu diskrit yang sangat presisi sebesar t_delay = n × T_clk. Nilai tunda ini dapat diubah secara instan cukup dengan mengatur frekuensi clock. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem NAND dan NOR adalah gerbang universal diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung jumlah tahap register SISO yang dibutuhkan untuk menunda aliran data serial sebesar 16 µs ketika clock sistem bekerja pada frekuensi 500 kHz (T = 2 µs; n = 8 tahap).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik synchronous counter. Ruang subbab sebelumnya ("Penerapan synchronous counter pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sirkuit delay line analog berbasis LC atau elemen tunda gerbang DLL.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan synchronous counter pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem hukum De Morgan menukar AND-OR lewat inversi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjukkan pemanfaatan SISO yang paling umum dalam pemrosesan sinyal digital dan penyelarasan data.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menghitung bahwa 1 tahap pertama ikut memberi 1 periode clock tunda sehingga perhitungan n meleset satu bit.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam synchronous counter</h3></summary>
-
+  <summary><h3>C. Perbedaan Arah Geser: Shift-Right versus Shift-Left</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian mekanisme di balik synchronous counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok synchronous counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 11.C, pembaca mampu menjelaskan dan menerapkan perbedaan arah geser: shift-right versus shift-left secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam synchronous counter dalam mekanisme di balik synchronous counter</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Konvensi posisi MSB/LSB</li>
+    <li>efek pergeseran kanan (bagi 2 pada bilangan tak bertanda)</li>
+    <li>efek pergeseran kiri (kali 2 pada bilangan tak bertanda)</li>
+    <li>pengisian bit kosong (zero-fill)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti synchronous counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (synchronous counter) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik synchronous counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Logical shift right membagi bilangan biner tak bertanda oleh 2 (menggeser MSB menuju LSB), sedangkan logical shift left mengalikannya oleh 2 selama tidak terjadi overflow.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur synchronous counter diringkas oleh pakem kelompok berikut: tabel kebenaran mendahului penyederhanaan rangkaian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi synchronous counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Dalam aritmetika biner tak bertanda, menggeser pola bit satu posisi ke kanan (dari MSB ke LSB) setara dengan pembagian bilangan bulat oleh 2, sedangkan menggeser ke kiri setara dengan perkalian oleh 2 (selama tidak terjadi overflow). Bit kosong yang ditinggalkan diisi sesuai masukan serial. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus synchronous counter dari awal sampai akhir: rumusan soal, penerapan pakem hukum De Morgan menukar AND-OR lewat inversi pada synchronous counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data synchronous counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang synchronous counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Buktikan pergeseran kiri dan kanan pada pola 8-bit 00001100 (desimal 12): hasil geser kanan adalah 00000110 (6) dan hasil geser kiri adalah 00011000 (24).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik synchronous counter. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang synchronous counter") dan subbab berikutnya ("Sintesis sementara mengenai synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membatasi pada pergeseran logika (logical shift); pergeseran aritmetika bertanda (sign extension) tidak dibahas rinci.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem peta Karnaugh menyederhanakan ekspresi Boolean; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil synchronous counter sebagai bahan mentahnya.</p>
-
+  <p>Menjembatani struktur perangkat keras SISO dengan operasi manipulasi bit pada prosesor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar antara arah geser fisik pada skematik (kiri ke kanan) dengan arti matematis MSB menuju LSB.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai synchronous counter</h3></summary>
-
+  <summary><h3>D. Pelanggaran Timing Hold pada Rantai Flip-Flop Berkecepatan Tinggi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian mekanisme di balik synchronous counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai synchronous counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 11.D, pembaca mampu menjelaskan dan menerapkan pelanggaran timing hold pada rantai flip-flop berkecepatan tinggi secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai synchronous counter dalam mekanisme di balik synchronous counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Syarat tpd,ff + t_wire ≥ t_hold + t_skew</li>
+    <li>bahaya race-through (tembus dua tahap dalam satu clock)</li>
+    <li>mitigasi clock skew di papan PCB</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (synchronous counter) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik synchronous counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Syarat bebas hold-time violation pada rantai shift register adalah t_pd,ff(min) + t_wire ≥ t_hold + t_skew (ns). Pelanggaran memicu race-through dua tahap dalam satu siklus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: hukum De Morgan menukar AND-OR lewat inversi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Karena keluaran Q suatu flip-flop langsung tersambung ke pin D tahap berikutnya tanpa gerbang kombinasi di antara keduanya, jalur SISO sangat peka terhadap pelanggaran waktu hold (hold-time violation). Jika t_skew melampaui tpd,ff - t_hold, satu bit data dapat melompat dua tahap sekaligus pada satu tepi clock. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Evaluasi keamanan hold-time rantai SISO jika tpd,min flip-flop = 6 ns, t_hold = 4 ns, dan clock skew maksimum = 3 ns (margin = 6 - 4 - 3 = -1 ns; rawan race-through).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik synchronous counter. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Membatasi pada analisis batas hold-time digital; routing impedansi PCB dibahas pada rumpun Elektronika Frekuensi Tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik synchronous counter untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada ripple counter (asynchronous)". Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan mekanisme di balik synchronous counter dengan pakem peta Karnaugh menyederhanakan ekspresi Boolean; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan prinsip setup/hold dari buku Flip-Flop dengan kerentanan spesifik shift register.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa frekuensi maksimum (setup-time) dan menganggap jalur geser lambat pasti bebas dari kesalahan hold-time.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Penggunaan Register SISO sebagai Buffer Komunikasi Serial Sederhana</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 11.E, pembaca mampu menjelaskan dan menerapkan penggunaan register siso sebagai buffer komunikasi serial sederhana secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyelarasan frame data serial</li>
+    <li>perbandingan SISO dengan memori FIFO</li>
+    <li>pengosongan bit melalui pin reset /CLR</li>
+    <li>contoh penggunaan pada pengujian loop-back</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buffer serial SISO menahan jumlah bit tetap n secara berurutan tanpa logika alamat baca/tulis, berbeda dari memori FIFO sejati yang memiliki pointer independen.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dalam pengujian jalur komunikasi serial atau sinkronisasi antarmuka bit-stream, SISO bekerja sebagai buffer berurutan sederhana berukuran tetap tanpa mekanisme alamat baca/tulis. Berbeda dari FIFO sejati, semua bit pada SISO selalu bergerak serentak setiap kali clock aktif. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rancang prosedur pengujian loop-back 8-bit menggunakan dua shift register SISO untuk memastikan tidak ada bit yang terlewat pada laju 100 kbps.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas arsitektur UART lengkap atau memori FIFO berbasis SRAM dual-port.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan konteks sebelum memasuki konversi serial-ke-paralel (SIPO) pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan SISO untuk menampung data asinkron berkecepatan acak tanpa sinyal kendali clock bersama.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Besaran dan hubungan kunci pada ripple counter (asynchronous)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian ripple counter (asynchronous) dan kedudukannya dalam bab ini; Penerapan ripple counter (asynchronous) pada kasus nyata; Batas keabsahan dan kegagalan model ripple counter (asynchronous); Sejarah singkat pemahaman tentang ripple counter (asynchronous). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada ripple counter (asynchronous) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Shift Register SIPO (Serial-In Parallel-Out) dan SN74HC595</h2></summary>
+<p><strong>Catatan:</strong> Membahas konversi data serial menjadi paralel menggunakan arsitektur SIPO beserta panduan praktis IC SN74HC595.</p>
   <details>
-  <summary><h3>A. Pengertian ripple counter (asynchronous) dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Prinsip Kerja Konversi Serial ke Paralel</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian besaran dan hubungan kunci pada ripple counter (asynchronous). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ripple counter (asynchronous) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 12.A, pembaca mampu menjelaskan dan menerapkan prinsip kerja konversi serial ke paralel secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian ripple counter (asynchronous) dalam besaran dan hubungan kunci pada ripple counter (asynchronous)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Masukan serial tunggal menuju keluaran n-bit simultan</li>
+    <li>kebutuhan n pulsa clock untuk memuat 1 byte</li>
+    <li>isu tampilan berkedip (flicker) saat tidak ada latch keluaran</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ripple counter (asynchronous) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — ripple counter (asynchronous) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ripple counter (asynchronous). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Register SIPO memuat n bit data satu per satu secara serial lalu menampilkan seluruh bit secara paralel di pin keluaran Q0–Q_(n-1) setelah n tepi clock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ripple counter (asynchronous) bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ripple counter (asynchronous) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Shift register SIPO mengambil satu bit data serial setiap tepi aktif clock dan menampilkan seluruh isi tahap Q0–Q_(n-1) secara paralel melalui pin keluaran. Apabila keluaran paralel langsung terhubung ke beban (misalnya LED atau relai) tanpa latch penyangga, beban akan melihat bit bergeser melintas selama proses pemuatan berlangsung. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada ripple counter (asynchronous) diambil kasus yang memuat ripple counter (asynchronous), lalu ripple counter (asynchronous) dikerjakan mengikuti pakem encoder dan decoder saling berkebalikan fungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ripple counter (asynchronous) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ripple counter (asynchronous) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jelaskan perubahan status 8 LED yang terhubung ke SIPO tanpa latch selama pengiriman byte 10100101 secara serial bit demi bit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ripple counter (asynchronous) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan ripple counter (asynchronous) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada konsep dasar SIPO sebelum menambahkan register penyimpanan terpisah pada subbab B.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ripple counter (asynchronous) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada ripple counter (asynchronous). Ke depan, hasilnya diteruskan ke "Penerapan ripple counter (asynchronous) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada ripple counter (asynchronous) dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan ripple counter (asynchronous) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian besaran dan hubungan kunci pada ripple counter (asynchronous). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ripple counter (asynchronous) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan ripple counter (asynchronous) pada kasus nyata dalam besaran dan hubungan kunci pada ripple counter (asynchronous)</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ripple counter (asynchronous) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — ripple counter (asynchronous) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ripple counter (asynchronous). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ripple counter (asynchronous) diringkas oleh pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ripple counter (asynchronous) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ripple counter (asynchronous) dari awal sampai akhir: rumusan soal, penerapan pakem peta Karnaugh menyederhanakan ekspresi Boolean pada ripple counter (asynchronous), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ripple counter (asynchronous) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ripple counter (asynchronous) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada ripple counter (asynchronous). Ruang subbab sebelumnya ("Pengertian ripple counter (asynchronous) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian ripple counter (asynchronous) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model ripple counter (asynchronous)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem encoder dan decoder saling berkebalikan fungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ripple counter (asynchronous) sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan mengapa industri lebih menyukai SN74HC595 (ber-latch) dibandingkan 74HC164 (tanpa latch) untuk penggerak keluaran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ripple counter (asynchronous) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada ripple counter (asynchronous). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem NAND dan NOR adalah gerbang universal, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira keluaran paralel pada SIPO murni otomatis menunggu hingga 8 bit selesai dikirim sebelum berubah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model ripple counter (asynchronous)</h3></summary>
-
+  <summary><h3>B. Arsitektur Dual-Register pada IC SN74HC595</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian besaran dan hubungan kunci pada ripple counter (asynchronous). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ripple counter (asynchronous) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 12.B, pembaca mampu menjelaskan dan menerapkan arsitektur dual-register pada ic sn74hc595 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada ripple counter (asynchronous)</li>
-    <li>Pokok kegagalan model ripple counter (asynchronous) pada subbab ini</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; dimensi hitung terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Datasheet TI SN74HC595 (SCLS041J, Rev. J)</li>
+    <li>tegangan 2–6 V</li>
+    <li>ICC maks 80 µA</li>
+    <li>pemisahan 8-bit shift register (SRCLK) dan 8-bit storage/latch register (RCLK)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ripple counter (asynchronous), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — ripple counter (asynchronous) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada ripple counter (asynchronous), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>SN74HC595 (TI SCLS041J) memisahkan 8-bit shift register (clock SRCLK) dan 8-bit storage/latch register (clock RCLK), VCC 2–6 V, I_CC maks 80 µA, f_max 25 MHz @ 4,5 V.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ripple counter (asynchronous).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ripple counter (asynchronous), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Menurut datasheet TI SN74HC595 (SCLS041J), IC ini mengintegrasikan dua register 8-bit terpisah: shift register yang digerakkan oleh tepi naik SRCLK dan storage (latch) register yang digerakkan oleh tepi naik RCLK. Pemisahan ini memungkinkan data serial baru digeser di latar belakang sementara keluaran QA–QH tetap stabil bebas kedipan. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada ripple counter (asynchronous) yang memuat ripple counter (asynchronous): diketahui dan ditanyakan ditulis lebih dulu, pakem multiplexer memilih satu dari banyak masukan diterapkan pada ripple counter (asynchronous) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ripple counter (asynchronous) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ripple counter (asynchronous), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Susun urutan sinyal pada pin SER, SRCLK, dan RCLK untuk menampilkan byte 0xA5 (10100101) pada keluaran QA–QH tanpa mengganggu tampilan sebelumnya selama 8 pulsa SRCLK.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada ripple counter (asynchronous). Ruang subbab sebelumnya ("Penerapan ripple counter (asynchronous) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Angka spesifikasi mengacu pada VCC = 4,5–5 V (arus keluaran ±6 mA pada 4,5 V, frekuensi geser 25 MHz tipikal).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan ripple counter (asynchronous) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ripple counter (asynchronous)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem tabel kebenaran mendahului penyederhanaan rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi inti implementasi penghemat pin I/O mikrokontroler pada Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan pin SRCLK dan RCLK menjadi satu kabel clock yang sama sehingga menghilangkan keuntungan latch penyangga.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang ripple counter (asynchronous)</h3></summary>
-
+  <summary><h3>C. Kendali Reset (/SRCLR) dan Keluaran Tri-State (/OE)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian besaran dan hubungan kunci pada ripple counter (asynchronous). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ripple counter (asynchronous) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 12.C, pembaca mampu menjelaskan dan menerapkan kendali reset (/srclr) dan keluaran tri-state (/oe) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ripple counter (asynchronous) dalam besaran dan hubungan kunci pada ripple counter (asynchronous)</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pin /SRCLR aktif-rendah yang hanya mengosongkan shift register (bukan storage register)</li>
+    <li>pin /OE aktif-rendah untuk mode high-impedance (Hi-Z)</li>
+    <li>aplikasi peredupan PWM</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ripple counter (asynchronous) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — ripple counter (asynchronous) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada ripple counter (asynchronous). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pin /SRCLR (aktif-rendah) hanya mengosongkan shift register internal, sedangkan /OE (aktif-rendah) mengubah keluaran QA–QH ke impedansi tinggi (Hi-Z) tanpa menghapus memori.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ripple counter (asynchronous) bertumpu pada pakem kelompok ini: NAND dan NOR adalah gerbang universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ripple counter (asynchronous) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pin /SRCLR pada SN74HC595 hanya mereset shift register internal, sehingga keluaran QA–QH baru ikut menjadi nol setelah tepi naik RCLK diberikan. Sementara itu, pin /OE (Output Enable aktif-rendah) mengubah seluruh keluaran QA–QH menjadi impedansi tinggi (Hi-Z) tanpa menghapus isi memori internal. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada ripple counter (asynchronous) diambil kasus yang memuat ripple counter (asynchronous), lalu ripple counter (asynchronous) dikerjakan mengikuti pakem peta Karnaugh menyederhanakan ekspresi Boolean sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ripple counter (asynchronous) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ripple counter (asynchronous) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Buat tabel efek untuk keempat kombinasi (/SRCLR, /OE) terhadap isi shift register, isi storage register, dan keadaan fisik pin QA–QH.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini besaran dan hubungan kunci pada ripple counter (asynchronous) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model ripple counter (asynchronous)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup pemakaian driver arus besar seperti ULN2803 selain sebagai catatan ekspansi beban.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model ripple counter (asynchronous)" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam ripple counter (asynchronous)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada ripple counter (asynchronous) dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memastikan desain daya aman saat sistem baru menyala (Power-On) agar keluaran tidak mengaktifkan beban secara tidak sengaja.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menarik pin /SRCLR ke LOW lalu heran karena nilai lama di keluaran QA–QH masih tetap menyala.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam ripple counter (asynchronous)</h3></summary>
-
+  <summary><h3>D. Kaskade Multi-IC SN74HC595 Menggunakan Pin QH'</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian besaran dan hubungan kunci pada ripple counter (asynchronous). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ripple counter (asynchronous) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 12.D, pembaca mampu menjelaskan dan menerapkan kaskade multi-ic sn74hc595 menggunakan pin qh' secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam ripple counter (asynchronous) dalam besaran dan hubungan kunci pada ripple counter (asynchronous)</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Fungsi keluaran serial QH' (bukan QH yang melewati tri-state)</li>
+    <li>penyambungan QH' IC1 ke SER IC2</li>
+    <li>pembagian jalur SRCLK, RCLK, dan /OE bersama</li>
+    <li>ekspansi 16, 24, hingga 32 bit</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ripple counter (asynchronous) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — ripple counter (asynchronous) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada ripple counter (asynchronous), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pin QH' adalah keluaran serial langsung dari tahap ke-8 shift register (sebelum latch dan tri-state), dipakai untuk kaskade ke pin SER SN74HC595 berikutnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ripple counter (asynchronous) diringkas oleh pakem kelompok berikut: encoder dan decoder saling berkebalikan fungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ripple counter (asynchronous) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pin QH' pada SN74HC595 mengeluarkan data langsung dari tahap ke-8 shift register (sebelum storage register dan sebelum gerbang tri-state /OE). Saat dikaskade, QH' IC pertama dihubungkan ke pin SER IC kedua, sedangkan SRCLK, RCLK, dan /OE diikat paralel. Data dikirim dari byte terjauh terlebih dahulu (MSB-first atau sesuai urutan papan). Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ripple counter (asynchronous) dari awal sampai akhir: rumusan soal, penerapan pakem NAND dan NOR adalah gerbang universal pada ripple counter (asynchronous), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ripple counter (asynchronous) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ripple counter (asynchronous) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tentukan urutan pengiriman 24 bit (3 byte: B1, B2, B3) untuk 3 buah SN74HC595 yang dikaskade agar B1 tampil di IC1, B2 di IC2, dan B3 di IC3 setelah satu pulsa RCLK.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada ripple counter (asynchronous). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas arus fan-out SRCLK/RCLK menjadi perhatian bila kaskade melebihi 8–10 IC tanpa buffer clock.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ripple counter (asynchronous)" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada ripple counter (asynchronous) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami BCD counter". Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem peta Karnaugh menyederhanakan ekspresi Boolean; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ripple counter (asynchronous) sebagai bahan mentahnya.</p>
-
+  <p>Memperluas kontrol hanya dengan 3 pin mikrokontroler menjadi puluhan keluaran digital.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan pin keluaran paralel QH (yang melalui latch) ke SER IC berikutnya sehingga data terlambat 1 siklus latch.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Perhitungan Anggaran Arus Total pada Penggerak LED SN74HC595</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 12.E, pembaca mampu menjelaskan dan menerapkan perhitungan anggaran arus total pada penggerak led sn74hc595 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Batas arus per pin (±6 mA rekomendasi pada 4,5 V, ±35 mA maks absolut)</li>
+    <li>batas total arus pin VCC/GND (±70 mA absolut pada SN74HC595)</li>
+    <li>pemilihan resistor seri LED</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menurut TI SCLS041J, arus keluaran rated SN74HC595 adalah ±6 mA pada 4,5 V, arus kontinu absolut per pin ±35 mA, dan batas arus total pin VCC/GND ±70 mA.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Walaupun datasheet mencantumkan arus kontinu absolut per pin sebesar ±35 mA, batas arus total yang mengalir melalui pin VCC atau GND SN74HC595 dibatasi maksimum ±70 mA. Oleh karena itu, ketika menggerakkan 8 LED menyala bersamaan, arus per LED harus dijaga di kisaran 4 mA hingga 6 mA (total 32–48 mA) agar tetap aman. Rujukan: (Texas Instruments, 2021; Mano &amp; Ciletti, 2018).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung nilai resistor seri minimum untuk 8 LED merah (Vf = 2,0 V) yang ditenagai SN74HC595 pada VCC = 5,0 V dengan target arus total 40 mA (5 mA per LED → R = (5,0 - 2,0) / 0,005 = 600 Ω, gunakan 620 Ω standar).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merujuk nilai Absolute Maximum Ratings dan Recommended Operating Conditions TI SCLS041J.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kerusakan permanen IC saat seluruh 8 keluaran aktif secara bersamaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung resistor LED untuk 20 mA per kanal (total 160 mA) yang melampaui batas absolut pin VCC/GND 70 mA.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 13: Perbandingan pendekatan dalam memahami BCD counter</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui besaran penentu dan hubungan dasar BCD counter; Penerapan BCD counter pada kasus nyata; Pertanyaan terbuka terkait BCD counter; Sejarah singkat pemahaman tentang BCD counter. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami BCD counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Shift Register PISO (Parallel-In Serial-Out) dan SN74HC165</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan konversi data paralel menjadi aliran serial menggunakan PISO beserta studi datasheet IC SN74HC165.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar BCD counter</h3></summary>
-
+  <summary><h3>A. Prinsip Kerja Pemuatan Paralel dan Pergeseran Serial</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian perbandingan pendekatan dalam memahami BCD counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil BCD counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 13.A, pembaca mampu menjelaskan dan menerapkan prinsip kerja pemuatan paralel dan pergeseran serial secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami BCD counter</li>
-    <li>Pokok hubungan dasar BCD counter pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; dimensi hitung terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Jalur masukan paralel D0–D7</li>
+    <li>pemilih mode LOAD versus SHIFT</li>
+    <li>perpindahan bit berurutan menuju satu pin keluaran serial</li>
+    <li>efisiensi kabel transmisi jarak jauh</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — BCD counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami BCD counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Register PISO memuat n bit masukan paralel secara serentak ketika mode LOAD aktif, lalu menggeser bit keluar satu demi satu lewat satu pin serial pada mode SHIFT.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Shift register PISO menerima seluruh n bit data secara serentak ke dalam flip-flop internal ketika mode pemuatan (LOAD) aktif, kemudian memindahkannya keluar satu bit demi satu bit pada setiap tepi aktif clock saat mode geser (SHIFT) dipilih. Arsitektur ini memangkas n kabel sensor menjadi hanya 3 jalur kendali. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami BCD counter yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem encoder dan decoder saling berkebalikan fungsi diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan jumlah jalur pengawatan PCB yang dibutuhkan untuk membaca 24 sakelar batas mesin menggunakan kabel paralel langsung versus 3 buah PISO berkaskade.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami BCD counter. Ruang subbab berikutnya ("Penerapan BCD counter pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas antarmuka protokol diferensial jarak jauh seperti RS-485.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, BCD counter meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami BCD counter. Ke depan, hasilnya diteruskan ke "Penerapan BCD counter pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi pasangan pelengkap SIPO (Bab 12) dalam ekspansi I/O dua arah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada BCD counter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta Karnaugh menyederhanakan ekspresi Boolean); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira data paralel dapat langsung digeser keluar tanpa terlebih dahulu memberikan sinyal pemuatan (load).</p>
   </details>
-
   <details>
-  <summary><h3>B. Penerapan BCD counter pada kasus nyata</h3></summary>
-
+  <summary><h3>B. Arsitektur dan Pemetaan Pin IC SN74HC165</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian perbandingan pendekatan dalam memahami BCD counter. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami BCD counter.</p>
-
+  <p>Setelah menyelesaikan subbab 13.B, pembaca mampu menjelaskan dan menerapkan arsitektur dan pemetaan pin ic sn74hc165 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok penerapan BCD counter pada kasus nyata dalam perbandingan pendekatan dalam memahami BCD counter</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Datasheet TI SN74HC165 (SCLS116H)</li>
+    <li>pin paralel A–H</li>
+    <li>pin kontrol SH//LD aktif-rendah</li>
+    <li>pin CLK dan CLK INH</li>
+    <li>masukan serial SER</li>
+    <li>keluaran QH dan komplemen /QH</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: BCD counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (BCD counter) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami BCD counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>SN74HC165 (TI SCLS116H) memakai pin paralel A–H, kontrol SH//LD aktif-rendah (muat asinkron), clock CLK, pemblokir CLK INH, masukan SER, serta keluaran QH dan /QH.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada BCD counter bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal BCD counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>IC SN74HC165 (TI SCLS116H) adalah shift register PISO 8-bit yang bekerja pada 2 V–6 V. Saat pin SH//LD ditarik ke LOW, data paralel pada A–H langsung dimuat ke dalam register secara asinkron tanpa menunggu tepi clock. Saat SH//LD kembali HIGH, tepi naik CLK (ketika CLK INH = LOW) menggeser bit keluar melalui QH. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami BCD counter diambil kasus yang memuat BCD counter, lalu BCD counter dikerjakan mengikuti pakem peta Karnaugh menyederhanakan ekspresi Boolean sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data BCD counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga BCD counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tuliskan tabel fungsi pin kendali (SH//LD, CLK, CLK INH) SN74HC165 untuk kondisi: muat paralel asinkron, tahan (inhibit), dan geser kanan sinkron.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami BCD counter. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar BCD counter") dan subbab berikutnya ("Pertanyaan terbuka terkait BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada SN74HC165; perbandingan dengan SN74HC166 (muat sinkron) hanya sebagai catatan singkat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami BCD counter dengan pakem encoder dan decoder saling berkebalikan fungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyediakan solusi pembacaan banyak tombol dan sensor digital bagi mikrokontroler ber-pin terbatas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada BCD counter, kekeliruan khas pembaca adalah tertukar antara BCD counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan perbedaan antara SH//LD asinkron (165) dan /PE sinkron (166) saat menulis urutan pulsa firmware.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait BCD counter</h3></summary>
-
+  <summary><h3>C. Peran Pin CLK INH untuk Menghentikan Pergeseran Data</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian perbandingan pendekatan dalam memahami BCD counter. Pada akhir subbab, pembaca sanggup membedakan BCD counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami BCD counter.</p>
-
+  <p>Setelah menyelesaikan subbab 13.C, pembaca mampu menjelaskan dan menerapkan peran pin clk inh untuk menghentikan pergeseran data secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait BCD counter dalam perbandingan pendekatan dalam memahami BCD counter</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gerbang OR internal antara CLK dan CLK INH</li>
+    <li>penggunaan CLK INH untuk pembekuan pembacaan atau berbagi jalur clock SPI</li>
+    <li>aturan pencegahan tepi palsu saat transisi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — BCD counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami BCD counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pin CLK INH terhubung lewat gerbang OR internal ke CLK; menaikkan CLK INH ke HIGH membekukan pergeseran data tanpa menjadikan pin QH impedansi tinggi (Hi-Z).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Di dalam SN74HC165, pin CLK dan CLK INH dihubungkan ke sebuah gerbang OR internal sehingga tepi aktif hanya diteruskan bila CLK INH bernilai LOW. Fitur ini memungkinkan banyak perangkat berbagi jalur clock utama sambil memilih hanya satu blok register yang aktif digeser. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami BCD counter yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Gambarkan diagram pewaktuan saat pin CLK INH dinaikkan ke HIGH di tengah deretan 8 pulsa clock dan tunjukkan bahwa keluaran QH membeku pada bit terakhir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami BCD counter. Ruang subbab sebelumnya ("Penerapan BCD counter pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup antarmuka chip-select SPI dengan keluaran tri-state eksternal (SN74HC165 tidak memiliki pin /OE tri-state).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan BCD counter pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem multiplexer memilih satu dari banyak masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjelaskan keterbatasan dan keunggulan pengawatan bus bersama pada SN74HC165.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menaikkan CLK INH akan membuat keluaran QH menjadi impedansi tinggi (Hi-Z) padahal QH tetap aktif mendorong logika.</p>
   </details>
-
   <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang BCD counter</h3></summary>
-
+  <summary><h3>D. Kaskade Multi-IC SN74HC165 untuk Ekspansi Input</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian perbandingan pendekatan dalam memahami BCD counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai BCD counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Setelah menyelesaikan subbab 13.D, pembaca mampu menjelaskan dan menerapkan kaskade multi-ic sn74hc165 untuk ekspansi input secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang BCD counter dalam perbandingan pendekatan dalam memahami BCD counter</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; kerangka kerja terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+    <li>Penyambungan QH IC sebelumnya ke SER IC berikutnya</li>
+    <li>pengikatan paralel SH//LD, CLK, dan CLK INH</li>
+    <li>urutan bit yang pertama kali dibaca (H terlebih dahulu)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: BCD counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (BCD counter) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami BCD counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kaskade SN74HC165 menyambungkan keluaran QH IC terjauh ke masukan serial SER IC berikutnya sementara SH//LD, CLK, dan CLK INH dibagi bersama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada BCD counter bertumpu pada pakem kelompok ini: NAND dan NOR adalah gerbang universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal BCD counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membaca 16 atau 24 masukan paralel, pin keluaran QH dari IC yang paling jauh dihubungkan ke pin masukan serial SER pada IC berikutnya, sementara SH//LD, CLK, dan CLK INH digabung bersama. Saat satu pulsa SH//LD = LOW diberikan, semua IC menangkap masukan secara serentak sebelum digeser keluar berurutan. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami BCD counter diambil kasus yang memuat BCD counter, lalu BCD counter dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data BCD counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga BCD counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Rancang diagram pengawatan dua buah SN74HC165 untuk membaca 16 sakelar DIP beserta resistor pull-down 10 kΩ agar tidak ada pin A–H yang mengambang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami BCD counter. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait BCD counter") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penekanan pada arsitektur kaskade dan terminasi input CMOS yang aman.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami BCD counter dengan pakem peta Karnaugh menyederhanakan ekspresi Boolean; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi pasangan ekspansi output (SN74HC595) dan input (SN74HC165).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasang resistor pull-up atau pull-down pada masukan sakelar paralel CMOS sehingga bit yang terbaca berubah-ubah acak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam BCD counter</h3></summary>
-
+  <summary><h3>E. Pengurutan Bit (MSB-First vs LSB-First) dan Timing Bacaan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian perbandingan pendekatan dalam memahami BCD counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok BCD counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 13.E, pembaca mampu menjelaskan dan menerapkan pengurutan bit (msb-first vs lsb-first) dan timing bacaan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam BCD counter dalam perbandingan pendekatan dalam memahami BCD counter</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kapan pembacaan pin QH dilakukan (sebelum vs sesudah tepi naik CLK)</li>
+    <li>mengapa bit H sudah langsung muncul di QH tepat setelah SH//LD turun ke LOW</li>
+    <li>pencegahan kehilangan bit pertama</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (BCD counter) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami BCD counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tepat setelah pulsa SH//LD turun ke LOW dan kembali HIGH, bit H sudah muncul di pin QH sebelum tepi naik CLK pertama diberikan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Segera setelah SH//LD diturunkan ke LOW lalu dinaikkan ke HIGH, bit paralel H sudah langsung tersedia di keluaran QH sebelum pulsa clock pertama diberikan. Jika mikrokontroler memicu tepi naik CLK terlebih dahulu baru membaca QH, bit H akan langsung hilang tergeser oleh bit G. Rujukan: (Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami BCD counter yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel kebenaran mendahului penyederhanaan rangkaian diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tuliskan langkah baca 8-bit (pseudokode 5 baris) yang benar untuk SN74HC165 agar urutan bit H sampai A tertangkap lengkap tanpa bergeser satu posisi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami BCD counter. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang BCD counter") dan subbab berikutnya ("Sintesis sementara mengenai BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada urutan pewaktuan logika; implementasi kode SPI spesifik bergantung pada platform.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai BCD counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem multiplexer memilih satu dari banyak masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memastikan keselarasan antara lembar data perangkat keras dan logika pengambilan sampel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca bit pertama setelah memberikan tepi naik CLK pertama sehingga seluruh data yang terbaca tergeser 1 bit.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai BCD counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan BCD counter secara tepat dalam rangkaian perbandingan pendekatan dalam memahami BCD counter. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai BCD counter — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai BCD counter dalam perbandingan pendekatan dalam memahami BCD counter</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah BCD counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — BCD counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami BCD counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks BCD counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada BCD counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami BCD counter yang memuat BCD counter: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada BCD counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada BCD counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada BCD counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami BCD counter dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam BCD counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam BCD counter" sebagai bekal masuk; tanpa bekal itu, BCD counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami BCD counter untuk dipakai pada bab berikutnya, "Model teoretis untuk synchronous counter". Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem peta Karnaugh menyederhanakan ekspresi Boolean dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Model teoretis untuk synchronous counter</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian synchronous counter dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar synchronous counter; Mekanisme synchronous counter langkah demi langkah; Pertanyaan terbuka terkait synchronous counter. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk synchronous counter sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Shift Register PIPO (Parallel-In Parallel-Out) dan Register Data</h2></summary>
+<p><strong>Catatan:</strong> Mengulas arsitektur register pemuat paralel keluaran paralel serta fungsinya sebagai penyimpan kata data dan pipeline digital.</p>
   <details>
-  <summary><h3>A. Pengertian synchronous counter dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Struktur Dasar PIPO dan Perbandingan dengan Latch Transparan</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian model teoretis untuk synchronous counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil synchronous counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 14.A, pembaca mampu menjelaskan dan menerapkan struktur dasar pipo dan perbandingan dengan latch transparan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian synchronous counter dalam model teoretis untuk synchronous counter</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>N buah flip-flop D dengan clock bersama</li>
+    <li>tanpa jalur geser serial antar-tahap</li>
+    <li>pemicu tepi versus transparan berbasis level</li>
+    <li>kestabilan selama satu periode clock</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti synchronous counter sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (synchronous counter) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk synchronous counter umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Register PIPO berpemicu tepi (seperti 74HC374/574) hanya memperbarui keluaran paralel pada tepi aktif clock, berbeda dari latch transparan (74HC373) yang mengikuti D selama EN HIGH.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur synchronous counter diringkas oleh pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi synchronous counter pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Shift register PIPO pada hakikatnya adalah register data paralel n-bit yang memuat seluruh n bit masukan secara serentak pada tepi aktif clock dan langsung menampilkannya secara paralel pada keluaran Q0–Q_(n-1). Berbeda dari latch transparan (misalnya 74HC373), keluaran PIPO (seperti 74HC374/574) tidak pernah berubah di antara dua tepi aktif clock. Rujukan: (Harris &amp; Harris, 2007; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus synchronous counter dari awal sampai akhir: rumusan soal, penerapan pakem multiplexer memilih satu dari banyak masukan pada synchronous counter, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data synchronous counter yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang synchronous counter dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bandingkan perilaku keluaran 4-bit register PIPO berpemicu tepi versus latch transparan ketika data masukan berubah tiga kali selama satu pulsa clock bernilai HIGH.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk synchronous counter. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan terbatas pada register penyimpanan paralel sinkron standar.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, synchronous counter meletakkan bekal bagi seluruh rangkaian model teoretis untuk synchronous counter. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem hukum De Morgan menukar AND-OR lewat inversi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil synchronous counter sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar synchronous counter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian model teoretis untuk synchronous counter. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil synchronous counter dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam model teoretis untuk synchronous counter</li>
-    <li>Pokok hubungan dasar synchronous counter pada subbab ini</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: peta Karnaugh menyederhanakan ekspresi Boolean. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem multiplexer memilih satu dari banyak masukan diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk synchronous counter. Ruang subbab sebelumnya ("Pengertian synchronous counter dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme synchronous counter langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian synchronous counter dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme synchronous counter langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem hukum De Morgan menukar AND-OR lewat inversi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi spektrum empat topologi shift register (SISO, SIPO, PISO, PIPO).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada synchronous counter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (peta Karnaugh menyederhanakan ekspresi Boolean); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap register PIPO dan latch transparan dapat dipertukarkan begitu saja dalam jalur umpan balik sinkron.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mekanisme synchronous counter langkah demi langkah</h3></summary>
-
+  <summary><h3>B. Fungsi Load Enable (Hold) pada Register Paralel</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian model teoretis untuk synchronous counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok synchronous counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 14.B, pembaca mampu menjelaskan dan menerapkan fungsi load enable (hold) pada register paralel secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mekanisme synchronous counter langkah demi langkah dalam model teoretis untuk synchronous counter</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penambahan MUX 2:1 di depan setiap flip-flop D</li>
+    <li>pilihan antara data baru D_in (LOAD=1) atau nilai lama Q (LOAD=0)</li>
+    <li>keunggulan dibanding mematikan clock (clock gating)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sinyal load enable memakai MUX 2:1 di depan setiap flip-flop D (LOAD=1 memuat D_in, LOAD=0 mengumpan balik Q) untuk menahan nilai tanpa memutus jalur clock.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk menahan nilai lama tanpa harus menghentikan sinyal clock (yang berisiko memicu clock skew dan glitch), setiap flip-flop D dilengkapi multiplexer 2:1 internal. Saat LOAD = 1, data baru D_in masuk ke flip-flop; saat LOAD = 0, keluaran Q diumpan balik kembali ke masukan D untuk menjaga data tetap utuh. Rujukan: (Harris &amp; Harris, 2007; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Gambarkan diagram blok 1-bit sel register dengan sinyal LOAD enable dan tunjukkan jalur logika yang aktif ketika LOAD = 0 dan LOAD = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk synchronous counter. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar synchronous counter") dan subbab berikutnya ("Pertanyaan terbuka terkait synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas teknik low-power integrated clock gating (ICG) pada ASIC modern.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan model teoretis untuk synchronous counter dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga keutuhan metodologi desain sinkron yang sama seperti pin ENP/ENT pada SN74HC161.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada synchronous counter, kekeliruan khas pembaca adalah tertukar antara synchronous counter dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasang gerbang AND di jalur clock eksternal untuk menghentikan register sementara tanpa memperhatikan risiko glitch.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pertanyaan terbuka terkait synchronous counter</h3></summary>
-
+  <summary><h3>C. Peran Keluaran Tri-State pada Bus Data Bersama</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian model teoretis untuk synchronous counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok synchronous counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 14.C, pembaca mampu menjelaskan dan menerapkan peran keluaran tri-state pada bus data bersama secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait synchronous counter dalam model teoretis untuk synchronous counter</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Tiga kondisi keluaran: HIGH, LOW, dan impedansi tinggi (Hi-Z)</li>
+    <li>pin /OE untuk arbitrase bus</li>
+    <li>pencegahan bus contention (korsleting logika antara dua IC)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keluaran tri-state menyediakan tiga kondisi: HIGH, LOW, dan Hi-Z (impedansi tinggi). Bus contention terjadi bila dua keluaran berlawanan aktif serentak pada satu jalur bus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ketika beberapa register PIPO dihubungkan ke satu bus data bersama, hanya satu register yang boleh aktif (/OE = LOW) dalam satu waktu, sementara register lainnya wajib berada dalam keadaan Hi-Z (/OE = HIGH). Apabila dua register aktif bersamaan dengan nilai berlawanan (HIGH vs LOW), terjadi bus contention yang memanaskan IC. Rujukan: (Harris &amp; Harris, 2007; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem tabel kebenaran mendahului penyederhanaan rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung estimasi arus korsleting singkat bila dua keluaran CMOS 5 V berlawanan logika (masing-masing impedansi keluaran sekitar 50 Ω) aktif bersamaan pada satu jalur bus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk synchronous counter. Ruang subbab sebelumnya ("Mekanisme synchronous counter langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya membahas kontrol bus dasar; protokol arbitrase bus multiprosesor tidak dibahas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme synchronous counter langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan model teoretis untuk synchronous counter dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi pengantar langsung ke arsitektur bus data mikroprosesor dan ALU.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan sinyal /OE dua IC saling tumpang tindih selama beberapa nanodetik saat pergantian sumber bus tanpa jeda waktu mati (dead-time).</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang synchronous counter</h3></summary>
-
+  <summary><h3>D. Penggunaan Register PIPO sebagai Tahap Pipeline Digital</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian model teoretis untuk synchronous counter. Pada akhir subbab, pembaca sanggup membedakan synchronous counter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk synchronous counter.</p>
-
+  <p>Setelah menyelesaikan subbab 14.D, pembaca mampu menjelaskan dan menerapkan penggunaan register pipo sebagai tahap pipeline digital secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang synchronous counter dalam model teoretis untuk synchronous counter</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memecah jalur kombinasional panjang menjadi dua tahap</li>
+    <li>peningkatan frekuensi clock sistem</li>
+    <li>kompromi latensi tambahan satu siklus clock terhadap throughput tinggi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: synchronous counter dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — synchronous counter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk synchronous counter, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pipeline membagi blok logika kombinasi panjang memakai register PIPO di antaranya guna memendekkan jalur kritis, menaikkan frekuensi clock dan throughput dengan tambahan latensi 1 siklus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada synchronous counter bertumpu pada pakem kelompok ini: multiplexer memilih satu dari banyak masukan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal synchronous counter dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Dalam rangkaian digital berkecepatan tinggi, register PIPO ditempatkan di antara blok logika kombinasi untuk membentuk pipeline. Memecah jalur kritis sepanjang 40 ns menjadi dua tahap masing-masing 20 ns memungkinkan frekuensi clock naik hampir dua kali lipat, meski latensi total dari masukan ke keluaran tetap sama (atau sedikit bertambah). Rujukan: (Harris &amp; Harris, 2007; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk synchronous counter diambil kasus yang memuat synchronous counter, lalu synchronous counter dikerjakan mengikuti pakem tabel kebenaran mendahului penyederhanaan rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data synchronous counter dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga synchronous counter harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung peningkatan frekuensi maksimum dan throughput apabila sebuah blok logika 40 ns dipartisi merata menjadi 2 tahap pipeline menggunakan register PIPO (tpd = 6 ns, t_setup = 4 ns).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk synchronous counter. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait synchronous counter") dan subbab berikutnya ("Sintesis sementara mengenai synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pipeline instruksi CPU multi-tahap (forwarding/hazard stalling).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai synchronous counter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan model teoretis untuk synchronous counter dengan pakem encoder dan decoder saling berkebalikan fungsi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan modul register sederhana dengan teknik optimasi performa sistem digital modern.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka penambahan register pipeline menurunkan latensi satu paket data tunggal padahal justru meningkatkan throughput aliran data.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai synchronous counter</h3></summary>
-
+  <summary><h3>E. Pengenalan IC PIPO Populer (SN74HC374 / SN74HC574)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan synchronous counter secara tepat dalam rangkaian model teoretis untuk synchronous counter. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok synchronous counter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 14.E, pembaca mampu menjelaskan dan menerapkan pengenalan ic pipo populer (sn74hc374 / sn74hc574) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai synchronous counter dalam model teoretis untuk synchronous counter</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; kerangka kerja terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perbedaan tata letak pin konvensional (374) versus aliran lurus flow-through (574)</li>
+    <li>spesifikasi 8-bit edge-triggered dengan 3-state output</li>
+    <li>batas arus VCC/GND</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah synchronous counter, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — synchronous counter — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk synchronous counter. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>SN74HC374 dan SN74HC574 sama-sama register D 8-bit tri-state berpemicu tepi; versi 574 memiliki tata letak pin flow-through (masukan di kiri, keluaran di kanan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks synchronous counter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada synchronous counter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Keluarga SN74HC374 dan SN74HC574 secara fungsional identik sebagai register D 8-bit dengan keluaran tri-state (/OE) berpemicu tepi naik. Perbedaan praktis utamanya ada pada tata letak pin: SN74HC574 menyusun seluruh 8 masukan di satu sisi dan 8 keluaran di sisi berlawanan (flow-through) sehingga jauh lebih rapi untuk tata letak jalur PCB. Rujukan: (Harris &amp; Harris, 2007; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk synchronous counter yang memuat synchronous counter: diketahui dan ditanyakan ditulis lebih dulu, pakem tabel kebenaran mendahului penyederhanaan rangkaian diterapkan pada synchronous counter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada synchronous counter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada synchronous counter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Buat tabel perbandingan tata letak dan aplikasi untuk SN74HC374, SN74HC574, dan SN74HC595.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk synchronous counter. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang synchronous counter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada pemilihan perangkat keras MSI praktis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang synchronous counter" sebagai bekal masuk; tanpa bekal itu, synchronous counter kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk synchronous counter untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)". Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem multiplexer memilih satu dari banyak masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup pembahasan PIPO sekaligus melengkapi keempat topologi register geser.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira nomor seri berbeda (374 vs 574) memiliki perbedaan tabel kebenaran padahal perbedaannya ada pada urutan kaki pinout.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Verifikasi Kestabilan Data dan Inisialisasi Power-On</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 14.F, pembaca mampu menjelaskan dan menerapkan verifikasi kestabilan data dan inisialisasi power-on secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Keadaan acak flip-flop saat catu daya baru menyala</li>
+    <li>pentingnya sinyal /CLR atau urutan reset awal</li>
+    <li>pemeriksaan t_setup dan t_hold pada bus paralel</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Inisialisasi aman power-on mewajibkan pengisian nilai awal aman (0x00) pada register tanpa pin /CLR sebelum pin /OE diturunkan ke LOW untuk menggerakkan beban.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat tegangan VCC pertama kali naik, flip-flop internal pada register PIPO dapat berada pada logika 0 atau 1 secara acak. Oleh sebab itu, perangkat yang tidak memiliki pin /CLR (seperti SN74HC574) wajib dimuat nilai awal aman terlebih dahulu sebelum pin /OE diturunkan ke LOW untuk menggerakkan beban eksternal. Rujukan: (Harris &amp; Harris, 2007; Mano &amp; Ciletti, 2018).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Susun daftar periksa 4 langkah inisialisasi aman saat startup untuk papan kendali yang memakai SN74HC574 sebagai penggerak motor/relai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada praktik desain sistem digital aman.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar keandalan bagi studi kasus integrasi pada Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengaktifkan /OE sebelum menulis nilai awal 0x00 sehingga beban sempat menyala sesaat akibat nilai acak power-on.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui besaran penentu dan hubungan dasar shift register (SISO, SIPO, PISO, PIPO); Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO); Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO); Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Universal Shift Register dan Operasi Dua Arah</h2></summary>
+<p><strong>Catatan:</strong> Mengulas register serbaguna yang menggabungkan kemampuan hold, geser kanan, geser kiri, dan muat paralel dalam satu IC seperti SN74HC194.</p>
   <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>A. Arsitektur Multiplexer 4:1 per Bit pada Universal Shift Register</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 15.A, pembaca mampu menjelaskan dan menerapkan arsitektur multiplexer 4:1 per bit pada universal shift register secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok hubungan dasar shift register (SISO pada subbab ini</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; kerangka kerja terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dua sinyal pemilih mode S1 dan S0</li>
+    <li>empat mode operasi (00 = Hold, 01 = Shift Right, 10 = Shift Left, 11 = Parallel Load)</li>
+    <li>masukan serial SR dan SL terpisah</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — shift register (SISO; SIPO; PISO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Universal shift register menempatkan MUX 4:1 per bit yang dikendalikan pasangan pin S1S0: 00 = Hold, 01 = Shift Right (SR), 10 = Shift Left (SL), dan 11 = Parallel Load.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Universal shift register menempatkan sebuah multiplexer 4:1 di depan masukan D setiap flip-flop. Pasangan pin kendali S1 dan S0 memilih sumber data berikutnya untuk seluruh bit serentak: S1S0 = 00 menahan data lama (Q), 01 menggeser ke kanan (menerima Q tahap kiri atau pin SR), 10 menggeser ke kiri (menerima Q tahap kanan atau pin SL), dan 11 memuat data paralel eksternal. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem peta Karnaugh menyederhanakan ekspresi Boolean pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tuliskan tabel fungsi lengkap 4 baris untuk mode S1S0 dan telusuri perubahan pola 4-bit 0110 selama 4 pulsa clock berturut-turut: Load(1001), Shift Right(SR=1), Shift Left(SL=0), Hold.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada arsitektur 4-bit standar; ekspansi lebih lebar dibahas pada subbab C.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shift register (SISO, SIPO, PISO, PIPO) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem encoder dan decoder saling berkebalikan fungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
+  <p>Menggabungkan seluruh empat mode kerja yang dipelajari terpisah pada Bab 11–14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada shift register (SISO, SIPO, PISO, PIPO) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum De Morgan menukar AND-OR lewat inversi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira sinyal S1S0 mengubah isi register secara asinkron tanpa menunggu tepi naik clock.</p>
   </details>
-
   <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>B. Studi Datasheet IC SN74HC194</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 15.B, pembaca mampu menjelaskan dan menerapkan studi datasheet ic sn74hc194 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok kegagalan model shift register (SISO pada subbab ini</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Fungsi pin A–D, QA–QD, S0, S1, SR, SL, CLK, dan /CLR</li>
+    <li>mode reset asinkron aktif-rendah</li>
+    <li>kecepatan kerja dan konsumsi daya seri HC</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — shift register (SISO; SIPO; PISO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>SN74HC194 adalah universal bidirectional shift register 4-bit dengan reset asinkron aktif-rendah (/CLR) dan empat mode sinkron terhadap tepi naik CLK.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>IC SN74HC194 merupakan universal bidirectional shift register 4-bit berkecepatan tinggi yang dilengkapi reset asinkron aktif-rendah (/CLR). Seluruh empat mode operasi (Hold, Shift Right, Shift Left, dan Parallel Load) bersifat sinkron terhadap tepi naik CLK, sehingga transisi antar-mode sangat bersih dari glitch. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem peta Karnaugh menyederhanakan ekspresi Boolean pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Verifikasi kondisi pin minimum agar SN74HC194 melakukan operasi geser kiri terus-menerus yang mengisi seluruh bit dengan angka 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada karakteristik fungsional standar seri 74HC194.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem tabel kebenaran mendahului penyederhanaan rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Pada akhir subbab, pembaca sanggup membedakan shift register (SISO dari SIPO dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait shift register (SISO dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: encoder dan decoder saling berkebalikan fungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem peta Karnaugh menyederhanakan ekspresi Boolean pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem hukum De Morgan menukar AND-OR lewat inversi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Pada akhir subbab, pembaca sanggup membedakan shift register (SISO dari SIPO dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang shift register (SISO dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: encoder dan decoder saling berkebalikan fungsi; dimensi hitung terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: multiplexer memilih satu dari banyak masukan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem encoder dan decoder saling berkebalikan fungsi pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem tabel kebenaran mendahului penyederhanaan rangkaian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan shift register (SISO dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: tabel kebenaran mendahului penyederhanaan rangkaian</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shift register (SISO, SIPO, PISO, PIPO) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — shift register (SISO; SIPO; PISO — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shift register (SISO, SIPO, PISO, PIPO) bertumpu pada pakem kelompok ini: peta Karnaugh menyederhanakan ekspresi Boolean. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shift register (SISO, SIPO, PISO, PIPO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) diambil kasus yang memuat shift register (SISO, lalu shift register (SISO, SIPO, PISO, PIPO) dikerjakan mengikuti pakem tabel kebenaran mendahului penyederhanaan rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shift register (SISO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shift register (SISO, SIPO, PISO, PIPO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi contoh konkret universal shift register yang mudah dirangkai dan diuji di laboratorium.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada shift register (SISO, SIPO, PISO, PIPO), kekeliruan khas pembaca adalah tertukar antara shift register (SISO dan SIPO, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghubungkan pin SR dan SL ke sumber yang salah sehingga arah geser terbalik dari orientasi penamaan bit QA–QD.</p>
   </details>
-
   <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>C. Kaskade Dua IC SN74HC194 Menjadi 8-Bit Dua Arah</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 15.C, pembaca mampu menjelaskan dan menerapkan kaskade dua ic sn74hc194 menjadi 8-bit dua arah secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam shift register (SISO dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; kerangka kerja terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Sambungan dua arah antar-IC: QD IC1 → SR IC2 dan QA IC2 → SL IC1</li>
+    <li>pengikatan paralel S0, S1, CLK, dan /CLR</li>
+    <li>pemetaan bit Q0–Q7</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shift register (SISO, SIPO, PISO, PIPO) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Kaskade dua arah 8-bit memakai dua koneksi serial bersilangan: QD IC1 → SR IC2 untuk geser kanan dan QA IC2 → SL IC1 untuk geser kiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shift register (SISO, SIPO, PISO, PIPO) bertumpu pada pakem kelompok ini: NAND dan NOR adalah gerbang universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shift register (SISO, SIPO, PISO, PIPO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk memperluas SN74HC194 menjadi register geser dua arah 8-bit, diperlukan dua sambungan serial bersilangan antar-IC: keluaran paling kanan (QD) IC pertama terhubung ke masukan geser kanan (SR) IC kedua, dan keluaran paling kiri (QA) IC kedua terhubung ke masukan geser kiri (SL) IC pertama. Jalur S0, S1, CLK, dan /CLR dihubungkan paralel. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) diambil kasus yang memuat shift register (SISO, lalu shift register (SISO, SIPO, PISO, PIPO) dikerjakan mengikuti pakem encoder dan decoder saling berkebalikan fungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shift register (SISO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shift register (SISO, SIPO, PISO, PIPO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Gambarkan diagram blok dua IC SN74HC194 yang membentuk register 8-bit dan tunjukkan jalur data saat berpindah dari bit ke-3 (QD IC1) ke bit ke-4 (QA IC2) maupun arah sebaliknya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Sintesis sementara mengenai shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sirkuit barrel shifter kombinasional 1-siklus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) dengan pakem hukum De Morgan menukar AND-OR lewat inversi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjukkan fleksibilitas kaskade dua arah dibandingkan kaskade satu arah pada Bab 12 dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyambungkan jalur QD → SR saja tanpa jalur balik QA → SL sehingga mode geser kiri terputus di tengah byte.</p>
   </details>
-
   <details>
-  <summary><h3>G. Sintesis sementara mengenai shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>D. Penggunaan Mode Parallel Load + Shift untuk Konversi Ganda</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 15.D, pembaca mampu menjelaskan dan menerapkan penggunaan mode parallel load + shift untuk konversi ganda secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai shift register (SISO dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: multiplexer memilih satu dari banyak masukan; dimensi hitung terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Operasi PISO (mode 11 diikuti mode 01/10)</li>
+    <li>operasi SIPO (mode 01/10 diikuti pembacaan paralel)</li>
+    <li>fungsi SISO dan PIPO dalam satu jenis komponen</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shift register (SISO, SIPO, PISO, PIPO), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — shift register (SISO; SIPO; PISO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mode konversi ganda memanfaatkan perubahan dinamis S1S0 (misalnya 11 untuk memuat paralel lalu 01 untuk menggeser serial) guna menjalankan PISO, SIPO, SISO, atau PIPO.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tabel kebenaran mendahului penyederhanaan rangkaian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shift register (SISO, SIPO, PISO, PIPO).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Karena seluruh mode dikendalikan secara dinamis oleh S1S0, satu jenis IC universal shift register dapat menggantikan empat IC terpisah dalam stok komponen prototipe: ia bekerja sebagai PIPO lewat mode 11, PISO lewat siklus 11 lalu 01, SIPO lewat siklus 01 lalu pembacaan QA–QD, serta SISO melalui pengamatan pin QD atau QA. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) yang memuat shift register (SISO: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada shift register (SISO, SIPO, PISO, PIPO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shift register (SISO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Rancang urutan perubahan pin S1S0 selama 6 siklus clock untuk menerima 4 bit data serial dari pin SR lalu langsung memancarkannya kembali dalam urutan bit terbalik melalui pin QA.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada pemanfaatan fungsional tunggal komponen.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada shift register (SISO, SIPO, PISO, PIPO) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami ripple counter (asynchronous)". Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem peta Karnaugh menyederhanakan ekspresi Boolean dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperlihatkan efisiensi konsep universal shift register dalam pengujian sistem dan perancangan fleksibel.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengembalikan S1S0 ke mode 00 (Hold) saat ingin mempertahankan hasil konversi paralel sebelum dibaca sistem lain.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Penerapan pada Pola Lampu Berjalan Dua Arah dan Rotasi Bit</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 15.E, pembaca mampu menjelaskan dan menerapkan penerapan pada pola lampu berjalan dua arah dan rotasi bit secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Efek Knight Rider/marquee dua arah</li>
+    <li>perbedaan shift biasa (isi 0/1) versus rotate (umpan balik QD ke SL atau QA ke SR)</li>
+    <li>logika pembalik arah di ujung LED</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rotasi melingkar (circular shift) mengumpan balik bit ujung keluaran ke masukan serial ujung sebaliknya sehingga pola bit berputar tanpa hilang.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Mengumpan balik keluaran ujung register kembali ke masukan serial ujung sebaliknya mengubah pergeseran biasa menjadi rotasi melingkar (circular shift). Dengan mengaitkan deteksi bit di ujung kiri (QA) dan ujung kanan (QD) ke sinyal mode S1S0, nyala satu LED dapat memantul bolak-balik secara otomatis tanpa mikrokontroler. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan kondisi logika S1 dan S0 untuk menggeser satu bit HIGH (0001) menuju kiri hingga 1000 lalu otomatis memantulkannya kembali ke kanan hingga 0001.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup PWM peredupan ekor LED (fading tail) yang memerlukan komponen analog.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi contoh aplikasi kreatif yang sering dipakai dalam praktikum sistem digital.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan semua bit terisi 0 pada mode shift tanpa memasukkan bit 1 baru atau mengumpan balik sehingga tampilan mati selamanya.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 16: Perbandingan pendekatan dalam memahami ripple counter (asynchronous)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui bukti, data, dan contoh pendukung ripple counter (asynchronous); Salah tafsir yang lazim mengenai ripple counter (asynchronous); Pertanyaan terbuka terkait ripple counter (asynchronous); Sejarah singkat pemahaman tentang ripple counter (asynchronous). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami ripple counter (asynchronous) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Ring Counter dan Johnson Counter Berbasis Shift Register</h2></summary>
+<p><strong>Catatan:</strong> Mengulas dua rangkaian pencacah khusus yang dibentuk dengan mengumpan balik keluaran shift register: Ring Counter dan Johnson (Twisted Ring) Counter.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung ripple counter (asynchronous)</h3></summary>
-
+  <summary><h3>A. Arsitektur Ring Counter dan Urutan Satu-Panas (One-Hot)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ripple counter (asynchronous). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ripple counter (asynchronous) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 16.A, pembaca mampu menjelaskan dan menerapkan arsitektur ring counter dan urutan satu-panas (one-hot) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung ripple counter (asynchronous) pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Umpan balik langsung keluaran terakhir Q_(n-1) ke masukan serial D0</li>
+    <li>jumlah keadaan sah = n</li>
+    <li>kode one-hot (hanya satu bit bernilai 1)</li>
+    <li>bebas decoder tambahan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ripple counter (asynchronous), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — ripple counter (asynchronous) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami ripple counter (asynchronous), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ring counter n-bit mengumpan balik Q_(n-1) ke D0 sehingga membentuk n keadaan one-hot (tepat satu bit HIGH) yang tidak membutuhkan decoder keluaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ripple counter (asynchronous).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ripple counter (asynchronous), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ring counter n-bit dibentuk dengan menghubungkan keluaran tahap terakhir Q_(n-1) langsung kembali ke masukan serial tahap pertama D0 pada shift register. Jika diinisialisasi dengan satu bit 1 (misalnya 1000), bit 1 tersebut berputar melalui n keadaan sah (1000 → 0100 → 0010 → 0001). Karena tiap keadaan langsung mengaktifkan satu pin unik, keluaran dapat langsung menggerakkan beban tanpa decoder. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami ripple counter (asynchronous) yang memuat ripple counter (asynchronous): diketahui dan ditanyakan ditulis lebih dulu, pakem NAND dan NOR adalah gerbang universal diterapkan pada ripple counter (asynchronous) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ripple counter (asynchronous) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ripple counter (asynchronous), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bandingkan jumlah flip-flop yang dibutuhkan untuk menghasilkan 8 pulsa kendali berurutan satu-aktif (one-hot) menggunakan Ring Counter versus pencacah biner + decoder 3-ke-8.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami ripple counter (asynchronous) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Ring counter dibahas sebagai aplikasi langsung umpan balik shift register, bukan counter modulus-N umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ripple counter (asynchronous) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami ripple counter (asynchronous). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai ripple counter (asynchronous)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem multiplexer memilih satu dari banyak masukan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai ripple counter (asynchronous)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ripple counter (asynchronous). Pada akhir subbab, pembaca sanggup membedakan ripple counter (asynchronous) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai ripple counter (asynchronous) dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous)</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ripple counter (asynchronous) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — ripple counter (asynchronous) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami ripple counter (asynchronous), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ripple counter (asynchronous) bertumpu pada pakem kelompok ini: tabel kebenaran mendahului penyederhanaan rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ripple counter (asynchronous) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami ripple counter (asynchronous) diambil kasus yang memuat ripple counter (asynchronous), lalu ripple counter (asynchronous) dikerjakan mengikuti pakem peta Karnaugh menyederhanakan ekspresi Boolean sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ripple counter (asynchronous) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ripple counter (asynchronous) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami ripple counter (asynchronous) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung ripple counter (asynchronous)") dan subbab berikutnya ("Pertanyaan terbuka terkait ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung ripple counter (asynchronous)" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait ripple counter (asynchronous)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami ripple counter (asynchronous) dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperluas konsep rotasi bit dari Bab 15 ke fungsi pewaktuan sekuensial sistem.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada ripple counter (asynchronous), kekeliruan khas pembaca adalah tertukar antara ripple counter (asynchronous) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengharapkan Ring Counter langsung bekerja saat daya baru menyala tanpa preset awal (jika awalnya 0000, ia akan diam selamanya di 0000).</p>
   </details>
-
   <details>
-  <summary><h3>C. Pertanyaan terbuka terkait ripple counter (asynchronous)</h3></summary>
-
+  <summary><h3>B. Mekanisme Inisialisasi dan Koreksi Mandiri pada Ring Counter</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ripple counter (asynchronous). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil ripple counter (asynchronous) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 16.B, pembaca mampu menjelaskan dan menerapkan mekanisme inisialisasi dan koreksi mandiri pada ring counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pertanyaan terbuka terkait ripple counter (asynchronous) dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous)</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+    <li>Risiko masuk ke keadaan terlarang (0000 atau 1010)</li>
+    <li>metode preset 1000 saat Power-On Reset</li>
+    <li>teknik umpan balik NOR semua bit sebelumnya (self-correcting ring)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ripple counter (asynchronous), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — ripple counter (asynchronous) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami ripple counter (asynchronous), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Self-correcting ring counter mengganti umpan balik D0 dengan NOR(Q0, ..., Q_(n-2)) agar angka 1 otomatis disuntikkan jika semua bit sebelumnya sempat nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ripple counter (asynchronous).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ripple counter (asynchronous), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ring counter murni n-bit memiliki 2^n - n keadaan tak terpakai. Bila terjadi gangguan listrik sehingga pola berubah menjadi 0000 atau 1100, rangkaian akan terus mengulang pola salah tersebut. Dengan mengganti umpan balik D0 menjadi NOR(Q0, Q1, ..., Q_(n-2)), angka 1 baru otomatis disuntikkan setiap kali semua tahap sebelumnya kosong, menjadikan pencacah self-correcting. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami ripple counter (asynchronous) yang memuat ripple counter (asynchronous): diketahui dan ditanyakan ditulis lebih dulu, pakem multiplexer memilih satu dari banyak masukan diterapkan pada ripple counter (asynchronous) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ripple counter (asynchronous) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ripple counter (asynchronous), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Telusuri lintasan 4-bit self-correcting ring counter yang sempat terjebak di keadaan salah 0000 hingga kembali membentuk pola 1000 → 0100 → 0010 → 0001.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai ripple counter (asynchronous)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada pencegahan lock-up pada ring counter 4-bit dan 8-bit.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai ripple counter (asynchronous)" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang ripple counter (asynchronous)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem tabel kebenaran mendahului penyederhanaan rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang ripple counter (asynchronous)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ripple counter (asynchronous). Pada akhir subbab, pembaca sanggup membedakan ripple counter (asynchronous) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang ripple counter (asynchronous) dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous)</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ripple counter (asynchronous) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (ripple counter (asynchronous)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami ripple counter (asynchronous) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ripple counter (asynchronous) bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ripple counter (asynchronous) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami ripple counter (asynchronous) diambil kasus yang memuat ripple counter (asynchronous), lalu ripple counter (asynchronous) dikerjakan mengikuti pakem tabel kebenaran mendahului penyederhanaan rangkaian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ripple counter (asynchronous) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ripple counter (asynchronous) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait ripple counter (asynchronous)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait ripple counter (asynchronous)" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan ripple counter (asynchronous)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami ripple counter (asynchronous) dengan pakem NAND dan NOR adalah gerbang universal; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan ripple counter (asynchronous)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ripple counter (asynchronous). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ripple counter (asynchronous) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan ripple counter (asynchronous) dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous)</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; dimensi hitung terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ripple counter (asynchronous) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (ripple counter (asynchronous)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami ripple counter (asynchronous) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ripple counter (asynchronous) diringkas oleh pakem kelompok berikut: encoder dan decoder saling berkebalikan fungsi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ripple counter (asynchronous) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ripple counter (asynchronous) dari awal sampai akhir: rumusan soal, penerapan pakem tabel kebenaran mendahului penyederhanaan rangkaian pada ripple counter (asynchronous), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ripple counter (asynchronous) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ripple counter (asynchronous) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang ripple counter (asynchronous)") dan subbab berikutnya ("Sintesis sementara mengenai ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang ripple counter (asynchronous)" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai ripple counter (asynchronous)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem multiplexer memilih satu dari banyak masukan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ripple counter (asynchronous) sebagai bahan mentahnya.</p>
-
+  <p>Menjaga keandalan rangkaian tanpa harus bergantung pada tombol reset manual.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada ripple counter (asynchronous) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem encoder dan decoder saling berkebalikan fungsi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Merancang ring counter tanpa tombol preset maupun logika NOR sehingga alat gagal berfungsi setelah gangguan tegangan sesaat.</p>
   </details>
-
   <details>
-  <summary><h3>F. Sintesis sementara mengenai ripple counter (asynchronous)</h3></summary>
-
+  <summary><h3>C. Arsitektur Johnson Counter (Twisted Ring Counter)</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ripple counter (asynchronous) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami ripple counter (asynchronous). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ripple counter (asynchronous) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Setelah menyelesaikan subbab 16.C, pembaca mampu menjelaskan dan menerapkan arsitektur johnson counter (twisted ring counter) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sintesis sementara mengenai ripple counter (asynchronous) dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous)</li>
-    <li>Kerangka: hukum De Morgan menukar AND-OR lewat inversi; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Umpan balik komplemen Q'_(n-1) ke masukan serial D0</li>
+    <li>jumlah keadaan unik = 2n (ganda dari ring counter)</li>
+    <li>pola gelombang segiempat simetris berbeda fase</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ripple counter (asynchronous), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — ripple counter (asynchronous) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami ripple counter (asynchronous), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Johnson counter (twisted ring) mengumpan balik Q'_(n-1) ke D0 sehingga menghasilkan 2n keadaan unik dengan keluaran berfrekuensi f_clk / (2n) dan siklus kerja 50%.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ripple counter (asynchronous).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ripple counter (asynchronous), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Johnson counter (sering disebut twisted ring atau Mobius counter) menghubungkan keluaran komplemen Q'_(n-1) kembali ke masukan D0. Modifikasi satu inverter ini menggandakan jumlah keadaan menjadi 2n keadaan sah (untuk 4-bit terdapat 8 keadaan: 0000 → 1000 → 1100 → 1110 → 1111 → 0111 → 0011 → 0001). Setiap keluaran berfrekuensi f_clk / (2n) dengan siklus kerja tepat 50%. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami ripple counter (asynchronous) yang memuat ripple counter (asynchronous): diketahui dan ditanyakan ditulis lebih dulu, pakem peta Karnaugh menyederhanakan ekspresi Boolean diterapkan pada ripple counter (asynchronous) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ripple counter (asynchronous) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ripple counter (asynchronous), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Tuliskan tabel lengkap 8 keadaan Johnson counter 4-bit dan tentukan perbedaan fase antar-gelombang Q0, Q1, Q2, dan Q3 (masing-masing bergeser 45 derajat).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami ripple counter (asynchronous). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan ripple counter (asynchronous)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada karakteristik gelombang dan efisiensi flip-flop Johnson counter.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan ripple counter (asynchronous)" sebagai bekal masuk; tanpa bekal itu, ripple counter (asynchronous) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami ripple counter (asynchronous) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO)". Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem encoder dan decoder saling berkebalikan fungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menunjukkan contoh klasik aplikasi Johnson counter pada pembangkit fase dan IC SN74HC4017.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghubungkan keluaran Q3 (bukan Q3') ke D0 sambil mengharapkan 8 keadaan unik.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Dekoding Bebas Glitch pada Johnson Counter</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 16.D, pembaca mampu menjelaskan dan menerapkan dekoding bebas glitch pada johnson counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa setiap transisi Johnson counter hanya mengubah tepat 1 bit (kode mirip Gray)</li>
+    <li>dekoding tiap keadaan cukup dengan satu gerbang AND 2-masukan</li>
+    <li>ketiadaan glitch</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Transisi Johnson counter hanya mengubah tepat 1 bit (unit-distance coding), sehingga tiap keadaan dapat didekode bebas glitch hanya dengan satu gerbang AND/NOR 2-masukan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Salah satu keunggulan terbesar Johnson counter adalah fakta bahwa pada setiap tepi clock, hanya satu bit yang berubah nilai (unit-distance coding seperti kode Gray). Selain itu, setiap keadaan dari 2n keadaan dapat didekode secara unik dan bebas glitch hanya menggunakan satu gerbang AND atau NOR 2-masukan. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan pasangan dua bit input gerbang AND untuk mendekode keadaan ke-0 (0000 → Q0'·Q3') hingga keadaan ke-7 (0001 → Q0'·Q3) pada Johnson counter 4-bit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan prinsip internal dari IC populer CD4017 / 74HC4017 (dekade 10-keluaran).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menawarkan solusi pembangkit urutan bebas glitch yang jauh lebih sederhana daripada ripple counter + decoder.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan gerbang AND 4-masukan untuk mendekode Johnson counter padahal gerbang 2-masukan sudah cukup dan lebih cepat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Perbandingan Ring, Johnson, dan Biner untuk Sekuenser Sistem</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 16.E, pembaca mampu menjelaskan dan menerapkan perbandingan ring, johnson, dan biner untuk sekuenser sistem secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Matriks perbandingan jumlah flip-flop untuk 8/10 keadaan, kebutuhan gerbang decoder, potensi glitch, dan risiko keadaan terlarang</li>
+    <li>panduan pemilihan desain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks perbandingan sekuenser membandingkan Ring (M flip-flop, 0 gerbang), Johnson (M/2 flip-flop, gerbang 2-input bebas glitch), dan biner (log2(M) flip-flop, decoder lebih besar).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk menghasilkan M keadaan berurutan, Ring counter memakai M flip-flop (0 gerbang decoder), Johnson counter memakai M/2 flip-flop (gerbang 2-input bebas glitch), dan pencacah biner memakai log2(M) flip-flop (decoder multi-input yang rawan glitch bila asinkron). Pemilihan bergantung pada biaya flip-flop versus kesederhanaan dekoding. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Susun rekomendasi arsitektur terbaik untuk: (1) pembangkit 4 fase sinyal penggerak motor stepper, (2) pencacah 10 LED berurutan hemat daya, (3) penghitung 16-bit berkapasitas besar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup bahasan inti shift register sebelum memasuki pertimbangan integritas sinyal &amp; listrik di Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum keterkaitan antara counter (Bab 1–10) dan shift register (Bab 11–16).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih Ring counter untuk cacahan sangat besar (misalnya 64 keadaan) yang memboroskan terlalu banyak flip-flop.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 17: Bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO); Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata; Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO); Salah tafsir yang lazim mengenai shift register (SISO, SIPO, PISO, PIPO). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Karakteristik Kelistrikan, Daya, dan Integritas Sinyal</h2></summary>
+<p><strong>Catatan:</strong> Menganalisis parameter kelistrikan nyata datasheet (VCC, ICC, daya dinamis, kapasitansi beban, decoupling) untuk keluarga 74HC, 74HCT, dan 74LS.</p>
   <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>A. Perbandingan Keluarga Logika 74HC, 74HCT, dan 74LS</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO). Pada akhir subbab, pembaca sanggup membedakan shift register (SISO dari SIPO dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO).</p>
-
+  <p>Setelah menyelesaikan subbab 17.A, pembaca mampu menjelaskan dan menerapkan perbandingan keluarga logika 74hc, 74hct, dan 74ls secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bukti dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung shift register (SISO pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; kerangka kerja terkait: NAND dan NOR adalah gerbang universal</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rentang tegangan suplai (74HC 2–6 V vs 74HCT/74LS 4,5–5,5 V)</li>
+    <li>ambang masukan CMOS vs TTL</li>
+    <li>arus statis (µA vs mA)</li>
+    <li>kecepatan propagasi</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti shift register (SISO, SIPO, PISO, PIPO) sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Keluarga 74HC bekerja pada VCC 2–6 V (ambang ≈ VCC/2, I_CC maks 80 µA), 74HCT pada 4,5–5,5 V dengan ambang TTL (VIH ≥ 2,0 V), dan 74LS pada 4,75–5,25 V (arus diam mA).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur shift register (SISO, SIPO, PISO, PIPO) diringkas oleh pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi shift register (SISO, SIPO, PISO, PIPO) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Dalam merancang papan counter dan shift register, pemilihan keluarga logika menentukan efisiensi daya dan kompatibilitas tegangan. Keluarga 74HC bekerja pada 2–6 V dengan arus statis sangat kecil (maks 80 µA per IC pada 5 V) dan ambang masukan sekitar VCC/2. Keluarga 74HCT memakai ambang TTL (VIH ≥ 2,0 V, VIL ≤ 0,8 V) sehingga cocok sebagai jembatan dari mikrokontroler 3,3 V ke logika 5 V. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus shift register (SISO dari awal sampai akhir: rumusan soal, penerapan pakem NAND dan NOR adalah gerbang universal pada shift register (SISO, SIPO, PISO, PIPO), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data shift register (SISO yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang shift register (SISO, SIPO, PISO, PIPO) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bandingkan konsumsi daya diam total untuk 5 IC counter/register apabila seluruh sistem memakai 74HC (maks 2 mW pada 5 V) versus 74LS (sekitar 200 mW).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berfokus pada parameter utama seri 74HC, 74HCT, dan 74LS yang lazim dijumpai.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, shift register (SISO, SIPO, PISO, PIPO) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO). Ke depan, hasilnya diteruskan ke "Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem encoder dan decoder saling berkebalikan fungsi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil shift register (SISO, SIPO, PISO, PIPO) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil shift register (SISO dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan shift register (SISO dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shift register (SISO, SIPO, PISO, PIPO) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (shift register (SISO; SIPO; PISO) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shift register (SISO, SIPO, PISO, PIPO) bertumpu pada pakem kelompok ini: hukum De Morgan menukar AND-OR lewat inversi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shift register (SISO, SIPO, PISO, PIPO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) diambil kasus yang memuat shift register (SISO, lalu shift register (SISO, SIPO, PISO, PIPO) dikerjakan mengikuti pakem NAND dan NOR adalah gerbang universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shift register (SISO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shift register (SISO, SIPO, PISO, PIPO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi pedoman pemilihan IC sebelum perakitan dan verifikasi fisik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada shift register (SISO, SIPO, PISO, PIPO), kekeliruan khas pembaca adalah tertukar antara shift register (SISO dan SIPO, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menghubungkan sinyal keluaran 3,3 V langsung ke pin masukan 74HC bertenaga 5 V (VIH min = 3,5 V) sehingga tidak memenuhi batas logika HIGH.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>B. Konsumsi Daya Dinamis CMOS pada Frekuensi Tinggi</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO). Pada akhir subbab, pembaca sanggup membedakan shift register (SISO dari SIPO dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO).</p>
-
+  <p>Setelah menyelesaikan subbab 17.B, pembaca mampu menjelaskan dan menerapkan konsumsi daya dinamis cmos pada frekuensi tinggi secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok kegagalan model shift register (SISO pada subbab ini</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Kerangka: tabel kebenaran mendahului penyederhanaan rangkaian; dimensi hitung terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rumus P_dyn = (Cpd + CL) × VCC^2 × f</li>
+    <li>pengaruh kapasitansi disipasi daya internal (Cpd) dan kapasitansi beban (CL)</li>
+    <li>mengapa daya CMOS naik tajam bersama f_clk</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah shift register (SISO, SIPO, PISO, PIPO), dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — shift register (SISO; SIPO; PISO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Daya dinamis CMOS mengikuti P_dyn = (C_pd + C_L) × VCC^2 × f (W), dengan C_pd adalah kapasitansi disipasi internal (F) dan C_L beban eksternal (F).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: NAND dan NOR adalah gerbang universal. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks shift register (SISO, SIPO, PISO, PIPO).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Meski konsumsi daya statis CMOS hampir nol, daya dinamisnya meningkat sebanding dengan kuadrat tegangan suplai dan linear terhadap frekuensi clock: P_dyn = (Cpd + CL) × VCC^2 × f. Menurunkan tegangan suplai dari 5 V ke 3,3 V memangkas daya dinamis lebih dari 56% karena faktor (3,3/5)^2 ≈ 0,44. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) yang memuat shift register (SISO: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum De Morgan menukar AND-OR lewat inversi diterapkan pada shift register (SISO, SIPO, PISO, PIPO) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada shift register (SISO diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada shift register (SISO, SIPO, PISO, PIPO), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung daya dinamis satu buah SN74HC161 (asumsi Cpd = 50 pF, beban CL = 15 pF per pin aktif) pada frekuensi clock 10 MHz dengan VCC = 5,0 V versus VCC = 3,3 V.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO). Ruang subbab sebelumnya ("Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus estimasi mengacu pada metode baku pengukuran Cpd pabrikan TI.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan shift register (SISO, SIPO, PISO, PIPO) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem encoder dan decoder saling berkebalikan fungsi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok shift register (SISO tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai shift register (SISO dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: flip-flop menyimpan satu bit; register dan counter dibangun darinya; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shift register (SISO, SIPO, PISO, PIPO) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — shift register (SISO; SIPO; PISO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shift register (SISO, SIPO, PISO, PIPO) bertumpu pada pakem kelompok ini: tabel kebenaran mendahului penyederhanaan rangkaian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shift register (SISO, SIPO, PISO, PIPO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) diambil kasus yang memuat shift register (SISO, lalu shift register (SISO, SIPO, PISO, PIPO) dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shift register (SISO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shift register (SISO, SIPO, PISO, PIPO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) dengan pakem peta Karnaugh menyederhanakan ekspresi Boolean; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penting bagi desainer sistem portabel bertenaga baterai yang memakai pembagi frekuensi cepat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada shift register (SISO, SIPO, PISO, PIPO), kekeliruan khas pembaca adalah tertukar antara shift register (SISO dan SIPO, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap konsumsi daya IC CMOS tetap di bawah 1 mW meskipun didorong oleh sinyal clock 25 MHz.</p>
   </details>
-
   <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam shift register (SISO, SIPO, PISO, PIPO)</h3></summary>
-
+  <summary><h3>C. Kapasitor Decoupling dan Penekanan Ground Bounce</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan shift register (SISO, SIPO, PISO, PIPO) secara tepat dalam rangkaian bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO). Pada akhir subbab, pembaca sanggup membedakan shift register (SISO dari SIPO dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO).</p>
-
+  <p>Setelah menyelesaikan subbab 17.C, pembaca mampu menjelaskan dan menerapkan kapasitor decoupling dan penekanan ground bounce secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam shift register (SISO dalam bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO)</li>
-    <li>Pokok SIPO pada subbab ini</li>
-    <li>Pokok PISO pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penyebab lonjakan arus dI/dt saat banyak bit berpindah bersamaan (1111→0000)</li>
+    <li>kapasitor keramik 100 nF sedekat mungkin ke pin VCC/GND</li>
+    <li>bidang ground yang baik</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: shift register (SISO, SIPO, PISO, PIPO) dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Pembaca dikenalkan pada kosakata pokoknya — shift register (SISO; SIPO; PISO — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ground bounce adalah lonjakan tegangan pada jalur ground akibat laju perubahan arus dI/dt melalui induktansi kaki IC saat banyak keluaran berpindah bersamaan; diredam oleh decoupling 100 nF.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada shift register (SISO, SIPO, PISO, PIPO) bertumpu pada pakem kelompok ini: hukum De Morgan menukar AND-OR lewat inversi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal shift register (SISO, SIPO, PISO, PIPO) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ketika 8 bit keluaran SN74HC595 atau dua SN74HC161 berpindah dari HIGH ke LOW serentak, arus pulsa tinggi mengalir cepat melalui induktansi kaki IC dan memicu lonjakan tegangan pada jalur ground (ground bounce). Memasang kapasitor keramik 100 nF jarak dekat antara VCC dan GND setiap IC memasok arus transien secara lokal dan mencegah reset palsu. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) diambil kasus yang memuat shift register (SISO, lalu shift register (SISO, SIPO, PISO, PIPO) dikerjakan mengikuti pakem NAND dan NOR adalah gerbang universal sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data shift register (SISO dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga shift register (SISO, SIPO, PISO, PIPO) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Susun aturan tata letak 3 poin untuk pemasangan kapasitor decoupling dan jalur balik ground pada papan yang memuat 4 IC shift register.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai shift register (SISO, SIPO, PISO, PIPO)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup simulasi SI/PI tingkat lanjut menggunakan SPICE.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai shift register (SISO, SIPO, PISO, PIPO)" sebagai bekal masuk; tanpa bekal itu, shift register (SISO, SIPO, PISO, PIPO) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron". Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai shift register (SISO, SIPO, PISO, PIPO) dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjaga keandalan rangkaian digital praktis terutama pada breadboard dan PCB dua lapis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memasang satu kapasitor elektrolitik besar di dekat soket adaptor tanpa kapasitor keramik kecil di tiap IC.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Penanganan Pin Masukan Tidak Terpakai dan Perlindungan ESD</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 17.D, pembaca mampu menjelaskan dan menerapkan penanganan pin masukan tidak terpakai dan perlindungan esd secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bahaya pin CMOS mengambang (floating input) yang masuk ke wilayah linear dan menarik arus besar</li>
+    <li>aturan mengikat pin tidak terpakai ke VCC atau GND</li>
+    <li>pencegahan ESD</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Floating input adalah pin masukan CMOS tak terhubung yang dapat berada di daerah linear dan menarik arus bocor besar; seluruh pin tak terpakai wajib diikat ke VCC atau GND.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada keluarga CMOS (74HC/74HCT), seluruh pin masukan yang tidak dipakai—seperti pin preset A–D yang tak digunakan, pin /CLR, atau pin SER pada tahap awal—tidak boleh dibiarkan mengambang. Masukan mengambang dapat menangkap derau, berosilasi di tengah tegangan ambang, memicu panas berlebih, dan merusak keandalan logika. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Identifikasi seluruh pin masukan pada SN74HC161 dan SN74HC595 yang harus diikat ke VCC atau GND apabila hanya dipakai sebagai pencacah naik sederhana atau buffer tunggal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada praktik dasar perakitan dan keamanan komponen semikonduktor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup pertimbangan kelistrikan sebelum memasuki debugging dan pengujian pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan pin /CLR atau /OE mengambang saat menguji rangkaian di breadboard lalu menyimpulkan IC rusak karena keluaran tidak stabil.</p>
+  </details>
+  <details>
+  <summary><h3>E. Pengaruh Kapasitansi Beban terhadap Waktu Naik/Turun dan Tunda</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 17.E, pembaca mampu menjelaskan dan menerapkan pengaruh kapasitansi beban terhadap waktu naik/turun dan tunda secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kurva tunda propagasi terhadap CL (15 pF vs 50 pF vs kabel panjang)</li>
+    <li>degradasi tepi clock lambat</li>
+    <li>batasan panjang kabel untuk clock dan jalur data serial</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kapasitansi beban C_L (pF) memperlambat waktu naik t_r dan turun t_f. Laju tepi masukan (Δt/Δv) harus tetap lebih cepat dari batas maksimum datasheet (sekitar 500 ns pada 4,5 V).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Menambah kabel panjang atau banyak gerbang hilir meningkatkan kapasitansi beban CL sehingga memperlambat waktu naik (tr) dan turun (tf) sinyal. Tepi clock yang terlalu lambat (melebihi batas Δt/Δv datasheet, misalnya sekitar 500 ns pada 4,5 V untuk 74HC) dapat menyebabkan pemicuan ganda palsu pada flip-flop internal. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jelaskan mengapa menyambungkan jalur SRCLK melalui kabel pita sepanjang 1 meter membutuhkan resistor terminasi seri kecil (22–47 Ω) dan buffer Schmitt trigger di sisi penerima.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan terbatas pada integritas sinyal frekuensi menengah (≤ 25 MHz).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan sumber error klasik yang kerap luput dalam simulasi logika ideal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai sinyal osilator bertepi landai atau kabel jumper kusut sepanjang puluhan sentimeter pada pengujian frekuensi MHz.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Counter dan Shift Register: Ripple hingga Sinkron" (Bidang Kelistrikan, cabang Elektronika, Semikonduktor, dan Mikroelektronika, kelompok Elektronika Digital dan Sistem Logika). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini; Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Pemecahan Masalah, Pengujian, dan Debugging Rangkaian</h2></summary>
+<p><strong>Catatan:</strong> Memberikan panduan sistematis mendiagnosis gangguan umum pada counter dan shift register menggunakan multimeter, logic probe, osiloskop, dan logic analyzer.</p>
   <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
+  <summary><h3>A. Daftar Periksa Kegagalan Paling Umum pada Counter</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 18.A, pembaca mampu menjelaskan dan menerapkan daftar periksa kegagalan paling umum pada counter secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: peta Karnaugh menyederhanakan ekspresi Boolean; dimensi hitung terkait: flip-flop menyimpan satu bit; register dan counter dibangun darinya</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Counter diam di 0000 (/CLR rendah atau ENP/ENT mengambang)</li>
+    <li>melompat acak (tombol bounce atau decoupling hilang)</li>
+    <li>hanya 1 bit bergerak (QA→B terputus pada LS93)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Alur diagnosis pencacah memeriksa berurutan tegangan VCC, level aktif-rendah (/CLR, /LOAD), pin enable (ENP/ENT), jembatan internal (QA→B pada LS93), dan pulsa clock bersih.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Mayoritas kegagalan perakitan pencacah di laboratorium bersumber dari lima hal sederhana: (1) pin kontrol aktif-rendah (/CLR atau /LOAD) tertahan LOW, (2) pin enable (ENP/ENT) lupa diikat HIGH, (3) kabel jembatan internal (seperti QA → B pada SN74LS93A) terlewat, (4) pantulan kontak tombol tanpa debounce, atau (5) catu daya tidak dilengkapi kapasitor decoupling. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem multiplexer memilih satu dari banyak masukan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Buat alur diagnosis cepat 4 langkah (decision tree) ketika sebuah pencacah SN74HC161 tetap menampilkan 0000 meskipun pulsa clock terus diberikan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Fokus pada kegagalan fungsional dasar yang sering terjadi saat prototipe.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem NAND dan NOR adalah gerbang universal dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok hubungan dasar sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: flip-flop menyimpan satu bit; register dan counter dibangun darinya; kerangka kerja terkait: encoder dan decoder saling berkebalikan fungsi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: NAND dan NOR adalah gerbang universal. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem encoder dan decoder saling berkebalikan fungsi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menggabungkan seluruh pengetahuan pinout dan timing dari Bab 1–17 menjadi prosedur diagnostik nyata.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung mencurigai dan mengganti IC baru sebelum memeriksa tegangan VCC, pin /CLR, dan sinyal clock di pin fisik IC.</p>
   </details>
-
   <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>B. Daftar Periksa Kegagalan Paling Umum pada Shift Register</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 18.B, pembaca mampu menjelaskan dan menerapkan daftar periksa kegagalan paling umum pada shift register secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; dimensi hitung terkait: peta Karnaugh menyederhanakan ekspresi Boolean</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tampilan LED acak saat idle (RCLK belum dipicu atau /OE mengambang)</li>
+    <li>data bergeser satu bit (timing baca QH SN74HC165)</li>
+    <li>kaskade berhenti di IC ke-2 (QH vs QH')</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Alur diagnosis shift register memverifikasi sambungan QH' (bukan QH) saat kaskade 595, pulsa latch RCLK, urutan baca bit pertama QH pada 165, serta urutan MSB/LSB-first.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: hukum De Morgan menukar AND-OR lewat inversi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pada shift register, kesalahan paling sering meliputi tertukarnya keluaran QH dan QH' saat mengkaskade SN74HC595, lupa memberi pulsa RCLK setelah menggeser 8 bit, serta pembacaan bit pertama sebelum atau sesudah tepi naik CLK yang salah pada SN74HC165. Gejala data yang hilang separuh biasanya menandakan masalah konektivitas atau clock skew. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem tabel kebenaran mendahului penyederhanaan rangkaian pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Diagnosis kasus berikut: dua SN74HC595 dikaskade, IC pertama menampilkan byte kedua dengan benar, tetapi IC kedua selalu menampilkan data terlambat satu pembaruan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menyertakan contoh gejala spesifik untuk IC 595 dan 165.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Elektronika, Semikonduktor, dan Mikroelektronika ditopang oleh pakem NAND dan NOR adalah gerbang universal; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai sintesis dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: flip-flop menyimpan satu bit; register dan counter dibangun darinya; kerangka kerja terkait: multiplexer memilih satu dari banyak masukan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Elektronika Digital dan Sistem Logika — flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: encoder dan decoder saling berkebalikan fungsi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem multiplexer memilih satu dari banyak masukan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Elektronika, Semikonduktor, dan Mikroelektronika, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron dengan pakem tabel kebenaran mendahului penyederhanaan rangkaian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengurangi waktu troubleshooting pada proyek ekspansi I/O.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sintesis dan pertanyaan terbuka buku ini, kekeliruan khas pembaca adalah tertukar antara sintesis dan pertanyaan terbuka buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengirim data dalam urutan bit terbalik tanpa memeriksa apakah perangkat penerima mengharapkan MSB-first atau LSB-first.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
+  <summary><h3>C. Teknik Pengukuran dengan Logic Analyzer dan Osiloskop</h3></summary>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Setelah menyelesaikan subbab 18.C, pembaca mampu menjelaskan dan menerapkan teknik pengukuran dengan logic analyzer dan osiloskop secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: NAND dan NOR adalah gerbang universal; kerangka kerja terkait: hukum De Morgan menukar AND-OR lewat inversi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pemasangan kanal CLK, SER/DATA, RCLK/LOAD, dan QA–QD</li>
+    <li>pengaturan mode pemicu (trigger edge)</li>
+    <li>perbedaan tampilan digital logic analyzer versus analog osiloskop</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Elektronika Digital dan Sistem Logika: flip-flop menyimpan satu bit; register dan counter dibangun darinya. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Logic analyzer memverifikasi urutan bit digital multi-kanal, sedangkan osiloskop analog diperlukan untuk memeriksa bentuk gelombang fisik, glitch sempit, ringing, dan level tegangan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: encoder dan decoder saling berkebalikan fungsi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Logic analyzer ideal untuk memverifikasi urutan bit biner, urutan keadaan pencacah, dan sinkronisasi sinyal kendali multi-kanal secara bersamaan. Namun, osiloskop analog tetap wajib digunakan ketika mencurigai masalah fisik seperti glitch sangat sempit, pantulan sinyal (ringing), tepi clock lambat, atau level tegangan logika yang tanggung. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem multiplexer memilih satu dari banyak masukan diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Susun pengaturan trigger osiloskop untuk menangkap momen glitch saat ripple counter 4-bit beralih dari 0111 ke 1000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: counter dan Shift Register: Ripple hingga Sinkron. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penggunaan protokol dekoder tingkat lanjut pada logic analyzer USB.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Elektronika Digital dan Sistem Logika. Pada peta cabang Elektronika, Semikonduktor, dan Mikroelektronika, pokok ini bertumpu pada pakem tabel kebenaran mendahului penyederhanaan rangkaian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memberikan metode verifikasi terukur atas seluruh teori glitch dan tunda di Bab 4 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengandalkan logic analyzer saja untuk melacak masalah derau tegangan atau ringing yang tidak tampak sebagai gelombang analog.</p>
   </details>
+  <details>
+  <summary><h3>D. Metode Isolasi Bertahap (Divide and Conquer)</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 18.D, pembaca mampu menjelaskan dan menerapkan metode isolasi bertahap (divide and conquer) secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Memutus beban eksternal (LED/relai) untuk memisahkan masalah arus</li>
+    <li>menguji satu IC terlebih dahulu sebelum kaskade</li>
+    <li>menyuntikkan clock manual lambat 1 Hz</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Strategi divide-and-conquer menguji setiap IC secara terpisah dengan clock langkah-tunggal lambat (1 Hz ter-debounce) tanpa beban besar sebelum disatukan dalam kaskade.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat sistem multi-IC gagal, pendekatan paling efektif adalah menyederhanakan rangkaian: turunkan frekuensi clock ke mode langkah-tunggal (single-step 1 Hz ter-debounce), lepaskan beban arus besar, dan uji setiap IC secara terpisah dengan memeriksa kebenaran pin masukan langsung di kaki paket (bukan di ujung kabel). Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tuliskan skenario pengujian langkah-demi-langkah untuk melokalisasi apakah kerusakan berada pada mikrokontroler pengirim, kabel clock, atau IC SN74HC595 kedua.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Merupakan metodologi praktis pengujian perangkat keras digital.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan disiplin verifikasi sebelum merakit proyek terintegrasi di Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mendebug kaskade 4 IC sekaligus pada frekuensi 10 MHz tanpa pernah menguji tahap pertama pada kecepatan lambat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Simulasi Logika Digital Sebelum Perakitan Fisik</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 18.E, pembaca mampu menjelaskan dan menerapkan simulasi logika digital sebelum perakitan fisik secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggunaan simulator skematik gratis (seperti Logisim-evolution atau Falstad)</li>
+    <li>keterbatasan simulator ideal (tidak memodelkan ground bounce dan tunda kawat)</li>
+    <li>validasi tabel kebenaran</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simulator logika digital memvalidasi persamaan dan tabel kebenaran secara cepat, tetapi tidak memodelkan tunda parasitik PCB, ground bounce, atau batas arus VCC/GND.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Simulasi logika digital sangat efisien untuk memverifikasi persamaan eksitasi, urutan cacahan, sambungan kaskade, dan dekoding sebelum komponen disolder. Meskipun demikian, perancang harus sadar bahwa sebagian besar simulator tingkat dasar mengabaikan waktu tunda aktual, kapasitansi parasitik, dan arus batas catu daya. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Daftar tiga jenis bug yang dapat ditemukan secara cepat di simulator logika dan tiga jenis bug fisik yang hanya terlihat di rangkaian perangkat keras nyata.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyajikan tutorial antarmuka perangkat lunak simulator tertentu secara panjang lebar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi alur kerja pengembangan: desain teori → simulasi → uji prototipe fisik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap rangkaian yang lulus simulasi ideal pasti langsung bekerja sempurna pada PCB berkecepatan tinggi tanpa decoupling.</p>
+  </details>
+  <details>
+  <summary><h3>F. Dokumentasi Prototipe dan Pengujian Keberterimaan</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 18.F, pembaca mampu menjelaskan dan menerapkan dokumentasi prototipe dan pengujian keberterimaan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pencatatan hasil uji transisi batas (0↔9, 0↔15, 0↔255)</li>
+    <li>penyimpanan tabel tegangan terukur</li>
+    <li>lembar verifikasi sebelum pindah ke fase PCB akhir</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pengujian keberterimaan (acceptance test) mencakup uji transisi batas penuh (0↔9, 0↔15, 0↔255), arus diam terukur, serta uji tegangan minimum operasi (4,5 V).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dokumentasi pengujian sederhana yang mencakup nilai arus diam terukur, hasil uji seluruh transisi batas, lebar pulsa clock minimum, dan bukti foto gelombang transisi kritis mempercepat audit kualitas dan memudahkan pemeliharaan jangka panjang oleh anggota tim lain. Rujukan: (Texas Instruments, 2021; Texas Instruments, 2015; Mano &amp; Ciletti, 2018).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Susun format checklist pengujian keberterimaan 6 baris untuk sebuah modul papan ekspansi 16-input (2× SN74HC165) dan 16-output (2× SN74HC595).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sertifikasi kepatuhan EMC/EMI formal industri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan standar verifikasi untuk studi kasus akhir Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pengujian transisi batas suhu atau tegangan catu minimum (4,5 V) sehingga sistem gagal saat dipakai dengan baterai lemah.</p>
+  </details>
+</details>
 
+<details>
+<summary><h2>Bab 19: Studi Kasus Integrasi: Sistem Penghitung dan Ekspansi I/O Lengkap</h2></summary>
+<p><strong>Catatan:</strong> Mengintegrasikan pencacah sinkron, pencacah BCD, SIPO, dan PISO dalam dua proyek rekayasa utuh dari spesifikasi sampai verifikasi.</p>
+  <details>
+  <summary><h3>A. Proyek 1: Pencacah Produksi 4-Digit (0000–9999) Berbasis SN74HC160</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 19.A, pembaca mampu menjelaskan dan menerapkan proyek 1: pencacah produksi 4-digit (0000–9999) berbasis sn74hc160 secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arsitektur sensor optik ter-debounce + 4× SN74HC160 sinkron</li>
+    <li>penggerak tampilan 7-segmen via 4× SN74HC595 atau decoder BCD</li>
+    <li>tombol RESET dan HOLD (pause)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Proyek penghitung produksi 4-digit (0000–9999) menggabungkan sensor fotoelektrik, Schmitt trigger 74HC14, 4× SN74HC160 sinkron, dan jalur kendali PAUSE via ENP serta RESET via /CLR.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sistem penghitung produksi ini menggabungkan sensor fotoelektrik di ban berjalan (dikondisikan lewat Schmitt trigger 74HC14) menuju kaskade 4 digit BCD sinkron SN74HC160. Tombol PAUSE mengendalikan jalur enable global ENP tanpa memutus clock, sedangkan tombol RESET menarik jalur /CLR bersama ke LOW. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung jumlah siklus dan nilai sinyal RCO keempat IC tepat ketika jumlah produk bertambah dari 0099 menjadi 0100 dan dari 0999 menjadi 1000.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sirkuit catu daya AC-ke-DC 220 V yang menjadi domain Elektronika Daya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 6, 8, 10, dan 12 dalam satu sistem industri mini.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memutus sinyal clock menggunakan sakelar mekanis untuk fitur PAUSE yang justru menyuntikkan pulsa palsu ke pencacah.</p>
+  </details>
+  <details>
+  <summary><h3>B. Proyek 2: Panel Kontrol 16-Input dan 16-Output Hanya dengan 4 Pin MCU</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 19.B, pembaca mampu menjelaskan dan menerapkan proyek 2: panel kontrol 16-input dan 16-output hanya dengan 4 pin mcu secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pasangan 2× SN74HC165 (membaca 16 sakelar/sensor) dan 2× SN74HC595 (menggerakkan 16 indikator LED)</li>
+    <li>berbagi jalur clock SPI</li>
+    <li>manajemen SH//LD dan RCLK</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Panel ekspansi 16-input/16-output memasangkan 2× SN74HC165 dan 2× SN74HC595 dengan bus clock SPI bersama dan isolasi sinyal SH//LD serta RCLK (anggaran arus 64 mA untuk 16 LED @ 4 mA).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Dengan membagi jalur clock (SRCLK/CLK) secara paralel ke kedua rantai kaskade, sebuah mikrokontroler kecil hanya membutuhkan 4 atau 5 pin I/O untuk memantau 16 masukan digital (melalui 2× SN74HC165) sekaligus mengendalikan 16 keluaran LED (melalui 2× SN74HC595) secara serentak tanpa kedipan tampilan. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung anggaran arus total pada rel 5 V bila seluruh 16 LED menyala serentak pada arus 4 mA per LED (64 mA beban + arus diam IC) dan verifikasi keamanan terhadap batas ±70 mA per IC SN74HC595.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada skematik koneksi dan anggaran arus/timing perangkat keras.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memadukan pengetahuan Bab 12, 13, dan 17 ke dalam desain antarmuka mikrokontroler yang sangat populer.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan isolasi jalur data masukan (QH 165) dan keluaran (SER 595) sehingga terjadi tabrakan logika.</p>
+  </details>
+  <details>
+  <summary><h3>C. Verifikasi Waktu Eksekusi dan Anggaran Margin Timing</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 19.C, pembaca mampu menjelaskan dan menerapkan verifikasi waktu eksekusi dan anggaran margin timing secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perhitungan frekuensi transfer SPI maksimum untuk rantai 595/165</li>
+    <li>pemeriksaan jalur kritis tpd pada SN74HC160 4-digit</li>
+    <li>margin suhu operasi 0–70 °C</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Margin timing sistem dihitung ujung ke ujung: pada transfer SPI, T_clk,min ≥ t_pd(CLK→QH) + t_wire + t_setup(MCU) dalam satuan ns.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi sistem utuh mewajibkan perhitungan jalur kritis dari ujung ke ujung: pada proyek 4-digit, tunda antar-digit ditambah setup ENP/ENT menentukan batas laju produk per detik; pada panel I/O, laju clock SPI dibatasi oleh tpd terburuk SN74HC165 dan waktu setup input MCU. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tentukan frekuensi clock SPI maksimum yang aman bila tpd(CLK→QH) SN74HC165 adalah 35 ns, tunda kabel 5 ns, dan t_setup input MCU adalah 15 ns (T_min = 55 ns → f_max ≤ 18,1 MHz; pilih 4 MHz untuk margin lebar).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Angka timing ilustrasi memakai margin konservatif di atas nilai tipikal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan penerapan disiplin timing dari Bab 4, 5, dan 6 pada proyek nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengatur clock SPI ke kecepatan tertinggi mikrokontroler (misalnya 30 MHz) tanpa memeriksa batas tpd IC shift register.</p>
+  </details>
+  <details>
+  <summary><h3>D. Evaluasi Tata Letak PCB dan Proteksi Lingkungan</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 19.D, pembaca mampu menjelaskan dan menerapkan evaluasi tata letak pcb dan proteksi lingkungan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penempatan kapasitor decoupling 100 nF di tiap IC</li>
+    <li>pemisahan jalur arus tinggi LED dari jalur clock sensitif</li>
+    <li>proteksi ESD pada konektor sakelar eksternal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tata letak PCB yang bersih menempatkan kapasitor decoupling 100 nF sedekat mungkin ke setiap IC, memisahkan jalur arus LED dari jalur clock, dan menambah proteksi ESD pada konektor luar.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Keberhasilan kedua proyek di lingkungan kerja nyata sangat bergantung pada kebersihan tata letak: kapasitor keramik 100 nF dipasang sedekat mungkin di setiap IC, jalur clock diarahkan pendek dan terhindar dari lilitan atau beban arus switching, serta setiap kabel sakelar luar dilengkapi resistor seri dan dioda penjepit ESD. Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Periksa rancangan penempatan komponen untuk panel 4 IC dan tunjukkan 3 perbaikan tata letak guna meminimalkan ground bounce.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Membahas prinsip tata letak umum tingkat blok tanpa panduan software EDA spesifik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengoperasionalkan rekomendasi Bab 17 pada proyek siap produksi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan jalur arus besar driver LED tepat bersebelahan sejajar dengan jalur clock SN74HC160 sepanjang belasan sentimeter.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rencana Pengujian Terpadu dari Modul ke Sistem Penuh</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 19.E, pembaca mampu menjelaskan dan menerapkan rencana pengujian terpadu dari modul ke sistem penuh secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tahap 1: uji catu daya tanpa IC</li>
+    <li>Tahap 2: uji rantai input 165</li>
+    <li>Tahap 3: uji rantai output 595</li>
+    <li>Tahap 4: uji integrasi loop-back dan transisi batas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rencana uji bertahap memverifikasi (1) rel daya tanpa IC, (2) rantai input 165, (3) rantai output 595, dan (4) uji ketahanan pola penuh 0x0000–0xFFFF serta 0000–9999.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pengujian bertahap mencegah kerusakan komponen dan mempercepat penemuan bug: selalu pastikan tegangan suplai 5,0 V ±5% tanpa beban sebelum memasang IC, uji tiap subsistem secara mandiri, baru kemudian jalankan uji ketahanan penuh (misalnya menyalakan seluruh pola 0x0000 hingga 0xFFFF dan mencacah penuh 0000–9999). Rujukan: (Texas Instruments, 2003; Texas Instruments, 2021; Texas Instruments, 2015).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tuliskan 5 kasus uji terukur (input, keluaran diharapkan, toleransi) untuk memvalidasi Proyek 1 sebelum diserahkan ke pengguna akhir.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada pengujian fungsional prototipe rekayasa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup penerapan praktis sebelum sintesis akhir dan arah belajar pada Bab 20.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyalakan seluruh papan terakit penuh tanpa pernah memeriksa hubung singkat rel daya terlebih dahulu.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Bab 20: Ringkasan Arsitektur, Glosarium Notasi, dan Peta Belajar Lanjutan</h2></summary>
+<p><strong>Catatan:</strong> Merangkum prinsip kunci seluruh buku, glosarium istilah baku, serta peta lanjutan menuju multiplexer dan desain IC digital.</p>
+  <details>
+  <summary><h3>A. Matriks Keputusan Cepat: Counter dan Shift Register</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 20.A, pembaca mampu menjelaskan dan menerapkan matriks keputusan cepat: counter dan shift register secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemetaan masalah nyata ke solusi IC/arsitektur optimal: ripple biner, sinkron biner, up/down, BCD, SISO, SIPO, PISO, PIPO, universal, Ring, dan Johnson</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks keputusan memetakan tiga kriteria (cacah vs geser, sinkron vs ripple, serial vs paralel) langsung ke arsitektur dan nomor seri IC 74HC paling tepat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Satu lembar matriks keputusan meringkas seluruh isi buku sehingga perancang dapat menentukan arsitektur hanya dalam tiga pertanyaan: (1) apakah rangkaian mencacah urutan numerik atau menggeser data; (2) apakah dibutuhkan operasi serentak bebas glitch; dan (3) apakah antarmuka berupa serial, paralel, atau keduanya. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gunakan matriks keputusan untuk mencocokkan 6 kebutuhan desain baru dengan tipe rangkaian dan nomor seri IC 74HC yang paling sesuai.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya merangkum blok yang dibahas dalam cakupan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi rujukan cepat pasca-baca bagi praktisi dan mahasiswa.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih arsitektur kompleks (seperti universal shift register) ketika kebutuhan sebenarnya cukup diatasi oleh SN74HC595 sederhana.</p>
+  </details>
+  <details>
+  <summary><h3>B. Tabel Perbandingan Spesifikasi Kunci IC Rujukan</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 20.B, pembaca mampu menjelaskan dan menerapkan tabel perbandingan spesifikasi kunci ic rujukan secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rangkuman komparatif SN74LS93A, SN74LS90A, SN74HC160/161, SN74HC191/193, SN74HC595, SN74HC165, SN74HC574, dan SN74HC194 (tegangan, lebar bit, mode reset, fitur khas)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel spesifikasi rujukan merangkum rentang VCC, lebar bit, mode reset (/CLR asinkron vs sinkron), dan fitur khas dari delapan keluarga IC utama yang dibahas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Menyimpan satu tabel perbandingan terpadu menghindarkan kekeliruan antar-keluarga yang mirip (seperti tertukarnya reset asinkron pada 161 dengan sinkron pada 163, atau perbedaan 74HC dan 74LS pada tegangan kerja dan arus diam). Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pilih pasangan IC yang paling tepat dari tabel rujukan untuk membangun sistem hemat daya 3,3 V yang memuat 1 pencacah biner 4-bit dan 1 ekspander output 8-bit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Catatan: angka rujukan lengkap selalu diverifikasi kembali pada revisi datasheet terbaru dari pabrikan terkait.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengikat seluruh studi IC dari Bab 3 hingga Bab 19 dalam satu referensi ringkas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur seri 74LS (5 V saja) ke dalam sistem 3,3 V hanya karena nomor akhir IC sama.</p>
+  </details>
+  <details>
+  <summary><h3>C. Glosarium Istilah Teknis dan Simbol Baku</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 20.C, pembaca mampu menjelaskan dan menerapkan glosarium istilah teknis dan simbol baku secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi ringkas: asynchronous/ripple, synchronous, rollover, underflow, carry/borrow, RCO, ENP/ENT, glitch, strobe, duty cycle, tri-state (Hi-Z), bus contention, decoupling, ground bounce</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Glosarium teknis membakukan istilah kunci seperti rollover, underflow, RCO, glitch, strobe, tri-state (Hi-Z), bus contention, decoupling, dan ground bounce.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konsistensi terminologi memastikan dokumentasi skematik dan komunikasi lintas insinyur bebas salah tafsir. Istilah aktif-rendah selalu ditandai prefiks / atau garis atas (misalnya /CLR, /LOAD, /OE), dan perbedaan antara shift register dan storage/latch register ditegaskan secara konsisten. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji pemahaman dengan menjelaskan kembali perbedaan antara rollover vs overflow, serta perbedaan antara pin QH dan QH' tanpa melihat kembali bab sebelumnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Daftar istilah dibatasi pada konsep yang digunakan aktif dalam buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjaga standar bahasa Indonesia teknis baku di sepanjang seri buku Elektronika Digital.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan istilah latch dan flip-flop secara bergantian tanpa membedakan pemicu level versus pemicu tepi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Peta Batas Cakupan dan Jalur Belajar Berikutnya</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 20.D, pembaca mampu menjelaskan dan menerapkan peta batas cakupan dan jalur belajar berikutnya secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pengingat bahwa counter modulus-N custom tidak dibahas di sini (kandidat buku baru)</li>
+    <li>tautan ke buku Multiplexer dan Demultiplexer (Buku 30)</li>
+    <li>transisi ke HDL/FPGA (rumpun Desain IC Digital)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Batas cakupan buku ini mengecualikan counter modulus-N custom; materi lanjutan mengarah ke buku Multiplexer dan Demultiplexer serta rumpun Desain IC Digital, VLSI, dan FPGA.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setelah menguasai counter standar (biner, up/down, BCD) dan empat topologi shift register, langkah alami berikutnya dalam rumpun Elektronika Digital dan Sistem Logika adalah mempelajari perutean data melalui Multiplexer dan Demultiplexer. Untuk perancangan pencacah modulus-N custom atau logika jutaan gerbang, pembaca diarahkan ke literatur desain FSM dan FPGA/Verilog. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rancang peta belajar 3 tahap dari materi buku ini menuju proyek sistem digital lengkap berbasis FPGA sederhana.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memuat materi pengantar HDL atau perancangan modulus-N bebas.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyambungkan estafet keilmuan langsung ke buku berikutnya (Multiplexer dan Demultiplexer: Data Selection).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung ke perancangan FPGA kompleks sebelum memahami perbedaan waktu tunda ripple versus sinkron di tingkat gerbang.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar Sumber Primer Terverifikasi</h3></summary>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Setelah menyelesaikan subbab 20.E, pembaca mampu menjelaskan dan menerapkan daftar sumber primer terverifikasi secara tepat beserta perhitungan atau verifikasi pendukungnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Daftar lengkap buku teks klasik (Mano &amp; Ciletti 2018</li>
+    <li>Harris &amp; Harris 2007), datasheet resmi Texas Instruments (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A), serta standar simbol IEEE Std 91/91a-1984</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sumber primer terverifikasi mencakup Mano &amp; Ciletti (2018), Harris &amp; Harris (2007), datasheet TI (SCLS297D, SCLS041J, SCLS116H, SDLS072 Rev. A), serta IEEE Std 91/91a-1984.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Seluruh prinsip fungsional, persamaan keadaan, konvensi simbol, dan spesifikasi kelistrikan kunci dalam buku ini berakar pada sumber primer pabrikan dan literatur standar akademik. Pembaca dianjurkan mengunduh revisi terbaru datasheet resmi sebelum menyelesaikan perancangan PCB komersial. Rujukan: (Mano &amp; Ciletti, 2018; Harris &amp; Harris, 2007; IEEE Std 91/91a-1984).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Cari satu datasheet tambahan (misalnya SN74HC163 atau SN74HC193) dari situs resmi pabrikan dan bandingkan format tabel Function Table serta Switching Characteristics terhadap SN74HC161.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mencantumkan sumber yang relevan dan telah terverifikasi pada isi buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Blueprint Buku 29 dengan ketertelusuran sumber primer yang transparan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengutip blog anonim atau ringkasan pihak ketiga untuk menentukan nilai tegangan absolut maksimum dan waktu setup IC.</p>
+  </details>
 </details>
