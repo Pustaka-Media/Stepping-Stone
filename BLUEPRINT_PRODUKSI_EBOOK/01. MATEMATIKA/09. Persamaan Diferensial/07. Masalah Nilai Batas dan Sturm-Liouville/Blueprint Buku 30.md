@@ -832,7 +832,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: pada $[0,\pi]$ dengan $p(x)=1$, $q(x)=0$, $y(x)=\sin x$, $v(x)=\cos x$: $y(0)=0, v(0)=1, y'(0)=1, v'(0)=0 \Rightarrow W(y,v)(0)=-1$; di $\pi$: $W(y,v)(\pi)=-1$. Maka selisih batas $= (-1)-(-1)=0$.</li>
-    <li>Latihan: hitung kedua ruas rumus batas Green untuk $L[y]=-[xy']'$ pada $[1,2]$ dengan $y(x)=x$ dan $v(x)=x^2$. (Jawaban kedua ruas: $-3$.)</li>
+    <li>Latihan: hitung kedua ruas rumus batas Green untuk $L[y]=-[xy']'$ pada $[1,2]$ dengan $y(x)=x$ dan $v(x)=x^2$. (Jawaban kedua ruas: $7$.)</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -2692,7 +2692,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: pada $[0,\pi]$ untuk $-y''=\lambda y$, $y_1(x)=\sin x$ ($y_1(\pi)=0$) dan $v_1(x)=\sin(x/2)$ ($v_1'(\pi)=0$) memiliki $\lambda$ berbeda, namun $\int_0^\pi \sin x\sin(x/2)\,dx = \frac{4}{3} \approx 1{,}3333 \ne 0$ karena syarat batas keduanya tidak sama!</li>
-    <li>Latihan: hitung $\int_0^\pi \sin x\sin(2x)\,x\,dx$ dan tunjukkan nilainya $-\frac{16\pi}{9}$ (tak nol) akibat pemakaian bobot keliru $w(x)=x$ alih-alih $w(x)=1$.</li>
+    <li>Latihan: hitung $\int_0^\pi \sin x\sin(2x)\,x\,dx$ dan tunjukkan nilainya $-\frac{8}{9}$ (tak nol) akibat pemakaian bobot keliru $w(x)=x$ alih-alih $w(x)=1$.</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -3059,7 +3059,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pada $-y''=\lambda y$ di $[0,1]$ dengan $y(0)=y(1)=0$, ambil $u(x)=x(1-x)(1-2x)$. Integral memberi $\int_0^1 (u')^2\,dx = \frac{1}{10}$ dan $\int_0^1 u^2\,dx = \frac{1}{420}$. Maka $R[u] = \frac{1/10}{1/420} = 42{,}0000$ (eksak $\lambda_2 = 4\pi^2 \approx 39{,}4784$, galat $6{,}39\%$).</li>
+    <li>Contoh: pada $-y''=\lambda y$ di $[0,1]$ dengan $y(0)=y(1)=0$, ambil $u(x)=x(1-x)(1-2x)$. Integral memberi $\int_0^1 (u')^2\,dx = \frac{1}{5}$ dan $\int_0^1 u^2\,dx = \frac{1}{210}$. Maka $R[u] = \frac{1/5}{1/210} = 42{,}0000$ (eksak $\lambda_2 = 4\pi^2 \approx 39{,}4784$, galat $6{,}39\%$).</li>
     <li>Latihan: jelaskan mengapa mengganti $\langle u, y_1\rangle_w=0$ dengan $\langle u, \tilde{y}_1\rangle_w=0$ tidak menjamin batas atas murni.</li>
   </ul>
 
