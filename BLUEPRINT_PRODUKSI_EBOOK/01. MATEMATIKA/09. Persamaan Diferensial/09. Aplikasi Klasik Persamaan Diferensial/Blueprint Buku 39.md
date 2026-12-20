@@ -1,4388 +1,2168 @@
 <h1>Model Sirkuit Listrik: RLC, Transien, dan Resonansi</h1>
 
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA / 09. Persamaan Diferensial / 09. Aplikasi Klasik Persamaan Diferensial / Buku 39</p>
+
 <h2>Daftar Bab Buku 39</h2>
 
-<p><strong>Batas Cakupan:</strong> rangkaian RLC, persamaan Kirchhoff, peralihan transien, serta resonansi frekuensi; analisis fungsi transfer serta konvolusinya menjadi milik Buku 15, teori resonansi murninya menjadi milik Buku 07, pengolahan sirkuit serta sinyal berbasis komputernya menjadi milik cabang Ilmu Komputer.</p>
+<p><strong>Batas Cakupan:</strong> Buku 39 memodelkan dan menyelesaikan rangkaian listrik RC, RL, serta RLC seri dan paralel menggunakan hukum Kirchhoff (KVL/KCL), persamaan diferensial linier orde satu dan dua, klasifikasi redaman (overdamped, critically damped, underdamped), respons alami dan paksa, resonansi frekuensi, faktor kualitas $Q$, serta lebar pita ($BW$). Model termal dan reaksi kimia dibahas pada Buku 40, sedangkan gerak partikel berhambatan pada Buku 41.</p>
+
+<p><strong>Rujukan Utama:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> Alexander, C. K., &amp; Sadiku, M. N. O. (2021). <em>Fundamentals of Electric Circuits</em> (7th ed.). McGraw-Hill (Ch. 7–8, First/Second-Order Circuits; Ch. 14, Frequency Response).</li>
+  <li><strong>[S2]</strong> Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2021). <em>Elementary Differential Equations and Boundary Value Problems</em> (12th ed.). Wiley (Ch. 3, Mechanical &amp; Electrical Vibrations).</li>
+  <li><strong>[S3]</strong> Edwards, C. H., &amp; Penney, D. E. (2014). <em>Differential Equations and Boundary Value Problems: Computing and Modeling</em> (5th ed.). Pearson.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Gagasan pemodelan sirkuit</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui hukum Kirchhoff; Contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan pemodelan sirkuit sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 1: Gagasan Pemodelan Sirkuit</h2></summary>
+<p><strong>Catatan:</strong> Menerjemahkan hukum fisik rangkaian listrik menjadi persamaan diferensial biasa.</p>
 
   <details>
-  <summary><h3>A. Hukum Kirchhoff</h3></summary>
-
+  <summary><h3>A. Hukum Kirchhoff tegangan (KVL)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Aturan jumlah tegangan tertutup sama dengan nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hukum Kirchhoff secara tepat dalam rangkaian gagasan pemodelan sirkuit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai hukum Kirchhoff — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan KVL untuk menyusun persamaan diferensial loop tertutup.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hukum Kirchhoff dalam gagasan pemodelan sirkuit</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Aturan jumlah tegangan tertutup sama dengan nol. Jumlah aljabar jatuh tegangan komponen sama dengan tegangan sumber $v_s(t)$. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hukum Kirchhoff, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — hukum Kirchhoff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pemodelan sirkuit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>KVL menyatakan $\sum v_k = 0$ sepanjang satu lintasan tertutup pada setiap saat $t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hukum Kirchhoff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hukum Kirchhoff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$v_R(t) + v_L(t) + v_C(t) = v_s(t)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pemodelan sirkuit yang memuat hukum Kirchhoff: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada hukum Kirchhoff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hukum Kirchhoff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hukum Kirchhoff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada loop RLC seri dengan $v_s=10$ V saat $v_R=4$ V dan $v_C=3$ V, tegangan induktor sesaat adalah $v_L = 10-4-3 = 3$ V. Latihan: Tentukan $v_L$ saat $v_R=6$ V dan $v_C=7$ V.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pemodelan sirkuit. Ruang subbab berikutnya ("Contoh rangkaian RLC") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada model parameter terpusat (<em>lumped element</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hukum Kirchhoff meletakkan bekal bagi seluruh rangkaian gagasan pemodelan sirkuit. Ke depan, hasilnya diteruskan ke "Contoh rangkaian RLC", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi landasan pembentukan PD RLC seri di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada hukum Kirchhoff ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah menentukan tanda polaritas sumber tegangan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh rangkaian RLC</h3></summary>
-
+  <summary><h3>B. Hukum Kirchhoff arus (KCL)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Aturan kekekalan muatan pada simpul rangkaian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian gagasan pemodelan sirkuit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh rangkaian RLC — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan KCL untuk memodelkan rangkaian paralel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam gagasan pemodelan sirkuit</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Aturan kekekalan muatan pada simpul rangkaian. Menerapkan KCL untuk memodelkan rangkaian paralel. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh rangkaian RLC, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — contoh rangkaian RLC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pemodelan sirkuit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jumlah arus masuk simpul sama dengan jumlah arus keluar simpul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh rangkaian RLC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh rangkaian RLC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\sum i_{\text{masuk}}(t) = \sum i_{\text{keluar}}(t)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pemodelan sirkuit yang memuat contoh rangkaian RLC: diketahui dan ditanyakan ditulis lebih dulu, pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac diterapkan pada contoh rangkaian RLC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh rangkaian RLC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh rangkaian RLC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada simpul RLC paralel dengan arus sumber $i_s=2$ A, bila $i_R=0,8$ A dan $i_L=0,7$ A, arus ke kapasitor adalah $i_C = 0,5$ A. Latihan: Tentukan $i_C$ bila $i_R=1,2$ A dan $i_L=1,0$ A.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pemodelan sirkuit. Ruang subbab sebelumnya ("Hukum Kirchhoff") dan subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dipakai utama untuk analisis RLC paralel pada Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hukum Kirchhoff" sebagai bekal masuk; tanpa bekal itu, contoh rangkaian RLC kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa arus dan tegangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian gagasan pemodelan sirkuit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam gagasan pemodelan sirkuit</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa arus dan tegangan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arus; tegangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pemodelan sirkuit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa arus dan tegangan diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa arus dan tegangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa arus dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus pada memeriksa arus dan tegangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa arus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa arus dan tegangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pemodelan sirkuit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa arus dan tegangan sebagai bahan mentahnya.</p>
-
+  <p>Dual langsung dari KVL untuk analisis nodal.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa arus dan tegangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan pemodelan sirkuit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjumlahkan arus masuk dan keluar dengan tanda sama.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan perilaku rangkaian</h3></summary>
-
+  <summary><h3>C. Hubungan arus-tegangan resistor, induktor, kapasitor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Persamaan konstitutif R, L, dan C.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian gagasan pemodelan sirkuit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan perilaku rangkaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menuliskan hubungan diferensial dan integral untuk R, L, dan C.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam gagasan pemodelan sirkuit</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Persamaan konstitutif R, L, dan C. Menuliskan hubungan diferensial dan integral untuk R, L, dan C. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan perilaku rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — menyimpulkan perilaku rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pemodelan sirkuit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Resistor bersifat aljabar ($v=Ri$), induktor menyimpan energi magnetik ($v=L\,di/dt$), dan kapasitor menyimpan energi listrik ($i=C\,dv/dt$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan perilaku rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan perilaku rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$v_R = Ri, \quad v_L = L\frac{di}{dt}, \quad i_C = C\frac{dv}{dt}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pemodelan sirkuit yang memuat menyimpulkan perilaku rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada menyimpulkan perilaku rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan perilaku rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan perilaku rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $L=0,5$ H dengan laju arus $di/dt = 4$ A/s, tegangan induktor $v_L = 0,5 \times 4 = 2$ V. Latihan: Hitung $i_C$ untuk $C=50\,\mu$F jika $dv/dt = 100$ V/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pemodelan sirkuit. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Komponen dianggap linier, ideal, dan tak berubah waktu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian gagasan pemodelan sirkuit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun persamaan rangkaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam gagasan pemodelan sirkuit</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun persamaan rangkaian sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (latihan menyusun persamaan rangkaian) diurai lebih dulu, sebab kekeliruan pada gagasan pemodelan sirkuit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun persamaan rangkaian diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun persamaan rangkaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun persamaan rangkaian dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada latihan menyusun persamaan rangkaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun persamaan rangkaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun persamaan rangkaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pemodelan sirkuit. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun persamaan rangkaian sebagai bahan mentahnya.</p>
-
+  <p>Menentukan langsung orde PD rangkaian (Bab 2–4).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun persamaan rangkaian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan pemodelan sirkuit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengonversi $\mu$F ke Farad ($10^{-6}$ F).</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>D. Energi tersimpan di L dan C</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Perhitungan energi magnetik dan listrik sesaat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian gagasan pemodelan sirkuit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat awal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung energi tersimpan serta memeriksa kontinuitas arus L dan tegangan C.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam gagasan pemodelan sirkuit</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perhitungan energi magnetik dan listrik sesaat. Menghitung energi tersimpan serta memeriksa kontinuitas arus L dan tegangan C. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat awal sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pemodelan sirkuit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Energi tidak dapat meloncat seketika pada daya berhingga sehingga $i_L(0^+)=i_L(0^-)$ dan $v_C(0^+)=v_C(0^-)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat awal diringkas oleh pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$w_L = \frac{1}{2} L i^2, \qquad w_C = \frac{1}{2} C v^2$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat awal dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada memeriksa syarat awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Dengan $L=0,5$ H dan $i=2$ A, energi induktor $w_L = 0,5(0,5)(4) = 1,0$ J. Latihan: Hitung $w_C$ saat $C=50\,\mu$F dan $v=10$ V.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pemodelan sirkuit. Ruang subbab sebelumnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Syarat awal fisik diturunkan dari prinsip kekekalan energi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun persamaan rangkaian" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan pemodelan sirkuit untuk dipakai pada bab berikutnya, "Sirkuit RC sederhana". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat awal sebagai bahan mentahnya.</p>
+  <p>Dipakai menentukan kondisi awal pada Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $i_L$ boleh melompat seketika saat sakelar ditutup.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Analogi mekanik pegas-massa-peredam</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Pemetaan satu-ke-satu antara RLC dan osilator mekanik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghubungkan parameter $(L,R,1/C)$ ke $(m,c,k)$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemetaan satu-ke-satu antara RLC dan osilator mekanik. Menghubungkan parameter $(L,R,1/C)$ ke $(m,c,k)$. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Persamaan $Lq'' + Rq' + q/C = v_s$ identik secara matematis dengan $mx'' + cx' + kx = F(t)$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$L \leftrightarrow m, \quad R \leftrightarrow c, \quad \frac{1}{C} \leftrightarrow k, \quad q \leftrightarrow x$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rangkaian $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F analog dengan $m=0,5$ kg, $c=100$ N·s/m, dan $k=20.000$ N/m. Latihan: Tentukan nilai analog $k$ jika $C=100\,\mu$F.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menyederhanakan intuisi fisik redaman dan resonansi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan [S1] dengan [S2] Ch. 3.7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar analogi $C$ dengan $k$ alih-alih $1/C$.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Sirkuit RC sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sirkuit RC sederhana sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian sirkuit RC sederhana. Pada akhir subbab, pembaca sanggup membedakan contoh rangkaian RLC dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit RC sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam sirkuit RC sederhana</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh rangkaian RLC dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — contoh rangkaian RLC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit RC sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh rangkaian RLC bertumpu pada pakem cabang ini: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh rangkaian RLC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit RC sederhana diambil kasus yang memuat contoh rangkaian RLC, lalu contoh rangkaian RLC dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh rangkaian RLC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh rangkaian RLC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sirkuit RC sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian sirkuit RC sederhana. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit RC sederhana dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 2: Rangkaian RC Orde Satu</h2></summary>
+<p><strong>Catatan:</strong> Pengisian dan pengosongan kapasitor serta makna konstanta waktu $\tau=RC$.</p>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>A. PD pengosongan kapasitor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Respons alami rangkaian RC tanpa sumber.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian sirkuit RC sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menurunkan dan menyelesaikan PD $RC\,dv/dt + v = 0$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam sirkuit RC sederhana</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Respons alami rangkaian RC tanpa sumber. Menurunkan dan menyelesaikan PD $RC\,dv/dt + v = 0$. Rujukan bab: [S1] Ch. 7.2, [S2] Ch. 2.1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arus dan tegangan, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa arus; tegangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit RC sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Tegangan kapasitor meluruh secara eksponensial dari $V_0$ menuju nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arus dan tegangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arus dan tegangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$v(t) = V_0 e^{-t/(RC)}, \qquad \tau = RC$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit RC sederhana yang memuat memeriksa arus: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa arus dan tegangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arus dan tegangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $R=10$ k$\Omega$ dan $C=100\,\mu$F, $\tau=1,0$ s. Jika $V_0=10$ V, pada $t=1$ s diperoleh $v(1)=10e^{-1} \approx 3,68$ V. Latihan: Hitung $v(2)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sirkuit RC sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Khusus sumber nol (source-free) dan kondisi awal $v(0)=V_0$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian sirkuit RC sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan perilaku rangkaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam sirkuit RC sederhana</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan perilaku rangkaian dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan perilaku rangkaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit RC sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan perilaku rangkaian bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan perilaku rangkaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit RC sederhana diambil kasus yang memuat menyimpulkan perilaku rangkaian, lalu menyimpulkan perilaku rangkaian dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan perilaku rangkaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan perilaku rangkaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit RC sederhana. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit RC sederhana dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Fondasi sebelum pengisian RC dengan sumber DC.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan perilaku rangkaian, kekeliruan khas pembaca adalah tertukar antara menyimpulkan perilaku rangkaian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengalikan $R$ dalam ohm dengan $C$ dalam farad.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>B. Respons langkah pengisian RC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Pengisian kapasitor dengan tegangan sumber DC $V_s$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian sirkuit RC sederhana. Pada akhir subbab, pembaca sanggup membedakan mencatat nilai komponen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit RC sederhana.</p>
-
+  <p>Pembaca mampu menentukan solusi lengkap jumlah respons alami dan paksa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam sirkuit RC sederhana</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pengisian kapasitor dengan tegangan sumber DC $V_s$. Menentukan solusi lengkap jumlah respons alami dan paksa. Rujukan bab: [S1] Ch. 7.2, [S2] Ch. 2.1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat nilai komponen, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Unsur istilah yang menyusunnya (mencatat nilai komponen) diurai lebih dulu, sebab kekeliruan pada sirkuit RC sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Solusi total menggabungkan nilai tunak $V_s$ dan peluruhan transien $(V_0-V_s)e^{-t/\tau}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat nilai komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat nilai komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$v(t) = V_s + (V_0 - V_s)e^{-t/\tau}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit RC sederhana yang memuat mencatat nilai komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada mencatat nilai komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat nilai komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat nilai komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan $V_s=10$ V, $V_0=0$, dan $\tau=1$ s, pada $t=1$ s tegangan mencapai $v(1)=10(1-e^{-1}) \approx 6,32$ V. Latihan: Hitung kapan $v(t)=9$ V.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit RC sederhana. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi tegangan sumber konstan setelah sakelar ditutup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Pola solusi transien + tunak berulang pada Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat nilai komponen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira kapasitor mencapai penuh 100% tepat saat $t=\tau$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>C. Arus transien selama pengisian</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Turunan tegangan kapasitor menghasilkan arus peluruhan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian sirkuit RC sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit RC sederhana.</p>
-
+  <p>Pembaca mampu menghitung arus $i(t) = C\,dv/dt$ dan memeriksa nilai awal $i(0^+)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam sirkuit RC sederhana</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Turunan tegangan kapasitor menghasilkan arus peluruhan. Menghitung arus $i(t) = C\,dv/dt$ dan memeriksa nilai awal $i(0^+)$. Rujukan bab: [S1] Ch. 7.2, [S2] Ch. 2.1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (memeriksa syarat awal) diurai lebih dulu, sebab kekeliruan pada sirkuit RC sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Arus tertinggi terjadi tepat di $t=0^+$ saat kapasitor kosong seperti hubung singkat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$i(t) = \frac{V_s - V_0}{R} e^{-t/\tau}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit RC sederhana diambil kasus yang memuat memeriksa syarat awal, lalu memeriksa syarat awal dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Saat $V_s=10$ V, $V_0=0$, $R=10$ k$\Omega$, arus awal $i(0^+)=1$ mA lalu turun menjadi 0,368 mA di $t=1$ s. Latihan: Hitung $i(5)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit RC sederhana. Ruang subbab sebelumnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya untuk satu loop RC sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sirkuit RC sederhana untuk dipakai pada bab berikutnya, "Sirkuit RL sederhana". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit RC sederhana dengan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memvalidasi sifat kapasitor sebagai <em>open circuit</em> di kondisi tunak DC.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan arus tetap mengalir besar setelah $t \gg 5\tau$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Aturan praktis $5\tau$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Durasi transien dianggap tuntas setelah lima konstanta waktu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memverifikasi persen pencapaian pada $t=1\tau, 3\tau, 5\tau$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Durasi transien dianggap tuntas setelah lima konstanta waktu. Memverifikasi persen pencapaian pada $t=1\tau, 3\tau, 5\tau$. Rujukan bab: [S1] Ch. 7.2, [S2] Ch. 2.1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $t=5\tau$, nilai $e^{-5} \approx 0,0067$ sehingga respons telah mencapai 99,3% nilai tunak.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$1 - e^{-5} \approx 0,9933 \; (99,3\%)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $\tau=1$ s, transien dianggap selesai pada $t=5$ s ($v(5) \approx 9,93$ V). Latihan: Hitung waktu <em>settling</em> 99,3% bila $R=2$ k$\Omega$ dan $C=47\,\mu$F.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kriteria rekayasa umum untuk waktu tunak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai ulang pada rangkaian RL di Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $5\tau$ adalah waktu tunak eksak matematis.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Daya terdisipasi di resistor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Integrasi energi panas selama pengisian kapasitor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan separuh energi sumber hilang sebagai panas di $R$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Integrasi energi panas selama pengisian kapasitor. Membuktikan separuh energi sumber hilang sebagai panas di $R$. Rujukan bab: [S1] Ch. 7.2, [S2] Ch. 2.1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Total energi disipasi resistor $\int_0^\infty i^2 R\,dt$ selalu sama dengan $\frac{1}{2}CV_s^2$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$W_R = \int_0^\infty \frac{V_s^2}{R} e^{-2t/RC}\,dt = \frac{1}{2} C V_s^2$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $C=100\,\mu$F dan $V_s=10$ V, energi tersimpan 5 mJ dan energi hilang panas di $R$ juga 5 mJ (efisiensi pengisian 50%). Latihan: Cek apakah nilai $R$ mengubah total panas.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus pengisian satu langkah tegangan konstan dari nol.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan efek tak terduga bahwa $W_R$ independen dari nilai $R$.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka resistor lebih kecil otomatis menurunkan total energi panas.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Sirkuit RL sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sirkuit RL sederhana sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 3: Rangkaian RL Orde Satu</h2></summary>
+<p><strong>Catatan:</strong> Pertumbuhan dan peluruhan arus induktor dengan konstanta waktu $\tau = L/R$.</p>
 
   <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
+  <summary><h3>A. PD peluruhan arus induktor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Respons alami RL tanpa sumber.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian sirkuit RL sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh rangkaian RLC dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menyelesaikan $L\,di/dt + Ri = 0$ dengan $i(0)=I_0$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam sirkuit RL sederhana</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Respons alami RL tanpa sumber. Menyelesaikan $L\,di/dt + Ri = 0$ dengan $i(0)=I_0$. Rujukan bab: [S1] Ch. 7.3, [S2] Ch. 2.1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh rangkaian RLC dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — contoh rangkaian RLC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit RL sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Arus meluruh eksponensial mengikuti konstanta waktu $\tau = L/R$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh rangkaian RLC bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh rangkaian RLC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$i(t) = I_0 e^{-t/(L/R)}, \qquad \tau = \frac{L}{R}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit RL sederhana diambil kasus yang memuat contoh rangkaian RLC, lalu contoh rangkaian RLC dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh rangkaian RLC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh rangkaian RLC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $R=50\,\Omega$ dan $L=2$ H, $\tau = 0,04$ s. Jika $I_0=2$ A, pada $t=0,04$ s arus turun ke $0,736$ A. Latihan: Hitung $i(0,12)$ s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit RL sederhana. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada rangkaian RL satu loop.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian sirkuit RL sederhana. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit RL sederhana dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dual dari peluruhan tegangan RC di Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh rangkaian RLC, kekeliruan khas pembaca adalah tertukar antara contoh rangkaian RLC dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Tertukar rumus menjadi $\tau = RL$ alih-alih $L/R$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>B. Respons langkah RL</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Pertumbuhan arus ketika tegangan DC $V_s$ diterapkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian sirkuit RL sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan $i(t) = V_s/R + (I_0 - V_s/R)e^{-t/\tau}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam sirkuit RL sederhana</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pertumbuhan arus ketika tegangan DC $V_s$ diterapkan. Menurunkan $i(t) = V_s/R + (I_0 - V_s/R)e^{-t/\tau}$. Rujukan bab: [S1] Ch. 7.3, [S2] Ch. 2.1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arus dan tegangan dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arus; tegangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit RL sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Induktor bertindak sebagai <em>open circuit</em> di $t=0^+$ dan <em>short circuit</em> di $t \to \infty$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arus dan tegangan bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arus dan tegangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$i(t) = \frac{V_s}{R} + \left(I_0 - \frac{V_s}{R}\right) e^{-t/\tau}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit RL sederhana diambil kasus yang memuat memeriksa arus, lalu memeriksa arus dan tegangan dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arus dan tegangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan $V_s=10$ V, $R=50\,\Omega$, $L=2$ H ($I_0=0$), arus tunaknya $0,2$ A dan pada $t=0,04$ s mencapai $0,126$ A. Latihan: Hitung waktu mencapai $0,18$ A.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sirkuit RL sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi induktor ideal tanpa resistansi kawat terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit RL sederhana dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian sirkuit RL sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan perilaku rangkaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam sirkuit RL sederhana</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan perilaku rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (menyimpulkan perilaku rangkaian) diurai lebih dulu, sebab kekeliruan pada sirkuit RL sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan perilaku rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan perilaku rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit RL sederhana yang memuat menyimpulkan perilaku rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada menyimpulkan perilaku rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan perilaku rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan perilaku rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit RL sederhana. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian sirkuit RL sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat nilai komponen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam sirkuit RL sederhana</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat nilai komponen, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (mencatat nilai komponen) diurai lebih dulu, sebab kekeliruan pada sirkuit RL sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat nilai komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat nilai komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit RL sederhana yang memuat mencatat nilai komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada mencatat nilai komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat nilai komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat nilai komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit RL sederhana. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi pijakan transien RLC orde dua.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat nilai komponen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap arus induktor langsung melonjak ke $V_s/R$ saat sakelar ditutup.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
+  <summary><h3>C. Tegangan induktor selama transien</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Peluruhan tegangan induktor $v_L = L\,di/dt$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian sirkuit RL sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun persamaan rangkaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menunjukkan lonjakan awal tegangan $v_L(0^+)=V_s$ lalu menuju nol.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam sirkuit RL sederhana</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Peluruhan tegangan induktor $v_L = L\,di/dt$. Menunjukkan lonjakan awal tegangan $v_L(0^+)=V_s$ lalu menuju nol. Rujukan bab: [S1] Ch. 7.3, [S2] Ch. 2.1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun persamaan rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun persamaan rangkaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit RL sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Saat arus mendekati tunak, laju perubahan $di/dt \to 0$ sehingga $v_L(t) \to 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun persamaan rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun persamaan rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$v_L(t) = (V_s - I_0 R) e^{-t/\tau}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit RL sederhana yang memuat latihan menyusun persamaan rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada latihan menyusun persamaan rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun persamaan rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun persamaan rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $V_s=10$ V dan $I_0=0$, $v_L(0^+)=10$ V lalu di $t=0,04$ s turun ke $3,68$ V. Latihan: Hitung $v_L$ jika sakelar dibuka mendadak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sirkuit RL sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas <em>flyback diode</em> secara detail.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sirkuit RL sederhana untuk dipakai pada bab berikutnya, "Sirkuit RLC seri". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjelaskan risiko percikan api sakelar induktif.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun persamaan rangkaian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira $v_L=0$ tepat saat sakelar pertama kali ditutup.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Perbandingan $\tau$ RC vs RL</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Ringkasan dualitas konstanta waktu kedua rangkaian orde satu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan peran $R$ terhadap kecepatan transien pada RC dan RL.</p>
+  <h4>Poin bahasan</h4>
+  <p>Ringkasan dualitas konstanta waktu kedua rangkaian orde satu. Membandingkan peran $R$ terhadap kecepatan transien pada RC dan RL. Rujukan bab: [S1] Ch. 7.3, [S2] Ch. 2.1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memperbesar $R$ <em>memperlambat</em> transien RC ($\tau=RC$) tetapi <em>mempercepat</em> transien RL ($\tau=L/R$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\tau_{RC} = RC \;\text{vs}\; \tau_{RL} = \frac{L}{R}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $R$ digandakan dari $50\,\Omega$ ke $100\,\Omega$, $\tau_{RL}$ turun separuh dari $0,04$ s ke $0,02$ s, sementara $\tau_{RC}$ justru naik dua kali lipat. Latihan: Hitung rasio $5\tau_{RC}/5\tau_{RL}$ untuk data Bab 2 dan 3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Memperkuat pemahaman fisis resistansi pada dua penyimpan energi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan masuk ke parameter redaman RLC Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap resistansi lebih besar selalu memperlambat respons.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Rangkaian RC/RL setara Thevenin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Mereduksi rangkaian banyak resistor menjadi satu $\tau$ ekuivalen.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $R_{th}$ dilihat dari terminal L atau C.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mereduksi rangkaian banyak resistor menjadi satu $\tau$ ekuivalen. Menghitung $R_{th}$ dilihat dari terminal L atau C. Rujukan bab: [S1] Ch. 7.3, [S2] Ch. 2.1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hampir semua rangkaian orde satu majemuk dapat disederhanakan memakai $R_{th}$ sehingga $\tau = R_{th}C$ atau $L/R_{th}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\tau = R_{\text{th}} C \quad \text{atau} \quad \tau = \frac{L}{R_{\text{th}}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua resistor $10$ k$\Omega$ paralel menghasilkan $R_{th}=5$ k$\Omega$, memangkas $\tau$ dengan $C=100\,\mu$F menjadi $0,5$ s. Latihan: Tentukan $\tau$ bila dua resistor tersebut diserikan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk satu elemen penyimpan energi independen.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penting sebelum menganalisis rangkaian orde dua majemuk.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mematikan sumber terikat saat mencari $R_{th}$.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Contoh sakelar dua tahap</h3></summary>
+  <p><strong>Catatan:</strong> Fokus F: Menggunakan $i(t_1^-)$ atau $v(t_1^-)$ sebagai kondisi awal tahap kedua.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyelesaikan perubahan posisi sakelar di $t=t_1$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menggunakan $i(t_1^-)$ atau $v(t_1^-)$ sebagai kondisi awal tahap kedua. Menyelesaikan perubahan posisi sakelar di $t=t_1$. Rujukan bab: [S1] Ch. 7.3, [S2] Ch. 2.1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kontinuitas variabel keadaan menghubungkan solusi tahap pertama dan tahap kedua.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$x(t_1^+) = x(t_1^-)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika kapasitor mengisi selama 1 s hingga $v(1)=6,32$ V lalu disambung ke resistor pengosongan baru, maka $v(t)=6,32e^{-(t-1)/\tau_2}$ untuk $t \ge 1$. Latihan: Hitung $v(2)$ bila $\tau_2=0,5$ s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar respons terhadap sinyal <em>piecewise</em>.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji penguasaan kondisi awal dinamis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mereset waktu $t$ dan mengabaikan pergeseran $(t-t_1)$.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Sirkuit RLC seri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sirkuit RLC seri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian sirkuit RLC seri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh rangkaian RLC — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam sirkuit RLC seri</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh rangkaian RLC, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Unsur istilah yang menyusunnya (contoh rangkaian RLC) diurai lebih dulu, sebab kekeliruan pada sirkuit RLC seri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh rangkaian RLC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh rangkaian RLC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit RLC seri yang memuat contoh rangkaian RLC: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada contoh rangkaian RLC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh rangkaian RLC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh rangkaian RLC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sirkuit RLC seri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian sirkuit RLC seri. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 4: Persamaan Diferensial RLC Seri</h2></summary>
+<p><strong>Catatan:</strong> Menurunkan PD orde dua dan parameter $\alpha$, $\omega_0$, serta $\zeta$.</p>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>A. Penurunan PD dalam arus dan muatan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Bentuk integro-diferensial KVL diturunkan menjadi PD orde dua.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian sirkuit RLC seri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menuliskan $Li'' + Ri' + i/C = v_s'(t)$ dan $Lq'' + Rq' + q/C = v_s(t)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam sirkuit RLC seri</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Bentuk integro-diferensial KVL diturunkan menjadi PD orde dua. Menuliskan $Li'' + Ri' + i/C = v_s'(t)$ dan $Lq'' + Rq' + q/C = v_s(t)$. Rujukan bab: [S1] Ch. 8.2–8.3, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arus dan tegangan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa arus; tegangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit RLC seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Persamaan karakteristik RLC seri selalu $Ls^2 + Rs + 1/C = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arus dan tegangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arus dan tegangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$L\frac{d^2 i}{dt^2} + R\frac{di}{dt} + \frac{1}{C} i = \frac{dv_s}{dt}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit RLC seri yang memuat memeriksa arus: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus diterapkan pada memeriksa arus dan tegangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arus dan tegangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F, persamaan menjadi $i'' + 200i' + 40.000i = 0$ (tanpa sumber). Latihan: Tulis bentuk PD dalam tegangan kapasitor $v_C(t)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sirkuit RLC seri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Khusus topologi seri murni.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian sirkuit RLC seri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan perilaku rangkaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam sirkuit RLC seri</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan perilaku rangkaian sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — menyimpulkan perilaku rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit RLC seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan perilaku rangkaian diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan perilaku rangkaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan perilaku rangkaian dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada menyimpulkan perilaku rangkaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan perilaku rangkaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan perilaku rangkaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit RLC seri. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan perilaku rangkaian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian sirkuit RLC seri. Pada akhir subbab, pembaca sanggup membedakan mencatat nilai komponen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit RLC seri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam sirkuit RLC seri</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat nilai komponen dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (mencatat nilai komponen) diurai lebih dulu, sebab kekeliruan pada sirkuit RLC seri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat nilai komponen bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat nilai komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit RLC seri diambil kasus yang memuat mencatat nilai komponen, lalu mencatat nilai komponen dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat nilai komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat nilai komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit RLC seri. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit RLC seri dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi tulang punggung Bab 5–8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat nilai komponen, kekeliruan khas pembaca adalah tertukar antara mencatat nilai komponen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa menurunkan $v_s(t)$ menjadi $dv_s/dt$ pada bentuk arus.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
+  <summary><h3>B. Faktor redaman $\alpha$ dan frekuensi alami $\omega_0$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Parameter baku untuk menentukan jenis respons transien.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian sirkuit RLC seri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun persamaan rangkaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam sirkuit RLC seri</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Parameter baku untuk menentukan jenis respons transien. Menghitung $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. Rujukan bab: [S1] Ch. 8.2–8.3, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun persamaan rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — latihan menyusun persamaan rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit RLC seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Akar karakteristik ditentukan langsung oleh perbandingan $\alpha$ terhadap $\omega_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun persamaan rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun persamaan rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$s_{1,2} = -\alpha \pm \sqrt{\alpha^2 - \omega_0^2}, \quad \alpha = \frac{R}{2L}, \; \omega_0 = \frac{1}{\sqrt{LC}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit RLC seri yang memuat latihan menyusun persamaan rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada latihan menyusun persamaan rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun persamaan rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun persamaan rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada kasus utama ($R=100, L=0,5, C=50\,\mu$F): $\alpha=100$ rad/s dan $\omega_0=200$ rad/s. Latihan: Tentukan nilai $\alpha$ bila $R$ naik menjadi $250\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit RLC seri. Ruang subbab sebelumnya ("Mencatat nilai komponen") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Satuan keduanya adalah rad/s (atau Np/s untuk $\alpha$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menentukan klasifikasi redaman di Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun persamaan rangkaian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Tertukar rumus $\alpha$ seri ($R/2L$) dengan paralel ($1/2RC$).</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>C. Rasio redaman tak berdimensi $\zeta$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Normalisasi $\zeta = \alpha/\omega_0$ sebagai indikator bentuk gelombang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian sirkuit RLC seri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $\zeta$ dan memetakannya ke tiga rezim redaman.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam sirkuit RLC seri</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Normalisasi $\zeta = \alpha/\omega_0$ sebagai indikator bentuk gelombang. Menghitung $\zeta$ dan memetakannya ke tiga rezim redaman. Rujukan bab: [S1] Ch. 8.2–8.3, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — memeriksa syarat awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit RLC seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Rasio redaman memadatkan tiga parameter komponen ke satu angka tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\zeta = \frac{\alpha}{\omega_0} = \frac{R}{2}\sqrt{\frac{C}{L}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit RLC seri diambil kasus yang memuat memeriksa syarat awal, lalu memeriksa syarat awal dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada kasus utama, $\zeta = 100/200 = 0,50$ (berosilasi meluruh). Latihan: Hitung $\zeta$ bila $R=200\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit RLC seri. Ruang subbab sebelumnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Relevan langsung dengan teori kendali orde dua.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun persamaan rangkaian" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sirkuit RLC seri untuk dipakai pada bab berikutnya, "Peralihan transien". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit RLC seri dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Buku 39 dengan konsep <em>overshoot</em>.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa syarat awal, kekeliruan khas pembaca adalah tertukar antara memeriksa syarat awal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah mengira $\zeta \gt 1$ berarti sistem berosilasi.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Resistansi kritis $R_{\text{kritis}}$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Nilai resistansi tepat saat $\alpha = \omega_0$ ($\zeta = 1$).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung ambang pemisah antara respons berosilasi dan non-osilasi.</p>
+  <h4>Poin bahasan</h4>
+  <p>Nilai resistansi tepat saat $\alpha = \omega_0$ ($\zeta = 1$). Menghitung ambang pemisah antara respons berosilasi dan non-osilasi. Rujukan bab: [S1] Ch. 8.2–8.3, [S2] Ch. 3.7.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Resistansi kritis adalah batas tercepat kembali ke tunak tanpa osilasi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$R_{\text{kritis}} = 2\sqrt{\frac{L}{C}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $L=0,5$ H dan $C=50\,\mu$F, $R_{\text{kritis}} = 2\sqrt{10.000} = 200\,\Omega$. Latihan: Tentukan jenis redaman saat $R=180\,\Omega$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Titik desain penting untuk sirkuit peredam (<em>snubber</em>).</p>
+  <h4>Keterkaitan</h4>
+  <p>Digunakan pada studi kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa faktor 2 di depan akar $\sqrt{L/C}$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Akar karakteristik pada bidang kompleks</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Visualisasi posisi $s_1, s_2$ di paruh kiri bidang-$s$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan akar real terpisah, akar kembar, dan konjugat kompleks.</p>
+  <h4>Poin bahasan</h4>
+  <p>Visualisasi posisi $s_1, s_2$ di paruh kiri bidang-$s$. Membedakan akar real terpisah, akar kembar, dan konjugat kompleks. Rujukan bab: [S1] Ch. 8.2–8.3, [S2] Ch. 3.7.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh elemen pasif positif menghasilkan $\operatorname{Re}(s) \lt 0$ sehingga rangkaian stabil asimtotik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Stabil pasif} \iff \operatorname{Re}(s_{1,2}) \lt 0$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus utama, $s_{1,2} = -100 \pm j173,21$ rad/s di kuadran kiri bidang-$s$. Latihan: Tentukan letak akar bila $R=250\,\Omega$ ($s_1=-100, s_2=-400$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar intuitif menuju analisis domain-$s$ (Laplace).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi landasan kestabilan Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira komponen negatif pasif mungkin muncul pada RLC murni.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Peralihan transien</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peralihan transien sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian peralihan transien. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh rangkaian RLC tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam peralihan transien</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh rangkaian RLC, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — contoh rangkaian RLC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peralihan transien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh rangkaian RLC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh rangkaian RLC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peralihan transien yang memuat contoh rangkaian RLC: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada contoh rangkaian RLC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh rangkaian RLC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh rangkaian RLC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peralihan transien. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian peralihan transien. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 5: Tiga Rezim Redaman Transien</h2></summary>
+<p><strong>Catatan:</strong> Solusi eksplisit <em>overdamped</em>, <em>critically damped</em>, dan <em>underdamped</em>.</p>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>A. Respons overdamped ($\alpha \gt \omega_0$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Dua akar real negatif berbeda tanpa osilasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian peralihan transien. Pada akhir subbab, pembaca sanggup membedakan memeriksa arus dari tegangan dan memilih pendekatan yang tepat untuk masing-masing di dalam peralihan transien.</p>
-
+  <p>Pembaca mampu menulis $i(t) = A_1 e^{s_1 t} + A_2 e^{s_2 t}$ dan menentukan $A_1, A_2$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam peralihan transien</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Dua akar real negatif berbeda tanpa osilasi. Menulis $i(t) = A_1 e^{s_1 t} + A_2 e^{s_2 t}$ dan menentukan $A_1, A_2$. Rujukan bab: [S1] Ch. 8.3, [S2] Ch. 3.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arus dan tegangan dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (memeriksa arus; tegangan) diurai lebih dulu, sebab kekeliruan pada peralihan transien umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Redaman besar menahan osilasi tetapi membuat respons melambat akibat kutub dominan dekat nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arus dan tegangan bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arus dan tegangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$i(t) = A_1 e^{s_1 t} + A_2 e^{s_2 t}, \quad s_{1,2} \lt 0$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peralihan transien diambil kasus yang memuat memeriksa arus, lalu memeriksa arus dan tegangan dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arus dan tegangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $R=250\,\Omega, L=0,5, C=50\,\mu$F: $s_1=-100, s_2=-400$ rad/s; kutub $-100$ meluruh jauh lebih lambat dari $-400$. Latihan: Tentukan $A_1, A_2$ jika $i(0)=0, i'(0)=30$ A/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peralihan transien dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak ada osilasi maupun <em>overshoot</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan peralihan transien dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dibandingkan terhadap <em>critically damped</em> di Bab 5.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa arus dan tegangan, kekeliruan khas pembaca adalah tertukar antara memeriksa arus dan tegangan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Salah menaruh tanda positif pada eksponen sehingga arus meledak.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
+  <summary><h3>B. Respons critically damped ($\alpha = \omega_0$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Akar real kembar $s_1 = s_2 = -\alpha$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian peralihan transien. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan perilaku rangkaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menggunakan bentuk $(A_1 + A_2 t)e^{-\alpha t}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam peralihan transien</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Akar real kembar $s_1 = s_2 = -\alpha$. Menggunakan bentuk $(A_1 + A_2 t)e^{-\alpha t}$. Rujukan bab: [S1] Ch. 8.3, [S2] Ch. 3.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan perilaku rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Istilah penyusunnya — menyimpulkan perilaku rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peralihan transien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Faktor pengali $t$ menjamin dua solusi bebas linier pada akar kembar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan perilaku rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan perilaku rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$i(t) = (A_1 + A_2 t) e^{-\alpha t}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peralihan transien yang memuat menyimpulkan perilaku rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada menyimpulkan perilaku rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan perilaku rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan perilaku rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $R=200\,\Omega$ ($\alpha=200$), jika $i(0)=0$ dan $i'(0)=20$ A/s, diperoleh $i(t)=20t\,e^{-200t}$ A dengan puncak di $t=5$ ms. Latihan: Hitung arus puncak tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini peralihan transien dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas optimal kembali ke nol tanpa berayun.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sangat penting pada instrumen ukur jarum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan $A_2$ dengan variabel $t$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>C. Respons underdamped ($\alpha \lt \omega_0$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Osilasi teredam dengan frekuensi $\omega_d = \sqrt{\omega_0^2 - \alpha^2}$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian peralihan transien. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat nilai komponen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menulis $i(t) = e^{-\alpha t}(B_1\cos\omega_d t + B_2\sin\omega_d t)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam peralihan transien</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Osilasi teredam dengan frekuensi $\omega_d = \sqrt{\omega_0^2 - \alpha^2}$. Menulis $i(t) = e^{-\alpha t}(B_1\cos\omega_d t + B_2\sin\omega_d t)$. Rujukan bab: [S1] Ch. 8.3, [S2] Ch. 3.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat nilai komponen sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — mencatat nilai komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peralihan transien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Energi berpindah bolak-balik antara L dan C sambil menyusut akibat panas di R.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat nilai komponen diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat nilai komponen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$i(t) = e^{-\alpha t}(B_1 \cos \omega_d t + B_2 \sin \omega_d t), \quad \omega_d = \sqrt{\omega_0^2 - \alpha^2}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat nilai komponen dari awal sampai akhir: rumusan soal, penerapan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node pada mencatat nilai komponen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat nilai komponen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat nilai komponen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada kasus utama ($\alpha=100, \omega_0=200$), frekuensi teredam adalah $\omega_d = \sqrt{40.000-10.000} = 173,21$ rad/s. Latihan: Hitung periode semu $T_d = 2\pi/\omega_d$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peralihan transien. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selubung peluruhan ditentukan oleh $e^{-\alpha t}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat nilai komponen sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan transien dengan resonansi Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $\omega_0$ alih-alih $\omega_d$ di dalam $\cos$ dan $\sin$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>D. Menentukan konstanta dari syarat awal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Memakai $x(0^+)$ dan $x'(0^+)$ untuk menemukan $A_1, A_2$ atau $B_1, B_2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian peralihan transien. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menurunkan sistem $2\times 2$ dari KVL saat $t=0^+$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam peralihan transien</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Memakai $x(0^+)$ dan $x'(0^+)$ untuk menemukan $A_1, A_2$ atau $B_1, B_2$. Menurunkan sistem $2\times 2$ dari KVL saat $t=0^+$. Rujukan bab: [S1] Ch. 8.3, [S2] Ch. 3.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat awal sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — memeriksa syarat awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peralihan transien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Nilai turunan awal $i'(0^+)$ dihitung dari $v_L(0^+)/L$, bukan ditebak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat awal diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\frac{di}{dt}(0^+) = \frac{v_L(0^+)}{L}, \qquad \frac{dv_C}{dt}(0^+) = \frac{i_C(0^+)}{C}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat awal dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada memeriksa syarat awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bila $V_s=10$ V, $v_C(0)=0$, $i(0)=0$, maka $v_L(0^+)=10$ V sehingga $i'(0^+)=10/0,5=20$ A/s. Latihan: Tentukan $B_1, B_2$ kasus utama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peralihan transien. Ruang subbab sebelumnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Wajib konsisten memakai batas kanan $0^+$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peralihan transien untuk dipakai pada bab berikutnya, "Keadaan mantap rangkaian". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat awal sebagai bahan mentahnya.</p>
+  <p>Langkah tersulit yang paling sering diuji.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $i'(0^+)=0$ hanya karena $i(0)=0$.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Perbandingan grafik ketiga rezim</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Membandingkan <em>settling time</em> dan <em>overshoot</em> ketiga jenis redaman.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengukur waktu kembali ke $\pm 2\%$ nilai tunak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Membandingkan <em>settling time</em> dan <em>overshoot</em> ketiga jenis redaman. Mengukur waktu kembali ke $\pm 2\%$ nilai tunak. Rujukan bab: [S1] Ch. 8.3, [S2] Ch. 3.4.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Critically damped</em> paling cepat tanpa <em>overshoot</em>; <em>underdamped</em> naik cepat namun berayun; <em>overdamped</em> paling lamban.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Settling: } t_s \approx \frac{4}{\alpha} \text{ (envelope underdamped)}.$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $\alpha=100$ rad/s, waktu <em>settling</em> selubung adalah $t_s \approx 4/100 = 40$ ms. Latihan: Bandingkan $t_s$ bila $R$ turun menjadi $10\,\Omega$ ($\alpha=10$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Dasar pemilihan resistor pada desain <em>filter</em> dan <em>snubber</em>.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diringkas kembali pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengejar naik cepat tanpa mempertimbangkan lonjakan tegangan kapasitor.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Keadaan mantap rangkaian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keadaan mantap rangkaian sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian keadaan mantap rangkaian. Pada akhir subbab, pembaca sanggup membedakan contoh rangkaian RLC dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keadaan mantap rangkaian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam keadaan mantap rangkaian</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh rangkaian RLC sebagaimana dirumuskan pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Istilah penyusunnya — contoh rangkaian RLC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keadaan mantap rangkaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh rangkaian RLC diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh rangkaian RLC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh rangkaian RLC dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada contoh rangkaian RLC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh rangkaian RLC yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh rangkaian RLC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keadaan mantap rangkaian. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian keadaan mantap rangkaian. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh rangkaian RLC sebagai bahan mentahnya.</p>
-
-  </details>
+<summary><h2>Bab 6: Respons Paksa dan Respons Lengkap</h2></summary>
+<p><strong>Catatan:</strong> Menggabungkan respons alami transien dengan respons tunak akibat sumber DC maupun AC.</p>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>A. Dekomposisi respons total</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menulis $x(t) = x_n(t) + x_f(t)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian keadaan mantap rangkaian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memisahkan bagian homogen (transien) dari solusi partikular (tunak).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam keadaan mantap rangkaian</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Menulis $x(t) = x_n(t) + x_f(t)$. Memisahkan bagian homogen (transien) dari solusi partikular (tunak). Rujukan bab: [S1] Ch. 8.5, [S2] Ch. 3.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa arus dan tegangan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arus; tegangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keadaan mantap rangkaian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Karena PD bersifat linier, superposisi respons alami dan paksa menghasilkan solusi lengkap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa arus dan tegangan diringkas oleh pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa arus dan tegangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$x(t) = x_{\text{alami}}(t) + x_{\text{paksa}}(t)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa arus dari awal sampai akhir: rumusan soal, penerapan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif pada memeriksa arus dan tegangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa arus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa arus dan tegangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada step RLC seri $V_s=10$ V, $v_C(t) = 10 + e^{-\alpha t}(B_1\cos\omega_d t + B_2\sin\omega_d t)$. Latihan: Pastikan nilai tunak $v_C(\infty)=10$ V.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keadaan mantap rangkaian. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konstanta $B_1, B_2$ wajib dihitung <em>setelah</em> $x_f(t)$ ditambahkan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa arus dan tegangan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian keadaan mantap rangkaian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan perilaku rangkaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam keadaan mantap rangkaian</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan perilaku rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Unsur istilah yang menyusunnya (menyimpulkan perilaku rangkaian) diurai lebih dulu, sebab kekeliruan pada keadaan mantap rangkaian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan perilaku rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan perilaku rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keadaan mantap rangkaian yang memuat menyimpulkan perilaku rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada menyimpulkan perilaku rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan perilaku rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan perilaku rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keadaan mantap rangkaian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian keadaan mantap rangkaian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat nilai komponen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam keadaan mantap rangkaian</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat nilai komponen sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — mencatat nilai komponen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keadaan mantap rangkaian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat nilai komponen diringkas oleh pakem cabang berikut: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat nilai komponen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat nilai komponen dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada mencatat nilai komponen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat nilai komponen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat nilai komponen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keadaan mantap rangkaian. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat nilai komponen sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian keadaan mantap rangkaian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun persamaan rangkaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam keadaan mantap rangkaian</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun persamaan rangkaian dipahami mengikuti pakem cabang Persamaan Diferensial — persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — latihan menyusun persamaan rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keadaan mantap rangkaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun persamaan rangkaian bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun persamaan rangkaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keadaan mantap rangkaian diambil kasus yang memuat latihan menyusun persamaan rangkaian, lalu latihan menyusun persamaan rangkaian dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun persamaan rangkaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun persamaan rangkaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini keadaan mantap rangkaian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keadaan mantap rangkaian untuk dipakai pada bab berikutnya, "Resonansi rangkaian seri". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan keadaan mantap rangkaian dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prinsip umum seluruh PD linier.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun persamaan rangkaian, kekeliruan khas pembaca adalah tertukar antara latihan menyusun persamaan rangkaian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menentukan konstanta awal dari $x_n(t)$ saja sebelum menambah $x_f(t)$.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Respons langkah DC pada RLC seri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menyelesaikan tegangan kapasitor saat sakelar DC ditutup.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung nilai tunak $v_C(\infty)=V_s$ dan lonjakan puncak <em>overshoot</em>.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menyelesaikan tegangan kapasitor saat sakelar DC ditutup. Menghitung nilai tunak $v_C(\infty)=V_s$ dan lonjakan puncak <em>overshoot</em>. Rujukan bab: [S1] Ch. 8.5, [S2] Ch. 3.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $\zeta \lt 1$, tegangan kapasitor dapat melampaui tegangan sumber $V_s$ sementara.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\%OS = 100\, e^{-\pi \zeta / \sqrt{1-\zeta^2}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus utama ($\zeta=0,50$), persen <em>overshoot</em> adalah $100\,e^{-\pi(0,5)/\sqrt{0,75}} \approx 16,3\%$ (puncak $\approx 11,63$ V untuk sumber 10 V). Latihan: Hitung puncak jika $\zeta=0,2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penting bagi pemilihan rating tegangan kapasitor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait desain aman Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang kapasitor 10 V pada sumber step 10 V tanpa menghitung <em>overshoot</em>.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Respons terhadap eksitasi sinusoidal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menggunakan metode koefisien tak tentu / fasor untuk sumber AC.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menentukan solusi partikular $i_p(t) = I_m\cos(\omega t + \phi)$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menggunakan metode koefisien tak tentu / fasor untuk sumber AC. Menentukan solusi partikular $i_p(t) = I_m\cos(\omega t + \phi)$. Rujukan bab: [S1] Ch. 8.5, [S2] Ch. 3.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setelah transien meluruh, seluruh arus dan tegangan berosilasi tepat pada frekuensi sumber $\omega$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$I_m = \frac{V_m}{\sqrt{R^2 + (\omega L - 1/(\omega C))^2}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus utama dengan sumber $V_m=10$ V di $\omega=200$ rad/s ($\omega L = 100, 1/\omega C = 100$), arus tunak $I_m = 10/100 = 0,1$ A. Latihan: Hitung $I_m$ bila $\omega=400$ rad/s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Landasan langsung menuju analisis resonansi Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani PD domain waktu ke fasor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan $R$ dan $\omega L$ langsung tanpa akar jumlah kuadrat.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Beda fasa antara tegangan dan arus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menentukan sudut impedansi $\theta = \arctan\big((\omega L - 1/\omega C)/R\big)$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan sifat induktif (arus tertinggal) vs kapasitif (arus mendahului).</p>
+  <h4>Poin bahasan</h4>
+  <p>Menentukan sudut impedansi $\theta = \arctan\big((\omega L - 1/\omega C)/R\big)$. Membedakan sifat induktif (arus tertinggal) vs kapasitif (arus mendahului). Rujukan bab: [S1] Ch. 8.5, [S2] Ch. 3.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tanda reaktansi bersih $X = \omega L - 1/(\omega C)$ menentukan apakah arus mendahului atau tertinggal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\theta = \arctan\left(\frac{\omega L - 1/(\omega C)}{R}\right)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $\omega=400$ rad/s ($X_L=200, X_C=50$), $\theta = \arctan(150/100) \approx 56,3^\circ$ (bersifat induktif). Latihan: Hitung $\theta$ di $\omega=100$ rad/s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Khusus kondisi tunak sinusoidal (AC steady-state).</p>
+  <h4>Keterkaitan</h4>
+  <p>Pada resonansi, $\theta = 0^\circ$ tepat.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan sudut derajat saat memanggil fungsi trigonometri radian.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Respons impuls dan pengantar Laplace</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Mengaitkan respons impuls dengan konvolusi dan transformasi Laplace.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami peran $H(s)$ sebagai rasio keluaran-masukan di domain $s$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mengaitkan respons impuls dengan konvolusi dan transformasi Laplace. Memahami peran $H(s)$ sebagai rasio keluaran-masukan di domain $s$. Rujukan bab: [S1] Ch. 8.5, [S2] Ch. 3.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk sinyal masukan rumit, domain Laplace mengubah PD menjadi aljabar rasional.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$Z(s) = R + sL + \frac{1}{sC}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus utama, $Z(s) = 100 + 0,5s + 20.000/s$. Kutub dari $sZ(s)=0$ tepat memberi $-100 \pm j173,2$ rad/s! Latihan: Cek kesamaan dengan Bab 4.E.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar ringan; rincian penuh berada di cabang Transformasi Laplace.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok domain waktu secara utuh.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur notasi $s$ Laplace dengan $s$ indeks akar.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Resonansi rangkaian seri</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan resonansi rangkaian seri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian resonansi rangkaian seri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh rangkaian RLC dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam resonansi rangkaian seri</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh rangkaian RLC, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — contoh rangkaian RLC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi rangkaian seri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh rangkaian RLC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh rangkaian RLC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi rangkaian seri yang memuat contoh rangkaian RLC: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada contoh rangkaian RLC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh rangkaian RLC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh rangkaian RLC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resonansi rangkaian seri. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian resonansi rangkaian seri. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 7: Impedansi Kompleks dan Diagram Fasor</h2></summary>
+<p><strong>Catatan:</strong> Aljabar bilangan kompleks untuk mempercepat analisis kondisi tunak AC.</p>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>A. Impedansi R, L, dan C</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Representasi kompleks $Z_R=R$, $Z_L=j\omega L$, $Z_C=1/(j\omega C)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian resonansi rangkaian seri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa arus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menyederhanakan hubungan diferensial menjadi hukum Ohm kompleks $\mathbf{V} = \mathbf{I}\mathbf{Z}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam resonansi rangkaian seri</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Representasi kompleks $Z_R=R$, $Z_L=j\omega L$, $Z_C=1/(j\omega C)$. Menyederhanakan hubungan diferensial menjadi hukum Ohm kompleks $\mathbf{V} = \mathbf{I}\mathbf{Z}$. Rujukan bab: [S1] Ch. 9.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arus dan tegangan dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arus; tegangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi rangkaian seri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi $j = \sqrt{-1}$ dipakai di teknik elektro agar tidak tertukar dengan arus $i$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arus dan tegangan bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arus dan tegangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$Z = R + j\left(\omega L - \frac{1}{\omega C}\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi rangkaian seri diambil kasus yang memuat memeriksa arus, lalu memeriksa arus dan tegangan dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arus dan tegangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $\omega=200$ rad/s kasus utama: $Z_L=j100\,\Omega$, $Z_C=-j100\,\Omega$, sehingga $Z = 100+j0\,\Omega$. Latihan: Tulis $Z$ dalam bentuk polar di $\omega=400$ rad/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi rangkaian seri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sah pada sinyal sinusoidal frekuensi tunggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan resonansi rangkaian seri dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian resonansi rangkaian seri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan perilaku rangkaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam resonansi rangkaian seri</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan perilaku rangkaian dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan perilaku rangkaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi rangkaian seri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan perilaku rangkaian bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan perilaku rangkaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi rangkaian seri diambil kasus yang memuat menyimpulkan perilaku rangkaian, lalu menyimpulkan perilaku rangkaian dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan perilaku rangkaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan perilaku rangkaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam resonansi rangkaian seri. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan resonansi rangkaian seri dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempercepat analisis Bab 10–13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan perilaku rangkaian, kekeliruan khas pembaca adalah tertukar antara menyimpulkan perilaku rangkaian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan tanda positif untuk reaktansi kapasitif.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>B. Magnitudo dan sudut impedansi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Konversi bentuk kartesius $R+jX$ ke polar $|Z|\angle\theta$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian resonansi rangkaian seri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat nilai komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $|Z| = \sqrt{R^2 + X^2}$ dan sudut fasa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam resonansi rangkaian seri</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Konversi bentuk kartesius $R+jX$ ke polar $|Z|\angle\theta$. Menghitung $|Z| = \sqrt{R^2 + X^2}$ dan sudut fasa. Rujukan bab: [S1] Ch. 9.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat nilai komponen, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Istilah penyusunnya — mencatat nilai komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi rangkaian seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Magnitudo $|Z|$ menentukan besarnya amplitudo arus $I_m = V_m / |Z|$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat nilai komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat nilai komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$|Z| = \sqrt{R^2 + X^2}, \qquad \theta = \operatorname{atan2}(X, R)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi rangkaian seri yang memuat mencatat nilai komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada mencatat nilai komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat nilai komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat nilai komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Di $\omega=400$ rad/s ($R=100, X=150$), $|Z| = \sqrt{10.000+22.500} \approx 180,28\,\Omega$. Latihan: Hitung arus puncak $I_m$ untuk $V_m=10$ V.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini resonansi rangkaian seri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selalu periksa kuadran sudut dengan <code>atan2</code>.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Berguna untuk menyusun grafik Bode di Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat nilai komponen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjumlahkan magnitudo $|Z_L|+|Z_C|$ alih-alih selisihnya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
+  <summary><h3>C. Diagram fasor tegangan seri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Penjumlahan vektor $\mathbf{V}_R + \mathbf{V}_L + \mathbf{V}_C = \mathbf{V}_s$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian resonansi rangkaian seri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun persamaan rangkaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu memahami mengapa tegangan $V_L$ dan $V_C$ bisa lebih besar daripada $V_s$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam resonansi rangkaian seri</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penjumlahan vektor $\mathbf{V}_R + \mathbf{V}_L + \mathbf{V}_C = \mathbf{V}_s$. Memahami mengapa tegangan $V_L$ dan $V_C$ bisa lebih besar daripada $V_s$. Rujukan bab: [S1] Ch. 9.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun persamaan rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun persamaan rangkaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di resonansi rangkaian seri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Karena $\mathbf{V}_L$ dan $\mathbf{V}_C$ berlawanan arah ($180^\circ$), keduanya saling meniadakan pada resonansi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun persamaan rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun persamaan rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$V_s = \sqrt{V_R^2 + (V_L - V_C)^2}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang resonansi rangkaian seri yang memuat latihan menyusun persamaan rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum diterapkan pada latihan menyusun persamaan rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun persamaan rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun persamaan rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bila $V_R=10$ V, $V_L=100$ V, dan $V_C=100$ V (resonansi $Q=10$), tegangan total tetap $V_s = 10$ V! Latihan: Jelaskan bahaya isolasi saat $Q$ tinggi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam resonansi rangkaian seri. Ruang subbab sebelumnya ("Mencatat nilai komponen") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pelajaran keselamatan penting pada desain induktor dan kapasitor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terkait faktor kualitas $Q$ di Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun persamaan rangkaian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Frobenius: selisih bulat memunculkan suku logaritma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira $V_L$ tidak mungkin melebihi tegangan sumber.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>D. Admitansi untuk rangkaian paralel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menggunakan kebalikan impedansi $Y = 1/Z = G + jB$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian resonansi rangkaian seri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mempermudah penjumlahan cabang paralel secara aljabar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam resonansi rangkaian seri</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Menggunakan kebalikan impedansi $Y = 1/Z = G + jB$. Mempermudah penjumlahan cabang paralel secara aljabar. Rujukan bab: [S1] Ch. 9.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — memeriksa syarat awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam resonansi rangkaian seri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konduktansi $G=1/R$ dan suseptansi $B=\omega C - 1/(\omega L)$ dijumlahkan langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$Y = \frac{1}{R} + j\left(\omega C - \frac{1}{\omega L}\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi resonansi rangkaian seri diambil kasus yang memuat memeriksa syarat awal, lalu memeriksa syarat awal dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk paralel $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F di $\omega=200$: $Y = 0,01 + j(0,01 - 0,01) = 0,01$ S. Latihan: Tulis $|Y|$ di $\omega=100$ rad/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam resonansi rangkaian seri. Ruang subbab sebelumnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mempercepat perhitungan Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun persamaan rangkaian" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal resonansi rangkaian seri untuk dipakai pada bab berikutnya, "Faktor kualitas rangkaian". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan resonansi rangkaian seri dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dual sempurna impedansi seri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan $Z$ secara langsung pada cabang paralel.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Daya rata-rata dan faktor daya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menghitung $P = \frac{1}{2} V_m I_m \cos\theta$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami peran $\cos\theta$ terhadap efisiensi pengiriman daya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menghitung $P = \frac{1}{2} V_m I_m \cos\theta$. Memahami peran $\cos\theta$ terhadap efisiensi pengiriman daya. Rujukan bab: [S1] Ch. 9.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hanya resistor yang menyerap daya rata-rata; L dan C hanya menyimpan lalu mengembalikan energi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$P = \frac{1}{2} V_m I_m \cos\theta = \frac{1}{2} I_m^2 R$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada resonansi seri kasus utama ($V_m=10, R=100, \cos\theta=1$), daya serap maksimum adalah $P = 0,50$ W. Latihan: Hitung daya pada $\omega=400$ rad/s.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan faktor $1/2$ bila memakai nilai puncak (bukan RMS).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjelaskan definisi frekuensi setengah daya Bab 10.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan faktor $1/2$ saat memakai $V_m$ puncak.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Pembagian tegangan kompleks</h3></summary>
+  <p><strong>Catatan:</strong> Fokus F: Menghitung keluaran $V_C$ atau $V_R$ tanpa mencari arus lebih dulu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan rumus pembagi tegangan $\mathbf{V}_{\text{out}} = \mathbf{V}_s Z_{\text{out}}/Z_{\text{total}}$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menghitung keluaran $V_C$ atau $V_R$ tanpa mencari arus lebih dulu. Menerapkan rumus pembagi tegangan $\mathbf{V}_{\text{out}} = \mathbf{V}_s Z_{\text{out}}/Z_{\text{total}}$. Rujukan bab: [S1] Ch. 9.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembagi tegangan menghasilkan langsung fungsi transfer $H(\omega)$ filter pasif.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$H(\omega) = \frac{\mathbf{V}_{\text{out}}}{\mathbf{V}_s} = \frac{Z_{\text{out}}}{Z_{\text{total}}}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk keluaran pada R di resonansi, $H(\omega_0) = R/R = 1$ (penguatan 0 dB). Latihan: Tulis $H(\omega)$ untuk keluaran tegangan kapasitor.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Digunakan untuk merancang filter RC dan RLC pada Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan fasor dengan respons frekuensi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus pembagi tegangan saat beban keluaran menarik arus besar.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Faktor kualitas rangkaian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan faktor kualitas rangkaian sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 8: Daya, Energi, dan Faktor Daya AC</h2></summary>
+<p><strong>Catatan:</strong> Penerapan konsep daya aktif, reaktif, dan koreksi faktor daya.</p>
 
   <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
+  <summary><h3>A. Nilai RMS dan puncak</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Konversi $V_{\text{rms}} = V_m / \sqrt{2}$ untuk gelombang sinus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian faktor kualitas rangkaian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh rangkaian RLC dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung daya menggunakan nilai efektif $P = V_{\text{rms}} I_{\text{rms}} \cos\theta$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam faktor kualitas rangkaian</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Konversi $V_{\text{rms}} = V_m / \sqrt{2}$ untuk gelombang sinus. Menghitung daya menggunakan nilai efektif $P = V_{\text{rms}} I_{\text{rms}} \cos\theta$. Rujukan bab: [S1] Ch. 11.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh rangkaian RLC sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Unsur istilah yang menyusunnya (contoh rangkaian RLC) diurai lebih dulu, sebab kekeliruan pada faktor kualitas rangkaian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Nilai RMS menyatakan tegangan DC setara yang menghasilkan panas sama pada resistor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh rangkaian RLC diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh rangkaian RLC pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$V_{\text{rms}} = \frac{V_m}{\sqrt{2}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh rangkaian RLC dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada contoh rangkaian RLC, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh rangkaian RLC yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh rangkaian RLC dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $V_m = 10$ V puncak, $V_{\text{rms}} \approx 7,07$ V sehingga $P = 7,07^2 / 100 = 0,50$ W. Latihan: Cari $V_m$ dari listrik PLN 220 V RMS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktor kualitas rangkaian. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Faktor $\sqrt{2}$ khusus untuk gelombang sinusoidal murni.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian faktor kualitas rangkaian. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Frobenius: selisih bulat memunculkan suku logaritma; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh rangkaian RLC sebagai bahan mentahnya.</p>
-
+  <p>Standar industri ketenagalistrikan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh rangkaian RLC rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktor kualitas rangkaian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan faktor $\sqrt{2}$ pada gelombang kotak.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>B. Segitiga daya (P, Q, S)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Hubungan $S^2 = P^2 + Q^2$ dalam satuan W, VAR, dan VA.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian faktor kualitas rangkaian. Pada akhir subbab, pembaca sanggup membedakan memeriksa arus dari tegangan dan memilih pendekatan yang tepat untuk masing-masing di dalam faktor kualitas rangkaian.</p>
-
+  <p>Pembaca mampu menghitung daya nyata, reaktif, dan semu.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam faktor kualitas rangkaian</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Hubungan $S^2 = P^2 + Q^2$ dalam satuan W, VAR, dan VA. Menghitung daya nyata, reaktif, dan semu. Rujukan bab: [S1] Ch. 11.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arus dan tegangan dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Istilah penyusunnya — memeriksa arus; tegangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor kualitas rangkaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Daya semu $S$ menentukan kapasitas kabel/trafo, sedangkan $P$ adalah kerja berguna.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arus dan tegangan bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arus dan tegangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$S = \sqrt{P^2 + Q^2}, \qquad \cos\theta = \frac{P}{S}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi faktor kualitas rangkaian diambil kasus yang memuat memeriksa arus, lalu memeriksa arus dan tegangan dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arus dan tegangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika beban menyerap $P=400$ W dan $Q=300$ VAR, maka $S=500$ VA dan faktor daya $\cos\theta=0,80$. Latihan: Hitung arus pada tegangan 220 V RMS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam faktor kualitas rangkaian. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjelaskan mengapa beban induktif membebani jaringan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan faktor kualitas rangkaian dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi pijakan koreksi faktor daya Bab 8.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan $P$ dan $Q$ secara aljabar langsung.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
+  <summary><h3>C. Koreksi faktor daya dengan kapasitor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menambahkan kapasitor paralel untuk menekan $Q$ menuju nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian faktor kualitas rangkaian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan perilaku rangkaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung nilai $C$ agar faktor daya naik dari $\cos\theta_1$ ke $\cos\theta_2$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam faktor kualitas rangkaian</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Menambahkan kapasitor paralel untuk menekan $Q$ menuju nol. Menghitung nilai $C$ agar faktor daya naik dari $\cos\theta_1$ ke $\cos\theta_2$. Rujukan bab: [S1] Ch. 11.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan perilaku rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — menyimpulkan perilaku rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktor kualitas rangkaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kapasitor paralel memasok daya reaktif lokal sehingga arus saluran turun tanpa mengubah daya aktif $P$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan perilaku rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan perilaku rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$Q_C = P(\tan\theta_1 - \tan\theta_2), \qquad C = \frac{Q_C}{\omega V_{\text{rms}}^2}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor kualitas rangkaian yang memuat menyimpulkan perilaku rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil diterapkan pada menyimpulkan perilaku rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan perilaku rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan perilaku rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Menaikkan $P=400$ W dari pf 0,80 ($\tan=0,75$) ke pf 1,00 butuh $Q_C=300$ VAR. Di $f=50$ Hz dan 220 V RMS, $C \approx 19,7\,\mu$F. Latihan: Hitung $C$ bila target pf 0,95.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam faktor kualitas rangkaian. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Praktik umum di pabrik bermotor induksi besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kaitkan dengan resonansi paralel Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menaruh kapasitor secara seri dengan beban.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>D. Transfer daya maksimum AC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Syarat beban konjugat $Z_L = Z_{th}^*$ agar daya serap puncak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian faktor kualitas rangkaian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat nilai komponen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung daya maksimum $P_{\max} = |V_{th}|^2 / (8 R_{th})$ (puncak).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam faktor kualitas rangkaian</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Syarat beban konjugat $Z_L = Z_{th}^*$ agar daya serap puncak. Menghitung daya maksimum $P_{\max} = |V_{th}|^2 / (8 R_{th})$ (puncak). Rujukan bab: [S1] Ch. 11.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat nilai komponen, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (mencatat nilai komponen) diurai lebih dulu, sebab kekeliruan pada faktor kualitas rangkaian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Beban konjugat menghilangkan reaktansi sumber sehingga resonansi tercapai tepat pada frekuensi kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat nilai komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat nilai komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$Z_L = Z_{\text{th}}^* = R_{\text{th}} - j X_{\text{th}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor kualitas rangkaian yang memuat mencatat nilai komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada mencatat nilai komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat nilai komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat nilai komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika sumber memiliki $Z_{th} = 50 + j30\,\Omega$, beban idealnya $Z_L = 50 - j30\,\Omega$. Latihan: Hitung daya maksimum bila $|V_{th}|=20$ V puncak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam faktor kualitas rangkaian. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penting pada telekomunikasi dan pencocokan impedansi antena.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Efisiensi daya 50% tetap menjadi batas transfer maksimum.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyetel $Z_L = Z_{th}$ tanpa tanda konjugat.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>E. Efisiensi dan rugi saluran</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menurunkan rugi $I^2 R_{\text{saluran}}$ lewat peningkatan faktor daya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian faktor kualitas rangkaian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat awal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung pengurangan rugi kawat saat pf membaik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam faktor kualitas rangkaian</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menurunkan rugi $I^2 R_{\text{saluran}}$ lewat peningkatan faktor daya. Menghitung pengurangan rugi kawat saat pf membaik. Rujukan bab: [S1] Ch. 11.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa syarat awal, dibaca persis dalam pakem cabang Persamaan Diferensial: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktor kualitas rangkaian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rugi saluran berbanding terbalik dengan kuadrat faktor daya ($\propto 1/\cos^2\theta$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa syarat awal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa syarat awal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\frac{P_{\text{rugi,2}}}{P_{\text{rugi,1}}} = \left(\frac{\cos\theta_1}{\cos\theta_2}\right)^2$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktor kualitas rangkaian yang memuat memeriksa syarat awal: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada memeriksa syarat awal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa syarat awal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa syarat awal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Menaikkan pf dari 0,80 ke 1,00 menurunkan rugi saluran menjadi $0,8^2 = 0,64$ (hemat 36% rugi panas!). Latihan: Hitung persen penurunan bila pf naik dari 0,70 ke 0,95.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini faktor kualitas rangkaian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Justifikasi ekonomi pemasangan bank kapasitor.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktor kualitas rangkaian untuk dipakai pada bab berikutnya, "Membandingkan dengan osilator mekanis". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Frobenius: selisih bulat memunculkan suku logaritma dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup blok analisis daya AC.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa pangkat dua saat membandingkan rasio faktor daya.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Membandingkan dengan osilator mekanis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh dua nilai hambatan; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membandingkan dengan osilator mekanis sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 9: Rangkaian RLC Paralel</h2></summary>
+<p><strong>Catatan:</strong> Dualitas penuh RLC paralel terhadap RLC seri menggunakan KCL dan admitansi.</p>
 
   <details>
-  <summary><h3>A. Contoh dua nilai hambatan</h3></summary>
-
+  <summary><h3>A. Penurunan PD RLC paralel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Persamaan nodal $C\,dv'' + (1/R)\,dv' + (1/L)v = i_s'$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua nilai hambatan secara tepat dalam rangkaian membandingkan dengan osilator mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua nilai hambatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menurunkan $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua nilai hambatan dalam membandingkan dengan osilator mekanis</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Persamaan nodal $C\,dv'' + (1/R)\,dv' + (1/L)v = i_s'$. Menurunkan $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$. Rujukan bab: [S1] Ch. 8.4 &amp; Ch. 14.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua nilai hambatan, dibaca persis dalam pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — contoh dua nilai hambatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dengan osilator mekanis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Frekuensi alami $\omega_0$ sama seperti seri, tetapi redaman paralel $\alpha_p = 1/(2RC)$ berbanding terbalik dengan $R$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua nilai hambatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua nilai hambatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\alpha_p = \frac{1}{2RC}, \qquad \omega_0 = \frac{1}{\sqrt{LC}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dengan osilator mekanis yang memuat contoh dua nilai hambatan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada contoh dua nilai hambatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua nilai hambatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua nilai hambatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F paralel: $\alpha_p = 1/(2\cdot 100\cdot 50\times 10^{-6}) = 100$ rad/s dan $\omega_0=200$ rad/s. Latihan: Apa rezim redaman jika $R$ naik menjadi $500\,\Omega$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dengan osilator mekanis. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Waspadai perubahan makna $R$ besar vs kecil.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua nilai hambatan meletakkan bekal bagi seluruh rangkaian membandingkan dengan osilator mekanis. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kunci dualitas Bab 9–10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua nilai hambatan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai rumus $\alpha=R/(2L)$ pada RLC paralel.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>B. Resonansi paralel (tank circuit)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Impedansi mencapai <em>maksimum</em> $Z=R$ pada frekuensi resonansi $\omega_0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian membandingkan dengan osilator mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membedakan minimum $|Z|$ pada seri vs maksimum $|Z|$ pada paralel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam membandingkan dengan osilator mekanis</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Impedansi mencapai <em>maksimum</em> $Z=R$ pada frekuensi resonansi $\omega_0$. Membedakan minimum $|Z|$ pada seri vs maksimum $|Z|$ pada paralel. Rujukan bab: [S1] Ch. 8.4 &amp; Ch. 14.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arus dan tegangan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arus; tegangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dengan osilator mekanis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada resonansi paralel, arus induktor dan kapasitor saling meniadakan sehingga hanya arus kecil ke $R$ yang ditarik dari sumber.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arus dan tegangan bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arus dan tegangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$|Z(\omega_0)| = R \text{ (maksimum)}, \qquad |Y(\omega_0)| = \frac{1}{R} \text{ (minimum)}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dengan osilator mekanis diambil kasus yang memuat memeriksa arus, lalu memeriksa arus dan tegangan dikerjakan mengikuti pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arus dan tegangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada RLC paralel dengan $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F, impedansi puncak di $\omega_0=200$ rad/s tepat $100\,\Omega$. Latihan: Hitung arus sumber bila $I_s=0,1$ A.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan osilator mekanis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua nilai hambatan") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Banyak dipakai pada rangkaian penala radio.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua nilai hambatan" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan membandingkan dengan osilator mekanis dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berlawanan sifat terhadap resonansi seri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka resonansi selalu membuat impedansi turun minimum.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
+  <summary><h3>C. Faktor kualitas paralel $Q_p$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Rumus $Q_p = R/(\omega_0 L) = \omega_0 RC$ untuk selektivitas tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian membandingkan dengan osilator mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan perilaku rangkaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $Q_p$ dan lebar pita $BW = \omega_0 / Q_p = 1/(RC)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam membandingkan dengan osilator mekanis</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Rumus $Q_p = R/(\omega_0 L) = \omega_0 RC$ untuk selektivitas tinggi. Menghitung $Q_p$ dan lebar pita $BW = \omega_0 / Q_p = 1/(RC)$. Rujukan bab: [S1] Ch. 8.4 &amp; Ch. 14.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan perilaku rangkaian dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan perilaku rangkaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membandingkan dengan osilator mekanis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada paralel, resistansi $R$ yang lebih <em>besar</em> justru mempersempit pita dan menaikkan $Q_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan perilaku rangkaian bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan perilaku rangkaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$Q_p = \frac{R}{\omega_0 L} = \omega_0 RC, \qquad BW = \frac{1}{RC}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dengan osilator mekanis diambil kasus yang memuat menyimpulkan perilaku rangkaian, lalu menyimpulkan perilaku rangkaian dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan perilaku rangkaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan perilaku rangkaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan $R=100\,\Omega, \omega_0=200, L=0,5$, $Q_p = 100/100 = 1,0$; jika $R=1000\,\Omega$, $Q_p$ naik menjadi $10$ dan $BW$ menyempit ke $20$ rad/s. Latihan: Cari $R$ untuk $Q_p=20$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan osilator mekanis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kebalikan langsung dari kasus seri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan membandingkan dengan osilator mekanis dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dipakai pada desain osilator dan <em>band-stop/band-pass</em>.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan perilaku rangkaian, kekeliruan khas pembaca adalah tertukar antara menyimpulkan perilaku rangkaian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai $R$ kecil demi menaikkan $Q$ pada rangkaian paralel.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>D. Tabel dualitas seri vs paralel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Ringkasan perbandingan langsung seluruh besaran kedua topologi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian membandingkan dengan osilator mekanis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat nilai komponen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu membandingkan $\alpha$, $Q$, $BW$, $|Z(\omega_0)|$, dan arah arus/tegangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam membandingkan dengan osilator mekanis</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Ringkasan perbandingan langsung seluruh besaran kedua topologi. Membandingkan $\alpha$, $Q$, $BW$, $|Z(\omega_0)|$, dan arah arus/tegangan. Rujukan bab: [S1] Ch. 8.4 &amp; Ch. 14.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat nilai komponen dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Istilah penyusunnya — mencatat nilai komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membandingkan dengan osilator mekanis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dualitas menukar $R \leftrightarrow G$, $L \leftrightarrow C$, $v \leftrightarrow i$, dan $Z \leftrightarrow Y$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat nilai komponen bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat nilai komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\alpha_s = \frac{R}{2L} \leftrightarrow \alpha_p = \frac{1}{2RC}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membandingkan dengan osilator mekanis diambil kasus yang memuat mencatat nilai komponen, lalu mencatat nilai komponen dikerjakan mengikuti pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat nilai komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat nilai komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada kasus $R=100\,\Omega, L=0,5, C=50\,\mu$F, nilai $\alpha$ kebetulan sama-sama 100 rad/s; begitu $R$ diubah ke $50\,\Omega$, seri menjadi $\alpha_s=50$ sedangkan paralel menjadi $\alpha_p=200$! Latihan: Hitung kedua $Q$ di $R=50\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini membandingkan dengan osilator mekanis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menghilangkan kebingungan saat berpindah soal seri/paralel.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan membandingkan dengan osilator mekanis dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Sangat membantu pada ujian maupun desain praktis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat nilai komponen, kekeliruan khas pembaca adalah tertukar antara mencatat nilai komponen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerapkan rumus seri secara otomatis pada rangkaian paralel.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
+  <summary><h3>E. Efek resistansi kawat induktor nyata</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Mengubah induktor tak ideal $(L, R_w)$ seri menjadi cabang paralel ekuivalen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian membandingkan dengan osilator mekanis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun persamaan rangkaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menghitung $R_p \approx (1+Q_L^2)R_w$ untuk estimasi redaman nyata.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam membandingkan dengan osilator mekanis</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Mengubah induktor tak ideal $(L, R_w)$ seri menjadi cabang paralel ekuivalen. Menghitung $R_p \approx (1+Q_L^2)R_w$ untuk estimasi redaman nyata. Rujukan bab: [S1] Ch. 8.4 &amp; Ch. 14.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun persamaan rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Unsur istilah yang menyusunnya (latihan menyusun persamaan rangkaian) diurai lebih dulu, sebab kekeliruan pada membandingkan dengan osilator mekanis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Resistansi kawat kumparan membatasi nilai $Q$ maksimum yang mungkin dicapai di dunia nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun persamaan rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun persamaan rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$R_p = R_w(1 + Q_L^2), \qquad Q_L = \frac{\omega_0 L}{R_w}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membandingkan dengan osilator mekanis yang memuat latihan menyusun persamaan rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada latihan menyusun persamaan rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun persamaan rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun persamaan rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika induktor memiliki $Q_L=10$ dan $R_w=10\,\Omega$, resistansi paralel ekuivalennya adalah $R_p = 10(1+100)=1.010\,\Omega$. Latihan: Hitung $R_p$ jika $Q_L=20$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membandingkan dengan osilator mekanis. Ruang subbab sebelumnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjelaskan selisih antara teori ideal dan pengukuran osiloskop.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membandingkan dengan osilator mekanis untuk dipakai pada bab berikutnya, "Sirkuit dengan sumber berubah". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Relevan pada Bab 17 (pengukuran laboratorium).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun persamaan rangkaian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan resistansi kawat tembaga saat merancang rangkaian $Q$ tinggi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Sirkuit dengan sumber berubah</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sirkuit dengan sumber berubah sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 10: Resonansi Seri, Q-Factor, dan Bandwidth</h2></summary>
+<p><strong>Catatan:</strong> Analisis mendalam ketajaman kurva resonansi, frekuensi setengah daya, dan selektivitas.</p>
 
   <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
+  <summary><h3>A. Syarat resonansi seri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Saat reaktansi induktif sama dengan kapasitif: $\omega_0 L = 1/(\omega_0 C)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian sirkuit dengan sumber berubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh rangkaian RLC tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $\omega_0 = 1/\sqrt{LC}$ dan $f_0 = 1/(2\pi\sqrt{LC})$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam sirkuit dengan sumber berubah</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Saat reaktansi induktif sama dengan kapasitif: $\omega_0 L = 1/(\omega_0 C)$. Menghitung $\omega_0 = 1/\sqrt{LC}$ dan $f_0 = 1/(2\pi\sqrt{LC})$. Rujukan bab: [S1] Ch. 14.3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh rangkaian RLC, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Pembaca dikenalkan pada kosakata pokoknya — contoh rangkaian RLC — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit dengan sumber berubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada resonansi, impedansi murni resistif $Z=R$, arus maksimum, dan sudut fasa nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh rangkaian RLC.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh rangkaian RLC, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$\omega_0 = \frac{1}{\sqrt{LC}}, \qquad f_0 = \frac{1}{2\pi\sqrt{LC}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit dengan sumber berubah yang memuat contoh rangkaian RLC: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada contoh rangkaian RLC baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh rangkaian RLC diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh rangkaian RLC, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $L=0,5$ H dan $C=50\,\mu$F, $\omega_0=200$ rad/s atau $f_0=31,83$ Hz. Latihan: Hitung $C$ agar $f_0=1$ kHz dengan $L=10$ mH.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit dengan sumber berubah. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada rangkaian RLC seri.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian sirkuit dengan sumber berubah. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem persamaan eksak turunan parsial M terhadap y = N terhadap x dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Tidak bergantung pada besarnya nilai resistor $R$.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh rangkaian RLC ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menukar satuan rad/s dengan Hertz (lupa faktor $2\pi$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>B. Faktor kualitas $Q$ dan penguatan tegangan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Makna fisis $Q = \omega_0 L / R$ sebagai rasio energi tersimpan terhadap terbuang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian sirkuit dengan sumber berubah. Pada akhir subbab, pembaca sanggup membedakan memeriksa arus dari tegangan dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit dengan sumber berubah.</p>
-
+  <p>Pembaca mampu menghitung $Q$ serta tegangan puncak $V_L = V_C = Q V_s$ pada resonansi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam sirkuit dengan sumber berubah</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Makna fisis $Q = \omega_0 L / R$ sebagai rasio energi tersimpan terhadap terbuang. Menghitung $Q$ serta tegangan puncak $V_L = V_C = Q V_s$ pada resonansi. Rujukan bab: [S1] Ch. 14.3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arus dan tegangan, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arus; tegangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit dengan sumber berubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Faktor kualitas mengukur ketajaman puncak resonansi dan besarnya amplifikasi tegangan internal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arus dan tegangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arus dan tegangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$Q = \frac{\omega_0 L}{R} = \frac{1}{\omega_0 CR}, \qquad |V_L(\omega_0)| = |V_C(\omega_0)| = Q V_s$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit dengan sumber berubah yang memuat memeriksa arus: diketahui dan ditanyakan ditulis lebih dulu, pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde diterapkan pada memeriksa arus dan tegangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arus dan tegangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk kasus utama ($R=100\,\Omega$), $Q=1,0$. Bila $R$ diturunkan menjadi $10\,\Omega$, $Q$ melonjak ke $10,0$ sehingga tegangan kapasitor mencapai 100 V dari sumber 10 V! Latihan: Hitung $Q$ saat $R=50\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sirkuit dengan sumber berubah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Peringatan penting agar komponen tidak jebol saat resonansi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Terhubung dengan lebar pita di subbab 10.C–D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa arus dan tegangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira $V_L$ selalu lebih kecil daripada $V_s$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
+  <summary><h3>C. Frekuensi setengah daya $\omega_1, \omega_2$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Dua frekuensi ketika daya turun menjadi separuh maksimum ($|Z|=\sqrt{2}R$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian sirkuit dengan sumber berubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan perilaku rangkaian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menghitung $\omega_1$ dan $\omega_2$ serta memeriksa rata-rata geometrik $\omega_0 = \sqrt{\omega_1\omega_2}$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam sirkuit dengan sumber berubah</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Dua frekuensi ketika daya turun menjadi separuh maksimum ($|Z|=\sqrt{2}R$). Menghitung $\omega_1$ dan $\omega_2$ serta memeriksa rata-rata geometrik $\omega_0 = \sqrt{\omega_1\omega_2}$. Rujukan bab: [S1] Ch. 14.3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan perilaku rangkaian dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Unsur istilah yang menyusunnya (menyimpulkan perilaku rangkaian) diurai lebih dulu, sebab kekeliruan pada sirkuit dengan sumber berubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada $\omega_1$ dan $\omega_2$, arus turun menjadi $I_{\max}/\sqrt{2}$ (titik $-3$ dB).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan perilaku rangkaian bertumpu pada pakem cabang ini: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan perilaku rangkaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\omega_{1,2} = \mp\frac{R}{2L} + \sqrt{\left(\frac{R}{2L}\right)^2 + \frac{1}{LC}}, \qquad \omega_0 = \sqrt{\omega_1 \omega_2}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit dengan sumber berubah diambil kasus yang memuat menyimpulkan perilaku rangkaian, lalu menyimpulkan perilaku rangkaian dikerjakan mengikuti pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan perilaku rangkaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan perilaku rangkaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada kasus utama: $\omega_1=123,61$ rad/s dan $\omega_2=323,61$ rad/s. Cek: $\sqrt{\omega_1\omega_2}=200,0$ rad/s! Latihan: Hitung daya serap di $\omega_1$ (0,25 W).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit dengan sumber berubah. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rata-rata geometrik eksak berlaku untuk semua nilai $Q$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit dengan sumber berubah dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian sirkuit dengan sumber berubah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat nilai komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam sirkuit dengan sumber berubah</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat nilai komponen, dibaca persis dalam pakem cabang Persamaan Diferensial: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — mencatat nilai komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit dengan sumber berubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat nilai komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat nilai komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit dengan sumber berubah yang memuat mencatat nilai komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada mencatat nilai komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat nilai komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat nilai komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit dengan sumber berubah. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian sirkuit dengan sumber berubah. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun persamaan rangkaian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit dengan sumber berubah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam sirkuit dengan sumber berubah</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun persamaan rangkaian sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — latihan menyusun persamaan rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit dengan sumber berubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun persamaan rangkaian diringkas oleh pakem cabang berikut: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun persamaan rangkaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun persamaan rangkaian dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada latihan menyusun persamaan rangkaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun persamaan rangkaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun persamaan rangkaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit dengan sumber berubah. Ruang subbab sebelumnya ("Mencatat nilai komponen") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun persamaan rangkaian sebagai bahan mentahnya.</p>
-
+  <p>Jangan memakai rata-rata aritmetik $(\omega_1+\omega_2)/2$ bila $Q$ rendah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun persamaan rangkaian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sirkuit dengan sumber berubah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menggunakan $(\omega_1+\omega_2)/2 = \omega_0$ pada $Q=1$.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>D. Lebar pita (<em>bandwidth</em>) $BW$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Selisih $BW = \omega_2 - \omega_1 = R/L = \omega_0/Q$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian sirkuit dengan sumber berubah. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit dengan sumber berubah.</p>
-
+  <p>Pembaca mampu menghubungkan $BW$, $Q$, dan ketajaman filter.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam sirkuit dengan sumber berubah</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Selisih $BW = \omega_2 - \omega_1 = R/L = \omega_0/Q$. Menghubungkan $BW$, $Q$, dan ketajaman filter. Rujukan bab: [S1] Ch. 14.3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit dengan sumber berubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Makin besar $Q$, makin sempit lebar pita dan makin selektif rangkaian memilih satu frekuensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$BW = \omega_2 - \omega_1 = \frac{R}{L} = \frac{\omega_0}{Q}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit dengan sumber berubah diambil kasus yang memuat memeriksa syarat awal, lalu memeriksa syarat awal dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $R=100\,\Omega$: $BW=200$ rad/s ($Q=1$). Pada $R=10\,\Omega$: $BW=20$ rad/s ($Q=10$). Latihan: Hitung $BW$ dalam Hz untuk keduanya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit dengan sumber berubah. Ruang subbab sebelumnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus eksak tanpa aproksimasi $Q$ besar.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun persamaan rangkaian" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sirkuit dengan sumber berubah untuk dipakai pada bab berikutnya, "Sirkuit paralel sederhana". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit dengan sumber berubah dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Digunakan dalam perancangan filter <em>band-pass</em> Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $Q$ tinggi melebarkan pita frekuensi.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Aproksimasi simetris untuk $Q \ge 10$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menyederhanakan $\omega_{1,2} \approx \omega_0 \mp BW/2$ saat pita sempit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menguji akurasi aproksimasi untuk $Q=10$ vs $Q=1$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menyederhanakan $\omega_{1,2} \approx \omega_0 \mp BW/2$ saat pita sempit. Menguji akurasi aproksimasi untuk $Q=10$ vs $Q=1$. Rujukan bab: [S1] Ch. 14.3.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila $Q \ge 10$, kurva resonansi hampir simetris di sekitar $\omega_0$ sehingga $\omega_{1,2} \approx \omega_0 \pm BW/2$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\omega_{1,2} \approx \omega_0 \mp \frac{BW}{2} \quad (Q \ge 10)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $Q=10$ ($\omega_0=200, BW=20$), aproksimasi memberi $190$ dan $210$ rad/s (sangat dekat dengan nilai eksak $190,25$ dan $210,25$ rad/s). Latihan: Bandingkan galat aproksimasi tersebut pada $Q=1$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Praktis dipakai dalam desain cepat telekomunikasi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jangan diterapkan untuk $Q \lt 5$.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aproksimasi simetris pada rangkaian berredaman besar.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Sirkuit paralel sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh rangkaian RLC; Memeriksa arus dan tegangan; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sirkuit paralel sederhana sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh rangkaian RLC</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh rangkaian RLC secara tepat dalam rangkaian sirkuit paralel sederhana. Pada akhir subbab, pembaca sanggup membedakan contoh rangkaian RLC dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit paralel sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh rangkaian RLC dalam sirkuit paralel sederhana</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh rangkaian RLC dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — contoh rangkaian RLC — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit paralel sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh rangkaian RLC bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh rangkaian RLC dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit paralel sederhana diambil kasus yang memuat contoh rangkaian RLC, lalu contoh rangkaian RLC dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh rangkaian RLC dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh rangkaian RLC harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit paralel sederhana. Ruang subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh rangkaian RLC meletakkan bekal bagi seluruh rangkaian sirkuit paralel sederhana. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit paralel sederhana dengan pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 11: Respons Frekuensi dan Skala Desibel</h2></summary>
+<p><strong>Catatan:</strong> Memetakan penguatan $|H(\omega)|$ dan fasa dalam grafik Bode logaritmik.</p>
 
   <details>
-  <summary><h3>B. Memeriksa arus dan tegangan</h3></summary>
-
+  <summary><h3>A. Skala desibel (dB)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Konversi rasio amplitudo tegangan $20\log_{10}|H(\omega)|$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian sirkuit paralel sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengubah perkalian penguatan menjadi penjumlahan pada grafik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam sirkuit paralel sederhana</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Konversi rasio amplitudo tegangan $20\log_{10}|H(\omega)|$. Mengubah perkalian penguatan menjadi penjumlahan pada grafik. Rujukan bab: [S1] Ch. 14.2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arus dan tegangan, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — memeriksa arus; tegangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sirkuit paralel sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Titik setengah daya $|H|=1/\sqrt{2} \approx 0,707$ tepat bernilai $-3$ dB.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arus dan tegangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arus dan tegangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$|H|_{\text{dB}} = 20 \log_{10} |H(\omega)|$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sirkuit paralel sederhana yang memuat memeriksa arus: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada memeriksa arus dan tegangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arus dan tegangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Penguatan 10 bernilai $+20$ dB, penguatan 1 bernilai $0$ dB, dan pelemahan $0,1$ bernilai $-20$ dB. Latihan: Hitung nilai dB untuk $|H|=0,5$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit paralel sederhana. Ruang subbab sebelumnya ("Contoh rangkaian RLC") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk rasio daya gunakan pengali 10, untuk tegangan/arus gunakan 20.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh rangkaian RLC" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian sirkuit paralel sederhana. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan perilaku rangkaian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit paralel sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam sirkuit paralel sederhana</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan perilaku rangkaian dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (menyimpulkan perilaku rangkaian) diurai lebih dulu, sebab kekeliruan pada sirkuit paralel sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan perilaku rangkaian bertumpu pada pakem cabang ini: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan perilaku rangkaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit paralel sederhana diambil kasus yang memuat menyimpulkan perilaku rangkaian, lalu menyimpulkan perilaku rangkaian dikerjakan mengikuti pakem persamaan eksak turunan parsial M terhadap y = N terhadap x sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan perilaku rangkaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan perilaku rangkaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit paralel sederhana. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit paralel sederhana dengan pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Standar penyajian filter di Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan perilaku rangkaian, kekeliruan khas pembaca adalah tertukar antara menyimpulkan perilaku rangkaian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memakai $10\log_{10}$ saat menghitung rasio tegangan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>B. Frekuensi sudut (<em>corner frequency</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Titik belok kurva Bode pada $\omega_c = 1/RC$ (RC) atau $R/L$ (RL).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian sirkuit paralel sederhana. Pada akhir subbab, pembaca sanggup membedakan mencatat nilai komponen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sirkuit paralel sederhana.</p>
-
+  <p>Pembaca mampu mengidentifikasi titik $-3$ dB dan kemiringan $-20$ dB/dekade.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam sirkuit paralel sederhana</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Titik belok kurva Bode pada $\omega_c = 1/RC$ (RC) atau $R/L$ (RL). Mengidentifikasi titik $-3$ dB dan kemiringan $-20$ dB/dekade. Rujukan bab: [S1] Ch. 14.2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat nilai komponen dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — mencatat nilai komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sirkuit paralel sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Di atas $\omega_c$, filter <em>low-pass</em> orde satu melemahkan sinyal sebesar 20 dB tiap kenaikan frekuensi 10 kali lipat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat nilai komponen bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat nilai komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\omega_c = \frac{1}{RC} \text{ (RC)}, \qquad |H(\omega_c)| = \frac{1}{\sqrt{2}}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit paralel sederhana diambil kasus yang memuat mencatat nilai komponen, lalu mencatat nilai komponen dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat nilai komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat nilai komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $R=10$ k$\Omega$ dan $C=100\,\mu$F, $\omega_c = 1$ rad/s ($f_c \approx 0,159$ Hz). Di $\omega=10$ rad/s penguatan turun ke $\approx -20$ dB. Latihan: Hitung penguatan di $\omega=100$ rad/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sirkuit paralel sederhana. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya tepat $-20$ dB/dekade untuk orde satu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit paralel sederhana dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Filter orde dua RLC turun $-40$ dB/dekade.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan frekuensi sudut dalam rad/s langsung dengan Hz.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>C. Asimtot fasa orde satu dan dua</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Perubahan sudut fasa dari $0^\circ$ menuju $-90^\circ$ (orde 1) atau $-180^\circ$ (orde 2).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian sirkuit paralel sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa syarat awal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membaca nilai fasa $-45^\circ$ tepat di $\omega_c$ pada <em>low-pass</em> RC.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam sirkuit paralel sederhana</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Perubahan sudut fasa dari $0^\circ$ menuju $-90^\circ$ (orde 1) atau $-180^\circ$ (orde 2). Membaca nilai fasa $-45^\circ$ tepat di $\omega_c$ pada <em>low-pass</em> RC. Rujukan bab: [S1] Ch. 14.2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal dipahami mengikuti pakem cabang Persamaan Diferensial — Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Unsur istilah yang menyusunnya (memeriksa syarat awal) diurai lebih dulu, sebab kekeliruan pada sirkuit paralel sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Fasa bergeser satu dekade sebelum $\omega_c$ dan tuntas satu dekade sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\phi(\omega) = -\arctan(\omega / \omega_c)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sirkuit paralel sederhana diambil kasus yang memuat memeriksa syarat awal, lalu memeriksa syarat awal dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Di $\omega=\omega_c$, $\phi=-45^\circ$; di $0,1\omega_c$, $\phi \approx -5,7^\circ$; di $10\omega_c$, $\phi \approx -84,3^\circ$. Latihan: Hitung $\phi$ di $\omega=2\omega_c$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sirkuit paralel sederhana. Ruang subbab sebelumnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Penting untuk mengevaluasi distorsi fasa sinyal audio.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sirkuit paralel sederhana untuk dipakai pada bab berikutnya, "Tabel padanan mekanis listrik". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan sirkuit paralel sederhana dengan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengantar stabilitas sistem kendali.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap fasa melompat seketika $0^\circ \to -90^\circ$ di $\omega_c$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Puncak resonansi pada Bode RLC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Pengaruh faktor $Q$ terhadap ketinggian puncak $|H(\omega_0)|$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengamati lonjakan $+20\log_{10}(Q)$ dB pada $V_C$ di sekitar $\omega_0$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pengaruh faktor $Q$ terhadap ketinggian puncak $|H(\omega_0)|$. Mengamati lonjakan $+20\log_{10}(Q)$ dB pada $V_C$ di sekitar $\omega_0$. Rujukan bab: [S1] Ch. 14.2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rangkaian dengan $Q \gt 1/\sqrt{2}$ memunculkan puncak resonansi di atas 0 dB.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$|H_C(\omega_0)|_{\text{dB}} = 20 \log_{10}(Q)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat $Q=10$, tegangan kapasitor naik $+20$ dB (10× sumber) tepat di $\omega_0=200$ rad/s. Latihan: Hitung kenaikan dB bila $Q=2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kunci membedakan respons mulus (<em>Butterworth</em>) dari respons berdenyut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Terkait langsung dengan <em>overshoot</em> domain waktu.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan bahaya lonjakan dB tinggi di dekat frekuensi alami.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Cara membaca grafik Bode praktis</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menarik informasi penguatan, <em>cut-off</em>, dan redaman dari satu gambar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu langkah audit: cek 0 dB, cari titik $-3$ dB, ukur kemiringan dekade.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menarik informasi penguatan, <em>cut-off</em>, dan redaman dari satu gambar. Langkah audit: cek 0 dB, cari titik $-3$ dB, ukur kemiringan dekade. Rujukan bab: [S1] Ch. 14.2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grafik Bode menyatukan informasi frekuensi rendah hingga tinggi dalam satu sumbu logaritmik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Dekade: } \omega_2 / \omega_1 = 10$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penurunan dari $-3$ dB ke $-43$ dB dalam 1 dekade menandakan sistem berorde dua ($-40$ dB/dekade). Latihan: Berapa orde filter jika turun 60 dB per dekade?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Keterampilan dasar analisis rangkaian dan kendali.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai kembali saat merancang filter pasif Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca sumbu horizontal logaritmik seolah berskala linear.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Tabel padanan mekanis listrik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui kolom besaran mekanis; Kolom besaran listrik; Contoh pengisian; Memeriksa arus dan tegangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel padanan mekanis listrik sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 12: Stabilitas, Penguatan, dan Rangkaian Aktif</h2></summary>
+<p><strong>Catatan:</strong> Membandingkan rangkaian pasif stabil terhadap osilator/penguat aktif.</p>
 
   <details>
-  <summary><h3>A. Kolom besaran mekanis</h3></summary>
-
+  <summary><h3>A. Pasivitas dan stabilitas mutlak</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Semua elemen R, L, C positif menjamin $\operatorname{Re}(s) \lt 0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom besaran mekanis secara tepat dalam rangkaian tabel padanan mekanis listrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom besaran mekanis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membuktikan secara energi bahwa energi rangkaian pasif bebas selalu turun ($dE/dt \le 0$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom besaran mekanis dalam tabel padanan mekanis listrik</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Semua elemen R, L, C positif menjamin $\operatorname{Re}(s) \lt 0$. Membuktikan secara energi bahwa energi rangkaian pasif bebas selalu turun ($dE/dt \le 0$). Rujukan bab: [S1] Ch. 5 &amp; Ch. 14, [S2] Ch. 3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom besaran mekanis dipahami mengikuti pakem cabang Persamaan Diferensial — Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — kolom besaran mekanis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel padanan mekanis listrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Karena $dE/dt = -i^2 R \le 0$, energi tidak mungkin tumbuh tanpa batas pada rangkaian pasif tanpa sumber.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom besaran mekanis bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom besaran mekanis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\frac{d}{dt}\left(\frac{1}{2}Li^2 + \frac{1}{2}Cv^2\right) = -i^2 R \le 0$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel padanan mekanis listrik diambil kasus yang memuat kolom besaran mekanis, lalu kolom besaran mekanis dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom besaran mekanis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom besaran mekanis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $R=100\,\Omega$ dan $i=0,1$ A, energi berkurang dengan laju $1,0$ W seketika. Latihan: Apa yang terjadi secara matematis jika $R=0$ ideal?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel padanan mekanis listrik. Ruang subbab berikutnya ("Kolom besaran listrik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kasus $R=0$ adalah osilator harmonik marginal stabil.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom besaran mekanis meletakkan bekal bagi seluruh rangkaian tabel padanan mekanis listrik. Ke depan, hasilnya diteruskan ke "Kolom besaran listrik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan tabel padanan mekanis listrik dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan langsung dengan fungsi Lyapunov.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kolom besaran mekanis, kekeliruan khas pembaca adalah tertukar antara kolom besaran mekanis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyangka rangkaian pasif bisa menghasilkan resonansi tak terhingga saat $R \gt 0$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom besaran listrik</h3></summary>
-
+  <summary><h3>B. Konsep <em>margin</em> fasa sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Mengenal batas aman terhadap osilasi tak diinginkan pada loop umpan balik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom besaran listrik secara tepat dalam rangkaian tabel padanan mekanis listrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom besaran listrik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu selisih sudut fasa terhadap $-180^\circ$ saat penguatan tepat 0 dB.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom besaran listrik dalam tabel padanan mekanis listrik</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; kerangka kerja terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mengenal batas aman terhadap osilasi tak diinginkan pada loop umpan balik. Selisih sudut fasa terhadap $-180^\circ$ saat penguatan tepat 0 dB. Rujukan bab: [S1] Ch. 5 &amp; Ch. 14, [S2] Ch. 3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom besaran listrik, dibaca persis dalam pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (kolom besaran listrik) diurai lebih dulu, sebab kekeliruan pada tabel padanan mekanis listrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p><em>Margin</em> fasa positif besar menjaga respons tetap teredam saat nilai komponen bergeser.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom besaran listrik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom besaran listrik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$PM = 180^\circ + \angle H(\omega_{gc})$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel padanan mekanis listrik yang memuat kolom besaran listrik: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada kolom besaran listrik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom besaran listrik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom besaran listrik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika pada frekuensi crossover 0 dB fasanya $-125^\circ$, maka margin fasanya $PM = 55^\circ$ (sehat dan stabil). Latihan: Nilai apakah stabil jika fasanya $-190^\circ$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel padanan mekanis listrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom besaran mekanis") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pengantar konseptual menuju teori kendali.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom besaran mekanis" sebagai bekal masuk; tanpa bekal itu, kolom besaran listrik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel padanan mekanis listrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel padanan mekanis listrik</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel padanan mekanis listrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel padanan mekanis listrik yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel padanan mekanis listrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom besaran listrik") dan subbab berikutnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom besaran listrik" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arus dan tegangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa arus dan tegangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arus dan tegangan secara tepat dalam rangkaian tabel padanan mekanis listrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arus dalam tabel padanan mekanis listrik</li>
-    <li>Pokok tegangan pada subbab ini</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; kerangka kerja terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa arus dan tegangan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — memeriksa arus; tegangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel padanan mekanis listrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa arus dan tegangan diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa arus dan tegangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa arus dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada memeriksa arus dan tegangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa arus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa arus dan tegangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel padanan mekanis listrik. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa arus dan tegangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa arus dan tegangan sebagai bahan mentahnya.</p>
-
+  <p>Menjembatani Buku 39 dengan teknik kontrol.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa arus dan tegangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel padanan mekanis listrik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengevaluasi fasa di frekuensi acak bukan frekuensi 0 dB.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>C. Mengapa osilator membutuhkan energi aktif</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Pengenalan singkat kompensasi rugi $i^2 R$ oleh penguat (op-amp).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian tabel padanan mekanis listrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat nilai komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu memahami syarat <em>negative effective resistance</em> agar kutub berada di sumbu imajiner.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam tabel padanan mekanis listrik</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Pengenalan singkat kompensasi rugi $i^2 R$ oleh penguat (op-amp). Memahami syarat <em>negative effective resistance</em> agar kutub berada di sumbu imajiner. Rujukan bab: [S1] Ch. 5 &amp; Ch. 14, [S2] Ch. 3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat nilai komponen, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — mencatat nilai komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel padanan mekanis listrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Osilator stabil memanfaatkan elemen aktif untuk tepat menggantikan energi panas yang hilang di resistor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat nilai komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat nilai komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$R_{\text{eff}} = R - R_{\text{aktif}} = 0 \implies \alpha = 0$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel padanan mekanis listrik yang memuat mencatat nilai komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan eksak turunan parsial M terhadap y = N terhadap x diterapkan pada mencatat nilai komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat nilai komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat nilai komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk mempertahankan osilasi 200 rad/s pada $R=100\,\Omega$, rangkaian aktif harus mengkompensasi rugi daya sebesar $100\,i^2$ secara tepat. Latihan: Apa yang terjadi jika kompensasi lebih besar dari 100 $\Omega$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel padanan mekanis listrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa arus dan tegangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Terbatas pada pengantar konseptual (op-amp non-linier di luar fokus).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arus dan tegangan" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel padanan mekanis listrik untuk dipakai pada bab berikutnya, "Kesalahan umum model sirkuit". Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan asal mula generator sinyal laboratorium.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira osilator terus berayun selamanya tanpa catu daya.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Efek toleransi komponen 5–10%</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menghitung pergeseran $\omega_0$ dan $Q$ akibat toleransi pabrik L dan C.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu propagasi ketidakpastian $\Delta\omega_0/\omega_0 \approx -\frac{1}{2}(\Delta L/L + \Delta C/C)$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menghitung pergeseran $\omega_0$ dan $Q$ akibat toleransi pabrik L dan C. Propagasi ketidakpastian $\Delta\omega_0/\omega_0 \approx -\frac{1}{2}(\Delta L/L + \Delta C/C)$. Rujukan bab: [S1] Ch. 5 &amp; Ch. 14, [S2] Ch. 3.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Toleransi komponen membuat frekuensi resonansi aktual bergeser beberapa persen dari nilai nominal.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\left|\frac{\Delta \omega_0}{\omega_0}\right| \le \frac{1}{2}\left(\left|\frac{\Delta L}{L}\right| + \left|\frac{\Delta C}{C}\right|\right)$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika $L$ dan $C$ masing-masing bertoleransi $\pm 5\%$, pergeseran maksimum $\omega_0$ mencapai $\pm 5\%$ (untuk 200 rad/s: 190–210 rad/s). Latihan: Hitung pergeseran jika $C$ bertoleransi $\pm 10\%$ dan $L$ $\pm 2\%$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sangat penting bagi rancangan produksi massal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diperdalam pada pengujian sensitivitas Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nilai nominal eksak tanpa margin toleransi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Rangkuman stabilitas RLC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menyatukan peta letak kutub bidang-$s$ terhadap perilaku fisik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu kiri = stabil; sumbu imajiner = osilasi tetap; kanan = tak stabil.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menyatukan peta letak kutub bidang-$s$ terhadap perilaku fisik. Kiri = stabil; sumbu imajiner = osilasi tetap; kanan = tak stabil. Rujukan bab: [S1] Ch. 5 &amp; Ch. 14, [S2] Ch. 3.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Posisi kutub terhadap sumbu imajiner sepenuhnya menentukan karakter kestabilan sistem linier.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\operatorname{Re}(s) \lt 0 \;(\text{stabil}), \; =0 \;(\text{marginal}), \; \gt 0 \;(\text{tak stabil})$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Rangkaian RLC dengan $R \gt 0$ selalu berada di $\operatorname{Re}(s) \lt 0$, termasuk kasus $R=1\,\Omega$ ($\alpha=1$). Latihan: Di mana letak kutub jika $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup blok teori kestabilan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat intuisi menjelang desain filter Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan kestabilan marginal dengan kestabilan asimtotik.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Kesalahan umum model sirkuit</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui salah tanda hukum Kirchhoff; Lupa syarat awal arus; Salah satuan kapasitansi; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum model sirkuit sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 13: Aplikasi Filter Pasif</h2></summary>
+<p><strong>Catatan:</strong> Merancang filter <em>low-pass</em>, <em>high-pass</em>, <em>band-pass</em>, dan <em>notch</em> dari kombinasi RLC.</p>
 
   <details>
-  <summary><h3>A. Salah tanda hukum Kirchhoff</h3></summary>
-
+  <summary><h3>A. Filter low-pass RC dan RLC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Meloloskan frekuensi rendah dan meredam derau frekuensi tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tanda hukum Kirchhoff secara tepat dalam rangkaian kesalahan umum model sirkuit. Pada akhir subbab, pembaca sanggup membedakan salah tanda hukum Kirchhoff dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum model sirkuit.</p>
-
+  <p>Pembaca mampu menghitung frekuensi potong $f_c = 1/(2\pi RC)$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tanda hukum Kirchhoff dalam kesalahan umum model sirkuit</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Meloloskan frekuensi rendah dan meredam derau frekuensi tinggi. Menghitung frekuensi potong $f_c = 1/(2\pi RC)$. Rujukan bab: [S1] Ch. 14.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah tanda hukum Kirchhoff, dibaca persis dalam pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (salah tanda hukum Kirchhoff) diurai lebih dulu, sebab kekeliruan pada kesalahan umum model sirkuit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada filter <em>low-pass</em>, keluaran diambil dari kapasitor yang bersifat <em>short</em> di frekuensi tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah tanda hukum Kirchhoff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah tanda hukum Kirchhoff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$H_{LP}(\omega) = \frac{1}{1 + j(\omega/\omega_c)}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum model sirkuit yang memuat salah tanda hukum Kirchhoff: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada salah tanda hukum Kirchhoff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah tanda hukum Kirchhoff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah tanda hukum Kirchhoff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk memotong derau di atas $f_c=100$ Hz dengan $C=1\,\mu$F, dibutuhkan $R = 1/(2\pi\cdot 100\cdot 10^{-6}) \approx 1,59$ k$\Omega$. Latihan: Hitung $f_c$ bila $C$ diganti $0,47\,\mu$F.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum model sirkuit. Ruang subbab berikutnya ("Lupa syarat awal arus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Filter pasif tidak dapat memberikan penguatan di atas 1 (kecuali puncak resonansi RLC).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, salah tanda hukum Kirchhoff meletakkan bekal bagi seluruh rangkaian kesalahan umum model sirkuit. Ke depan, hasilnya diteruskan ke "Lupa syarat awal arus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi dasar pemrosesan sinyal audio.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah tanda hukum Kirchhoff ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengambil keluaran di resistor saat berniat membuat <em>low-pass</em> RC.</p>
   </details>
 
   <details>
-  <summary><h3>B. Lupa syarat awal arus</h3></summary>
-
+  <summary><h3>B. Filter high-pass RC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Memblokir DC dan meloloskan sinyal AC berfrekuensi tinggi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa syarat awal arus secara tepat dalam rangkaian kesalahan umum model sirkuit. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa syarat awal arus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengambil keluaran di resistor pada rangkaian seri RC.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa syarat awal arus dalam kesalahan umum model sirkuit</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Memblokir DC dan meloloskan sinyal AC berfrekuensi tinggi. Mengambil keluaran di resistor pada rangkaian seri RC. Rujukan bab: [S1] Ch. 14.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa syarat awal arus dipahami mengikuti pakem cabang Persamaan Diferensial — Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Istilah penyusunnya — lupa syarat awal arus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum model sirkuit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kapasitor bersifat <em>open circuit</em> di DC sehingga memblokir komponen frekuensi nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa syarat awal arus bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa syarat awal arus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$H_{HP}(\omega) = \frac{j(\omega/\omega_c)}{1 + j(\omega/\omega_c)}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum model sirkuit diambil kasus yang memuat lupa syarat awal arus, lalu lupa syarat awal arus dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa syarat awal arus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa syarat awal arus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan $R=1,59$ k$\Omega$ dan $C=1\,\mu$F, sinyal DC (0 Hz) diblokir 100% sementara sinyal 1 kHz lolos hampir penuh ($|H| \approx 0,995$). Latihan: Hitung $|H|$ pada $f=100$ Hz.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum model sirkuit. Ruang subbab sebelumnya ("Salah tanda hukum Kirchhoff") dan subbab berikutnya ("Salah satuan kapasitansi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sering dipakai sebagai kapasitor kopling audio.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tanda hukum Kirchhoff" sebagai bekal masuk; tanpa bekal itu, lupa syarat awal arus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah satuan kapasitansi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum model sirkuit dengan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah satuan kapasitansi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah satuan kapasitansi secara tepat dalam rangkaian kesalahan umum model sirkuit. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok salah satuan kapasitansi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah satuan kapasitansi dalam kesalahan umum model sirkuit</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah satuan kapasitansi sebagaimana dirumuskan pakem cabang Persamaan Diferensial: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — salah satuan kapasitansi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum model sirkuit, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah satuan kapasitansi diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah satuan kapasitansi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah satuan kapasitansi dari awal sampai akhir: rumusan soal, penerapan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s pada salah satuan kapasitansi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah satuan kapasitansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah satuan kapasitansi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum model sirkuit. Ruang subbab sebelumnya ("Lupa syarat awal arus") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa syarat awal arus" sebagai bekal masuk; tanpa bekal itu, salah satuan kapasitansi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah satuan kapasitansi sebagai bahan mentahnya.</p>
-
+  <p>Dual sederhana dari <em>low-pass</em>.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah satuan kapasitansi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum model sirkuit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa pengaruh resistansi beban berikutnya yang menggeser $f_c$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>C. Filter band-pass RLC seri</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Mengambil keluaran tegangan di resistor sehingga hanya frekuensi sekitar $\omega_0$ lolos.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum model sirkuit. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum model sirkuit.</p>
-
+  <p>Pembaca mampu menghitung $R, L, C$ untuk frekuensi tengah dan lebar pita target.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum model sirkuit</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; kerangka kerja terkait: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Mengambil keluaran tegangan di resistor sehingga hanya frekuensi sekitar $\omega_0$ lolos. Menghitung $R, L, C$ untuk frekuensi tengah dan lebar pita target. Rujukan bab: [S1] Ch. 14.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum model sirkuit umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada $\omega_0$, tegangan $V_L$ dan $V_C$ saling menghapus sehingga seluruh sumber muncul di resistor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$H_{BP}(\omega) = \frac{R}{R + j(\omega L - 1/(\omega C))}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $f_0=31,83$ Hz ($\omega_0=200$) dan $BW=20$ rad/s dengan $L=0,5$ H, pilih $R = L\cdot BW = 10\,\Omega$ dan $C=50\,\mu$F. Latihan: Cari $R$ agar $BW=50$ rad/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum model sirkuit. Ruang subbab sebelumnya ("Salah satuan kapasitansi") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Dipakai pada penerima radio dan pemisah kanal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah satuan kapasitansi" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian kesalahan umum model sirkuit. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun persamaan rangkaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam kesalahan umum model sirkuit</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun persamaan rangkaian sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — latihan menyusun persamaan rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum model sirkuit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun persamaan rangkaian diringkas oleh pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun persamaan rangkaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun persamaan rangkaian dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada latihan menyusun persamaan rangkaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun persamaan rangkaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun persamaan rangkaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum model sirkuit dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun persamaan rangkaian sebagai bahan mentahnya.</p>
-
+  <p>Penerapan langsung Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun persamaan rangkaian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum model sirkuit. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengambil keluaran di $L$ atau $C$ saat ingin respons <em>band-pass</em>.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>D. Filter band-stop (notch)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Mengambil keluaran gabungan $L+C$ untuk menolak satu frekuensi pengganggu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian kesalahan umum model sirkuit. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum model sirkuit.</p>
-
+  <p>Pembaca mampu merancang penolak dengung jala-jala 50 Hz.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam kesalahan umum model sirkuit</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Mengambil keluaran gabungan $L+C$ untuk menolak satu frekuensi pengganggu. Merancang penolak dengung jala-jala 50 Hz. Rujukan bab: [S1] Ch. 14.5.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal dipahami mengikuti pakem cabang Persamaan Diferensial — Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — memeriksa syarat awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum model sirkuit. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada resonansi seri, impedansi cabang $L+C$ menjadi nol sehingga frekuensi $\omega_0$ teredam penuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal bertumpu pada pakem cabang ini: persamaan eksak turunan parsial M terhadap y = N terhadap x. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$H_{BS}(\omega) = \frac{j(\omega L - 1/(\omega C))}{R + j(\omega L - 1/(\omega C))}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum model sirkuit diambil kasus yang memuat memeriksa syarat awal, lalu memeriksa syarat awal dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan $L=0,5$ H, memilih $C = 1/((2\pi\cdot 50)^2 \cdot 0,5) \approx 20,3\,\mu$F membentuk penolak tepat di 50 Hz! Latihan: Hitung $R$ untuk lebar pita penolakan 10 Hz.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum model sirkuit. Ruang subbab sebelumnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Efektif menghilangkan interferensi sempit tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun persamaan rangkaian" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum model sirkuit untuk dipakai pada bab berikutnya, "Latihan RC dan RL". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kesalahan umum model sirkuit dengan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Komplemen langsung <em>band-pass</em>.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa syarat awal, kekeliruan khas pembaca adalah tertukar antara memeriksa syarat awal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melupakan efek resistansi kawat induktor yang mengurangi kedalaman <em>notch</em>.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Ringkasan aturan desain cepat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Daftar periksa pemilihan topologi filter sesuai target sinyal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu pemetaan kebutuhan $\to$ komponen keluaran.</p>
+  <h4>Poin bahasan</h4>
+  <p>Daftar periksa pemilihan topologi filter sesuai target sinyal. Pemetaan kebutuhan $\to$ komponen keluaran. Rujukan bab: [S1] Ch. 14.5.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memilih titik ukur keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sepenuhnya menentukan jenis filter RLC.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$V_R \to BP; \quad V_{L+C} \to BS; \quad V_C \to LP; \quad V_L \to HP$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada satu rangkaian seri $R=10\,\Omega, L=0,5$ H, $C=50\,\mu$F yang sama, memindah probe osiloskop dari $R$ ke $L+C$ langsung mengubah fungsi dari <em>band-pass</em> ke <em>notch</em>! Latihan: Verifikasi nilai $|H(\omega_0)|$ di $V_R$ dan $V_{L+C}$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sangat praktis untuk pengujian cepat di laboratorium.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok aplikasi filter.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasang dua probe ground berbeda yang memicu hubung singkat.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan RC dan RL</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui soal pengisian; Soal peluruhan arus; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan RC dan RL sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pengisian secara tepat dalam rangkaian latihan RC dan RL. Pada akhir subbab, pembaca sanggup membedakan soal pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan RC dan RL.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal pengisian dalam latihan RC dan RL</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Wronskian dan identitas Abel, variasi parameter, reduksi orde</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal pengisian, dibaca persis dalam pakem cabang Persamaan Diferensial: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — soal pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan RC dan RL, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan RC dan RL yang memuat soal pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada soal pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan RC dan RL. Ruang subbab berikutnya ("Soal peluruhan arus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal pengisian meletakkan bekal bagi seluruh rangkaian latihan RC dan RL. Ke depan, hasilnya diteruskan ke "Soal peluruhan arus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<summary><h2>Bab 14: Superposisi dan Sinyal Masukan Majemuk</h2></summary>
+<p><strong>Catatan:</strong> Menyelesaikan rangkaian RLC yang diberi gabungan sumber DC dan AC berbeda frekuensi.</p>
 
   <details>
-  <summary><h3>B. Soal peluruhan arus</h3></summary>
-
+  <summary><h3>A. Prinsip superposisi pada RLC linier</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Memecah sumber majemuk menjadi komponen frekuensi tunggal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal peluruhan arus secara tepat dalam rangkaian latihan RC dan RL. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal peluruhan arus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung kontribusi tiap frekuensi secara terpisah lalu menjumlahkannya kembali.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal peluruhan arus dalam latihan RC dan RL</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Memecah sumber majemuk menjadi komponen frekuensi tunggal. Menghitung kontribusi tiap frekuensi secara terpisah lalu menjumlahkannya kembali. Rujukan bab: [S1] Ch. 4.3 &amp; Ch. 10.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal peluruhan arus dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Istilah penyusunnya — soal peluruhan arus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan RC dan RL. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena komponen R, L, C linier, total arus adalah jumlah aljabar respons terhadap setiap sumber frekuensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal peluruhan arus bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal peluruhan arus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$i(t) = i_{\text{DC}} + i_{\omega_1}(t) + i_{\omega_2}(t)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan RC dan RL diambil kasus yang memuat soal peluruhan arus, lalu soal peluruhan arus dikerjakan mengikuti pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal peluruhan arus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal peluruhan arus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk sumber $v_s(t) = 5 + 10\cos(200t)$ V pada RLC seri kasus utama, komponen DC memberi $i_{\text{DC}}=0$ (diblokir C) dan komponen AC memberi $i_{\text{AC}}=0,1\cos(200t)$ A. Latihan: Cari $v_C(t)$ total.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan RC dan RL. Ruang subbab sebelumnya ("Soal pengisian") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak boleh dipakai langsung untuk menghitung <em>daya</em> (daya bersifat kuadratik).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pengisian" sebagai bekal masuk; tanpa bekal itu, soal peluruhan arus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan RC dan RL dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan RC dan RL. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan RC dan RL.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan RC dan RL</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan RC dan RL. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan RC dan RL diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan RC dan RL. Ruang subbab sebelumnya ("Soal peluruhan arus") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal peluruhan arus" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan RC dan RL dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan RC dan RL. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan RC dan RL</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan RC dan RL, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan RC dan RL dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <p>Menjadi dasar analisis deret Fourier pada rangkaian.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan RC dan RL. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjumlahkan daya tiap frekuensi secara keliru bila ada komponen DC+AC tak ortogonal.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>B. Respons terhadap sinyal kotak periodik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menguraikan gelombang kotak menjadi deret harmonik ganjil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian latihan RC dan RL. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat awal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan RC dan RL.</p>
-
+  <p>Pembaca mampu mengamati bagaimana RLC $Q$ tinggi menyaring harmonik ketiga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam latihan RC dan RL</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Menguraikan gelombang kotak menjadi deret harmonik ganjil. Mengamati bagaimana RLC $Q$ tinggi menyaring harmonik ketiga. Rujukan bab: [S1] Ch. 4.3 &amp; Ch. 10.4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat awal sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Frobenius: selisih bulat memunculkan suku logaritma. Unsur istilah yang menyusunnya (memeriksa syarat awal) diurai lebih dulu, sebab kekeliruan pada latihan RC dan RL umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Filter RLC <em>band-pass</em> yang ditala pada frekuensi dasar $\omega_0$ mengubah gelombang kotak menjadi sinus murni.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat awal diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$v_s(t) = \frac{4V_m}{\pi}\left(\sin\omega_0 t + \frac{1}{3}\sin 3\omega_0 t + \dots\right)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat awal dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada memeriksa syarat awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $R=10\,\Omega$ ($Q=10$), harmonik pertama di $\omega_0=200$ lolos penuh ($|H|=1$), sedangkan harmonik ke-3 di $600$ rad/s ($X \approx 267\,\Omega$) teredam ke $|H| \approx 0,037$! Latihan: Hitung redaman harmonik ke-5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan RC dan RL dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Contoh nyata sinergi deret Fourier dan PD rangkaian.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan RC dan RL untuk dipakai pada bab berikutnya, "Latihan RLC". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat awal sebagai bahan mentahnya.</p>
+  <p>Pengantar menuju pemrosesan sinyal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gelombang kotak hanya punya satu frekuensi tunggal.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Mengaktifkan satu sumber tiap kali</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Prosedur mematikan sumber independen lain (V=0 hubung singkat, I=0 buka).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mematikan sumber dengan benar tanpa mengganggu sumber terikat.</p>
+  <h4>Poin bahasan</h4>
+  <p>Prosedur mematikan sumber independen lain (V=0 hubung singkat, I=0 buka). Mematikan sumber dengan benar tanpa mengganggu sumber terikat. Rujukan bab: [S1] Ch. 4.3 &amp; Ch. 10.4.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sumber tegangan nol diganti kawat (<em>short</em>), sumber arus nol diganti celah terbuka (<em>open</em>).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$V_s = 0 \to \text{short}; \qquad I_s = 0 \to \text{open}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada rangkaian dua sumber (10 V DC dan 1 A AC), hitung $v_C$ dari 10 V saja (1 A dibuka), lalu dari 1 A saja (10 V di-short), kemudian jumlahkan. Latihan: Tulis sketsa langkahnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sumber dependen tidak boleh dimatikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempermudah analisis rangkaian multi-sumber.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membuka sumber tegangan (bukan menghubungsingkatkan) saat superposisi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Daya total dari sinyal multi-frekuensi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menggunakan RMS gabungan untuk frekuensi ortogonal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $I_{\text{rms,tot}} = \sqrt{I_{\text{DC}}^2 + I_{1,\text{rms}}^2 + I_{2,\text{rms}}^2}$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menggunakan RMS gabungan untuk frekuensi ortogonal. Menghitung $I_{\text{rms,tot}} = \sqrt{I_{\text{DC}}^2 + I_{1,\text{rms}}^2 + I_{2,\text{rms}}^2}$. Rujukan bab: [S1] Ch. 4.3 &amp; Ch. 10.4.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Komponen berbeda frekuensi saling ortogonal sehingga daya rata-rata totalnya adalah jumlah daya masing-masing.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$P_{\text{tot}} = I_{\text{DC}}^2 R + I_{1,\text{rms}}^2 R + I_{2,\text{rms}}^2 R$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $i(t) = 0,2 + 0,1\cos(200t)$ A pada $R=100\,\Omega$: $P_{\text{tot}} = 100(0,04 + 0,005) = 4,5$ W. Latihan: Hitung $P_{\text{tot}}$ jika amplitudo AC naik jadi $0,2$ A.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku karena integral silang dua frekuensi berbeda dalam 1 periode bernilai nol.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup celah kesalahan umum subbab 14.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan amplitudo $I_{\text{DC}}+I_1$ lalu mengkuadratkannya.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan batas linearitas</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Kapan superposisi gagal akibat elemen non-linier seperti dioda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengenali ciri non-linearitas dalam rangkaian praktis.</p>
+  <h4>Poin bahasan</h4>
+  <p>Kapan superposisi gagal akibat elemen non-linier seperti dioda. Mengenali ciri non-linearitas dalam rangkaian praktis. Rujukan bab: [S1] Ch. 4.3 &amp; Ch. 10.4.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kehadiran dioda, transistor jenuh, atau inti induktor jenuh membatalkan prinsip superposisi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$T(a x_1 + b x_2) \neq a T(x_1) + b T(x_2) \implies \text{superposisi gagal}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Penyearah dioda yang diberi $5 + 10\cos(\omega t)$ tidak bisa dipecah terpisah karena ambang nyala 0,7 V bergantung pada jumlah tegangan total sesaat. Latihan: Sebutkan satu komponen non-linier lain di laboratorium.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Peringatan batas penting sebelum aplikasi industri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok analisis linier.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan superposisi pada rangkaian penyearah AC-DC.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan RLC</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui soal teredam; Soal beresonansi; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan RLC sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 15: Metode Numerik untuk Transien RLC</h2></summary>
+<p><strong>Catatan:</strong> Menyelesaikan PD RLC secara numerik memakai metode Euler dan RK4 saat sumber rumit.</p>
 
   <details>
-  <summary><h3>A. Soal teredam</h3></summary>
-
+  <summary><h3>A. Mengubah PD orde dua ke sistem orde satu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Menulis variabel keadaan $x_1 = q$ (atau $v_C$) dan $x_2 = i$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal teredam secara tepat dalam rangkaian latihan RLC. Pada akhir subbab, pembaca sanggup membedakan soal teredam dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan RLC.</p>
-
+  <p>Pembaca mampu mengubah $Li'' + Ri' + i/C = v_s'$ menjadi dua PD orde satu kopel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal teredam dalam latihan RLC</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dimensi hitung terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menulis variabel keadaan $x_1 = q$ (atau $v_C$) dan $x_2 = i$. Mengubah $Li'' + Ri' + i/C = v_s'$ menjadi dua PD orde satu kopel. Rujukan bab: [S2] Ch. 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal teredam dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Unsur istilah yang menyusunnya (soal teredam) diurai lebih dulu, sebab kekeliruan pada latihan RLC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Solver numerik standar selalu menerima sistem orde satu $x' = f(t, x)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal teredam bertumpu pada pakem cabang ini: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal teredam dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\frac{dv_C}{dt} = \frac{i}{C}, \qquad \frac{di}{dt} = \frac{v_s(t) - Ri - v_C}{L}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan RLC diambil kasus yang memuat soal teredam, lalu soal teredam dikerjakan mengikuti pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal teredam dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal teredam harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada kasus utama dengan $v_s=10$ V dan awal $(v_C, i) = (0, 0)$, turunan awal adalah $(0, 20)$. Latihan: Evaluasi turunan pada langkah kedua bila $v_C=0,1$ V dan $i=0,2$ A.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan RLC. Ruang subbab berikutnya ("Soal beresonansi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cocok langsung untuk Python/MATLAB (<code>scipy.integrate.solve_ivp</code>).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal teredam meletakkan bekal bagi seluruh rangkaian latihan RLC. Ke depan, hasilnya diteruskan ke "Soal beresonansi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan RLC dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Buku 39 dengan simulasi komputer.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda pada $-Ri - v_C$ dalam persamaan $di/dt$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal beresonansi</h3></summary>
-
+  <summary><h3>B. Langkah waktu $\Delta t$ pada metode Euler</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Memilih ukuran langkah aman terhadap kestabilan numerik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal beresonansi secara tepat dalam rangkaian latihan RLC. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal beresonansi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu membandingkan $\Delta t$ terhadap $\tau$ dan $T_d$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal beresonansi dalam latihan RLC</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; kerangka kerja terkait: Frobenius: selisih bulat memunculkan suku logaritma</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Memilih ukuran langkah aman terhadap kestabilan numerik. Membandingkan $\Delta t$ terhadap $\tau$ dan $T_d$. Rujukan bab: [S2] Ch. 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal beresonansi sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — soal beresonansi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan RLC, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Langkah Euler terlalu besar membuat solusi berosilasi liar dan meledak meski rangkaian pasif stabil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal beresonansi diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal beresonansi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\Delta t \ll \frac{1}{\omega_0} \; (\text{disarankan } \Delta t \le 0,05\,\tau)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal beresonansi dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada soal beresonansi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal beresonansi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal beresonansi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk kasus utama ($\omega_0=200$ rad/s, $T_0=31,4$ ms), langkah aman adalah $\Delta t \le 0,5$ ms. Dengan $\Delta t=0,5$ ms, satu langkah Euler dari nol memberi $i_1 = 0 + 0,0005(20) = 0,01$ A. Latihan: Apa yang terjadi bila $\Delta t = 20$ ms?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan RLC dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal teredam") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Euler hanya dipakai untuk pemahaman awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal teredam" sebagai bekal masuk; tanpa bekal itu, soal beresonansi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal beresonansi sebagai bahan mentahnya.</p>
-
+  <p>Untuk akurasi tinggi gunakan RK4 di subbab 15.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan langkah sama dengan periode osilasi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Keunggulan Runge-Kutta orde 4 (RK4)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menjaga akurasi fase dan amplitudo gelombang dengan galat $O(\Delta t^4)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan RLC. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan RLC.</p>
-
+  <p>Pembaca mampu memahami mengapa RK4 jauh lebih stabil daripada Euler.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan RLC</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menjaga akurasi fase dan amplitudo gelombang dengan galat $O(\Delta t^4)$. Memahami mengapa RK4 jauh lebih stabil daripada Euler. Rujukan bab: [S2] Ch. 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan RLC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>RK4 mengevaluasi empat kemiringan berbobot tiap langkah sehingga sangat akurat untuk simulasi osilasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$x_{n+1} = x_n + \frac{\Delta t}{6}(k_1 + 2k_2 + 2k_3 + k_4)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $\Delta t = 0,5$ ms, galat amplitudo RK4 lebih kecil dari $10^{-5}$, jauh lebih tajam dibanding Euler yang meleset beberapa persen. Latihan: Bandingkan jumlah evaluasi fungsi per langkah RK4 vs Euler.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan RLC. Ruang subbab sebelumnya ("Soal beresonansi") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Metode default praktis pada hampir semua simulator sirkuit.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal beresonansi" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <p>Mudah diintegrasikan dalam 15 baris Python.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan kebutuhan langkah kecil pada sistem <em>stiff</em>.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Deteksi sistem kaku (<em>stiff</em>) pada RLC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Saat dua konstanta waktu terpaut jauh ($|s_2/s_1| \gg 100$).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan RLC. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan RLC.</p>
-
+  <p>Pembaca mampu mengenali kapan metode eksplisit lambat dan perlu metode implisit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan RLC</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; kerangka kerja terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Saat dua konstanta waktu terpaut jauh ($|s_2/s_1| \gg 100$). Mengenali kapan metode eksplisit lambat dan perlu metode implisit. Rujukan bab: [S2] Ch. 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan RLC. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada RLC <em>overdamped</em> ekstrem ($R$ sangat besar), akar lambat menentukan waktu simulasi sedangkan akar cepat membatasi $\Delta t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\text{Rasio kaku} = \frac{|s_2|}{|s_1|}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bila $s_1=-1$ dan $s_2=-1000$, rasio kekakuan mencapai 1.000 sehingga Euler butuh ribuan langkah hanya demi melacak peluruhan lambat. Latihan: Hitung rasio kekakuan kasus overdamped $R=250\,\Omega$ ($s_1=-100, s_2=-400$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan RLC. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan <code>Radau</code> atau <code>BDF</code> di SciPy untuk kasus kaku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <p>Memberi wawasan simulasi SPICE modern.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memaksa metode eksplisit berjalan tanpa batas waktu.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>E. Validasi kode terhadap solusi analitik</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Membandingkan titik hasil numerik dengan rumus Bab 5.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian latihan RLC. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat nilai komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung galat absolut maksimum $|x_{\text{num}} - x_{\text{analitik}}|$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam latihan RLC</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Membandingkan titik hasil numerik dengan rumus Bab 5. Menghitung galat absolut maksimum $|x_{\text{num}} - x_{\text{analitik}}|$. Rujukan bab: [S2] Ch. 8.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat nilai komponen dipahami mengikuti pakem cabang Persamaan Diferensial — Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (mencatat nilai komponen) diurai lebih dulu, sebab kekeliruan pada latihan RLC umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Selalu uji simulator menggunakan satu kasus analitik yang sudah diketahui jawabannya sebelum dipakai ke sinyal rumit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat nilai komponen bertumpu pada pakem cabang ini: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat nilai komponen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\epsilon_{\max} = \max_k |v_{C,\text{num}}(t_k) - v_{C,\text{eksak}}(t_k)|$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan RLC diambil kasus yang memuat mencatat nilai komponen, lalu mencatat nilai komponen dikerjakan mengikuti pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat nilai komponen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat nilai komponen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada kasus <em>underdamped</em> $V_s=10$ V, bandingkan puncak <em>overshoot</em> numerik terhadap nilai teoritis $11,63$ V; selisih di bawah $0,01$ V menandakan kode sah. Latihan: Tuliskan 3 kasus uji wajib (over/crit/under).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan RLC. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Disiplin dasar komputasi ilmiah.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan RLC untuk dipakai pada bab berikutnya, "Soal cerita rangkaian penyala". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan latihan RLC dengan pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjamin kredibilitas hasil simulasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mempercayai grafik simulator tanpa uji konvergensi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Soal cerita rangkaian penyala</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui membaca data; Menyusun model; Menyelesaikan; Menafsirkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita rangkaian penyala sebagai benang merah bahasannya.</p>
+<summary><h2>Bab 16: Analisis Sensitivitas dan Desain</h2></summary>
+<p><strong>Catatan:</strong> Menilai dampak perubahan R, L, dan C terhadap performa sirkuit.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Sensitivitas $\omega_0$ terhadap L dan C</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Turunan parsial relatif $S_L^{\omega_0} = S_C^{\omega_0} = -1/2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita rangkaian penyala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu mengukur persen perubahan $\omega_0$ akibat 1% perubahan komponen.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita rangkaian penyala</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Turunan parsial relatif $S_L^{\omega_0} = S_C^{\omega_0} = -1/2$. Mengukur persen perubahan $\omega_0$ akibat 1% perubahan komponen. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita rangkaian penyala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kenaikan $L$ atau $C$ sebesar 1% selalu menurunkan frekuensi resonansi sebesar 0,5%.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$S_L^{\omega_0} = \frac{\partial \omega_0}{\partial L}\frac{L}{\omega_0} = -\frac{1}{2}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Bila $C$ naik 4% (karena suhu), $\omega_0=200$ rad/s turun sekitar 2% menjadi $196$ rad/s. Latihan: Hitung sensitivitas $BW$ terhadap $R$ dan $L$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rangkaian penyala. Ruang subbab berikutnya ("Menyusun model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Aproksimasi linear akurat untuk perubahan kecil ($\le 10\%$).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita rangkaian penyala. Ke depan, hasilnya diteruskan ke "Menyusun model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
-
+  <p>Membantu pemilihan kapasitor stabil suhu (NP0/C0G).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita rangkaian penyala. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap perubahan 4% pada $C$ juga menggeser $\omega_0$ sebesar 4%.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menyusun model</h3></summary>
-
+  <summary><h3>B. Sensitivitas $Q$ terhadap R, L, dan C</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menghitung $S_R^Q = -1$, $S_L^Q = +1/2$, $S_C^Q = -1/2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun model secara tepat dalam rangkaian soal cerita rangkaian penyala. Pada akhir subbab, pembaca sanggup membedakan menyusun model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita rangkaian penyala.</p>
-
+  <p>Pembaca mampu mengidentifikasi komponen paling sensitif bagi ketajaman filter.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun model dalam soal cerita rangkaian penyala</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; kerangka kerja terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menghitung $S_R^Q = -1$, $S_L^Q = +1/2$, $S_C^Q = -1/2$. Mengidentifikasi komponen paling sensitif bagi ketajaman filter. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun model, dibaca persis dalam pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Pembaca dikenalkan pada kosakata pokoknya — menyusun model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita rangkaian penyala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada RLC seri, faktor kualitas paling sensitif terhadap perubahan resistansi $R$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun model.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun model, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$S_R^Q = -1, \quad S_L^Q = +\frac{1}{2}, \quad S_C^Q = -\frac{1}{2}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita rangkaian penyala yang memuat menyusun model: diketahui dan ditanyakan ditulis lebih dulu, pakem kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif diterapkan pada menyusun model baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun model diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun model, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika $R$ naik 5% akibat panas, $Q$ turun tepat sekitar 5% (dari 10 ke 9,5). Latihan: Hitung perubahan $Q$ bila $L$ naik 2% dan $R$ tetap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita rangkaian penyala. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menjelaskan mengapa resistor presisi dibutuhkan di filter $Q$ tinggi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi analisis toleransi Bab 12.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun model ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan eksak turunan parsial M terhadap y = N terhadap x); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira $Q$ hanya bergantung pada rasio $L/C$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyelesaikan</h3></summary>
-
+  <summary><h3>C. Desain cepat dari spesifikasi $(f_0, BW)$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Prosedur tiga langkah memilih R, L, dan C dari target frekuensi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian soal cerita rangkaian penyala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyelesaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menetapkan nilai standar $C$ dulu, lalu hitung $L$ dan $R$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan dalam soal cerita rangkaian penyala</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; dimensi hitung terkait: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Prosedur tiga langkah memilih R, L, dan C dari target frekuensi. Menetapkan nilai standar $C$ dulu, lalu hitung $L$ dan $R$. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyelesaikan dipahami mengikuti pakem cabang Persamaan Diferensial — Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — menyelesaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita rangkaian penyala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Karena pilihan kapasitor standar jauh lebih terbatas, desain praktis selalu dimulai dari memilih nilai $C$ komersial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyelesaikan bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyelesaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$L = \frac{1}{(2\pi f_0)^2 C}, \qquad R = L \cdot BW$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita rangkaian penyala diambil kasus yang memuat menyelesaikan, lalu menyelesaikan dikerjakan mengikuti pakem Frobenius: selisih bulat memunculkan suku logaritma sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyelesaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyelesaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Target $f_0=1$ kHz dan $BW=200\pi$ rad/s (100 Hz) dengan $C=10$ nF memberi $L \approx 2,53$ H dan $R \approx 1,59$ k$\Omega$. Latihan: Ulangi jika dipilih $C=100$ nF.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita rangkaian penyala. Ruang subbab sebelumnya ("Menyusun model") dan subbab berikutnya ("Menafsirkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sangat berguna bagi perancangan praktis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun model" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita rangkaian penyala dengan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Diaplikasikan penuh di studi kasus Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyelesaikan, kekeliruan khas pembaca adalah tertukar antara menyelesaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memilih nilai induktor/kapasitor ganjil yang tidak dijual di pasaran.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menafsirkan</h3></summary>
-
+  <summary><h3>D. Batas daya dan panas pada resistor</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Memastikan rating watt resistor aman di atas daya resonansi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan secara tepat dalam rangkaian soal cerita rangkaian penyala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menafsirkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menghitung $P_{\text{res}}$ dengan faktor keamanan $2\times$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menafsirkan dalam soal cerita rangkaian penyala</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Memastikan rating watt resistor aman di atas daya resonansi. Menghitung $P_{\text{res}}$ dengan faktor keamanan $2\times$. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menafsirkan dipahami mengikuti pakem cabang Persamaan Diferensial — kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Pembaca dikenalkan pada kosakata pokoknya — menafsirkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita rangkaian penyala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada resonansi seri, seluruh daya jatuh pada resistor sehingga rating watt wajib dicek.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menafsirkan bertumpu pada pakem cabang ini: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menafsirkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$P_{\text{rating}} \ge 2 \cdot \frac{V_m^2}{2R} = \frac{V_m^2}{R}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita rangkaian penyala diambil kasus yang memuat menafsirkan, lalu menafsirkan dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menafsirkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menafsirkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $V_m=10$ V dan $R=10\,\Omega$, daya rata-rata resonansi mencapai $5$ W sehingga diperlukan resistor minimal 10 W! Latihan: Hitung rating aman bila $R=100\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita rangkaian penyala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mencegah kerusakan komponen akibat panas berlebih.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menafsirkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun persamaan rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan soal cerita rangkaian penyala dengan pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun persamaan rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun persamaan rangkaian secara tepat dalam rangkaian soal cerita rangkaian penyala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun persamaan rangkaian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun persamaan rangkaian dalam soal cerita rangkaian penyala</li>
-    <li>Kerangka: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus; dimensi hitung terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun persamaan rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: persamaan eksak turunan parsial M terhadap y = N terhadap x. Istilah penyusunnya — latihan menyusun persamaan rangkaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita rangkaian penyala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun persamaan rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun persamaan rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita rangkaian penyala yang memuat latihan menyusun persamaan rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s diterapkan pada latihan menyusun persamaan rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun persamaan rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun persamaan rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rangkaian penyala. Ruang subbab sebelumnya ("Menafsirkan") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun persamaan rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kaitkan kembali dengan Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun persamaan rangkaian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Frobenius: selisih bulat memunculkan suku logaritma); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasang resistor 1/4 W pada beban resonansi 5 W.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat awal</h3></summary>
-
+  <summary><h3>E. Daftar periksa validasi desain</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Lima pengecekan wajib sebelum merakit rangkaian RLC nyata.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian soal cerita rangkaian penyala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat awal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu cek rezim redaman, <em>overshoot</em>, rating V kapasitor, rating W resistor, dan toleransi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam soal cerita rangkaian penyala</li>
-    <li>Kerangka: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; kerangka kerja terkait: matriks fundamental exp(At) dan Jordan memberi t e lambda t</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Lima pengecekan wajib sebelum merakit rangkaian RLC nyata. Cek rezim redaman, <em>overshoot</em>, rating V kapasitor, rating W resistor, dan toleransi. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat awal sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node. Istilah penyusunnya — memeriksa syarat awal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita rangkaian penyala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Daftar periksa lima poin ini mencegah kegagalan perangkat saat uji pertama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat awal diringkas oleh pakem cabang berikut: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat awal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$\text{Desain sah} \iff \text{target } (f_0, Q) \land \text{aman } (V_C, P_R)$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat awal dari awal sampai akhir: rumusan soal, penerapan pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum pada memeriksa syarat awal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat awal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat awal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $Q=10, V_s=10$ V, pastikan kapasitor berating minimal 150 V (di atas puncak 100 V AC) dan resistor minimal 10 W. Latihan: Terapkan daftar periksa pada desain $R=100\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rangkaian penyala. Ruang subbab sebelumnya ("Latihan menyusun persamaan rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Standar kendali mutu rekayasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun persamaan rangkaian" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita rangkaian penyala untuk dipakai pada bab berikutnya, "Menaksir waktu peralihan". Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Wronskian dan identitas Abel, variasi parameter, reduksi orde; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat awal sebagai bahan mentahnya.</p>
-
+  <p>Persiapan masuk ke Bab 17 (laboratorium).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan tegangan puncak internal kapasitor.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Menaksir waktu peralihan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui contoh dua nilai hambatan; Memeriksa kewajaran; Menyimpulkan perilaku rangkaian; Mencatat nilai komponen. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir waktu peralihan sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh dua nilai hambatan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua nilai hambatan secara tepat dalam rangkaian menaksir waktu peralihan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua nilai hambatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua nilai hambatan dalam menaksir waktu peralihan</li>
-    <li>Kerangka: Wronskian dan identitas Abel, variasi parameter, reduksi orde; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua nilai hambatan dipahami mengikuti pakem cabang Persamaan Diferensial — Frobenius: selisih bulat memunculkan suku logaritma. Pembaca dikenalkan pada kosakata pokoknya — contoh dua nilai hambatan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir waktu peralihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua nilai hambatan bertumpu pada pakem cabang ini: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua nilai hambatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir waktu peralihan diambil kasus yang memuat contoh dua nilai hambatan, lalu contoh dua nilai hambatan dikerjakan mengikuti pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua nilai hambatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua nilai hambatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir waktu peralihan. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua nilai hambatan meletakkan bekal bagi seluruh rangkaian menaksir waktu peralihan. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir waktu peralihan dengan pakem Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 17: Pengukuran dan Verifikasi Laboratorium</h2></summary>
+<p><strong>Catatan:</strong> Menghubungkan hasil perhitungan PD dengan pembacaan osiloskop di meja praktik.</p>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>A. Mengukur $\tau$ dari layar osiloskop</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Membaca waktu turun ke 36,8% atau naik ke 63,2%.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir waktu peralihan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu mengekstrak nilai $\tau$ eksperimen dan membandingkannya dengan $RC$ atau $L/R$.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir waktu peralihan</li>
-    <li>Kerangka: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; kerangka kerja terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Membaca waktu turun ke 36,8% atau naik ke 63,2%. Mengekstrak nilai $\tau$ eksperimen dan membandingkannya dengan $RC$ atau $L/R$. Rujukan bab: [S1] Ch. 7–8 &amp; Ch. 14.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Persamaan Diferensial — matriks fundamental exp(At) dan Jordan memberi t e lambda t. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir waktu peralihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pengukuran langsung kurva langkah di osiloskop mengonfirmasi model orde satu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>$\tau_{\text{ukur}} = t_{63,2\%} - t_0$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir waktu peralihan diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika gelombang naik dari 0 ke 6,32 V (dari puncak 10 V) dalam 1,05 s dibanding teori 1,00 s, galatnya hanya +5% (dalam toleransi kapasitor). Latihan: Hitung galat persen jika terbaca 0,92 s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir waktu peralihan. Ruang subbab sebelumnya ("Contoh dua nilai hambatan") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Perhatikan impedansi input probe osiloskop ($1\text{ M}\Omega$).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua nilai hambatan" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir waktu peralihan dengan pakem Frobenius: selisih bulat memunculkan suku logaritma; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian menaksir waktu peralihan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan perilaku rangkaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam menaksir waktu peralihan</li>
-    <li>Kerangka: Frobenius: selisih bulat memunculkan suku logaritma; dimensi hitung terkait: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan perilaku rangkaian, dibaca persis dalam pakem cabang Persamaan Diferensial: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan perilaku rangkaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir waktu peralihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: matriks fundamental exp(At) dan Jordan memberi t e lambda t. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan perilaku rangkaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan perilaku rangkaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir waktu peralihan yang memuat menyimpulkan perilaku rangkaian: diketahui dan ditanyakan ditulis lebih dulu, pakem Frobenius: selisih bulat memunculkan suku logaritma diterapkan pada menyimpulkan perilaku rangkaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan perilaku rangkaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan perilaku rangkaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir waktu peralihan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat nilai komponen</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian menaksir waktu peralihan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat nilai komponen tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam menaksir waktu peralihan</li>
-    <li>Kerangka: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; kerangka kerja terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat nilai komponen, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — mencatat nilai komponen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir waktu peralihan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Frobenius: selisih bulat memunculkan suku logaritma. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat nilai komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat nilai komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir waktu peralihan yang memuat mencatat nilai komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t diterapkan pada mencatat nilai komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat nilai komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat nilai komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir waktu peralihan. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Memeriksa syarat awal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat awal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa syarat awal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat awal secara tepat dalam rangkaian menaksir waktu peralihan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa syarat awal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat awal dalam menaksir waktu peralihan</li>
-    <li>Kerangka: Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat awal dipahami mengikuti pakem cabang Persamaan Diferensial — Laplace pergeseran e pangkat as, fungsi tangga, dan delta Dirac. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat awal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir waktu peralihan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat awal bertumpu pada pakem cabang ini: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat awal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir waktu peralihan diambil kasus yang memuat memeriksa syarat awal, lalu memeriksa syarat awal dikerjakan mengikuti pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat awal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat awal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir waktu peralihan. Ruang subbab sebelumnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat nilai komponen" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat awal kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir waktu peralihan untuk dipakai pada bab berikutnya, "Kajian kasus penyaring frekuensi sederhana". Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan menaksir waktu peralihan dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Meningkatkan kepercayaan antara teori dan eksperimen.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa syarat awal, kekeliruan khas pembaca adalah tertukar antara memeriksa syarat awal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membaca waktu 50% alih-alih 63,2% sebagai konstanta waktu $\tau$.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Mengukur $\alpha$ dan $\omega_d$ dari <em>ringing</em></h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menggunakan <em>logarithmic decrement</em> pada dua puncak berurutan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung $\delta = \ln(y_1 / y_2) = \alpha T_d$ untuk mendapatkan $\alpha$ dan $Q$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menggunakan <em>logarithmic decrement</em> pada dua puncak berurutan. Menghitung $\delta = \ln(y_1 / y_2) = \alpha T_d$ untuk mendapatkan $\alpha$ dan $Q$. Rujukan bab: [S1] Ch. 7–8 &amp; Ch. 14.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju penyusutan dua puncak osilasi berurutan mengungkap resistansi total nyata termasuk resistansi kawat.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\delta = \ln\left(\frac{y_1}{y_2}\right) = \alpha T_d \implies \alpha = \frac{\delta}{T_d}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila dua puncak terukur $y_1=2,0$ V dan $y_2=0,736$ V berjarak $T_d=36,3$ ms, maka $\delta=1,0$ sehingga $\alpha \approx 27,5$ rad/s. Latihan: Cari resistansi total bila $L=0,5$ H ($R_{\text{tot}}=2\alpha L$).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Cara tercepat mengukur resistansi AC kumparan di lab.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani teori Bab 5 dengan pengukuran nyata.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur puncak ke lembah alih-alih dua puncak sefasa berurutan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Menemukan $f_0$ dengan metode Lissajous</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Mengatur frekuensi generator hingga fasa masukan dan arus tepat $0^\circ$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mencari saat elips berubah menjadi garis lurus miring.</p>
+  <h4>Poin bahasan</h4>
+  <p>Mengatur frekuensi generator hingga fasa masukan dan arus tepat $0^\circ$. Mencari saat elips berubah menjadi garis lurus miring. Rujukan bab: [S1] Ch. 7–8 &amp; Ch. 14.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika impedansi murni resistif di resonansi, beda fasa nol membuat tampilan $X$-$Y$ osiloskop tepat berupa garis lurus.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\theta(f_0) = 0^\circ \iff \text{garis lurus di mode X-Y}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus utama, garis lurus tercapai tepat di sekitar $31,8$ Hz (bukan 20 Hz maupun 50 Hz). Latihan: Jelaskan bentuk kurva saat frekuensi jauh di atas $f_0$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Akurat mendeteksi $f_0$ bahkan pada rangkaian $Q$ rendah.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pelengkap pengukuran amplitudo puncak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ground probe berbeda yang mengganggu loop.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Mengidentifikasi sumber galat eksperimen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Resistansi internal generator (50 $\Omega$), resistansi kawat L, dan kapasitansi parasitik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memasukkan $R_{\text{gen}}=50\,\Omega$ ke dalam model $R_{\text{total}}$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Resistansi internal generator (50 $\Omega$), resistansi kawat L, dan kapasitansi parasitik. Memasukkan $R_{\text{gen}}=50\,\Omega$ ke dalam model $R_{\text{total}}$. Rujukan bab: [S1] Ch. 7–8 &amp; Ch. 14.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyak perbedaan antara teori dan lab hilang begitu resistansi internal generator sinyal 50 $\Omega$ ditambahkan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$R_{\text{total}} = R + R_{\text{gen}} + R_L$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada desain $R=10\,\Omega$, tambahan $R_{\text{gen}}=50\,\Omega$ membuat total menjadi $60\,\Omega$ dan langsung menjatuhkan $Q$ dari 10 menjadi hanya 1,67! Latihan: Solusi apa untuk mencegah pembebanan tersebut?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menjelaskan secara tuntas anomali umum praktikum elektro.</p>
+  <h4>Keterkaitan</h4>
+  <p>Kunci kejujuran analisis data laboratorium.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalahkan rumus buku teks tanpa mengecek impedansi 50 $\Omega$ generator.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan laporan praktikum RLC</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Menyajikan tabel perbandingan teori vs ukur dalam persen galat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu kolom: parameter, nilai teori, nilai ukur, galat (%).</p>
+  <h4>Poin bahasan</h4>
+  <p>Menyajikan tabel perbandingan teori vs ukur dalam persen galat. Kolom: parameter, nilai teori, nilai ukur, galat (%). Rujukan bab: [S1] Ch. 7–8 &amp; Ch. 14.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pelaporan sistematis memudahkan penelusuran sumber deviasi pada setiap percobaan.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Galat}(\%) = \frac{|X_{\text{ukur}} - X_{\text{teori}}|}{X_{\text{teori}}} \times 100\%$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila teori $f_0=31,83$ Hz dan ukur $31,2$ Hz, galatnya $2,0\%$ — sangat baik untuk toleransi komponen 5%. Latihan: Susun baris tabel yang sama untuk $Q$ dan $BW$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup blok eksperimen sebelum studi kasus terpadu.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mendukung keterlacakan data ilmiah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan satuan atau mengabaikan angka penting.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus penyaring frekuensi sederhana</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Model Sirkuit Listrik: RLC, Transien, dan Resonansi" (Bidang Matematika, cabang Persamaan Diferensial, kelompok 09. Aplikasi Klasik Persamaan Diferensial). Isi bab bergerak melalui membaca data; Menyelesaikan; Menyimpulkan perilaku rangkaian; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus penyaring frekuensi sederhana sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus penyaring frekuensi sederhana. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penyaring frekuensi sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus penyaring frekuensi sederhana</li>
-    <li>Kerangka: matriks fundamental exp(At) dan Jordan memberi t e lambda t; dimensi hitung terkait: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Persamaan Diferensial — PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penyaring frekuensi sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penyaring frekuensi sederhana diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem matriks fundamental exp(At) dan Jordan memberi t e lambda t sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penyaring frekuensi sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus penyaring frekuensi sederhana. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Persamaan Diferensial, subbab ini menempati simpul yang menghubungkan kajian kasus penyaring frekuensi sederhana dengan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<summary><h2>Bab 18: Studi Kasus Terpadu RLC Seri dan Resonansi</h2></summary>
+<p><strong>Catatan:</strong> Rangkaian lengkap perhitungan transien, resonansi, $Q$-factor, daya, dan validasi Python.</p>
 
   <details>
-  <summary><h3>B. Menyelesaikan</h3></summary>
-
+  <summary><h3>A. Spesifikasi dan parameter kasus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus A: Merekap komponen $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F, $V_s=10$ V.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian kajian kasus penyaring frekuensi sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyelesaikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu memverifikasi satuan SI seluruh komponen sebelum berhitung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan dalam kajian kasus penyaring frekuensi sederhana</li>
-    <li>Kerangka: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Merekap komponen $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F, $V_s=10$ V. Memverifikasi satuan SI seluruh komponen sebelum berhitung. Rujukan bab: [S1] Ch. 8 &amp; Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyelesaikan, dibaca persis dalam pakem cabang Persamaan Diferensial: Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil. Istilah penyusunnya — menyelesaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus penyaring frekuensi sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Kasus terpadu menguji seluruh rumus Bab 1–17 pada satu sirkuit tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Wronskian dan identitas Abel, variasi parameter, reduksi orde. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyelesaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyelesaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>$R=100\,\Omega, \quad L=0,5\text{ H}, \quad C=50\,\mu\text{F}, \quad V_s=10\text{ V}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penyaring frekuensi sederhana yang memuat menyelesaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node diterapkan pada menyelesaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyelesaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyelesaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hasil terhitung dasar: $\alpha=100$ rad/s, $\omega_0=200$ rad/s, $f_0=31,83$ Hz, dan $\zeta=0,50$. Latihan: Verifikasi nilai $R_{\text{kritis}}=200\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penyaring frekuensi sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan perilaku rangkaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Semua angka diverifikasi langsung oleh Python.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perilaku rangkaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Persamaan Diferensial, pokok ini bertumpu pada pakem PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Landasan bagi subbab 18.B–18.F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyelesaikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Wronskian dan identitas Abel, variasi parameter, reduksi orde); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah menulis $50\,\mu$F menjadi $50\times 10^{-3}$ F.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan perilaku rangkaian</h3></summary>
-
+  <summary><h3>B. Perbandingan tiga rezim ($R=100, 200, 250\,\Omega$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus B: Menyajikan akar karakteristik dan bentuk respons untuk ketiga variasi $R$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perilaku rangkaian secara tepat dalam rangkaian kajian kasus penyaring frekuensi sederhana. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan perilaku rangkaian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penyaring frekuensi sederhana.</p>
-
+  <p>Pembaca mampu mengamati transisi <em>underdamped</em> $\to$ <em>critically damped</em> $\to$ <em>overdamped</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perilaku rangkaian dalam kajian kasus penyaring frekuensi sederhana</li>
-    <li>Kerangka: Poincare-Bendixson bidang dua dan bifurkasi Hopf saddle-node; dimensi hitung terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Menyajikan akar karakteristik dan bentuk respons untuk ketiga variasi $R$. Mengamati transisi <em>underdamped</em> $\to$ <em>critically damped</em> $\to$ <em>overdamped</em>. Rujukan bab: [S1] Ch. 8 &amp; Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan perilaku rangkaian sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan perilaku rangkaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penyaring frekuensi sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Hanya dengan mengubah resistor $R$, perilaku gelombang berubah drastis tanpa menyentuh $L$ maupun $C$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan perilaku rangkaian diringkas oleh pakem cabang berikut: kriteria Hurwitz bagian real negatif dan Lyapunov V dot negatif. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan perilaku rangkaian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$R=100: \zeta=0,5; \quad R=200: \zeta=1,0; \quad R=250: \zeta=1,25$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan perilaku rangkaian dari awal sampai akhir: rumusan soal, penerapan pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil pada menyimpulkan perilaku rangkaian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan perilaku rangkaian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan perilaku rangkaian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Akar: $R=100 \to -100 \pm j173,2$; $R=200 \to -200$ (kembar); $R=250 \to -100, -400$. Latihan: Tentukan mana yang tercepat mencapai tunak tanpa <em>overshoot</em>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penyaring frekuensi sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Menunjukkan kekuatan parameter kontrol tunggal $R$.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perilaku rangkaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan perilaku rangkaian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus penyaring frekuensi sederhana. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penyaring frekuensi sederhana.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus penyaring frekuensi sederhana</li>
-    <li>Kerangka: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum; kerangka kerja terkait: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bernoulli substitusi v = y^(1-n) dan Riccati solusi khusus. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penyaring frekuensi sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: persamaan eksak turunan parsial M terhadap y = N terhadap x. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus penyaring frekuensi sederhana. Ruang subbab sebelumnya ("Menyimpulkan perilaku rangkaian") dan subbab berikutnya ("Mencatat nilai komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perilaku rangkaian" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat nilai komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Cauchy-Euler coba x^m dan koefisien tak tentu kali x^ pangkat s; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
+  <p>Menjadi bukti visual komprehensif Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus penyaring frekuensi sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan eksak turunan parsial M terhadap y = N terhadap x, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira mengubah $R$ juga menggeser frekuensi alami $\omega_0$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat nilai komponen</h3></summary>
-
+  <summary><h3>C. Respons resonansi dan pita setengah daya</h3></summary>
+  <p><strong>Catatan:</strong> Fokus C: Menampilkan $\omega_1, \omega_0, \omega_2, BW, Q$ secara berdampingan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat nilai komponen secara tepat dalam rangkaian kajian kasus penyaring frekuensi sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat nilai komponen — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu membandingkan $R=100\,\Omega$ ($Q=1$) terhadap $R=10\,\Omega$ ($Q=10$).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat nilai komponen dalam kajian kasus penyaring frekuensi sederhana</li>
-    <li>Kerangka: persamaan eksak turunan parsial M terhadap y = N terhadap x; dimensi hitung terkait: persamaan eksak turunan parsial M terhadap y = N terhadap x</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Menampilkan $\omega_1, \omega_0, \omega_2, BW, Q$ secara berdampingan. Membandingkan $R=100\,\Omega$ ($Q=1$) terhadap $R=10\,\Omega$ ($Q=10$). Rujukan bab: [S1] Ch. 8 &amp; Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat nilai komponen sebagaimana dirumuskan pakem cabang Persamaan Diferensial: Bessel, Legendre (Rodrigues), Hermite, Laguerre, dan Chebyshev. Unsur istilah yang menyusunnya (mencatat nilai komponen) diurai lebih dulu, sebab kekeliruan pada kajian kasus penyaring frekuensi sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Penurunan $R$ sebesar 10 kali langsung menaikkan $Q$ 10 kali dan menyempitkan $BW$ 10 kali.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat nilai komponen diringkas oleh pakem cabang berikut: PDP parabolik-eliptik-hiperbolik, d'Alembert, dan prinsip maksimum. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat nilai komponen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>$Q=1: BW=200\text{ rad/s}; \qquad Q=10: BW=20\text{ rad/s}$</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat nilai komponen dari awal sampai akhir: rumusan soal, penerapan pakem Frobenius: selisih bulat memunculkan suku logaritma pada mencatat nilai komponen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat nilai komponen yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat nilai komponen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $R=100\,\Omega$: $\omega_1=123,61$, $\omega_0=200$, $\omega_2=323,61$ rad/s ($BW=200$ rad/s). Latihan: Cek ulang $\sqrt{\omega_1\omega_2}=200$ rad/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus penyaring frekuensi sederhana. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Seluruh nilai diverifikasi eksak dengan <code>assert</code> Python.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat nilai komponen kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 09. Aplikasi Klasik Persamaan Diferensial. Kedudukan subbab ini pada cabang Persamaan Diferensial ditopang oleh pakem Picard-Lindelöf: Lipschitz menjamin keunikan garis fase stabil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat nilai komponen sebagai bahan mentahnya.</p>
+  <p>Menutup pembuktian matematis Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah mengira $BW$ tidak berubah saat $R$ diubah.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Evaluasi daya dan rating komponen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus D: Menghitung daya resonansi dan tegangan puncak kapasitor untuk kedua pilihan $R$.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa kelayakan termal dan isolasi tegangan sebelum perakitan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menghitung daya resonansi dan tegangan puncak kapasitor untuk kedua pilihan $R$. Memeriksa kelayakan termal dan isolasi tegangan sebelum perakitan. Rujukan bab: [S1] Ch. 8 &amp; Ch. 14, [S2] Ch. 3.7.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kenaikan $Q$ meningkatkan selektivitas sekaligus menuntut komponen berating tegangan dan daya lebih tinggi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$P(\omega_0) = \frac{V_m^2}{2R}, \qquad V_{C,\text{maks}} = Q V_m$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $R=100\,\Omega$: $P=0,50$ W, $V_C=10$ V. Pada $R=10\,\Omega$: $P=5,00$ W, $V_C=100$ V! Latihan: Tentukan rating watt resistor aman untuk kedua kasus.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menghubungkan desain matematis dengan keselamatan fisik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan daftar periksa Bab 16.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan bahaya tegangan 100 V dari sumber hanya 10 V.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Adaptasi ke RLC paralel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus E: Membandingkan perilaku dual saat ketiga komponen yang sama disambung paralel.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi $\alpha_p, Q_p, BW_p$ dan impedansi puncak.</p>
+  <h4>Poin bahasan</h4>
+  <p>Membandingkan perilaku dual saat ketiga komponen yang sama disambung paralel. Mengevaluasi $\alpha_p, Q_p, BW_p$ dan impedansi puncak. Rujukan bab: [S1] Ch. 8 &amp; Ch. 14, [S2] Ch. 3.7.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada sambungan paralel, $R$ kecil justru memperlebar pita dan memperbesar redaman.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\alpha_p = \frac{1}{2RC}, \qquad BW_p = \frac{1}{RC}$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $R=100\,\Omega$, $Q_p=1,0$ dan $BW_p=200$ rad/s; saat $R$ diturunkan ke $10\,\Omega$, $Q_p$ anjlok ke $0,1$ (sangat teredam!). Latihan: Nilai $R$ berapa yang memberi $Q_p=10$ paralel?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup perbandingan seri vs paralel dengan jernih.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat hasil Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membawa intuisi $R$ kecil = $Q$ tinggi ke rangkaian paralel.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Ringkasan dan daftar periksa akhir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus F: Menutup Buku 39 dengan kesiapan melangkah ke Buku 40 (termal dan kimia).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu validasi satuan SI, syarat awal, rezim redaman, resonansi, dan rating daya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menutup Buku 39 dengan kesiapan melangkah ke Buku 40 (termal dan kimia). Validasi satuan SI, syarat awal, rezim redaman, resonansi, dan rating daya. Rujukan bab: [S1] Ch. 8 &amp; Ch. 14, [S2] Ch. 3.7.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar periksa akhir memastikan setiap solusi rangkaian listrik RLC bebas salah tanda, salah satuan, maupun salah asumsi.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>$\text{Buku 39 tuntas} \implies \text{lanjut ke Buku 40 (Termal &amp; Reaksi Kimia)}.$</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Seluruh contoh utama diverifikasi otomatis Python: $\omega_0=200$ rad/s, $f_0=31,83$ Hz, $R_{\text{kritis}}=200\,\Omega$, $BW=200$ rad/s ($Q=1$), dan $P_{\text{res}}=0,50$ W. Latihan: Simpan lembar rumus dualitas seri-paralel untuk referensi cepat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penutup tuntas seluruh kajian sirkuit listrik orde satu dan dua.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengantar transisi ke Buku 40.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa melakukan cek dimensi satuan sebelum menyimpulkan hasil.</p>
   </details>
 
 </details>
