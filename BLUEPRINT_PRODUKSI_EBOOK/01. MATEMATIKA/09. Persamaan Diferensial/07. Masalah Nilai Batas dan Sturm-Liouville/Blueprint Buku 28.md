@@ -2214,7 +2214,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Pada $L = 1$, nilai $\lambda_1(h)$ bergerak mulus: $h = 0 \Rightarrow \lambda_1 \approx 2{,}467$; $h = 1 \Rightarrow \lambda_1 \approx 4{,}116$; $h = 10 \Rightarrow \lambda_1 \approx 8{,}14$; $h \to \infty \Rightarrow \lambda_1 \to 9{,}870$.</p>
+  <p><strong>Contoh terhitung:</strong> Pada $L = 1$, nilai $\lambda_1(h)$ bergerak mulus: $h = 0 \Rightarrow \lambda_1 \approx 2{,}467$; $h = 1 \Rightarrow \lambda_1 \approx 4{,}116$; $h = 10 \Rightarrow \lambda_1 \approx 8{,}20$ ($k_1 \approx 2{,}863$); $h \to \infty \Rightarrow \lambda_1 \to 9{,}870$.</p>
   <p><strong>Latihan mandiri:</strong></p>
   <ul>
     <li>Tentukan limit $\lambda_2(h)$ saat $h \to 0^+$ dan $h \to \infty$ pada $[0, 1]$.</li>
@@ -3045,7 +3045,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p><strong>Contoh terhitung:</strong> Pada $y'' + \omega^2 y = 1$, $y(0)=y(\pi)=0$: membagi $c_2\sin(\omega\pi) = \cos(\omega\pi) - 1$ secara membabi buta gagal mendeteksi bahwa $\omega = 1$ membuat ruas kiri $0$ dan ruas kanan $-2$ (tanpa solusi), sedangkan $\omega = 2$ membuat $0 = 0$ (tak hingga solusi).</p>
+  <p><strong>Contoh terhitung:</strong> Pada $y'' + \omega^2 y = 1$, $y(0)=y(\pi)=0$: membagi $c_2\sin(\omega\pi) = \frac{\cos(\omega\pi) - 1}{\omega^2}$ secara membabi buta gagal mendeteksi bahwa $\omega = 1$ membuat ruas kiri $0$ dan ruas kanan $-2$ (tanpa solusi), sedangkan $\omega = 2$ membuat $0 = 0$ (tak hingga solusi).</p>
   <p><strong>Latihan mandiri:</strong></p>
   <ul>
     <li>Analisis lengkap cabang $\omega = 1, 2, 3$ pada $y'' + \omega^2 y = 1$, $y(0)=y(\pi)=0$.</li>
