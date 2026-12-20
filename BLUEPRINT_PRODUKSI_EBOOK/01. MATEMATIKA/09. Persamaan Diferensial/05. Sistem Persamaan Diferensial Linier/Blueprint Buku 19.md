@@ -114,7 +114,7 @@
 <h4>Poin bahasan</h4><p>Variasi parameter; aturan hasil kali (Φu)′ = Φ′u + Φu′; pembatalan Φ′u = AΦu.</p>
 <h4>Definisi &amp; notasi</h4><p>Φ(t) adalah sembarang matriks fundamental sistem homogen x′ = A(t)x pada I.</p>
 <h4>Rumus &amp; prosedur</h4><p>Substitusi x_p = Φu ke x_p′ = Ax_p + g memberi Φ′u + Φu′ = AΦu + g. Karena Φ′ = AΦ, kedua suku tersebut saling meniadakan sehingga tersisa Φ(t)u′(t) = g(t).</p>
-<h4>Contoh &amp; latihan</h4><p>Cek langsung: karena det Φ(t) ≠ 0 di seluruh I, matriks Φ⁻¹(t) pasti ada sehingga u′(t) = Φ⁻¹(t)g(t) selalu memiliki solusi integral. Latihan: buktikan penurunan ini tetap sah bila A = A(t) bergantung pada t.</p>
+<h4>Contoh &amp; latihan</h4><p>Ambil Φ(t) = diag(e<sup>t</sup>, e<sup>−t</sup>) dan g(t) = [2, e<sup>t</sup>]ᵀ. Persamaan Φ(t)u′(t) = g(t) memberi u₁′(t) = 2e<sup>−t</sup> dan u₂′(t) = e<sup>2t</sup>, sehingga u′(t) = [2e<sup>−t</sup>, e<sup>2t</sup>]ᵀ selalu memiliki solusi integral. Latihan: buktikan penurunan ini tetap sah bila A = A(t) bergantung pada t.</p>
 <h4>Batas Cakupan</h4><p>Tidak memerlukan A konstan maupun A dapat didiagonalisasi.</p>
 <h4>Keterkaitan</h4><p>Merupakan generalisasi matriks dari variasi parameter skalar di Buku 05 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Lupa membatalkan Φ′u dan AΦu sehingga masih memasukkan Φ′ ke dalam persamaan bagi u′.</p>
@@ -127,7 +127,7 @@
 <h4>Poin bahasan</h4><p>Integral tak tentu vs integral tentu; variabel dummy s; bebas dari pilihan Φ(t).</p>
 <h4>Definisi &amp; notasi</h4><p>Bentuk MNA lengkap: x(t) = Φ(t)Φ(t₀)⁻¹x₀ + Φ(t)∫<sub>t₀</sub><sup>t</sup> Φ⁻¹(s)g(s)ds.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan batas bawah t₀ saat menyelesaikan MNA karena integral otomatis bernilai nol di t = t₀ sehingga x(t₀) = x₀!</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan menggunakan batas bawah t₀, pembaca tidak perlu mencari konstanta c tambahan setelah mengintegralkan. Latihan: buktikan bahwa mengganti Φ(t) menjadi Φ(t)C (C konstanta tak singular) tidak mengubah nilai x_p(t).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk Φ(t) = diag(e<sup>t</sup>, e<sup>−t</sup>), g(s) = [1, 1]ᵀ, dan t₀ = 0: ∫₀ᵗ Φ⁻¹(s)g(s)ds = ∫₀ᵗ [e<sup>−s</sup>, e<sup>s</sup>]ᵀds = [1 − e<sup>−t</sup>, e<sup>t</sup> − 1]ᵀ. Mengalikan Φ(t) memberi x_p(t) = [e<sup>t</sup> − 1, 1 − e<sup>−t</sup>]ᵀ dengan x_p(0) = [0, 0]ᵀ. Latihan: buktikan bahwa mengganti Φ(t) menjadi Φ(t)C (C konstanta tak singular) tidak mengubah nilai x_p(t).</p>
 <h4>Batas Cakupan</h4><p>Integral harus dievaluasi entri demi entri pada vektor kolom Φ⁻¹(s)g(s).</p>
 <h4>Keterkaitan</h4><p>Menjadi rumus inti Bab 3, 4, dan 12 (Teschl, 2012).</p>
 <h4>Kesalahan umum</h4><p>Mengeluarkan Φ(t) ke dalam integral atau meletakkan Φ⁻¹(s) di sebelah kanan g(s).</p>
@@ -666,7 +666,7 @@
 <h4>Poin bahasan</h4><p>Substitusi Φ(t) = e<sup>At</sup> dan Φ⁻¹(s) = e<sup>−As</sup>.</p>
 <h4>Definisi &amp; notasi</h4><p>x(t) = e<sup>A(t−t₀)</sup>x₀ + ∫<sub>t₀</sub><sup>t</sup> e<sup>A(t−s)</sup>g(s)ds.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat e<sup>At</sup>e<sup>−As</sup> = e<sup>A(t−s)</sup> untuk menggabungkan kedua faktor eksponensial ke dalam satu kernel.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada t₀ = 0, x(t) = e<sup>At</sup>x₀ + ∫₀ᵗ e<sup>A(t−s)</sup>g(s)ds. Cek t = 0: x(0) = Ix₀ + 0 = x₀. Latihan: buktikan rumus ini juga sama dengan konvolusi Laplace ℒ⁻¹{(sI−A)⁻¹G(s)}.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk A = diag(−1, 2), x₀ = [1, 0]ᵀ, dan g(s) = [0, 2]ᵀ pada t₀ = 0: e<sup>At</sup>x₀ = [e<sup>−t</sup>, 0]ᵀ dan ∫₀ᵗ [0, 2e<sup>2(t−s)</sup>]ᵀds = [0, e<sup>2t</sup> − 1]ᵀ, sehingga x(t) = [e<sup>−t</sup>, e<sup>2t</sup> − 1]ᵀ. Latihan: buktikan rumus ini juga sama dengan konvolusi Laplace ℒ⁻¹{(sI−A)⁻¹G(s)}.</p>
 <h4>Batas Cakupan</h4><p>Hanya berlaku untuk matriks konstan A.</p>
 <h4>Keterkaitan</h4><p>Menyempurnakan Bab 2.C menggunakan hasil Bab 8–9 (Teschl, 2012).</p>
 <h4>Kesalahan umum</h4><p>Menggunakan e<sup>A(s−t)</sup> yang terbalik tanda pada integral Duhamel.</p>
@@ -718,7 +718,7 @@
 <h4>Poin bahasan</h4><p>Perbandingan langkah kerja: konstan → Duhamel; koefisien waktu A(t) → Φ(t)∫Φ⁻¹g.</p>
 <h4>Definisi &amp; notasi</h4><p>Keduanya identik secara matematis karena e<sup>At</sup> adalah kasus khusus Φ(t) dengan Φ(0) = I.</p>
 <h4>Rumus &amp; prosedur</h4><p>Gunakan Duhamel untuk A konstan dan t₀ = 0; gunakan Φ(t) biasa bila Φ(t) sudah diberikan atau A = A(t).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada sistem konstan 2×2, Duhamel menghemat satu langkah invers matriks Φ⁻¹(s). Latihan: selesaikan ulang contoh Subbab B memakai Φ(t) = diag(e<sup>t</sup>, e<sup>−2t</sup>) dan pastikan hasilnya persis sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada A = [[0, 1], [0, 0]], g(t) = [0, 1]ᵀ, dan x(0) = [1, 0]ᵀ, rumus Duhamel dengan e<sup>A(t−s)</sup> = [[1, t−s], [0, 1]] langsung memberi x(t) = [1, 0]ᵀ + ∫₀ᵗ [t−s, 1]ᵀds = [1 + ½t², t]ᵀ. Latihan: selesaikan ulang contoh Subbab B memakai Φ(t) = diag(e<sup>t</sup>, e<sup>−2t</sup>) dan pastikan hasilnya persis sama.</p>
 <h4>Batas Cakupan</h4><p>Tidak ada perbedaan akurasi bila seluruh langkah benar.</p>
 <h4>Keterkaitan</h4><p>Menutup rangkaian metode konstruktif sebelum masuk ke analisis respons Bab 11 (Boyce, DiPrima, &amp; Meade, 2017).</p>
 <h4>Kesalahan umum</h4><p>Mencoba memakai e<sup>A(t−s)</sup> pada sistem berkoefisien berubah A(t).</p>
@@ -886,7 +886,7 @@
 <h4>Poin bahasan</h4><p>Perkalian kiri wajib; sifat tak komutatif.</p>
 <h4>Definisi &amp; notasi</h4><p>Φ⁻¹(s) harus di sebelah kiri vektor g(s); Φ(t) di sebelah kiri integral.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji posisi: g(s) berukuran n×1 sehingga g(s)Φ⁻¹(s) bahkan tak terdefinisi secara dimensi!</p>
-<h4>Contoh &amp; latihan</h4><p>Pastikan ukuran selalu (n×n)·[(n×n)·(n×1)] = n×1. Latihan: identifikasi dua kesalahan urutan pada rumus usulan ∫Φ⁻¹(s)Φ(t)g(s)ds.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk Φ(t) = diag(e<sup>t</sup>, e<sup>−t</sup>) dan g(s) = [1, 1]ᵀ, urutan benar Φ(1)∫₀¹ Φ⁻¹(s)g(s)ds menghasilkan [e − 1, 1 − e<sup>−1</sup>]ᵀ ≈ [1,718; 0,632]ᵀ. Jika Φ(t) keliru dimasukkan sebagai Φ(s), hasilnya menjadi ∫₀¹ g(s)ds = [1, 1]ᵀ (salah!). Latihan: identifikasi dua kesalahan urutan pada rumus usulan ∫Φ⁻¹(s)Φ(t)g(s)ds.</p>
 <h4>Batas Cakupan</h4><p>Berlaku pada seluruh n ≥ 2.</p>
 <h4>Keterkaitan</h4><p>Merujuk Bab 2.B dan 3.A (Trench, 2013).</p>
 <h4>Kesalahan umum</h4><p>Mengira Φ(t) dan Φ⁻¹(s) selalu saling meniadakan padahal t ≠ s.</p>
@@ -1048,7 +1048,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menafsirkan keterlambatan fase dan rasio penguatan.</p>
 <h4>Poin bahasan</h4><p>R = √(a² + b²), tan φ = b/a (sesuai kuadran).</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk x_p = ½ cos t − (3/2)sin t (dari Subbab A), R = √(¼ + 9/4) = √(10)/2 ≈ 1,58.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk x_p = ½ cos t + (3/2)sin t (dari Subbab A), R = √(¼ + 9/4) = √(10)/2 ≈ 1,58.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa tanda a dan b untuk menentukan kuadran φ.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada x_p₂ = 2 cos t + sin t (Subbab A), R₂ = √5 ≈ 2,24 dan φ₂ = arctan(1/2) ≈ 0,464 rad (26,6°). Bandingkan dengan amplitudo gaya masuk 5: faktor penguatan 2,24/5 ≈ 0,447! Latihan: hitung R₁ dan φ₁ untuk x_p₁ = ½ cos t + (3/2)sin t.</p>
 <h4>Batas Cakupan</h4><p>Bentuk polar berguna untuk analisis frekuensi.</p>
