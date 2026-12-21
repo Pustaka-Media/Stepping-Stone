@@ -1640,7 +1640,7 @@
   </ul>
 
   <h4>Batas Cakupan</h4>
-  <p>Bukti eksak $\text{Cov}(X,Y)=\text{Var}(Z)$ dihitung memakai bilinearity kovariansi pada Bab 11.</p>
+  <p>Bukti eksak $\text{Cov}(X,Y)=\text{Var}(Z)$ dihitung memakai bilinearitas kovariansi pada Bab 11.</p>
 
   <h4>Keterkaitan</h4>
   <p>Memberi landasan bagi pemodelan guncangan bersama dalam probabilitas terapan.</p>
@@ -2810,7 +2810,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: pada eksperimen $X$ dan $Y$ dengan hubungan kuat $Y=X^2$ di mana $X\in\{-1,0,1\}$ seragam, $\rho(X,Y)=0$ meski $Y$ sepenuhnya ditentukan oleh $X$!</li>
-    <li>Latihan: jelaskan mengapa dalam masalah pengambilan bola tanpa pengembalian (Subbab 12B, $\rho=-0{,}25$), nilai negatif tidak berarti bola pertama 'menyebabkan' bola kedua berubah warna, melainkan efek pengurangan stok bersama.</li>
+    <li>Latihan: jelaskan mengapa dalam masalah pengambilan bola tanpa pengembalian (Subbab 12B, $\rho=-0{,}25$), nilai negatif tidak berarti bola pertama 'menyebabkan' bola kedua berubah warna, melainkan efek pengurangan stok bersama (jawaban: korelasi negatif berasal dari kendala total kartu/populasi terbatas yang sama-sama memengaruhi peluang dua pengambilan sekaligus, bukan karena hasil pertama menyebabkan hasil kedua secara fisis).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -2860,7 +2860,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: seandainya seorang analis mengklaim menemukan dua peubah acak dengan $\rho=1{,}12$, maka $\text{Var}(Z_X-Z_Y)=2(1-1{,}12)=-0{,}24&lt;0$, yang mustahil secara matematis.</li>
-    <li>Latihan: buktikan bahwa jika $\rho=-0{,}8$, maka simpangan baku dari $Z_X+Z_Y$ tepat sama dengan $\sqrt{0{,}4}\approx 0{,}6325$.</li>
+    <li>Latihan: buktikan bahwa jika $\rho=-0{,}8$, maka simpangan baku dari $Z_X+Z_Y$ tepat sama dengan $\sqrt{0{,}4}\approx 0{,}6325$ (jawaban: $\text{Var}(Z_X+Z_Y)=\text{Var}(Z_X)+\text{Var}(Z_Y)+2\text{Cov}(Z_X,Z_Y)=2(1+(-0{,}8))=0{,}4$, sehingga $\sigma_{Z_X+Z_Y}=\sqrt{0{,}4}\approx 0{,}6325$).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -2980,7 +2980,7 @@
   <ol>
     <li>Periksa jumlah titik pendukung $R_X$: jika $|R_X|=2$, setiap fungsi selalu linier sehingga $|\rho|=1$.</li>
     <li>Untuk $|R_X|\ge 3$, uji apakah tiga titik $(x_i,g(x_i))$ kolinear.</li>
-    <li>Bila tidak kolinear, hitung $\rho(X,g(X))$ eksak dan amati nilainya strictly kurang dari $1$.</li>
+    <li>Bila tidak kolinear, hitung $\rho(X,g(X))$ eksak dan amati nilainya tegas kurang dari $1$.</li>
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
@@ -3489,7 +3489,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Ekspektasi $E[I_A I_B I_C]=P(A\cap B\cap C)$ tidak ditentukan oleh kovariansi pasangan semata.</li>
-    <li>Contoh klasik kejadian saling bebas berpasangan (pair-wise independent) namun tak bebas bersama.</li>
+    <li>Contoh klasik kejadian saling bebas berpasangan (saling bebas berpasangan) namun tak bebas bersama.</li>
     <li>Batas bawah Bonferroni $P(A\cap B)\ge P(A)+P(B)-1$.</li>
   </ul>
 
@@ -4045,7 +4045,7 @@
 
   <h4>Kesalahan umum</h4>
   <ul>
-    <li>Mengira dua peubah yang punya marjinal sama ($p_X=p_Y$) otomatis bersifat terukar (bantahan: pada matriks $3\times 3$ dengan $p(0,0)=p(1,1)=p(2,2)=1/6$ dan $p(0,1)=p(1,2)=p(2,0)=1/6$ serta sel lain $0$, kedua marjinal sama-sama seragam $(1/3,1/3,1/3)$, namun $p(0,1)=1/6\neq 0=p(1,0)$ sehingga pasangan tidak terukar).=0{,}4, p(0,1)=0{,}1, p(1,0)=0{,}2, p(1,1)=0{,}3$? Cek marjinalnya: $p_X(0)=0{,}5, p_Y(0)=0{,}6$, tidak sama; pada $2\times 2$ marjinal sama memang memaksa simetri, tetapi pada $3\times 3$ tidak!).</li>
+    <li>Mengira dua peubah yang punya marjinal sama ($p_X=p_Y$) otomatis bersifat terukar (bantahan: pada matriks $3\times 3$ dengan $p(0,0)=p(1,1)=p(2,2)=1/6$ dan $p(0,1)=p(1,2)=p(2,0)=1/6$ serta sel lain $0$, kedua marjinal sama-sama seragam $(1/3,1/3,1/3)$, namun $p(0,1)=1/6\neq 0=p(1,0)$ sehingga pasangan tidak terukar).</li>
   </ul>
   </details>
   <details>
