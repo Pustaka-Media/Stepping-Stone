@@ -1552,7 +1552,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: pada $p(x,y)=\frac{x+y}{21}$ ($x\in\{1,2\}, y\in\{1,2,3\}$), rasio $p(1,1)/p(1,2)=2/3$, sedangkan $p(2,1)/p(2,2)=3/4$. Karena $2/3\neq 3/4$, maka $X\not\perp\!\!\!\perp Y$ meskipun pendukungnya kotak penuh.</li>
-    <li>Latihan: buktikan $p(x,y)=\frac{1}{12}(1+xy)$ pada $x\in\{-1,1\}, y\in\{-1,0,1\}$? Cek dulu validitasnya: di $(-1,1)$ nilainya $0$, sehingga tidak kotak penuh; coba $p(x,y)=\frac{1}{16}(4+xy)$ pada $x,y\in\{-1,1\}$. Cek rasio: $p(1,1)/p(1,-1)=5/3\neq 3/5=p(-1,1)/p(-1,-1)$, jadi tidak bebas.</li>
+    <li>Latihan: buktikan $p(x,y)=\frac{1}{16}(4+xy)$ pada $x,y\in\{-1,1\}$ tidak saling bebas meski berpendukung kotak penuh (jawaban: rasio $p(1,1)/p(1,-1)=5/3\neq 3/5=p(-1,1)/p(-1,-1)$).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -2072,7 +2072,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: verifikasi kedua rumus pada Subbab 8B ($p(x,y)=\frac{x+y}{21}$): rumus pintas memberi $\frac{24}{7}-\frac{11}{7}\cdot\frac{46}{21}=-\frac{2}{147}$. Hitung langsung: $\sum_{x,y}(x-\frac{11}{7})(y-\frac{46}{21})\frac{x+y}{21}=-\frac{2}{147}$, tepat sama!</li>
-    <li>Latihan: tunjukkan bahwa bila $Y=X$, rumus $\mu_{1,1}=m_{1,1}-m_{1,0}m_{0,1}$ langsung tereduksi menjadi rumus variansi $\text{Var}(X)=E[X^2]-\mu_X^2$.</li>
+    <li>Latihan: tunjukkan bahwa bila $Y=X$, rumus $\mu_{1,1}=m_{1,1}-m_{1,0}m_{0,1}$ langsung tereduksi menjadi rumus variansi $\text{Var}(X)=E[X^2]-\mu_X^2$ (jawaban: ganti $Y$ dengan $X$ pada $m_{1,1}=E[XY]$ dan $m_{0,1}=E[Y]$ sehingga diperoleh $E[X^2]-\mu_X^2=\text{Var}(X)$).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -2278,7 +2278,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $X\perp\!\!\!\perp Y$ dan keduanya memiliki variansi berhingga, maka $E[XY]=E[X]E[Y]$, sehingga <strong>$	ext{Cov}(X,Y)=0$</strong> (Grimmett &amp; Stirzaker, 2020) [S3].</p>
+  <p>Jika $X\perp\!\!\!\perp Y$ dan keduanya memiliki variansi berhingga, maka $E[XY]=E[X]E[Y]$, sehingga <strong>$\text{Cov}(X,Y)=0$</strong> (Grimmett &amp; Stirzaker, 2020) [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -2580,7 +2580,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $A,B,Z$ saling bebas berpasangan (tak berkorelasi) dengan variansi berhingga, maka <strong>$	ext{Cov}(A+Z,B+Z)=\text{Var}(Z)\ge 0$</strong> (Blitzstein &amp; Hwang, 2019) [S2].</p>
+  <p>Jika $A,B,Z$ saling bebas berpasangan (tak berkorelasi) dengan variansi berhingga, maka <strong>$\text{Cov}(A+Z,B+Z)=\text{Var}(Z)\ge 0$</strong> (Blitzstein &amp; Hwang, 2019) [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -2714,8 +2714,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan mendefinisikan peubah baku $Z_X=\frac{X-\mu_X}{\sigma_X}$ dan $Z_Y=\frac{Y-\mu_Y}{\sigma_Y}$, maka <strong>$
-ho(X,Y)=\text{Cov}(Z_X,Z_Y)=E[Z_X Z_Y]$</strong> (Grimmett &amp; Stirzaker, 2020) [S3].</p>
+  <p>Dengan mendefinisikan peubah baku $Z_X=\frac{X-\mu_X}{\sigma_X}$ dan $Z_Y=\frac{Y-\mu_Y}{\sigma_Y}$, maka <strong>$\rho(X,Y)=\text{Cov}(Z_X,Z_Y)=E[Z_X Z_Y]$</strong> (Grimmett &amp; Stirzaker, 2020) [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -3277,7 +3276,7 @@ ho(X,Y)=\text{Cov}(Z_X,Z_Y)=E[Z_X Z_Y]$</strong> (Grimmett &amp; Stirzaker, 2020
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Dua peubah diskrit $X$ dan $Y$ saling bebas jika dan hanya jika <strong>$	ext{Cov}(g(X),h(Y))=0$ untuk setiap pasangan fungsi terbatas $g,h:\mathbb{R}\to\mathbb{R}$</strong> (Grimmett &amp; Stirzaker, 2020) [S3].</p>
+  <p>Dua peubah diskrit $X$ dan $Y$ saling bebas jika dan hanya jika <strong>$\text{Cov}(g(X),h(Y))=0$ untuk setiap pasangan fungsi terbatas $g,h:\mathbb{R}\to\mathbb{R}$</strong> (Grimmett &amp; Stirzaker, 2020) [S3].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -3327,7 +3326,7 @@ ho(X,Y)=\text{Cov}(Z_X,Z_Y)=E[Z_X Z_Y]$</strong> (Grimmett &amp; Stirzaker, 2020
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk dua kejadian $A,B$ dengan indikator $I_A=\mathbf{1}_A$ dan $I_B=\mathbf{1}_B$, berlaku <strong>$	ext{Cov}(I_A,I_B)=P(A\cap B)-P(A)P(B)$</strong>, yang bernilai nol jika dan hanya jika $A$ dan $B$ saling bebas (Blitzstein &amp; Hwang, 2019) [S2].</p>
+  <p>Untuk dua kejadian $A,B$ dengan indikator $I_A=\mathbf{1}_A$ dan $I_B=\mathbf{1}_B$, berlaku <strong>$\text{Cov}(I_A,I_B)=P(A\cap B)-P(A)P(B)$</strong>, yang bernilai nol jika dan hanya jika $A$ dan $B$ saling bebas (Blitzstein &amp; Hwang, 2019) [S2].</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
@@ -3942,7 +3941,7 @@ ho(X,Y)=\text{Cov}(Z_X,Z_Y)=E[Z_X Z_Y]$</strong> (Grimmett &amp; Stirzaker, 2020
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: dengan $p=0{,}5$, peluang mendapatkan sukses kedua tepat pada lemparan ke-4 adalah $p_S(4)=3(0{,}5)^2(0{,}5)^2=3/16=0{,}1875$. Cek langsung: lintasan GGS S, GSGS, SGGS (3 dari 16).</li>
+    <li>Contoh: dengan $p=0{,}5$, peluang mendapatkan sukses kedua tepat pada lemparan ke-4 adalah $p_S(4)=3(0{,}5)^2(0{,}5)^2=3/16=0{,}1875$. Cek langsung: lintasan GGSS, GSGS, SGGS (3 dari 16).</li>
     <li>Latihan: hitung rata-rata dan variansi $S=X+Y$ untuk $X,Y\overset{\text{iid}}{\sim}\text{Geom}(0{,}5)$ (jawaban: $E[S]=2+2=4$, $\text{Var}(S)=2+2=4$).</li>
   </ul>
 
@@ -4046,7 +4045,7 @@ ho(X,Y)=\text{Cov}(Z_X,Z_Y)=E[Z_X Z_Y]$</strong> (Grimmett &amp; Stirzaker, 2020
 
   <h4>Kesalahan umum</h4>
   <ul>
-    <li>Mengira dua peubah yang punya marjinal sama ($p_X=p_Y$) otomatis bersifat terukar (bantahan: tabel tak simetris $p(0,0)=0{,}4, p(0,1)=0{,}1, p(1,0)=0{,}2, p(1,1)=0{,}3$? Cek marjinalnya: $p_X(0)=0{,}5, p_Y(0)=0{,}6$, tidak sama; pada $2\times 2$ marjinal sama memang memaksa simetri, tetapi pada $3\times 3$ tidak!).</li>
+    <li>Mengira dua peubah yang punya marjinal sama ($p_X=p_Y$) otomatis bersifat terukar (bantahan: pada matriks $3\times 3$ dengan $p(0,0)=p(1,1)=p(2,2)=1/6$ dan $p(0,1)=p(1,2)=p(2,0)=1/6$ serta sel lain $0$, kedua marjinal sama-sama seragam $(1/3,1/3,1/3)$, namun $p(0,1)=1/6\neq 0=p(1,0)$ sehingga pasangan tidak terukar).=0{,}4, p(0,1)=0{,}1, p(1,0)=0{,}2, p(1,1)=0{,}3$? Cek marjinalnya: $p_X(0)=0{,}5, p_Y(0)=0{,}6$, tidak sama; pada $2\times 2$ marjinal sama memang memaksa simetri, tetapi pada $3\times 3$ tidak!).</li>
   </ul>
   </details>
   <details>
