@@ -20,13 +20,12 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Definisi intuitif transisi tetangga terdekat.</li>
-    <li>ruang keadaan $S = \{0, 1, 2, \dots\}$ atau terbatas $\{0, 1, \dots.</li>
-    <li>K\}$.</li>
+    <li>Ruang keadaan $S = \{0, 1, 2, \dots\}$ atau terbatas $\{0, 1, \dots, K\}$.</li>
     <li>serta perbandingan dengan proses lompat umum.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-<p>Proses kelahiran-mati adalah rantai Markov waktu kontinu $\{X(t), t \ge 0\}$ pada ruang keadaan bilangan bulat non-negatif dengan probabilitas transisi infintesimal hanya ke keadaan $n+1$ dan $n-1$ (Ross, 2019).</p>
+<p>Proses kelahiran-mati adalah rantai Markov waktu kontinu $\{X(t), t \ge 0\}$ pada ruang keadaan bilangan bulat non-negatif dengan probabilitas transisi infinitesimal hanya ke keadaan $n+1$ dan $n-1$ (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
 <p>Untuk selang kecil $h \to 0^+$: $P(X(t+h) = n+1 \mid X(t) = n) = \lambda_n h + o(h)$, $P(X(t+h) = n-1 \mid X(t) = n) = \mu_n h + o(h)$, dan $P(|X(t+h)-n| \ge 2 \mid X(t) = n) = o(h)$.</p>
@@ -438,7 +437,7 @@
 <p>Contoh: untuk 4 keadaan linear $\{0, 1, 2, 3\}$ dengan $\lambda = [3, 2, 1]$ dan $\mu = [2, 2, 2]$, gambar empat simpul sejajar dari $0$ ke $3$ dengan panah atas $3, 2, 1$ dan panah bawah $2, 2, 2$. Latihan: gambar diagram laju untuk model perbaikan mesin ($N=3, c=1$).</p>
 
   <h4>Batas Cakupan</h4>
-<p>Grafik multikodimensi atau jaringan Jackson tidak dibahas di buku ini.</p>
+<p>Grafik multidimensi atau jaringan Jackson tidak dibahas di buku ini.</p>
 
   <h4>Keterkaitan</h4>
 <p>Menjadi jembatan visual menuju persamaan keseimbangan di Bab 4.</p>
@@ -932,8 +931,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Ruang keadaan $\{0, \dots.</li>
-    <li>K\}$.</li>
+    <li>Ruang keadaan $\{0, \dots, K\}$.</li>
     <li>penolakan unit saat $n=K$.</li>
     <li>dan rumus peluang pemblokiran Erlang-B.</li>
   </ul>
@@ -1081,8 +1079,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Urutan waktu tunggu eksponensial bebas $T_i.</li>
-    <li>T_{i+1}, \dots$ dan waktu mencapai ukuran $N$.</li>
+    <li>Urutan waktu tunggu eksponensial bebas $T_i, T_{i+1}, \dots$ dan waktu mencapai ukuran $N$.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1155,10 +1152,10 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-<p>Indeks dispersi $D(t) = \mathrm{Var}(X(t)) / E[X(t)]$ membedakan Poisson ($D=1$) dari Yule ($D = e^{\lambda t} \gt 1$) (Blitzstein &amp; Hwang, 2019).</p>
+<p>Indeks dispersi $D(t) = \mathrm{Var}(X(t)) / E[X(t)]$ membedakan Poisson ($D=1$) dari Yule ($D = e^{\lambda t} - 1$, mengalami overdispersi $D(t) \gt 1$ untuk $t \gt \ln(2)/\lambda$) (Blitzstein &amp; Hwang, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-<p>Pada Poisson: $D(t) = 1$. Pada Yule: $D(t) = e^{\lambda t}$ (selalu overdispersed untuk $t \gt 0$).</p>
+<p>Pada Poisson: $D(t) = 1$. Pada Yule: $D(t) = e^{\lambda t} - 1$ (mengalami overdispersi $D(t) \gt 1$ ketika $t \gt \ln(2)/\lambda$).</p>
 
   <h4>Contoh &amp; latihan</h4>
 <p>Contoh: pada Yule dengan $i=3, \lambda=0{,}2, t=4$, $E = 6{,}6766$ dan $\mathrm{Var} = 8{,}1825$, sehingga $D = 8{,}1825/6{,}6766 \approx 1{,}2255 \gt 1$. Latihan: identifikasi jenis proses bila setelah $t=4$ tercatat $E=5{,}0$ dan $\mathrm{Var}=5{,}0$.</p>
@@ -3183,9 +3180,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pencarian bertahap $K = c.</li>
-    <li>c+1.</li>
-    <li>c+2, \dots$ hingga $\pi_K \le \alpha_{\text{target}}$.</li>
+    <li>Pencarian bertahap $K = c, c+1, c+2, \dots$ hingga $\pi_K \le \alpha_{\text{target}}$.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3435,12 +3430,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Struktur laporan 4 bagian: Konteks &amp.</li>
-    <li>Asumsi.</li>
-    <li>Hasil Model $K=8$.</li>
-    <li>Evaluasi $K=10$.</li>
-    <li>Rekomendasi &amp.</li>
-    <li>Batasan.</li>
+    <li>Struktur laporan 4 bagian: Konteks &amp; Asumsi, Hasil Model $K=8$, Evaluasi $K=10$, serta Rekomendasi &amp; Batasan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
