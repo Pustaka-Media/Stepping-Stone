@@ -683,7 +683,7 @@
   <p>1. Bangkitkan S = 10.000 sampel dari titik kisi berbobot posterior. 2. Hitung proporsi sampel yang memenuhi kondisi (mis. θ &gt; 0,25). 3. Hitung rerata, median, dan kuantil 2,5% serta 97,5% langsung dari sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari Beta(8,22), sekitar 58% massa peluang berada di atas 0,25 dan 95% CrI berada di [0,127; 0,435]. Dengan sampel simulasi, menghitung peluang fungsi rumit seperti θ/(1−θ) (odds) sama mudahnya. Latihan: jelaskan sumber galat Monte Carlo saat S hanya 50.</p>
+  <p>Dari Beta(12,23) (kasus konversi kampanye daring, rerata 0,343), sekitar 88% massa peluang berada di atas 0,25 dan 95% CrI berada di [0,197; 0,506]. Dengan sampel simulasi, menghitung peluang fungsi rumit seperti θ/(1−θ) (odds) sama mudahnya. Latihan: jelaskan sumber galat Monte Carlo saat S hanya 50.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Metode diagnosa rantai Markov (R-hat, ESS) tidak diperlukan pada sampel independen grid.</p>
@@ -1478,7 +1478,7 @@
   <p>1. Transformasikan tiap sampel θ^(s) menjadi g(θ^(s)). 2. Hitung rerata, median, SD, dan kuantil langsung dari vektor g. 3. Pastikan S cukup besar agar hasil tidak berubah saat seed diganti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari sampel θ Beta(8,22), transformasi odds = θ/(1−θ) langsung menghasilkan sebaran odds posterior lengkap tanpa rumus analitik Jacobian. Latihan: sebutkan mengapa rerata odds ≠ odds dari rerata θ (ketaksamaan Jensen).</p>
+  <p>Dari sampel θ Beta(5,15) (rerata θ = 0,25), transformasi odds = θ/(1−θ) langsung menghasilkan sebaran odds posterior lengkap (rerata odds ≈ 0,357, lebih tinggi daripada odds dari rerata θ yakni 0,333). Latihan: sebutkan mengapa rerata odds ≠ odds dari rerata θ (ketaksamaan Jensen).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas diagnosa ESS efektif untuk rantai berkorelasi MCMC.</p>
@@ -2503,7 +2503,7 @@
   <p>1. Ambil α₁, β₁ posterior. 2. Tulis ukuran batch baru m. 3. Hitung rerata prediksi m·α₁/(α₁+β₁). 4. Evaluasi peluang ỹ = 0 atau ỹ ≥ c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk Beta(8,22) dan batch baru m=5: rerata cacat prediksi 1,33; peluang semua baik (ỹ=0) adalah (22×23×24×25×26)/(30×31×32×33×34) = 0,221 (lebih tinggi daripada Binomial (1−0,267)⁵ = 0,212). Latihan: hitung P(ỹ=0) untuk m=3.</p>
+  <p>Untuk Beta(4,16) (uji lampu LED, rerata 0,20) dan batch baru m=5: rerata cacat prediksi 1,00; peluang semua baik (ỹ=0) adalah (16×17×18×19×20)/(20×21×22×23×24) = 0,365 (lebih tinggi daripada Binomial (1−0,20)⁵ = 0,328), Latihan: hitung P(ỹ=0) untuk m=3.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menyertakan metode aproksimasi Poisson untuk m besar dan p sangat kecil.</p>
@@ -3707,16 +3707,7 @@
 
   </details>
 
-</details>
 
-<details>
-<summary><h2>Daftar Pustaka</h2></summary>
-<ul>
-  <li>Bayes, T. (1763). LII. An Essay Towards Solving a Problem in the Doctrine of Chances. <em>Philosophical Transactions of the Royal Society of London</em>, 53, 370–418. https://doi.org/10.1098/rstl.1763.0053</li>
-  <li>Gelman, A., Carlin, J. B., Stern, H. S., Dunson, D. B., Vehtari, A., &amp; Rubin, D. B. (2013). <em>Bayesian Data Analysis</em> (3rd ed.). Chapman &amp; Hall/CRC. ISBN 9781439840955.</li>
-  <li>Kass, R. E., &amp; Raftery, A. E. (1995). Bayes Factors. <em>Journal of the American Statistical Association</em>, 90(430), 773–795. https://doi.org/10.1080/01621459.1995.10476572</li>
-  <li>McElreath, R. (2020). <em>Statistical Rethinking: A Bayesian Course with Examples in R and Stan</em> (2nd ed.). Chapman &amp; Hall/CRC. ISBN 9780367139919.</li>
-</ul>
 
   <details>
   <summary><h3>F. Uji sensitivitas prior pada perbandingan dua proporsi pelanggan</h3></summary>
@@ -3735,7 +3726,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan tiga prior pembanding: seragam Beta(1,1), informatif lemah Beta(2,2), dan skeptis Beta(2,18). 2. Bentuk posterior masing-masing kelompok Beta(α₀ + k, β₀ + n − k). 3. Ambil sampel acak independen p_A dan p_B lalu hitung Δ. 4. Bandingkan P(Δ &gt; 0) dan selang kredibel 95% antar-skenario untuk menilai ketahanan keputusan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Eksperimen retensi: kelompok A = 24/200 (12,0%), kelompok B = 38/200 (19,0%). Hasil simulasi: prior seragam Beta(1,1) memberi P(p_B &gt; p_A) = 0,9725 dan 95% CI [−0,0014; 0,1402]; prior informatif lemah Beta(2,2) memberi 0,9717 dan [−0,0020; 0,1398]; prior skeptis Beta(2,18) memberi 0,9704 dan [−0,0025; 0,1308]. Karena seluruh skenario memberi peluang keunggulan &gt; 97%, arah kesimpulan sangat kokoh. Latihan: uji ulang apabila ukuran sampel diperkecil menjadi 12/100 dan 19/100.</p>
+  <p>Eksperimen retensi: kelompok A = 24/200 (12,0%), kelompok B = 38/200 (19,0%). Hasil simulasi: prior seragam Beta(1,1) memberi P(p_B &gt; p_A) = 0,9725 dan 95% CrI [−0,0014; 0,1402]; prior informatif lemah Beta(2,2) memberi 0,9717 dan [−0,0020; 0,1398]; prior skeptis Beta(2,18) memberi 0,9704 dan [−0,0025; 0,1308]. Karena seluruh skenario memberi peluang keunggulan &gt; 97%, arah kesimpulan sangat kokoh. Latihan: uji ulang apabila ukuran sampel diperkecil menjadi 12/100 dan 19/100.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan kedua kelompok independen tanpa korelasi lintas pengguna; analisis klaster atau desain hierarki berada di luar cakupan buku pengantar.</p>
   <h4>Keterkaitan</h4>
@@ -3743,4 +3734,14 @@
   <h4>Kesalahan umum</h4>
   <p>Mengubah prior secara selektif hanya setelah melihat data agar peluang keunggulan melampaui ambang keputusan tertentu.</p>
   </details>
+</details>
+
+<details>
+<summary><h2>Daftar Pustaka</h2></summary>
+<ul>
+  <li>Bayes, T. (1763). LII. An Essay Towards Solving a Problem in the Doctrine of Chances. <em>Philosophical Transactions of the Royal Society of London</em>, 53, 370–418. https://doi.org/10.1098/rstl.1763.0053</li>
+  <li>Gelman, A., Carlin, J. B., Stern, H. S., Dunson, D. B., Vehtari, A., &amp; Rubin, D. B. (2013). <em>Bayesian Data Analysis</em> (3rd ed.). Chapman &amp; Hall/CRC. ISBN 9781439840955.</li>
+  <li>Kass, R. E., &amp; Raftery, A. E. (1995). Bayes Factors. <em>Journal of the American Statistical Association</em>, 90(430), 773–795. https://doi.org/10.1080/01621459.1995.10476572</li>
+  <li>McElreath, R. (2020). <em>Statistical Rethinking: A Bayesian Course with Examples in R and Stan</em> (2nd ed.). Chapman &amp; Hall/CRC. ISBN 9780367139919.</li>
+</ul>
 </details>
