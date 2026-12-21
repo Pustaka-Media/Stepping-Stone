@@ -899,7 +899,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) temukan θ̂_MLE dan nilai maksimum ℓ(θ̂); (2) evaluasi ℓ(θ) pada beberapa titik grid di sekitar θ̂; (3) hitung R(θ) = exp(ℓ(θ) − ℓ(θ̂)); (4) identifikasi rentang θ dengan R(θ) ≥ 0,15 sebagai gambaran visual kestabilan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada koin n = 10 dengan x = 7, p̂ = 0,7 dan R(0,5) = (0,5¹⁰)/(0,7⁷·0,3³) ≈ 0,366 (masih cukup masuk akal). Jika n = 100 dengan x = 70, R(0,5) = (0,5¹⁰⁰)/(0,7⁷⁰·0,3³⁰) ≈ 0,000105 (hampir mustahil!). Latihan: hitung R(0,6) untuk kasus n = 10, x = 7.</p>
+  <p>Pada koin n = 10 dengan x = 7, p̂ = 0,7 dan R(0,5) = (0,5¹⁰)/(0,7⁷·0,3³) ≈ 0,4392 (masih cukup masuk akal). Jika n = 100 dengan x = 70, R(0,5) = (0,5¹⁰⁰)/(0,7⁷⁰·0,3³⁰) ≈ 0,000267 (hampir mustahil!). Latihan: hitung R(0,6) untuk kasus n = 10, x = 7.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas konversi R(θ) ke selang kepercayaan berbasis uji rasio likelihood (Buku 12–13 &amp; Uji Hipotesis).</p>
   <h4>Keterkaitan</h4>
@@ -1381,7 +1381,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) pastikan semua xᵢ &gt; 0; (2) periksa kasus khusus k = 1 (harus kembali ke Eksponensial λ̂ = x̄!); (3) selesaikan persamaan 1D untuk k̂ memakai bisection atau Newton-Raphson; (4) hitung λ̂ = [(1/n)∑ xᵢ^{k̂}]^{1/k̂}.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk data umur lampu (jam) (100, 150, 200), jika dicoba k = 1 (Eksponensial), λ̂(1) = 450/3 = 150 jam. Nilai ruas kiri profil di k = 1: 1 + (ln 100 + ln 150 + ln 200)/3 − (100 ln 100 + 150 ln 150 + 200 ln 200)/450 ≈ 1 + 4,9750 − 5,0641 = +0,9109 &gt; 0, mengindikasikan k̂ &gt; 1 (laju kegagalan meningkat seiring umur!). Latihan: verifikasi tanda ruas kiri di k = 3.</p>
+  <p>Untuk data umur lampu (jam) (100, 150, 200), jika dicoba k = 1 (Eksponensial), λ̂(1) = 450/3 = 150 jam. Nilai ruas kiri profil di k = 1: 1 + (ln 100 + ln 150 + ln 200)/3 − (100 ln 100 + 150 ln 150 + 200 ln 200)/450 ≈ 1 + 4,9714 − 5,0484 = +0,9230 &gt; 0, mengindikasikan k̂ &gt; 1 (laju kegagalan meningkat seiring umur!). Latihan: verifikasi tanda ruas kiri di k = 3.</p>
   <h4>Batas Cakupan</h4>
   <p>Weibull tiga parameter (dengan lokasi t₀) dan sensor kanan dibahas pada Bab 17.</p>
   <h4>Keterkaitan</h4>
