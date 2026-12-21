@@ -2207,7 +2207,7 @@
   <ol><li>Hitung rasio tegangan puncak terhadap riak: V_p(out) / V_r(pp).</li><li>Perkirakan sudut konduksi Δθ ≈ √(2 · V_r(pp) / V_p(out)) rad dan arus puncak I_FM.</li><li>Pastikan I_FM dan I_RMS dioda tetap aman secara termal (periksa suku r_d·I_RMS² dari Bab 3).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Jembatan dengan V_p(out) = 15 V, I_dc = 0,5 A, dan riak sangat kecil V_r(pp) = 0,5 V. Rasio V_p/V_r = 30. Sudut konduksi hanya Δθ ≈ √(1/30) ≈ 0,183 rad (~10,5°!), dan estimasi arus puncak I_FM ≈ 0,5 × (1 + π√60) ≈ 12,7 A teoretis (diredam di dunia nyata oleh resistansi belitan trafo dan ESR). Latihan: Mengapa menaikkan kapasitor filter 10× lipat tanpa alasan bisa memperburuk pemanasan dioda & trafo? [Jawaban: pulsa arus puncak I_FM dan I_RMS naik tajam sehingga rugi I²R belitan & r_d·I_RMS² meningkat].</p>
+  <p>Contoh: Jembatan dengan V_p(out) = 15 V, I_dc = 0,5 A, dan riak sangat kecil V_r(pp) = 0,5 V. Rasio V_p/V_r = 30. Sudut konduksi hanya Δθ ≈ √(2 × 0,5 / 15) = √(1/15) ≈ 0,258 rad (~14,8°!), dan estimasi arus puncak I_FM ≈ 0,5 × (1 + π√60) ≈ 12,7 A teoretis (diredam di dunia nyata oleh resistansi belitan trafo dan ESR). Latihan: Mengapa menaikkan kapasitor filter 10× lipat tanpa alasan bisa memperburuk pemanasan dioda & trafo? [Jawaban: pulsa arus puncak I_FM dan I_RMS naik tajam sehingga rugi I²R belitan & r_d·I_RMS² meningkat].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup sirkuit koreksi faktor daya aktif (PFC).</p>
