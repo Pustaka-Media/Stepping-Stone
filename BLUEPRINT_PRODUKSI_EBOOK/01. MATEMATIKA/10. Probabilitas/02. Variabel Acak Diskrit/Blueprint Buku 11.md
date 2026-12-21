@@ -391,8 +391,7 @@
   <summary><h3>D. Menyimpulkan ketidakbebasan antar-kategori</h3></summary>
   <p><strong>Catatan:</strong> Menunjukkan bahwa komponen $(X_1, \dots, X_k)$ tidak pernah saling bebas bila $n \ge 1$ dan $p_j \in (0,1)$.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memberikan contoh angka nyata bahwa $P(X_1=n, X_2=n) = 0 
-e P(X_1=n)P(X_2=n)$.</p>
+  <h4>Tujuan</h4><p>Memberikan contoh angka nyata bahwa $P(X_1=n, X_2=n) = 0 \ne P(X_1=n)P(X_2=n)$.</p>
   <h4>Poin bahasan</h4><p>Kendala deterministik $\sum_{j=1}^k X_j = n$; efek 'rebutan kuota' antar-kategori.</p>
   <h4>Definisi &amp; notasi</h4><p>Karena jumlah $\sum_{j=1}^k X_j = n$ tetap, peristiwa $\{X_i = n\}$ dan $\{X_j = n\}$ ($i \ne j$) saling lepas sehingga tidak saling bebas (Feller, 1968).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan $P(X_1=n, X_2=n)$ (selalu $0$) dengan $p_1^n p_2^n$ (positif).</p>
@@ -439,8 +438,7 @@ e P(X_1=n)P(X_2=n)$.</p>
 
   <details>
   <summary><h3>B. Memeriksa hasil kovariansi negatif</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan dan menghitung $\mathrm{Cov}(X_i, X_j) = -n p_i p_j$ untuk $i 
-e j$.</p>
+  <p><strong>Catatan:</strong> Menurunkan dan menghitung $\mathrm{Cov}(X_i, X_j) = -n p_i p_j$ untuk $i \ne j$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan keseimbangan matriks kovariansi sehingga $\mathrm{Var}(\sum X_j) = 0$.</p>
   <h4>Poin bahasan</h4><p>Penurunan dari $\mathrm{Var}(X_i+X_j) = \mathrm{Var}(X_i)+\mathrm{Var}(X_j)+2\mathrm{Cov}(X_i,X_j)$ dengan $X_i+X_j \sim \mathrm{Bin}(n, p_i+p_j)$.</p>
@@ -692,8 +690,7 @@ e j$.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika $T_1 \sim \mathrm{NB}_T(r_1,p)$ dan $T_2 \sim \mathrm{NB}_T(r_2,p)$ saling bebas dengan $p$ identik, maka $T_1+T_2 \sim \mathrm{NB}_T(r_1+r_2, p)$ (Ross, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa dua syarat mutlak: (1) saling bebas; (2) parameter $p$ sama persis. Jika terpenuhi, jumlahkan $r_1+r_2$.</p>
   <h4>Contoh &amp; latihan</h4><p>Tim A menunggu 2 sukses ($p=0{,}4$) dan Tim B menunggu 3 sukses ($p=0{,}4$) secara independen; total percobaan $T_1+T_2 \sim \mathrm{NB}_T(5; 0{,}4)$ dengan $E=12{,}5$ dan $\mathrm{Var}=18{,}75$. Latihan: hitung $E$ dan $\mathrm{Var}$ untuk $r_1=1, r_2=3, p=0{,}25$.</p>
-  <h4>Batas Cakupan</h4><p>Khusus parameter $p$ sama; jumlah NB dengan $p_1 
-e p_2$ tidak lagi berdistribusi NB.</p>
+  <h4>Batas Cakupan</h4><p>Khusus parameter $p$ sama; jumlah NB dengan $p_1 \ne p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Keterkaitan</h4><p>Serupa sifat penutupan binomial dengan $p$ sama di Buku 09.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan $\mathrm{NB}(2; 0{,}3) + \mathrm{NB}(3; 0{,}5)$ menjadi $\mathrm{NB}(5; 0{,}4)$.</p>
   </details>
