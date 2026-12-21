@@ -35,8 +35,8 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah identifikasi awal: (1) pastikan jumlah percobaan n besar (umumnya n ≥ 20); (2) pastikan tiap peluang p kecil (umumnya p ≤ 0,05); (3) hitung λ = np dan periksa independensi antarpercobaan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada 1.000 polis dengan peluang klaim harian p = 0,003, rata-rata λ = 1.000 × 0,003 = 3 klaim. Peluang nol klaim eksak Bin(1000, 0,003) adalah 0,997^1000 ≈ 0,049563, sangat dekat dengan e^(−3) ≈ 0,049787 (selisih hanya 0,000224). Latihan: hitung λ dan perbandingan P(X = 0) untuk n = 500, p = 0,004.</p>
   <h4>Batas Cakupan</h4><p>Subbab ini hanya membangun intuisi dan prasyarat kualitatif; pembuktian limit formal e^(−λ)λ^k/k! disajikan pada Bab 2, sedangkan batas galat Le Cam dibahas pada Bab 3.</p>
-  <h4>Keterkaitan</h4><p>Memakai aproksimasi Poisson untuk n besar dan p sedang (misalnya n = 100, p = 0,4); pada kondisi tersebut varians binomial np(1−p) = 24 jauh lebih kecil dari rata-rata np = 40 sehingga harus memakai aproksimasi normal (Buku 20). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap kejadian jarang hanya ditentukan oleh p kecil tanpa memeriksa ukuran n; jika n = 5 dan p = 0,001 maka λ = 0,005 terlalu kecil sehingga distribusi hampir seluruhnya terkonsentrasi di nol.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pemetaan teorema batas dari Buku 20 (kapan hampiran normal ditinggalkan), menuju Bab 1.B (keterbatasan normal saat np kecil), Bab 2.A (bunyi formal limit Poisson), dan Bab 3.A (batas galat Le Cam). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) §4.7.</p>
+  <h4>Kesalahan umum</h4><p>Memakai aproksimasi Poisson untuk n besar dan p sedang (misalnya n = 100, p = 0,4; varians 24 jauh lebih kecil dari rata-rata 40 sehingga wajib memakai aproksimasi normal Buku 20), atau menganggap p kecil saja cukup tanpa memeriksa ukuran n (jika n = 5 dan p = 0,001 maka λ = 0,005 terlalu kecil).</p>
   </details>
   <details>
   <summary><h3>B. Batasan praktis hampiran normal untuk kejadian langka</h3></summary>
@@ -48,7 +48,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Uji kelayakan normal vs Poisson: hitung np dan n(1−p). Bila np &lt; 10 dan p ≤ 0,05, gunakan Poisson; bila np ≥ 10 dan n(1−p) ≥ 10, gunakan normal dengan koreksi kontinuitas (Buku 20).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk Bin(100, 0,02), μ = 2 dan σ = √(1,96) = 1,4, sehingga μ − 2σ = −0,8 &lt; 0 (normal memberi massa tak bermakna di bawah nol). Sebaliknya, kemencengan binomial γ₁ = 0,96/1,4 ≈ 0,6857 hampir sama dengan kemencengan Pois(2) yaitu 1/√2 ≈ 0,7071. Latihan: hitung γ₁ untuk Bin(500, 0,004) dan bandingkan dengan 1/√2.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang derivasi koreksi kontinuitas maupun teorema De Moivre-Laplace yang telah dibahas lengkap pada Buku 20.</p>
-  <h4>Keterkaitan</h4><p>Bab 1.A (motivasi), Buku 20 (hampiran normal). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 1.A (motivasi), Buku 20 (hampiran normal). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan aturan baku n ≥ 30 tanpa memeriksa apakah np ≥ 10; untuk n = 100 dan p = 0,02, n sudah besar namun np = 2 tetap tidak cocok untuk normal.</p>
   </details>
   <details>
@@ -61,7 +61,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Rumus selisih ragam relatif: |Var(Y) − Var(X)| / Var(Y) = p. Makin kecil p, makin kecil kesenjangan antara sebaran binomial dan Poisson pada skala orde kedua.</p>
   <h4>Contoh &amp; latihan</h4><p>Bandingkan tiga model berataan λ = 2: (i) Bin(20, 0,1) punya Var = 1,80 (selisih 10%); (ii) Bin(100, 0,02) punya Var = 1,96 (selisih 2%); (iii) Bin(500, 0,004) punya Var = 1,992 (selisih 0,4%). Latihan: tentukan nilai p terbesar agar selisih ragam relatif tidak melebihi 1%.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas pengujian statistik formal overdispersion seperti uji rasio dispersi Pearson ataupun regresi Poisson negatif-binomial.</p>
-  <h4>Keterkaitan</h4><p>Bab 1.A (λ = np), Bab 3.A (batas galat Le Cam). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 1.A (λ = np), Bab 3.A (batas galat Le Cam). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan ukuran n besar sebagai satu-satunya syarat konvergensi ragam; padahal faktor p sendiri yang langsung menentukan nisbah 1 − p.</p>
   </details>
   <details>
@@ -74,7 +74,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah penerapan: (1) periksa independensi antarindikator Iᵢ; (2) jumlahkan ekspektasi λ = p₁ + p₂ + … + pₙ; (3) gunakan Pois(λ) sebagai hampiran awal dan cek batas galat Σpᵢ² pada Bab 3.</p>
   <h4>Contoh &amp; latihan</h4><p>Misalkan tiga modul memiliki peluang gagal harian p₁ = 0,01, p₂ = 0,02, dan p₃ = 0,03 yang independen. Maka λ = 0,06. Peluang eksak nol gagal adalah 0,99 × 0,98 × 0,97 = 0,941094, sedangkan hampiran Pois(0,06) memberi e^(−0,06) ≈ 0,941765 (selisih 0,000671). Latihan: hitung peluang tepat satu gagal eksak vs Pois(0,06).</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas indikator independen; perluasan metode Stein-Chen untuk indikator bergantung lemah di luar cakupan buku S1 ini.</p>
-  <h4>Keterkaitan</h4><p>Bab 1.A, Bab 3.C (ketidaksetaraan Le Cam untuk pᵢ berbeda). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 1.A, Bab 3.C (ketidaksetaraan Le Cam untuk pᵢ berbeda). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Menganggap peluang pᵢ harus persis sama agar hampiran Poisson berlaku; kenyataannya variabilitas pᵢ justru sedikit memperbaiki hampiran untuk λ yang sama.</p>
   </details>
   <details>
@@ -87,7 +87,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pengecekan cepat kecocokan: (1) hitung rata-rata sampel x̄; (2) hitung peluang teoretis P(Y = k) = e^(−x̄) x̄^k / k!; (3) kalikan dengan N untuk memperoleh frekuensi harapan dan bandingkan dengan frekuensi amatan.</p>
   <h4>Contoh &amp; latihan</h4><p>Dengan λ̂ = 0,61, peluang k = 0 adalah e^(−0,61) ≈ 0,5434, sehingga harapan korps-tahun tanpa kejadian adalah 200 × 0,5434 ≈ 108,7 (sangat dekat dengan data historis 109). Untuk k = 1, P(Y = 1) = 0,61 × 0,5434 ≈ 0,3314, harapan 66,3 (data historis 65). Latihan: hitung harapan untuk k = 2 dan k = 3.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup uji chi-kuadrat kecocokan formal (dibahas pada cabang Statistika) maupun verifikasi independen arsip militer abad ke-19.</p>
-  <h4>Keterkaitan</h4><p>Bab 1.A, Bab 16 (penaksiran parameter hasil jumlah). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 1.A, Bab 16 (penaksiran parameter hasil jumlah). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Menganggap data pengelompokan otomatis selalu Poisson tanpa memeriksa apakah laju kejadian berubah drastis antar-tahun atau antar-unit.</p>
   </details>
   <details>
@@ -100,7 +100,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Peta keputusan cepat: jika Sₙ terdiri atas banyak Bernoulli sangat jarang, pakai batas Poisson (Bab 2–3); jika Sₙ terdiri atas sedikit peubah diskrit/kontinu baku atau peubah Poisson/Gamma, hitung distribusi eksak via konvolusi atau fungsi pembangkit (Bab 4–10, 17).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk dua lini produksi independen dengan cacat X₁ ~ Pois(1,5) dan X₂ ~ Pois(2,5), kita tidak perlu hampiran karena sifat konvolusi memberi X₁ + X₂ ~ Pois(4,0) secara eksak. Latihan: klasifikasikan 3 soal berikut ke jalur batas Poisson atau konvolusi eksak.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas konvolusi pada ruang fungsi umum maupun transformasi Fourier untuk fungsi karakteristik lanjut.</p>
-  <h4>Keterkaitan</h4><p>Bab 4 (gagasan konvolusi), Bab 7 (konvolusi Poisson), Bab 17 (fungsi pembangkit). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 4 (gagasan konvolusi), Bab 7 (konvolusi Poisson), Bab 17 (fungsi pembangkit). Sumber: Ross (2019/2023) §4.7 &amp; §8.5; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan hampiran Poisson untuk menjumlahkan dua peubah Poisson padahal hasilnya sudah eksak Poisson; atau sebaliknya menghitung konvolusi n = 500 Bernoulli secara manual.</p>
   </details>
 </details>
@@ -324,7 +324,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur kisi: (1) tulis dukungan dan peluang X serta Y; (2) isi matriks m × n hasil kali marginal; (3) kelompokkan sel dengan xᵢ + yⱼ sama; (4) verifikasi Σ p_Z(z) = 1.</p>
   <h4>Contoh &amp; latihan</h4><p>Misal X ∈ {0, 1} dengan p_X = (0,4; 0,6) dan Y ∈ {0, 1, 2} dengan p_Y = (0,2; 0,5; 0,3). Hasil diagonal: p_Z(0) = 0,08; p_Z(1) = 0,20 + 0,12 = 0,32; p_Z(2) = 0,12 + 0,30 = 0,42; p_Z(3) = 0,18. Cek jumlah: 0,08 + 0,32 + 0,42 + 0,18 = 1,00. Latihan: cek E[Z] = 1,70 = E[X] + E[Y].</p>
   <h4>Batas Cakupan</h4><p>Praktis hanya untuk dukungan kecil (m, n ≤ 10); dukungan besar atau tak berhingga memakai rumus indeks Bab 5.B.</p>
-  <h4>Keterkaitan</h4><p>Bab 4.B, Bab 5.B (rumus indeks). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 4.B, Bab 5.B (rumus indeks). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap diagonal selalu bergerak dari kiri atas ke kanan bawah tanpa mengecek apakah urutan baris/kolom terurut menaik.</p>
   </details>
   <details>
@@ -337,7 +337,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah aljabar: (1) tulis dua pertidaksamaan dukungan; (2) ubah c ≤ z − x ≤ d menjadi z − d ≤ x ≤ z − c; (3) ambil irisan kedua selang dengan max untuk batas bawah dan min untuk batas atas.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk dua dadu (a = c = 1, b = d = 6), pada z = 4 batasnya adalah max(1, −2) = 1 hingga min(6, 3) = 3 (tiga suku: x = 1, 2, 3). Pada z = 10 batasnya max(1, 4) = 4 hingga min(6, 9) = 6 (tiga suku: x = 4, 5, 6). Latihan: tentukan batas x untuk X ∈ {2, …, 5} dan Y ∈ {1, …, 4} pada z = 6.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup dukungan diskrit non-bilangan bulat tak beraturan (seperti {0, 0,5, 1,2}) yang lebih efisien ditangani metode tabel Bab 5.A.</p>
-  <h4>Keterkaitan</h4><p>Bab 5.A, Bab 5.C (konvolusi geometrik). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 5.A, Bab 5.C (konvolusi geometrik). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan x dari 0 hingga z secara otomatis padahal dukungan Y memiliki batas atas atau batas bawah bukan nol.</p>
   </details>
   <details>
@@ -350,7 +350,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah konvolusi: (1) pastikan konvensi dukungan (mulai 1 vs mulai 0); (2) terapkan batas x = 1 sampai z − 1; (3) keluarkan suku konstan p²(1−p)^(z−2) dari tanda sigma; (4) hitung banyaknya suku tepat z − 1.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk p = 0,25 dan z = 4: x ∈ {1, 2, 3}, sehingga P(Z = 4) = 3 × (0,25)² × (0,75)² = 3 × 0,0625 × 0,5625 = 0,105469. Cek E[Z] = 2/0,25 = 8 dan Var(Z) = 2(0,75)/0,0625 = 24. Latihan: turunkan rumus serupa untuk konvensi dukungan mulai 0.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas peluang sukses p yang sama; jika p₁ ≠ p₂ gunakan rumus deret geometri berasio (1−p₂)/(1−p₁).</p>
-  <h4>Keterkaitan</h4><p>Bab 5.B, Bab 10 (padanan kontinu: jumlah eksponensial). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 5.B, Bab 10 (padanan kontinu: jumlah eksponensial). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan konvensi Geometrik mulai 0 dan mulai 1 sehingga hasil akhir meleset satu satuan pada indeks dan eksponen.</p>
   </details>
   <details>
@@ -363,7 +363,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: (1) urutkan m ≤ n; (2) bagi dukungan z ke tiga interval: [2, m], [m+1, n+1], dan [n+2, m+n]; (3) hitung cacah pasangan pada tiap zona lalu bagi mn.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk dadu 4-sisi (m = 4) dan dadu 6-sisi (n = 6), total 24 pasangan. P(Z = z) adalah: 1/24 (z=2), 2/24 (z=3), 3/24 (z=4), plateau 4/24 (z=5, 6, 7), 3/24 (z=8), 2/24 (z=9), 1/24 (z=10). Cek jumlah: (1+2+3+4+4+4+3+2+1)/24 = 24/24 = 1. Latihan: tentukan PMF untuk m = 3 dan n = 5.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan sebaran seragam kontinu dilakukan secara terpisah di Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Bab 5.B, Bab 9 (seragam kontinu). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 5.B, Bab 9 (seragam kontinu). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap jumlah dua dadu berbeda ukuran tetap punya satu modus tunggal; sebenarnya selalu ada plateau selebar n − m + 1 titik.</p>
   </details>
   <details>
@@ -376,7 +376,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Urutan audit 60 detik: (1) jumlahkan seluruh peluang harus tepat 1; (2) cek ujung terkecil dan terbesar; (3) hitung E[Z] dan Var(Z) dari tabel baru dan cocokkan dengan jumlah parameter asal.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada contoh Bab 5.A (p_Z = 0,08; 0,32; 0,42; 0,18), E[Z] = 0(0,08)+1(0,32)+2(0,42)+3(0,18) = 1,70, cocok dengan E[X] + E[Y] = 0,60 + 1,10 = 1,70. Cek Var(Z) = 3,62 − 2,89 = 0,73, cocok dengan Var(X) + Var(Y) = 0,24 + 0,49 = 0,73. Latihan: lakukan audit 4 uji pada hasil dadu 4-sisi dan 6-sisi.</p>
   <h4>Batas Cakupan</h4><p>Uji momen pertama dan kedua adalah syarat perlu tetapi bukan syarat cukup untuk menjamin setiap titik PMF benar.</p>
-  <h4>Keterkaitan</h4><p>Bab 5.A, Bab 11 (tabel hasil konvolusi). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 5.A, Bab 11 (tabel hasil konvolusi). Sumber: Grimmett &amp; Stirzaker (2020) §3.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Hanya memeriksa Σp_Z(z) = 1 tanpa memeriksa momen; kesalahan salah tempat indeks sering tetap berjumlah 1 tetapi melanggar E[Z] = E[X] + E[Y].</p>
   </details>
 </details>
@@ -393,7 +393,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah pembuktian aljabar: (1) tulis konvolusi Σ C(n₁, x)p^x(1−p)^(n₁−x) C(n₂, z−x)p^(z−x)(1−p)^(n₂−z+x); (2) faktorkan p^z(1−p)^(n₁+n₂−z) ke luar tanda sigma; (3) terapkan identitas Vandermonde.</p>
   <h4>Contoh &amp; latihan</h4><p>Misalkan X₁ ~ Bin(3, 0,4) dan X₂ ~ Bin(2, 0,4) independen. Maka Z ~ Bin(5, 0,4). Peluang Z = 2 adalah C(5,2)(0,4)²(0,6)³ = 10 × 0,16 × 0,216 = 0,3456. Cek manual via konvolusi: C(3,0)C(2,2) + C(3,1)C(2,1) + C(3,2)C(2,0) = 1 + 6 + 3 = 10, dikali 0,03456 = 0,3456. Latihan: hitung P(Z = 3).</p>
   <h4>Batas Cakupan</h4><p>Sifat tertutup ini mutlak menuntut nilai p₁ = p₂ serta independensi antara X₁ dan X₂.</p>
-  <h4>Keterkaitan</h4><p>Bab 5.B, Bab 6.B (peluang berbeda). Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 5.B, Bab 6.B (peluang berbeda). Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap jumlah dua binomial selalu binomial tanpa memeriksa apakah p₁ sama dengan p₂.</p>
   </details>
   <details>
@@ -406,7 +406,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah pembuktian selisih ragam: jabarkan (n₁+n₂)p̄(1−p̄) − [n₁p₁(1−p₁) + n₂p₂(1−p₂)] dan faktorkan menjadi [n₁n₂/(n₁+n₂)](p₁ − p₂)².</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk X₁ ~ Bin(10, 0,1) dan X₂ ~ Bin(10, 0,9), E[Z] = 1 + 9 = 10 sama dengan Bin(20, 0,5). Namun Var(X₁+X₂) = 0,9 + 0,9 = 1,80, sedangkan Var(Bin(20, 0,5)) = 5,00 (selisih = [100/20](−0,8)² = 3,20). Latihan: hitung selisih ragam untuk Bin(20, 0,2) + Bin(30, 0,4).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas batas galat khusus Binomial-Poisson Binomial di luar Le Cam (Bab 3.C).</p>
-  <h4>Keterkaitan</h4><p>Bab 6.A, Bab 3.C (Poisson Binomial). Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 6.A, Bab 3.C (Poisson Binomial). Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Mengambil rata-rata sederhana (p₁ + p₂)/2 lalu memasukkannya ke Bin(n₁ + n₂, p̄); selain salah secara distribusi, ragamnya juga membengkak.</p>
   </details>
   <details>
@@ -419,7 +419,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah penurunan: (1) tulis pembilang sebagai hasil kali PMF dua binomial independen; (2) tulis penyebut sebagai PMF Bin(n₁+n₂, p); (3) coret seluruh faktor p dan (1−p) sehingga tersisa rumus hipergeometrik.</p>
   <h4>Contoh &amp; latihan</h4><p>Melanjutkan contoh Bab 6.A (n₁ = 3, n₂ = 2, p = 0,4), jika diketahui total sukses Z = 2, maka P(X₁ = 1 | Z = 2) = C(3,1)C(2,1)/C(5,2) = 6/10 = 0,60 (bebas dari nilai p = 0,4). Latihan: hitung P(X₁ = 2 | Z = 2) dan verifikasi jumlah peluang sama dengan 1.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas kasus p₁ = p₂; bila p₁ ≠ p₂ muncul distribusi hipergeometrik tak terpusat Fisher (di luar cakupan).</p>
-  <h4>Keterkaitan</h4><p>Bab 6.A, Bab 7.C (bandingkan dengan binomial bersyarat pada Poisson). Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 6.A, Bab 7.C (bandingkan dengan binomial bersyarat pada Poisson). Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Mengira nilai p tetap memengaruhi peluang bersyarat X₁ | (X₁+X₂ = z) pada hipotesis p₁ = p₂.</p>
   </details>
   <details>
@@ -432,7 +432,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah kerja: (1) tentukan tabel PMF masing-masing binomial; (2) terapkan batas x efektif; (3) kalikan dan jumlahkan suku demi suku; (4) audit Σ p_Z(z) = 1 dan Var(Z) = n₁p₁(1−p₁) + n₂p₂(1−p₂).</p>
   <h4>Contoh &amp; latihan</h4><p>Misal X₁ ~ Bin(2, 0,1) dan X₂ ~ Bin(2, 0,3). Untuk z = 1: P(Z=1) = P(X₁=0)P(X₂=1) + P(X₁=1)P(X₂=0) = (0,81)(0,42) + (0,18)(0,49) = 0,3402 + 0,0882 = 0,4284. Bandingkan dengan Pois(λ = 0,8): P(Y=1) = 0,8e^(−0,8) ≈ 0,3595 (selisih besar karena p₂ = 0,3 tidak kecil!). Latihan: hitung P(Z = 0) dan P(Z = 2).</p>
   <h4>Batas Cakupan</h4><p>Untuk n₁, n₂ besar dan p kecil, lebih efisien menggunakan hampiran Poisson (Bab 3.C) atau rekursi numerik.</p>
-  <h4>Keterkaitan</h4><p>Bab 6.B, Bab 3.C. Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 6.B, Bab 3.C. Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan rumus Vandermonde pada p₁ ≠ p₂ sehingga menghasilkan nilai peluang salah.</p>
   </details>
   <details>
@@ -445,7 +445,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Alur pemodelan: (1) uji apakah kedua mesin punya p identik; (2) bila sama, pakai Bin(n₁+n₂, p); (3) bila berbeda dan pᵢ ≤ 0,05, gunakan Pois(n₁p₁ + n₂p₂) disertai batas Le Cam n₁p₁² + n₂p₂².</p>
   <h4>Contoh &amp; latihan</h4><p>Mesin A memproduksi 50 unit (p_A = 0,02) dan mesin B memproduksi 50 unit (p_B = 0,02). Total cacat D ~ Bin(100, 0,02). Peluang D = 0 adalah 0,132620, dan batas Le Cam terhadap Pois(2) adalah 0,04 (TV eksak 0,004572). Latihan: jika mesin B naik ke p_B = 0,04, hitung λ total dan batas Le Cam n₁p₁² + n₂p₂².</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan cacat antar-unit di dalam batch saling independen (tanpa cacat serentak akibat bahan baku).</p>
-  <h4>Keterkaitan</h4><p>Bab 6.A, Bab 18 (kajian kasus dua lini Poisson). Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 6.A, Bab 18 (kajian kasus dua lini Poisson). Sumber: Ross (2019/2023) §6.3; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menjumlahkan persentase cacat dua mesin (misal 2% + 4% = 6%) alih-alih menjumlahkan rata-rata jumlah cacat (1 + 2 = 3 unit).</p>
   </details>
 </details>
@@ -600,7 +600,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan peluang: (1) periksa apakah selang [a, b] melintasi titik puncak z = 1; (2) jika tidak, pakai rumus CDF satu sisi; (3) jika ya, pecah di z = 1 atau gunakan komplemen 1 − F(a) − (1 − F(b)).</p>
   <h4>Contoh &amp; latihan</h4><p>Peluang P(Z ≤ 0,5) = (0,5)²/2 = 0,125. Karena simetris, P(Z ≥ 1,5) = 0,125, sehingga P(0,5 ≤ Z ≤ 1,5) = 1 − 0,25 = 0,75. Bandingkan dengan dua seragam pada [0, 2]: luas tengahnya juga 75%. Latihan: hitung P(0,2 ≤ Z ≤ 0,8) dan P(Z &gt; 1,2).</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk rentang identik [0, 1]; penskalaan ke [a, b] mengikuti transformasi linier Z_baru = 2a + (b−a)Z.</p>
-  <h4>Keterkaitan</h4><p>Bab 8.B, Bab 9.B (rentang berbeda). Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 8.B, Bab 9.B (rentang berbeda). Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap P(0,5 ≤ Z ≤ 1,5) sama dengan 0,5 seperti sebaran seragam; karena memuncak di 1, peluang di setengah interval tengah jauh lebih besar (0,75).</p>
   </details>
   <details>
@@ -613,7 +613,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah cepat: (1) pastikan urutan a ≤ b; (2) tentukan tiga interval [0, a], [a, b], [b, a+b]; (3) cek luas total = ½ah + (b−a)h + ½ah = bh = 1.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk U(0, 1) + U(0, 3) (a = 1, b = 3): tinggi plateau h = 1/3; pada [0, 1], f(z) = z/3; pada [1, 3], f(z) = 1/3; pada [3, 4], f(z) = (4−z)/3. Peluang jatuh di daerah plateau adalah 2 × 1/3 = 2/3. Latihan: hitung P(Z ≤ 0,5) dan P(Z ≥ 3,2).</p>
   <h4>Batas Cakupan</h4><p>Jika salah satu ujung bukan nol, mis. U(c, c+a) + U(d, d+b), cukup geser z sebesar c + d.</p>
-  <h4>Keterkaitan</h4><p>Bab 9.A, Bab 5.D (analogi diskrit trapesium). Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 9.A, Bab 5.D (analogi diskrit trapesium). Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Memakai tinggi 1/a alih-alih 1/b untuk daerah plateau; luas akan melebihi 1 bila a &lt; b.</p>
   </details>
   <details>
@@ -626,7 +626,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: (1) bagi [0, 3] menjadi tiga interval satuan; (2) periksa titik sambung z = 1 dan z = 2 (nilai f₃(1) = f₃(2) = 0,5); (3) cek puncak di z = 1,5 (f₃(1,5) = 0,75).</p>
   <h4>Contoh &amp; latihan</h4><p>Peluang P(S₃ ≤ 1) = ∫_0^1 (z²/2) dz = 1/6 ≈ 0,166667. Secara simetris P(S₃ ≥ 2) = 1/6, sehingga P(1 ≤ S₃ ≤ 2) = 4/6 ≈ 0,666667. Bandingkan dengan hampiran normal N(1,5; 0,25): P(1 ≤ Z ≤ 2) = P(|N| ≤ 1) ≈ 0,6827 (selisih hanya 0,016!). Latihan: buktikan f₃'(z) kontinu di z = 1 dan z = 2.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan rumus inklusi-eksklusi umum Irwin-Hall untuk n ≥ 4.</p>
-  <h4>Keterkaitan</h4><p>Bab 9.A, Bab 9.D (jembatan ke CLT). Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 9.A, Bab 9.D (jembatan ke CLT). Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menulis −(z−1,5)² + 0,75 tanpa mengecek koefisien; uji cepat di z = 1 memberi −0,25 + 0,75 = 0,50 (benar), sedangkan puncak di z = 1,5 memberi 0,75.</p>
   </details>
   <details>
@@ -639,7 +639,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah perbandingan: (1) hitung E[S_n] = n/2 dan σ_n = √(n/12); (2) bandingkan P(S_n ≤ x) dengan Φ((x − n/2)/σ_n); (3) perhatikan bahwa pada ekor |z| &gt; √(3n) nilai eksak tepat nol.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk n = 12, S₁₂ − 6 memiliki rata-rata 0 dan varians 1, tetapi dukungannya terbatas pada [−6, 6] sehingga peluang ekor ekstrem di luar ±6 selalu nol (tidak cocok untuk simulasi ekor 7σ). Pada n = 3, selisih P(|S₃−1,5| ≤ 0,5) terhadap normal hanya 0,0160. Latihan: hitung kurtosis berlebih −1,2/n untuk n = 6 dan n = 12.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan umum CLT dan koreksi normal berada di Buku 20; di sini hanya ditunjukkan dari sisi konvolusi.</p>
-  <h4>Keterkaitan</h4><p>Bab 9.C, Buku 20 (CLT). Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 9.C, Buku 20 (CLT). Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Memakai trik Σ₁₂ Uᵢ − 6 untuk simulasi risiko ekstrem 6σ; dukungan terbatas memotong ekor distribusi secara artifisial.</p>
   </details>
   <details>
@@ -652,7 +652,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: (1) geser pusat ke 0 dengan Δᵢ ~ U(−tᵢ, tᵢ); (2) hitung batas kritis toleransi c; (3) gunakan CDF segitiga (2 komponen) atau Irwin-Hall (3 komponen) untuk memperoleh P(|Δ| &gt; c).</p>
   <h4>Contoh &amp; latihan</h4><p>Dua komponen masing-masing bertoleransi seragam ±1 mm (jadi Δᵢ ~ U(−1, 1), rentang total ±2 mm). Bila batas rakitan ketat adalah ±1,5 mm, analisis terburuk menganggap bisa gagal, padahal peluang aktual P(|Δ| &gt; 1,5) = 2 × [(2 − 1,5)² / (2 × 2)] = 2 × 0,0625 = 0,125 (12,5% gagal, 87,5% lolos). Latihan: hitung peluang gagal jika batas dilonggarkan ke ±1,8 mm.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku bila kesalahan potong tiap komponen saling independen dan berdistribusi seragam.</p>
-  <h4>Keterkaitan</h4><p>Bab 9.A, Bab 9.C. Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 9.A, Bab 9.C. Sumber: Grimmett &amp; Stirzaker (2020) §4.8; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Mengira peluang deviasi melampaui 75% dari batas terburuk adalah 25%; pada segitiga, peluang di luar 75% batas hanya (0,25)² = 6,25% per sisi (total 12,5%).</p>
   </details>
 </details>
@@ -807,7 +807,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Uji kewajaran instan: cek total luas atau jumlah; jika bernilai 2, berarti terjadi kesalahan penjumlahan PDF/PMF.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika seseorang mengklaim kepadatan jumlah dua U(0, 1) adalah 2 pada [0, 1], luas totalnya 2 dan ia bahkan memberi peluang 0 pada [1, 2] padahal jumlah bisa mencapai 2. Latihan: berikan koreksi lengkap untuk klaim keliru pada dua peubah Bernoulli(0,5).</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas campuran (mixture distribution) w f_X + (1−w) f_Y yang sah karena bobot berjumlah 1.</p>
-  <h4>Keterkaitan</h4><p>Bab 4.A, Bab 8.A. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 4.A, Bab 8.A. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Mengira rata-rata penjumlahan dua PDF sama dengan E[X + Y]; justru rata-rata campuran ½(f_X + f_Y) adalah ½(E[X] + E[Y]).</p>
   </details>
   <details>
@@ -820,7 +820,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah audit soal: tanyakan apakah kejadian pada X mengubah peluang kejadian pada Y (variabel pembaur bersama seperti cuaca, operator, atau stok tetap).</p>
   <h4>Contoh &amp; latihan</h4><p>Dua polis asuransi banjir di jalan yang sama punya p₁ = p₂ = 0,02, tetapi jika banjir terjadi keduanya hampir selalu klaim bersamaan (korelasi positif kuat). Memakai Pois(0,04) akan meremehkan peluang kedua rumah klaim serentak (P ≈ 0,02, bukan 0,0004!). Latihan: hitung Var(X + Y) bila Cov(X, Y) = 0,0196.</p>
   <h4>Batas Cakupan</h4><p>Hanya sebagai deteksi kegagalan; pemodelan dependensi lanjut memakai kopula di luar buku ini.</p>
-  <h4>Keterkaitan</h4><p>Bab 4.B, Bab 2.E. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 4.B, Bab 2.E. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap Cov(X, Y) = 0 otomatis menjamin independensi; dua peubah bisa tak berkorelasi namun tetap bergantung.</p>
   </details>
   <details>
@@ -833,7 +833,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur pengecekan cepat: substitusikan nilai z di tengah dan ujung dukungan ke rumus akhir; pastikan f_Z(z) ≥ 0 dan f_Z di ujung luar mendekati nol bila dukungan asal terbatas.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada U(0,1) * U(0,1), kesalahan umum pada cabang kedua [1, 2] adalah tetap menulis batas bawah 0 sehingga mendapat f(z) = z (luas 2). Dengan batas bawah max(0, z−1) = z−1, diperoleh ∫_{z−1}^1 1 dx = 2 − z (benar). Latihan: temukan kesalahan batas untuk z ∈ [2, 3] pada U(0,1) * U(0,2).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada peubah kontinu berdukungan terbatas; dukungan [0, ∞) tetap butuh batas atas x = z.</p>
-  <h4>Keterkaitan</h4><p>Bab 8.B, Bab 9.A. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 8.B, Bab 9.A. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Mengira fungsi konvolusi selalu cukup satu rumus tunggal untuk seluruh garis real.</p>
   </details>
   <details>
@@ -846,7 +846,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur saring awal: (1) hitung np dan p; (2) bila p &gt; 0,05 cek batas Le Cam λp; (3) bila λp terlalu besar dibanding toleransi, jangan pakai hampiran Poisson.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Bin(10, 0,5), λ = 5, namun Le Cam dasar memberi 5 × 0,5 = 2,5 (sama sekali tidak informatif!). Di k = 5, P(Bin=5) = 0,2461 sedangkan P(Pois=5) = 0,1755 (selisih 0,0706!). Latihan: bandingkan Bin(10, 0,4) dengan Pois(4) pada k = 0 dan k = 4.</p>
   <h4>Batas Cakupan</h4><p>Evaluasi batas galat pada rezim p sedang memakai Berry-Esseen (di luar cakupan Buku 21).</p>
-  <h4>Keterkaitan</h4><p>Bab 1.B, Bab 3.A. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 1.B, Bab 3.A. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan hampiran Poisson semata karena tidak membawa kalkulator kombinasi, walau p = 0,3.</p>
   </details>
   <details>
@@ -859,7 +859,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur audit selisih: (1) pastikan tanda ragam tetap tambah (+); (2) pastikan dukungan ujung kiri = min(X) − max(Y) dan ujung kanan = max(X) − min(Y).</p>
   <h4>Contoh &amp; latihan</h4><p>Dua pengukuran suhu independen masing-masing punya simpangan baku 0,3°C. Selisihnya punya varians 0,09 + 0,09 = 0,18, jadi simpangan baku 0,424°C (bukan 0°C!). Latihan: hitung E[D], Var(D), dan dukungan D = X − Y untuk X ~ U(2, 5) dan Y ~ U(1, 3).</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk peubah independen; jika X = Y persis, baru Var(X − Y) = 0.</p>
-  <h4>Keterkaitan</h4><p>Bab 4.D, Bab 8.A. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Konvolusi.</p>
+  <h4>Keterkaitan</h4><p>Bab 4.D, Bab 8.A. Sumber: Ross (2019/2023) §6.3 &amp; §8.6; Blitzstein &amp; Hwang (2019) §8.2 &amp; §8.4.</p>
   <h4>Kesalahan umum</h4><p>Menganggap Var(X − X) = 2 Var(X); aturan penjumlahan ragam hanya berlaku untuk dua peubah independen berbeda.</p>
   </details>
 </details>
@@ -884,10 +884,10 @@
   <p><strong>Catatan:</strong> Melatih ketelitian numerik menghitung P(X = k) dan P(X ≥ k) dengan hampiran Poisson serta membandingkannya dengan nilai binomial eksak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung peluang ekor memakai aturan komplemen dan memvalidasi selisihnya terhadap binomial eksak.</p>
-  <h4>Poin bahasan</h4><ul><li>Perhitungan berurutan P(Y = k) = (λ/k) P(Y = k−1) untuk menghemat waktu.</li><li>Aturan komplemen P(Y ≥ k) = 1 − Σ_{j=0}^{k−1} P(Y = j).</li><li>Perbandingan langsung terhadap Bin(100, 0,02) dan Bin(500, 0,004).</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Perhitungan berurutan P(Y = k) = (λ/k) P(Y = k−1) untuk menghemat waktu.</li><li>Aturan komplemen P(Y ≥ k) = 1 − Σ_{j=0}^{k−1} P(Y = j).</li><li>Perbandingan langsung terhadap Bin(400, 0,006) dengan λ = 2,4 dan variasi λ = 3.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Rekursi Poisson: P(Y = 0) = e^(−λ); P(Y = k) = (λ/k) P(Y = k − 1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutan kerja: (1) hitung λ = np; (2) hitung P(Y = 0) = e^(−λ); (3) gunakan rekursi hingga batas atas yang diperlukan; (4) gunakan komplemen untuk ekor kanan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk Bin(500, 0,004) (λ = 2): P(Y=0) = e^(−2) ≈ 0,135335; P(Y=1) = 0,270671; P(Y=2) = 0,270671; sehingga P(Y ≥ 3) = 1 − 0,676676 = 0,323324. Nilai eksak Bin(500, 0,004) memberi P(X = 0) ≈ 0,134794 (selisih hanya 0,000541). Latihan: hitung P(Y ≥ 4) untuk λ = 2 dan λ = 3.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Bin(400, 0,006) (λ = 2,4): P(Y=0) = e^(−2,4) ≈ 0,090718; P(Y=1) = 0,217723; P(Y=2) = 0,261268; P(Y=3) = 0,209014; sehingga P(Y ≥ 4) = 1 − 0,778723 = 0,221277. Nilai eksak Bin(400, 0,006) memberi P(X = 0) ≈ 0,090065 (selisih hanya 0,000653). Latihan: hitung P(Y ≥ 5) untuk λ = 2,4 dan λ = 3.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada λ ≤ 10 agar rekursi tangan tetap singkat dan akurat.</p>
   <h4>Keterkaitan</h4><p>Bab 1.A, Bab 3.A. Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Grimmett &amp; Stirzaker (2020) §4.12.</p>
   <h4>Kesalahan umum</h4><p>Lupa memasukkan suku j = 0 dalam komplemen P(Y ≥ k) = 1 − Σ_{j=0}^{k−1} P(Y = j).</p>
@@ -1014,7 +1014,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah pemodelan: (1) catat jumlah eksposur n dan frekuensi klaim p; (2) periksa kemungkinan risiko serentak/bencana; (3) hitung λ dan batas Le Cam sebelum menyetujui model Pois(λ).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada portofolio 1.000 polis (λ = 3): peluang nol klaim eksak 0,049563 vs Poisson 0,049787 (selisih 0,000224). Peluang tepat 3 klaim eksak 0,224379 vs Poisson 0,224042 (selisih 0,000337). Latihan: hitung peluang tepat 1 dan 2 klaim.</p>
   <h4>Batas Cakupan</h4><p>Model ini hanya memodelkan frekuensi (jumlah) klaim, belum memasukkan severitas (besar nilai rupiah klaim).</p>
-  <h4>Keterkaitan</h4><p>Bab 1.A, Bab 3.A. Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 1.A, Bab 3.A. Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Menghitung λ dari total klaim tahunan lalu lupa membagi 365 hari saat menghitung peluang klaim harian.</p>
   </details>
   <details>
@@ -1027,7 +1027,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi: hitung suku k = 0 sampai 5 dengan rekursi Poisson, kurangkan dari 1, lalu kalikan 365 untuk estimasi tahunan.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk Pois(3): jumlah P(0..5) = 0,049787 + 0,149361 + 0,224042 + 0,224042 + 0,168031 + 0,100819 = 0,916082, sehingga P(X ≥ 6) = 0,083918 (sekitar 30,6 hari per tahun). Nilai binomial eksak memberi 0,083615 (selisih hanya 0,000303!). Latihan: cari kapasitas minimum k* agar P(X &gt; k*) ≤ 0,02.</p>
   <h4>Batas Cakupan</h4><p>Estimasi hari per tahun mengasumsikan laju klaim konstan tanpa efek musiman (libur/cuaca).</p>
-  <h4>Keterkaitan</h4><p>Bab 15.A, Bab 13.B. Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 15.A, Bab 13.B. Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan lonjakan klaim karena rata-ratanya hanya 3; sekitar 8,4% hari tetap mengalami 6 klaim atau lebih.</p>
   </details>
   <details>
@@ -1035,13 +1035,13 @@
   <p><strong>Catatan:</strong> Menerapkan sifat aditif Poisson untuk menggabungkan klaim paket standar dan paket premium ke satu anggaran klaim harian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menggabungkan dua segmen polis dengan jumlah eksposur dan peluang klaim berbeda.</p>
-  <h4>Poin bahasan</h4><ul><li>Segmen 1: n₁ = 1.000, p₁ = 0,003 (λ₁ = 3,0).</li><li>Segmen 2: n₂ = 500, p₂ = 0,002 (λ₂ = 1,0).</li><li>Total S = X₁ + X₂ ≈ Pois(4,0) dengan batas Le Cam gabungan B₁ = n₁p₁² + n₂p₂².</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Segmen 1: n₁ = 1.000, p₁ = 0,003 (λ₁ = 3,0).</li><li>Segmen 2: n₂ = 400, p₂ = 0,003 (λ₂ = 1,2).</li><li>Total S = X₁ + X₂ ≈ Pois(4,2) dengan batas Le Cam gabungan B₁ = n₁p₁² + n₂p₂².</li></ul>
   <h4>Definisi &amp; notasi</h4><p>λ_total = n₁p₁ + n₂p₂; B₁ = n₁p₁² + n₂p₂²; peluang bersyarat X₁ | (S = s) ~ Bin(s, λ₁/λ_total).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah agregasi: (1) pastikan independensi antar-segmen; (2) jumlahkan λ_total; (3) hitung B₁ gabungan; (4) gunakan distribusi bersyarat binomial bila perlu alokasi beban analis.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk dua segmen di atas, λ_total = 4,0 dan B₁ = 0,009 + 0,002 = 0,011. Peluang S ≥ 7 dalam Pois(4) adalah 0,110674. Bila suatu hari masuk 4 klaim total, peluang tepat 3 berasal dari segmen standar adalah C(4,3)(3/4)³(1/4) = 27/64 ≈ 0,421875. Latihan: hitung P(S = 0) dan E[X₂ | S = 4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk dua segmen di atas, λ_total = 4,2 dan B₁ = 0,009 + 0,0036 = 0,0126. Peluang S ≥ 7 dalam Pois(4,2) adalah 0,132536. Bila suatu hari masuk 4 klaim total, dengan q = 3,0/4,2 ≈ 0,714286, peluang tepat 3 berasal dari segmen standar adalah C(4,3)q³(1−q) ≈ 0,416493. Latihan: hitung P(S = 0) dan E[X₂ | S = 4].</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas korelasi klaim antar-segmen akibat kejadian makro/bencana.</p>
-  <h4>Keterkaitan</h4><p>Bab 7.A, Bab 7.C, Bab 15.A. Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
-  <h4>Kesalahan umum</h4><p>Mengambil rata-rata peluang (0,003 + 0,002)/2 = 0,0025 lalu mengalikannya dengan 1.500 polis (λ = 3,75, salah karena bobot berbeda!).</p>
+  <h4>Keterkaitan</h4><p>Bab 7.A, Bab 7.C, Bab 15.A. Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) §4.7.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan bobot sama (½ dan ½) alih-alih proporsi eksposur n₁/(n₁+n₂) = 1.000/1.400 saat menggabungkan dua segmen polis.</p>
   </details>
   <details>
   <summary><h3>D. Distribusi klaim mingguan dan efek skala waktu</h3></summary>
@@ -1053,7 +1053,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah transisi skala: (1) kalikan laju harian dengan jumlah hari; (2) periksa apakah λ baru ≥ 15–20; (3) jika ya, Anda dapat memakai hampiran normal dengan koreksi kontinuitas.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk W ~ Pois(21), peluang W ≥ 28 dihampiri N(21, 21) dengan koreksi kontinuitas: Z = (27,5 − 21)/√21 ≈ 1,4184, memberi P(Z ≥ 1,4184) ≈ 0,0780. Latihan: bandingkan simpangan baku harian √3 ≈ 1,732 terhadap simpangan baku mingguan √21 ≈ 4,583 (naik faktor √7, bukan 7!).</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas agregasi frekuensi; total nilai rupiah klaim (compound Poisson) di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Bab 7.E, Buku 20 (hampiran normal). Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 7.E, Buku 20 (hampiran normal). Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Mengalikan simpangan baku harian dengan 7 alih-alih √7 saat berpindah ke horizon mingguan.</p>
   </details>
   <details>
@@ -1066,7 +1066,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah uji sensitivitas: (1) tetapkan skenario dasar λ₁ dan skenario stres λ₂; (2) hitung ulang peluang ekor P(X ≥ k); (3) laporkan kenaikan absolut dan relatif.</p>
   <h4>Contoh &amp; latihan</h4><p>Saat λ naik 33,3% dari 3 ke 4, P(X ≥ 6) melonjak dari 0,083918 menjadi 0,214870 (naik lebih dari 2,5 kali lipat!). Hal ini menunjukkan mengapa error kecil dalam menaksir p sangat berdampak pada perencanaan kapasitas ekor. Latihan: hitung P(X ≥ 6) untuk λ = 3,5.</p>
   <h4>Batas Cakupan</h4><p>Analisis sensitivitas deterministik satu parameter; tidak memasukkan distribusi prior Bayesian atas λ.</p>
-  <h4>Keterkaitan</h4><p>Bab 15.B, Bab 16 (penaksiran parameter). Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 15.B, Bab 16 (penaksiran parameter). Sumber: Ross (2019/2023) §8.5 &amp; §8.6; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan kenaikan 33% rata-rata klaim hanya menaikkan frekuensi hari sibuk sebesar 33% juga.</p>
   </details>
 </details>
@@ -1083,7 +1083,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah estimasi: (1) kumpulkan m periode amatan dengan durasi sama; (2) hitung total kejadian Σ sᵢ; (3) bagi m untuk memperoleh λ̂; (4) hitung galat baku √(λ̂/m).</p>
   <h4>Contoh &amp; latihan</h4><p>Dalam m = 25 hari, tercatat total 100 klaim dari dua lini gabungan. Maka λ̂ = 100/25 = 4,0 klaim/hari dengan SE(λ̂) = √(4/25) = 0,4 klaim/hari. Jika diperpanjang ke m = 100 hari dengan λ̂ sama, SE turun menjadi 0,2 (setengahnya). Latihan: berapa hari m dibutuhkan agar SE ≤ 0,1 bila λ ≈ 4?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas konstruksi selang kepercayaan eksak Clopper-Pearson/Garwood ataupun uji hipotesis formal (masuk Statistika).</p>
-  <h4>Keterkaitan</h4><p>Bab 1.E, Bab 7.A. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 1.E, Bab 7.A. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Membagi total kejadian dengan m−1 seperti rumus varians sampel; penaksir λ selalu membagi tepat dengan m.</p>
   </details>
   <details>
@@ -1096,7 +1096,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah kerja: (1) taksir λ̂ dari seluruh m hari total; (2) taksir q̂ dari subsampel k hari yang dirinci sumbernya; (3) kalikan untuk mengestimasi λ̂₁ dan λ̂₂.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari m = 25 hari total diperoleh λ̂ = 4,0 klaim/hari. Dari subsampel 5 hari yang diaudit lengkap terdapat 20 klaim dengan 8 berasal dari lini 1, sehingga q̂ = 8/20 = 0,40. Maka λ̂₁ = 0,40 × 4,0 = 1,6 dan λ̂₂ = 0,60 × 4,0 = 2,4. Latihan: hitung ulang jika dari 20 klaim ada 11 berasal dari lini 1.</p>
   <h4>Batas Cakupan</h4><p>Menyaratkan subsampel k hari bersifat representatif acak dan tidak bias terhadap hari sibuk.</p>
-  <h4>Keterkaitan</h4><p>Bab 7.C, Bab 7.D. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 7.C, Bab 7.D. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Mengambil rata-rata tak terbobot dari rasio harian (1/k) Σ (X₁ᵢ/Sᵢ) yang mengabaikan bobot jumlah klaim Sᵢ (serta gagal saat Sᵢ = 0).</p>
   </details>
   <details>
@@ -1109,7 +1109,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Prosedur saring cepat: (1) hitung s̄ dan s²; (2) hitung ID = s²/s̄; (3) bila ID mendekati 1 (mis. 0,7–1,3 pada sampel sedang), model Poisson layak dipertahankan; bila jauh melampaui 1, tinjau ulang asumsi independensi.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk 5 hari data jumlah cacat [2, 4, 3, 5, 6]: s̄ = 4,0 dan s² = [(4+0+1+1+4)/4] = 2,5, sehingga ID = 2,5/4,0 = 0,625 (wajar untuk sampel kecil). Bandingkan bila datanya [0, 0, 1, 9, 10]: s̄ = 4,0 tetap sama, tetapi s² = 24,5 dan ID = 6,125 (overdispersion berat, tolak Poisson!). Latihan: hitung ID untuk data [1, 2, 2, 3, 2].</p>
   <h4>Batas Cakupan</h4><p>Aturan praktis ID bukan uji hipotesis formal; nilai p uji chi-kuadrat dispersi dipelajari di cabang Statistika.</p>
-  <h4>Keterkaitan</h4><p>Bab 1.C, Bab 12.B. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 1.C, Bab 12.B. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Menyetujui model Poisson hanya karena s̄ = 4 tanpa pernah menghitung s² untuk mengecek klastering.</p>
   </details>
   <details>
@@ -1122,7 +1122,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah perhitungan: (1) jumlahkan seluruh waktu tunggu hingga kejadian ke-n; (2) bagi n untuk μ̂ = rata-rata durasi; (3) balikkan untuk λ̂ = n/Sₙ (gunakan versi koreksi (n−1)/Sₙ bila ingin tak bias untuk n ≥ 2).</p>
   <h4>Contoh &amp; latihan</h4><p>Jika 5 kegagalan pompa terjadi pada total waktu operasi S₅ = 20 jam, maka μ̂ = 4 jam/gagal, λ̂ = 5/20 = 0,25 gagal/jam, dan versi tak biasnya (5−1)/20 = 0,20 gagal/jam. Latihan: hitung kedua penaksir jika n = 10 dan S₁₀ = 40 jam.</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku bila selang pengamatan berakhir tepat pada kejadian ke-n (bukan batas waktu tetap).</p>
-  <h4>Keterkaitan</h4><p>Bab 10.B, Bab 16.A. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 10.B, Bab 16.A. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Menganggap 1/μ̂ otomatis tak bias karena μ̂ tak bias; menurut ketidaksetaraan Jensen pada fungsi cembung 1/x, E[n/Sₙ] &gt; λ.</p>
   </details>
   <details>
@@ -1135,7 +1135,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Langkah pelaporan: hitung P(S ≥ k) pada tiga titik (λ₋, λ̂, λ₊) lalu laporkan nilai tengah beserta rentangnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Dari Bab 16.A (λ̂ = 4,0, SE = 0,4), rentang ±2 SE adalah [3,2; 4,8]. Peluang lonjakan P(S ≥ 7) pada λ = 4 adalah 0,1107, namun pada λ = 3,2 hanya 0,0446 sedangkan pada λ = 4,8 melonjak ke 0,2042! Latihan: hitung rentang serupa untuk m = 100 hari (SE = 0,2).</p>
   <h4>Batas Cakupan</h4><p>Pendekatan skenario deterministik sederhana; bukan interval prediksi formal prediktif Poisson.</p>
-  <h4>Keterkaitan</h4><p>Bab 15.E, Bab 16.A. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) Bab Poisson.</p>
+  <h4>Keterkaitan</h4><p>Bab 15.E, Bab 16.A. Sumber: Ross (2019/2023) §4.7 &amp; §6.3; Blitzstein &amp; Hwang (2019) §4.7.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan P(S ≥ 7) = 0,1107 sebagai kepastian absolut padahal λ̂ sendiri hanya estimasi dari sampel 25 hari.</p>
   </details>
 </details>
@@ -1281,5 +1281,5 @@
 <ol>
 <li><strong>Ross, S. M. (2019/2023).</strong> <em>A First Course in Probability</em> (Ed. 10). Pearson. ISBN 978-0-13-475311-9 (eText 2023: 978-0-13-802788-9). <a href="https://www.pearson.com/en-us/subject-catalog/p/first-course-in-probability-a/P200000006334/9780138027889">Pearson</a>. Bagian rujukan: §4.7 (Poisson), §6.3 (Jumlah Peubah Acak Independen), §7.7 (MGF), §8.5 (Teorema Batas Poisson), dan §8.6 (Batas Galat Le Cam).</li>
 <li><strong>Grimmett, G. R., &amp; Stirzaker, D. R. (2020).</strong> <em>Probability and Random Processes</em> (Ed. 4). Oxford University Press. ISBN 978-0-19-884760-1 (pbk: 978-0-19-884759-5). <a href="https://global.oup.com/academic/product/probability-and-random-processes-9780198847601">Oxford University Press</a>. Bagian rujukan: §3.8 (Jumlah Peubah Diskrit), §4.8 (Jumlah Peubah Kontinu), §4.12 (Kopling dan Hampiran Poisson), §5.1 (PGF), dan §5.7 (Fungsi Karakteristik).</li>
-<li><strong>Blitzstein, J. K., &amp; Hwang, J. (2019).</strong> <em>Introduction to Probability</em> (Ed. 2). CRC Press / Chapman &amp; Hall. ISBN 978-1-138-36991-7. <a href="https://books.google.com/books/about/Introduction_to_Probability_Second_Editi.html?id=XrcwzgEACAAJ">Google Books</a>. Bagian rujukan: Paradigma Poisson, Konvolusi Jumlah Independen, Gamma/Erlang, dan Fungsi Pembangkit Momen.</li>
+<li><strong>Blitzstein, J. K., &amp; Hwang, J. (2019).</strong> <em>Introduction to Probability</em> (Ed. 2). CRC Press / Chapman &amp; Hall. ISBN 978-1-138-36991-7. <a href="https://books.google.com/books/about/Introduction_to_Probability_Second_Editi.html?id=XrcwzgEACAAJ">Google Books</a>. Bagian rujukan: §4.7 (Poisson), §8.2 (Convolutions), dan §8.4 (Gamma/Erlang).</li>
 </ol>
