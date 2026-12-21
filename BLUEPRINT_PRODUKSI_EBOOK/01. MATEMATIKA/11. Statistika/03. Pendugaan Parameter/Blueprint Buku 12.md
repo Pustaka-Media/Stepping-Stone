@@ -955,7 +955,7 @@
   <p>Daftar data → hitung x̄ dan s → hitung SE = s/√n → baca tabel t untuk df = n−1 → bentuk [L, U].</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Data waktu reaksi (detik, n = 10): [2,1; 2,3; 2,4; 2,5; 2,6; 2,7; 2,8; 2,9; 3,0; 3,2] → x̄ = 2,65, s = 0,3408, SE = 0,1078. Dengan df = 9, t_{0,025; 9} = 2,2622, maka ME = 0,2438 dan CI 95% = [2,41; 2,89] detik. Latihan: hitung ulang untuk taraf 90%.</p>
+  <p>Data waktu reaksi (detik, n = 10): [2,1; 2,3; 2,4; 2,5; 2,6; 2,7; 2,8; 2,9; 3,0; 3,2] → x̄ = 2,65, s = 0,3375, SE = 0,1067. Dengan df = 9, t_{0,025; 9} = 2,2622, maka ME = 0,2414 dan CI 95% = [2,41; 2,89] detik. Latihan: hitung ulang untuk taraf 90%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Latihan sampel kecil manual tanpa perangkat lunak.</p>
@@ -964,7 +964,7 @@
   <p>Menjadi latihan pembuka sebelum Bab 13 dan kajian kasus Bab 18. Sumber: Montgomery &amp; Runger (2018, Bab 8); Moore, McCabe, &amp; Craig (2021, Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Membulatkan s dari 0,3408 menjadi 0,3 sebelum menghitung SE sehingga batas selang meleset.</p>
+  <p>Membulatkan s dari 0,3375 menjadi 0,3 sebelum menghitung SE sehingga batas selang meleset.</p>
 
   </details>
 
@@ -1597,7 +1597,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyusun selang satu sisi (−∞, ∞) berbentuk [x̄ − z_α·SE, +∞) atau [x̄ − t_{α, df}·SE, +∞) untuk menjamin ambang minimum.</p>
+  <p>Menyusun selang satu sisi [L, +∞) berbentuk [x̄ − z_α·SE, +∞) atau [x̄ − t_{α, df}·SE, +∞) untuk menjamin ambang minimum.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1683,7 +1683,7 @@
   <p>Gunakan identitas praktis: LCB_{95%} = L_{dua sisi, 90%} dan UCB_{95%} = U_{dua sisi, 90%}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada x̄=502, σ=8, n=16: selang dua sisi 90% adalah [499,37; 504,63]. Maka LCB 95% = 499,37 (μ ≥ 499,37) dan UCB 95% = 504,63 (μ ≤ 504,63). Latihan: verifikasi hubungan LCB 97,5% dengan selang dua sisi 95%.</p>
+  <p>Pada x̄=502, σ=8, n=16: selang dua sisi 90% adalah [498,71; 505,29]. Maka LCB 95% = 498,71 (μ ≥ 498,71) dan UCB 95% = 505,29 (μ ≤ 505,29). Latihan: verifikasi hubungan LCB 97,5% dengan selang dua sisi 95%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kesetaraan eksak berlaku untuk distribusi simetris z dan t.</p>
@@ -2302,7 +2302,7 @@
   <p>Tambahkan pemeriksaan boxplot wajib pada langkah 2 sebelum memasukkan angka ke rumus selang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 10 waktu reaksi, satu salah ketik 2,5 menjadi 25,0 detik menaikkan x̄ dari 2,65 menjadi 4,90 dan meledakkan s dari 0,34 menjadi 7,06 detik sehingga CI 95% membengkak tak masuk akal! Latihan: tulis perbaikan etisnya.</p>
+  <p>Pada n = 10 waktu reaksi, satu salah ketik 2,5 menjadi 25,0 detik menaikkan x̄ dari 2,65 menjadi 4,90 dan meledakkan s dari 0,3375 menjadi 7,07 detik sehingga CI 95% membengkak tak masuk akal! Latihan: tulis perbaikan etisnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Integrasi audit EDA Buku 03 ke inferensi Buku 12.</p>
@@ -3344,7 +3344,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memverifikasi rancangan sampel acak n = 25 rumah tangga, satuan kWh/bulan, ketiadaan nilai ekstrem ekstrem, serta pemilihan distribusi t.</p>
+  <p>Memverifikasi rancangan sampel acak n = 25 rumah tangga, satuan kWh/bulan, ketiadaan nilai ekstrem, serta pemilihan distribusi t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
