@@ -509,7 +509,7 @@
   <h4>Poin bahasan</h4><p>Ekspansi Taylor g(X) di sekitar mu; pengambilan ekspektasi membatalkan suku g'(mu)(X - mu); kesenjangan Jensen ≈ 0,5 g''(mu) sigma^2; kecocokan tanda dengan kecembungan.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk varians kecil dan g cukup mulus di sekitar mu, kesenjangan Jensen dihampiri oleh E[g(X)] - g(mu) ≈ (1/2) g''(mu) Var(X) [S5, Sec. 5.5].</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung mu dan sigma^2; (2) evaluasi g(mu) dan g''(mu); (3) tambahkan koreksi 0,5 g''(mu) sigma^2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk X ~ U(0, 2) (mu = 1, Var = 1/3) dan g(x) = ln x (g''(1) = -1), hampiran Taylor memberi E[ln X] ≈ ln(1) + 0,5*(-1)*(1/3) = -1/6 ≈ -0,1667. Nilai eksak: (1/2) integral_0^2 ln x dx = ln(2) - 1 ≈ -0,3069 (sama-sama negatif, namun varians cukup besar sehingga suku orde 4 ikut berperan). Untuk X ~ U(0,8; 1,2) (Var = 0,0133), hampiran -0,00667 sangat dekat dengan eksak -0,00670! Latihan: berapa hampiran E[1/X] jika mu = 2, sigma^2 = 0,04? (g''(2) = 2/8 = 0,25 -&gt; 0,5 + 0,005 = 0,505).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk X ~ U(0, 2) (mu = 1, Var = 1/3) dan g(x) = ln x (g''(1) = -1), hampiran Taylor memberi E[ln X] ≈ ln(1) + 0,5*(-1)*(1/3) = -1/6 ≈ -0,1667. Nilai eksak: (1/2) integral_0^2 ln x dx = ln(2) - 1 ≈ -0,3069 (sama-sama negatif, namun varians cukup besar sehingga suku orde 4 ikut berperan). Untuk X ~ U(0,8; 1,2) (Var = 0,0133), hampiran -0,00667 sangat dekat dengan eksak -0,00675! Latihan: berapa hampiran E[1/X] jika mu = 2, sigma^2 = 0,04? (g''(2) = 2/8 = 0,25 -&gt; 0,5 + 0,005 = 0,505).</p>
   <h4>Batas Cakupan</h4><p>Analisis konvergensi asimtotik metode delta dibahas penuh di cabang Statistika.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan jembatan kuantitatif menuju Bab 8 (Jensen pada varians).</p>
   <h4>Kesalahan umum</h4><p>Menggunakan hampiran orde dua pada data dengan varians sangat besar atau dekat titik singularitas x = 0.</p>
@@ -719,7 +719,7 @@
   <h4>Poin bahasan</h4><p>Tak bebas + peluang kecil -&gt; Union bound; tak bebas + kovariansi ada -&gt; Chebyshev dengan Cov; bebas + terbatas [a, b] -&gt; Hoeffding; bebas + MGF ada -&gt; Chernoff.</p>
   <h4>Definisi &amp; notasi</h4><p>Keunggulan Hoeffding dan Chernoff adalah peluruhan eksponensial exp(-C n eps^2), mengalahkan peluruhan polinomial 1/(n eps^2) milik Chebyshev [S2, Sec. 10.1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek asumsi secara berurutan: (1) apakah komponen saling bebas? Jika tidak, pakai Union Bound atau Chebyshev (dengan Cov). (2) Jika bebas dan terbatas di [a, b], pakai Hoeffding. (3) Jika bebas dan MGF diketahui, pakai Chernoff.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor n = 100 mengukur nilai terbatas [0, 10] secara bebas; ingin batas P(|X-bar - mu| ≥ 1) dengan jaminan eksak -&gt; Hoeffding langsung memberi 2 exp(-2*100*1/100) = 2 e^{-2} ≈ 0,2707, mengalahkan Chebyshev (maks sigma = 5 -&gt; 25/100 = 0,25 pada contoh ini? Cek: pada eps kecil seperti 0,5, Chebyshev memberi 1 sedangkan Hoeffding 2 e^{-0,5} = 1,21; pada n = 500, Hoeffding memberi 2 e^{-2,5} = 0,164 vs Chebyshev 0,20!). Latihan: mengapa kedua batas dibandingkan di beberapa n? (Karena faktor 2 di depan Hoeffding baru kalah saat eksponen cukup besar).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor n = 100 mengukur nilai terbatas [0, 10] secara bebas; ingin batas P(|X-bar - mu| ≥ 1) dengan jaminan eksak -&gt; pada n = 100 dan eps = 1, Chebyshev (maks sigma = 5 -&gt; 25/100 = 0,25) sedikit lebih ketat daripada Hoeffding (2 exp(-2*100*1/100) = 2 e^{-2} ≈ 0,2707) akibat faktor 2 di depan eksponensial. Namun pada n = 500 dan eps = 0,5, Hoeffding berbalik unggul dengan 2 e^{-2,5} ≈ 0,1642 dibanding Chebyshev 25/(500*0,25) = 0,2000. Latihan: mengapa kedua batas dibandingkan di beberapa n? (Karena faktor 2 di depan Hoeffding baru kalah saat eksponen cukup besar).</p>
   <h4>Batas Cakupan</h4><p>Batas Bernstein dan McDiarmid berada di tingkat lanjut.</p>
   <h4>Keterkaitan</h4><p>Menutup materi teoretis utama sebelum merangkum semuanya dalam Tabel Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan Hoeffding pada peubah yang tidak memiliki batas atas/bawah pasti (misal Eksponensial atau Normal).</p>
@@ -776,7 +776,7 @@
   <h4>Poin bahasan</h4><p>Union Bound (tanpa bebas); Chebyshev jumlah (dengan/tanpa Cov); Hoeffding (bebas terbatas [a, b]); Chernoff (bebas, MGF).</p>
   <h4>Definisi &amp; notasi</h4><p>Rumus ukuran sampel untuk P(|X-bar_n - mu| ≥ eps) ≤ alpha: Chebyshev n ≥ sigma^2/(alpha eps^2); Hoeffding pada [0, 1] n ≥ ln(2/alpha)/(2 eps^2) [S2, Sec. 10.1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai n dari kedua rumus pada target (eps, alpha) yang sama untuk merencanakan efisiensi biaya pengambilan data.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh pada eps = 0,05, alpha = 0,05, [0, 1]: Chebyshev n ≥ 2000; Hoeffding n ≥ 738; CLT Normal (aproksimasi, bukan jaminan eksak) n ≈ 385. Latihan: jika alpha diperketat dari 0,05 ke 0,005 (10 kali lebih ketat), bagaimana n Chebyshev vs Hoeffding berubah? (Chebyshev naik 10x menjadi 20.000; Hoeffding hanya naik ~1,6x menjadi 1.198!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh pada eps = 0,05, alpha = 0,02, [0, 1]: Chebyshev n ≥ 5.000; Hoeffding n ≥ 922; CLT Normal (aproksimasi, bukan jaminan eksak) n ≈ 542. Latihan: jika alpha diperketat dari 0,02 ke 0,002 (10 kali lebih ketat), bagaimana n Chebyshev vs Hoeffding berubah? (Chebyshev naik 10x menjadi 50.000; Hoeffding hanya naik ~1,5x menjadi 1.382!).</p>
   <h4>Batas Cakupan</h4><p>Terlihat jelas mengapa batas eksponensial sangat unggul pada target tingkat kepercayaan tinggi.</p>
   <h4>Keterkaitan</h4><p>Dipakai langsung pada Bab 17 (Ketidaksetaraan dan rancangan).</p>
   <h4>Kesalahan umum</h4><p>Memakai rumus Hoeffding untuk peubah yang tidak terbatas di [a, b].</p>
@@ -1066,10 +1066,10 @@
   <p><strong>Catatan:</strong> Menentukan ukuran sampel inspeksi acak n agar rata-rata cacat lot berada dalam toleransi eps dari populasi tanpa asumsi Normal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memilih antara ukuran sampel Chebyshev dan Hoeffding untuk inspeksi lot produk terbatas.</p>
-  <h4>Poin bahasan</h4><p>Skor mutu produk X_i dalam [0, 1]; toleransi eps = 0,05; kepercayaan 95% (alpha = 0,05); perbandingan biaya inspeksi.</p>
+  <h4>Poin bahasan</h4><p>Skor mutu produk X_i dalam [0, 1]; toleransi eps = 0,03; kepercayaan 95% (alpha = 0,05); perbandingan biaya inspeksi.</p>
   <h4>Definisi &amp; notasi</h4><p>Dengan inspeksi bebas pada skor terbatas [0, 1], Hoeffding menjamin P(|X-bar_n - mu| ≥ eps) ≤ 2 exp(-2 n eps^2) [S2, Sec. 10.1].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan biaya sampel Chebyshev (2.000 unit) vs Hoeffding (738 unit) saat merencanakan protokol inspeksi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah lot 100.000 unit diinspeksi untuk memastikan rata-rata skor cacat dalam [0, 1] meleset paling banyak eps = 0,05 dengan risiko salah ≤ 5%. Protokol Hoeffding membutuhkan n = 738 sampel (menghemat 1.262 uji destruktif dibanding Chebyshev 2.000 sampel!). Latihan: bila risiko diperketat menjadi alpha = 0,01 (kepercayaan 99%), hitung n Hoeffding (hasil: ln(200)/0,005 = 1.060 sampel).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan biaya sampel Chebyshev (5.556 unit) vs Hoeffding (2.050 unit) saat merencanakan protokol inspeksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sebuah lot 100.000 unit diinspeksi untuk memastikan rata-rata skor cacat dalam [0, 1] meleset paling banyak eps = 0,03 dengan risiko salah ≤ 5%. Protokol Hoeffding membutuhkan n = 2.050 sampel (menghemat 3.506 uji destruktif dibanding Chebyshev 5.556 sampel!). Latihan: bila risiko diperketat menjadi alpha = 0,01 (kepercayaan 99%), hitung n Hoeffding (hasil: ln(200)/0,0018 = 2.944 sampel).</p>
   <h4>Batas Cakupan</h4><p>Untuk lot kecil tanpa pengembalian, koreksi faktor populasi hingga memberi hasil lebih tajam lagi.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 10D ke keputusan penghematan biaya nyata.</p>
   <h4>Kesalahan umum</h4><p>Memakai rumus Normal 385 unit lalu mengklaim itu adalah jaminan eksak bebas-sebaran.</p>
