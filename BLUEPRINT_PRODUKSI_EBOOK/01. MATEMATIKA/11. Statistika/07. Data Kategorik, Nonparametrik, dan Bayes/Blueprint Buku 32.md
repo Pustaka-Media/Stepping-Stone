@@ -76,7 +76,7 @@
   <p>Tidak menurunkan sifat integral Lebesgue; fokus pada bentuk operasional proporsi dan normalisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Dipergunakan ulang pada seluruh model sekawan di Bab 5–7.</p>
+  <p>Dipergunakan ulang pada seluruh model sekawan di Bab 5–7. Rujukan utama: (Gelman et al., 2013; McElreath, 2020).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa membagi kernel dengan p(y) sehingga menyebut nilai kepadatan posterior melebihi 1 sebagai peluang.</p>
@@ -609,13 +609,13 @@
   <p>1. Plot prior dan likelihood pada sumbu parameter θ yang sama. 2. Identifikasi wilayah tumpang tindih keduanya. 3. Periksa apakah pusat posterior berada di antara kedua puncak. 4. Hitung ukuran penyusutan (shrinkage) dari data ke prior.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Prior Beta(2,8) berpusat di 0,20; data 6/20 berpusat di 0,30; posterior Beta(8,22) berpusat di 0,267 — tepat di antara 0,20 dan 0,30. Latihan: hitung bobot w data pada contoh ini (20/(10+20)=0,667).</p>
+  <p>Pada kampanye iklan daring, prior Beta(3,12) berpusat di 0,200; data klik 12/40 berpusat di 0,300; posterior Beta(15,40) berpusat di 0,273 — tepat di antara 0,200 dan 0,300. Latihan: hitung bobot data w pada contoh ini (40/(15+40)=0,727).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fenomena multi-modal non-konveks hanya disinggung singkat sebagai motivasi komputasi lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2–3 menuju contoh analitik Bab 5–7.</p>
+  <p>Menghubungkan Bab 2–3 menuju contoh analitik Bab 5–7. Rujukan utama: (Gelman et al., 2013).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira rerata posterior harus selalu tepat berada di tengah-tengah antara rerata prior dan proporsi sampel.</p>
@@ -720,13 +720,13 @@
   <p>1. Cek jumlah bobot posterior ≈ 1,0000. 2. Cek apakah nilai parameter melanggar domain. 3. Bandingkan dengan rumus Beta-Binomial bila prior sekawan dipakai. 4. Tingkatkan G bila kurva tampak patah-patah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada contoh k=6, n=20 dengan prior Beta(2,8), hasil grid G=200 memberi rerata 0,267 — tepat cocok dengan rumus eksak 8/30. Latihan: deteksi mengapa kisi θ ∈ [0, 1] dengan G=10 gagal pada n=1000, k=500.</p>
+  <p>Pada uji daya tahan baterai dengan prior Beta(2,18) dan temuan gagal awal k=4 dari n=25, hasil grid G=200 memberi rerata 0,133 — tepat cocok dengan rumus eksak 6/45. Latihan: deteksi mengapa kisi θ ∈ [0, 1] dengan G=10 gagal pada n=1000, k=500.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuktian formal konvergensi kuadratur Gauss.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi langkah audit hitung sebelum merangkum posterior pada Bab 8.</p>
+  <p>Menjadi langkah audit hitung sebelum merangkum posterior pada Bab 8. Rujukan utama: (Gelman et al., 2013; McElreath, 2020).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil grid tanpa pernah mengecek apakah puncak posterior jatuh tepat di ujung batas kisi.</p>
@@ -956,7 +956,7 @@
   <p>Hanya mencakup satu parameter skalar; prior konjugat multivariat Normal-Wishart berada di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5 dan mengantar langsung ke pembahasan penuh Beta-Binomial di Bab 6.</p>
+  <p>Menutup Bab 5 dan mengantar langsung ke pembahasan penuh Beta-Binomial di Bab 6. Rujukan utama: (Gelman et al., 2013).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa menambahkan +1 saat membaca parameter α dari pangkat λ^{α−1} pada distribusi Gamma.</p>
@@ -1155,6 +1155,32 @@
 
   </details>
 
+
+  <details>
+  <summary><h3>F. Pemilihan prior Beta berbasis kuantil dan keyakinan pakar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini melatih penerjemahan penilaian kuantil dari pakar domain menjadi parameter bentuk (α, β) distribusi prior Beta sebelum data diamati.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan pasangan parameter prior Beta(α, β) yang konsisten dengan median atau persentil atas yang dinyatakan pakar.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan pendekatan rerata-konsentrasi versus pencocokan kuantil</li>
+    <li>Pemeriksaan peluang ekor atas sebagai uji kewajaran prior (prior predictive check)</li>
+    <li>Perbandingan keketatan Beta(2,6), Beta(2.5,7.5), dan Beta(3,9) pada rerata sama 0,25</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pencocokan kuantil mencari (α, β) sehingga CDF Beta memenuhi F(q₁; α, β) ≈ p₁ dan F(q₂; α, β) ≈ p₂, dengan ukuran contoh efektif n₀ = α + β (Gelman et al., 2013).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kumpulkan dua target dari pakar: misalnya titik pusat sekitar 0,25 dan peluang di bawah 0,50 di atas 93%. 2. Pilih kandidat awal dengan rasio α/(α+β) = 0,25. 3. Hitung P(p &lt; 0,50) dan simpangan baku σ = √[αβ / ((α+β)²(α+β+1))]. 4. Sesuaikan n₀ hingga sebaran ekor mencerminkan keyakinan pakar tanpa terlalu kaku.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk rerata 0,25: Beta(2,6) memberi σ = 0,1443 dan P(p &lt; 0,50) = 0,9375; Beta(2.5,7.5) memberi σ = 0,1306 dan P(p &lt; 0,50) = 0,9550; Beta(3,9) memberi σ = 0,1201 dan P(p &lt; 0,50) = 0,9673. Latihan: pilih prior paling sesuai jika seorang analis vaksin meyakini peluang kejadian ikutan tidak mungkin melampaui 0,50 (≈96–97% yakin).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan dibatasi pada prior Beta tunggal untuk satu proporsi; elisitasi prior multivariat Dirichlet dan model hierarki dibahas pada buku lanjut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat pemilihan prior pada Bab 2 dan langsung dipakai saat menetapkan sensitivitas prior pada Bab 19 (Gelman et al., 2013; McElreath, 2020).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih prior Beta terlalu besar (misalnya Beta(50,150)) hanya karena cocok dengan rerata tanpa memeriksa bahwa bobot semunya akan menenggelamkan data lapangan berukuran kecil.</p>
+  </details>
 </details>
 
 <details>
@@ -1923,6 +1949,32 @@
 
   </details>
 
+
+  <details>
+  <summary><h3>F. Prediksi jumlah kejadian cacahan Poisson dengan posterior Gamma</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menurunkan dan menerapkan distribusi prediktif posterior Binomial Negatif untuk memprakirakan jumlah kejadian pada jendela paparan baru.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung rerata, simpangan baku, dan peluang jumlah kejadian masa depan Ỹ dari model Gamma-Poisson beserta ketidakpastian parameter laju λ.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Peran ketidakpastian parameter λ dalam melebarkan ragam prediksi</li>
+    <li>Bentuk analitik distribusi prediktif Binomial Negatif untuk durasi paparan baru t</li>
+    <li>Pengambilan keputusan kapasitas layanan dari peluang ekor atas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika posterior laju adalah λ | y ~ Gamma(α₁, β₁) dengan laju β₁, maka jumlah kejadian masa depan Ỹ pada jendela waktu t mengikuti distribusi Binomial Negatif dengan rerata E[Ỹ] = α₁·t / β₁ dan ragam Var(Ỹ) = α₁·t·(β₁ + t) / β₁² (Gelman et al., 2013).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Perbarui prior Gamma(α₀, β₀) dengan total kejadian Σy selama n satuan waktu menjadi Gamma(α₀ + Σy, β₀ + n). 2. Tetapkan panjang jendela prediksi t. 3. Hitung E[Ỹ], Var(Ỹ), dan peluang titik P(Ỹ = k) = C(α₁ + k − 1, k) · [β₁/(β₁ + t)]^α₁ · [t/(β₁ + t)]^k. 4. Bandingkan ragamnya dengan Poisson tunggal agar terlihat kontribusi ketidakpastian λ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Call center menerima Σy = 18 panggilan dalam n = 6 jam dengan prior Gamma(2,1), sehingga posterior λ ~ Gamma(20,7) (rerata 2,8571/jam). Untuk jendela baru t = 2 jam: E[Ỹ] = 5,7143 panggilan, Var(Ỹ) = 7,3469 (σ = 2,7105), dengan P(Ỹ = 0) = 0,0066, P(Ỹ = 5) = 0,1512, P(Ỹ = 6) = 0,1400, dan P(Ỹ = 10) = 0,0386. Latihan: hitung ulang E[Ỹ] dan σ jika jendela pengamatan diperpanjang menjadi t = 4 jam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk kejadian independen dengan laju konstan (tanpa efek musiman atau lonjakan jam sibuk).</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi prediksi Beta-Binomial pada awal Bab 10 serta terhubung dengan pasangan sekawan Gamma-Poisson pada Bab 5 (Gelman et al., 2013).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan rerata posterior λ̂ ke rumus Poisson secara langsung sehingga mengabaikan ragam estimasi dan menghasilkan rentang prediksi terlalu sempit.</p>
+  </details>
 </details>
 
 <details>
@@ -2153,7 +2205,7 @@
   <p>Tidak mengulas meta-analisis tes diagnostik multivariat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguatkan kembali hukum Bayes dasar Bab 1.</p>
+  <p>Menguatkan kembali hukum Bayes dasar Bab 1. Rujukan utama: (McElreath, 2020).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan produk '95% pasti cacat' hanya karena alat deteksi berakurasi 95% berbunyi.</p>
@@ -2383,7 +2435,7 @@
   <p>Tidak memasukkan bobot waktu peluruhan (discounting) bagi data lama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkuat pemahaman sifat koherensi Subbab 1.C.</p>
+  <p>Memperkuat pemahaman sifat koherensi Subbab 1.C. Rujukan utama: (Gelman et al., 2013).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan kembali prior awal Beta(1,3) di tiap gelombang alih-alih posterior gelombang sebelumnya.</p>
@@ -2732,7 +2784,7 @@
   <p>Tabel rencana sampling MIL-STD-105E klasik tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 6 dalam rantai pasok nyata.</p>
+  <p>Mengaplikasikan Bab 6 dalam rantai pasok nyata. Rujukan utama: (Gelman et al., 2013).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menilai pemasok baru hanya dari 3/15=20% mentah tanpa konteks prior atau sebaliknya terlalu percaya pada prior lama.</p>
@@ -2769,7 +2821,7 @@
   <p>Bukan pengganti peta kendali EWMA/CUSUM untuk mendeteksi pergeseran mendadak dalam proses non-stasioner.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguji penerapan Subbab 1.C dan 13.B di lingkungan pabrik.</p>
+  <p>Menguji penerapan Subbab 1.C dan 13.B di lingkungan pabrik. Rujukan utama: (Gelman et al., 2013; McElreath, 2020).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan data shift yang sedang rusak ke rata-rata tahunan besar sehingga menyamarkan lonjakan cacat terbaru.</p>
@@ -3345,7 +3397,7 @@
   <p>Tidak mengulas koreksi jika cacat berkelompok dalam satu jam (overdispersi).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi kelanjutan angka terverifikasi dari Bab 6 dan Bab 8.</p>
+  <p>Menjadi kelanjutan angka terverifikasi dari Bab 6 dan Bab 8. Rujukan utama: (Gelman et al., 2013).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan 'masih aman' hanya karena batas bawah 95% CrI (0,127) sedikit di bawah target 0,15.</p>
@@ -3665,4 +3717,30 @@
   <li>Kass, R. E., &amp; Raftery, A. E. (1995). Bayes Factors. <em>Journal of the American Statistical Association</em>, 90(430), 773–795. https://doi.org/10.1080/01621459.1995.10476572</li>
   <li>McElreath, R. (2020). <em>Statistical Rethinking: A Bayesian Course with Examples in R and Stan</em> (2nd ed.). Chapman &amp; Hall/CRC. ISBN 9780367139919.</li>
 </ul>
+
+  <details>
+  <summary><h3>F. Uji sensitivitas prior pada perbandingan dua proporsi pelanggan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguji seberapa kokoh keputusan bisnis pada eksperimen dua kelompok ketika asumsi prior digeser dari seragam ke skeptis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengevaluasi kestabilan peluang keunggulan P(p_B &gt; p_A | data) dan selang kredibel 95% selisih proporsi Δ = p_B − p_A di bawah tiga pilihan prior berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbandingan prior seragam, informatif lemah, dan skeptis terhadap konversi</li>
+    <li>Cara membedakan kesimpulan yang kokoh dari kesimpulan yang rapuh</li>
+    <li>Menyusun laporan sensitivitas ringkas untuk pemangku kepentingan nonteknis</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua kelompok independen dengan konversi k_A/n_A dan k_B/n_B dimodelkan dengan prior bersama yang setara Beta(α₀, β₀); selisih Δ = p_B − p_A disampel via Monte Carlo (S = 100.000 tarikan, seed = 42) untuk menaksir P(p_B &gt; p_A) dan kuantil 2,5%–97,5% (Gelman et al., 2013; McElreath, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan tiga prior pembanding: seragam Beta(1,1), informatif lemah Beta(2,2), dan skeptis Beta(2,18). 2. Bentuk posterior masing-masing kelompok Beta(α₀ + k, β₀ + n − k). 3. Ambil sampel acak independen p_A dan p_B lalu hitung Δ. 4. Bandingkan P(Δ &gt; 0) dan selang kredibel 95% antar-skenario untuk menilai ketahanan keputusan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Eksperimen retensi: kelompok A = 24/200 (12,0%), kelompok B = 38/200 (19,0%). Hasil simulasi: prior seragam Beta(1,1) memberi P(p_B &gt; p_A) = 0,9725 dan 95% CI [−0,0014; 0,1402]; prior informatif lemah Beta(2,2) memberi 0,9717 dan [−0,0020; 0,1398]; prior skeptis Beta(2,18) memberi 0,9704 dan [−0,0025; 0,1308]. Karena seluruh skenario memberi peluang keunggulan &gt; 97%, arah kesimpulan sangat kokoh. Latihan: uji ulang apabila ukuran sampel diperkecil menjadi 12/100 dan 19/100.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengasumsikan kedua kelompok independen tanpa korelasi lintas pengguna; analisis klaster atau desain hierarki berada di luar cakupan buku pengantar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kajian kasus Bab 19 dengan mengintegrasikan analisis sensitivitas Bab 11 dan interpretasi keputusan berbasis selisih proporsi (Kass &amp; Raftery, 1995; Gelman et al., 2013).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah prior secara selektif hanya setelah melihat data agar peluang keunggulan melampaui ambang keputusan tertentu.</p>
+  </details>
 </details>
