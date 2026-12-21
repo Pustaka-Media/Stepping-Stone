@@ -34,7 +34,7 @@
   <p>E_sel = E_ind - E_ref + E_j, dengan E_j sebagai potensial sambungan cair. Pastikan voltmeter memiliki impedansi masukan sangat tinggi sebelum mencatat E_sel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 25 °C (298,15 K), setiap perubahan satu dekade aktivitas ion monovalen menghasilkan pergeseran teoretis 59.16 mV. Latihan: bandingkan sinyal mV untuk perubahan 10× aktivitas ion monovalen terhadap divalen (29.58 mV).</p>
+  <p>Pada 25 °C (298,15 K), setiap perubahan satu dekade aktivitas ion monovalen menghasilkan pergeseran teoretis 59,16 mV. Latihan: bandingkan sinyal mV untuk perubahan 10× aktivitas ion monovalen terhadap divalen (29,58 mV).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya memetakan prinsip dasar potensiometri pada suhu ruang dalam larutan encer berair; tidak membahas kinetika transfer elektron atau voltametri.</p>
@@ -106,7 +106,7 @@
   <p>Hitung I terlebih dahulu sebelum menaksir γ_i menggunakan persamaan Debye-Hückel diperluas: log10(γ_i) = -0,509 z_i^2 √I / (1 + (a_i/305)√I) pada 25 °C (a_i dalam pm).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 25 °C, koefisien aktivitas H+ (a = 900 pm) turun dari 0.913 pada I = 0,01 M menjadi 0.826 pada I = 0,10 M; sedangkan Ca2+ (a = 600 pm) bernilai 0.676 pada I = 0,01 M. Latihan: hitung selisih pH semu bila γ_H berubah dari 0.913 ke 0.826.</p>
+  <p>Pada 25 °C, koefisien aktivitas H+ (a = 900 pm) turun dari 0,913 pada I = 0,01 M menjadi 0,826 pada I = 0,10 M; sedangkan Ca2+ (a = 600 pm) bernilai 0,676 pada I = 0,01 M. Latihan: hitung selisih pH semu bila γ_H berubah dari 0,913 ke 0,826.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pendekatan Debye-Hückel diperluas berlaku andal hingga I ≈ 0,1 M; untuk air laut atau air garam pekat diperlukan model SIT atau Pitzer.</p>
@@ -142,7 +142,7 @@
   <p>Gunakan potensiometri langsung bila analit tersedia sebagai ion bebas dan matriks terkontrol; pilih titrasi bila ingin menghilangkan galat kekuatan ionik serta koefisien aktivitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Galat ±1 mV pada potensiometri langsung ion monovalen pada 25 °C setara galat relatif ±4.0% aktivitas (ion divalen ±8.1%). Latihan: hitung galat konsentrasi akibat derau ±0,5 mV pada ISE Ca2+.</p>
+  <p>Galat ±1 mV pada potensiometri langsung ion monovalen pada 25 °C setara galat relatif ±4,0% aktivitas (ion divalen ±8,1%). Latihan: hitung galat konsentrasi akibat derau ±0,5 mV pada ISE Ca2+.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Titrasi asam-basa, presipitasi, dan kompleksometri hanya disinggung sebagai pembanding mode; detail stoikiometri titrasi dibahas di Buku 15–17.</p>
@@ -178,7 +178,7 @@
   <p>Verifikasi pembacaan buffer kontrol setelah kalibrasi; lakukan pemeriksaan drift bila pembacaan tidak stabil dalam ±0,2 mV selama 30 detik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kemiringan terukur 60.20 mV/pH pada 25 °C menghasilkan efisiensi 101.8%, masih dalam batas sehat. Latihan: evaluasi elektroda dengan slope 52,1 mV/pH pada 25 °C.</p>
+  <p>Kemiringan terukur 60,20 mV/pH pada 25 °C menghasilkan efisiensi 101,8%, masih dalam batas sehat. Latihan: evaluasi elektroda dengan slope 52,1 mV/pH pada 25 °C.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kriteria terima laboratorium dapat diperketat sesuai SOP akreditasi ISO/IEC 17025 atau regulasi klinik.</p>
@@ -210,7 +210,7 @@
   <ul>
     <li>Hubungan ΔG = -nFE dan ΔG° = -nFE°</li>
     <li>Konvensi tanda IUPAC untuk potensial reduksi standar</li>
-    <li>Arti fisik konstanta Faraday (96.485,33 C/mol)</li>
+    <li>Arti fisik konstanta Faraday (96,485,33 C/mol)</li>
     <li>Keterkaitan E° sel dengan tetapan kesetimbangan K</li>
   </ul>
 
@@ -221,7 +221,7 @@
   <p>Tuliskan kedua setengah reaksi sebagai reduksi → hitung E°_sel = E°_katoda - E°_anoda → konversi ke K menggunakan log10(K) = z E°_sel / 0,05916 pada 25 °C.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk reaksi dengan z = 1 dan E° = +0,222 V pada 25 °C, ΔG° = -21.42 kJ/mol. Latihan: hitung E° untuk reaksi dua elektron dengan ΔG° = -50,0 kJ/mol.</p>
+  <p>Untuk reaksi dengan z = 1 dan E° = +0,222 V pada 25 °C, ΔG° = -21,42 kJ/mol. Latihan: hitung E° untuk reaksi dua elektron dengan ΔG° = -50,0 kJ/mol.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada kondisi termodinamika reversibel dengan arus nol; tidak memasukkan overpotensial kinetik.</p>
@@ -257,7 +257,7 @@
   <p>Gunakan suhu dalam Kelvin (T = t_°C + 273,15) untuk menghitung kemiringan teoretis sebelum membandingkannya dengan hasil kalibrasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kemiringan Nernst ion monovalen: 58.17 mV (20 °C), 59.16 mV (25 °C), 60.15 mV (30 °C), dan 61.54 mV (37 °C, suhu fisiologis). Latihan: hitung kemiringan ion Ca2+ pada 37 °C.</p>
+  <p>Kemiringan Nernst ion monovalen: 58,17 mV (20 °C), 59,16 mV (25 °C), 60,15 mV (30 °C), dan 61,54 mV (37 °C, suhu fisiologis). Latihan: hitung kemiringan ion Ca2+ pada 37 °C.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Asumsi kesetimbangan kimia cepat pada permukaan elektroda; deviasi sub-Nernstian terjadi bila respons lambat atau ada interferensi.</p>
@@ -293,7 +293,7 @@
   <p>Ukur suhu dengan probe Pt100/NTC terkalibrasi di dekat membran; pastikan suhu larutan buffer kalibrasi dekat dengan suhu sampel agar efek termal E° minimal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika elektroda terkalibrasi pada 25 °C (isopotensial pH 7,00) dipakai mengukur sampel pH 4,00 pada 35 °C tanpa ATC, pergeseran kemiringan sebesar 5.95 mV setara galat 0.10 unit pH. Latihan: hitung galat serupa pada pH 10,00 dan suhu 15 °C.</p>
+  <p>Jika elektroda terkalibrasi pada 25 °C (isopotensial pH 7,00) dipakai mengukur sampel pH 4,00 pada 35 °C tanpa ATC, pergeseran kemiringan sebesar 5,95 mV setara galat 0,10 unit pH. Latihan: hitung galat serupa pada pH 10,00 dan suhu 15 °C.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Asumsi titik isopotensial tepat di pH 7,00 hanya akurat untuk elektroda kombinasi simetris; elektroda khusus mungkin berbeda.</p>
@@ -329,7 +329,7 @@
   <p>log10(γ_Cl-) = -A√I / [1 + 1,5(I/m°)^0,5] dengan m° = 1 mol/kg dan A bergantung suhu. Konvensi ini menetapkan pH standar primer pada sel Harned.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada I = 0,01 mol/kg dan 25 °C (A = 0,509), rumus Bates–Guggenheim memberi log10(γ_Cl-) = -0.0443 → γ_Cl- = 0.903. Latihan: hitung γ_Cl- pada I = 0,05 mol/kg.</p>
+  <p>Pada I = 0,01 mol/kg dan 25 °C (A = 0,509), rumus Bates–Guggenheim memberi log10(γ_Cl-) = -0,0443 → γ_Cl- = 0,903. Latihan: hitung γ_Cl- pada I = 0,05 mol/kg.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konvensi Bates–Guggenheim tidak berlaku pada kekuatan ionik di atas 0,1 mol/kg atau pelarut non-air.</p>
@@ -365,7 +365,7 @@
   <p>Susun neraca potensial total membran: E_mem = E_b,luar - E_b,dalam + E_difusi; ketika aktivitas ion dalam membran konstan dan E_difusi stabil, E_mem mengikuti bentuk Nernstian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika rasio aktivitas kation monovalen melintasi antarmuka berubah 100 kali pada 25 °C, Δφ berubah sebesar 118.32 mV. Latihan: hitung Δφ untuk rasio 1:5 pada kation divalen di 25 °C.</p>
+  <p>Jika rasio aktivitas kation monovalen melintasi antarmuka berubah 100 kali pada 25 °C, Δφ berubah sebesar 118,32 mV. Latihan: hitung Δφ untuk rasio 1:5 pada kation divalen di 25 °C.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada kesetimbangan lokal di antarmuka; dinamika difusi ion transien pada waktu awal perendaman dibahas secara kualitatif.</p>
@@ -444,7 +444,7 @@
   <p>Pilih KCl (3,0–3,5 M atau jenuh) untuk sampel umum; ganti dengan jembatan ganda (outer chamber KNO3, NH4NO3, atau NaNO3) bila analit bereaksi dengan Cl- atau K+.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Rasio bilangan angkut K+ dalam KCl encer adalah t_+ = 7,62/(7,62+7,91) = 0.491, sangat dekat 0,500 sehingga faktor (t_+ - t_-) ≈ -0.019. Latihan: hitung t_+ untuk HCl (u_H = 36,3; u_Cl = 7,91).</p>
+  <p>Rasio bilangan angkut K+ dalam KCl encer adalah t_+ = 7,62/(7,62+7,91) = 0,491, sangat dekat 0,500 sehingga faktor (t_+ - t_-) ≈ -0,019. Latihan: hitung t_+ untuk HCl (u_H = 36,3; u_Cl = 7,91).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Persamaan Henderson mengabaikan perbedaan koefisien aktivitas ion tunggal di dalam zona campuran.</p>
@@ -516,7 +516,7 @@
   <p>Gunakan buffer yang kekuatan ioniknya mendekati sampel bila memungkinkan; pada pengukuran pH presisi tinggi, nyatakan komponen ketidakpastian E_j dalam anggaran mutu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 25 °C, RLJP sebesar 1,2 mV menimbulkan bias pH tetap sebesar 0.020 unit pH. Latihan: konversi RLJP maksimum 2,0 mV pada sampel pH rendah menjadi ketidakpastian pH.</p>
+  <p>Pada 25 °C, RLJP sebesar 1,2 mV menimbulkan bias pH tetap sebesar 0,020 unit pH. Latihan: konversi RLJP maksimum 2,0 mV pada sampel pH rendah menjadi ketidakpastian pH.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas praktis ketidakpastian pH dengan sel bertransferensi umumnya tidak dapat lebih baik dari sekitar ±0,02 unit pH akibat RLJP.</p>
@@ -631,7 +631,7 @@
   <p>Pada 25 °C, nilai acuan umum: Ag/AgCl KCl jenuh ≈ +0,197 V; KCl 3,5 M ≈ +0,205 V; KCl 3,0 M ≈ +0,210 V vs. SHE. Pastikan kristal KCl tetap ada di dasar bodi untuk tipe jenuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika KCl 3,0 M (E ≈ +0,210 V) menguap sehingga aktivitas Cl- naik 1,5 kali, potensial bergeser sekitar -10.4 mV. Latihan: hitung perubahan E bila aktivitas Cl- turun dari 3,0 M ke 1,0 M (abaikan perbedaan γ sementara).</p>
+  <p>Jika KCl 3,0 M (E ≈ +0,210 V) menguap sehingga aktivitas Cl- naik 1,5 kali, potensial bergeser sekitar -10,4 mV. Latihan: hitung perubahan E bila aktivitas Cl- turun dari 3,0 M ke 1,0 M (abaikan perbedaan γ sementara).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menguraikan elektrolisis anodisasi kawat perak secara detail; fokus pada performa analitik.</p>
@@ -818,7 +818,7 @@
   <p>Evaluasi nilai offset (E pada pH 7,00) setiap kalibrasi; offset sehat elektroda kombinasi modern berada dalam rentang ±30 mV (lebih baik ±15 mV).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika E_asym bergeser +12 mV akibat penuaan kaca, tanpa kalibrasi ulang pembacaan pH akan bergeser sebesar -0.20 unit pH. Latihan: tafsirkan kondisi elektroda yang menunjukkan offset +48 mV di buffer pH 7,00.</p>
+  <p>Jika E_asym bergeser +12 mV akibat penuaan kaca, tanpa kalibrasi ulang pembacaan pH akan bergeser sebesar -0,20 unit pH. Latihan: tafsirkan kondisi elektroda yang menunjukkan offset +48 mV di buffer pH 7,00.</p>
 
   <h4>Batas Cakupan</h4>
   <p>E_asym bersifat empiris sehingga dikompensasi melalui kalibrasi; tidak diturunkan secara ab-initio.</p>
@@ -1113,7 +1113,7 @@
   <p>Konversi komponen yang masih bersatuan milivolt ke unit pH dengan membagi terhadap kemiringan terukur (|k_cal|), lalu kalikan u_c dengan faktor cakupan k = 2 (~95% kepercayaan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika u_buf = 0,010, u_cal = 0,008, u_T = 0,006, u_RLJP = 0,020, dan u_rep = 0,005 pH, maka u_c = 0.025 pH dan U (k = 2) = ±0.050 pH. Latihan: evaluasi kontributor dominan bila u_RLJP turun menjadi 0,005.</p>
+  <p>Jika u_buf = 0,010, u_cal = 0,008, u_T = 0,006, u_RLJP = 0,020, dan u_rep = 0,005 pH, maka u_c = 0,025 pH dan U (k = 2) = ±0,050 pH. Latihan: evaluasi kontributor dominan bila u_RLJP turun menjadi 0,005.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan ringkas khusus ketidakpastian pH; teori umum GUM JCGM 100:2008 sudah dibahas lengkap di Buku 18.</p>
@@ -1156,7 +1156,7 @@
   <p>Bilas dan celupkan elektroda ke buffer pertama → tunggu stabil → kunci nilai E_1 → bilas → ulangi pada buffer kedua → periksa % slope (target 95%–102%) dan offset (target ±30 mV).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Buffer pH 4.01 memberi E = 168.0 mV dan pH 7.00 memberi E = -12.0 mV → k_cal = 60.20 mV/pH (efisiensi 101.8%). Sampel dengan E = 78.0 mV menghasilkan pH = 5.50. Latihan: hitung pH sampel jika E = 120,0 mV.</p>
+  <p>Buffer pH 4,01 memberi E = 168,0 mV dan pH 7,00 memberi E = -12,0 mV → k_cal = 60,20 mV/pH (efisiensi 101,8%). Sampel dengan E = 78,0 mV menghasilkan pH = 5,50. Latihan: hitung pH sampel jika E = 120,0 mV.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan respons elektroda linear sempurna di dalam rentang kalibrasi.</p>
@@ -1192,7 +1192,7 @@
   <p>Catat mV tiap buffer → bandingkan residual (E_ukur - E_model); bila satu buffer menyimpang &gt; 2 mV (~0,03 pH), periksa kontaminasi atau kedaluwarsa buffer tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada data 3 titik (4,01: 168 mV; 7,00: -12 mV; 10,01: -189 mV), segmen atas memberi kemiringan 58.80 mV/pH versus segmen bawah 60.20 mV/pH. Latihan: tafsirkan selisih slope kedua segmen.</p>
+  <p>Pada data 3 titik (4,01: 168 mV; 7,00: -12 mV; 10,01: -189 mV), segmen atas memberi kemiringan 58,80 mV/pH versus segmen bawah 60,20 mV/pH. Latihan: tafsirkan selisih slope kedua segmen.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kalibrasi lebih dari 5 titik jarang memberi peningkatan berarti karena batas RLJP.</p>
@@ -1343,7 +1343,7 @@
   <p>Periksa rasio R_in / R_sel: untuk galat pembebanan &lt; 0,1%, pastikan R_in ≥ 1000 × R_sel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk R_sel = 500 MΩ: dengan meter R_in = 1 TΩ, tegangan terbaca 0.050% (galat 99.950%); bila R_in = 1 GΩ, tegangan turun menjadi 33.3% (galat 66.7%). Latihan: hitung galat jika elektroda kaca dingin memiliki R_sel = 2 GΩ pada meter 1 TΩ.</p>
+  <p>Untuk R_sel = 500 MΩ: dengan meter R_in = 1 TΩ, tegangan terbaca 99,950% (galat 0,050%); bila R_in = 1 GΩ, tegangan turun menjadi 66,7% (galat 33,3%). Latihan: hitung galat jika elektroda kaca dingin memiliki R_sel = 2 GΩ pada meter 1 TΩ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya memodelkan rangkaian pembagi resistif DC; efek kapasitansi kabel terhadap kecepatan respons dibahas singkat di 8C.</p>
@@ -1566,7 +1566,7 @@
   <p>Hitung galat relatif akibat interferen B (saat z_A = z_B): %galat ≈ 100% × K^pot_AB × (a_B / a_A). Jaga agar suku ini &lt; 1% untuk analisis kuantitatif teliti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk ISE NO3- dengan K^pot_(NO3-,Cl-) = 6.0e-03, pada a_NO3- = 1,0×10^-4 M dan a_Cl- = 1,0×10^-2 M, galat positif konsentrasi mencapai 60% (pergeseran potensial -12.1 mV). Latihan: hitung aktivitas maksimum Cl- agar galat pengukuran NO3- tetap ≤ 5%.</p>
+  <p>Untuk ISE NO3- dengan K^pot_(NO3-,Cl-) = 6.0e-03, pada a_NO3- = 1,0×10^-4 M dan a_Cl- = 1,0×10^-2 M, galat positif konsentrasi mencapai 60% (pergeseran potensial -12,1 mV). Latihan: hitung aktivitas maksimum Cl- agar galat pengukuran NO3- tetap ≤ 5%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Persamaan Nikolsky-Eisenman hanya berlaku ketat bila z_A = z_B dan respons terhadap kedua ion bersifat Nernstian.</p>
@@ -1976,7 +1976,7 @@
   <p>Pastikan V_s ≤ 1%–5% dari V_0 dan c_s cukup pekat sehingga ΔE berada di rentang optimal 15–30 mV (setara peningkatan konsentrasi ~2–3×).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sampel fluorida V_0 = 50,0 mL memberi E_1 = 45,0 mV. Penambahan V_s = 1,0 mL standar c_s = 100 mg/L menggeser sinyal ke E_2 = 28,5 mV (ΔE = -16.5 mV). Dengan S = -58.5 mV/dekade, c_x = 2.10 mg/L. Latihan: hitung c_x jika spike V_s = 2,0 mL memberi ΔE = -22,5 mV (hasil acuan 2.63 mg/L).</p>
+  <p>Sampel fluorida V_0 = 50,0 mL memberi E_1 = 45,0 mV. Penambahan V_s = 1,0 mL standar c_s = 100 mg/L menggeser sinyal ke E_2 = 28,5 mV (ΔE = -16,5 mV). Dengan S = -58,5 mV/dekade, c_x = 2,10 mg/L. Latihan: hitung c_x jika spike V_s = 2,0 mL memberi ΔE = -22,5 mV (hasil acuan 2,63 mg/L).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya valid bila seluruh analit berada pada rentang linear dan kemiringan S diketahui akurat.</p>
@@ -2084,7 +2084,7 @@
   <p>Verifikasi rutin dengan mengukur larutan kontrol independen dan sampel ber-spike; dokumentasikan % recovery dan keterulangan (RSD).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan |S| = 58,5 mV/dekade, ketidakpastian tegangan u(E) = 0,5 mV menghasilkan ketidakpastian relatif konsentrasi u_rel(c) ≈ 2.0%. Latihan: hitung u_rel(c) bila u(E) = 1,0 mV pada ISE divalen (S = 29,2 mV/dekade).</p>
+  <p>Dengan |S| = 58,5 mV/dekade, ketidakpastian tegangan u(E) = 0,5 mV menghasilkan ketidakpastian relatif konsentrasi u_rel(c) ≈ 2,0%. Latihan: hitung u_rel(c) bila u(E) = 1,0 mV pada ISE divalen (S = 29,2 mV/dekade).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan ringkas khusus kinerja ISE; protokol validasi penuh ada di Buku 18.</p>
@@ -2127,7 +2127,7 @@
   <p>Gunakan kurva kalibrasi 4–5 titik (misalnya 0,1; 0,5; 1,0; 5,0; 10,0 mg/L F-) yang seluruhnya dicampur TISAB dengan rasio seragam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 25 °C, kenaikan konsentrasi fluorida dari 0,10 mg/L ke 10,0 mg/L (2 dekade) menurunkan potensial teoretis sebesar 118.32 mV. Latihan: taksir selisih mV antara air minum 0,7 mg/L dan 1,5 mg/L F-.</p>
+  <p>Pada 25 °C, kenaikan konsentrasi fluorida dari 0,10 mg/L ke 10,0 mg/L (2 dekade) menurunkan potensial teoretis sebesar 118,32 mV. Latihan: taksir selisih mV antara air minum 0,7 mg/L dan 1,5 mg/L F-.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya mengukur ion F- bebas dalam larutan; senyawa fluorida kovalen atau kompleks kuat harus didekompleksasi lebih dulu.</p>
@@ -2199,7 +2199,7 @@
   <p>Selalu ukur pH campuran sampel + TISAB untuk memastikan berada tepat di pita 5,0–5,5 sebelum membaca potensial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada pH 3,17, tepat 50% fluorida berada sebagai HF dan 50% sebagai F-; pada pH 5,20, rasio [F-]/[HF] = 10^(5,20-3,17) = 107.2:1 (99.1% bebas). Latihan: hitung fraksi F- bebas pada pH 2,0.</p>
+  <p>Pada pH 3,17, tepat 50% fluorida berada sebagai HF dan 50% sebagai F-; pada pH 5,20, rasio [F-]/[HF] = 10^(5,20-3,17) = 107,2:1 (99,1% bebas). Latihan: hitung fraksi F- bebas pada pH 2,0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Efek kompleksasi dengan Ca2+ atau Mg2+ jauh lebih lemah dibanding Al3+, namun tetap perlu dicek pada air sadah ekstrem.</p>
@@ -2302,7 +2302,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Membran PVC dengan garam amonium kuaterner / ionofor nitrat</li>
-    <li>Rentang linier praktis 10^-5 hingga 1 M (~0,6–62.000 mg/L NO3-)</li>
+    <li>Rentang linier praktis 10^-5 hingga 1 M (~0,6–62,000 mg/L NO3-)</li>
     <li>Urutan interferensi anion lipofilik (deret Hofmeister): ClO4- &gt; I- &gt; ClO3- &gt; Br- &gt; NO2- &gt; Cl-</li>
     <li>Kebutuhan jembatan ganda bebas nitrat (NH4)2SO4</li>
   </ul>
@@ -2314,7 +2314,7 @@
   <p>Gunakan elektroda referensi jembatan ganda yang ruang luarnya diisi (NH4)2SO4 2 M atau Na2SO4 agar ion NO3- dari elektrolit luar tidak merembes ke sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Batas air minum US EPA sebesar 10 mg/L NO3--N setara dengan 44.3 mg/L ion NO3-. Latihan: hitung rasio konversi bila suatu laporan lingkungan mencantumkan 45 mg/L NO3-.</p>
+  <p>Batas air minum US EPA sebesar 10 mg/L NO3--N setara dengan 44,3 mg/L ion NO3-. Latihan: hitung rasio konversi bila suatu laporan lingkungan mencantumkan 45 mg/L NO3-.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada ion nitrat bebas; nitrit (NO2-) dan nitrogen organik total memerlukan metode terpisah.</p>
@@ -2386,7 +2386,7 @@
   <p>Jaga pH sampel pada jendela aman 5,5–9,0 dan tambahkan KCl sebagai ISA (rasio 1:50) untuk menyamakan kekuatan ionik standar dan sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 25 °C, kemiringan divalen adalah +29.58 mV/dekade. Galat pembacaan potensial +1,0 mV menaikkan nilai Ca2+ terukur sebesar 8.1%. Latihan: hitung perubahan mV ketika [Ca2+] naik dari 1,0 mmol/L menjadi 2,0 mmol/L.</p>
+  <p>Pada 25 °C, kemiringan divalen adalah +29,58 mV/dekade. Galat pembacaan potensial +1,0 mV menaikkan nilai Ca2+ terukur sebesar 8,1%. Latihan: hitung perubahan mV ketika [Ca2+] naik dari 1,0 mmol/L menjadi 2,0 mmol/L.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya membaca Ca2+ bebas; kalsium yang terikat protein (albumin), sitrat, atau EDTA tidak terdeteksi langsung.</p>
@@ -2501,7 +2501,7 @@
   <p>Segera tutup spuit berheparin tanpa gelembung udara dan ukur sampel darah sesegera mungkin (&lt; 15–30 menit) pada suhu terkendali 37,0 °C.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 37 °C (kemiringan Nernst 61.54 mV/pH), pH darah dengan HCO3- = 24 mmol/L dan pCO2 = 40 mmHg adalah pH = 6,10 + log10(24/(0,03×40)) = 7.40. Latihan: hitung perubahan pH bila pCO2 naik ke 60 mmHg.</p>
+  <p>Pada 37 °C (kemiringan Nernst 61,54 mV/pH), pH darah dengan HCO3- = 24 mmol/L dan pCO2 = 40 mmHg adalah pH = 6,10 + log10(24/(0,03×40)) = 7,40. Latihan: hitung perubahan pH bila pCO2 naik ke 60 mmHg.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Interpretasi klinis medis lengkap berada di luar cakupan buku kimia analitik ini.</p>
@@ -2573,7 +2573,7 @@
   <p>Gunakan antikoagulan lithium heparin terkalibrasi (balanced heparin) dalam volume penuh agar ion Ca2+ tidak terkelasi oleh kelebihan heparin.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika kalsium total serum adalah 2.40 mmol/L, perkiraan awal kalsium terionisasi sekitar 1.15 mmol/L (bergantung pH dan kadar albumin). Latihan: prediksi arah perubahan iCa bila spuit darah terbuka menyebabkan pH naik dari 7,40 ke 7,60.</p>
+  <p>Jika kalsium total serum adalah 2,40 mmol/L, perkiraan awal kalsium terionisasi sekitar 1,15 mmol/L (bergantung pH dan kadar albumin). Latihan: prediksi arah perubahan iCa bila spuit darah terbuka menyebabkan pH naik dari 7,40 ke 7,60.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rumus koreksi albumin untuk kalsium total tidak dibahas mendalam karena ISE mengukur iCa langsung.</p>
@@ -2609,7 +2609,7 @@
   <p>Pastikan tidak ada gelembung mikro pada film bikarbonat internal dan lakukan kalibrasi dua titik memakai gas bersertifikat (misalnya 5% dan 10% CO2).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 37 °C, kenaikan pCO2 dua kali lipat (misal 40 ke 80 mmHg) menurunkan pH film internal sekitar 0,30 unit dan menggeser potensial sekitar 18.5 mV. Latihan: sebutkan penyebab melambatnya respons sensor Severinghaus.</p>
+  <p>Pada 37 °C, kenaikan pCO2 dua kali lipat (misal 40 ke 80 mmHg) menurunkan pH film internal sekitar 0,30 unit dan menggeser potensial sekitar 18,5 mV. Latihan: sebutkan penyebab melambatnya respons sensor Severinghaus.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Elektroda Clark (pO2) berbasis amperometri berada di luar cakupan potensiometri (dibahas pada Buku 20).</p>
@@ -2947,7 +2947,7 @@
   <p>Susun tabel V, E, V_rata = (V_i+V_{i+1})/2, ΔE/ΔV, lalu Δ(ΔE/ΔV)/ΔV_rata; gunakan interpolasi linear di sekitar tanda berubah positif→negatif untuk memperoleh V_ep.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk data V = [9,8; 9,9; 10,0; 10,1; 10,2] mL dan E = [150; 175; 265; 345; 370] mV, didapat dE/dV = [250; 900; 800; 250] mV/mL dan d^2E/dV^2 = [+6500; -1000; -5500] pada V = [9,90; 10,00; 10,10] mL → interpolasi nol memberi V_ep = 9.987 mL. Latihan: tafsirkan mengapa kurva asimetris memberi sedikit bias antara infleksi dan titik ekivalen.</p>
+  <p>Untuk data V = [9,8; 9,9; 10,0; 10,1; 10,2] mL dan E = [150; 175; 265; 345; 370] mV, didapat dE/dV = [250; 900; 800; 250] mV/mL dan d^2E/dV^2 = [+6500; -1000; -5500] pada V = [9,90; 10,00; 10,10] mL → interpolasi nol memberi V_ep = 9,987 mL. Latihan: tafsirkan mengapa kurva asimetris memberi sedikit bias antara infleksi dan titik ekivalen.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Metode turunan paling akurat untuk lonjakan curam (K_reaksi besar) dan data berderau rendah.</p>
@@ -3140,7 +3140,7 @@
   <p>Meninjau aspek sensor analitik; regulasi perangkat medis tidak dibahas mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 10F dan Bab 14. Sumber: Literatur review sensor potensiometri modern &amp; IUPAC (2019).</p>
+  <p>Menghubungkan Bab 10F dan Bab 14. Sumber: Bobacka, Ivaska, &amp; Lewenstam (2008), <em>Chemical Reviews</em> 108(2), 329–351; serta rekomendasi terminologi elektroanalitik IUPAC (2019).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan kadar elektrolit keringat sama persis dengan kadar elektrolit serum darah.</p>
@@ -3212,7 +3212,7 @@
   <p>Bersifat pengenalan tren riset; bukan standar uji regulasi wajib.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi opsi POC di samping SPE (17A). Sumber: Literatur sensor elektroanalitik modern.</p>
+  <p>Melengkapi opsi POC di samping SPE (17A). Sumber: Novell, Parrilla, Crespo, Rius, &amp; Andrade (2012), <em>Analytical Chemistry</em> 84(11), 4695–4702.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengharapkan akurasi setingkat NIST ±0,005 pH dari sensor kertas skrining sekali pakai.</p>
@@ -3363,7 +3363,7 @@
   <p>Tidak menguraikan regulasi mikrobiologi pangan secara menyeluruh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendukung Bab 3C (desain diafragma) dan Bab 14E (pembersihan protein). Sumber: manual aplikasi pangan &amp; Skoog dkk. (2021) Edisi ke-10.</p>
+  <p>Mendukung Bab 3C (desain diafragma) dan Bab 14E (pembersihan protein). Sumber: Skoog, West, Holler, &amp; Crouch (2021), <em>Fundamentals of Analytical Chemistry</em> Edisi ke-10, Bab 21; serta prosedur uji pH pangan AOAC Official Methods.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Merendam bohlam kaca dalam asam sulfat pekat atau menggosoknya dengan sabut gosok untuk menghilangkan kerak keju.</p>
@@ -3393,7 +3393,7 @@
   <p>Biarkan sampel dan elektroda mencapai keseimbangan suhu yang sama sebelum mengunci pembacaan; untuk suhu tinggi rutin, gunakan elektroda khusus berformulasi suhu tinggi dan kalibrasi dekat suhu operasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 5 °C (278,15 K), kemiringan Nernst turun ke 55.19 mV/pH, sedangkan pada 60 °C (333,15 K) naik ke 66.10 mV/pH. Latihan: perkirakan waktu penyesuaian bila elektroda hangat 25 °C langsung dicelupkan ke tangki dingin 4 °C.</p>
+  <p>Pada 5 °C (278,15 K), kemiringan Nernst turun ke 55,19 mV/pH, sedangkan pada 60 °C (333,15 K) naik ke 66,10 mV/pH. Latihan: perkirakan waktu penyesuaian bila elektroda hangat 25 °C langsung dicelupkan ke tangki dingin 4 °C.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada tekanan atmosfer normal; sterilisasi autoklaf (121 °C) memerlukan probe bertekanan khusus.</p>
@@ -3514,7 +3514,7 @@
   <p>Tindakan perbaikan terbatas pada prosedur aman pengguna tanpa membongkar segel permanen pabrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendukung operasional harian di seluruh laboratorium. Sumber: panduan teknis elektroda kombinasi &amp; Buck dkk. (2002).</p>
+  <p>Mendukung operasional harian di seluruh laboratorium. Sumber: Buck dkk. (2002), <em>Pure and Applied Chemistry</em> 74(11), 2169–2200; serta Skoog, West, Holler, &amp; Crouch (2021), Edisi ke-10, Bab 21.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengocok terlalu keras elektroda hingga bohlam menghantam dinding gelas kimia atau memanaskan elektroda dengan api.</p>
@@ -3550,7 +3550,7 @@
   <p>Penggunaan larutan regenerasi HF sangat encer tidak direkomendasikan untuk laboratorium rutin karena risiko keselamatan dan kerusakan permanen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambung Bab 5E dan Bab 18C. Sumber: manual pemeliharaan elektroda standar.</p>
+  <p>Menyambung Bab 5E dan Bab 18C. Sumber: Skoog, West, Holler, &amp; Crouch (2021), <em>Fundamentals of Analytical Chemistry</em> Edisi ke-10, Bab 21.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Merendam seluruh elektroda bermembran PVC ke dalam HCl pekat atau aseton.</p>
@@ -3622,7 +3622,7 @@
   <p>Tidak menguraikan tata cara perizinan hukum pengelolaan limbah B3 secara spesifik per daerah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup siklus hidup instrumen dari Bab 1 hingga pemeliharaan. Sumber: Skoog dkk. (2021) Edisi ke-10; panduan keselamatan laboratorium standar.</p>
+  <p>Menutup siklus hidup instrumen dari Bab 1 hingga pemeliharaan. Sumber: Skoog dkk. (2021) Edisi ke-10; National Research Council (2011), <em>Prudent Practices in the Laboratory: Handling and Management of Chemical Hazards</em> (Updated Version).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuang pecahan elektroda kalomel atau limbah larutan standar fluorida/nitrat pekat langsung ke saluran air biasa.</p>
@@ -3773,7 +3773,7 @@
   <p>Terbatas pada aspek metrologi kimia klinik; diagnosis penyakit pasien bukan ranah buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 1C dan Bab 14B. Sumber: prinsip baku kimia klinik &amp; IUPAC (1994).</p>
+  <p>Mengintegrasikan Bab 1C dan Bab 14B. Sumber: Rifai, Horvath, &amp; Wittwer (2018), <em>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics</em> Edisi ke-6; serta Buck &amp; Lindner (1994), <em>Pure and Applied Chemistry</em> 66(12), 2527–2536.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil indirect ISE pada sampel sangat keruh/lipemik tanpa memverifikasi dengan direct ISE.</p>
@@ -3882,7 +3882,7 @@
   <p>Lakukan audit dimensi dan tanda fisik setiap kali menghitung: kenaikan konsentrasi kation harus menaikkan E, kenaikan konsentrasi anion (termasuk naiknya [H+] = turunnya pH) harus menggeser E sesuai tanda yang benar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Cek cepat 25 °C: kemiringan ion monovalen = ±59.16 mV/dekade; ion divalen = ±29.58 mV/dekade; konversi 1 mV pada monovalen ≈ 4.0% perubahan aktivitas. Latihan: uji pemahaman tanda pada persamaan penambahan baku fluorida.</p>
+  <p>Cek cepat 25 °C: kemiringan ion monovalen = ±59,16 mV/dekade; ion divalen = ±29,58 mV/dekade; konversi 1 mV pada monovalen ≈ 4,0% perubahan aktivitas. Latihan: uji pemahaman tanda pada persamaan penambahan baku fluorida.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukan pengganti penurunan matematis lengkap di Bab 2, 9, dan 11.</p>
