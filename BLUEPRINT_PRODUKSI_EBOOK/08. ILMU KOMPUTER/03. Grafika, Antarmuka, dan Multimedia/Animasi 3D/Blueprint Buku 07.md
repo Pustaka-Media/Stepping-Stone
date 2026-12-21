@@ -221,7 +221,7 @@
 <h4>Poin bahasan</h4>
 <p>Untuk transformasi rigid murni (rotasi dan translasi saja), N = R sehingga tidak memerlukan invers matriks.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Jika skala tak seragam S(2, 1, 1) dipakai langsung pada n = (1, 1, 0), normal ikut memanjang di sumbu X dan tidak lagi tegak lurus permukaan.</p>
+<p>Vektor normal permukaan n dan vektor singgung u memenuhi sifat ortogonalitas n^T · u = 0. Normal matrix N = (M_{3x3}^{-1})^T adalah invers-transpose dari submatriks linier 3×3 transformasi M yang menjaga n' = N · n tetap tegak lurus setelah skala non-seragam.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Vektor singgung (tangent) u ditransformasikan oleh M_3x3, sedangkan normal n wajib mempertahankan syarat ortogonalitas n^T * u = 0.</li>
@@ -276,9 +276,9 @@
 <li>Breakdown mengatur bagaimana tubuh atau objek berpindah dari satu extreme ke extreme berikutnya (busur gerak, urutan ayunan).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>In-between adalah frame pengisi di antara key/breakdown yang sering dihasilkan interpolasi komputer atau dipoles manual.</p>
+<p>Key pose: pose bercerita utama pada momen penting. Extreme: pose batas terjauh atau titik balik arah gerak. Breakdown: pose penghubung pembentuk arc serta bobot di antara dua Extreme. In-between: frame pengisi yang mengatur kepadatan spacing.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Key pose mendefinisikan momen penceritaan atau perubahan keadaan paling penting.</p>
+<p>Urutan blocking standar: (1) kunci seluruh Key pose pada ketukan utama dalam mode Stepped, (2) tambahkan Extreme pembalik arah gerak, (3) sisipkan Breakdown penentu busur dan preferensi waktu, (4) lengkapi In-between sesuai ritme spacing.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada ayunan bandul selama 2 detik (24 FPS, frame 1–49): key/extreme kiri di frame 1 (-40 derajat), extreme kanan di frame 25 (+40 derajat), kembali ke kiri di frame 49 (-40 derajat). Dua breakdown berada di frame 13 (0 derajat, melaju ke kanan) dan frame 37 (0 derajat, melaju ke kiri). Dengan hanya 5 pose berlabel tersebut, seluruh 44 frame sisanya dapat dievaluasi oleh interpolasi kurva (Bab 4). Latihan: tentukan posisi frame key, extreme, dan breakdown untuk piston yang turun cepat (0,3 detik), diam (0,2 detik), lalu naik lambat (0,5 detik) pada 30 FPS.</p>
 <h4>Batas Cakupan</h4>
@@ -350,7 +350,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Setiap keyframe menyimpan pasangan (t, v) serta metadata tangen masuk/keluar dan tipe interpolasi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Dalam glTF 2.0, array input menyimpan timestamp float32 terurut naik, sedangkan output menyimpan nilai vektor/quaternion.</p>
+<p>Rumus estimasi ukuran buffer animasi dense (float32, 4 byte/skalar): memori_byte = N_frame × (4 + N_tulang × F_kanal × 4), dengan F_kanal = 10 untuk TRS (3 posisi + 4 kuaternion + 3 skala). Bandingkan dengan mode sparse yang hanya menyimpan timestamp dan nilai pada keyframe aktif.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Sebuah klip 5 detik (30 FPS = 151 frame) memiliki 10 tulang. Bila setiap tulang menyimpan Translation (3 float), Rotation Quaternion (4 float), dan Scale (3 float) = 10 float (40 byte) per frame, data baked mentah membutuhkan 151 * 10 * 40 = 60.400 byte (~59 KB) ditambah array waktu 151 * 4 = 604 byte (total ~61.004 byte). Jika dikompresi ke 10 keyframe sparse saja, data turun menjadi 10 * 10 * 40 + 40 = 4.040 byte (hemat 93,4%). Latihan: hitung ukuran memori untuk 60 tulang, 30 FPS, durasi 12 detik.</p>
 <h4>Batas Cakupan</h4>
@@ -374,9 +374,9 @@
 <li>Penggunaan tangen datar (flat/clamped) atau pemotongan nilai linear pada kontak mencegah penetrasi geometri.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pola pose blocking: kunci utama (Key), ekstrem pembalik arah (Extreme), dan transisi penghubung (Breakdown) pada indeks frame diskrit.</p>
+<p>Dead hold: pengulangan nilai keyframe identik tanpa variasi sehingga objek tampak beku. Moving hold: penahanan pose dengan variasi mikro 1–3% agar tetap hidup. Drifting/overshoot: pergeseran liar kurva spline di luar nilai yang dimaksud pada rentang tahan.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur: (1) kunci pose Key pada ketukan utama, (2) sisipkan Extreme pembalik arah, (3) tambah Breakdown pembentuk arc, (4) evaluasi siluet pada stepped mode sebelum spline.</p>
+<p>Prosedur mengunci kontak dan menghilangkan drifting: (1) sisipkan keyframe penahan pada frame awal dan akhir rentang hold, (2) setel tipe tangen ke Flat atau Auto Clamped agar turunan kecepatan nol di ujung hold, (3) untuk moving hold tambahkan drift terkendali 1–3% menuju pose akhir.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Tuas mekanis mencapai batas sudut 60 derajat di frame 20 dan harus bertahan hingga frame 36 sebelum kembali. Pada dead hold: frame 20 = 60,0 derajat, frame 36 = 60,0 derajat (tanpa getaran). Pada moving hold bermomentum: frame 20 = 60,0 derajat, frame 24 = 61,2 derajat (overshoot 2%), frame 36 = 60,3 derajat. Perubahan sudut kecil 0,9 derajat dalam 12 frame memberi kesan pegas mekanis tanpa merusak batas. Latihan: gambarkan posisi nilai untuk pintu baja yang memantul 1,5 derajat setelah menutup rapat di frame 15.</p>
 <h4>Batas Cakupan</h4>
@@ -426,12 +426,9 @@
 <li>Keduanya bersifat monoton naik pada [0, 1] sehingga bebas overshoot.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Interpolasi konstan (stepped): nilai f(t) = y_i untuk t_i ≤ t &lt; t_{i+1}; interpolasi linier: f(t) = (1 - u)y_i + u y_{i+1} dengan u ∈ [0, 1].</p>
+<p>Waktu ternormalisasi u = clamp((t - t_0)/(t_1 - t_0), 0, 1) pada interval [t_0, t_1]. Smoothstep S_1(u) memenuhi syarat batas S_1(0)=0, S_1(1)=1, S_1'(0)=S_1'(1)=0; Smootherstep S_2(u) menambahkan S_2''(0)=S_2''(1)=0 untuk kelengkungan nol di kedua ujung.</p>
 <h4>Rumus &amp; prosedur</h4>
-<ul>
-<li>Smoothstep: S(u) = 3u^2 - 2u^3, memiliki turunan nol di u = 0 dan u = 1 (kemiringan awal/akhir nol).</li>
-<li>Smootherstep (Perlin): S2(u) = 6u^5 - 15u^4 + 10u^3, menjamin turunan pertama dan kedua nol di kedua ujung.</li>
-</ul>
+<p>Rumus easing polinomial: Smoothstep S_1(u) = 3u² - 2u³ (kontinuitas C1) dan Smootherstep S_2(u) = 6u⁵ - 15u⁴ + 10u³ (kontinuitas C2). Prosedur: hitung u dari t, evaluasi S_k(u), lalu petakan hasil y = y_0 + (y_1 - y_0) · S_k(u).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Evaluasi pada u = 0,25 untuk transisi dari p0 = 0 ke p1 = 100. Linear: 25,0. Smoothstep: 3(0,0625) - 2(0,015625) = 0,1875 - 0,03125 = 0,15625 -&gt; posisi 15,625. Smootherstep: 6(0,0009765625) - 15(0,00390625) + 10(0,015625) = 0,005859 - 0,058594 + 0,15625 = 0,103516 -&gt; posisi 10,352. Pada u = 0,5 semua bernilai 50. Latihan: hitung nilai Smoothstep dan Smootherstep pada u = 0,75 lalu periksa sifat simetri S(1 - u) = 1 - S(u).</p>
 <h4>Batas Cakupan</h4>
@@ -864,9 +861,9 @@
 <li>Pengecekan arc dilakukan baik dari kamera utama (screen space) maupun tampilan ortografis 3D.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Follow-through: kelanjutan gerak bagian fleksibel setelah induk berhenti; overlapping action: selisih fase (frame lag) antar-sendi berurutan.</p>
+<p>Arc (busur gerak): lintasan lengkung alami ujung anggota tubuh yang berputar di sekitar sendi. Chord (tali busur): jalur lurus pemotong busur yang terjadi akibat interpolasi kartesian linier antara dua posisi ujung, dengan deviasi radius ΔR = R - R · cos(θ/2).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Penambahan 1–2 breakdown pose di tengah lintasan memulihkan kelengkungan busur tanpa perlu mengubah timing.</p>
+<p>Prosedur perbaikan arc: (1) aktifkan motion path pada ujung tangan/kaki di viewport, (2) periksa titik patahan atau garis lurus tali busur (chord) di antara pose ekstrem, (3) sisipkan Breakdown pada titik tengah busur dengan radius R tetap.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Sebuah lengan berpanjang R = 1,0 m berayun dari sudut 0 derajat ke 90 derajat. Posisi awal (1, 0) dan akhir (0, 1). Pada u = 0,5, lintasan busur sebenarnya berada di (cos 45, sin 45) = (0,7071, 0,7071) berjarak 1,0 m dari bahu. Jika kontroler IK digerakkan linear, titik tengah jatuh di (0,5, 0,5) berjarak sqrt(0,5) = 0,7071 m — lengan menyusut 29,3% di tengah gerak! Latihan: hitung persentase pemendekan pada interpolasi linear untuk ayunan 120 derajat.</p>
 <h4>Batas Cakupan</h4>
@@ -946,7 +943,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Root bone diletakkan datar di lantai (0, 0, 0) sebagai induk tertinggi seluruh hierarki deformasi.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur rest pose: (1) posisikan karakter di titik asal (0,0,0) menghadap sumbu depan baku, (2) bentuk T-pose/A-pose simetris, (3) Apply Scale=1 &amp; Rotation=0, (4) simpan inverse bind matrix B_i^{-1}.</p>
+<p>Prosedur penempatan Root Bone: (1) letakkan tulang Root di titik asal dunia (0, 0, 0) menghadap sumbu depan standar tanpa kemiringan, (2) jadikan Hips/Pelvis sebagai anak Root (Keep Offset), (3) untuk root motion pindahkan translasi maju dari Hips ke Root; untuk in-place kunci translasi Root di 0.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Karakter berjalan maju 2,0 m sepanjang sumbu depan (-Z di glTF) dalam 1 detik. Pada mode root motion, root berpindah dari (0, 0, 0) ke (0, 0, -2,0) sementara hips hanya mengayun naik-turun +-0,04 m relatif terhadap root. Pada mode in-place, root tetap di (0, 0, 0) dan kecepatan 2,0 m/s dikendalikan kode mesin game. Latihan: gambar pohon minimal 5 tulang dari Root ke kedua kaki dan identifikasi mana yang Connected dan mana yang Keep Offset.</p>
 <h4>Batas Cakupan</h4>
