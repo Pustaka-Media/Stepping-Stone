@@ -653,7 +653,7 @@
 
   <details>
   <summary><h3>C. Model Sinyal Kecil AC (r_z) untuk Atenuasi Riak</h3></summary>
-  <p><strong>Catatan:</strong> Tidak memperhitungkan kapasitansi sambungan C_j pada frekuensi tinggi (dibahas di Subbab 4.</p>
+  <p><strong>Catatan:</strong> Tidak memperhitungkan kapasitansi sambungan C_j pada frekuensi tinggi (dibahas di Subbab 4.D).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2283,7 +2283,7 @@
 
   <details>
   <summary><h3>A. Single-Zener Clipper (Pemotong Asimetris)</h3></summary>
-  <p><strong>Catatan:</strong> Belum membahas proteksi kapasitif pada frekuensi tinggi (dibahas di Bab 13.</p>
+  <p><strong>Catatan:</strong> Belum membahas proteksi kapasitif pada frekuensi tinggi (dibahas di Bab 13.D).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2553,7 +2553,7 @@
   <h4>Poin bahasan</h4>
   <ul>
 <li>Saat tegangan rel V_CC melampaui V_Z + V_GT (tegangan picu gate SCR), Zener menghantar arus ke gate SCR.</li>
-<li>SCR langsung menyala dan menghhubung-singkatkan rel catu daya ke ground (<em>crowbar</em>), memaksa sekering input putus seketika.</li>
+<li>SCR langsung menyala dan menghubung-singkatkan rel catu daya ke ground (<em>crowbar</em>), memaksa sekering input putus seketika.</li>
 <li>Melindungi IC mahal dari kegagalan regulator seri yang hubung singkat.</li>
 <li>Sumber: <a href="https://www.onsemi.com/pub/collateral/hbd854-d.pdf">onsemi HBD854/D Zener &amp; TVS Design Handbook</a>.</li>
   </ul>
@@ -3019,7 +3019,7 @@
   <ol><li>Verifikasi ketujuh poin di atas secara berurutan pada setiap instansi Zener di skematik.</li><li>Catat sumber <em>datasheet</em> dan revisi dokumen pada dokumentasi proyek.</li><li>Lanjutkan ke simulasi SPICE (Bab 17) sebelum memesan PCB.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Sebelum mengirim Gerber ke pabrik PCB, pengecekan checklist menemukan bahwa Zener proteksi pin ADC memakai V_Z = 3,3 V dengan arus bocor terlalu besar pada tegangan sensor 2,8 V, sehingga segera diganti dengan skema clamp resistor + rel rail. Latihan: Poin mana yang paling krusial saat bekerja di suhu ruang mesin 75 °C? [Jawaban: Poin 3 — <em>derating</em> daya terhadap suhu ambien maksimum].</p>
+  <p>Contoh: Sebelum mengirim Gerber ke pabrik PCB, pengecekan checklist menemukan bahwa Zener proteksi pin ADC memakai V_Z = 3,3 V dengan arus bocor terlalu besar pada tegangan sensor 2,8 V, sehingga segera diganti dengan skema clamp resistor + rel catu daya. Latihan: Poin mana yang paling krusial saat bekerja di suhu ruang mesin 75 °C? [Jawaban: Poin 3 — <em>derating</em> daya terhadap suhu ambien maksimum].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar kualifikasi aerospace/militer MIL-PRF-19500.</p>
@@ -3043,7 +3043,7 @@
 
   <details>
   <summary><h3>A. Parameter Inti Model Dioda Zener di SPICE</h3></summary>
-  <p><strong>Catatan:</strong> Tidak membahas model subcircuit (`.</p>
+  <p><strong>Catatan:</strong> Tidak membahas model subcircuit (<code>.subckt</code>) bertingkat kompleks pabrikan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3116,7 +3116,7 @@
 
   <details>
   <summary><h3>C. Simulasi AC dan Pengukuran Atenuasi Riak</h3></summary>
-  <p><strong>Catatan:</strong> Tidak membahas analisis derau `.</p>
+  <p><strong>Catatan:</strong> Tidak membahas analisis derau <code>.noise</code> mendalam untuk op-amp.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
