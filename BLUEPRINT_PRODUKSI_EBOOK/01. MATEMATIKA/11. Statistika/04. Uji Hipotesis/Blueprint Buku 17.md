@@ -430,7 +430,7 @@
   <p>Pembaca mampu menghitung $\bar{p}$ dan statistik skor dua sampel [S1].</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>$ar{p}=(x_1+x_2)/(n_1+n_2)$</li>
+    <li>$\bar{p}=(x_1+x_2)/(n_1+n_2)$</li>
     <li>$\text{SE}_{\text{pool}}=\sqrt{\bar{p}(1-\bar{p})(1/n_1+1/n_2)}$</li>
     <li>Pengecekan keempat sel harapan $\ge 5$</li>
   </ul>
@@ -984,13 +984,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Memperkecil selisih target setengahnya menaikkan kebutuhan sampel empat kali lipat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $0{,}40$ vs $0{,}50$ ($\alpha=0{,}05$ dua sisi, daya $80$ persen) $\implies n=386$ per lengan ($772$ total). Latihan: hitung untuk selisih $0{,}05$.</p>
+  <p>Contoh: $0{,}40$ vs $0{,}50$ ($\alpha=0{,}05$ dua sisi, daya $80$ persen) $\implies n=388$ per lengan ($776$ total). Latihan: hitung untuk selisih $0{,}05$.</p>
   <h4>Batas Cakupan</h4>
   <p>Belum memasukkan koreksi Yates (Bab 8C).</p>
   <h4>Keterkaitan</h4>
   <p>Dasar uji A/B dan uji klinis dua lengan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Merekrut $386$ total alih-alih $386$ per kelompok.</p>
+  <p>Merekrut $388$ total alih-alih $388$ per kelompok.</p>
   </details>
   <details>
   <summary><h3>C. Koreksi alokasi tak seimbang dan koreksi kesinambungan Fleiss</h3></summary>
@@ -1009,7 +1009,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pakai alokasi 1:1 untuk efisiensi total terbaik kecuali biaya antar-lengan jauh berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari $n=386$ dengan $|\delta|=0{,}10$, diperoleh $n_{cc}=406$ per lengan. Latihan: hitung untuk $|\delta|=0{,}20$.</p>
+  <p>Contoh: dari $n=388$ dengan $|\delta|=0{,}10$, diperoleh $n_{cc}=408$ per lengan. Latihan: hitung untuk $|\delta|=0{,}20$.</p>
   <h4>Batas Cakupan</h4>
   <p>Optimisasi biaya Neyman di luar cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -1034,7 +1034,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Perkirakan $\psi$ dari data pendahuluan sebelum menetapkan jumlah pasangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\delta=0{,}10, \psi=0{,}30$ ($\alpha=0{,}05$ dua sisi, daya $80$ persen) $\implies n=233$ pasangan. Latihan: bandingkan dengan $772$ subjek bebas.</p>
+  <p>Contoh: $\delta=0{,}10, \psi=0{,}30$ ($\alpha=0{,}05$ dua sisi, daya $80$ persen) $\implies n=233$ pasangan. Latihan: bandingkan dengan $776$ subjek bebas.</p>
   <h4>Batas Cakupan</h4>
   <p>Penyesuaian klaster di luar cakupan.</p>
   <h4>Keterkaitan</h4>
@@ -1709,7 +1709,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bulatkan ke atas di setiap tahap akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpecahkan: $\pi_0=0{,}30, \pi_1=0{,}40, \alpha=0{,}05$ dua sisi, daya $80$ persen $\implies n=180$, dengan dropout $10$ persen $\implies 200$. Latihan: hitung untuk daya $90$ persen.</p>
+  <p>Contoh terpecahkan: $\pi_0=0{,}30, \pi_1=0{,}40, \alpha=0{,}05$ dua sisi, daya $80$ persen $\implies n=172$, dengan dropout $10$ persen $\implies 192$. Latihan: hitung untuk daya $90$ persen.</p>
   <h4>Batas Cakupan</h4>
   <p>Rumus asimtotik normal.</p>
   <h4>Keterkaitan</h4>
@@ -1839,7 +1839,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu periksa apakah angka hasil menyatakan per lengan, total, atau jumlah pasangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpecahkan: $\delta=0{,}12$ dari $0{,}30$ ke $0{,}42$: bebas butuh $n=248$/lengan ($496$ total); McNemar dengan $\psi=0{,}30$ butuh $162$ pasangan. Latihan: hitung untuk $\psi=0{,}40$.</p>
+  <p>Contoh terpecahkan: $\delta=0{,}12$ dari $0{,}30$ ke $0{,}42$: bebas butuh $n=250$/lengan ($500$ total); McNemar dengan $\psi=0{,}30$ butuh $162$ pasangan. Latihan: hitung untuk $\psi=0{,}40$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya dua kondisi.</p>
   <h4>Keterkaitan</h4>
