@@ -45,7 +45,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 1 adalah Proses Stokastik Orde Dua dan Ruang $L^2$ — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Proses Stokastik dan Fungsi Realisasi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Proses Stokastik dan Fungsi Realisasi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Definisi Proses Stokastik dan Fungsi Realisasi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan proses stokastik sebagai keluarga peubah acak berindeks waktu atau parameter, serta membedakan objek probabilistiknya dari lintasan yang tampak setelah satu hasil percobaan terpilih.</p>
   <h4>Poin bahasan</h4><p>Bahas himpunan indeks $T$, ruang peluang $(\Omega,\mathcal{F},P)$, ruang keadaan, dan pemetaan bersama $X:T\times\Omega\to\mathbb{R}$. Untuk setiap $t$, irisan $X_t$ harus terukur pada $\mathcal{F}$.</p>
@@ -59,7 +59,7 @@
   </details>
   <details>
   <summary><h3>B. Ruang Hilbert $L^2(\Omega, \mathcal{F}, P)$ dan Hasil Kali Dalam</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Ruang Hilbert $L^2(\Omega, \mathcal{F}, P)$ dan Hasil Kali Dalam dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Ruang Hilbert $L^2(\Omega, \mathcal{F}, P)$ dan Hasil Kali Dalam dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami peubah acak berkuadrat-terintegralkan sebagai vektor dalam ruang Hilbert, sehingga jarak dan sudut antarpeubah acak dapat dinyatakan melalui norma dan hasil kali dalam.</p>
   <h4>Poin bahasan</h4><p>Bahas syarat $E[X^2]&lt;\infty$, hasil kali dalam $E[XY]$, norma $\|X\|_2$, serta identifikasi peubah yang sama hampir pasti. Ruang yang dihasilkan lengkap terhadap norma ini.</p>
@@ -73,7 +73,7 @@
   </details>
   <details>
   <summary><h3>C. Momen Orde Satu dan Orde Dua Proses Acak</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Momen Orde Satu dan Orde Dua Proses Acak dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Momen Orde Satu dan Orde Dua Proses Acak dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguasai fungsi rata-rata dan momen silang proses yang diperlukan untuk mendeskripsikan perilaku orde dua, dengan memastikan ekspektasi yang digunakan ada dan tidak mencampur kovarians dengan korelasi.</p>
   <h4>Poin bahasan</h4><p>Tinjau mean $m_X(t)$, momen silang $R_X(s,t)$, kovarians $C_X(s,t)$, dan varians pada waktu tertentu. Momen silang hingga dijamin bila $X_s,X_t\in L^2$ melalui Cauchy–Schwarz.</p>
@@ -87,7 +87,7 @@
   </details>
   <details>
   <summary><h3>D. Kekonvergenan Kuadrat Rata-Rata (Mean-Square Convergence)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kekonvergenan Kuadrat Rata-Rata (Mean-Square Convergence) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Kekonvergenan Kuadrat Rata-Rata (Mean-Square Convergence) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan konvergensi peubah acak dalam norma $L^2$ sebagai konvergensi kuadrat rata-rata, serta membedakannya dari konvergensi hampir pasti dan konvergensi dalam peluang.</p>
   <h4>Poin bahasan</h4><p>Bahas barisan $X_n$ dan calon limit $X$ di $L^2$, kriteria norma, implikasi menuju konvergensi dalam peluang, serta konsekuensi konvergensi mean. Konvergensi hampir pasti tidak otomatis setara.</p>
@@ -101,7 +101,7 @@
   </details>
   <details>
   <summary><h3>E. Kriteria Cauchy dalam Ruang $L^2$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kriteria Cauchy dalam Ruang $L^2$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Kriteria Cauchy dalam Ruang $L^2$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan kelengkapan $L^2$ untuk mengenali kapan barisan peubah acak memiliki limit kuadrat rata-rata, meskipun bentuk limitnya belum diketahui secara eksplisit.</p>
   <h4>Poin bahasan</h4><p>Bahas barisan Cauchy menurut norma $L^2$, ketaksamaan segitiga, dan kelengkapan ruang. Kriteria ini memberi cara memeriksa keberadaan limit melalui jarak antaranggotanya.</p>
@@ -120,7 +120,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 2 adalah Fungsi Rata-Rata, Autokorelasi, dan Autokovariansi — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Fungsi Rata-Rata $\mu_X(t)$ dan Interpretasi Ansambel</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Fungsi Rata-Rata $\mu_X(t)$ dan Interpretasi Ansambel dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Fungsi Rata-Rata $\mu_X(t)$ dan Interpretasi Ansambel dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan fungsi rata-rata sebagai nilai harapan proses pada setiap waktu, serta membedakan rata-rata ansambel dari satu lintasan pengamatan. Fokusnya adalah makna probabilistik, bukan pendugaan statistik dari data.</p>
   <h4>Poin bahasan</h4><p>Uraikan bahwa rata-rata ansambel mengagregasi nilai proses pada waktu tetap di seluruh realisasi. Bahas ketergantungan nilai rata-rata pada waktu, keberadaan momen pertama, dan perbedaan konsepnya dari rata-rata waktu.</p>
@@ -134,7 +134,7 @@
   </details>
   <details>
   <summary><h3>B. Fungsi Autokorelasi $R_X(t_1, t_2)$ dan Sifat Simetri</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Fungsi Autokorelasi $R_X(t_1, t_2)$ dan Sifat Simetri dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Fungsi Autokorelasi $R_X(t_1, t_2)$ dan Sifat Simetri dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan autokorelasi sebagai momen hasil kali proses pada dua waktu dan menurunkan simetrinya. Pembahasan menekankan bahwa nilainya bergantung pada pasangan waktu, tanpa mensyaratkan proses stasioner.</p>
   <h4>Poin bahasan</h4><p>Bahas keberadaan momen hasil kali, pertukaran urutan waktu, serta hubungan autokorelasi dengan momen kedua. Tegaskan bahwa ketergantungan pada selisih waktu saja memerlukan asumsi tambahan, bukan definisi umum.</p>
@@ -148,7 +148,7 @@
   </details>
   <details>
   <summary><h3>C. Fungsi Autokovariansi $C_X(t_1, t_2)$ dan Variansi Sesaat</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Fungsi Autokovariansi $C_X(t_1, t_2)$ dan Variansi Sesaat dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Fungsi Autokovariansi $C_X(t_1, t_2)$ dan Variansi Sesaat dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan autokovariansi sebagai ukuran keterkaitan linear setelah masing-masing nilai proses dipusatkan. Hubungkan nilai diagonalnya dengan variansi sesaat dan bedakan dari momen autokorelasi.</p>
   <h4>Poin bahasan</h4><p>Uraikan pemusatan pada waktu yang berbeda, simetri untuk proses real, dan variansi pada waktu yang sama. Nyatakan syarat momen kedua agar kovariansi dan variansi terdefinisi hingga.</p>
@@ -162,7 +162,7 @@
   </details>
   <details>
   <summary><h3>D. Korelasi Silang dan Kovariansi Silang Dua Proses</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Korelasi Silang dan Kovariansi Silang Dua Proses dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Korelasi Silang dan Kovariansi Silang Dua Proses dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperluas konsep momen hasil kali dan kovariansi dari satu proses ke dua proses. Tegaskan bahwa urutan proses dan waktu perlu dicatat agar notasi silang tidak tertukar.</p>
   <h4>Poin bahasan</h4><p>Bahas dua proses pada domain waktu yang sesuai, momen hasil kali silang, pemusatan dengan rata-rata masing-masing, dan hubungan pertukaran proses-waktu untuk proses real.</p>
@@ -176,7 +176,7 @@
   </details>
   <details>
   <summary><h3>E. Sifat Definit Non-Negatif Matriks Kovariansi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Sifat Definit Non-Negatif Matriks Kovariansi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Sifat Definit Non-Negatif Matriks Kovariansi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan kendala konsistensi yang dipenuhi kovariansi pada himpunan waktu berhingga. Sifat definit non-negatif memastikan matriks kovariansi selaras dengan variansi semua kombinasi linear nilai proses.</p>
   <h4>Poin bahasan</h4><p>Pilih sejumlah waktu, bentuk vektor nilai proses yang telah dipusatkan, dan hubungkan matriks kovariansi dengan harapan kuadrat kombinasi linear. Bedakan definit non-negatif dari definit positif.</p>
@@ -190,7 +190,7 @@
   </details>
   <details>
   <summary><h3>F. Ketidaksamaan Cauchy-Schwarz untuk Autokorelasi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Ketidaksamaan Cauchy-Schwarz untuk Autokorelasi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Ketidaksamaan Cauchy-Schwarz untuk Autokorelasi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan batas universal bagi besar autokorelasi dari momen kuadrat pada dua waktu. Ketaksamaan ini berlaku tanpa stasioneritas dan menjelaskan mengapa korelasi terstandardisasi tidak melebihi satu.</p>
   <h4>Poin bahasan</h4><p>Terapkan Cauchy–Schwarz pada peubah acak $X(t_1)$ dan $X(t_2)$. Bahas batas berdasarkan momen kuadrat serta versi terpusat berdasarkan variansi, termasuk kasus ketika penyebut nol.</p>
@@ -209,7 +209,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 3 adalah Stasioneritas Kuat (Strict-Sense Stationary / SSS) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Invariansi Distribusi Bersama terhadap Pergeseran Waktu</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Invariansi Distribusi Bersama terhadap Pergeseran Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Invariansi Distribusi Bersama terhadap Pergeseran Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahwa stasioneritas kuat menuntut hukum probabilitas seluruh vektor pengamatan tetap sama setelah semua waktu digeser, bukan sekadar nilai rata-rata atau kovarians yang tidak berubah.</p>
   <h4>Poin bahasan</h4><p>Bahas invariansi distribusi berdimensi hingga, peran pergeseran bersama pada indeks waktu, serta perbedaan antara kesamaan hukum satu waktu dan kesamaan hukum gabungan beberapa waktu.</p>
@@ -223,7 +223,7 @@
   </details>
   <details>
   <summary><h3>B. Keterkaitan Stasioneritas Orde $n$ dan Orde Rendah</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Keterkaitan Stasioneritas Orde $n$ dan Orde Rendah dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Keterkaitan Stasioneritas Orde $n$ dan Orde Rendah dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa kestasioneran hingga orde tertentu hanya membatasi distribusi gabungan dengan dimensi terbatas, serta bahwa syarat pada orde lebih tinggi mengakibatkan syarat pada semua orde yang lebih rendah.</p>
   <h4>Poin bahasan</h4><p>Uraikan kestasioneran orde $n$, penurunan distribusi berdimensi lebih rendah melalui marginalisasi, dan fakta bahwa kestasioneran pada satu orde tidak otomatis berlaku pada orde yang lebih tinggi.</p>
@@ -237,7 +237,7 @@
   </details>
   <details>
   <summary><h3>C. Sifat Distribusi Marginal dan Kemerdekaan Waktu</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Sifat Distribusi Marginal dan Kemerdekaan Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Sifat Distribusi Marginal dan Kemerdekaan Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan konsekuensi SSS bagi distribusi marginal dan membedakannya dari kemerdekaan antarwaktu, yang merupakan sifat hubungan gabungan dan tidak tersirat hanya oleh kestabilan hukum marginal.</p>
   <h4>Poin bahasan</h4><p>Bahas kesamaan hukum $X_t$ untuk seluruh waktu, peran marginalisasi dari distribusi bersama, serta perbedaan antara distribusi marginal yang tetap dan faktor konvolusi hukum gabungan.</p>
@@ -251,7 +251,7 @@
   </details>
   <details>
   <summary><h3>D. Proses i.i.d. dan Proses Gaussian Stasioner</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Proses i.i.d. dan Proses Gaussian Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Proses i.i.d. dan Proses Gaussian Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali proses i.i.d. sebagai contoh SSS dan memahami bahwa, untuk proses Gaussian, kestasioneran lemah setara dengan SSS karena hukum Gaussian berdimensi hingga ditentukan oleh mean dan kovarians.</p>
   <h4>Poin bahasan</h4><p>Bandingkan invariansi hukum pada barisan i.i.d. dengan kriteria proses Gaussian: mean konstan dan kovarians bergantung hanya pada selisih waktu, dengan syarat seluruh matriks kovarians sah.</p>
@@ -265,7 +265,7 @@
   </details>
   <details>
   <summary><h3>E. Contoh Tandingan Proses Non-SSS yang Tampak Seimbang</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Contoh Tandingan Proses Non-SSS yang Tampak Seimbang dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Contoh Tandingan Proses Non-SSS yang Tampak Seimbang dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji kecukupan pemeriksaan marginal dengan contoh yang setiap waktu mempunyai hukum sama, tetapi hukum pasangan berubah saat waktu digeser sehingga proses tersebut tidak SSS.</p>
   <h4>Poin bahasan</h4><p>Bangun proses dengan struktur ketergantungan yang bergantung pada paritas waktu; bandingkan hukum berurutan pada pasangan genap-ganjil dan ganjil-genap, meskipun marginalnya seragam.</p>
@@ -284,7 +284,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 4 adalah Stasioneritas Lemah (Wide-Sense Stationary / WSS) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi WSS: Rata-Rata Konstan dan Autokorelasi Bergantung Lag</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi WSS: Rata-Rata Konstan dan Autokorelasi Bergantung Lag dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Definisi WSS: Rata-Rata Konstan dan Autokorelasi Bergantung Lag dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan kriteria orde dua yang membuat struktur rata-rata dan ketergantungan linear proses tidak berubah terhadap pergeseran waktu, serta membedakan stasioneritas lemah dari asumsi distribusi penuh.</p>
   <h4>Poin bahasan</h4><p>Untuk proses riil berindeks waktu kontinu atau diskret, WSS mensyaratkan momen kedua hingga, rata-rata konstan, dan autokorelasi hanya bergantung pada selisih waktu; lag dapat bernilai negatif.</p>
@@ -298,7 +298,7 @@
   </details>
   <details>
   <summary><h3>B. Hubungan Implisit SSS terhadap WSS dan Syarat Momen Kedua</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Hubungan Implisit SSS terhadap WSS dan Syarat Momen Kedua dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Hubungan Implisit SSS terhadap WSS dan Syarat Momen Kedua dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan implikasi stasioneritas ketat terhadap WSS dengan menelusuri syarat integrabilitas yang diperlukan; invariansi distribusi saja tidak menjamin momen yang dipakai dalam definisi WSS tersedia.</p>
   <h4>Poin bahasan</h4><p>SSS berarti distribusi semua vektor $(X(t_1),\ldots,X(t_n))$ invarian terhadap pergeseran waktu. Jika $E[X(t)^2]&lt;\infty$, invariansi ini memberi rata-rata dan momen kedua yang tidak bergantung pada waktu.</p>
@@ -312,7 +312,7 @@
   </details>
   <details>
   <summary><h3>C. Kasus Khusus Proses Gaussian: Ekuivalensi WSS dan SSS</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kasus Khusus Proses Gaussian: Ekuivalensi WSS dan SSS dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Kasus Khusus Proses Gaussian: Ekuivalensi WSS dan SSS dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan alasan WSS cukup untuk menyimpulkan SSS pada proses Gaussian, dengan syarat seluruh vektor hingga proses memang Gaussian; kesimpulan ini tidak berlaku bagi proses umum.</p>
   <h4>Poin bahasan</h4><p>Distribusi vektor Gaussian ditentukan sepenuhnya oleh vektor rata-rata dan matriks kovarians. Pada proses Gaussian WSS, keduanya invarian terhadap pergeseran waktu, sehingga distribusi hingga-dimensional juga invarian.</p>
@@ -326,7 +326,7 @@
   </details>
   <details>
   <summary><h3>D. Contoh Tandingan Proses WSS yang Tidak SSS</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Contoh Tandingan Proses WSS yang Tidak SSS dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Contoh Tandingan Proses WSS yang Tidak SSS dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membangun contoh tandingan eksplisit agar terlihat bahwa rata-rata dan autokorelasi yang stasioner tidak mengendalikan bentuk distribusi marginal maupun distribusi hingga-dimensional.</p>
   <h4>Poin bahasan</h4><p>Pada waktu bulat, pilih peubah bebas dengan rata-rata nol dan varians satu, tetapi hukum berbeda menurut paritas waktu. Kovarians antarkomponen tetap nol, sementara distribusi marginal berubah.</p>
@@ -340,7 +340,7 @@
   </details>
   <details>
   <summary><h3>E. Stasioneritas Lemah Bersama (Jointly WSS) Dua Proses</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Stasioneritas Lemah Bersama (Jointly WSS) Dua Proses dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Stasioneritas Lemah Bersama (Jointly WSS) Dua Proses dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperluas kriteria orde dua dari satu proses ke pasangan proses, dengan memperhitungkan kovarians silang yang mengukur hubungan linear antarproses pada berbagai jeda waktu.</p>
   <h4>Poin bahasan</h4><p>Dua proses WSS secara terpisah belum tentu jointly WSS. Selain rata-rata dan autokorelasi masing-masing, kovarians silang harus bergantung hanya pada selisih waktu dengan urutan proses yang ditetapkan.</p>
@@ -359,7 +359,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 5 adalah Sifat Aljabar dan Geometris Fungsi Autokorelasi WSS — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Sifat Simetri Genap $R_X(-\tau) = R_X(\tau)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Sifat Simetri Genap $R_X(-\tau) = R_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Sifat Simetri Genap $R_X(-\tau) = R_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan simetri genap autokorelasi proses WSS bernilai real, sehingga nilai korelasi pada lag positif dan negatif sama; sifat ini menjadi pemeriksaan dasar bagi rumus dan grafik autokorelasi.</p>
   <h4>Poin bahasan</h4><p>Tinjau pertukaran urutan waktu pada hasil kali dua peubah acak, lalu gunakan keseragaman momen terhadap pergeseran waktu. Bedakan kasus real dari proses kompleks yang memenuhi simetri konjugat.</p>
@@ -373,7 +373,7 @@
   </details>
   <details>
   <summary><h3>B. Batas Maksimum pada Lag Nol $R_X(0) \ge |R_X(\tau)|$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Batas Maksimum pada Lag Nol $R_X(0) \ge |R_X(\tau)|$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Batas Maksimum pada Lag Nol $R_X(0) \ge |R_X(\tau)|$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan batas bahwa besar autokorelasi tidak melampaui nilai pada lag nol untuk proses WSS bermomen kedua hingga; hasil ini memberi batas universal bagi korelasi pada setiap jeda waktu.</p>
   <h4>Poin bahasan</h4><p>Gunakan ketaksamaan Cauchy–Schwarz pada pasangan $X(t)$ dan $X(t+\tau)$, lalu manfaatkan kesamaan momen kedua akibat WSS. Jelaskan kondisi khusus ketika batas dicapai.</p>
@@ -387,7 +387,7 @@
   </details>
   <details>
   <summary><h3>C. Sifat Definit Non-Negatif Fungsi $R_X(\tau)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Sifat Definit Non-Negatif Fungsi $R_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Sifat Definit Non-Negatif Fungsi $R_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa matriks yang dibentuk dari nilai autokorelasi pada sejumlah waktu selalu definit non-negatif; syarat ini membatasi bentuk fungsi yang mungkin menjadi autokorelasi WSS.</p>
   <h4>Poin bahasan</h4><p>Susun kombinasi linear peubah proses, hitung ekspektasi kuadrat modulusnya, dan nyatakan hasil sebagai bentuk kuadratik matriks. Perhatikan pilihan waktu dan koefisien yang bebas.</p>
@@ -401,7 +401,7 @@
   </details>
   <details>
   <summary><h3>D. Dekomposisi Autokorelasi: Komponen Rata-Rata dan Kovariansi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Dekomposisi Autokorelasi: Komponen Rata-Rata dan Kovariansi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Dekomposisi Autokorelasi: Komponen Rata-Rata dan Kovariansi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan kontribusi rata-rata tetap dan kovariansi pada autokorelasi proses WSS, agar nilai pada lag nol serta hubungan dengan fluktuasi terhadap rata-rata ditafsirkan secara tepat.</p>
   <h4>Poin bahasan</h4><p>Tuliskan $X(t)=m_X+[X(t)-m_X]$, uraikan hasil kali dan gunakan bahwa komponen terpusat bermakna nol. Bedakan autokorelasi dari kovariansi, terutama saat rata-rata tidak nol.</p>
@@ -415,7 +415,7 @@
   </details>
   <details>
   <summary><h3>E. Konvolusi dan Transformasi Linear terhadap $R_X(\tau)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Konvolusi dan Transformasi Linear terhadap $R_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Konvolusi dan Transformasi Linear terhadap $R_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana penyaringan linear mengubah autokorelasi melalui konvolusi, dengan syarat yang menjamin pertukaran integral dan ekspektasi; hasilnya menghubungkan operasi pada proses dengan fungsi korelasinya.</p>
   <h4>Poin bahasan</h4><p>Untuk masukan WSS dan respons impuls deterministik, ekspansikan hasil kali keluaran sebagai integral ganda. Gunakan invariansi waktu masukan untuk memperoleh rumus konvolusi, termasuk konvensi lag.</p>
@@ -429,7 +429,7 @@
   </details>
   <details>
   <summary><h3>F. Periodisitas Autokorelasi dan Proses Mean-Square Periodik</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Periodisitas Autokorelasi dan Proses Mean-Square Periodik dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Periodisitas Autokorelasi dan Proses Mean-Square Periodik dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan periodisitas autokorelasi dengan proses mean-square periodik, serta membedakan periodisitas fungsi korelasi dari periodisitas lintasan yang terjadi hampir pasti.</p>
   <h4>Poin bahasan</h4><p>Definisikan periodisitas dalam norma kuadrat rata-rata, lalu turunkan periodisitas autokorelasi dari kesamaan peubah pada waktu yang berselisih satu periode. Tegaskan batas implikasi arah sebaliknya.</p>
@@ -448,7 +448,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 6 adalah Katalog Model Proses Stasioner Diskret dan Kontinu — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Derau Putih Diskret (White Noise) dan Sifat Delta Kronecker</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Derau Putih Diskret (White Noise) dan Sifat Delta Kronecker dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Derau Putih Diskret (White Noise) dan Sifat Delta Kronecker dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan derau putih diskret dari derau berdistribusi tertentu, serta menurunkan fungsi autokovariansnya melalui sifat delta Kronecker tanpa mengasumsikan independensi jika yang diketahui hanya ketakberkorelasian.</p>
   <h4>Poin bahasan</h4><p>Bahas rerata konstan, varians hingga, dan kovarians nol pada lag taknol; bedakan derau putih lemah dari derau putih Gaussian, yang komponennya independen. Tegaskan bahwa putih merujuk pada struktur kovarians, bukan bentuk distribusi.</p>
@@ -462,7 +462,7 @@
   </details>
   <details>
   <summary><h3>B. Proses Rata-Rata Bergerak MA(q) Orde Berhingga</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Proses Rata-Rata Bergerak MA(q) Orde Berhingga dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Proses Rata-Rata Bergerak MA(q) Orde Berhingga dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mendefinisikan MA(q) sebagai kombinasi linear berhingga derau putih, membuktikan kestasioneran orde dua, dan menghitung fungsi autokovarians dengan memperhitungkan indeks koefisien yang benar.</p>
   <h4>Poin bahasan</h4><p>Uraikan peran koefisien hingga, inovasi ber-mean nol dan varians hingga, serta dukungan autokovarians yang terbatas pada lag \(|k|\le q\). Bedakan representasi MA(q) dari klaim bahwa prosesnya Gaussian.</p>
@@ -476,7 +476,7 @@
   </details>
   <details>
   <summary><h3>C. Proses Autoregresif AR(1) dan Syarat Kestasioneran $|\phi| &lt; 1$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Proses Autoregresif AR(1) dan Syarat Kestasioneran $|\phi| &lt; 1$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Proses Autoregresif AR(1) dan Syarat Kestasioneran $|\phi| &lt; 1$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mengapa \(|\phi|&lt;1\) menghasilkan solusi stasioner AR(1), serta menurunkan rerata, varians, dan autokovariansnya dengan asumsi inovasi yang dinyatakan secara eksplisit.</p>
   <h4>Poin bahasan</h4><p>Bahas persamaan rekursif, representasi kausal sebagai deret inovasi, dan peluruhan autokorelasi geometrik. Bedakan syarat stasioneritas solusi kausal dari kasus batas atau nilai \(|\phi|&gt;1\).</p>
@@ -490,7 +490,7 @@
   </details>
   <details>
   <summary><h3>D. Sinyal Kosinus dengan Fase Acak Seragam</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Sinyal Kosinus dengan Fase Acak Seragam dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Sinyal Kosinus dengan Fase Acak Seragam dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membuktikan bahwa kosinus beramplitudo tetap dengan fase seragam acak merupakan proses stasioner, serta menghitung autokovariansnya dan mengenali perbedaan domain waktu diskret dan kontinu.</p>
   <h4>Poin bahasan</h4><p>Tekankan bahwa pengacakan fase, bukan amplitudo, membuat distribusi tidak berubah oleh pergeseran waktu. Bahas rerata nol, kovarians osilatori, dan kondisi frekuensi bila waktu diskret dipandang modulo periode.</p>
@@ -504,7 +504,7 @@
   </details>
   <details>
   <summary><h3>E. Proses Telegraf Acak (Random Telegraph Signal)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Proses Telegraf Acak (Random Telegraph Signal) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Proses Telegraf Acak (Random Telegraph Signal) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu memodelkan sinyal telegraf acak simetris sebagai proses dua-keadaan yang berganti tanda, lalu menentukan rerata, varians, dan autokovariansnya berdasarkan laju pembalikan.</p>
   <h4>Poin bahasan</h4><p>Bahas amplitudo tetap, keadaan awal seimbang, dan pembalikan tanda pada waktu acak dengan laju \(\lambda\). Hubungkan korelasi dengan paritas jumlah pembalikan, tanpa mengembangkan teori rantai Markov stasioner.</p>
@@ -514,7 +514,7 @@
   <h4>Batas Cakupan</h4><p>Cakupan terbatas pada sinyal simetris dengan amplitudo tetap dan pembalikan berintensitas konstan, termasuk momen dan autokovariansnya. Tidak membahas proses Poisson kompaun, rantai Markov stasioner, atau inferensi statistik dari rekaman.</p>
   <h4>Keterkaitan</h4><p>Autokovarians eksponensialnya menghubungkan peristiwa pembalikan diskret dengan proses kontinu berwaktu. Bentuk peluruhan menyerupai AR(1), tetapi di sini waktu kontinu dan nilai proses hanya \(\pm A\).</p>
   <h4>Kesalahan umum</h4><p>Jangan memakai \(e^{-\lambda|\tau|}\): korelasi bergantung pada paritas jumlah pembalikan dan menghasilkan faktor \(2\lambda\). Tanpa peluang tanda awal yang seimbang, rerata nol dan bentuk stasioner yang dinyatakan tidak berlaku.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Ross (2019), Bab 5 (proses Poisson dan telegraf acak); Resnick (2005), Bab 4.</em></p>
   </details>
 </details>
 
@@ -523,7 +523,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 7 adalah Proses Stasioner Gaussian dan Ornstein-Uhlenbeck — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Struktur Kovariansi Proses Gaussian Stasioner</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Struktur Kovariansi Proses Gaussian Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Struktur Kovariansi Proses Gaussian Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahwa hukum proses Gaussian stasioner ditentukan oleh momen orde satu dan dua, serta menghubungkan kovariansi yang hanya bergantung pada selisih waktu dengan stasioneritas ketat.</p>
   <h4>Poin bahasan</h4><p>Bahas rataan konstan, kovariansi sebagai fungsi jeda, simetri dan definit non-negatif, serta implikasi khusus Gaussian: stasioner orde dua mengakibatkan stasioner ketat melalui kesamaan distribusi berdimensi hingga.</p>
@@ -537,7 +537,7 @@
   </details>
   <details>
   <summary><h3>B. Proses Ornstein-Uhlenbeck sebagai Solusi Stasioner</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Proses Ornstein-Uhlenbeck sebagai Solusi Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Proses Ornstein-Uhlenbeck sebagai Solusi Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan solusi Ornstein–Uhlenbeck yang stasioner dari persamaan diferensial stokastik, dengan menegaskan syarat parameter dan distribusi awal yang menghasilkan kestabilan distribusi sepanjang waktu.</p>
   <h4>Poin bahasan</h4><p>Uraikan gaya pemulih menuju rataan, pengaruh derau Brownian, solusi faktor pengintegrasi, serta peran distribusi awal normal stasioner yang independen dari kenaikan Brownian sesudah waktu awal.</p>
@@ -551,7 +551,7 @@
   </details>
   <details>
   <summary><h3>C. Fungsi Autokorelasi Eksponensial $R_X(\tau) = \sigma^2 e^{-\alpha|\tau|}$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Fungsi Autokorelasi Eksponensial $R_X(\tau) = \sigma^2 e^{-\alpha|\tau|}$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Fungsi Autokorelasi Eksponensial $R_X(\tau) = \sigma^2 e^{-\alpha|\tau|}$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis bentuk eksponensial autokovariansi Ornstein–Uhlenbeck, menafsirkan parameter laju peluruhan, dan membedakan kovariansi dari fungsi korelasi yang telah dinormalisasi.</p>
   <h4>Poin bahasan</h4><p>Bahas nilai pada jeda nol, simetri terhadap jeda, peluruhan saat besar jeda meningkat, skala waktu korelasi, serta kaitan rumus dengan parameter difusi dan laju pemulihan proses.</p>
@@ -565,7 +565,7 @@
   </details>
   <details>
   <summary><h3>D. Distribusi Bersyarat dan Prediksi Linear Gaussian</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Distribusi Bersyarat dan Prediksi Linear Gaussian dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Distribusi Bersyarat dan Prediksi Linear Gaussian dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan struktur Gaussian dan kovariansi OU untuk memperoleh hukum bersyarat pada waktu mendatang serta menjelaskan prediksi linear sebagai nilai harapan bersyarat.</p>
   <h4>Poin bahasan</h4><p>Bahas pasangan waktu dengan jarak $h\geq0$, rata-rata bersyarat, varians galat, sifat Markov OU secara terbatas sebagai konsekuensi transisi, dan kesetaraan prediksi optimal kuadrat dengan ekspektasi bersyarat.</p>
@@ -579,7 +579,7 @@
   </details>
   <details>
   <summary><h3>E. Perbandingan Ornstein-Uhlenbeck dengan Gerak Brown</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Perbandingan Ornstein-Uhlenbeck dengan Gerak Brown dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Perbandingan Ornstein-Uhlenbeck dengan Gerak Brown dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan Ornstein–Uhlenbeck dari gerak Brown berdasarkan stasioneritas, perilaku varians, dan mekanisme dinamika, tanpa mengaburkan hubungan keduanya melalui komponen difusi yang sama.</p>
   <h4>Poin bahasan</h4><p>Bandingkan kenaikan Brown yang bebas dan variansnya tumbuh terhadap jeda dengan gaya pemulih OU, distribusi stasioner bervarians terbatas, serta perilaku OU pada jeda kecil dan besar.</p>
@@ -598,7 +598,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 8 adalah Siklostasioneritas dan Proses dengan Inkrement Stasioner — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Proses Siklostasioner Orde Luas (WSCS)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Proses Siklostasioner Orde Luas (WSCS) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Definisi Proses Siklostasioner Orde Luas (WSCS) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini membangun pengertian stasioneritas orde luas periodik dan membedakannya dari stasioneritas orde luas biasa, dengan menekankan syarat momen hingga serta pengulangan struktur statistik pada pergeseran waktu tertentu.</p>
   <h4>Poin bahasan</h4><p>Bahas parameter waktu kontinu $t\in\mathbb R$, periode $T&gt;0$, momen orde dua yang hingga, serta periodisitas rerata dan autokorelasi saat kedua argumen waktunya digeser serentak sebesar $T$.</p>
@@ -612,7 +612,7 @@
   </details>
   <details>
   <summary><h3>B. Rata-Rata dan Autokorelasi Periodik terhadap Waktu</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Rata-Rata dan Autokorelasi Periodik terhadap Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Rata-Rata dan Autokorelasi Periodik terhadap Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini menguraikan cara membaca rerata dan autokorelasi sebagai fungsi periodik fase waktu, sehingga perubahan statistik dalam satu siklus dapat dibedakan dari ketergantungan pada selang waktu atau lag.</p>
   <h4>Poin bahasan</h4><p>Perkenalkan waktu acuan $t$ dan lag $\tau$, lalu hubungkan $R_X(t,t+\tau)$ dengan fungsi dua variabel. Jelaskan periodisitas terhadap $t$ untuk setiap lag tetap, tanpa menganggap autokorelasi hanya fungsi lag.</p>
@@ -626,7 +626,7 @@
   </details>
   <details>
   <summary><h3>C. Teknik Pengacakan Fase untuk Stasionerisasi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Teknik Pengacakan Fase untuk Stasionerisasi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Teknik Pengacakan Fase untuk Stasionerisasi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini menunjukkan bahwa pengacakan fase siklus dapat menghasilkan proses WSS pada tingkat orde luas, serta menjelaskan asumsi fase seragam yang diperlukan dan batas kesimpulan yang dapat ditarik.</p>
   <h4>Poin bahasan</h4><p>Ambil pergeseran acak $U$ yang seragam pada satu periode dan independen dari proses asal. Tinjau proses tergeser, lalu integralkan momen kondisional atas fase untuk memperoleh rerata konstan dan autokorelasi yang hanya bergantung pada lag.</p>
@@ -640,7 +640,7 @@
   </details>
   <details>
   <summary><h3>D. Proses dengan Inkrement Stasioner dan Contoh Dasar</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Proses dengan Inkrement Stasioner dan Contoh Dasar dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Proses dengan Inkrement Stasioner dan Contoh Dasar dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini memperkenalkan proses dengan inkremen stasioner melalui distribusi perubahan nilai pada selang waktu, kemudian menggunakan gerak Brown sebagai contoh dasar yang menunjukkan ketergantungan pada durasi, bukan lokasi selang.</p>
   <h4>Poin bahasan</h4><p>Bedakan satu inkremen $X(t+h)-X(t)$ dari vektor beberapa inkremen. Stasioneritas inkremen mensyaratkan distribusi bersama tidak berubah saat semua ujung selang digeser bersama, untuk pilihan lag yang sah.</p>
@@ -654,7 +654,7 @@
   </details>
   <details>
   <summary><h3>E. Pembedaan Proses Stasioner dengan Inkrement Stasioner</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Pembedaan Proses Stasioner dengan Inkrement Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Pembedaan Proses Stasioner dengan Inkrement Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini memantapkan pembedaan konseptual antara proses stasioner dan proses berinkremen stasioner, dengan mengidentifikasi objek yang invariansi waktunya diuji serta menguji perbedaan itu melalui gerak Brown.</p>
   <h4>Poin bahasan</h4><p>Bandingkan hukum bersama $(X(t_1),\ldots,X(t_n))$ setelah pergeseran waktu dengan hukum bersama selisih $(X(t_j+h)-X(t_j))$. Jelaskan bahwa kondisi pertama mengatur nilai, sedangkan kondisi kedua mengatur perubahan.</p>
@@ -673,7 +673,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 9 adalah Kekontinuan Kuadrat Rata-Rata (Mean-Square Continuity) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Kekontinuan Mean-Square di Titik $t$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Kekontinuan Mean-Square di Titik $t$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Definisi Kekontinuan Mean-Square di Titik $t$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan kekontinuan mean-square pada titik melalui limit galat kuadrat rata-rata, sehingga perubahan waktu kecil dinilai dalam norma $L^2$, bukan dengan menuntut setiap lintasan sampel kontinu.</p>
   <h4>Poin bahasan</h4><p>Untuk proses $X(t)$ dengan momen kedua hingga, bandingkan $X(t+h)$ dan $X(t)$ saat $h\to0$. Kekontinuan di titik $t$ menyatakan bahwa selisih keduanya konvergen ke nol dalam mean-square.</p>
@@ -687,7 +687,7 @@
   </details>
   <details>
   <summary><h3>B. Teorema Kekontinuan WSS melalui $R_X(\tau)$ di $\tau = 0$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Teorema Kekontinuan WSS melalui $R_X(\tau)$ di $\tau = 0$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Teorema Kekontinuan WSS melalui $R_X(\tau)$ di $\tau = 0$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memberikan kriteria praktis bagi proses WSS: kekontinuan mean-square di setiap waktu setara dengan kekontinuan fungsi autokorelasi di lag nol, dengan asumsi momen kedua hingga dan definisi WSS yang sesuai.</p>
   <h4>Poin bahasan</h4><p>Pada proses WSS, momen kuadrat konstan dan autokorelasi hanya bergantung pada lag. Karena itu, galat mean-square antara waktu $t+h$ dan $t$ dapat dinyatakan sepenuhnya melalui $R_X(h)$.</p>
@@ -701,7 +701,7 @@
   </details>
   <details>
   <summary><h3>C. Kekontinuan Seragam Fungsi Autokorelasi di Seluruh $\mathbb{R}$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kekontinuan Seragam Fungsi Autokorelasi di Seluruh $\mathbb{R}$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Kekontinuan Seragam Fungsi Autokorelasi di Seluruh $\mathbb{R}$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahwa autokorelasi proses WSS kontinu mean-square di satu titik, khususnya lag nol, kontinu seragam pada seluruh garis real melalui ketaksamaan Cauchy–Schwarz.</p>
   <h4>Poin bahasan</h4><p>Bandingkan $R_X(\tau+h)$ dengan $R_X(\tau)$ menggunakan selisih dua variabel proses yang berjarak $h$. Batas yang diperoleh tidak bergantung pada $\tau$, sehingga mengendalikan seluruh domain sekaligus.</p>
@@ -715,7 +715,7 @@
   </details>
   <details>
   <summary><h3>D. Hubungan dengan Kekontinuan Sampel dan Kontinuitas Peluang</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Hubungan dengan Kekontinuan Sampel dan Kontinuitas Peluang dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Hubungan dengan Kekontinuan Sampel dan Kontinuitas Peluang dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan kekontinuan mean-square, kekontinuan dalam peluang, dan kekontinuan lintasan sampel, serta menjelaskan implikasi yang berlaku tanpa menganggap ketiga konsep tersebut setara.</p>
   <h4>Poin bahasan</h4><p>Konvergensi mean-square mengimplikasikan konvergensi dalam peluang melalui ketaksamaan Markov. Kekontinuan lintasan hampir pasti memberi kontinuitas dalam peluang, sedangkan arah balik umumnya memerlukan syarat tambahan.</p>
@@ -729,7 +729,7 @@
   </details>
   <details>
   <summary><h3>E. Contoh Proses WSS yang Tidak Kontinu Mean-Square</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Contoh Proses WSS yang Tidak Kontinu Mean-Square dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Contoh Proses WSS yang Tidak Kontinu Mean-Square dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan proses WSS bermomen kedua yang gagal kontinu mean-square, sehingga menegaskan bahwa stasioneritas orde dua saja tidak menjamin keteraturan terhadap perubahan waktu.</p>
   <h4>Poin bahasan</h4><p>Proses derau putih kontinu berindeks real dengan peubah acak independen pada waktu berbeda memiliki autokorelasi yang terpusat di lag nol. Diskontinuitas fungsi tersebut mencerminkan kegagalan limit mean-square.</p>
@@ -748,7 +748,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 10 adalah Diferensiabilitas Kuadrat Rata-Rata (MS Differentiation) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Turunan Mean-Square Proses Stokastik</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Turunan Mean-Square Proses Stokastik dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Definisi Turunan Mean-Square Proses Stokastik dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan arti turunan proses dalam ruang kuadrat-terintegralkan, bukan sebagai turunan lintasan. Tekankan bahwa konvergensi yang digunakan adalah konvergensi dalam norma $L^2$, sehingga syarat momen dan domain waktu perlu dinyatakan.</p>
   <h4>Poin bahasan</h4><p>Bahas hasil bagi beda, kekonvergenan kuadrat rata-rata, keunikan limit hingga kesetaraan hampir pasti, dan pembedaan antara keterdiferensialan proses serta keterdiferensialan lintasan. Kerangka dasar: proses real dengan momen kedua hingga.</p>
@@ -762,7 +762,7 @@
   </details>
   <details>
   <summary><h3>B. Kriteria Turunan Kedua Autokorelasi $R_X''(0)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kriteria Turunan Kedua Autokorelasi $R_X''(0)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Kriteria Turunan Kedua Autokorelasi $R_X''(0)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan perilaku $R_X$ dekat lag nol dengan keberadaan turunan kuadrat rata-rata bagi proses stasioner orde dua. Nyatakan syarat secara lokal dan bedakan keberadaan limit hingga dari sekadar keberadaan nilai $R_X''(0)$ formal.</p>
   <h4>Poin bahasan</h4><p>Untuk proses real stasioner orde dua, gunakan kovarians $R_X(h)=E[X(t)X(t+h)]$ atau autokorelasi bila rerata tetap. Bahas simetri $R_X(h)=R_X(-h)$ dan kelengkungan di nol sebagai varians turunan.</p>
@@ -776,7 +776,7 @@
   </details>
   <details>
   <summary><h3>C. Autokorelasi Silang antara $X(t)$ dan $X'(t)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Autokorelasi Silang antara $X(t)$ dan $X'(t)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Autokorelasi Silang antara $X(t)$ dan $X'(t)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan kovarians silang antara nilai proses dan turunannya dengan konvensi lag yang eksplisit. Subbab ini melatih pembaca membedakan turunan terhadap argumen kedua dari turunan terhadap argumen pertama.</p>
   <h4>Poin bahasan</h4><p>Untuk proses real stasioner dan terdiferensialkan dalam kuadrat rata-rata, hubungkan $E[X(t)X'(t+\tau)]$ dengan turunan autokorelasi terhadap lag. Jelaskan bahwa konvensi urutan variabel menentukan tanda.</p>
@@ -790,7 +790,7 @@
   </details>
   <details>
   <summary><h3>D. Autokorelasi Proses Turunan $R_{X'}(\tau) = -R_X''(\tau)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Autokorelasi Proses Turunan $R_{X'}(\tau) = -R_X''(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Autokorelasi Proses Turunan $R_{X'}(\tau) = -R_X''(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendapatkan autokorelasi proses turunan langsung dari autokorelasi proses asal. Tegaskan asumsi diferensiabilitas kuadrat rata-rata dan tanda negatif yang muncul ketika kedua argumen waktu diturunkan.</p>
   <h4>Poin bahasan</h4><p>Bahas $X'(t)$ sebagai proses orde dua stasioner, lalu diferensiasikan kovarians terhadap masing-masing argumen. Hubungkan hasil dengan sifat genap autokorelasi real dan syarat agar turunan kedua bermakna.</p>
@@ -804,7 +804,7 @@
   </details>
   <details>
   <summary><h3>E. Ortogonalitas $X(t)$ dan $X'(t)$ pada Titik Waktu Sama</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Ortogonalitas $X(t)$ dan $X'(t)$ pada Titik Waktu Sama dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Ortogonalitas $X(t)$ dan $X'(t)$ pada Titik Waktu Sama dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan ortogonalitas nilai proses dan turunannya pada waktu yang sama bagi proses real stasioner yang terdiferensialkan dalam kuadrat rata-rata. Bedakan ortogonalitas dari independensi.</p>
   <h4>Poin bahasan</h4><p>Gunakan sifat genap autokorelasi stasioner real sehingga turunannya di nol, bila ada, bernilai nol. Hubungkan hasil itu dengan kovarians silang dan jelaskan pengaruh rerata konstan terhadap momen tak terpusat.</p>
@@ -818,7 +818,7 @@
   </details>
   <details>
   <summary><h3>F. Penerapan pada Proses Ornstein-Uhlenbeck versus Gaussian Halus</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Penerapan pada Proses Ornstein-Uhlenbeck versus Gaussian Halus dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Penerapan pada Proses Ornstein-Uhlenbeck versus Gaussian Halus dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan OU dengan proses Gaussian bercovarians halus untuk memperlihatkan bahwa stasioneritas dan Gaussianitas tidak menjamin diferensiabilitas kuadrat rata-rata. Perbandingan berpusat pada perilaku autokorelasi di nol.</p>
   <h4>Poin bahasan</h4><p>Untuk OU stasioner, $R_X(\tau)=\sigma^2e^{-\lambda|\tau|}$ dengan $\lambda&gt;0$ memiliki cusp di nol. Bandingkan dengan kovarians Gaussian halus, lalu nilai limit varians hasil bagi beda dan keberadaan turunan.</p>
@@ -837,7 +837,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 11 adalah Integrabilitas Kuadrat Rata-Rata (MS Integration) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Integral Riemann Kuadrat Rata-Rata</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Integral Riemann Kuadrat Rata-Rata dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Definisi Integral Riemann Kuadrat Rata-Rata dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan integral proses sebagai limit jumlah Riemann dalam ruang acak kuadrat-terintegralkan, sehingga konvergensi diukur oleh galat kuadrat rata-rata, bukan oleh lintasan individual.</p>
   <h4>Poin bahasan</h4><p>Bahas interval kompak $[a,b]$, partisi dengan norma menuju nol, titik contoh, dan kekonvergenan jumlah bertanda di $L^2(\Omega)$. Integral yang diperoleh adalah peubah acak, unik hingga kesamaan hampir pasti.</p>
@@ -851,7 +851,7 @@
   </details>
   <details>
   <summary><h3>B. Kriteria Eksistensi Integral melalui Integral Ganda $R_X$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kriteria Eksistensi Integral melalui Integral Ganda $R_X$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Kriteria Eksistensi Integral melalui Integral Ganda $R_X$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memberi kriteria praktis bagi keberadaan integral MS melalui kernel $R_X(s,t)=\mathbb E[X(s)X(t)]$, dengan menautkan kuadrat norma jumlah Riemann pada jumlah ganda yang mendekati integral atas persegi waktu.</p>
   <h4>Poin bahasan</h4><p>Pada $[a,b]$, periksa keterintegralan Riemann $R_X$ di $[a,b]^2$ dan keteraturan mean bila diperlukan. Keterusan $R_X$ merupakan syarat cukup yang mudah; kriteria tersebut mengendalikan hasil kali dalam jumlah Riemann.</p>
@@ -865,7 +865,7 @@
   </details>
   <details>
   <summary><h3>C. Pertukaran Operator Ekspektasi dan Integral (Teorema Fubini $L^2$)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Pertukaran Operator Ekspektasi dan Integral (Teorema Fubini $L^2$) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Pertukaran Operator Ekspektasi dan Integral (Teorema Fubini $L^2$) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan kondisi yang membolehkan ekspektasi dipertukarkan dengan integral MS, agar mean integral dapat dihitung dengan mengintegralkan fungsi mean tanpa mengubah makna limit dalam ruang $L^2$.</p>
   <h4>Poin bahasan</h4><p>Untuk interval terbatas, gunakan keterukuran dan keterintegralan kuadrat proses, misalnya $\int_a^b\mathbb E|X(t)|^2dt&lt;\infty$. Ketaksamaan Cauchy–Schwarz memberi integrabilitas $\int\mathbb E|X(t)|dt$ dan pertukaran yang sah.</p>
@@ -879,7 +879,7 @@
   </details>
   <details>
   <summary><h3>D. Rata-Rata dan Variansi Integral Waktu Proses WSS</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Rata-Rata dan Variansi Integral Waktu Proses WSS dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Rata-Rata dan Variansi Integral Waktu Proses WSS dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan mean dan variansi integral waktu untuk proses WSS orde dua, dengan mengubah momen integral menjadi integral fungsi autokovariansi yang bergantung pada selisih waktu.</p>
   <h4>Poin bahasan</h4><p>Untuk proses real WSS dengan mean konstan $\mu$ dan autokovariansi $C_X(\tau)$, integral pada interval panjang $T$ memiliki mean $\mu T$. Variansinya merupakan integral ganda kovariansi atas persegi interval.</p>
@@ -893,7 +893,7 @@
   </details>
   <details>
   <summary><h3>E. Aplikasi pada Akumulator dan Filter Rata-Rata Bergerak</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Aplikasi pada Akumulator dan Filter Rata-Rata Bergerak dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Aplikasi pada Akumulator dan Filter Rata-Rata Bergerak dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan hasil integral MS pada dua sistem waktu sederhana, yaitu akumulator dan rata-rata bergerak, dengan menentukan mean serta variansi keluarannya dari parameter WSS masukan.</p>
   <h4>Poin bahasan</h4><p>Definisikan akumulator $A(t)=\int_0^tX(s)ds$ untuk $t\ge0$ dan rata-rata bergerak $M_T(t)=T^{-1}\int_{t-T}^tX(s)ds$ untuk $T&gt;0$. Keduanya merupakan peubah acak terdefinisi melalui integral MS.</p>
@@ -912,7 +912,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 12 adalah Kerapatan Spektral Daya (PSD) dan Teorema Wiener-Khinchin — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Kerapatan Spektral Daya $S_X(\omega)$ melalui Transformasi Fourier</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Kerapatan Spektral Daya $S_X(\omega)$ melalui Transformasi Fourier dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Definisi Kerapatan Spektral Daya $S_X(\omega)$ melalui Transformasi Fourier dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan definisi spektrum sebagai transformasi Fourier kovarians untuk proses stasioner orde dua, dengan konvensi frekuensi sudut yang konsisten agar pasangan transformasi dan satuannya dapat ditafsirkan dengan benar.</p>
   <h4>Poin bahasan</h4><p>Bahas kovarians sebagai fungsi jeda, syarat integrabilitas untuk transformasi biasa, frekuensi sudut kontinu, serta faktor $2\pi$ pada transformasi balik; bedakan spektrum kovarians dari transformasi rerata proses.</p>
@@ -926,7 +926,7 @@
   </details>
   <details>
   <summary><h3>B. Teorema Wiener-Khinchin untuk Proses Waktu Kontinu</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Teorema Wiener-Khinchin untuk Proses Waktu Kontinu dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Teorema Wiener-Khinchin untuk Proses Waktu Kontinu dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahwa untuk proses stasioner orde dua, kovarians dan kerapatan spektral daya membentuk pasangan Fourier di bawah syarat yang sesuai, sehingga struktur ketergantungan menurut jeda dapat dikaji pada frekuensi.</p>
   <h4>Poin bahasan</h4><p>Nyatakan syarat kovarians integrabel bagi bentuk fungsi biasa, rumus transformasi maju dan balik, serta peran stasioneritas orde dua. Tekankan bahwa teorema menghubungkan kovarians, bukan langsung lintasan sampel.</p>
@@ -940,7 +940,7 @@
   </details>
   <details>
   <summary><h3>C. Sifat Non-Negatif, Simetri Genap, dan Real dari $S_X(\omega)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Sifat Non-Negatif, Simetri Genap, dan Real dari $S_X(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Sifat Non-Negatif, Simetri Genap, dan Real dari $S_X(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan dan menafsirkan sifat dasar spektrum proses real stasioner: nilainya real, genap, dan tidak negatif, dengan mengaitkannya pada simetri kovarians serta varians kombinasi linear.</p>
   <h4>Poin bahasan</h4><p>Gunakan $R_X(-\tau)=R_X(\tau)$ untuk proses real stasioner dan positif-semidefinit kovarians. Bedakan realitas dan genap dari non-negativitas; ketiganya bukan sekadar konsekuensi bentuk grafik.</p>
@@ -954,7 +954,7 @@
   </details>
   <details>
   <summary><h3>D. Kerapatan Spektral Daya Proses Waktu Diskret (DTFT)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kerapatan Spektral Daya Proses Waktu Diskret (DTFT) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Kerapatan Spektral Daya Proses Waktu Diskret (DTFT) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan spektrum proses waktu diskret melalui transformasi Fourier diskret waktu kovarians, dengan memperhatikan frekuensi ternormalisasi, periodisitas $2\pi$, serta pasangan deret dan integral invers.</p>
   <h4>Poin bahasan</h4><p>Uraikan kovarians pada jeda bilangan bulat, konvensi DTFT, periodisitas spektrum, dan syarat konvergensi deret. Bedakan frekuensi ternormalisasi dari frekuensi sudut kontinu yang berdimensi.</p>
@@ -968,7 +968,7 @@
   </details>
   <details>
   <summary><h3>E. Teorema Parseval dan Total Daya Rata-Rata $R_X(0)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Teorema Parseval dan Total Daya Rata-Rata $R_X(0)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Teorema Parseval dan Total Daya Rata-Rata $R_X(0)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan nilai kovarians pada jeda nol dengan integral kerapatan spektral, sehingga total daya rata-rata terpusat dapat dihitung dari spektrum pada kasus kontinu maupun diskret.</p>
   <h4>Poin bahasan</h4><p>Jelaskan Parseval sebagai konsekuensi pasangan Fourier, bedakan kovarians nol-jeda dari momen kuadrat tak terpusat, dan nyatakan domain integral sesuai waktu kontinu atau diskret serta normalisasinya.</p>
@@ -987,7 +987,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 13 adalah Kerapatan Spektral Silang dan Koherensi — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Cross-Spectral Density $S_{XY}(\omega)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Cross-Spectral Density $S_{XY}(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Definisi Cross-Spectral Density $S_{XY}(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan kerapatan spektral silang sebagai representasi frekuensi kovarians silang dua proses yang stasioner bersama, sehingga hubungan linear pada tiap frekuensi dapat dikaji tanpa mengubahnya menjadi klaim sebab-akibat.</p>
   <h4>Poin bahasan</h4><p>Bahas kovarians silang terhadap selisih waktu, transformasi Fourier, dan syarat keberadaan spektrum sebagai fungsi. Bedakan kerapatan spektral silang dari spektrum daya tunggal serta nyatakan konvensi tanda dan faktor normalisasi.</p>
@@ -1001,7 +1001,7 @@
   </details>
   <details>
   <summary><h3>B. Sifat Simetri Konjugat $S_{XY}(\omega) = S_{YX}^*(\omega)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Sifat Simetri Konjugat $S_{XY}(\omega) = S_{YX}^*(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Sifat Simetri Konjugat $S_{XY}(\omega) = S_{YX}^*(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan hubungan simetri konjugat antara spektrum silang dua proses riil stasioner bersama. Hasil ini menjelaskan mengapa pertukaran urutan proses mengubah tanda fasa, tetapi tidak mengubah magnitudo spektrum.</p>
   <h4>Poin bahasan</h4><p>Hubungkan identitas kovarians silang $R_{YX}(\tau)=R_{XY}(-\tau)$ dengan transformasi Fourier yang memakai $e^{-i\omega\tau}$. Tegaskan bahwa relasi yang diperoleh bergantung pada proses riil dan konvensi lag yang telah ditetapkan.</p>
@@ -1015,7 +1015,7 @@
   </details>
   <details>
   <summary><h3>C. Ketidaksamaan Cauchy-Schwarz Spektral</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Ketidaksamaan Cauchy-Schwarz Spektral dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Ketidaksamaan Cauchy-Schwarz Spektral dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan batas universal bagi besar spektrum silang relatif terhadap spektrum daya kedua proses. Ketaksamaan ini memastikan bahwa hubungan silang tidak melampaui daya yang tersedia pada masing-masing proses di frekuensi yang sama.</p>
   <h4>Poin bahasan</h4><p>Nyatakan ketaksamaan hampir di setiap frekuensi untuk spektrum yang mempunyai kerapatan. Jelaskan kaitannya dengan matriks spektrum Hermitian semidefinit positif dan bedakan batas spektral ini dari Cauchy–Schwarz biasa pada kovarians.</p>
@@ -1029,7 +1029,7 @@
   </details>
   <details>
   <summary><h3>D. Fungsi Koherensi Kuadrat $|\gamma_{XY}(\omega)|^2$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Fungsi Koherensi Kuadrat $|\gamma_{XY}(\omega)|^2$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Fungsi Koherensi Kuadrat $|\gamma_{XY}(\omega)|^2$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan koherensi kuadrat sebagai ukuran ternormalisasi hubungan linear antara dua proses pada frekuensi tertentu. Normalisasi memungkinkan perbandingan lintas frekuensi tanpa menyamakan koherensi dengan korelasi empiris.</p>
   <h4>Poin bahasan</h4><p>Definisikan rasio kuadrat spektrum silang terhadap hasil kali spektrum daya. Jelaskan rentang nilainya, syarat penyebut positif, dan arti batas nol maupun satu secara hati-hati dalam kerangka hubungan spektral.</p>
@@ -1043,7 +1043,7 @@
   </details>
   <details>
   <summary><h3>E. Interpretasi Fasa Spektrum Silang terhadap Keterlambatan Waktu</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Interpretasi Fasa Spektrum Silang terhadap Keterlambatan Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Interpretasi Fasa Spektrum Silang terhadap Keterlambatan Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan fasa spektrum silang sebagai petunjuk pergeseran waktu relatif pada komponen frekuensi, dengan menegaskan bahwa tandanya bergantung pada konvensi Fourier dan urutan proses, bukan bukti hubungan sebab-akibat.</p>
   <h4>Poin bahasan</h4><p>Hubungkan argumen kompleks $S_{XY}(\omega)$ dengan pergeseran waktu pada model tertunda. Nyatakan konvensi lag dan transformasi yang digunakan, lalu bedakan fasa linear akibat jeda tetap dari fasa umum yang dapat berubah terhadap frekuensi.</p>
@@ -1062,7 +1062,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 14 adalah Sistem LTI dengan Masukan Proses Stasioner — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Tanggapan Keluaran Sistem LTI melalui Integral Konvolusi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Tanggapan Keluaran Sistem LTI melalui Integral Konvolusi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Tanggapan Keluaran Sistem LTI melalui Integral Konvolusi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan keluaran sistem linear tak berubah waktu (LTI) dari masukan acak melalui konvolusi, serta menetapkan syarat agar integral tersebut terdefinisi sebagai peubah acak atau limit dalam mean kuadrat.</p>
   <h4>Poin bahasan</h4><p>Uraikan respons impuls h, prinsip superposisi, dan representasi keluaran sebagai kombinasi berbobot nilai masukan terdahulu. Bedakan konvolusi deterministik dengan integral stokastik; yang terakhir tidak diperlukan bila masukan berupa proses biasa.</p>
@@ -1076,7 +1076,7 @@
   </details>
   <details>
   <summary><h3>B. Kestabilan BIBO dan Pelestarian Sifat WSS pada Keluaran</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kestabilan BIBO dan Pelestarian Sifat WSS pada Keluaran dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Kestabilan BIBO dan Pelestarian Sifat WSS pada Keluaran dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan syarat kestabilan masukan-terbatas, keluaran-terbatas (BIBO) bagi sistem LTI, lalu menunjukkan kapan pemrosesan tersebut mempertahankan stasioneritas orde dua (WSS) pada keluaran.</p>
   <h4>Poin bahasan</h4><p>Untuk respons impuls biasa, integrabilitas absolut h menjamin kestabilan BIBO. Jika masukan WSS memiliki momen kedua hingga, sistem LTI dengan konvolusi yang terdefinisi menghasilkan rerata konstan dan autokorelasi yang hanya bergantung pada jeda.</p>
@@ -1090,7 +1090,7 @@
   </details>
   <details>
   <summary><h3>C. Relasi Autokorelasi Masukan-Keluaran dan Autokorelasi Silang</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Relasi Autokorelasi Masukan-Keluaran dan Autokorelasi Silang dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Relasi Autokorelasi Masukan-Keluaran dan Autokorelasi Silang dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan hubungan autokorelasi dan autokorelasi silang antara masukan WSS dan keluaran LTI, dengan menetapkan konvensi jeda secara eksplisit agar tanda argumen tidak ambigu.</p>
   <h4>Poin bahasan</h4><p>Gunakan keluaran y(t)=∫h(u)x(t−u)du untuk memperoleh R_XY(τ) dari R_X. Autokorelasi keluaran memerlukan dua integrasi atas respons impuls; hasilnya bergantung pada jeda τ, bukan waktu absolut.</p>
@@ -1104,7 +1104,7 @@
   </details>
   <details>
   <summary><h3>D. Relasi Spektral $S_Y(\omega) = |H(\omega)|^2 S_X(\omega)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Relasi Spektral $S_Y(\omega) = |H(\omega)|^2 S_X(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Relasi Spektral $S_Y(\omega) = |H(\omega)|^2 S_X(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperoleh hubungan spektrum keluaran dan masukan sistem LTI, serta menjelaskan asumsi transformasi Fourier dan konvensi frekuensi sudut yang membuat faktor |H(ω)|² muncul.</p>
   <h4>Poin bahasan</h4><p>Transformasi Fourier atas relasi autokorelasi menghasilkan perkalian spektrum masukan dengan kuadrat magnitudo respons frekuensi. Hubungan berlaku bagi spektrum proses WSS dan sistem LTI yang memenuhi syarat kestabilan serta keberadaan besaran terkait.</p>
@@ -1118,7 +1118,7 @@
   </details>
   <details>
   <summary><h3>E. Derau Putih melalui Filter Low-Pass Orde Satu</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Derau Putih melalui Filter Low-Pass Orde Satu dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Derau Putih melalui Filter Low-Pass Orde Satu dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung keluaran filter low-pass orde satu ketika masukannya derau putih, dengan membedakan PSD dua sisi dari satu sisi dan mengaitkan pelebaran waktu korelasi dengan varians keluaran.</p>
   <h4>Poin bahasan</h4><p>Filter kausal orde satu memiliki respons impuls eksponensial dan respons frekuensi yang meredam frekuensi tinggi. Untuk derau putih ideal ber-PSD konstan, PSD keluaran berbentuk Lorentz dan varians diperoleh dengan integrasi spektrum.</p>
@@ -1132,7 +1132,7 @@
   </details>
   <details>
   <summary><h3>F. Analisis Lebar Pita Derau Ekuivalen (Equivalent Noise Bandwidth)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Analisis Lebar Pita Derau Ekuivalen (Equivalent Noise Bandwidth) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Analisis Lebar Pita Derau Ekuivalen (Equivalent Noise Bandwidth) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendefinisikan lebar pita derau ekuivalen sebagai pita persegi panjang yang menghasilkan daya derau sama dengan filter aktual, serta membedakan konvensi satu sisi dan dua sisi.</p>
   <h4>Poin bahasan</h4><p>Normalisasikan kuadrat respons frekuensi terhadap gain pada frekuensi nol, lalu integrasikan di frekuensi positif untuk memperoleh ENBW satu sisi. Untuk filter low-pass orde satu, hasilnya dapat dibandingkan langsung dengan pita 3 dB.</p>
@@ -1151,7 +1151,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 15 adalah Konsep Dasar Ergodisitas: Rata-Rata Waktu vs Ansambel — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Rata-Rata Waktu Terbatas $\langle X \rangle_T$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Rata-Rata Waktu Terbatas $\langle X \rangle_T$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Definisi Rata-Rata Waktu Terbatas $\langle X \rangle_T$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mendefinisikan rata-rata waktu pada interval hingga untuk satu lintasan proses, membedakannya dari ekspektasi ansambel, serta menyatakan syarat integrabilitas yang membuat integral lintasan bermakna.</p>
   <h4>Poin bahasan</h4><p>Uraikan pemilihan titik awal, panjang pengamatan T, dan penghalusan nilai X(t) sepanjang waktu; tekankan bahwa rata-rata ini dihitung pada satu realisasi, sehingga masih merupakan peubah acak sebelum T ditetapkan.</p>
@@ -1165,7 +1165,7 @@
   </details>
   <details>
   <summary><h3>B. Ekspektasi Rata-Rata Waktu sebagai Penduga Tak Bias</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Ekspektasi Rata-Rata Waktu sebagai Penduga Tak Bias dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Ekspektasi Rata-Rata Waktu sebagai Penduga Tak Bias dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menunjukkan kapan ekspektasi rata-rata waktu sama dengan mean proses, serta menjelaskan bahwa kesamaan tersebut menjamin ketakbiasan pada T berhingga, tetapi tidak dengan sendirinya menjamin konsistensi atau ergodisitas.</p>
   <h4>Poin bahasan</h4><p>Gunakan linearitas ekspektasi dan pertukaran ekspektasi dengan integral di bawah syarat integrabilitas yang memadai. Untuk proses bermakna hingga dan mean konstan, setiap panjang pengamatan positif menghasilkan penduga tak bias bagi mean itu.</p>
@@ -1179,7 +1179,7 @@
   </details>
   <details>
   <summary><h3>C. Perbedaan Konseptual Ansambel dan Satu Realisasi Tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Perbedaan Konseptual Ansambel dan Satu Realisasi Tunggal dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Perbedaan Konseptual Ansambel dan Satu Realisasi Tunggal dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan distribusi nilai proses pada waktu tetap dari informasi yang diperoleh dengan mengamati satu lintasan, serta menjelaskan mengapa mean ansambel tidak selalu dapat dipulihkan dari satu realisasi.</p>
   <h4>Poin bahasan</h4><p>Ansambel memandang seluruh kemungkinan realisasi pada waktu tertentu, sedangkan rata-rata waktu menelusuri satu realisasi sepanjang interval. Kesetaraan keduanya memerlukan kondisi ergodik; stasioneritas saja tidak cukup.</p>
@@ -1193,7 +1193,7 @@
   </details>
   <details>
   <summary><h3>D. Klasifikasi Kekonvergenan Ergodik: Mean-Square vs Almost Sure</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Klasifikasi Kekonvergenan Ergodik: Mean-Square vs Almost Sure dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Klasifikasi Kekonvergenan Ergodik: Mean-Square vs Almost Sure dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan ergodisitas terhadap rata-rata dalam mean-square dan hampir pasti, menyatakan limit yang tepat, serta memahami bahwa kedua jenis konvergensi memberi kekuatan jaminan yang berbeda.</p>
   <h4>Poin bahasan</h4><p>Bahas limit ⟨X⟩_T menuju mean ansambel μ saat T→∞. Konvergensi mean-square mengendalikan galat kuadrat rata-rata, sedangkan konvergensi hampir pasti menyatakan keberhasilan limit pada hampir setiap lintasan.</p>
@@ -1207,7 +1207,7 @@
   </details>
   <details>
   <summary><h3>E. Contoh Proses WSS yang Tidak Ergodik terhadap Rata-Rata</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Contoh Proses WSS yang Tidak Ergodik terhadap Rata-Rata dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Contoh Proses WSS yang Tidak Ergodik terhadap Rata-Rata dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membangun contoh proses WSS yang tidak ergodik terhadap rata-rata dan membuktikan kegagalannya melalui perbandingan langsung antara mean ansambel dan limit rata-rata waktu.</p>
   <h4>Poin bahasan</h4><p>Gunakan peubah acak Z yang tetap sepanjang waktu, bermean hingga dan varians positif. Proses ini memiliki mean konstan serta kovarians yang hanya bergantung pada selisih waktu, tetapi rata-rata lintasannya tidak merata menuju mean.</p>
@@ -1226,7 +1226,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 16 adalah Ergodisitas Rata-Rata (Mean-Ergodic Theorem) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Rumus Variansi Rata-Rata Waktu melalui Fungsi Autokovariansi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Rumus Variansi Rata-Rata Waktu melalui Fungsi Autokovariansi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Rumus Variansi Rata-Rata Waktu melalui Fungsi Autokovariansi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan variansi rata-rata waktu dari kovariansi proses stasioner orde dua, sehingga galat kuadrat rata-rata dapat dinilai tanpa mengasumsikan independensi atau distribusi Gaussian.</p>
   <h4>Poin bahasan</h4><p>Untuk proses riil stasioner orde dua, kovariansi hanya bergantung pada selisih waktu dan bersifat genap. Menghitung variansi integral ganda menghasilkan bobot segitiga, bukan sekadar integral kovariansi tanpa bobot.</p>
@@ -1240,7 +1240,7 @@
   </details>
   <details>
   <summary><h3>B. Syarat Perlu dan Cukup Ergodisitas Rata-Rata dalam $L^2$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Syarat Perlu dan Cukup Ergodisitas Rata-Rata dalam $L^2$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Syarat Perlu dan Cukup Ergodisitas Rata-Rata dalam $L^2$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan syarat perlu dan cukup bagi rata-rata waktu untuk konvergen dalam mean kuadrat ke mean ensembel, lalu menghubungkannya secara langsung dengan peluruhan variansi rata-rata.</p>
   <h4>Poin bahasan</h4><p>Untuk proses stasioner orde dua, konvergensi $\bar X_T\to m$ dalam $L^2$ ekuivalen dengan variansi $\bar X_T$ menuju nol. Dengan demikian, syaratnya dapat dinyatakan sebagai limit integral kovariansi berbobot.</p>
@@ -1254,7 +1254,7 @@
   </details>
   <details>
   <summary><h3>C. Kriteria Cukup Integrabilitas Mutlak $\int |C_X(\tau)| d\tau &lt; \infty$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kriteria Cukup Integrabilitas Mutlak $\int |C_X(\tau)| d\tau &lt; \infty$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Kriteria Cukup Integrabilitas Mutlak $\int |C_X(\tau)| d\tau &lt; \infty$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa integrabilitas mutlak fungsi autokovariansi menjamin variansi rata-rata waktu menuju nol, sekaligus menjelaskan laju batas sederhana yang diperoleh dari syarat tersebut.</p>
   <h4>Poin bahasan</h4><p>Jika $C_X$ terintegralkan mutlak pada $[0,\infty)$, bobot $T-\tau$ dalam rumus variansi dibatasi oleh $T$. Akibatnya variansi rata-rata dibatasi oleh konstanta kali $1/T$ dan memenuhi kriteria ergodisitas rata-rata.</p>
@@ -1268,7 +1268,7 @@
   </details>
   <details>
   <summary><h3>D. Versi Waktu Diskret: Syarat $\lim_{N\to\infty} \frac{1}{N} \sum C_X[k] = 0$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Versi Waktu Diskret: Syarat $\lim_{N\to\infty} \frac{1}{N} \sum C_X[k] = 0$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Versi Waktu Diskret: Syarat $\lim_{N\to\infty} \frac{1}{N} \sum C_X[k] = 0$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan padanan waktu diskret dari kriteria ergodisitas rata-rata dalam $L^2$, dengan menurunkan variansi rata-rata sampel dari kovariansi lag dan menafsirkan syarat Cesàro yang diberikan.</p>
   <h4>Poin bahasan</h4><p>Untuk urutan stasioner orde dua, variansi rata-rata $N$ pengamatan merupakan jumlah kovariansi dengan bobot segitiga. Syarat $N^{-1}\sum_{k=0}^{N-1}C_X[k]\to0$ juga ekuivalen dengan ketiadaan komponen bersama yang konstan.</p>
@@ -1282,7 +1282,7 @@
   </details>
   <details>
   <summary><h3>E. Interpretasi Spektral: Ketiadaan Impuls di $\omega = 0$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Interpretasi Spektral: Ketiadaan Impuls di $\omega = 0$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Interpretasi Spektral: Ketiadaan Impuls di $\omega = 0$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan ergodisitas rata-rata melalui spektrum proses stasioner: rata-rata waktu konvergen dalam $L^2$ tepat ketika spektrum tidak memiliki atom pada frekuensi nol.</p>
   <h4>Poin bahasan</h4><p>Variansi rata-rata dapat ditulis sebagai integral kuadrat respons penyaring rata-rata terhadap ukuran spektral. Saat panjang pengamatan bertambah, komponen pada frekuensi nol bertahan, sedangkan kontribusi tanpa atom di sana lenyap.</p>
@@ -1301,7 +1301,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 17 adalah Ergodisitas Autokorelasi dan Pengenalan Teorema Birkhoff — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Penduga Rata-Rata Waktu untuk Fungsi Autokorelasi $\hat{R}_X(\tau)$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Penduga Rata-Rata Waktu untuk Fungsi Autokorelasi $\hat{R}_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Penduga Rata-Rata Waktu untuk Fungsi Autokorelasi $\hat{R}_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana hasil kali dua pengamatan pada jeda tetap dirata-ratakan sepanjang waktu untuk menduga autokorelasi ensemble, serta membedakan penduga tersebut dari autokorelasi sampel pada analisis deret waktu empiris.</p>
   <h4>Poin bahasan</h4><p>Bahas proses real stasioner orde dua, jeda tetap, panjang jendela pengamatan, dan hubungan rata-rata waktu dengan harapan ensemble. Tekankan bahwa kesamaan keduanya memerlukan ergodisitas, bukan stasioneritas saja.</p>
@@ -1315,7 +1315,7 @@
   </details>
   <details>
   <summary><h3>B. Syarat Ergodisitas Autokorelasi (Sifat Momen Keempat)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Syarat Ergodisitas Autokorelasi (Sifat Momen Keempat) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Syarat Ergodisitas Autokorelasi (Sifat Momen Keempat) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan syarat yang menjamin rata-rata waktu hasil kali $X(t)X(t+\tau)$ mendekati autokorelasi ensemble, dengan menautkan galat kuadrat rata-rata pada kovarians hasil kali yang melibatkan momen hingga orde empat.</p>
   <h4>Poin bahasan</h4><p>Definisikan proses hasil kali pada jeda tetap dan kovariansnya, lalu nyatakan varians rata-rata waktu sebagai integral berbobot segitiga. Syarat bahwa varians itu menuju nol memberi konvergensi dalam kuadrat rata-rata.</p>
@@ -1329,7 +1329,7 @@
   </details>
   <details>
   <summary><h3>C. Kondisi Ergodisitas pada Proses Gaussian melalui Isserlis/Wick</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Kondisi Ergodisitas pada Proses Gaussian melalui Isserlis/Wick dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Kondisi Ergodisitas pada Proses Gaussian melalui Isserlis/Wick dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan identitas Isserlis untuk menyederhanakan kovarians hasil kali pada proses Gaussian bermean nol, sehingga syarat ergodisitas autokorelasi dapat dinyatakan langsung melalui peluruhan fungsi autokovarians.</p>
   <h4>Poin bahasan</h4><p>Bahas proses Gaussian stasioner bermean nol, pemfaktoran momen keempat, serta penerapannya pada $Y_\tau(t)$. Peluruhan kovarians hasil kali mengarah pada konvergensi rata-rata waktu dalam kuadrat rata-rata.</p>
@@ -1343,7 +1343,7 @@
   </details>
   <details>
   <summary><h3>D. Konsep Transformasi Pengawet Ukuran (Measure-Preserving)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Konsep Transformasi Pengawet Ukuran (Measure-Preserving) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Konsep Transformasi Pengawet Ukuran (Measure-Preserving) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan transformasi pengawet ukuran sebagai pemetaan yang mempertahankan peluang, sehingga orbit pengamatan dapat dipakai untuk merumuskan rata-rata waktu dan teorema ergodik dalam ruang probabilitas.</p>
   <h4>Poin bahasan</h4><p>Jelaskan ruang probabilitas, keterukuran transformasi, invariansi ukuran, himpunan invarian, dan iterasi pemetaan. Bedakan sifat pengawet ukuran dari ergodisitas, yang membatasi struktur himpunan invarian.</p>
@@ -1357,7 +1357,7 @@
   </details>
   <details>
   <summary><h3>E. Pernyataan Teorema Ergodik Birkhoff Tingkat Pengantar</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Pernyataan Teorema Ergodik Birkhoff Tingkat Pengantar dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Pernyataan Teorema Ergodik Birkhoff Tingkat Pengantar dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatakan teorema ergodik Birkhoff pada tingkat pengantar, dengan asumsi integrabilitas dan transformasi pengawet ukuran, serta menjelaskan kapan limit rata-rata orbit sama dengan harapan.</p>
   <h4>Poin bahasan</h4><p>Nyatakan konvergensi hampir pasti rata-rata orbit, identifikasi limit sebagai fungsi invarian dan harapan bersyarat terhadap sigma-aljabar invarian. Tambahkan akibat khusus ketika transformasi ergodik.</p>
@@ -1376,7 +1376,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 18 adalah Estimasi Spektral Dasar dan Keterbatasan Periodogram — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Konstruksi Periodogram dari Sampel Berhingga</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Konstruksi Periodogram dari Sampel Berhingga dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Konstruksi Periodogram dari Sampel Berhingga dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan periodogram sebagai ukuran distribusi daya pada sampel berhingga, serta menjelaskan bahwa nilainya merupakan estimasi spektrum yang bergantung pada panjang dan pemusatan data.</p>
   <h4>Poin bahasan</h4><p>Uraikan transformasi Fourier diskret sampel, hubungan kuadrat modulusnya dengan daya, frekuensi Fourier pada kisi, dan perlunya menetapkan apakah rerata proses diketahui atau ditaksir.</p>
@@ -1390,7 +1390,7 @@
   </details>
   <details>
   <summary><h3>B. Bias Periodogram akibat Jendela Persegi Panjang (Spectral Leakage)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Bias Periodogram akibat Jendela Persegi Panjang (Spectral Leakage) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Bias Periodogram akibat Jendela Persegi Panjang (Spectral Leakage) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahwa pemotongan pengamatan dengan jendela persegi panjang menyebabkan kebocoran spektral, sehingga daya pada frekuensi lain turut memengaruhi nilai harapan periodogram.</p>
   <h4>Poin bahasan</h4><p>Hubungkan jendela waktu berhingga dengan konvolusi spektrum oleh kernel Fejér; bahas pelebaran puncak, sidelobe, dan dampak komponen kuat yang tidak tepat berada pada kisi Fourier.</p>
@@ -1404,13 +1404,13 @@
   </details>
   <details>
   <summary><h3>C. Variansi Periodogram yang Tidak Menuju Nol</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Variansi Periodogram yang Tidak Menuju Nol dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Variansi Periodogram yang Tidak Menuju Nol dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan mengapa periodogram mentah tidak konsisten sebagai estimasi titik spektrum: walau biasnya dapat mengecil, fluktuasi acaknya umumnya tidak lenyap saat ukuran sampel bertambah.</p>
   <h4>Poin bahasan</h4><p>Bahas perilaku asimtotik periodogram pada frekuensi interior untuk proses Gaussian stasioner dengan spektrum positif; bedakan penurunan bias dari kegagalan variansi menuju nol.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk proses Gaussian stasioner dengan $f(\omega)&gt;0$, pada frekuensi Fourier interior, pendekatan asimtotik memberi $I_N(\omega)/f(\omega)\Rightarrow\mathrm{Exp}(1)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Karena variansi peubah eksponensial berskala satu adalah satu, pendekatan tersebut memberi $\operatorname{Var}(I_N(\omega))\approx f(\omega)^2$, bukan nilai yang menyusut ke nol ketika $N\to\infty$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada deret putih Gaussian dengan $f(\omega)=\sigma^2/(2\pi)$, gunakan pendekatan eksponensial untuk menaksir variansi periodogram dan bandingkan dengan kuadrat nilai spektrumnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada deret putih Gaussian dengan $f(\omega)=\sigma^2/(2\pi)$, gunakan pendekatan eksponensial untuk menaksir variansi periodogram dan bandingkan dengan kuadrat nilai spektrumnya. Contoh numerik: untuk white noise dengan σ²=2π, f(ω)=1 sehingga Var(I_N(ω))≈1 tidak menyusut saat N membesar.</p>
   <h4>Batas Cakupan</h4><p>Hasil asimtotik dinyatakan untuk kondisi regularitas dan frekuensi interior yang sesuai; kasus frekuensi batas, spektrum nol, dan teori distribusi yang lebih umum tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Kegagalan konsistensi ini memotivasi penghalusan periodogram melalui perataan frekuensi atau perataan beberapa periodogram, yang diperkenalkan pada dua subbab sesudahnya.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa bias kecil menjamin estimasi stabil; periodogram mentah dapat tetap berfluktuasi besar, dan pendekatan eksponensial memerlukan asumsi yang tidak berlaku bagi semua proses.</p>
@@ -1418,7 +1418,7 @@
   </details>
   <details>
   <summary><h3>D. Metode Penghalusan Jendela Lag (Blackman-Tukey)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Metode Penghalusan Jendela Lag (Blackman-Tukey) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Metode Penghalusan Jendela Lag (Blackman-Tukey) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan metode Blackman–Tukey sebagai estimasi spektrum melalui transformasi Fourier kovariansi sampel yang dipotong dan dibobot, dengan kompromi antara bias dan variansi.</p>
   <h4>Poin bahasan</h4><p>Jelaskan pemotongan pada lag maksimum $M$, fungsi bobot lag, simetri kovariansi, serta pengaruh pilihan rentang dan bobot terhadap kehalusan spektrum dan resolusi frekuensi.</p>
@@ -1432,7 +1432,7 @@
   </details>
   <details>
   <summary><h3>E. Konsep Dasar Metode Welch untuk Pengurangan Variansi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Konsep Dasar Metode Welch untuk Pengurangan Variansi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Konsep Dasar Metode Welch untuk Pengurangan Variansi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan gagasan metode Welch: membagi data menjadi segmen bertumpang tindih, menerapkan jendela pada tiap segmen, lalu merata-ratakan periodogram untuk menurunkan fluktuasi.</p>
   <h4>Poin bahasan</h4><p>Uraikan panjang segmen, langkah pergeseran, jendela, normalisasi daya, dan perataan; tekankan bahwa segmen bertumpang tindih berkorelasi sehingga jumlahnya bukan jumlah replikasi independen.</p>
@@ -1451,7 +1451,7 @@
 <p><strong>Catatan:</strong> Fokus Bab 19 adalah Prediksi Linear Optimal dan Persamaan Yule-Walker — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Masalah Prediksi Satu Langkah ke Depan (Minimum MSE)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Masalah Prediksi Satu Langkah ke Depan (Minimum MSE) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Masalah Prediksi Satu Langkah ke Depan (Minimum MSE) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan prediksi linear satu langkah ke depan sebagai kombinasi linear pengamatan terdahulu yang meminimumkan galat kuadrat rata-rata, serta menetapkan asumsi dan sasaran optimasi secara tepat.</p>
   <h4>Poin bahasan</h4><p>Uraikan informasi masa lalu, bentuk prediktor linear, galat prediksi, dan kriteria MSE. Bedakan prediksi dari nilai harapan bersyarat umum serta jelaskan peran rerata proses dalam pemusatan data.</p>
@@ -1465,7 +1465,7 @@
   </details>
   <details>
   <summary><h3>B. Prinsip Ortogonalitas dalam Ruang Hilbert $L^2$</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Prinsip Ortogonalitas dalam Ruang Hilbert $L^2$ dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Prinsip Ortogonalitas dalam Ruang Hilbert $L^2$ dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan ruang Hilbert L² sebagai kerangka geometri bagi prediksi linear, sehingga prediktor terbaik dipahami sebagai proyeksi ortogonal dan galatnya tegak lurus terhadap informasi linear masa lalu.</p>
   <h4>Poin bahasan</h4><p>Bahas hasil kali dalam E[UV], norma kuadrat E[U²], subruang yang dibangkitkan pengamatan lampau, proyeksi, dan keunikan prediktor. Nyatakan syarat momen kuadrat hingga.</p>
@@ -1479,7 +1479,7 @@
   </details>
   <details>
   <summary><h3>C. Penurunan Persamaan Normal Yule-Walker</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Penurunan Persamaan Normal Yule-Walker dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Penurunan Persamaan Normal Yule-Walker dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan persamaan normal Yule-Walker dari syarat ortogonalitas galat terhadap setiap pengamatan lampau, serta menghubungkan koefisien prediksi dengan autokovariansi proses stasioner.</p>
   <h4>Poin bahasan</h4><p>Tulis galat untuk prediktor berorde p, kalikan dengan tiap pengamatan lampau terpusat, lalu ambil ekspektasi. Gunakan ketergantungan autokovariansi hanya pada selisih waktu.</p>
@@ -1493,13 +1493,13 @@
   </details>
   <details>
   <summary><h3>D. Solusi Eksplisit untuk Proses AR(1) dan AR(2)</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Solusi Eksplisit untuk Proses AR(1) dan AR(2) dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Solusi Eksplisit untuk Proses AR(1) dan AR(2) dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan cara memperoleh koefisien prediksi eksplisit untuk proses AR(1) dan AR(2), dengan membedakan koefisien prediksi berhingga dari parameter model autoregresif.</p>
   <h4>Poin bahasan</h4><p>Gunakan autokorelasi teoretis AR(1) dan persamaan rekursif AR(2), kemudian substitusikan ke sistem Yule-Walker. Nyatakan syarat kestasioneran sebelum memakai kovariansi.</p>
   <h4>Definisi &amp; notasi</h4><p>Model AR(1) terpusat memenuhi Yₜ = φYₜ₋₁ + εₜ; AR(2) memenuhi Yₜ = φ₁Yₜ₋₁ + φ₂Yₜ₋₂ + εₜ. Inovasi bermean nol dan tak berkorelasi dengan masa lalu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada AR(1), γ(1)/γ(0) = φ, jadi prediktor satu langkah ialah φYₜ. Pada AR(2), gunakan Γ₂a = (γ(1),γ(2))ᵀ dan selesaikan untuk a₁,a₂.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk AR(1) dengan |φ| &lt; 1, verifikasi prediktor φYₜ dan MSE inovasi. Untuk AR(2), pilih parameter stasioner, hitung γ(1), γ(2), lalu selesaikan koefisien prediksinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk AR(1) dengan |φ| &lt; 1, verifikasi prediktor φYₜ dan MSE inovasi. Untuk AR(2), pilih parameter stasioner, hitung γ(1), γ(2), lalu selesaikan koefisien prediksinya. Kasus numerik AR(2): dengan φ₁=0,5, φ₂=0,25, dan σ_ε²=1, koefisien prediksi optimal satu langkah adalah (0,5; 0,25) dengan MSE minimum = 1.</p>
   <h4>Batas Cakupan</h4><p>Bahas prediksi linear satu langkah pada model AR berorde satu dan dua yang stasioner. Hindari pembahasan lengkap wilayah kestasioneran, estimasi parameter, atau prediksi banyak langkah.</p>
   <h4>Keterkaitan</h4><p>Contoh ini menerapkan persamaan Yule-Walker dan memperlihatkan peran matriks Toeplitz. Pada model AR yang benar, inovasi menjadi galat prediksi satu langkah berdasarkan masa lalu.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap koefisien AR(2) selalu sama dengan koefisien prediksi dari dua lag; kesetaraan perlu kondisi model tepat. Jangan pula mengabaikan syarat kestasioneran.</p>
@@ -1507,7 +1507,7 @@
   </details>
   <details>
   <summary><h3>E. Galat Prediksi Minimum dan Hubungannya dengan Matriks Toeplitz</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Galat Prediksi Minimum dan Hubungannya dengan Matriks Toeplitz dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Galat Prediksi Minimum dan Hubungannya dengan Matriks Toeplitz dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan MSE prediksi minimum dengan kovariansi proses dan matriks Toeplitz, serta menjelaskan bagaimana solusi sistem normal menentukan besar galat yang tersisa setelah proyeksi.</p>
   <h4>Poin bahasan</h4><p>Nyatakan MSE sebagai variansi target dikurangi kontribusi proyeksi. Hubungkan kontribusi itu dengan vektor autokovariansi, invers matriks kovariansi, dan sifat definit positif.</p>
@@ -1526,7 +1526,7 @@
 <p><strong>Catatan:</strong> Bab 20 menutup rangkaian teori proses stasioner dengan aplikasi lintas bidang (komunikasi, mekanik, kontrol) dan menegaskan batas transisi menuju analisis deret waktu empiris pada Cabang 11 Statistika.</p>
   <details>
   <summary><h3>A. Model Derau Termal dan Analisis SNR pada Komunikasi</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Model Derau Termal dan Analisis SNR pada Komunikasi dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Kajian formal meliputi Model Derau Termal dan Analisis SNR pada Komunikasi dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bagaimana model derau termal stasioner memberi dasar untuk menghitung daya derau dan rasio sinyal terhadap derau pada kanal komunikasi, dengan asumsi suhu dan lebar pita tetap serta tanpa membahas rancangan penerima secara mendalam.</p>
   <h4>Poin bahasan</h4><p>Bahas derau termal sebagai pendekatan proses acak bermean nol dengan autokorelasi yang hanya bergantung pada selang waktu, kerapatan spektrum daya, lebar pita penerima, dan pengaruhnya pada keterandalan komunikasi; tekankan batas model pada kondisi fisik yang berubah.</p>
@@ -1536,11 +1536,11 @@
   <h4>Batas Cakupan</h4><p>Model kTB mengandaikan kesetimbangan termal dan pita yang terdefinisi; ia bukan deskripsi lengkap derau berwarna, interferensi, atau kanal berubah waktu. Pembahasan tidak mencakup desain kode, estimasi kanal, maupun pemrosesan sinyal komunikasi lanjut.</p>
   <h4>Keterkaitan</h4><p>Autokorelasi dan spektrum daya menghubungkan deskripsi waktu dengan frekuensi, sedangkan SNR merangkum perbandingan daya. Contoh ini menerapkan konsep stasioner pada komunikasi tanpa mengubahnya menjadi kajian statistik data terukur.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan kerapatan spektrum dengan daya total: daya derau diperoleh dengan mengintegralkan spektrum pada pita. Jangan pula memakai N=kTB sebagai daya derau tegangan tanpa memperhitungkan impedansi dan definisi spektrum.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10 (derau termal dan SNR).</em></p>
   </details>
   <details>
   <summary><h3>B. Karakterisasi Getaran Acak Struktur Mekanik</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Karakterisasi Getaran Acak Struktur Mekanik dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Telaah teknis berfokus pada Karakterisasi Getaran Acak Struktur Mekanik dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan autokovarians dan spektrum untuk merangkum getaran acak pada struktur mekanik, lalu menafsirkan bagaimana resonansi sistem memengaruhi respons. Tujuannya ialah pemodelan probabilistik dasar, bukan sertifikasi keselamatan atau diagnosis kerusakan.</p>
   <h4>Poin bahasan</h4><p>Uraikan eksitasi acak, respons perpindahan atau percepatan, skala waktu korelasi, serta puncak spektrum di sekitar frekuensi alami. Kaitkan respons dengan sifat dinamis struktur linear dan jelaskan bahwa asumsi stasioner memerlukan kondisi operasi relatif tetap.</p>
@@ -1550,11 +1550,11 @@
   <h4>Batas Cakupan</h4><p>Hubungan spektrum ini mengandaikan respons linear, parameter tetap, dan masukan stasioner. Benturan, plastisitas, kerusakan yang berkembang, serta identifikasi parameter dari rekaman lapangan melampaui model pengantar dan tidak disimpulkan dari puncak spektrum saja.</p>
   <h4>Keterkaitan</h4><p>Sifat kovarians stasioner memungkinkan spektrum daya menjadi ringkasan frekuensi, sementara fungsi alih meneruskan masukan ke keluaran. Penerapan ini memperlihatkan kegunaan teori tanpa masuk ke inferensi deret waktu empiris.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan frekuensi puncak respons dengan frekuensi alami secara pasti; bentuk spektrum masukan dan redaman turut berpengaruh. Pastikan pula konvensi spektrum satu sisi atau dua sisi cocok dengan rumus varians.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10 (getaran acak dan respons sistem linear).</em></p>
   </details>
   <details>
   <summary><h3>C. Fluktuasi Stasioner dalam Sistem Kontrol Stokastik</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Fluktuasi Stasioner dalam Sistem Kontrol Stokastik dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Uraian mendalam mencakup Fluktuasi Stasioner dalam Sistem Kontrol Stokastik dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan fluktuasi stasioner pada sistem kontrol stokastik melalui hubungan antara gangguan masukan dan respons keluaran. Fokusnya pada momen orde dua dan kestabilan model linear, bukan pada sintesis pengendali atau analisis rantai Markov.</p>
   <h4>Poin bahasan</h4><p>Bahas gangguan bermean nol, respons setelah pengaruh kondisi awal mereda, dan peran kestabilan sistem dalam menghasilkan statistik keluaran yang tetap. Bedakan kestabilan dinamis dari stasioneritas statistik serta nyatakan asumsi masukan yang digunakan.</p>
@@ -1564,11 +1564,11 @@
   <h4>Batas Cakupan</h4><p>Model mengandaikan dinamika linear tak berubah waktu dan gangguan dengan momen orde dua yang terdefinisi. Kendali adaptif, saturasi aktuator, transisi operasi, serta rantai Markov tidak dibahas; kestabilan saja tidak membuktikan semua asumsi stasioner.</p>
   <h4>Keterkaitan</h4><p>Teori autokorelasi memberi ukuran fluktuasi keluaran, sedangkan fungsi alih menjelaskan penyaringan gangguan. Kerangka ini menjadi contoh lintas bidang bagi proses stasioner tanpa mengulas optimasi pengendali atau estimasi parameter.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan keluaran stasioner hanya karena persamaan sistem linear; masukan, kestabilan, dan pengaruh kondisi awal juga penting. Derau putih ideal pun perlu dipahami sebagai model dengan daya per pita terbatas.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10 (fluktuasi stasioner pada kontrol stokastik).</em></p>
   </details>
   <details>
   <summary><h3>D. Deteksi Non-Stasioneritas Kualitatif: Tren dan Heteroskedastisitas</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Deteksi Non-Stasioneritas Kualitatif: Tren dan Heteroskedastisitas dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Fokus pembahasan diarahkan ke Deteksi Non-Stasioneritas Kualitatif: Tren dan Heteroskedastisitas dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali secara kualitatif tanda bahwa asumsi stasioner mungkin tidak sesuai, terutama perubahan tren dan ragam. Pembahasan melatih pembacaan model dan grafik, bukan pengujian hipotesis formal atau prosedur inferensi statistik.</p>
   <h4>Poin bahasan</h4><p>Bandingkan proses bermean tetap dan ragam tetap dengan pola bertren atau berkelompok volatilitas. Tekankan bahwa perubahan tingkat, sebaran, atau skala waktu korelasi dapat menandakan non-stasioneritas, tetapi pola visual saja tidak menetapkan penyebabnya.</p>
@@ -1578,11 +1578,11 @@
   <h4>Batas Cakupan</h4><p>Pemeriksaan ini hanya bersifat kualitatif: tren tampak dapat dipengaruhi rentang pengamatan, dan variasi ragam dapat muncul karena pencilan. Detrending, uji akar unit, model volatilitas, serta inferensi empiris berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Kriteria mean dan kovarians stasioner menjadi tolok ukur untuk menilai kecocokan model pada komunikasi, mekanika, dan kontrol. Bagian ini mengantar pembaca memahami batas asumsi sebelum mempelajari analisis data deret waktu.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap grafik yang tampak mendatar membuktikan stasioneritas, atau setiap perubahan lokal sebagai tren. Stasioneritas melibatkan sifat probabilistik; pengamatan terbatas hanya memberi petunjuk, bukan kepastian.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
+  <p><em>Sumber: Brockwell &amp; Davis (2016), Bab 1 &amp; 6 (tren, musiman, dan non-stasioneritas).</em></p>
   </details>
   <details>
   <summary><h3>E. Batas Cakupan menuju Analisis Deret Waktu Empiris</h3></summary>
-  <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Batas Cakupan menuju Analisis Deret Waktu Empiris dengan notasi baku dan batas asumsi yang tegas.</p>
+  <p><strong>Catatan:</strong> Verifikasi konsep dan notasi untuk Batas Cakupan menuju Analisis Deret Waktu Empiris dengan notasi baku dan batas asumsi yang tegas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan batas antara teori proses stasioner dan analisis deret waktu empiris, agar pembaca memahami asumsi yang mendasari model tanpa mengira konsep autokorelasi sebagai prosedur lengkap untuk menganalisis data nyata.</p>
   <h4>Poin bahasan</h4><p>Bedakan objek teoretis X(t) dari rekaman berhingga x₁,…,xₙ; jelaskan bahwa estimasi sampel, pemilihan model, ketidakpastian, dan diagnostik memerlukan perangkat tersendiri. Hubungkan materi lanjut itu dengan prasyarat stasioneritas.</p>
@@ -1592,6 +1592,6 @@
   <h4>Batas Cakupan</h4><p>Tidak dibahas estimasi parameter deret waktu, pemilihan orde model, uji formal stasioneritas, prediksi empiris, atau inferensi ketidakpastian. Topik tersebut memerlukan asumsi dan metode statistika yang melampaui teori probabilitas pengantar ini.</p>
   <h4>Keterkaitan</h4><p>Bab-bab sebelumnya mendefinisikan stasioneritas, autokorelasi, spektrum, dan ergodik sebagai sifat proses. Analisis empiris memakai gagasan tersebut, tetapi memerlukan jembatan metodologis untuk menghubungkan satu rekaman dengan hukum probabilitas.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan rata-rata waktu dari satu rekaman dengan harapan probabilistik tanpa syarat ergodik yang sesuai. Jangan pula menganggap data terbatas dapat memastikan stasioneritas atau menentukan model populasi secara unik.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
+  <p><em>Sumber: Brockwell &amp; Davis (2016), Bab 1 (batas teori menuju deret waktu empiris).</em></p>
   </details>
 </details>
