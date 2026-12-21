@@ -576,7 +576,7 @@
   <p><strong>Catatan:</strong> Memberikan intuisi aljabar linear bahwa rho adalah kosinus sudut antara dua peubah terpusat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menafsirkan nilai $\rho = 1, 0, -1$ melalui analogi proyeksi ortogonal dan sudut $\theta$ di ruang variabel.</p>
-  <h4>Poin bahasan</h4><p>Kosinus sudut $\cos\theta = \rho$; kasus ortogonal ($	heta = 90^\circ \iff \rho = 0$); kaitan ke teorema Pythagoras $\mathrm{Var}(X+Y) = \mathrm{Var}(X)+\mathrm{Var}(Y)$ saat $\rho=0$ [S1][S3].</p>
+  <h4>Poin bahasan</h4><p>Kosinus sudut $\cos\theta = \rho$; kasus ortogonal ($\theta = 90^\circ \iff \rho = 0$); kaitan ke teorema Pythagoras $\mathrm{Var}(X+Y) = \mathrm{Var}(X)+\mathrm{Var}(Y)$ saat $\rho=0$ [S1][S3].</p>
   <h4>Definisi &amp; notasi</h4><p>Geometri korelasi sebagai kosinus sudut $\theta \in [0, \pi]$.</p>
   <h4>Rumus &amp; prosedur</h4><p>$\rho = \cos\theta$, dengan $\theta = 0$ ($\rho=1$), $\theta = 90^\circ$ ($\rho=0$), $\theta = 180^\circ$ ($\rho=-1$).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada contoh segitiga dengan $\rho = +0,5$, sudut geometris antara $X - \mu_X$ dan $Y - \mu_Y$ adalah $\arccos(0,5) = 60^\circ$. Latihan: berapakah nilai $\rho$ jika sudut antara dua peubah terpusat tepat $120^\circ$?</p>
@@ -902,7 +902,7 @@
   <h4>Tujuan</h4><p>Menentukan $c$, kedua marjinal, dan peluang daerah $P(X + Y \le 2)$ dengan tepat.</p>
   <h4>Poin bahasan</h4><p>Perhitungan $c$: $\int_0^2\int_0^x x\,dy\,dx = \int_0^2 x^2\,dx = 8/3 \implies c = 3/8$; marjinal $f_X(x) = \frac{3}{8}x^2$ ($0\le x\le 2$) dan $f_Y(y) = \int_y^2 \frac{3}{8}x\,dx = \frac{3}{16}(4 - y^2)$ ($0\le y\le 2$) [S1].</p>
   <h4>Definisi &amp; notasi</h4><p>Latihan batas bergantung variabel pada segitiga bawah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk $P(X + Y \le 2)$: potongan $y=x$ dan $x+y=2$ berada di $(1, 1)$. Maka $P = \int_0^1\int_0^y \frac{3}{8}x\,dx\,dy$? Tidak, $x$ dari $y$ sampai $2-y$ untuk $0 \le y \le 1$!</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk $P(X + Y \le 2)$: potongan $y=x$ dan $x+y=2$ berada di $(1, 1)$. Untuk menghitung $P(X + Y \le 2)$ pada $0 \le y \le x \le 2$, titik potong garis $y = x$ dan $x + y = 2$ berada di $(1, 1)$. Dengan urutan $dx\,dy$, rentang $y$ adalah $[0, 1]$ dan untuk tiap $y$ tetap, $x$ bergerak dari $y$ sampai $2 - y$: $P(X + Y \le 2) = \int_0^1 \int_y^{2-y} \frac{3}{8}x\,dx\,dy$.</p>
   <h4>Contoh &amp; latihan</h4><p>Evaluasi dengan urutan $dx\,dy$ jauh lebih ringkas: $P(X + Y \le 2) = \int_0^1 \int_y^{2-y} \frac{3}{8}x\,dx\,dy = \frac{3}{16}\int_0^1 [(2-y)^2 - y^2]\,dy = \frac{3}{16}\int_0^1 (4 - 4y)\,dy = \frac{3}{16}(2) = 3/8 = 0,375$. Latihan: verifikasi hasil ini dengan menghitung ulang menggunakan urutan $dy\,dx$ (pecah di $x=1$).</p>
   <h4>Batas Cakupan</h4><p>Contoh ini menegaskan manfaat menggambar sketsa sebelum memilih urutan $dx\,dy$ vs $dy\,dx$.</p>
   <h4>Keterkaitan</h4><p>Melatih langsung Bab 9 Subbab B dan C.</p>
@@ -1305,7 +1305,7 @@
   <h4>Poin bahasan</h4><p>Evaluasi tiga skenario parameter; trade-off antara memperkecil $\lambda_1/\lambda_2$ vs memperkecil $\lambda_{12}$; batasan asumsi stasioner; catatan kebutuhan uji lapangan untuk mengkalibrasi parameter [S2][S3].</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio pengurangan risiko $\Delta P = 1 - P_{\text{baru}}/P_{\text{awal}}$ untuk peluang gagal serentak dalam jendela operasi $T_0 = 1.000$ jam [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah audit desain: (1) tetapkan baseline $(\lambda_1, \lambda_2, \lambda_{12})$; (2) hitung $\mathrm{MTTF}_{\text{par}}$, $R_{\text{par}}(T_0)$, dan $P(T_1=T_2)$ untuk tiap opsi; (3) urutkan berdasarkan peningkatan keandalan per unit usaha [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan $\lambda_{12}$ dari $0{,}1$ ke $0$ (dengan $\lambda_1=0{,}3, \lambda_2=0{,}4$ tetap) tidak mengubah umur komponen tunggal tetapi menghapus peluang gagal serentak $16{,}7\%$ dan menaikkan $\mathrm{MTTF}_{\text{par}}$ dari $4.167$ jam menjadi $1/0{,}3 + 1/0{,}4 - 1/0{,}7 \approx 4.405$ jam. Latihan: bandingkan kenaikan $\mathrm{MTTF}_{\text{par}}$ bila $\lambda_1$ diturunkan dari $0{,}2$ ke $0{,}1$ saat $\lambda_{12}=0{,}1$ tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menurunkan $\lambda_{12}$ dari $0{,}1$ ke $0$ sambil menjaga laju marjinal komponen tetap ($\lambda_1'=0{,}3, \lambda_2'=0{,}4$) tidak mengubah umur komponen tunggal tetapi menghapus peluang gagal serentak $16{,}7\%$ dan menaikkan $\mathrm{MTTF}_{\text{par}}$ dari $4.167$ jam menjadi $1/0{,}3 + 1/0{,}4 - 1/0{,}7 \approx 4.405$ jam. Latihan: bandingkan kenaikan $\mathrm{MTTF}_{\text{par}}$ bila $\lambda_1$ diturunkan dari $0{,}2$ ke $0{,}1$ saat $\lambda_{12}=0{,}1$ tetap.</p>
   <h4>Batas Cakupan</h4><p>Tidak melakukan optimasi biaya siklus hidup (life-cycle cost optimization); berfokus pada perbandingan metrik probabilitas keandalan.</p>
   <h4>Keterkaitan</h4><p>Menutup bagian terapan sebelum masuk ke transformasi analitik dua peubah pada Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Memilih opsi penggandaan komponen identik sambil membiarkan sumber kejut bersama tak terisolasi.</p>
