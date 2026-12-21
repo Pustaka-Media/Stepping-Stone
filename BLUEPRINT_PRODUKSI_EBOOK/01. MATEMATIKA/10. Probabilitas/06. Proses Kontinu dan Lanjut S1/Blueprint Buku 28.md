@@ -2,271 +2,202 @@
 
 <h2>Daftar Bab Buku 28</h2>
 
-<p><strong>Batas Cakupan:</strong> proses Brownian (Wiener) tingkat pengantar S1 — sifat dasar dan konstruksi ringkas. Kalkulus stokastik formal menjadi milik jenjang lanjut S2, martingale kontinu-waktu mengikuti jenjang lanjut, proses diskret menjadi milik rumpun 05, persamaan Kolmogorov tingkat hitung menjadi milik Buku 30.</p>
+<p><strong>Batas Cakupan:</strong> proses Brownian (Wiener) tingkat pengantar S1 — sifat dasar, aksioma, distribusi posisi dan kenaikan, kovariansi antar waktu, variasi kuadratik, gerak Brown dengan geseran dan skala, batas jalan acak, prinsip refleksi, dan simulasi lintasan. Kalkulus stokastik formal menjadi milik jenjang lanjut S2, martingale kontinu-waktu mengikuti jenjang lanjut, proses diskret menjadi milik rumpun 05, dan persamaan Kolmogorov tingkat hitung menjadi milik Buku 30.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan gerak Brown</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui partikel tertumbuk molekul; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan gerak Brown sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan gerak Brown (proses Wiener) pada tingkat pengantar S1 dari intuisi fisis partikel tersuspensi menuju gambaran matematis lintasan acak kontinu-waktu. Pembahasan menjaga batas ketat dari kalkulus stokastik formal S2, martingale kontinu-waktu lanjut, proses diskret rumpun 05, dan persamaan Kolmogorov tingkat hitung Buku 30.</p>
 
   <details>
-  <summary><h3>A. Partikel tertumbuk molekul</h3></summary>
+  <summary><h3>A. Partikel tertumbuk molekul dan model perpindahan acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan partikel tertumbuk molekul secara tepat dalam rangkaian gagasan gerak Brown. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok partikel tertumbuk molekul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan secara kualitatif dan kuantitatif bagaimana tumbukan molekul tak terhitung menghasilkan perpindahan bersih acak yang berdistribusi normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok partikel tertumbuk molekul dalam gagasan gerak Brown</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pengamatan historis Robert Brown terhadap serbuk sari dalam air dan penjelasan Albert Einstein tahun 1905.</li>
+    <li>Mengapa rata-rata perpindahan bersih bernilai nol tetapi kuadrat perpindahan tumbuh sebanding dengan waktu t.</li>
+    <li>Transisi konseptual dari banyak langkah mikro menuju sebaran Gaussian lewat teorema limit pusat.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti partikel tertumbuk molekul sebagaimana dirumuskan pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Unsur istilah yang menyusunnya (partikel tertumbuk molekul) diurai lebih dulu, sebab kekeliruan pada gagasan gerak Brown umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gerak Brown (proses Wiener) standar {B(t) : t ≥ 0} memodelkan posisi satu dimensi partikel akibat tumbukan acak isotropis yang sangat sering (Ross, 2019). Peubah B(t) menyatakan posisi pada waktu t ≥ 0 dengan nilai awal B(0) = 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur partikel tertumbuk molekul diringkas oleh pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi partikel tertumbuk molekul pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Misalkan partikel menerima N tumbukan kecil saling bebas bermedia 0 dan variansi σ_k² dalam waktu t. 2) Jumlahkan S_N = Σ X_k sehingga E[S_N] = 0 dan Var(S_N) = N σ_k². 3) Ambil batas seiring N → ∞ dengan N σ_k² → t untuk memperoleh variansi tepat t.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus partikel tertumbuk molekul dari awal sampai akhir: rumusan soal, penerapan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF pada partikel tertumbuk molekul, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data partikel tertumbuk molekul yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang partikel tertumbuk molekul dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika dalam 1 detik terjadi N = 10⁴ tumbukan saling bebas berjangka ±0,01 mm dengan peluang sama, maka E[S_N] = 0 dan Var(S_N) = 10⁴ × (0,01)² = 1 mm², sehingga simpangan baku posisi tepat 1 mm. Latihan: hitung simpangan baku untuk N = 400 tumbukan berjangka ±0,05 mm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan gerak Brown. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan persamaan difusi Einstein-Smoluchowski atau teori kinetik gas lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, partikel tertumbuk molekul meletakkan bekal bagi seluruh rangkaian gagasan gerak Brown. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil partikel tertumbuk molekul sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada prasyarat distribusi normal dan teorema limit pusat. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Contoh skala jarak rata-rata terhadap akar waktu) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Contoh skala jarak rata-rata terhadap akar waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan gerak Brown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung besaran simpangan baku perpindahan partikel Brownian pada beberapa titik waktu t yang berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam gagasan gerak Brown</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; kerangka kerja terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbedaan mencolok antara gerak balistik (jarak ∝ t) dan gerak difusif Brownian (jarak ∝ √t).</li>
+    <li>Mengukur peluang partikel berada di dalam selang simetris [-a, a] pada waktu t.</li>
+    <li>Membaca perubahan rasio simpangan saat waktu dilipatgandakan empat kali.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Probabilitas: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan gerak Brown. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada proses Wiener standar, simpangan baku posisi pada waktu t adalah SD(B(t)) = √t (Lawler, 2006). Faktor √t menjadi ciri khas pertumbuhan ketidakpastian difusif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung √t untuk tiap titik waktu. 2) Evaluasi P(|B(t)| ≤ a) = P(|Z| ≤ a/√t) dengan Z ~ N(0, 1). 3) Bandingkan dua nilai waktu t₁ dan t₂.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk t = 1: SD = 1, dan P(|B(1)| ≤ 1,96) = 0,95. Untuk t = 4: SD = 2 (hanya dua kali lipat meski waktu empat kali lipat), sehingga P(|B(4)| ≤ 1,96) = P(|Z| ≤ 0,98) ≈ 0,6730. Pada t = 16: SD = 4, P(|B(16)| ≤ 1,96) = P(|Z| ≤ 0,49) ≈ 0,3759. Latihan: hitung t agar SD(B(t)) = 5 dan tentukan P(|B(t)| ≤ 5).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan gerak Brown. Ruang subbab sebelumnya ("Partikel tertumbuk molekul") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas gerak Brown fraksional dengan eksponen Hurst H ≠ 0,5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Partikel tertumbuk molekul" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Partikel tertumbuk molekul dan model perpindahan acak). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Memeriksa kewajaran ukuran perpindahan dalam satu selang) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Memeriksa kewajaran ukuran perpindahan dalam satu selang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan gerak Brown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguji apakah klaim perpindahan partikel Brownian masih wajar menurut aturan empiris tiga simpangan baku (±3√t).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan gerak Brown</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penerapan aturan 68%–95%–99,7% pada posisi B(t) ~ N(0, t).</li>
+    <li>Mengonversi jarak terukur x menjadi skor baku z = x/√t.</li>
+    <li>Menandai kejadian ekstrem ketika |z| melampaui 3.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan gerak Brown. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Skor baku posisi partikel pada waktu t didefinisikan sebagai z = B(t)/√t yang berdistribusi normal baku N(0, 1) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung √t. 2) Hitung z = x/√t. 3) Nilai kewajaran: |z| ≤ 2 umum, 2 hingga 3 jarang, di atas 3 sangat ekstrem.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah partikel Brownian standar diamati berpindah x = 6 satuan pada t = 4. Skor baku z = 6/√4 = 3,0, dengan peluang P(|B(4)| ≥ 6) = P(|Z| ≥ 3) ≈ 0,0027 (sangat jarang namun masih mungkin). Sebaliknya x = 6 pada t = 16 memberi z = 1,5 (sangat wajar). Latihan: uji kewajaran x = 4,5 pada t = 2,25 dan t = 9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan gerak Brown. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji hipotesis statistik formal terhadap deret waktu berada pada cabang Statistika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Contoh skala jarak rata-rata terhadap akar waktu). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Menyimpulkan perbedaan gerak acak difusif dan gerak beraturan) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menyimpulkan perbedaan gerak acak difusif dan gerak beraturan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan gerak Brown. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Merangkum ciri utama yang membedakan gerak Brown dari gerak lurus beraturan maupun gerak periodik deterministik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gagasan gerak Brown</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; kerangka kerja terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perbandingan ketidakpastian posisi: nol pada gerak deterministik vs tumbuh sebesar √t pada gerak Brown.</li>
+    <li>Sifat tidak dapat diprediksi dari lintasan masa lalu selain posisi terakhirnya.</li>
+    <li>Pentingnya menjaga notasi ekspektasi dan variansi terpisah dari nilai realisasi tunggal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan gerak Brown, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Suatu lintasan sampel t ↦ B(t, ω) hanyalah satu realisasi acak, sedangkan sifat probabilistik seperti E[B(t)] = 0 berlaku atas seluruh ruang sampel Ω (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Bandingkan fungsi rata-rata μ(t) dengan simpangan baku σ(t). 2) Tunjukkan rasio σ(t)/|x₀| yang membesar seiring waktu. 3) Simpulkan sifat difusif tak berarah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan gerak Brown yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk gerak lurus x(t) = 2t, posisi pada t = 9 pasti 18. Untuk gerak Brown standar, E[B(9)] = 0 dan SD = 3, sehingga selang 95% posisi adalah [-5,88, +5,88]. Latihan: tentukan selang kepercayaan 95% bagi B(25) dan B(100).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan gerak Brown. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penafsiran energi mekanik mikro atau teorema fluktuasi-disipasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Memeriksa kewajaran ukuran perpindahan dalam satu selang). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri perubahan posisi rata-rata kuadrat) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri perubahan posisi rata-rata kuadrat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian gagasan gerak Brown. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menelusuri lintasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melatih penghitungan E[B(t)²] dan momen keempat E[B(t)⁴] dari sifat normal baku.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam gagasan gerak Brown</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Identitas E[B(t)²] = t sebagai ukuran penyebaran kuadratik.</li>
+    <li>Identitas E[B(t)⁴] = 3t² untuk memeriksa kurtosis sebaran normal.</li>
+    <li>Mengonversi nilai pengamatan ke satuan kuadrat yang konsisten.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menelusuri lintasan dipahami mengikuti pakem cabang Probabilitas — PMF jumlah satu, harapan E(X) = jumlah x p(x). Pembaca dikenalkan pada kosakata pokoknya — latihan menelusuri lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan gerak Brown, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk peubah acak normal Z ~ N(0, 1), berlaku E[Z²] = 1 dan E[Z⁴] = 3; karena B(t) memiliki sebaran sama dengan √t Z, maka E[B(t)²] = t dan E[B(t)⁴] = 3t² (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menelusuri lintasan bertumpu pada pakem cabang ini: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menelusuri lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Nyatakan B(t) sebagai √t Z. 2) Pangkatkan dua atau empat lalu ambil ekspektasi. 3) Substitusi momen Z yang diketahui.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan gerak Brown diambil kasus yang memuat latihan menelusuri lintasan, lalu latihan menelusuri lintasan dikerjakan mengikuti pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menelusuri lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menelusuri lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada t = 3: E[B(3)²] = 3 dan E[B(3)⁴] = 3×3² = 27. Simpangan baku kuadratnya Var(B(3)²) = E[B(3)⁴] - (E[B(3)²])² = 27 - 9 = 18. Latihan: hitung E[B(5)²], E[B(5)⁴], dan Var(B(5)²) pada t = 5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan gerak Brown. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian umum momen orde 2k dengan fungsi pembangkit momen diulas singkat pada Bab 3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan gagasan gerak Brown dengan pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menelusuri lintasan, kekeliruan khas pembaca adalah tertukar antara latihan menelusuri lintasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Menyimpulkan perbedaan gerak acak difusif dan gerak beraturan). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (F. Memeriksa kenaikan posisi antar dua titik waktu) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kenaikan</h3></summary>
+  <summary><h3>F. Memeriksa kenaikan posisi antar dua titik waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian gagasan gerak Brown. Pada akhir subbab, pembaca sanggup membedakan memeriksa kenaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan gerak Brown.</p>
+  <p>Memperkenalkan konsep kenaikan ΔB = B(t) - B(s) sebagai batu loncatan menuju aksioma formal proses Wiener.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam gagasan gerak Brown</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Penulisan selisih posisi pada selang [s, t] untuk 0 ≤ s ≤ t.</li>
+    <li>Kesadaran bahwa ukuran sebaran kenaikan ditentukan oleh panjang selang t - s, bukan nilai s dan t terpisah.</li>
+    <li>Contoh pembacaan selang waktu berurutan tanpa tumpang tindih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kenaikan dipahami mengikuti pakem cabang Probabilitas — inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan gerak Brown. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kenaikan (increment) proses pada selang [s, t] didefinisikan sebagai ΔB = B(t) - B(s) dengan panjang selang h = t - s ≥ 0 (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kenaikan bertumpu pada pakem cabang ini: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kenaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Tentukan titik awal s dan titik akhir t. 2) Hitung panjang selang h = t - s. 3) Gunakan fakta awal bahwa ΔB berdistribusi normal bervariansi h.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan gerak Brown diambil kasus yang memuat memeriksa kenaikan, lalu memeriksa kenaikan dikerjakan mengikuti pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kenaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kenaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada selang [2, 6], panjang h = 4 sehingga B(6) - B(2) ~ N(0, 4) dengan SD = 2. Selang [10, 14] juga memiliki h = 4 sehingga B(14) - B(10) ~ N(0, 4) berdistribusi persis sama. Latihan: bandingkan sebaran B(5) - B(4) dan B(100) - B(99).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan gerak Brown. Ruang subbab sebelumnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian kebebasan dua kenaikan tak tumpang tindih diperdalam pada Bab 2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri lintasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan gerak Brown untuk dipakai pada bab berikutnya, "Ciri khas proses Wiener". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan gagasan gerak Brown dengan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (E. Latihan menelusuri perubahan posisi rata-rata kuadrat). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 2: Ciri khas proses Wiener dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -275,236 +206,165 @@
 <details>
 <summary><h2>Bab 2: Ciri khas proses Wiener</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui kenaikan bebas dan stasioner; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ciri khas proses Wiener sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan empat aksioma baku proses Wiener standar {B(t) : t ≥ 0} secara ringkas dan operasional, yaitu titik awal nol, kenaikan saling bebas, kenaikan stasioner normal N(0, t-s), serta kontinuitas lintasan sampel.</p>
 
   <details>
-  <summary><h3>A. Kenaikan bebas dan stasioner</h3></summary>
+  <summary><h3>A. Kenaikan bebas dan stasioner normal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kenaikan bebas dan stasioner secara tepat dalam rangkaian ciri khas proses Wiener. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kenaikan bebas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyatakan empat aksioma definisi proses Wiener standar dan memeriksa keterpenuhannya pada contoh kandidat proses.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kenaikan bebas dalam ciri khas proses Wiener</li>
-    <li>Pokok stasioner pada subbab ini</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Aksioma 1: B(0) = 0 hampir pasti.</li>
+    <li>Aksioma 2 & 3: kenaikan pada selang saling lepas bersifat bebas dan B(t) - B(s) ~ N(0, t - s).</li>
+    <li>Aksioma 4: fungsi t ↦ B(t) kontinu pada setiap titik t ≥ 0 hampir pasti.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kenaikan bebas dan stasioner sebagaimana dirumuskan pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Unsur istilah yang menyusunnya (kenaikan bebas; stasioner) diurai lebih dulu, sebab kekeliruan pada ciri khas proses Wiener umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Suatu proses stokastik {B(t) : t ≥ 0} disebut gerak Brown standar jika B(0) = 0, memiliki kenaikan saling bebas, kenaikan B(t) - B(s) ~ N(0, t - s) untuk 0 ≤ s ≤ t, dan lintasannya kontinu hampir pasti (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kenaikan bebas dan stasioner diringkas oleh pakem cabang berikut: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kenaikan bebas dan stasioner pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Cek B(0) = 0. 2) Uji kebebasan kenaikan pada 0 ≤ t₁ ≤ t₂ ≤ t₃ ≤ t₄. 3) Cek rata-rata 0 dan variansi t - s pada tiap kenaikan. 4) Pastikan tidak ada lompatan diskret.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kenaikan bebas dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada kenaikan bebas dan stasioner, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kenaikan bebas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kenaikan bebas dan stasioner dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Uji proses kandidat X(t) = t·Z dengan Z ~ N(0, 1) tunggal: X(0) = 0 dan kontinu, tetapi untuk [0, 1] dan [1, 2], kenaikan X(1) - X(0) = Z dan X(2) - X(1) = Z berkorelasi +1 (gagal bebas!). Selain itu Var(X(2)) = 4 ≠ 2. Jadi X(t) bukan gerak Brown. Latihan: uji apakah Y(t) = 2 B(t/4) memenuhi seluruh aksioma gerak Brown standar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ciri khas proses Wiener. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi eksistensi teoretis penuh oleh Wiener dan Lévy dengan deret Fourier-Schauder tidak dibuktikan di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kenaikan bebas dan stasioner meletakkan bekal bagi seluruh rangkaian ciri khas proses Wiener. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kenaikan bebas dan stasioner sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kenaikan bebas dan stasioner rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ciri khas proses Wiener. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 1: Gagasan gerak Brown. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Contoh verifikasi sifat penskalaan dan pembalikan waktu) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Contoh verifikasi sifat penskalaan dan pembalikan waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ciri khas proses Wiener. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa transformasi penskalaan (1/√c)B(ct) dan pembalikan waktu t·B(1/t) tetap berupa gerak Brown standar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam ciri khas proses Wiener</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Bukti sifat self-similarity: B_c(t) = c^(-1/2) B(ct) untuk setiap c > 0.</li>
+    <li>Bukti simetri refleksi: -B(t) juga merupakan gerak Brown standar.</li>
+    <li>Penggunaan sifat penskalaan untuk menyederhanakan perhitungan peluang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada ciri khas proses Wiener umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sifat penskalaan Brownian menyatakan bahwa untuk setiap konstanta c positif, proses B_c(t) = c^(-1/2) B(ct) memiliki distribusi proses yang identik dengan B(t) (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Cek nilai awal B_c(0) = 0. 2) Hitung E[B_c(t) - B_c(s)] = 0 dan Var(B_c(t) - B_c(s)) = (1/c)(ct - cs) = t - s. 3) Periksa kebebasan kenaikan dan kontinuitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ciri khas proses Wiener yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ambil c = 9 sehingga B_9(t) = (1/3)B(9t). Pada t = 4, Var(B_9(4)) = (1/9)Var(B(36)) = 36/9 = 4, tepat sama dengan Var(B(4)). Simetri -B(t) memberi P(B(t) ≥ a) = P(B(t) ≤ -a). Latihan: buktikan proses pergeseran W(t) = B(t + s) - B(s) (untuk s ≥ 0 tetap) adalah gerak Brown standar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ciri khas proses Wiener. Ruang subbab sebelumnya ("Kenaikan bebas dan stasioner") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Transformasi inversi waktu penuh pada t = 0 hanya dibahas secara intuitif tanpa bukti martingal balik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kenaikan bebas dan stasioner" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Kenaikan bebas dan stasioner normal). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Memeriksa sifat Markov sederhana pada proses Wiener) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Memeriksa sifat Markov sederhana pada proses Wiener</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ciri khas proses Wiener. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan bahwa sebaran bersyarat B(t) diberikan riwayat hingga waktu s hanya bergantung pada nilai terakhir B(s).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam ciri khas proses Wiener</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dekomposisi B(t) = B(s) + (B(t) - B(s)) dengan suku kedua bebas dari masa lalu.</li>
+    <li>Menghitung ekspektasi bersyarat E[B(t) | B(s) = x] = x dan variansi bersyarat t - s.</li>
+    <li>Membedakan sifat Markov dari proses yang mengingat rata-rata masa lalu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ciri khas proses Wiener, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena kenaikan B(t) - B(s) bebas dari sejarah F_s = σ(B(u) : u ≤ s), maka sebaran bersyarat B(t) | B(s) = x adalah N(x, t - s) (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Tulis B(t) = B(s) + ΔB. 2) Gunakan B(s) = x sebagai konstanta saat mengondisikan. 3) Tambahkan sebaran ΔB ~ N(0, t - s).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ciri khas proses Wiener yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diketahui B(2) = 5. Maka sebaran B(6) diberikan B(2) = 5 adalah N(5, 4), sehingga P(B(6) > 7 | B(2) = 5) = P(Z > (7-5)/2) = P(Z > 1) ≈ 0,1587. Latihan: hitung P(B(10) ≤ 4 | B(1) = 1, B(4) = 7).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ciri khas proses Wiener dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat Markov kuat (strong Markov property) dengan waktu henti umum dibahas ringkas di Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Contoh verifikasi sifat penskalaan dan pembalikan waktu). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Menyimpulkan mengapa proses Poisson bukan proses Wiener) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menyimpulkan mengapa proses Poisson bukan proses Wiener</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ciri khas proses Wiener. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ciri khas proses Wiener.</p>
+  <p>Membandingkan proses Poisson dan proses Wiener menggunakan aksioma kenaikan bebas dan kontinuitas lintasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam ciri khas proses Wiener</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; kerangka kerja terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Persamaan: keduanya dimulai dari 0 dan memiliki kenaikan saling bebas serta stasioner.</li>
+    <li>Perbedaan: Poisson bernilai bulat dengan lompatan +1, sedangkan Wiener bernilai real kontinu.</li>
+    <li>Perbedaan sebaran kenaikan: Poisson(λh) vs Normal(0, h).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Probabilitas — PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ciri khas proses Wiener, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Meskipun proses Poisson {N(t)} dan proses Wiener {B(t)} sama-sama tergolong proses Lévy (kenaikan bebas dan stasioner), hanya proses Wiener yang memiliki lintasan kontinu (Norris, 1997).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Bandingkan aksioma awal, kebebasan, dan stasioneritas. 2) Uji kontinuitas lintasan dan nilai rata-rata. 3) Catat perbedaan variansi dan dukungan nilai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ciri khas proses Wiener diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada selang [0, 1], proses Poisson laju λ = 2 mengambil nilai {0, 1, 2, ...} dengan lompatan diskret dan rata-rata 2. Proses Wiener B(1) ~ N(0, 1) bernilai real kontinu tanpa lompatan dan rata-rata 0. Latihan: bandingkan pula dengan proses Poisson terkompensasi N(t) - λt.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ciri khas proses Wiener. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan umum proses Lévy lompatan tidak termasuk cakupan pengantar S1 ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan ciri khas proses Wiener dengan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Memeriksa sifat Markov sederhana pada proses Wiener). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Memeriksa kenaikan berurutan dengan tabel uji aksioma) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kenaikan</h3></summary>
+  <summary><h3>E. Memeriksa kenaikan berurutan dengan tabel uji aksioma</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian ciri khas proses Wiener. Pada akhir subbab, pembaca sanggup membedakan memeriksa kenaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ciri khas proses Wiener.</p>
+  <p>Melatih pengecekan nilai rata-rata, variansi, dan korelasi nol pada tiga kenaikan berturutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam ciri khas proses Wiener</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menetapkan empat titik waktu 0 ≤ t₁ ≤ t₂ ≤ t₃ ≤ t₄.</li>
+    <li>Menghitung selisih Δ₁, Δ₂, Δ₃ dan panjang selang masing-masing.</li>
+    <li>Memverifikasi bahwa Cov(Δ_i, Δ_j) = 0 untuk i ≠ j.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kenaikan dipahami mengikuti pakem cabang Probabilitas — permutasi urutan berarti lawan kombinasi tanpa pengembalian. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ciri khas proses Wiener. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk variabel normal bersama, ketakberkorelasian Cov(Δ_i, Δ_j) = 0 ekuivalen dengan kebebasan statistik Δ_i ⊥ Δ_j (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kenaikan bertumpu pada pakem cabang ini: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kenaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Bentuk Δ₁ = B(t₂) - B(t₁) dan Δ₂ = B(t₄) - B(t₃). 2) Pastikan selang tidak tumpang tindih. 3) Verifikasi E[Δ_i] = 0, Var(Δ_i) = Δt_i, dan Cov(Δ₁, Δ₂) = 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ciri khas proses Wiener diambil kasus yang memuat memeriksa kenaikan, lalu memeriksa kenaikan dikerjakan mengikuti pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kenaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kenaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk titik waktu (0, 1, 3, 7): Δ₁ = B(1) - B(0) ~ N(0, 1), Δ₂ = B(3) - B(1) ~ N(0, 2), Δ₃ = B(7) - B(3) ~ N(0, 4). Ketiganya saling bebas dengan jumlah variansi 1 + 2 + 4 = 7 = Var(B(7)). Latihan: hitung variansi masing-masing kenaikan dan totalnya untuk titik (0, 0,5, 2, 5,5, 10).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ciri khas proses Wiener. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian kovariansi menggunakan fungsi karakteristik bersama tidak diuraikan panjang di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ciri khas proses Wiener untuk dipakai pada bab berikutnya, "Sebaran posisi pada satu waktu". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan ciri khas proses Wiener dengan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kenaikan, kekeliruan khas pembaca adalah tertukar antara memeriksa kenaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Menyimpulkan mengapa proses Poisson bukan proses Wiener). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 3: Sebaran posisi pada satu waktu dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -513,226 +373,165 @@
 <details>
 <summary><h2>Bab 3: Sebaran posisi pada satu waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sebaran posisi pada satu waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan perhitungan langsung probabilitas, kuantil, densitas, dan ekspektasi fungsi posisi B(t) pada satu waktu tetap t > 0 menggunakan transformasi ke peubah normal baku Z.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh perhitungan peluang dan kuantil posisi B(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian sebaran posisi pada satu waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung peluang B(t) jatuh di suatu selang serta menentukan batas simetris kuantil untuk tingkat kepercayaan tertentu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam sebaran posisi pada satu waktu</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Fungsi densitas f_{B(t)}(x) = (1/√(2πt)) exp(-x²/(2t)).</li>
+    <li>Standarisasi z = x/√t untuk memakai tabel normal baku Φ(z).</li>
+    <li>Menghitung kuantil ke-p sebagai x_p = √t · z_p.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Probabilitas — aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada sebaran posisi pada satu waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada setiap t positif tetap, posisi gerak Brown standar memenuhi B(t) ~ N(0, t) dengan densitas Gaussian terpusat di nol (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Tentukan √t. 2) Ubah batas selang a, b menjadi z_a = a/√t dan z_b = b/√t. 3) Hitung Φ(z_b) - Φ(z_a).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sebaran posisi pada satu waktu diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk t = 4 (√t = 2), hitung P(-1 ≤ B(4) ≤ 3) = Φ(1,5) - Φ(-0,5) = 0,9332 - 0,3085 = 0,6247. Kuantil 90% adalah x_{0,90} = 2 × 1,2816 = 2,563. Latihan: hitung P(B(9) > 4,5) dan kuantil 95% bagi B(9).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sebaran posisi pada satu waktu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup estimasi parameter densitas dari data empiris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian sebaran posisi pada satu waktu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan sebaran posisi pada satu waktu dengan pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 2: Ciri khas proses Wiener. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa fungsi pembangkit momen dan ekspektasi eksponensial) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa fungsi pembangkit momen dan ekspektasi eksponensial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sebaran posisi pada satu waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung MGF E[exp(θ B(t))] = exp(θ² t / 2) beserta kegunaannya dalam model keuangan dan gerak Brown geometrik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam sebaran posisi pada satu waktu</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; kerangka kerja terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penurunan singkat MGF dari B(t) = √t Z dan E[e^(uZ)] = e^(u²/2).</li>
+    <li>Menurunkan rata-rata dan variansi posisi langsung dari turunan MGF.</li>
+    <li>Identitas ekspektasi E[e^(σ B(t) - σ²t/2)] = 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Probabilitas — Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sebaran posisi pada satu waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Fungsi pembangkit momen (MGF) posisi Brownian pada waktu t adalah M_{B(t)}(θ) = E[e^(θ B(t))] = e^(θ² t / 2) untuk seluruh θ ∈ R (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Substitusi u = θ√t ke M_Z(u) = e^(u²/2). 2) Dapatkan e^(θ²t/2). 3) Evaluasi pada θ tertentu untuk ekspektasi eksponensial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sebaran posisi pada satu waktu diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk t = 2 dan θ = 1: E[e^(B(2))] = e^(1²×2/2) = e¹ ≈ 2,7183, sedangkan e^(E[B(2)]) = e⁰ = 1 (menunjukkan ketaksamaan Jensen E[e^X] > e^(E[X])). Untuk σ = 0,5 dan t = 4: E[e^(0,5 B(4))] = e^(0,25×4/2) = e^(0,5) ≈ 1,6487. Latihan: hitung E[e^(2 B(3))] dan Var(e^(B(1))).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sebaran posisi pada satu waktu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemanfaatan martingale eksponensial penuh pada teorema Girsanov berada di jenjang S2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan sebaran posisi pada satu waktu dengan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh perhitungan peluang dan kuantil posisi B(t)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan hubungan sebaran B(t) dengan jembatan dan skala) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan hubungan sebaran B(t) dengan jembatan dan skala</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sebaran posisi pada satu waktu. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sebaran posisi pada satu waktu.</p>
+  <p>Menggunakan identitas distribusi B(t) =^d √t B(1) untuk mereduksi seluruh masalah satu waktu ke kasus t = 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam sebaran posisi pada satu waktu</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Arti kesamaan dalam distribusi (=^d) dibanding kesamaan titik demi titik.</li>
+    <li>Perubahan lebar kurva lonceng seiring bertambahnya t.</li>
+    <li>Puncak densitas f_{B(t)}(0) = 1/√(2πt) yang terus menurun menuju nol.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Probabilitas — PMF jumlah satu, harapan E(X) = jumlah x p(x). Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sebaran posisi pada satu waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Distribusi B(t) menyebar merata seiring t → ∞: puncak densitas di nol turun sebagai (2πt)^(-1/2) sementara ekor melebar sebesar √t (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung tinggi puncak di x = 0 untuk t₁ dan t₂. 2) Cek rasio tinggi puncak = √(t₁/t₂). 3) Konversi masalah peluang ke kasus baku t = 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sebaran posisi pada satu waktu diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada t = 1, puncak densitas 1/√(2π) ≈ 0,3989. Pada t = 4, puncak turun separuh menjadi 0,1995. Pada t = 100, puncak tinggal 0,0399. Latihan: hitung nilai t saat puncak densitas tepat bernilai 0,1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sebaran posisi pada satu waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan rinci jembatan Brownian (Brownian bridge) disajikan hanya sebatas perbandingan distribusi bersyarat pada Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan sebaran posisi pada satu waktu dengan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa fungsi pembangkit momen dan ekspektasi eksponensial). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil peluang satu waktu secara terstandar) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil peluang satu waktu secara terstandar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian sebaran posisi pada satu waktu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyajikan hasil perhitungan probabilitas satu waktu beserta parameter, nilai z, pembulatan, dan interpretasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam sebaran posisi pada satu waktu</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kolom standar: waktu t, √t, batas [a, b], skor z, nilai Φ(z), peluang akhir.</li>
+    <li>Mengecek jumlah peluang komplementer P(B(t) ≤ x) + P(B(t) > x) = 1.</li>
+    <li>Konsistensi 4 angka desimal pada nilai Φ(z).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sebaran posisi pada satu waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pencatatan akurat nilai Φ(z) menjaga ketepatan saat hasil peluang satu waktu digabungkan dengan rumus prinsip refleksi (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Tulis t dan √t. 2) Tulis transformasi z. 3) Verifikasi 0 ≤ p ≤ 1 dan simetri Φ(-z) = 1 - Φ(z).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sebaran posisi pada satu waktu diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk t = 16, P(B(16) ≤ 6) = Φ(6/4) = Φ(1,5) = 0,9332; komplemen P(B(16) > 6) = 0,0668 (cek: 0,9332 + 0,0668 = 1,0000). Latihan: lengkapi tabel catatan untuk P(|B(4)| > 3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sebaran posisi pada satu waktu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membuat skrip visualisasi kurva densitas di subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan sebaran posisi pada satu waktu dengan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan hubungan sebaran B(t) dengan jembatan dan skala). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri momen mutlak dan median |B(t)|) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri momen mutlak dan median |B(t)|</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian sebaran posisi pada satu waktu. Pada akhir subbab, pembaca sanggup membedakan latihan menelusuri lintasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sebaran posisi pada satu waktu.</p>
+  <p>Menghitung ekspektasi jarak mutlak E[|B(t)|] dan median dari |B(t)| menggunakan distribusi setengah normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam sebaran posisi pada satu waktu</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bukti E[|Z|] = √(2/π) ≈ 0,7979 sehingga E[|B(t)|] = √(2t/π).</li>
+    <li>Perbandingan E[|B(t)|] ≈ 0,798√t dengan SD(B(t)) = √t.</li>
+    <li>Menentukan median |B(t)| dari kuantil ke-0,75 normal baku.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menelusuri lintasan dipahami mengikuti pakem cabang Probabilitas — MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Istilah penyusunnya — latihan menelusuri lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sebaran posisi pada satu waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk peubah normal baku Z, ekspektasi mutlak bernilai E[|Z|] = √(2/π), sehingga jarak rata-rata partikel Brownian dari titik asal pada waktu t adalah E[|B(t)|] = √(2t/π) (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menelusuri lintasan bertumpu pada pakem cabang ini: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menelusuri lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Kalikan √t dengan √(2/π) ≈ 0,7979 untuk rata-rata jarak. 2) Kalikan √t dengan z_{0,75} ≈ 0,6745 untuk median jarak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sebaran posisi pada satu waktu diambil kasus yang memuat latihan menelusuri lintasan, lalu latihan menelusuri lintasan dikerjakan mengikuti pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menelusuri lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menelusuri lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada t = 9 (√t = 3): E[|B(9)|] = 3 × 0,7979 ≈ 2,394, sedangkan median |B(9)| = 3 × 0,6745 ≈ 2,023 (selalu lebih kecil dari rata-rata karena ekor kanan). Latihan: hitung E[|B(2π)|] secara eksak dan mediannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sebaran posisi pada satu waktu. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi maksimum M(t) = max_{0≤s≤t} B(s) dibahas khusus pada Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sebaran posisi pada satu waktu untuk dipakai pada bab berikutnya, "Sebaran kenaikan". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan sebaran posisi pada satu waktu dengan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil peluang satu waktu secara terstandar). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 4: Sebaran kenaikan dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -741,275 +540,197 @@
 <details>
 <summary><h2>Bab 4: Sebaran kenaikan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sebaran kenaikan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas perhitungan probabilitas gabungan beberapa kenaikan B(t) - B(s), baik yang saling lepas maupun yang saling tumpang tindih, untuk menguatkan keterampilan manipulasi aljabar linear pada variabel Gaussian.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh peluang kenaikan pada selang saling lepas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian sebaran kenaikan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sebaran kenaikan.</p>
+  <p>Menghitung peluang gabungan dua kenaikan berurutan dengan memanfaatkan kebebasan statistiknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam sebaran kenaikan</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dimensi hitung terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Faktorisasi P(Δ₁ ∈ A, Δ₂ ∈ B) = P(Δ₁ ∈ A)·P(Δ₂ ∈ B).</li>
+    <li>Contoh tiga langkah naik berturut-turut.</li>
+    <li>Menghindari kesalahan mengalikan peluang untuk selang tumpang tindih.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada sebaran kenaikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kenaikan pada selang saling lepas [t₁, t₂] dan [t₃, t₄] dengan t₂ ≤ t₃ selalu memenuhi P(Δ₁ ∈ A, Δ₂ ∈ B) = P(Δ₁ ∈ A)P(Δ₂ ∈ B) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Cek tidak ada tumpang tindih antar selang. 2) Hitung peluang masing-masing kenaikan secara terpisah. 3) Kalikan seluruh peluang tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sebaran kenaikan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Peluang B(1) > 0, B(3) - B(1) > 0, dan B(7) - B(3) > 0 masing-masing adalah 0,5 karena simetri normal. Karena ketiga selang saling lepas, peluang ketiganya terjadi bersamaan adalah (0,5)³ = 0,125. Latihan: hitung P(B(2) > 2, B(6) - B(2) < 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sebaran kenaikan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup perhitungan peluang bersama nilai B(s) dan B(t) yang tumpang tindih; ini dibahas di Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian sebaran kenaikan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 3: Sebaran posisi pada satu waktu. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa kombinasi linear kenaikan saling bebas) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa kombinasi linear kenaikan saling bebas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sebaran kenaikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan rata-rata dan variansi kombinasi linear a·Δ₁ + b·Δ₂ dari kenaikan yang tak tumpang tindih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam sebaran kenaikan</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); kerangka kerja terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Sifat penjumlahan normal bebas: a·N(0, h₁) + b·N(0, h₂) ~ N(0, a²h₁ + b²h₂).</li>
+    <li>Menghitung selisih antara dua kenaikan berturutan Δ₂ - Δ₁.</li>
+    <li>Menyusun ulang ekspresi seperti B(t) + B(s) menjadi kombinasi kenaikan bebas 2B(s) + (B(t) - B(s)).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sebaran kenaikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dekomposisi ortogonal B(t) + B(s) = 2B(s) + (B(t) - B(s)) untuk s ≤ t mengubah jumlah dua peubah terikat menjadi jumlah dua peubah bebas (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Tulis seluruh suku B(t_k) dalam basis kenaikan bebas Δ_k. 2) Kumpulkan koefisien c_k tiap kenaikan. 3) Hitung Var = Σ c_k² Δt_k.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sebaran kenaikan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk s = 2, t = 5, tulis B(5) + B(2) = 2B(2) + (B(5) - B(2)). Karena B(2) ~ N(0, 2) dan B(5)-B(2) ~ N(0, 3) saling bebas, maka Var(B(5) + B(2)) = 2²×2 + 1²×3 = 8 + 3 = 11. Latihan: hitung variansi 3B(1) + B(4) dengan dekomposisi serupa.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sebaran kenaikan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggunakan aljabar matriks kovariansi umum pada subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh peluang kenaikan pada selang saling lepas). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan peluang B(t) melebihi B(s) dengan syarat awal) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan peluang B(t) melebihi B(s) dengan syarat awal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sebaran kenaikan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan sifat stasioner kenaikan untuk menjawab perbandingan posisi partikel pada dua waktu berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam sebaran kenaikan</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dimensi hitung terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menulis ulang P(B(t) > B(s)) = P(B(t) - B(s) > 0) = 0,5.</li>
+    <li>Menghitung P(B(t) > B(s) + c) = 1 - Φ(c/√(t-s)).</li>
+    <li>Menggabungkan kondisi awal B(s) = x saat diperlukan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sebaran kenaikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Peluang posisi naik lebih dari ambang c selama selang [s, t] hanya bergantung pada panjang h = t - s dan tidak dipengaruhi oleh nilai masa lalu B(s) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Pindahkan B(s) ke ruas kiri menjadi B(t) - B(s). 2) Tentukan h = t - s. 3) Hitung peluang normal N(0, h).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sebaran kenaikan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Peluang partikel naik lebih dari 3 satuan antara t = 5 dan t = 9 adalah P(B(9) - B(5) > 3) = P(Z > 3/√4) = P(Z > 1,5) = 0,0668. Nilai ini sama persis dengan P(B(4) > 3). Latihan: hitung P(B(12) - B(3) ≤ -6).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sebaran kenaikan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peluang waktu pertama mencapai level c (first hitting time) berada di Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa kombinasi linear kenaikan saling bebas). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil pengujian kenaikan multi-selang) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil pengujian kenaikan multi-selang</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian sebaran kenaikan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sebaran kenaikan.</p>
+  <p>Menyusun tabel verifikasi multi-selang yang memuat titik batas, panjang h, simpangan baku √h, dan peluang masing-masing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam sebaran kenaikan</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; kerangka kerja terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Memastikan jumlah panjang selang berurutan Σ h_k = t_akhir - t_awal.</li>
+    <li>Mengecek tidak adanya kesalahan menggunakan t sebagai ganti t - s.</li>
+    <li>Mencatat hasil peluang gabungan untuk kasus bebas.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada sebaran kenaikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Audit panjang selang mencegah kesalahan paling sering pada proses Wiener, yaitu memakai variansi t bukan t - s (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Daftar setiap selang [s_k, t_k]. 2) Hitung h_k = t_k - s_k. 3) Cek Σ h_k dan selesaikan peluang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sebaran kenaikan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Partisi [0, 10] menjadi [0, 1], [1, 4], [4, 10]: h = (1, 3, 6), jumlah = 10. Peluang semua kenaikan berada dalam [-√h, +√h] adalah (0,6827)³ ≈ 0,3182. Latihan: buat tabel serupa untuk partisi [0, 2], [2, 6], [6, 15].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sebaran kenaikan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup integrasi numerik Monte Carlo untuk selang acak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan peluang B(t) melebihi B(s) dengan syarat awal). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri tanda kenaikan pada partisi waktu) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri tanda kenaikan pada partisi waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian sebaran kenaikan. Pada akhir subbab, pembaca sanggup membedakan latihan menelusuri lintasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sebaran kenaikan.</p>
+  <p>Menghitung peluang terjadinya pola tanda (+, −, +) pada tiga kenaikan berturut-turut serta jumlah total kenaikan positif.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam sebaran kenaikan</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dimensi hitung terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pemodelan indikator tanda kenaikan sebagai peubah Bernoulli(0,5) saling bebas.</li>
+    <li>Distribusi binomial bagi banyaknya kenaikan positif dari n selang.</li>
+    <li>Membandingkan pola simetris.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menelusuri lintasan sebagaimana dirumuskan pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Unsur istilah yang menyusunnya (latihan menelusuri lintasan) diurai lebih dulu, sebab kekeliruan pada sebaran kenaikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada n selang waktu saling lepas, banyaknya kenaikan positif mengikuti distribusi Binomial(n, 0,5) tanpa memandang panjang masing-masing selang (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menelusuri lintasan diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menelusuri lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung jumlah selang n saling lepas. 2) Gunakan P(K = k) = C(n, k) (0,5)^n. 3) Tafsirkan hasilnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menelusuri lintasan dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada latihan menelusuri lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menelusuri lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menelusuri lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk 4 selang saling lepas tak sama panjang [0, 1], [1, 3], [3, 10], [10, 11], peluang tepat 3 kenaikan positif tetap C(4, 3) (0,5)⁴ = 4/16 = 0,25. Latihan: hitung peluang minimal 4 dari 5 kenaikan saling lepas bernilai positif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sebaran kenaikan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hukum arksinus untuk proporsi waktu di atas nol berada di luar cakupan S1 ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menelusuri lintasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menelusuri lintasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sebaran kenaikan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil pengujian kenaikan multi-selang). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (F. Memeriksa kenaikan ketika dua selang saling tumpang tindih) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kenaikan</h3></summary>
+  <summary><h3>F. Memeriksa kenaikan ketika dua selang saling tumpang tindih</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian sebaran kenaikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kenaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung variansi dan korelasi dua kenaikan yang beririsan pada sebagian waktu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam sebaran kenaikan</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; kerangka kerja terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menulis ulang selang beririsan menjadi tiga potongan saling lepas.</li>
+    <li>Membuktikan bahwa Cov(ΔA, ΔB) sama dengan panjang irisan |A ∩ B|.</li>
+    <li>Mengecek kasus batas saat irisan kosong (Cov = 0) dan saat sama (Cov = |A|).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kenaikan, dibaca persis dalam pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kenaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sebaran kenaikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kovariansi dua kenaikan B(t₂) - B(t₁) dan B(t₄) - B(t₃) tepat sama dengan panjang irisan kedua selang tersebut, yakni |[t₁, t₂] ∩ [t₃, t₄]| (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kenaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kenaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Identifikasi selang irisan [u, v]. 2) Hitung panjang L = max(0, min(t₂, t₄) - max(t₁, t₃)). 3) Hitung korelasi ρ = L / √(h₁ h₂).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sebaran kenaikan yang memuat memeriksa kenaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang diterapkan pada memeriksa kenaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kenaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kenaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk Δ₁ = B(4) - B(1) (h₁ = 3) dan Δ₂ = B(6) - B(2) (h₂ = 4), irisannya adalah [2, 4] berpanjang L = 2. Jadi Cov(Δ₁, Δ₂) = 2 dan korelasi ρ = 2 / √12 ≈ 0,5774. Latihan: hitung kovariansi dan korelasi B(5) - B(0) dan B(8) - B(3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sebaran kenaikan. Ruang subbab sebelumnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis spektral deret waktu stasioner bukan fokus bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri lintasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sebaran kenaikan untuk dipakai pada bab berikutnya, "Kovariansi antar waktu". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kenaikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (E. Latihan menelusuri tanda kenaikan pada partisi waktu). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 5: Kovariansi antar waktu dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -1018,232 +739,165 @@
 <details>
 <summary><h2>Bab 5: Kovariansi antar waktu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kovariansi antar waktu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus fundamental Cov(B(s), B(t)) = min(s, t), korelasi antar waktu, distribusi normal bivariat (B(s), B(t)), dan distribusi bersyarat jembatan Brownian sederhana.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh penurunan Cov(B(s), B(t)) = min(s, t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kovariansi antar waktu. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kovariansi antar waktu.</p>
+  <p>Membuktikan rumus kovariansi dua waktu dari sifat kenaikan bebas dan menggunakannya untuk berbagai pasangan (s, t).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam kovariansi antar waktu</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dimensi hitung terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Dekomposisi B(t) = B(s) + (B(t) - B(s)) untuk 0 ≤ s ≤ t.</li>
+    <li>Sifat bilinearitas kovariansi dan fakta Cov(B(s), B(t)-B(s)) = 0.</li>
+    <li>Rumus korelasi ρ(s, t) = √(min(s, t) / max(s, t)).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kovariansi antar waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk setiap s, t ≥ 0 pada proses Wiener standar berlaku Cov(B(s), B(t)) = min(s, t) dan Corr(B(s), B(t)) = √(min(s, t)/max(s, t)) (untuk s, t positif) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Asumsikan s ≤ t tanpa mengurangi keumuman. 2) Hitung Cov(B(s), B(s) + (B(t) - B(s))) = Var(B(s)) + 0 = s. 3) Simpulkan bentuk simetris min(s, t).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk s = 2 dan t = 8: Cov(B(2), B(8)) = 2, dan korelasi ρ = √(2/8) = √0,25 = 0,5. Untuk s = 1 dan t = 100: korelasi turun menjadi √0,01 = 0,1. Latihan: hitung Cov dan Corr untuk pasangan (s, t) = (3, 12) dan (9, 4).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kovariansi antar waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan teorema karakterisasi proses Gaussian umum melalui kernel definit positif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian kovariansi antar waktu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kovariansi antar waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 4: Sebaran kenaikan. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa matriks kovariansi untuk tiga titik waktu) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa matriks kovariansi untuk tiga titik waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kovariansi antar waktu. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kovariansi antar waktu.</p>
+  <p>Menyusun matriks kovariansi Σ bagi vektor [B(t₁), B(t₂), B(t₃)]^T dan menghitung variansi kombinasi linear.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam kovariansi antar waktu</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; kerangka kerja terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pola simetris matriks Σ_{ij} = min(t_i, t_j).</li>
+    <li>Evaluasi bentuk kuadratik c^T Σ c = Var(Σ c_i B(t_i)).</li>
+    <li>Verifikasi bahwa diagonal utama matriks sama dengan vektor waktu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada kovariansi antar waktu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap vektor waktu terbatas [B(t₁), ..., B(t_n)]^T berdistribusi normal multivariat N(0, Σ) dengan entri Σ_{ij} = min(t_i, t_j) (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Isi baris dan kolom Σ dengan min(t_i, t_j). 2) Pastikan matriks simetris. 3) Hitung Var(c^T X) = c^T Σ c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kovariansi antar waktu yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk t = (1, 3, 5), matriks Σ = [[1, 1, 1], [1, 3, 3], [1, 3, 5]]. Hitung Var(B(1) - 2B(3) + B(5)) = 1 + 4(3) + 5 + 2(-2)(1) + 2(1)(1) + 2(-2)(3) = 18 - 4 + 2 - 12 = 4. Cek lewat kenaikan bebas: -B(1) - (B(3)-B(1)) + (B(5)-B(3)) punya variansi 1 + 2 + 2 - tunggu: koefisien B(1) adalah 1-2+1=0, B(3)-B(1) adalah -2+1=-1, B(5)-B(3) adalah +1, sehingga variansi 0²×1 + (-1)²×2 + 1²×2 = 4 (cocok!). Latihan: susun Σ untuk t = (2, 4, 9) dan hitung Var(B(2) + B(4) - B(9)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kovariansi antar waktu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian definit positif matriks Σ menggunakan integral Wiener tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh penurunan Cov(B(s), B(t)) = min(s, t)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan distribusi bersyarat jembatan Brownian) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan distribusi bersyarat jembatan Brownian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kovariansi antar waktu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung rata-rata dan variansi bersyarat B(s) ketika diketahui posisi awal B(0) = 0 dan posisi akhir B(t) = b.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kovariansi antar waktu</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dimensi hitung terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Rumus interpolasi linier rata-rata: E[B(s) | B(t) = b] = (s/t)·b untuk 0 ≤ s ≤ t.</li>
+    <li>Rumus variansi parabolik: Var(B(s) | B(t) = b) = s(t - s)/t.</li>
+    <li>Letak ketidakpastian maksimum tepat di titik tengah s = t/2.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Probabilitas — distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kovariansi antar waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk 0 ≤ s ≤ t, distribusi bersyarat B(s) diberikan B(t) = b adalah normal N((s/t)b, s(t-s)/t) (Lawler, 2006). Bila b = 0, proses ini disebut jembatan Brownian standar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Gunakan rumus normal bivariat μ_{s|t} = (Cov/Var_t)·b = (s/t)·b. 2) Hitung σ²_{s|t} = s - s²/t = s(t-s)/t.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kovariansi antar waktu diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diketahui B(4) = 8. Pada titik tengah s = 2: rata-rata bersyarat = (2/4)×8 = 4, variansi = 2×2/4 = 1, sehingga B(2) | B(4)=8 ~ N(4, 1). Pada s = 1: N(2, 0,75). Latihan: tentukan distribusi bersyarat B(3) diberikan B(12) = -4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kovariansi antar waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan jembatan Brownian dalam uji statistik Kolmogorov-Smirnov berada di cabang Statistika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan kovariansi antar waktu dengan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa matriks kovariansi untuk tiga titik waktu). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil kovariansi dan korelasi antar waktu) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil kovariansi dan korelasi antar waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kovariansi antar waktu. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kovariansi antar waktu.</p>
+  <p>Menyajikan ringkasan pasangan waktu, nilai Cov, ρ, dan interpretasi kekuatan ketergantungan linier.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kovariansi antar waktu</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; kerangka kerja terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kolom: (s, t), min(s, t), max(s, t), Cov, ρ.</li>
+    <li>Pengamatan bahwa makin dekat s dan t, makin mendekati 1 nilai korelasinya.</li>
+    <li>Pencatatan rasio variansi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kovariansi antar waktu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Korelasi ρ(s, t) = √(s/t) hanya bergantung pada rasio waktu s/t, bukan selisih t - s, akibat sifat penskalaan Brownian (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung rasio s/t (untuk s ≤ t). 2) Ambil akar kuadratnya untuk ρ. 3) Verifikasi 0 ≤ ρ ≤ 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bandingkan (1, 2) dan (10, 20): keduanya punya selisih berbeda (1 vs 10), tetapi rasio sama (0,5) sehingga korelasinya sama persis, ρ = √0,5 ≈ 0,7071. Latihan: cari dua pasangan waktu berbeda yang keduanya memiliki korelasi 0,8.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kovariansi antar waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas autokorelasi proses Ornstein-Uhlenbeck stasioner.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kovariansi antar waktu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan distribusi bersyarat jembatan Brownian). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Memeriksa kenaikan dan korelasi tanda pada dua waktu) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kenaikan</h3></summary>
+  <summary><h3>E. Memeriksa kenaikan dan korelasi tanda pada dua waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian kovariansi antar waktu. Pada akhir subbab, pembaca sanggup membedakan memeriksa kenaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kovariansi antar waktu.</p>
+  <p>Menghitung peluang kedua titik B(s) dan B(t) bertanda sama menggunakan rumus Sheppard untuk normal bivariat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam kovariansi antar waktu</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rumus P(B(s) > 0, B(t) > 0) = 1/4 + (1/(2π)) arcsin(ρ).</li>
+    <li>Cek nilai batas saat ρ = 0 (peluang 1/4) dan ρ = 1 (peluang 1/2).</li>
+    <li>Menggunakan nilai arcsin(√(s/t)) dalam radian.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kenaikan sebagaimana dirumuskan pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kovariansi antar waktu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk dua peubah normal baku berkorelasi ρ, berlaku P(Z₁ > 0, Z₂ > 0) = 1/4 + arcsin(ρ)/(2π) (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kenaikan diringkas oleh pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kenaikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung ρ = √(s/t). 2) Evaluasi arcsin(ρ) dalam radian. 3) Substitusi ke rumus dan cek hasil berada di antara 0,25 dan 0,50.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kenaikan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian pada memeriksa kenaikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kenaikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kenaikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk s = 1 dan t = 4, ρ = 0,5 dan arcsin(0,5) = π/6. Jadi P(B(1) > 0, B(4) > 0) = 1/4 + (π/6)/(2π) = 1/4 + 1/12 = 1/3 ≈ 0,3333. Dengan simetri, peluang bertanda sama adalah 2/3. Latihan: hitung P(B(1) > 0, B(2) > 0) dengan ρ = 1/√2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kovariansi antar waktu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian integral polar untuk rumus Sheppard tidak dimasukkan dalam buku pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kovariansi antar waktu untuk dipakai pada bab berikutnya, "Lintasan kontinu tetapi tak mulus". Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kenaikan sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil kovariansi dan korelasi antar waktu). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 6: Lintasan kontinu tetapi tak mulus dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -1252,223 +906,165 @@
 <details>
 <summary><h2>Bab 6: Lintasan kontinu tetapi tak mulus</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan lintasan kontinu tetapi tak mulus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan sifat geometrik paling mengejutkan dari lintasan gerak Brown: kontinu di setiap titik tetapi tidak terdiferensialkan di mana pun (hampir pasti), serta memiliki variasi total tak hingga.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh kemiringan tali busur yang meledak saat Δt → 0</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian lintasan kontinu tetapi tak mulus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung sebaran rasio beda (B(t + h) - B(t))/h untuk menunjukkan mengapa turunan B'(t) tidak ada.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam lintasan kontinu tetapi tak mulus</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dimensi hitung terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Sebaran rasio beda ~ N(0, 1/h) dengan simpangan baku 1/√h.</li>
+    <li>Saat h → 0, simpangan baku tumbuh tanpa batas menuju ∞.</li>
+    <li>Peluang |ΔB/h| > M menuju 1 untuk konstanta M sebesar apa pun.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam lintasan kontinu tetapi tak mulus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rasio kemiringan selang [t, t+h] adalah Q_h = (B(t+h) - B(t))/h yang berdistribusi N(0, 1/h) (Lawler, 2006). Ketika h → 0, nilai mutlak |Q_h| membesar tanpa batas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Nyatakan ΔB ~ N(0, h). 2) Bagi dengan h sehingga Var(ΔB/h) = h/h² = 1/h. 3) Hitung P(|Q_h| > M) = 2(1 - Φ(M√h)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lintasan kontinu tetapi tak mulus yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ambil ambang M = 100. Untuk h = 10^(-4), M√h = 1 sehingga P(|Q_h| > 100) = 2(1 - Φ(1)) ≈ 0,3173. Untuk h = 10^(-6), M√h = 0,1 sehingga P(|Q_h| > 100) ≈ 0,9203. Untuk h = 10^(-8), peluangnya ≈ 0,9920. Latihan: hitung P(|Q_h| > 50) untuk h = 0,01 dan h = 0,0001.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lintasan kontinu tetapi tak mulus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema penuh Dvoretzky-Erdős-Kakutani tentang ketakterdiferensialan serentak di semua titik tidak dibuktikan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian lintasan kontinu tetapi tak mulus. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 5: Kovariansi antar waktu. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa pertumbuhan panjang lintasan (variasi total)) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa pertumbuhan panjang lintasan (variasi total)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian lintasan kontinu tetapi tak mulus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung ekspektasi jumlah nilai mutlak kenaikan pada partisi seragam [0, t] menjadi n bagian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam lintasan kontinu tetapi tak mulus</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; kerangka kerja terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Definisi variasi total diskret V_n^{(1)} = Σ |B(t_k) - B(t_{k-1})|.</li>
+    <li>Rumus ekspektasi E[V_n^{(1)}] = n · √(2(t/n)/π) = √(2tn/π).</li>
+    <li>Divergensi E[V_n^{(1)}] → ∞ saat n → ∞.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Probabilitas — PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada lintasan kontinu tetapi tak mulus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Variasi total (total variation) gerak Brown pada selang [0, t] bernilai tak hingga hampir pasti karena E[V_n^{(1)}] tumbuh sebesar √n (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung panjang tiap subselang h = t/n. 2) Hitung E[|ΔB_k|] = √(2h/π). 3) Kalikan dengan n dan amati ketergantungan pada √n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lintasan kontinu tetapi tak mulus diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada t = 1: untuk n = 100, E[V_100^{(1)}] = 10 × √(2/π) ≈ 7,98. Untuk n = 10⁴, nilainya melonjak menjadi 79,8. Untuk n = 10⁶, menjadi 798. Latihan: hitung n minimum agar E[V_n^{(1)}] > 100 pada selang [0, 4].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lintasan kontinu tetapi tak mulus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dampak variasi total tak hingga terhadap kegagalan integral Riemann-Stieltjes menjadi pengantar menuju S2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan lintasan kontinu tetapi tak mulus dengan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh kemiringan tali busur yang meledak saat Δt → 0). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan mengapa kecepatan partikel tak terdefinisi) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan mengapa kecepatan partikel tak terdefinisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian lintasan kontinu tetapi tak mulus. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lintasan kontinu tetapi tak mulus.</p>
+  <p>Menjelaskan implikasi fisis dan matematis dari tidak adanya turunan lintasan Brownian pada model matematika ideal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam lintasan kontinu tetapi tak mulus</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dimensi hitung terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kontras antara perpindahan x(t) = B(t) yang terdefinisi jelas dan kecepatan B'(t) yang tak ada.</li>
+    <li>Mengapa dalam fisika nyata partikel punya massa sehingga kecepatannya terhingga (model Ornstein-Uhlenbeck).</li>
+    <li>Arti frasa 'kontinuitas Hölder orde kurang dari 0,5'.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada lintasan kontinu tetapi tak mulus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Model Wiener adalah aproksimasi makroskopis yang tepat pada skala waktu di atas waktu relaksasi tumbukan molekul, namun tidak memiliki turunan kecepatan sesaat (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Cek skala perubahan |ΔB| ≈ √h. 2) Bandingkan terhadap fungsi Lipschitz/mulus |Δf| ≈ C·h. 3) Simpulkan mengapa rasio h^(0,5)/h = h^(-0,5) divergen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang lintasan kontinu tetapi tak mulus yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika selang waktu diperkecil 100 kali (dari 1 s ke 0,01 s), perpindahan khas fungsi mulus mengecil 100 kali, tetapi perpindahan khas gerak Brown hanya mengecil √100 = 10 kali sehingga grafik tetap tampak bergerigi serupa saat diperbesar. Latihan: hitung rasio perpindahan khas untuk pengecilan selang 10⁴ kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini lintasan kontinu tetapi tak mulus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan dimensi Hausdorff grafik gerak Brown secara formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa pertumbuhan panjang lintasan (variasi total)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil perbandingan fungsi mulus dan lintasan Brownian) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil perbandingan fungsi mulus dan lintasan Brownian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian lintasan kontinu tetapi tak mulus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merangkum empat perbedaan kunci antara kurva kalkulus klasik dan lintasan gerak Brown dalam satu tabel ringkas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam lintasan kontinu tetapi tak mulus</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); kerangka kerja terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Aspek: kontinuitas, turunan, variasi total, variasi kuadratik.</li>
+    <li>Penjelasan satu kalimat untuk setiap baris perbandingan.</li>
+    <li>Penanda bahwa variasi kuadratik menjadi topik utama Bab 7.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada lintasan kontinu tetapi tak mulus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pembandingan sistematis mencegah penerapan keliru aturan rantai kalkulus biasa pada proses Brownian (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Susun 4 baris sifat. 2) Isi kolom fungsi mulus C¹. 3) Isi kolom gerak Brown B(t).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lintasan kontinu tetapi tak mulus diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada [0, t], fungsi mulus f(t) = sin(t) memiliki turunan kontinu, variasi total berhingga, dan variasi kuadratik nol. Sebaliknya B(t) kontinu, tanpa turunan, variasi total ∞, dan variasi kuadratik t. Latihan: tentukan variasi total dan kuadratik dari f(t) = 3t pada [0, 2].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam lintasan kontinu tetapi tak mulus. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas aturan rantai Itô (dibahas pada jenjang S2).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan lintasan kontinu tetapi tak mulus dengan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan mengapa kecepatan partikel tak terdefinisi). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri perilaku rasio beda pada tiga skala h) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri perilaku rasio beda pada tiga skala h</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian lintasan kontinu tetapi tak mulus. Pada akhir subbab, pembaca sanggup membedakan latihan menelusuri lintasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam lintasan kontinu tetapi tak mulus.</p>
+  <p>Menghitung dan menafsirkan simpangan baku rasio beda untuk h = 1, 0,04, dan 0,0001.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam lintasan kontinu tetapi tak mulus</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dimensi hitung terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung 1/√h secara presisi.</li>
+    <li>Menghitung peluang |Q_h| ≥ 10 pada setiap skala h.</li>
+    <li>Menarik kesimpulan dari tren peluang yang terus mendekati 1.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menelusuri lintasan dipahami mengikuti pakem cabang Probabilitas — PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Unsur istilah yang menyusunnya (latihan menelusuri lintasan) diurai lebih dulu, sebab kekeliruan pada lintasan kontinu tetapi tak mulus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Peluang P(|B(t+h) - B(t)|/h ≥ K) = 2 Φ(-K√h) naik monoton menuju 1 saat h → 0 untuk setiap konstanta K positif (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menelusuri lintasan bertumpu pada pakem cabang ini: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menelusuri lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung √h dan 1/√h. 2) Evaluasi K√h. 3) Cari 2(1 - Φ(K√h)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi lintasan kontinu tetapi tak mulus diambil kasus yang memuat latihan menelusuri lintasan, lalu latihan menelusuri lintasan dikerjakan mengikuti pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menelusuri lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menelusuri lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk K = 10: h = 1 → SD = 1, P ≈ 0; h = 0,04 → SD = 5, K√h = 2, P = 2(1-0,9772) = 0,0456; h = 0,0001 → SD = 100, K√h = 0,1, P = 2(1-0,5398) = 0,9204. Latihan: hitung peluang tersebut untuk K = 5 dan h = 0,01.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam lintasan kontinu tetapi tak mulus. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup konstruksi fungsi Weierstrass deterministik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal lintasan kontinu tetapi tak mulus untuk dipakai pada bab berikutnya, "Variasi kuadrat sederhana". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan lintasan kontinu tetapi tak mulus dengan pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menelusuri lintasan, kekeliruan khas pembaca adalah tertukar antara latihan menelusuri lintasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil perbandingan fungsi mulus dan lintasan Brownian). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 7: Variasi kuadrat sederhana dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -1477,272 +1073,197 @@
 <details>
 <summary><h2>Bab 7: Variasi kuadrat sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan variasi kuadrat sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengkaji hasil paling ikonik dari analisis Brownian tingkat S1: jumlah kuadrat kenaikan pada partisi [0, t] konvergen dalam rata-rata kuadrat menuju nilai deterministik t.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh perhitungan ekspektasi dan variansi Q_n</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian variasi kuadrat sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung E[Q_n] = t dan Var(Q_n) = 2t²/n bagi variasi kuadrat diskret Q_n = Σ (B(t_k) - B(t_{k-1}))² pada partisi seragam.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam variasi kuadrat sederhana</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menggunakan E[(ΔB_k)²] = h = t/n sehingga E[Q_n] = n·(t/n) = t.</li>
+    <li>Menggunakan Var((ΔB_k)²) = 2h² (dari Var(Z²) = 2).</li>
+    <li>Bukti Var(Q_n) = n · 2(t/n)² = 2t²/n → 0 saat n → ∞.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam variasi kuadrat sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Variasi kuadratik diskret Q_n = Σ_{k=1}^n (ΔB_k)² memenuhi E[Q_n] = t dan Var(Q_n) = 2 Σ (t_k - t_{k-1})² (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung h = t/n. 2) Jumlahkan E[Q_n] = n·h = t. 3) Jumlahkan Var(Q_n) = 2n·h² = 2t²/n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk t = 3 dan n = 100: E[Q_100] = 3, Var(Q_100) = 2×9/100 = 0,18, SD(Q_100) ≈ 0,424. Bila n ditingkatkan menjadi 10⁴, SD(Q_10000) = √(18/10⁴) ≈ 0,0424 (turun 10 kali lipat). Latihan: hitung E[Q_n] dan SD(Q_n) untuk t = 4 dan n = 500.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini variasi kuadrat sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konvergensi hampir pasti melalui ketaksamaan Borel-Cantelli hanya disinggung sebagai catatan pengayaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian variasi kuadrat sederhana. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 6: Lintasan kontinu tetapi tak mulus. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa konvergensi L² menggunakan ketaksamaan Chebyshev) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa konvergensi L² menggunakan ketaksamaan Chebyshev</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian variasi kuadrat sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam variasi kuadrat sederhana.</p>
+  <p>Membuktikan bahwa peluang |Q_n - t| > ε dapat dibuat sekecil apa pun dengan memperbesar jumlah partisi n.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam variasi kuadrat sederhana</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; kerangka kerja terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penerapan Chebyshev: P(|Q_n - t| > ε) ≤ Var(Q_n)/ε² = 2t²/(n ε²).</li>
+    <li>Menghitung ukuran partisi n minimum agar peluang galat di bawah 5%.</li>
+    <li>Perbandingan kecepatan penurunan variansi sebagai 1/n.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada variasi kuadrat sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena lim E[(Q_n - t)²] = lim 2t²/n = 0 saat n → ∞, maka Q_n konvergen dalam rata-rata kuadrat (L²) menuju konstanta t (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Tetapkan batas galat ε dan tingkat kegagalan α. 2) Selesaikan 2t²/(n ε²) ≤ α untuk memperoleh n ≥ 2t²/(α ε²).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada selang [0, 1], agar P(|Q_n - 1| > 0,1) ≤ 0,05, ketaksamaan Chebyshev mensyaratkan n ≥ 2(1)/(0,05×0,01) = 4.000 subselang. Latihan: hitung n minimum menurut Chebyshev agar P(|Q_n - 2| > 0,2) ≤ 0,01.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam variasi kuadrat sederhana. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema batas pusat untuk (Q_n - t)/√(2t²/n) tidak dibuktikan di bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam variasi kuadrat sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh perhitungan ekspektasi dan variansi Q_n). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan mengapa variasi kuadratik fungsi mulus bernilai nol) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan mengapa variasi kuadratik fungsi mulus bernilai nol</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian variasi kuadrat sederhana. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam variasi kuadrat sederhana.</p>
+  <p>Membandingkan variasi kuadratik fungsi C¹ dengan proses Wiener untuk menonjolkan munculnya suku (dB)² = dt.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam variasi kuadrat sederhana</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dimensi hitung terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Batas atas Q_n(f) ≤ max|f'|² · (t/n) · t → 0 saat n → ∞.</li>
+    <li>Kontras antara (dt)² → 0 dan (ΔB)² → dt.</li>
+    <li>Makna intuitif aturan hitung informal dB · dB = dt sebagai rangkuman variasi kuadratik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di variasi kuadrat sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Berbeda dari setiap fungsi kontinu terdiferensialkan yang memiliki variasi kuadratik nol, gerak Brown selalu mengakumulasi variasi kuadratik [B, B]_t = t (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Untuk fungsi mulus f, taksir |Δf_k| ≤ M·h. 2) Jumlahkan Σ M² h² = M² t² / n. 3) Amati limit nol saat n → ∞.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk f(t) = 2t pada [0, 1] dengan n subselang seragam: Q_n(f) = Σ (2/n)² = 4/n. Saat n = 1.000, Q_n(f) = 0,004 (menuju 0). Sebaliknya untuk B(t), E[Q_1000] = 1,000. Latihan: hitung Q_n(f) untuk f(t) = 5t pada [0, 2] dengan n = 100 dan n = 10.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini variasi kuadrat sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan integral Itô ∫ B(s) dB(s) = (B(t)² - t)/2 secara penuh di jenjang S1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa konvergensi L² menggunakan ketaksamaan Chebyshev). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil variasi kuadratik pada partisi tak seragam) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil variasi kuadratik pada partisi tak seragam</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian variasi kuadrat sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung E[Q] dan Var(Q) ketika subselang waktu memiliki panjang yang berbeda-beda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam variasi kuadrat sederhana</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; kerangka kerja terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menulis mesh partisi ||Π|| = max(t_k - t_{k-1}).</li>
+    <li>Bukti E[Q_Π] = Σ h_k = t dan Var(Q_Π) = 2 Σ h_k² ≤ 2t ||Π||.</li>
+    <li>Pentingnya syarat ||Π|| → 0 (bukan sekadar n → ∞).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada variasi kuadrat sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk partisi tak seragam Π dengan mesh ||Π|| = max_k (t_k - t_{k-1}), berlaku Var(Q_Π) = 2 Σ h_k² ≤ 2t ||Π|| (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Daftar panjang h_k tiap subselang. 2) Pastikan Σ h_k = t. 3) Hitung 2 Σ h_k² dan bandingkan dengan batas atas 2t ||Π||.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Partisi [0, 4] menjadi [0, 0,5], [0,5, 1,5], [1,5, 4]: h = (0,5, 1,0, 2,5), ||Π|| = 2,5. E[Q] = 4, Var(Q) = 2(0,25 + 1,0 + 6,25) = 15,0 ≤ 2×4×2,5 = 20,0. Latihan: hitung Var(Q) untuk partisi [0, 1], [1, 2], [2, 4] pada [0, 4].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini variasi kuadrat sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan teori kuadratik variasi untuk semimartingal umum tidak masuk cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam variasi kuadrat sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan mengapa variasi kuadratik fungsi mulus bernilai nol). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri galat baku Q_n untuk n berbeda) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri galat baku Q_n untuk n berbeda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian variasi kuadrat sederhana. Pada akhir subbab, pembaca sanggup membedakan latihan menelusuri lintasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam variasi kuadrat sederhana.</p>
+  <p>Melatih penghitungan SD(Q_n) = t√(2/n) dan memverifikasi kapan galat turun di bawah 1%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam variasi kuadrat sederhana</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dimensi hitung terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menggunakan rumus langsung SD(Q_n)/t = √(2/n).</li>
+    <li>Menyadari galat relatif tidak bergantung pada panjang t.</li>
+    <li>Menghitung n agar galat relatif ≤ 0,05 atau 0,01.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menelusuri lintasan sebagaimana dirumuskan pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Unsur istilah yang menyusunnya (latihan menelusuri lintasan) diurai lebih dulu, sebab kekeliruan pada variasi kuadrat sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Galat relatif variasi kuadratik diskret SD(Q_n)/E[Q_n] = √(2/n) murni ditentukan oleh jumlah subselang n (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menelusuri lintasan diringkas oleh pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menelusuri lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Gunakan rumus √(2/n). 2) Untuk target galat relatif r, selesaikan n ≥ 2/r².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menelusuri lintasan dari awal sampai akhir: rumusan soal, penerapan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF pada latihan menelusuri lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menelusuri lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menelusuri lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk galat relatif r = 0,10 (10%), butuh n ≥ 2/0,01 = 200. Untuk r = 0,01 (1%), butuh n ≥ 2/0,0001 = 20.000. Latihan: hitung galat relatif pada n = 50, n = 800, dan n = 5.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam variasi kuadrat sederhana. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup simulasi komputer penuh (simulasi dibahas pada Bab 17).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menelusuri lintasan sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil variasi kuadratik pada partisi tak seragam). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (F. Memeriksa kenaikan skala √t terhadap [B, B]_t) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kenaikan</h3></summary>
+  <summary><h3>F. Memeriksa kenaikan skala √t terhadap [B, B]_t</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian variasi kuadrat sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kenaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung variasi kuadratik untuk proses Wiener berskala σ B(t) dan mengaitkannya dengan estimasi volatilitas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam variasi kuadrat sederhana</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; kerangka kerja terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Bukti [σ B, σ B]_t = σ² t.</li>
+    <li>Cara menaksir parameter σ² dari data deret waktu diskret berfrekuensi tinggi.</li>
+    <li>Catatan bahwa geseran μt tidak mengubah variasi kuadratik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kenaikan, dibaca persis dalam pakem cabang Probabilitas: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Unsur istilah yang menyusunnya (memeriksa kenaikan) diurai lebih dulu, sebab kekeliruan pada variasi kuadrat sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penambahan geseran linier μt memiliki variasi kuadratik nol sehingga untuk X(t) = μt + σ B(t) tetap berlaku [X, X]_t = σ² t (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kenaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kenaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung Σ (ΔX_k)² pada [0, t]. 2) Bagi dengan t untuk mengestimasi σ². 3) Ambil akar kuadratnya untuk taksiran volatilitas σ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang variasi kuadrat sederhana yang memuat memeriksa kenaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat diterapkan pada memeriksa kenaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kenaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kenaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika pada selang [0, 1] dengan n = 100 teramati Σ (ΔX_k)² = 0,092, maka taksiran σ² ≈ 0,092 dan taksiran volatilitas σ ≈ √0,092 ≈ 0,303. Latihan: hitung taksiran σ bila pada [0, 4] diperoleh jumlah kuadrat kenaikan sebesar 0,64.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam variasi kuadrat sederhana. Ruang subbab sebelumnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Masalah derau mikrostruktur pasar pada estimasi volatilitas nyata berada di luar cakupan S1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri lintasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal variasi kuadrat sederhana untuk dipakai pada bab berikutnya, "Proses Wiener dengan geseran dan skala". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kenaikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (E. Latihan menelusuri galat baku Q_n untuk n berbeda). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 8: Proses Wiener dengan geseran dan skala dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -1751,232 +1272,165 @@
 <details>
 <summary><h2>Bab 8: Proses Wiener dengan geseran dan skala</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan proses Wiener dengan geseran dan skala sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas gerak Brown standar B(t) menjadi gerak Brown dengan geseran (drift) μ dan skala volatilitas σ, yaitu X(t) = x₀ + μt + σ B(t), yang menjadi model utama dalam fisika dan keuangan dasar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh distribusi X(t) = x₀ + μt + σ B(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian proses Wiener dengan geseran dan skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung rata-rata, variansi, simpangan baku, dan peluang posisi gerak Brown berparameter (x₀, μ, σ).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam proses Wiener dengan geseran dan skala</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Parameter x₀ (posisi awal), μ (laju geseran), dan σ > 0 (volatilitas).</li>
+    <li>Distribusi X(t) ~ N(x₀ + μt, σ²t).</li>
+    <li>Transformasi balik menjadi B(t) = (X(t) - x₀ - μt)/σ.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada proses Wiener dengan geseran dan skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Proses X(t) = x₀ + μt + σ B(t) disebut gerak Brown dengan drift μ dan koefisien difusi σ² (volatilitas σ > 0) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung rata-rata m(t) = x₀ + μt. 2) Hitung simpangan baku s(t) = σ√t. 3) Standarisasi z = (x - m(t))/s(t).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proses Wiener dengan geseran dan skala yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Misalkan x₀ = 10, μ = 0,5, σ = 2. Pada t = 4: E[X(4)] = 10 + 2 = 12, SD(X(4)) = 2×√4 = 4, sehingga X(4) ~ N(12, 16). Peluang P(X(4) > 18) = P(Z > (18-12)/4) = P(Z > 1,5) = 0,0668. Latihan: hitung P(X(9) ≤ 10) untuk x₀ = 5, μ = 1, σ = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proses Wiener dengan geseran dan skala. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup parameter μ(t) dan σ(t) yang bergantung waktu atau keadaan (difusi Itô).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian proses Wiener dengan geseran dan skala. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 7: Variasi kuadrat sederhana. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa persaingan antara geseran μt dan sebaran σ√t) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa persaingan antara geseran μt dan sebaran σ√t</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian proses Wiener dengan geseran dan skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis pada waktu berapa efek geseran μt mulai mengalahkan ketidakpastian acak σ√t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam proses Wiener dengan geseran dan skala</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; kerangka kerja terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rasio sinyal terhadap derau (SNR) = |μ|t / (σ√t) = (|μ|/σ)√t.</li>
+    <li>Waktu kritis t_c = (σ/μ)² saat rata-rata geseran tepat menyamai satu simpangan baku.</li>
+    <li>Arti fisis: jangka pendek didominasi acak, jangka panjang didominasi geseran.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Probabilitas — permutasi urutan berarti lawan kombinasi tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di proses Wiener dengan geseran dan skala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada jangka pendek t sangat kecil, σ√t mendominasi |μ|t; namun seiring t membesar, rasio |μ|√t/σ tumbuh tanpa batas sehingga drift menguasai arah gerak (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung t_c = (σ/μ)². 2) Evaluasi peluang P(X(t) > x₀) = Φ((μ/σ)√t) pada beberapa nilai t.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proses Wiener dengan geseran dan skala diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk μ = 0,5 dan σ = 2: t_c = (2/0,5)² = 16. Pada t = 1, P(X(1) > x₀) = Φ(0,25) = 0,5987 (hampir seperti lempar koin). Pada t = 16, peluang naik mencapai Φ(1) = 0,8413. Pada t = 64, mencapai Φ(2) = 0,9772. Latihan: hitung t_c dan P(X(t_c) > x₀) untuk μ = 0,2 dan σ = 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proses Wiener dengan geseran dan skala. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan pada teori risiko kebangkrutan penuh berada di luar cakupan bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan proses Wiener dengan geseran dan skala dengan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh distribusi X(t) = x₀ + μt + σ B(t)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan kovariansi dan sifat kenaikan X(t)) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan kovariansi dan sifat kenaikan X(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian proses Wiener dengan geseran dan skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan bagaimana penambahan μt dan σ memengaruhi rata-rata kenaikan tetapi tidak mengubah bentuk dasar kovariansi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam proses Wiener dengan geseran dan skala</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kenaikan X(t) - X(s) ~ N(μ(t-s), σ²(t-s)).</li>
+    <li>Kovariansi Cov(X(s), X(t)) = σ² min(s, t) (bebas dari x₀ dan μ).</li>
+    <li>Kebebasan kenaikan tetap terpelihara.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proses Wiener dengan geseran dan skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menambahkan konstanta x₀ dan fungsi deterministik μt menggeser rata-rata tanpa mengubah kovariansi: Cov(X(s), X(t)) = σ² min(s, t) (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung ΔX = μ(t-s) + σΔB. 2) Cek E[ΔX] = μ(t-s) dan Var(ΔX) = σ²(t-s). 3) Cek Cov(X(s), X(t)) = σ² min(s, t).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang proses Wiener dengan geseran dan skala yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk x₀ = 100, μ = 3, σ = 0,5: Cov(X(4), X(10)) = 0,25 × 4 = 1,0, dan korelasi tetap √(4/10) ≈ 0,6325. Latihan: tentukan distribusi kenaikan X(7) - X(2) dan korelasi (X(2), X(7)) untuk μ = -1, σ = 3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini proses Wiener dengan geseran dan skala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup korelasi silang dua gerak Brown berbeda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa persaingan antara geseran μt dan sebaran σ√t). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil penaksiran parameter μ dan σ dari data) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil penaksiran parameter μ dan σ dari data</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian proses Wiener dengan geseran dan skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menunjukkan cara sederhana menaksir μ dan σ dari selang waktu berjarak sama Δt.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam proses Wiener dengan geseran dan skala</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; kerangka kerja terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penaksir μ̂ = (X(T) - X(0)) / T yang hanya bergantung pada titik awal dan akhir.</li>
+    <li>Penaksir σ̂² = (1/T) Σ (ΔX_k - μ̂Δt)².</li>
+    <li>Menyadari mengapa μ sulit ditaksir presisi dibanding σ.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Probabilitas: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proses Wiener dengan geseran dan skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketepatan penaksir drift μ̂ hanya membaik sebagai σ/√T (membutuhkan horizon panjang T), sedangkan taksiran volatilitas σ̂² membaik dengan memperkecil Δt (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung μ̂ dari selisih ujung dibagi T. 2) Hitung variasi kuadratik terkoreksi untuk σ̂². 3) Laporkan galat baku μ̂ sebesar σ/√T.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah lintasan pada [0, 10] mulai di 5 dan berakhir di 13 dengan σ = 2. Diperoleh μ̂ = (13-5)/10 = 0,8 dengan galat baku SE = 2/√10 ≈ 0,632 (selang 95% cukup lebar: [-0,44, +2,04]). Latihan: hitung μ̂ dan galat bakunya bila T = 40, X(0) = 0, X(40) = 20, σ = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam proses Wiener dengan geseran dan skala. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Inferensi statistik formal MLE penuh dibahas pada cabang Statistika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam proses Wiener dengan geseran dan skala. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan kovariansi dan sifat kenaikan X(t)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Memeriksa kenaikan gerak Brown geometrik (pengantar)) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kenaikan</h3></summary>
+  <summary><h3>E. Memeriksa kenaikan gerak Brown geometrik (pengantar)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian proses Wiener dengan geseran dan skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kenaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperkenalkan bentuk S(t) = S(0) exp(μ_g t + σ B(t)) sebagai jembatan ke soal cerita harga saham Bab 15.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam proses Wiener dengan geseran dan skala</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menulis ln(S(t)/S(0)) = μ_g t + σ B(t) ~ N(μ_g t, σ²t).</li>
+    <li>Rumus nilai harapan E[S(t)] = S(0) exp((μ_g + σ²/2)t).</li>
+    <li>Mengapa return logaritmik saling bebas dan stasioner.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kenaikan dipahami mengikuti pakem cabang Probabilitas — permutasi urutan berarti lawan kombinasi tanpa pengembalian. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam proses Wiener dengan geseran dan skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gerak Brown geometrik S(t) = S(0) exp(μ_g t + σ B(t)) menjamin nilai S(t) selalu positif dan memiliki return logaritmik normal (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kenaikan bertumpu pada pakem cabang ini: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kenaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Ambil logaritma natural ln(S(t)/S(0)). 2) Gunakan MGF B(t) untuk menghitung E[S(t)] = S(0)e^((μ_g + σ²/2)t).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi proses Wiener dengan geseran dan skala diambil kasus yang memuat memeriksa kenaikan, lalu memeriksa kenaikan dikerjakan mengikuti pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kenaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kenaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk S(0) = 100, μ_g = 0,04, σ = 0,2, t = 1: E[S(1)] = 100 exp(0,04 + 0,02) = 100 e^(0,06) ≈ 106,18. Nilai mediannya 100 e^(0,04) ≈ 104,08 (selalu lebih kecil dari rata-rata). Latihan: hitung rata-rata dan median S(2) untuk S(0) = 50, μ_g = 0,05, σ = 0,3.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam proses Wiener dengan geseran dan skala. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan rumus Black-Scholes lengkap tidak termasuk cakupan buku pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal proses Wiener dengan geseran dan skala untuk dipakai pada bab berikutnya, "Gerak Brown sebagai batas jalan acak". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan proses Wiener dengan geseran dan skala dengan pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil penaksiran parameter μ dan σ dari data). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 9: Gerak Brown sebagai batas jalan acak dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -1985,226 +1439,165 @@
 <details>
 <summary><h2>Bab 9: Gerak Brown sebagai batas jalan acak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gerak Brown sebagai batas jalan acak sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menghubungkan proses diskret (jalan acak simetris pada rumpun 05) menuju proses kontinu gerak Brown melalui penskalaan difusif n langkah dan teorema limit pusat (prinsip invariansi Donsker).</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh penskalaan difusif jalan acak simetris</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gerak Brown sebagai batas jalan acak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membangun proses W_n(t) = (1/√n) S_{⌊nt⌋} dari jalan acak simetris dan memverifikasi nilai rata-rata serta variansinya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam gerak Brown sebagai batas jalan acak</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Langkah acak Y_k bernilai +1 atau -1 masing-masing berpeluang 1/2.</li>
+    <li>Rata-rata E[S_k] = 0 dan variansi Var(S_k) = k.</li>
+    <li>Penskalaan waktu t → nt dan ruang x → x/√n sehingga Var(W_n(t)) → t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Probabilitas — LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gerak Brown sebagai batas jalan acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Proses jalan acak terskala W_n(t) = S_{⌊nt⌋} / √n (dengan interpolasi linier) konvergen dalam distribusi menuju gerak Brown standar B(t) saat n → ∞ (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Tentukan jumlah langkah k = ⌊nt⌋. 2) Hitung E[W_n(t)] = 0. 3) Hitung Var(W_n(t)) = ⌊nt⌋ / n dan cek limitnya saat n → ∞.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gerak Brown sebagai batas jalan acak diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk t = 0,55 dan n = 10: k = 5 sehingga Var(W_10(0,55)) = 5/10 = 0,50 (galat 0,05). Untuk n = 100: k = 55 sehingga Var = 55/100 = 0,55 (tepat). Untuk n = 1000: k = 550, Var = 0,55. Latihan: hitung Var(W_n(0,73)) untuk n = 10, 50, dan 100.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gerak Brown sebagai batas jalan acak. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian keketatan (tightness) ukuran ruang C[0, 1] pada teorema Donsker tidak diuraikan di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian gerak Brown sebagai batas jalan acak. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan gerak Brown sebagai batas jalan acak dengan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 8: Proses Wiener dengan geseran dan skala. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa konvergensi peluang melalui teorema limit pusat) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa konvergensi peluang melalui teorema limit pusat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gerak Brown sebagai batas jalan acak. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gerak Brown sebagai batas jalan acak.</p>
+  <p>Membandingkan peluang eksak binomial jalan acak terskala terhadap aproksimasi normal gerak Brown.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gerak Brown sebagai batas jalan acak</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menulis P(W_n(1) ≤ x) = P(S_n ≤ x√n).</li>
+    <li>Menghitung selisih antara peluang binomial eksak dan Φ(x).</li>
+    <li>Menyadari peran koreksi kekontinuan pada n kecil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Probabilitas — LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gerak Brown sebagai batas jalan acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menurut teorema limit pusat de Moivre-Laplace, untuk setiap x ∈ R berlaku lim P(S_n / √n ≤ x) = Φ(x) = P(B(1) ≤ x) saat n → ∞ (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: PMF jumlah satu, harapan E(X) = jumlah x p(x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Tulis S_n = 2K - n dengan K ~ Binomial(n, 0,5). 2) Hitung P(K ≤ (n + x√n)/2). 3) Bandingkan dengan Φ(x).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gerak Brown sebagai batas jalan acak diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk n = 16 dan x = 0,5: x√n = 2, sehingga S_16 ≤ 2 ⇔ K ≤ 9. Peluang binomial eksak P(K ≤ 9) = 0,7728; aproksimasi normal Φ(0,5) = 0,6915 (dengan koreksi kekontinuan (9,5-8)/2 = 0,75 memberi Φ(0,75) = 0,7734, sangat akurat!). Latihan: bandingkan P(S_20 = 0) dengan aproksimasi densitas gerak Brown.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gerak Brown sebagai batas jalan acak. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan rumus Stirling penuh pada buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan gerak Brown sebagai batas jalan acak dengan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh penskalaan difusif jalan acak simetris). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan mengapa penskalaan ruang harus 1/√n bukan 1/n) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan mengapa penskalaan ruang harus 1/√n bukan 1/n</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gerak Brown sebagai batas jalan acak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan kegagalan penskalaan hukum bilangan besar (1/n) dan ledakan penskalaan berlebih (1/n^(1/4)).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gerak Brown sebagai batas jalan acak</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penskalaan S_n/n → 0 hampir pasti (menghasilkan garis datar nol).</li>
+    <li>Penskalaan S_n/n^(1/4) memiliki variansi √n → ∞.</li>
+    <li>Hanya eksponen tepat 1/2 yang menjaga variansi berhingga tak nol.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gerak Brown sebagai batas jalan acak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Eksponen penskalaan difusif tepat α = 1/2 karena Var(S_n / n^α) = n^(1 - 2α), yang bernilai konstan 1 hanya jika 1 - 2α = 0 (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung Var(S_n / n^α) = n / n^(2α) = n^(1-2α). 2) Evaluasi limit saat n → ∞ untuk α = 1, α = 1/2, dan α = 1/4.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada n = 10⁴: jika α = 1, SD = 0,01 (menciut ke 0); jika α = 1/2, SD = 1,00 (stabil menuju B(1)); jika α = 1/4, SD = 10,00 (meledak). Latihan: hitung SD dari S_n/n^α untuk n = 10⁶ pada ketiga nilai α tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gerak Brown sebagai batas jalan acak. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Proses stabil Lévy dengan eksponen α selain 1/2 berada di luar cakupan S1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gerak Brown sebagai batas jalan acak. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa konvergensi peluang melalui teorema limit pusat). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil kecocokan momen dan variansi jalan acak) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil kecocokan momen dan variansi jalan acak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian gerak Brown sebagai batas jalan acak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mendokumentasikan rata-rata, variansi, kovariansi, dan selisih terhadap batas Brownian untuk beberapa nilai n.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam gerak Brown sebagai batas jalan acak</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Memverifikasi Cov(W_n(s), W_n(t)) = min(⌊ns⌋, ⌊nt⌋)/n → min(s, t).</li>
+    <li>Mengecek bahwa jumlah kuadrat kenaikan terskala tepat sama dengan ⌊nt⌋/n → t.</li>
+    <li>Mencatat bahwa variasi kuadratik jalan acak langsung menjelaskan [B, B]_t = t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gerak Brown sebagai batas jalan acak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena setiap langkah jalan acak bernilai ±1, maka (Y_k/√n)² = 1/n secara pasti, sehingga variasi kuadratik W_n pada [0, t] tepat ⌊nt⌋/n (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Evaluasi Σ_{k=1}^{⌊nt⌋} (Y_k/√n)². 2) Sederhanakan menjadi ⌊nt⌋/n. 3) Ambil limit n → ∞ untuk memperoleh t.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gerak Brown sebagai batas jalan acak diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada t = 1 dengan n = 500 langkah, tidak peduli jalur acak mana pun yang terjadi, jumlah kuadrat kenaikan pasti 500 × (1/500) = 1,0000 persis. Latihan: hitung Cov(W_50(0,31), W_50(0,87)) dan bandingkan dengan nilai batas 0,31.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gerak Brown sebagai batas jalan acak. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup konstruksi pasangan Skorokhod embedding.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan gerak Brown sebagai batas jalan acak dengan pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan mengapa penskalaan ruang harus 1/√n bukan 1/n). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri cara mendapatkan drift μ dari jalan acak bias) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri cara mendapatkan drift μ dari jalan acak bias</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian gerak Brown sebagai batas jalan acak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menelusuri lintasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa jalan acak tak simetris dengan peluang naik p = 0,5 + (μ/2)√h menghasilkan drift μ saat h → 0.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam gerak Brown sebagai batas jalan acak</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hitung rata-rata satu langkah Δx = ±√h dengan bias p = 0,5 + c√h.</li>
+    <li>Jumlahkan rata-rata selama n = t/h langkah menjadi 2ct.</li>
+    <li>Pastikan variansi tetap mendekati t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menelusuri lintasan dipahami mengikuti pakem cabang Probabilitas — LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Unsur istilah yang menyusunnya (latihan menelusuri lintasan) diurai lebih dulu, sebab kekeliruan pada gerak Brown sebagai batas jalan acak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Agar rata-rata tidak meledak dan variansi tetap berhingga pada batas kontinu, bias peluang langkah p - 0,5 harus berskala O(√h) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menelusuri lintasan bertumpu pada pakem cabang ini: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menelusuri lintasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung E[ΔX] = (2p - 1)√h = 2c·h. 2) Hitung E[S_n] = (t/h)·(2ch) = 2ct = μt. 3) Hitung Var(S_n) = 4p(1-p)t → t.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gerak Brown sebagai batas jalan acak diambil kasus yang memuat latihan menelusuri lintasan, lalu latihan menelusuri lintasan dikerjakan mengikuti pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menelusuri lintasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menelusuri lintasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Ambil h = 0,01 (100 langkah per detik) dan target drift μ = 1. Maka c = 0,5 sehingga p = 0,5 + 0,5×0,1 = 0,55 dan q = 0,45. Cek: E[ΔX] = (0,55 - 0,45)×0,1 = 0,01; dalam 100 langkah rata-ratanya 1,00 dan variansinya 4(0,55)(0,45)(1) = 0,99 ≈ 1. Latihan: hitung p dan q untuk h = 0,0025 dan target drift μ = -2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gerak Brown sebagai batas jalan acak. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan pohon binomial Cox-Ross-Rubinstein dibahas singkat hanya pada konteks soal cerita jika relevan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gerak Brown sebagai batas jalan acak untuk dipakai pada bab berikutnya, "Contoh penerapan sederhana". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan gerak Brown sebagai batas jalan acak dengan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil kecocokan momen dan variansi jalan acak). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 10: Contoh penerapan sederhana dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -2213,272 +1606,197 @@
 <details>
 <summary><h2>Bab 10: Contoh penerapan sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperlihatkan pemanfaatan praktis gerak Brown standar dan berparameter di luar soal teoretis, mulai dari difusi zat terlarut, derau termal sensor, hingga pemodelan simpangan acak posisi kapal atau balon.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh difusi zat terlarut satu dimensi dalam tabung</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian contoh penerapan sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memodelkan penyebaran konsentrasi tinta atau partikel kecil dalam pipa kapiler sebagai sebaran Gaussian B(t) berskala √(2Dt).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam contoh penerapan sederhana</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Hubungan koefisien difusi D (m²/s) dengan parameter skala σ = √(2D).</li>
+    <li>Simpangan baku posisi pada waktu t adalah √(2Dt).</li>
+    <li>Menghitung proporsi partikel yang berada dalam jarak L dari titik tetesan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada difusi satu dimensi dengan koefisien difusi D positif, posisi partikel mengikuti X(t) = √(2D) B(t) sehingga variansi tepat Var(X(t)) = 2Dt (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung simpangan baku s(t) = √(2Dt). 2) Konversi jarak L menjadi z = L / s(t). 3) Hitung P(|X(t)| ≤ L) = 2Φ(z) - 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika D = 0,5 mm²/s dan t = 100 s, maka s(100) = √(2×0,5×100) = 10 mm. Proporsi partikel dalam [-15, 15] mm adalah 2Φ(1,5) - 1 = 2(0,9332) - 1 = 0,8664 (86,6%). Latihan: hitung waktu t agar tepat 50% partikel telah keluar dari rentang [-10, 10] mm untuk D = 0,5 mm²/s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan sederhana. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penyelesaian analitik persamaan difusi parsial ∂u/∂t = D ∂²u/∂x² dengan syarat batas kompleks dibahas di cabang Persamaan Diferensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian contoh penerapan sederhana. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 9: Gerak Brown sebagai batas jalan acak. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa akumulasi galat navigasi (random drift)) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa akumulasi galat navigasi (random drift)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian contoh penerapan sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan sederhana.</p>
+  <p>Menghitung penyimpangan posisi giroskop atau kendaraan tanpa koreksi GPS akibat derau putih terintegrasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam contoh penerapan sederhana</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; kerangka kerja terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memodelkan galat sudut atau posisi kumulatif sebagai σ B(t).</li>
+    <li>Menghitung peluang galat melewati batas toleransi operasional.</li>
+    <li>Perbandingan pertumbuhan galat √t dibanding galat bias konstan μt.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Derau pengukuran berata-rata nol yang terakumulasi kontinu terhadap waktu membentuk proses Wiener berskala σ B(t) dengan variansi σ² t (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Identifikasi laju derau σ (satuan per √waktu). 2) Hitung SD pada horizon T: σ√T. 3) Hitung P(|σ B(T)| > batas).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah sensor menghasilkan simpangan acak σ = 0,4°/√jam. Setelah T = 25 jam tanpa kalibrasi, SD = 0,4 × 5 = 2,0°, sehingga peluang galat melebihi 3° adalah 2(1 - Φ(1,5)) = 0,1336 (13,4%). Latihan: hitung waktu maksimum sebelum peluang galat melewati 2° mencapai 5%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penyaringan optimal Kalman Filter untuk mengoreksi derau berada di luar cakupan S1 ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh difusi zat terlarut satu dimensi dalam tabung). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan kapan model gerak Brown memadai atau gagal) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan kapan model gerak Brown memadai atau gagal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian contoh penerapan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengevaluasi tiga asumsi kritis (kenaikan bebas, normalitas, dan kontinuitas) sebelum menerapkan gerak Brown pada kasus nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam contoh penerapan sederhana</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Uji apakah data menunjukkan efek memori atau kembalinya ke rata-rata.</li>
+    <li>Uji keberadaan lompatan besar (heavy tails) yang melanggar normalitas.</li>
+    <li>Menentukan skala waktu minimum berlakunya aproksimasi Wiener.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Probabilitas — distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada contoh penerapan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Model gerak Brown memadai hanya bila kenaikan antar pengamatan tak saling berkorelasi, berdistribusi mendekati lonceng simetris, dan tidak memuat lompatan mendadak (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Cek korelasi antar kenaikan berurutan. 2) Cek kurtosis/pencilan ekstrem di luar ±4 SD. 3) Putuskan terima model Wiener atau usulkan alternatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan sederhana diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Data getaran jembatan dengan redaman kuat cenderung kembali ke posisi nol (berkorelasi negatif pada kenaikan), sehingga melanggar kenaikan bebas; model lebih tepat adalah proses kembali ke rata-rata. Latihan: nilai kecocokan gerak Brown pada data perubahan harga harian dengan banyak lonjakan ±15%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan sederhana. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pemodelan proses Ornstein-Uhlenbeck maupun jump-diffusion secara formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan contoh penerapan sederhana dengan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa akumulasi galat navigasi (random drift)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil studi aplikasi dalam format ringkas) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil studi aplikasi dalam format ringkas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian contoh penerapan sederhana. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan sederhana.</p>
+  <p>Mendokumentasikan definisi peubah, satuan parameter σ atau D, horizon waktu T, dan peluang kejadian target.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam contoh penerapan sederhana</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; kerangka kerja terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Memastikan satuan σ selalu tertulis dalam bentuk [satuan]/√[waktu].</li>
+    <li>Mencatat hasil peluang bersama nilai z pembentuknya.</li>
+    <li>Menyebutkan asumsi batas berlakunya model.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — permutasi urutan berarti lawan kombinasi tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konsistensi satuan σ dalam [unit]/√[time] adalah syarat mutlak agar variansi σ² t memiliki dimensi [unit]² yang sah (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Tulis parameter dan satuannya. 2) Verifikasi dimensi σ√t sama dengan dimensi peubah posisi. 3) Catat peluang akhir dan catatan asumsi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan sederhana diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk sensor bersatuan derajat dan jam, σ = 0,4 °/√jam, T = 16 jam → σ√T = 1,6° (dimensi cocok). Latihan: periksa dimensi D = 2×10⁻⁹ m²/s dalam √(2Dt) pada t = 3600 s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan sederhana. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menyusun laporan pengujian laboratorium penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan contoh penerapan sederhana dengan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan kapan model gerak Brown memadai atau gagal). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri pengaruh peningkatan waktu 4 kali dan 9 kali) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri pengaruh peningkatan waktu 4 kali dan 9 kali</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian contoh penerapan sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menelusuri lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih intuisi skala √t dengan menghitung perubahan lebar pita 95% pada tiga horizon waktu berbeda.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam contoh penerapan sederhana</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menggunakan fakta bahwa selang 95% adalah ±1,96 σ√t.</li>
+    <li>Menunjukkan waktu 4× hanya memperlebar pita 2×; waktu 9× memperlebar 3×.</li>
+    <li>Menghitung waktu yang diperlukan untuk memperbesar pita sebesar k kali.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menelusuri lintasan, dibaca persis dalam pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Pembaca dikenalkan pada kosakata pokoknya — latihan menelusuri lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lebar selang kepercayaan posisi partikel Brownian berbanding lurus dengan √t, sehingga melipatgandakan lebar sebesar k menuntut waktu k² kali lebih lama (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menelusuri lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menelusuri lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung lebar awal W₁ = 2 × 1,96 σ√t₁. 2) Kalikan dengan √(t₂/t₁) untuk memperoleh W₂.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan sederhana yang memuat latihan menelusuri lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi diterapkan pada latihan menelusuri lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menelusuri lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menelusuri lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada t₁ = 1 jam, pita 95% lebarnya ±1,96 cm (σ = 1). Pada t₂ = 4 jam: ±3,92 cm. Pada t₃ = 9 jam: ±5,88 cm. Untuk mencapai ±9,8 cm (5 kali awal), butuh 25 jam. Latihan: hitung t agar pita 99% dari σ = 0,5 m/√menit menjadi ±2,576 m.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan sederhana. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas metode Bootstrap untuk estimasi selang kepercayaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menelusuri lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil studi aplikasi dalam format ringkas). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (F. Memeriksa kenaikan skala difusi pada dua medium berbeda) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kenaikan</h3></summary>
+  <summary><h3>F. Memeriksa kenaikan skala difusi pada dua medium berbeda</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian contoh penerapan sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa kenaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan sederhana.</p>
+  <p>Membandingkan sebaran partikel yang bergerak dalam air (D₁) dan gliserin (D₂) pada waktu t yang sama.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam contoh penerapan sederhana</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rasio simpangan baku sama dengan √(D₁/D₂).</li>
+    <li>Menghitung waktu t₂ yang dibutuhkan medium lambat agar menyamai sebaran medium cepat.</li>
+    <li>Menafsirkan hambatan viskositas secara kualitatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kenaikan sebagaimana dirumuskan pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dua partikel Brownian berbeda dengan koefisien difusi D₁ dan D₂ mencapai sebaran posisi identik ketika memenuhi hubungan waktu D₁ t₁ = D₂ t₂ (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kenaikan diringkas oleh pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kenaikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung rasio k = D₁/D₂. 2) Simpangan baku medium 1 adalah √k kali medium 2 pada t sama. 3) Hitung t₂ = k·t₁.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kenaikan dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian pada memeriksa kenaikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kenaikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kenaikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika D_air = 9 × 10⁻⁶ m²/s dan D_gliserin = 1 × 10⁻⁶ m²/s, maka k = 9. Dalam 10 s, partikel dalam air menyebar 3 kali lebih jauh daripada dalam gliserin. Gliserin butuh 90 s untuk mencapai lebar sebaran yang sama. Latihan: bandingkan dua medium dengan D₁ = 4 dan D₂ = 16 pada t = 25 s.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan sederhana. Ruang subbab sebelumnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hubungan Stokes-Einstein antara D, suhu, dan viskositas tidak diturunkan di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri lintasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan sederhana untuk dipakai pada bab berikutnya, "Tabel sifat proses Wiener". Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kenaikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kenaikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (E. Latihan menelusuri pengaruh peningkatan waktu 4 kali dan 9 kali). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 11: Tabel sifat proses Wiener dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -2487,226 +1805,165 @@
 <details>
 <summary><h2>Bab 11: Tabel sifat proses Wiener</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui kolom sifat; Kolom pernyataan; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel sifat proses Wiener sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membakukan tabel referensi cepat seluruh sifat inti proses Wiener standar beserta versi drift/skala agar mudah diverifikasi silang saat mengerjakan latihan dan aplikasi.</p>
 
   <details>
-  <summary><h3>A. Kolom sifat</h3></summary>
+  <summary><h3>A. Kolom sifat dan domain berlaku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom sifat secara tepat dalam rangkaian tabel sifat proses Wiener. Pada akhir subbab, pembaca sanggup membedakan kolom sifat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel sifat proses Wiener.</p>
+  <p>Merancang pengelompokan sifat proses Wiener ke dalam aksioma dasar, momen, distribusi, lintasan, dan sifat simetri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom sifat dalam tabel sifat proses Wiener</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pemisahan jelas antara sifat standar (μ=0, σ=1) dan umum (μ, σ).</li>
+    <li>Pencatatan syarat waktu 0 ≤ s ≤ t pada setiap baris.</li>
+    <li>Pemberian kode sifat (W-01 hingga W-12).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom sifat, dibaca persis dalam pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Istilah penyusunnya — kolom sifat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel sifat proses Wiener. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tabel referensi terstruktur memastikan tidak ada syarat domain seperti t positif atau 0 ≤ s ≤ t yang terlewat saat memakai rumus (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom sifat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom sifat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Tentukan lima kelompok sifat. 2) Cantumkan domain parameter yang sah di setiap baris. 3) Berikan kode unik rujukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel sifat proses Wiener yang memuat kolom sifat: diketahui dan ditanyakan ditulis lebih dulu, pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 diterapkan pada kolom sifat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom sifat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom sifat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh baris W-04: Sifat 'Korelasi antar waktu', Domain '0 < s ≤ t', Standar '√(s/t)', Umum '√(s/t)' (tak berubah terhadap σ > 0). Latihan: tulis domain sah untuk sifat 'Kenaikan bebas' dan 'Inversi waktu t B(1/t)'.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel sifat proses Wiener dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom pernyataan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat martingal tingkat S2 dan integral stokastik tidak dimasukkan ke tabel S1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom sifat meletakkan bekal bagi seluruh rangkaian tabel sifat proses Wiener. Ke depan, hasilnya diteruskan ke "Kolom pernyataan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 10: Contoh penerapan sederhana. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Kolom pernyataan matematis dan intuisi verbal) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom pernyataan</h3></summary>
+  <summary><h3>B. Kolom pernyataan matematis dan intuisi verbal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom pernyataan secara tepat dalam rangkaian tabel sifat proses Wiener. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom pernyataan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan setiap sifat dalam dua representasi paralel: rumus simbolik eksak dan penjelasan bahasa Indonesia singkat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom pernyataan dalam tabel sifat proses Wiener</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pasangan tepat antara Cov(B(s), B(t)) = min(s, t) dan kalimat 'kovariansi sebesar waktu lebih awal'.</li>
+    <li>Pasangan tepat antara [B, B]_t = t dan 'akumulasi kuadrat kenaikan pasti'.</li>
+    <li>Menjaga ketelitian kata 'hampir pasti' pada sifat lintasan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom pernyataan dipahami mengikuti pakem cabang Probabilitas — Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Unsur istilah yang menyusunnya (kolom pernyataan) diurai lebih dulu, sebab kekeliruan pada tabel sifat proses Wiener umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penggunaan istilah hampir pasti (almost surely) berarti himpunan pengecualian memiliki peluang nol (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom pernyataan bertumpu pada pakem cabang ini: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom pernyataan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Tulis rumus singkat tanpa simbol tak terdefinisi. 2) Terjemahkan ke satu kalimat operasional. 3) Cantumkan kualifikasi 'hampir pasti' bila berlaku.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel sifat proses Wiener diambil kasus yang memuat kolom pernyataan, lalu kolom pernyataan dikerjakan mengikuti pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom pernyataan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom pernyataan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Baris W-08: Rumus 't ↦ B(t) tidak terdiferensialkan di t₀ (h.p.)'; Intuisi 'kemiringan tali busur meledak sebagai 1/√h saat selang waktu menyusut'. Latihan: tulis padanan rumus dan intuisi verbal untuk sifat refleksi dan penskalaan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel sifat proses Wiener dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom sifat") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menuliskan pembuktian formal di dalam kolom tabel ringkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom sifat" sebagai bekal masuk; tanpa bekal itu, kolom pernyataan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan tabel sifat proses Wiener dengan pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom pernyataan, kekeliruan khas pembaca adalah tertukar antara kolom pernyataan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Kolom sifat dan domain berlaku). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Contoh pengisian delapan baris sifat utama) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Contoh pengisian delapan baris sifat utama</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel sifat proses Wiener. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel sifat proses Wiener.</p>
+  <p>Mengisi tabel lengkap delapan sifat inti gerak Brown standar untuk dipakai sebagai lembar contekan audit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel sifat proses Wiener</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mencakup nilai awal, rata-rata, variansi, kovariansi, MGF, variasi kuadratik, skala, dan kontinuitas.</li>
+    <li>Memasukkan pula versi drift μ dan skala σ bila berbeda.</li>
+    <li>Memverifikasi bahwa setiap baris bebas dari salah tanda.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Probabilitas: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel sifat proses Wiener, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Delapan sifat inti ini mencukupi untuk menyelesaikan seluruh soal hitungan pengantar pada Bab 13 hingga Bab 16 (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Isi baris demi baris mulai dari aksioma hingga lintasan. 2) Periksa kesamaan nilai saat μ = 0 dan σ = 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel sifat proses Wiener yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ringkasan 8 baris: (1) B(0)=0; (2) E[B(t)]=0 (umum: x₀+μt); (3) Var(B(t))=t (umum: σ²t); (4) Cov(B(s),B(t))=min(s,t) (umum: σ²min(s,t)); (5) B(t)-B(s)~N(0,t-s); (6) E[e^(θB(t))]=e^(θ²t/2); (7) [B,B]_t=t (umum: σ²t); (8) kontinu namun tak terdiferensialkan (h.p.). Latihan: tambahkan baris ke-9 untuk E[|B(t)|].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel sifat proses Wiener dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom pernyataan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hukum logaritma teriterasi (LIL) tidak dimasukkan pada tabel pengantar S1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom pernyataan" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pengisian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Kolom pernyataan matematis dan intuisi verbal). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Memeriksa konsistensi antar baris tabel sifat) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Memeriksa konsistensi antar baris tabel sifat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel sifat proses Wiener. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melakukan uji silang antar baris sifat agar tidak terjadi kontradiksi saat memodifikasi parameter.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel sifat proses Wiener</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; kerangka kerja terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Cek bahwa rumus Cov pada s = t tepat menyamai rumus Var(B(t)).</li>
+    <li>Cek bahwa rumus penskalaan menjaga nilai E[B_c(t)] = 0 dan Var(B_c(t)) = t.</li>
+    <li>Cek bahwa MGF menghasilkan E[B(t)] = 0 dan E[B(t)²] = t melalui turunan pertama dan kedua.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel sifat proses Wiener umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Uji silang antar baris menjamin rumus baru seperti B(t) + B(s) selalu konsisten dengan sifat kovariansi dasar (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Set s = t pada Cov(B(s), B(t)). 2) Turunkan MGF terhadap θ di θ = 0. 3) Cek kasus khusus σ = 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Turunan pertama e^(θ²t/2) adalah θt·e^(θ²t/2) → 0 di θ = 0 (cocok E[B(t)] = 0). Turunan kedua adalah (t + θ²t²)e^(θ²t/2) → t di θ = 0 (cocok Var(B(t)) = t). Latihan: uji silang rumus jembatan Brownian saat s = 0 dan s = t.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel sifat proses Wiener. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup pembuktian ulang teorema eksistensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Contoh pengisian delapan baris sifat utama). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Memeriksa kenaikan melalui sifat stasioner tabel) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kenaikan</h3></summary>
+  <summary><h3>E. Memeriksa kenaikan melalui sifat stasioner tabel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian tabel sifat proses Wiener. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kenaikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan langsung tabel sifat untuk menentukan sebaran kenaikan dan menguji apakah dua ekspresi identik secara distribusi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam tabel sifat proses Wiener</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Membandingkan B(t + h) - B(t) terhadap B(h) secara langsung.</li>
+    <li>Membandingkan √c B(t/c) terhadap B(t).</li>
+    <li>Menolak klaim salah seperti B(2t) =^d 2 B(t).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kenaikan, dibaca persis dalam pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel sifat proses Wiener. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Perbedaan antara √2 B(t) dan 2 B(t) tampak seketika pada baris variansi tabel: Var(B(2t)) = 2t = Var(√2 B(t)), bukan 4t (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kenaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kenaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Cek rata-rata dan variansi kedua ruas. 2) Cek pula kovariansi dua waktu bila membandingkan proses. 3) Simpulkan sama atau berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel sifat proses Wiener yang memuat memeriksa kenaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil diterapkan pada memeriksa kenaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kenaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kenaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Uji apakah X(t) = B(t) - t·B(1) sama secara distribusi dengan B(t) pada [0, 1]: E[X(t)] = 0, tetapi Var(X(t)) = t + t² - 2t² = t(1-t) ≠ t (berbeda; ini jembatan Brownian). Latihan: uji apakah Y(t) = (B(4t) - B(0))/2 memiliki distribusi sama dengan B(t).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel sifat proses Wiener. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas distribusi tak hingga dimensi secara teoretis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel sifat proses Wiener untuk dipakai pada bab berikutnya, "Kesalahan umum gerak Brown". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Memeriksa konsistensi antar baris tabel sifat). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 12: Kesalahan umum gerak Brown dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -2715,226 +1972,165 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum gerak Brown</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui menganggap lintasan dapat diturunkan; Salah memasang varian kenaikan; Lupa skala waktu; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum gerak Brown sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah lima kekeliruan paling sering saat mempelajari proses Wiener tingkat S1 — mulai dari salah menganggap lintasan mulus hingga salah memasang variansi — disertai contoh penyangkal dan koreksinya.</p>
 
   <details>
-  <summary><h3>A. Menganggap lintasan dapat diturunkan</h3></summary>
+  <summary><h3>A. Menganggap lintasan terdiferensialkan seperti fungsi biasa</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganggap lintasan dapat diturunkan secara tepat dalam rangkaian kesalahan umum gerak Brown. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menganggap lintasan dapat diturunkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan mengapa menerapkan aturan kalkulus biasa seperti turunan B'(t) atau d(B(t)²)/dt = 2B(t)B'(t) keliru.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menganggap lintasan dapat diturunkan dalam kesalahan umum gerak Brown</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dimensi hitung terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Contoh kegagalan rasio beda (B(t+h)-B(t))/h.</li>
+    <li>Mengapa aturan rantai biasa kehilangan suku koreksi variasi kuadratik dt.</li>
+    <li>Alternatif benar pada jenjang S1: bekerja dengan selisih diskret ΔB.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganggap lintasan dapat diturunkan, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Pembaca dikenalkan pada kosakata pokoknya — menganggap lintasan dapat diturunkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum gerak Brown, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Turunan biasa B'(t) tidak ada di titik mana pun hampir pasti sehingga ekspresi 'kecepatan gerak Brown' tidak bermakna matematis (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganggap lintasan dapat diturunkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganggap lintasan dapat diturunkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Ganti penulisan B'(t) dengan rasio beda ΔB/Δt. 2) Tunjukkan variansi 1/Δt meledak. 3) Gunakan variasi kuadratik (ΔB)² ≈ Δt saat menguraikan Δ(B²).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum gerak Brown yang memuat menganggap lintasan dapat diturunkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi diterapkan pada menganggap lintasan dapat diturunkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganggap lintasan dapat diturunkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganggap lintasan dapat diturunkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada uraian aljabar B(t+h)² - B(t)² = 2B(t)ΔB + (ΔB)², suku kedua memiliki ekspektasi E[(ΔB)²] = h (orde sama dengan Δt!), bukan nol seperti pada kalkulus biasa (O(h²)). Latihan: hitung E[B(t+h)² - B(t)²] menggunakan uraian tersebut dan pastikan sama dengan h.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum gerak Brown. Ruang subbab berikutnya ("Salah memasang varian kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Formalisme penuh rumus Itô dipelajari di mata kuliah kalkulus stokastik S2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menganggap lintasan dapat diturunkan meletakkan bekal bagi seluruh rangkaian kesalahan umum gerak Brown. Ke depan, hasilnya diteruskan ke "Salah memasang varian kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 11: Tabel sifat proses Wiener. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Salah memasang variansi dan simpangan baku) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah memasang varian kenaikan</h3></summary>
+  <summary><h3>B. Salah memasang variansi dan simpangan baku</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memasang varian kenaikan secara tepat dalam rangkaian kesalahan umum gerak Brown. Pada akhir subbab, pembaca sanggup membedakan salah memasang varian kenaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum gerak Brown.</p>
+  <p>Mengoreksi kesalahan klasik tertukar antara σ² = t dan σ = t saat melakukan standarisasi normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah memasang varian kenaikan dalam kesalahan umum gerak Brown</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; kerangka kerja terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kesalahan z = x/t padahal seharusnya z = x/√t.</li>
+    <li>Kesalahan menulis Var(B(t)) = √t.</li>
+    <li>Kesalahan menulis SD(σ B(t)) = σ²√t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah memasang varian kenaikan, dibaca persis dalam pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Istilah penyusunnya — salah memasang varian kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum gerak Brown. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada gerak Brown standar, variansi bernilai linear t sedangkan simpangan baku bernilai akar kuadrat √t (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah memasang varian kenaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah memasang varian kenaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Selalu tulis dulu B(t) ~ N(μt, σ²t). 2) Ambil akar kuadrat dari parameter kedua untuk memperoleh SD = σ√t. 3) Baru hitung z = (x - rata-rata)/SD.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum gerak Brown yang memuat salah memasang varian kenaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi diterapkan pada salah memasang varian kenaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah memasang varian kenaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah memasang varian kenaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk menghitung P(B(9) > 6): salah jika memakai z = 6/9 = 0,67 (memberi 0,2514). Benar: SD = √9 = 3, sehingga z = 6/3 = 2,0 (memberi 0,0228 — beda lebih dari 10 kali lipat!). Latihan: temukan galat pada perhitungan P(2B(4) > 8) yang menulis z = 8/8 = 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum gerak Brown. Ruang subbab sebelumnya ("Menganggap lintasan dapat diturunkan") dan subbab berikutnya ("Lupa skala waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup variansi peubah acak non-Gaussian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganggap lintasan dapat diturunkan" sebagai bekal masuk; tanpa bekal itu, salah memasang varian kenaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa skala waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah memasang varian kenaikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Menganggap lintasan terdiferensialkan seperti fungsi biasa). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Lupa skala waktu dan mengira B(2t) = 2 B(t)) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Lupa skala waktu</h3></summary>
+  <summary><h3>C. Lupa skala waktu dan mengira B(2t) = 2 B(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa skala waktu secara tepat dalam rangkaian kesalahan umum gerak Brown. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa skala waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa konstanta pengali c tidak dapat keluar dari argumen waktu tanpa berubah menjadi √c.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa skala waktu dalam kesalahan umum gerak Brown</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dimensi hitung terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Identitas benar B(ct) =^d √c B(t).</li>
+    <li>Membandingkan variansi B(2t) = 2t vs 2B(t) = 4t.</li>
+    <li>Dampak kesalahan skala terhadap perhitungan harga atau risiko.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa skala waktu, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Unsur istilah yang menyusunnya (lupa skala waktu) diurai lebih dulu, sebab kekeliruan pada kesalahan umum gerak Brown umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penskalaan waktu sebesar faktor c hanya memperbesar simpangan baku sebesar √c, bukan c (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa skala waktu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa skala waktu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung Var kedua ruas. 2) Cocokkan Var(B(ct)) = ct terhadap Var(k B(t)) = k²t. 3) Selesaikan k = √c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum gerak Brown yang memuat lupa skala waktu: diketahui dan ditanyakan ditulis lebih dulu, pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF diterapkan pada lupa skala waktu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa skala waktu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa skala waktu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika sebuah klaim menyatakan risiko 4 tahun dua kali risiko 1 tahun: benar (√4 = 2). Jika dinyatakan empat kali risiko 1 tahun: salah besar karena keliru menggunakan skala linear. Latihan: perbaiki klaim 'SD(B(16)) = 16 · SD(B(1))'.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum gerak Brown dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah memasang varian kenaikan") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas proses self-similar umum dengan indeks Hurst lain.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memasang varian kenaikan" sebagai bekal masuk; tanpa bekal itu, lupa skala waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Salah memasang variansi dan simpangan baku). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Cara memperbaiki jawaban keliru secara sistematis) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Cara memperbaiki jawaban keliru secara sistematis</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum gerak Brown. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum gerak Brown.</p>
+  <p>Melatih perbaikan langkah demi langkah pada pengerjaan contoh yang memuat dua hingga tiga kekeliruan sekaligus.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum gerak Brown</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; kerangka kerja terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menemukan baris pertama yang menyimpang dari tabel sifat.</li>
+    <li>Mengganti asumsi bebas pada selang tumpang tindih dengan rumus kovariansi min(s, t).</li>
+    <li>Memverifikasi ulang tanda dan satuan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum gerak Brown, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Audit kesalahan paling efektif dimulai dengan mengecek asumsi kebebasan selang, kemudian mengecek akar kuadrat pada simpangan baku (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Tandai baris kesalahan pertama. 2) Tulis rujukan sifat yang dilanggar. 3) Hitung ulang seluruh baris di bawahnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pengerjaan keliru: 'Cov(B(3), B(5)) = 0 karena waktu berbeda.' Perbaikan: waktu berbeda tidak membuat B(3) dan B(5) bebas; keduanya berbagi segmen [0, 3], sehingga Cov(B(3), B(5)) = min(3, 5) = 3. Latihan: perbaiki klaim 'P(B(5) - B(2) > 3) = P(Z > 3/5)'.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum gerak Brown. Ruang subbab sebelumnya ("Lupa skala waktu") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup debugging kode perangkat lunak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa skala waktu" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada cara memperbaiki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum gerak Brown. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Lupa skala waktu dan mengira B(2t) = 2 B(t)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Mencatat hasil koreksi dalam daftar periksa ujian) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Mencatat hasil koreksi dalam daftar periksa ujian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum gerak Brown. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun lima poin cek cepat sebelum menyerahkan solusi soal gerak Brown.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum gerak Brown</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dimensi hitung terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Cek 1: apakah B(t) ~ N(x₀ + μt, σ²t)?</li>
+    <li>Cek 2: apakah membagi dengan σ√(t-s) bukan σ(t-s)?</li>
+    <li>Cek 3: apakah selang yang dikalikan benar-benar saling lepas?</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kesalahan umum gerak Brown umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Lima pemeriksaan cepat memangkas sebagian besar kesalahan hitung dasar pada proses Wiener pengantar (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Cek parameter normal. 2) Cek akar kuadrat di penyebut z. 3) Cek irisan selang. 4) Cek skala √c. 5) Cek 0 ≤ peluang ≤ 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Saat menerapkan daftar periksa pada soal P(B(10) - B(6) > 4): μ=0, σ=1, h=4, SD=√4=2, z=4/2=2 → P=0,0228. Semua 5 poin lulus. Latihan: terapkan 5 poin cek pada P(X(4) > 10) untuk X(t) = 2 + t + 2B(t).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum gerak Brown dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggantikan bukti matematis formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum gerak Brown untuk dipakai pada bab berikutnya, "Latihan sebaran posisi". Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Cara memperbaiki jawaban keliru secara sistematis). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 13: Latihan sebaran posisi dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -2943,275 +2139,197 @@
 <details>
 <summary><h2>Bab 13: Latihan sebaran posisi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui soal satu waktu; Soal dua waktu; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan sebaran posisi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini berisi kumpulan latihan terarah mengenai sebaran posisi satu waktu, dua waktu, dan gabungan dengan parameter drift/skala lengkap beserta kunci pembahasannya.</p>
 
   <details>
-  <summary><h3>A. Soal satu waktu</h3></summary>
+  <summary><h3>A. Soal satu waktu pada gerak Brown standar dan berparameter</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal satu waktu secara tepat dalam rangkaian latihan sebaran posisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal satu waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan soal peluang selang, ekor atas/bawah, dan kuantil untuk B(t) dan X(t) = x₀ + μt + σ B(t).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal satu waktu dalam latihan sebaran posisi</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dimensi hitung terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung peluang simetris |B(t)| ≤ a.</li>
+    <li>Menghitung kuantil ke-95% dan ke-99%.</li>
+    <li>Menangani parameter x₀, μ negatif, dan σ pecahan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal satu waktu sebagaimana dirumuskan pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Unsur istilah yang menyusunnya (soal satu waktu) diurai lebih dulu, sebab kekeliruan pada latihan sebaran posisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Seluruh soal satu waktu berujung pada evaluasi fungsi distribusi kumulatif normal baku Φ(z) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal satu waktu diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal satu waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Tentukan rata-rata dan SD. 2) Hitung skor z. 3) Baca Φ(z) dan tuliskan hasil 4 desimal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal satu waktu dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada soal satu waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal satu waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal satu waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk X(t) = 5 - 0,5t + 3B(t) pada t = 4, X(4) ~ N(3, 36) (SD = 6). Peluang P(X(4) > 9) = P(Z > 1) = 0,1587. Latihan: hitung (1) P(|B(16)| ≤ 8); (2) P(X(9) ≤ 0) untuk X(t) = 6 + 0,5t + 2B(t); (3) kuantil 95% bagi B(25).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan sebaran posisi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal dua waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup integrasi fungsi densitas non-normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal satu waktu meletakkan bekal bagi seluruh rangkaian latihan sebaran posisi. Ke depan, hasilnya diteruskan ke "Soal dua waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal satu waktu sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal satu waktu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan sebaran posisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 12: Kesalahan umum gerak Brown. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Soal dua waktu dengan kovariansi dan syarat) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal dua waktu</h3></summary>
+  <summary><h3>B. Soal dua waktu dengan kovariansi dan syarat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua waktu secara tepat dalam rangkaian latihan sebaran posisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal dua waktu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan soal peluang bersyarat B(t) | B(s) = x serta distribusi B(s) | B(t) = b (jembatan Brownian).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal dua waktu dalam latihan sebaran posisi</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; kerangka kerja terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Membedakan pengondisian ke depan (Markov) vs ke belakang (jembatan).</li>
+    <li>Menghitung ekspektasi dan variansi kombinasi linear aB(s) + bB(t).</li>
+    <li>Menghitung peluang kedua waktu bertanda sama.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal dua waktu sebagaimana dirumuskan pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Pembaca dikenalkan pada kosakata pokoknya — soal dua waktu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan sebaran posisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perhitungan dua waktu memanfaatkan struktur normal bivariat dengan kovariansi σ² min(s, t) (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal dua waktu diringkas oleh pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal dua waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Identifikasi apakah waktu yang diketahui lebih awal atau lebih akhir. 2) Gunakan sifat kenaikan bebas atau rumus jembatan. 3) Hitung peluang normal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal dua waktu dari awal sampai akhir: rumusan soal, penerapan pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian pada soal dua waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal dua waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal dua waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: diketahui B(9) = 6. Distribusi B(3) | B(9)=6 adalah N((3/9)×6, 3×6/9) = N(2, 2). Maka P(B(3) > 4 | B(9)=6) = P(Z > 2/√2) = P(Z > 1,414) ≈ 0,0786. Latihan: hitung (1) P(B(8) > 10 | B(4) = 6); (2) E[B(2) | B(10) = 15] dan Var(B(2) | B(10) = 15).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan sebaran posisi. Ruang subbab sebelumnya ("Soal satu waktu") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengondisian pada tiga atau lebih waktu tidak diulas di subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal satu waktu" sebagai bekal masuk; tanpa bekal itu, soal dua waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal dua waktu sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal dua waktu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan sebaran posisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Soal satu waktu pada gerak Brown standar dan berparameter). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Soal campuran melibatkan nilai mutlak dan eksponensial) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Soal campuran melibatkan nilai mutlak dan eksponensial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan sebaran posisi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggabungkan identitas MGF, nilai mutlak |B(t)|, dan transformasi penskalaan dalam satu paket latihan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan sebaran posisi</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dimensi hitung terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menghitung E[e^(a B(t))] dan Var(e^(a B(t))).</li>
+    <li>Menghitung E[|B(t)|] dan P(|B(t)| > c).</li>
+    <li>Menguji waktu t agar suatu ekspektasi mencapai target.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan sebaran posisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kombinasi MGF E[e^(θ B(t))] = e^(θ²t/2) dan fakta Var(Y) = E[Y²] - (E[Y])² menyelesaikan soal eksponensial secara eksak (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Evaluasi E[Y] = e^(a²t/2) dan E[Y²] = E[e^(2aB(t))] = e^(2a²t). 2) Kurangkan untuk memperoleh variansi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan sebaran posisi yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk Y = e^(0,5 B(4)): E[Y] = e^(0,5) ≈ 1,6487, E[Y²] = e^(2) ≈ 7,3891, sehingga Var(Y) = 7,3891 - 2,7183 = 4,6708. Latihan: hitung E[Y] dan Var(Y) untuk Y = e^(B(2)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan sebaran posisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal dua waktu") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup integrasi stokastik fungsi eksponensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua waktu" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Soal dua waktu dengan kovariansi dan syarat). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Pembahasan terperinci setiap soal latihan posisi) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Pembahasan terperinci setiap soal latihan posisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan sebaran posisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyajikan langkah lengkap dan kunci akhir bagi seluruh soal subbab A–C untuk audit mandiri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan sebaran posisi</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; kerangka kerja terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menulis nilai antara √t, SD, skor z, dan Φ(z).</li>
+    <li>Menunjukkan cara verifikasi cepat bahwa angka akhir masuk akal.</li>
+    <li>Menjelaskan sumber kesalahan umum pada tiap butir soal.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan sebaran posisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kunci pembahasan terperinci membantu pembaca memeriksa ketepatan aljabar sekaligus ketepatan pembacaan tabel normal (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Cocokkan parameter normal. 2) Cocokkan transformasi z. 3) Verifikasi hasil akhir hingga 4 desimal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan sebaran posisi yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kunci soal A(1): P(|B(16)| ≤ 8) = P(|Z| ≤ 8/4) = P(|Z| ≤ 2) = 0,9545. Kunci soal B(1): B(8)|B(4)=6 ~ N(6, 4), P(B(8) > 10) = P(Z > 2) = 0,0228. Latihan: selesaikan dan cocokkan pula kunci soal A(2) dan B(2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan sebaran posisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup penyelesaian berbantuan kode Python.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MGF turunan di nol memberi momen; jumlah bebas = produk MGF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Soal campuran melibatkan nilai mutlak dan eksponensial). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri skor baku untuk peluang ekor kecil) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri skor baku untuk peluang ekor kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian latihan sebaran posisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menelusuri lintasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih kepekaan membaca perbedaan antara z = 1,645 (5%), z = 1,96 (2,5%), dan z = 2,576 (0,5%) pada berbagai nilai t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam latihan sebaran posisi</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dimensi hitung terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menghitung ambang batas x = z_α √t.</li>
+    <li>Melihat betapa lambatnya ambang naik seiring t membesar.</li>
+    <li>Membandingkan ekor satu sisi vs dua sisi.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menelusuri lintasan sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — latihan menelusuri lintasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan sebaran posisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ambang batas ekstrem ekor atas berbanding lurus dengan nilai kritis z_α dan akar waktu √t (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menelusuri lintasan diringkas oleh pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menelusuri lintasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Pilih α (satu sisi atau dua sisi). 2) Ambil z_α yang sesuai. 3) Kalikan dengan √t.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menelusuri lintasan dari awal sampai akhir: rumusan soal, penerapan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi pada latihan menelusuri lintasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menelusuri lintasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menelusuri lintasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk peluang ekor atas 1% (z = 2,326): pada t = 1 ambangnya 2,326; pada t = 4 ambangnya 4,653; pada t = 100 ambangnya 23,26. Latihan: hitung ambang ekor dua sisi 1% (z = 2,576) untuk t = 9 dan t = 36.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan sebaran posisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi nilai ekstrem (Gumbel) tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menelusuri lintasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menelusuri lintasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan sebaran posisi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Pembahasan terperinci setiap soal latihan posisi). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (F. Memeriksa kenaikan dari selisih dua hasil posisi) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kenaikan</h3></summary>
+  <summary><h3>F. Memeriksa kenaikan dari selisih dua hasil posisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian latihan sebaran posisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kenaikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan nilai ekspektasi dan variansi posisi pada dua titik waktu untuk mengecek ulang sifat kenaikan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam latihan sebaran posisi</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); kerangka kerja terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Memastikan E[B(t)] - E[B(s)] = 0 dan E[X(t)] - E[X(s)] = μ(t-s).</li>
+    <li>Mengecek bahwa Var(B(t) - B(s)) = Var(B(t)) + Var(B(s)) - 2Cov(B(s), B(t)).</li>
+    <li>Mencocokkan kedua hasil.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kenaikan, dibaca persis dalam pakem cabang Probabilitas: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan sebaran posisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Rumus umum Var(A - B) = Var(A) + Var(B) - 2Cov(A, B) harus selalu mengembalikan nilai t - s saat A = B(t) dan B = B(s) (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kenaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kenaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Substitusi Var(B(t))=t, Var(B(s))=s, Cov=s (untuk s ≤ t). 2) Sederhanakan t + s - 2s = t - s.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan sebaran posisi yang memuat memeriksa kenaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas diterapkan pada memeriksa kenaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kenaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kenaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada s = 5, t = 12: t + s - 2s = 12 + 5 - 10 = 7 = t - s. Untuk σ = 3: 9(12) + 9(5) - 2(9)(5) = 108 + 45 - 90 = 63 = 9×7. Latihan: verifikasi identitas yang sama untuk s = 4, t = 10, σ = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan sebaran posisi. Ruang subbab sebelumnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memperluas ke tiga waktu berurutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri lintasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan sebaran posisi untuk dipakai pada bab berikutnya, "Latihan kenaikan". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (E. Latihan menelusuri skor baku untuk peluang ekor kecil). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 14: Latihan kenaikan dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -3220,226 +2338,165 @@
 <details>
 <summary><h2>Bab 14: Latihan kenaikan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui soal selang pendek; Soal selang panjang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan kenaikan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan latihan pada perhitungan probabilitas dan korelasi kenaikan pada selang pendek, selang panjang, dan selang tumpang tindih.</p>
 
   <details>
-  <summary><h3>A. Soal selang pendek</h3></summary>
+  <summary><h3>A. Soal selang pendek dan laju perubahan sesaat</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal selang pendek secara tepat dalam rangkaian latihan kenaikan. Pada akhir subbab, pembaca sanggup membedakan soal selang pendek dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan kenaikan.</p>
+  <p>Menghitung peluang dan simpangan baku kenaikan pada selang kecil h = 0,01 hingga h = 0,25.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal selang pendek dalam latihan kenaikan</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dimensi hitung terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Melihat bahwa pada h = 0,01, √h = 0,1 sepuluh kali lebih besar daripada h.</li>
+    <li>Menghitung P(|B(t+0,01) - B(t)| > 0,05).</li>
+    <li>Membandingkan perubahan drift μh vs fluktuasi σ√h.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal selang pendek, dibaca persis dalam pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Pembaca dikenalkan pada kosakata pokoknya — soal selang pendek — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan kenaikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada selang pendek h menuju nol, simpangan baku √h selalu mengalahkan panjang selang h sehingga perubahan acak tampak sangat tajam (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal selang pendek.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal selang pendek, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung √h dengan cermat (ingat √0,01 = 0,1 bukan 0,01). 2) Hitung z = batas / √h. 3) Evaluasi peluang normal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan kenaikan yang memuat soal selang pendek: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil diterapkan pada soal selang pendek baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal selang pendek diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal selang pendek, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk h = 0,01 (√h = 0,1): P(|ΔB| > 0,05) = P(|Z| > 0,5) = 2(1 - 0,6915) = 0,6170 (sangat besar!). Untuk fungsi linier f(t) = t, perubahan hanya 0,01. Latihan: hitung P(|ΔB| > 0,1) pada h = 0,0025 dan h = 0,04.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan kenaikan. Ruang subbab berikutnya ("Soal selang panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas diskretisasi Euler-Maruyama SDE (dibahas singkat pada simulasi Bab 17).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal selang pendek meletakkan bekal bagi seluruh rangkaian latihan kenaikan. Ke depan, hasilnya diteruskan ke "Soal selang panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal selang pendek ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 13: Latihan sebaran posisi. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Soal selang panjang dan dominasi tren) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal selang panjang</h3></summary>
+  <summary><h3>B. Soal selang panjang dan dominasi tren</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal selang panjang secara tepat dalam rangkaian latihan kenaikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal selang panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis kenaikan pada horizon panjang h = 16 hingga h = 100 dengan maupun tanpa geseran μ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal selang panjang dalam latihan kenaikan</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; kerangka kerja terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menghitung peluang X(t+h) - X(t) > 0 pada horizon besar.</li>
+    <li>Mengukur rasio standar deviasi terhadap rata-rata geseran (CV = σ/(|μ|√h)).</li>
+    <li>Menjelaskan fenomena stabilitas tanda arah pada horizon panjang.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal selang panjang, dibaca persis dalam pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Unsur istilah yang menyusunnya (soal selang panjang) diurai lebih dulu, sebab kekeliruan pada latihan kenaikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk gerak Brown bergeseran positif μ > 0, koefisien variasi kenaikan CV = σ/(μ√h) turun menuju nol saat h → ∞ (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal selang panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal selang panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung rata-rata μh dan SD = σ√h. 2) Hitung P(ΔX > 0) = Φ(μ√h/σ). 3) Hitung CV = σ/(μ√h).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan kenaikan yang memuat soal selang panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada soal selang panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal selang panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal selang panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk μ = 0,2 dan σ = 1: pada h = 25, μh = 5, SD = 5, CV = 1,0, P(ΔX > 0) = Φ(1) = 0,8413. Pada h = 100, μh = 20, SD = 10, CV = 0,5, P(ΔX > 0) = Φ(2) = 0,9772. Latihan: hitung h agar P(ΔX > 0) = 0,99 untuk μ = 0,25 dan σ = 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan kenaikan. Ruang subbab sebelumnya ("Soal selang pendek") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup uji tren Mann-Kendall.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal selang pendek" sebagai bekal masuk; tanpa bekal itu, soal selang panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal selang panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Soal selang pendek dan laju perubahan sesaat). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Soal campuran kenaikan bebas dan beririsan) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Soal campuran kenaikan bebas dan beririsan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan kenaikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyelesaikan kombinasi soal peluang gabungan bebas sekaligus kovariansi kenaikan yang tumpang tindih.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan kenaikan</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dimensi hitung terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menguji apakah dua selang beririsan sebelum mengalikan peluang.</li>
+    <li>Menghitung Cov(Δ₁, Δ₂) = σ² |[t₁,t₂] ∩ [t₃,t₄]|.</li>
+    <li>Menghitung korelasi ρ dan variansi selisih Δ₂ - Δ₁.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan kenaikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bila dua selang beririsan sepanjang L > 0, maka Var(Δ₁ - Δ₂) = σ²(h₁ + h₂ - 2L) lebih kecil dari penjumlahan variansi bebas (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Cari panjang irisan L. 2) Hitung Cov = σ² L. 3) Gunakan Var(Δ₁ ± Δ₂) = Var(Δ₁) + Var(Δ₂) ± 2Cov.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk Δ₁ = B(5) - B(1) (h₁ = 4) dan Δ₂ = B(7) - B(3) (h₂ = 4), irisannya [3, 5] berpanjang L = 2. Jadi Cov = 2, ρ = 2/4 = 0,5, Var(Δ₁ + Δ₂) = 4 + 4 + 4 = 12, dan Var(Δ₁ - Δ₂) = 4 + 4 - 4 = 4. Latihan: hitung Var(Δ₁ - Δ₂) untuk [0, 6] dan [2, 10] dengan σ = 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan kenaikan. Ruang subbab sebelumnya ("Soal selang panjang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas korelasi autokorelasi lag pada data riil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal selang panjang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Soal selang panjang dan dominasi tren). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Pembahasan lengkap seluruh soal kenaikan) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Pembahasan lengkap seluruh soal kenaikan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan kenaikan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menampilkan verifikasi langkah demi langkah untuk subbab A–C termasuk pengecekan lewat dekomposisi selang lepas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan kenaikan</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; kerangka kerja terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menulis ulang selang beririsan menjadi potongan saling lepas untuk memverifikasi hasil rumus.</li>
+    <li>Memastikan tidak ada kekeliruan akar pada selang desimal.</li>
+    <li>Mencantumkan ringkasan skor akhir.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan kenaikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pembuktian ulang memakai dekomposisi potongan saling lepas memastikan rumus irisan bebas dari salah batas (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Pecah Δ₁ dan Δ₂ atas subselang lepas. 2) Kurangkan secara aljabar. 3) Jumlahkan variansi potongan yang tersisa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada contoh subbab C: Δ₁ - Δ₂ = (B(3)-B(1)) - (B(7)-B(5)), karena potongan tengah B(5)-B(3) saling meniadakan. Variansi langsung = 2 + 2 = 4 (cocok persis dengan rumus irisan). Latihan: lakukan verifikasi serupa untuk latihan [0, 6] dan [2, 10].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan kenaikan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas visualisasi diagram garis selang otomatis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Soal campuran kenaikan bebas dan beririsan). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Memeriksa kenaikan melalui batas peluang maksimum) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kenaikan</h3></summary>
+  <summary><h3>E. Memeriksa kenaikan melalui batas peluang maksimum</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian latihan kenaikan. Pada akhir subbab, pembaca sanggup membedakan memeriksa kenaikan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan kenaikan.</p>
+  <p>Menguji kewajaran hasil peluang kenaikan terhadap batas simetri dan batas Chebyshev.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam latihan kenaikan</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dimensi hitung terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengecek P(|ΔB| ≥ k√h) ≤ 1/k².</li>
+    <li>Memastikan peluang kenaikan negatif sama dengan peluang kenaikan positif untuk drift nol.</li>
+    <li>Mendeteksi salah tanda z pada soal drift negatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kenaikan dipahami mengikuti pakem cabang Probabilitas — Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan kenaikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketaksamaan Chebyshev memberi batas atas cepat yang selalu lebih besar daripada peluang normal eksak (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kenaikan bertumpu pada pakem cabang ini: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kenaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung nilai k = batas / SD. 2) Bandingkan hasil normal eksak 2(1 - Φ(k)) terhadap batas Chebyshev 1/k².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan kenaikan diambil kasus yang memuat memeriksa kenaikan, lalu memeriksa kenaikan dikerjakan mengikuti pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kenaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kenaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada k = 2, peluang normal eksak 0,0455 jauh di bawah batas Chebyshev 1/4 = 0,25. Jika seorang siswa memperoleh 0,30, pasti ada kesalahan hitung. Latihan: cek k = 3 antara nilai normal eksak dan batas Chebyshev.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan kenaikan. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas Chernoff tajam dibahas sekilas di mata kuliah probabilitas lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan kenaikan untuk dipakai pada bab berikutnya, "Soal cerita harga saham sederhana". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan latihan kenaikan dengan pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Pembahasan lengkap seluruh soal kenaikan). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 15: Soal cerita harga saham sederhana dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -3448,232 +2505,165 @@
 <details>
 <summary><h2>Bab 15: Soal cerita harga saham sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui membaca data; Menyusun model; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita harga saham sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan masalah pemodelan harga aset sederhana ke dalam gerak Brown geometrik (GBM) tingkat pengantar tanpa menurunkan persamaan diferensial parsial Black-Scholes.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Membaca data harga awal, return, dan volatilitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita harga saham sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengekstrak parameter S(0), rata-rata log-return μ_g, volatilitas tahunan σ, dan horizon waktu T dalam satuan tahun.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita harga saham sederhana</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dimensi hitung terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengonversi horizon bulan atau hari bursa ke pecahan tahun T.</li>
+    <li>Membedakan drift ekspektasi μ terhadap drift logaritmik μ_g = μ - σ²/2.</li>
+    <li>Mengecek satuan tahunan dari σ.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita harga saham sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada gerak Brown geometrik S(t) = S(0) exp((μ - σ²/2)t + σ B(t)), parameter σ adalah volatilitas tahunan dan μ adalah laju return ekspektasian tahunan (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Ubah horizon waktu menjadi T tahun. 2) Hitung drift logaritmik μ_g = μ - σ²/2. 3) Tulis sebaran ln(S(T)/S(0)) ~ N(μ_g T, σ² T).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita harga saham sederhana yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Saham berharga S(0) = 1.000 dengan μ = 0,10/tahun dan σ = 0,20/tahun selama 6 bulan (T = 0,5). Maka μ_g = 0,10 - 0,04/2 = 0,08, rata-rata log-return = 0,08×0,5 = 0,04, dan SD = 0,20×√0,5 ≈ 0,1414. Latihan: hitung rata-rata dan SD log-return untuk S(0) = 500, μ = 0,12, σ = 0,30 selama 3 bulan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita harga saham sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kalibrasi volatilitas tersirat dari pasar opsi berada di luar cakupan S1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita harga saham sederhana. Ke depan, hasilnya diteruskan ke "Menyusun model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 14: Latihan kenaikan. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Menyusun model return logaritmik dan sebaran S(T)) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun model</h3></summary>
+  <summary><h3>B. Menyusun model return logaritmik dan sebaran S(T)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun model secara tepat dalam rangkaian soal cerita harga saham sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan bentuk distribusi lognormal bagi S(T) serta membedakan rata-rata, median, dan modus harga di masa depan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun model dalam soal cerita harga saham sederhana</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; kerangka kerja terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Median S(T) = S(0) exp(μ_g T).</li>
+    <li>Rata-rata E[S(T)] = S(0) exp(μ T).</li>
+    <li>Mengapa selang prediksi tidak simetris di sekitar S(0).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun model dipahami mengikuti pakem cabang Probabilitas — rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Pembaca dikenalkan pada kosakata pokoknya — menyusun model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita harga saham sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena ln(S(T)/S(0)) berdistribusi normal, maka S(T) berdistribusi lognormal yang miring ke kanan dengan rata-rata lebih besar dari median (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun model bertumpu pada pakem cabang ini: PMF jumlah satu, harapan E(X) = jumlah x p(x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung median = S(0)e^(μ_g T). 2) Hitung rata-rata = S(0)e^(μT). 3) Hitung batas 95% sebagai S(0)e^(μ_g T ± 1,96 σ√T).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita harga saham sederhana diambil kasus yang memuat menyusun model, lalu menyusun model dikerjakan mengikuti pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk data subbab A (S(0)=1.000, μ=0,10, μ_g=0,08, σ=0,20, T=0,5): median = 1.000 e^(0,04) ≈ 1.040,8; rata-rata = 1.000 e^(0,05) ≈ 1.051,3; batas 95% adalah [1.000 e^(0,04 - 0,277), 1.000 e^(0,04 + 0,277)] ≈ [789,0, 1.373,0]. Latihan: hitung median, rata-rata, dan pita 95% pada T = 1 tahun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita harga saham sederhana. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model volatilitas stokastik Heston atau GARCH.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan soal cerita harga saham sederhana dengan pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun model, kekeliruan khas pembaca adalah tertukar antara menyusun model dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Membaca data harga awal, return, dan volatilitas). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menghitung peluang harga melampaui target atau rugi) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
+  <summary><h3>C. Menghitung peluang harga melampaui target atau rugi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita harga saham sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengubah pertidaksamaan harga S(T) > K menjadi pertidaksamaan log-return normal untuk memperoleh peluangnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam soal cerita harga saham sederhana</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Transformasi ln(S(T)/S(0)) > ln(K/S(0)).</li>
+    <li>Menghitung peluang keuntungan di atas ambang K.</li>
+    <li>Menghitung peluang rugi di bawah tingkat batas bawah L.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Probabilitas — aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada soal cerita harga saham sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Peluang S(T) melebihi ambang K positif adalah P(Z > (ln(K/S(0)) - μ_g T)/(σ√T)) (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung rasio logaritmik ln(K/S(0)). 2) Kurangkan dengan μ_g T dan bagi dengan σ√T. 3) Evaluasi 1 - Φ(z).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita harga saham sederhana diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada saham subbab A, peluang harga naik melewati K = 1.200 dalam 0,5 tahun: ln(1,2) ≈ 0,1823, z = (0,1823 - 0,04)/0,1414 ≈ 1,006, sehingga P(S(0,5) > 1.200) = 1 - Φ(1,006) ≈ 0,1572 (15,7%). Latihan: hitung peluang harga turun di bawah 900 dalam 0,5 tahun.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita harga saham sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun model") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung harga opsi call/put dengan formula Black-Scholes lengkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun model" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan soal cerita harga saham sederhana dengan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Menyusun model return logaritmik dan sebaran S(T)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Menyimpulkan keterbatasan model harga Brownian) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Menyimpulkan keterbatasan model harga Brownian</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita harga saham sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan secara kritis mengapa gerak Brown geometrik hanya merupakan aproksimasi awal bagi harga saham nyata.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita harga saham sederhana</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; kerangka kerja terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengabaikan lompatan harga saat pengumuman berita besar.</li>
+    <li>Mengasumsikan volatilitas konstan sepanjang waktu.</li>
+    <li>Tidak menangkap klaster volatilitas dan ekor gemuk.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Probabilitas — MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita harga saham sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Model GBM memberikan kerangka kuantitatif pertama yang bersih namun harus diperiksa kewajarannya terhadap risiko ekor ekstrem (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Identifikasi tiga asumsi GBM yang diuji. 2) Catat risiko bila volatilitas sesungguhnya lebih tinggi dari asumsi. 3) Berikan peringatan kehati-hatian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita harga saham sederhana diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika volatilitas nyata melonjak dari 20% menjadi 40% saat krisis, skor z ke bawah 900 dalam 0,5 tahun membesar separuh dan peluang rugi meningkat tajam. Latihan: hitung kembali peluang S(0,5) < 900 bila σ = 0,40 (μ tetap 0,10).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita harga saham sederhana. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis manajemen risiko VaR dan Expected Shortfall lanjut berada di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan soal cerita harga saham sederhana dengan pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menghitung peluang harga melampaui target atau rugi). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Mencatat hasil proyeksi harga saham) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Mencatat hasil proyeksi harga saham</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita harga saham sederhana. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita harga saham sederhana.</p>
+  <p>Merangkum seluruh asumsi input, nilai rata-rata, median, pita 95%, dan peluang target dalam satu lembar catatan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam soal cerita harga saham sederhana</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menyatukan angka dalam format mata uang konsisten.</li>
+    <li>Memisahkan secara tegas hasil ekspektasi vs hasil median.</li>
+    <li>Menambahkan catatan keterbatasan model.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita harga saham sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pencatatan lengkap mencegah salah tafsir antara nilai harapan E[S(T)] dan hasil tipikal median (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Tulis input S(0), μ, σ, T. 2) Catat μ_g, rata-rata, median, pita 95%. 3) Cantumkan peluang target utama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita harga saham sederhana yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ringkasan saham subbab A (T = 0,5 tahun): E[S] = 1.051,3; Median = 1.040,8; Pita 95% = [789,0; 1.373,0]; P(S > 1.200) = 15,7%. Latihan: susun catatan ringkas serupa untuk saham S(0) = 2.000, μ = 0,08, σ = 0,25, T = 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita harga saham sederhana. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukan merupakan rekomendasi investasi keuangan nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita harga saham sederhana untuk dipakai pada bab berikutnya, "Menaksir peluang melewati batas". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Menyimpulkan keterbatasan model harga Brownian). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 16: Menaksir peluang melewati batas dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -3682,275 +2672,197 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang melewati batas</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir peluang melewati batas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas prinsip refleksi (reflection principle) untuk menentukan distribusi maksimum M(t) = max_{0≤s≤t} B(s), peluang menyentuh level a > 0 sebelum waktu t, dan distribusi waktu henti pertama T_a.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Contoh pembanding P(M(t) ≥ a) = 2 P(B(t) ≥ a)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir peluang melewati batas. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir peluang melewati batas.</p>
+  <p>Menerapkan prinsip refleksi untuk menghitung peluang gerak Brown standar pernah menyentuh ambang a > 0 dalam selang [0, t].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir peluang melewati batas</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Intuisi cerminan lintasan setelah waktu sentuh pertama T_a.</li>
+    <li>Rumus tepat P(M(t) ≥ a) = 2 P(B(t) ≥ a) = 2(1 - Φ(a/√t)).</li>
+    <li>Perbandingan dengan peluang posisi akhir P(B(t) ≥ a) (selalu tepat dua kali lipatnya!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir peluang melewati batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menurut prinsip refleksi, untuk setiap a positif dan t positif berlaku P(max_{0≤s≤t} B(s) ≥ a) = 2 P(B(t) ≥ a) = 2(1 - Φ(a/√t)) (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Pastikan a positif dan titik awal B(0) = 0. 2) Hitung z = a/√t. 3) Hitung 2(1 - Φ(z)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir peluang melewati batas yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk a = 2 dan t = 4 (√t = 2): z = 1,0. Peluang berakhir di atas 2 adalah P(B(4) ≥ 2) = 0,1587, sedangkan peluang pernah menyentuh 2 sepanjang [0, 4] tepat dua kali lipatnya: P(M(4) ≥ 2) = 0,3173. Latihan: hitung P(M(9) ≥ 4,5) dan bandingkan dengan P(B(9) ≥ 4,5).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir peluang melewati batas. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian formal prinsip refleksi melalui sifat Markov kuat penuh berada di jenjang S2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir peluang melewati batas. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 15: Soal cerita harga saham sederhana. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa kewajaran peluang waktu henti pertama T_a) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Memeriksa kewajaran peluang waktu henti pertama T_a</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir peluang melewati batas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghubungkan kejadian {T_a ≤ t} dengan {M(t) ≥ a} untuk memahami sifat unik T_a: pasti terjadi tetapi rata-ratanya tak hingga!</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir peluang melewati batas</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; kerangka kerja terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Identitas {T_a ≤ t} = {M(t) ≥ a} sehingga F_{T_a}(t) = 2(1 - Φ(a/√t)).</li>
+    <li>Bukti bahwa lim P(T_a ≤ t) = 1 saat t → ∞ (pasti menyentuh level a).</li>
+    <li>Bukti kualitatif bahwa E[T_a] = ∞ karena ekor densitas turun sebagai t^(-3/2).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir peluang melewati batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Waktu henti pertama T_a = inf{t ≥ 0 : B(t) = a} (a > 0) berdistribusi pasti berhingga (P(T_a berhingga) = 1) namun memiliki nilai harapan E[T_a] = ∞ (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Evaluasi P(T_a ≤ t) = 2(1 - Φ(a/√t)). 2) Hitung median waktu sentuh saat 1 - Φ(a/√t) = 0,25 ⇒ z = 0,6745 ⇒ t_med ≈ (a/0,6745)².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk a = 1: median waktu menyentuh 1 adalah t_med ≈ (1/0,6745)² ≈ 2,198. Pada t = 100, P(T_1 ≤ 100) = 2(1 - Φ(0,1)) ≈ 0,9203 (masih ada 8% peluang belum sampai 1!). Latihan: hitung median waktu menyentuh a = 2 dan peluang P(T_2 ≤ 16).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir peluang melewati batas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan fungsi densitas inverse Gaussian untuk kasus dengan drift μ > 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kewajaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir peluang melewati batas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh pembanding P(M(t) ≥ a) = 2 P(B(t) ≥ a)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan peluang keluar dari dua batas [-a, b]) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan peluang keluar dari dua batas [-a, b]</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir peluang melewati batas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan sifat adil (ekspektasi tetap) gerak Brown untuk menghitung peluang menyentuh batas atas b sebelum batas bawah -a.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir peluang melewati batas</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus tepat P(T_b < T_{-a}) = a / (a + b) untuk a, b positif.</li>
+    <li>Rumus ekspektasi waktu keluar E[T_{-a, b}] = a · b.</li>
+    <li>Perbandingan dengan kasus batas tunggal (rata-rata tak hingga vs berhingga!).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir peluang melewati batas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk dua batas -a dan b dengan a, b positif, peluang menyentuh b lebih dulu adalah a/(a+b) dan ekspektasi waktu keluar pertama adalah E[T] = ab (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Pastikan B(0) = 0 berada di dalam (-a, b). 2) Hitung P(atas dulu) = a/(a+b). 3) Hitung E[T] = ab.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ambil batas bawah -2 (a = 2) dan batas atas +6 (b = 6). Peluang menyentuh +6 dulu adalah 2/(2+6) = 0,25; peluang menyentuh -2 dulu adalah 0,75. Rata-rata waktu sampai salah satu batas tersentuh adalah E[T] = 2 × 6 = 12 satuan waktu. Latihan: hitung peluang dan rata-rata waktu keluar untuk selang [-3, 5].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir peluang melewati batas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti menggunakan teorema henti opsional martingale kontinu diulas di jenjang S2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa kewajaran peluang waktu henti pertama T_a). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil perbandingan batas tunggal dan dua batas) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil perbandingan batas tunggal dan dua batas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir peluang melewati batas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyajikan ringkasan kontras antara waktu henti satu batas (E[T] = ∞) dan dua batas (E[T] = ab).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir peluang melewati batas</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menyatukan rumus peluang dan nilai harapan pada satu tabel.</li>
+    <li>Mencatat nilai median t_med untuk batas tunggal.</li>
+    <li>Memberi contoh numerik berdampingan.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir peluang melewati batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kehadiran batas penahan di kedua sisi mengubah waktu keluar dari rata-rata tak hingga menjadi berhingga tepat sebesar ab (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Bandingkan P(T < ∞) = 1 di kedua kasus. 2) Catat E[T_a] = ∞ vs E[T_{-a,b}] = ab. 3) Tambahkan nilai median bila perlu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir peluang melewati batas yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk a = 2, b = 2: E[T_{-2, 2}] = 4 satuan waktu dan peluang atas/bawah sama (0,5). Bila batas bawah dihapus (a → ∞), rata-rata waktu ke +2 melonjak menjadi ∞ meski mediannya tetap ≈ 8,79. Latihan: buat perbandingan serupa untuk batas [-1, 4].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir peluang melewati batas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas batas bergerak yang bergantung waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menelusuri lintasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan peluang keluar dari dua batas [-a, b]). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Latihan menelusuri peluang melewati batas dengan simetri) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menelusuri lintasan</h3></summary>
+  <summary><h3>E. Latihan menelusuri peluang melewati batas dengan simetri</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menelusuri lintasan secara tepat dalam rangkaian menaksir peluang melewati batas. Pada akhir subbab, pembaca sanggup membedakan latihan menelusuri lintasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir peluang melewati batas.</p>
+  <p>Menghitung peluang menyentuh batas negatif -c dengan memanfaatkan simetri -B(t) =^d B(t).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menelusuri lintasan dalam menaksir peluang melewati batas</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengubah P(min_{0≤s≤t} B(s) ≤ -c) menjadi P(max_{0≤s≤t} B(s) ≥ c).</li>
+    <li>Menggabungkan titik awal B(0) = x₀ untuk ambang M > x₀.</li>
+    <li>Menghitung selisih jarak a = |M - x₀|.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menelusuri lintasan, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — latihan menelusuri lintasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir peluang melewati batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena sifat simetri -B(t) =^d B(t), distribusi minimum negatif gerak Brown identik dengan negatif dari distribusi maksimumnya (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menelusuri lintasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menelusuri lintasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung jarak a = |ambang - x₀|. 2) Hitung z = a/√t. 3) Evaluasi 2(1 - Φ(z)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir peluang melewati batas yang memuat latihan menelusuri lintasan: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian diterapkan pada latihan menelusuri lintasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menelusuri lintasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menelusuri lintasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dimulai dari x₀ = 10, peluang gerak Brown standar pernah turun ke level 7 dalam selang [0, 9] memiliki jarak a = |7 - 10| = 3, sehingga z = 3/3 = 1,0 dan peluang = 2(1 - Φ(1)) = 0,3173. Latihan: hitung peluang mulai dari x₀ = 5 pernah menyentuh level 11 dalam selang [0, 16].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir peluang melewati batas. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas peluang melewati batas pada gerak Brown dengan drift non-nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menelusuri lintasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menelusuri lintasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MGF turunan di nol memberi momen; jumlah bebas = produk MGF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil perbandingan batas tunggal dan dua batas). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (F. Memeriksa kenaikan nilai maksimum terhadap waktu) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kenaikan</h3></summary>
+  <summary><h3>F. Memeriksa kenaikan nilai maksimum terhadap waktu</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian menaksir peluang melewati batas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kenaikan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengamati bagaimana median dan rata-rata maksimum E[M(t)] = √(2t/π) tumbuh seiring √t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam menaksir peluang melewati batas</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Identitas M(t) =^d |B(t)| sehingga E[M(t)] = √(2t/π) dan Var(M(t)) = (1 - 2/π)t.</li>
+    <li>Membandingkan rata-rata maksimum terhadap rata-rata posisi akhir (0).</li>
+    <li>Menjelaskan bahwa rentang M(t) - m(t) tumbuh pula sebesar √t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kenaikan dipahami mengikuti pakem cabang Probabilitas — Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kenaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir peluang melewati batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Distribusi maksimum berjalan M(t) tepat sama dengan distribusi nilai mutlak |B(t)|, sehingga E[M(t)] = √(2t/π) ≈ 0,7979 √t (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kenaikan bertumpu pada pakem cabang ini: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kenaikan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1) Hitung √t. 2) Kalikan 0,7979 untuk E[M(t)] dan 0,6745 untuk median M(t).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir peluang melewati batas diambil kasus yang memuat memeriksa kenaikan, lalu memeriksa kenaikan dikerjakan mengikuti pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kenaikan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kenaikan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada t = 16 (√t = 4): E[M(16)] ≈ 4 × 0,7979 = 3,192, dan SD(M(16)) = 4 × √(1 - 2/π) ≈ 4 × 0,6028 = 2,411. Latihan: hitung E[M(25)] dan SD(M(25)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir peluang melewati batas. Ruang subbab sebelumnya ("Latihan menelusuri lintasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distribusi bersama (M(t), B(t)) hanya dikutip bila dibutuhkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menelusuri lintasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir peluang melewati batas untuk dipakai pada bab berikutnya, "Gerak Brown dan simulasi lintasan". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan menaksir peluang melewati batas dengan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kenaikan, kekeliruan khas pembaca adalah tertukar antara memeriksa kenaikan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (E. Latihan menelusuri peluang melewati batas dengan simetri). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 17: Gerak Brown dan simulasi lintasan dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -3959,229 +2871,165 @@
 <details>
 <summary><h2>Bab 17: Gerak Brown dan simulasi lintasan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gerak Brown dan simulasi lintasan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan prosedur algoritma diskretisasi waktu untuk membangkitkan lintasan sampel gerak Brown secara akurat di komputer menggunakan generator bilangan acak normal baku.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Contoh skema langkah diskret Euler untuk B(t)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gerak Brown dan simulasi lintasan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gerak Brown dan simulasi lintasan.</p>
+  <p>Menyusun algoritma rekursif B(t_{k+1}) = B(t_k) + √Δt · Z_k pada grid seragam [0, T].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam gerak Brown dan simulasi lintasan</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Memilih jumlah langkah N sehingga Δt = T/N.</li>
+    <li>Membangkitkan N peubah normal baku saling bebas Z_1, ..., Z_N.</li>
+    <li>Menjumlahkan secara kumulatif dari B(0) = 0.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gerak Brown dan simulasi lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Skema eksak pada grid diskret t_k = kΔt membangkitkan kenaikan saling bebas B(t_{k+1}) - B(t_k) = √Δt · Z_k dengan Z_k ~ i.i.d. N(0, 1) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Set B_0 = 0 dan Δt = T/N. 2) Untuk k = 0 sampai N-1, bangkitkan Z_k ~ N(0, 1). 3) Hitung B_{k+1} = B_k + √Δt · Z_k.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk T = 1 dan N = 4 (Δt = 0,25, √Δt = 0,5), misal terambil Z = (+0,8, -1,2, +0,4, +1,0). Maka lintasan: B(0)=0, B(0,25)=+0,4, B(0,50)=-0,2, B(0,75)=0,0, B(1,00)=+0,5. Latihan: hitung lintasan serupa untuk T = 2, N = 4, dan Z = (-0,5, +1,5, -1,0, +0,2).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gerak Brown dan simulasi lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Skema diskretisasi kuat/lemah untuk SDE nonlinear tidak dibahas di buku pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian gerak Brown dan simulasi lintasan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gerak Brown dan simulasi lintasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 16: Menaksir peluang melewati batas. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Memeriksa galat sampel Monte Carlo dari M lintasan) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa galat sampel Monte Carlo dari M lintasan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gerak Brown dan simulasi lintasan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung galat baku rata-rata sampel dan menguji apakah hasil simulasi sesuai dengan teori E[B(T)] = 0 dan Var(B(T)) = T.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gerak Brown dan simulasi lintasan</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; kerangka kerja terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Galat baku rata-rata sampel SE = SD / √M = √(T/M).</li>
+    <li>Mengapa memperkecil SE sepuluh kali lipat butuh 100 kali lebih banyak lintasan M.</li>
+    <li>Pengujian variansi sampel terhadap nilai teoretis T.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gerak Brown dan simulasi lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada simulasi Monte Carlo sebanyak M lintasan bebas, galat baku taksiran rata-rata menurun dengan laju 1/√M (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Hitung rata-rata sampel B̄(T) dan simpangan baku sampel s. 2) Hitung SE = s/√M. 3) Cek apakah nilai teoretis berada dalam B̄ ± 2 SE.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gerak Brown dan simulasi lintasan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Simulasi M = 400 lintasan B(4) (SD teori = 2) memberi galat baku SE = 2/√400 = 0,10. Jika teramati B̄(4) = 0,14, maka |0,14 - 0|/0,10 = 1,4 ≤ 2 (konsisten dengan teori!). Latihan: hitung M minimum agar galat baku taksiran E[B(9)] tidak melebihi 0,05.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gerak Brown dan simulasi lintasan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik reduksi variansi lanjut seperti antithetic variates atau control variates disinggung sangat singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Contoh skema langkah diskret Euler untuk B(t)). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan kapan resolusi Δt cukup kecil) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan kapan resolusi Δt cukup kecil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gerak Brown dan simulasi lintasan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gerak Brown dan simulasi lintasan.</p>
+  <p>Mendeteksi bias diskretisasi saat menaksir peluang melewati batas (M(T) ≥ a) hanya dari titik grid diskret.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gerak Brown dan simulasi lintasan</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Nilai maksimum pada grid diskret selalu ≤ maksimum kontinu sebenarnya.</li>
+    <li>Bias ke bawah pada P(M_diskret ≥ a) berkurang saat Δt diperkecil.</li>
+    <li>Rekomendasi praktis menggunakan koreksi jembatan Brownian bila perlu.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gerak Brown dan simulasi lintasan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Mengamati proses hanya pada titik diskret berjarak Δt dapat melewatkan pelanggaran batas yang terjadi di antara dua titik waktu berurutan (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Bandingkan peluang empiris menyentuh batas pada Δt₁ dan Δt₁/4. 2) Periksa apakah hasilnya mendekati rumus refleksi 2(1 - Φ(a/√T)).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gerak Brown dan simulasi lintasan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk T = 1, a = 1, nilai eksak refleksi adalah 2(1 - Φ(1)) = 0,3173. Pada N = 10 langkah diskret, hasil simulasi biasanya terlalu rendah (sekitar 0,22–0,25) karena banyak lintasan melewati 1 di antara grid lalu turun kembali. Pada N = 1.000, hasil mendekati 0,31. Latihan: jelaskan mengapa bias selalu mengarah ke bawah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gerak Brown dan simulasi lintasan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus lengkap koreksi jembatan Brownian untuk penghitungan probabilitas melewati batas berada di tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Memeriksa galat sampel Monte Carlo dari M lintasan). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Mencatat hasil simulasi dan seed reproduksibilitas) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mencatat hasil simulasi dan seed reproduksibilitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian gerak Brown dan simulasi lintasan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membakukan pencatatan parameter simulasi (T, N, Δt, M, seed, ringkasan statistik) agar eksperimen dapat diulang persis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam gerak Brown dan simulasi lintasan</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; kerangka kerja terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mencatat nilai seed generator acak.</li>
+    <li>Menyandingkan metrik simulasi vs nilai teoretis.</li>
+    <li>Menyertakan persentase selisih relatif.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gerak Brown dan simulasi lintasan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Reproduksibilitas eksperimen numerik menuntut pencatatan lengkap parameter grid (T, N), jumlah ulangan M, dan seed bilangan acak (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Catat T, N, Δt, M, dan seed. 2) Catat E_sim, Var_sim, Q_sim. 3) Bandingkan dengan nilai eksak 0, T, dan T.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gerak Brown dan simulasi lintasan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh catatan: T=2, N=200 (Δt=0,01), M=1.000, hasil rata-rata 0,04 (teori 0), variansi sampel 1,96 (teori 2,00, selisih -2%), rata-rata variasi kuadratik 2,01 (teori 2,00, selisih +0,5%). Latihan: buat format catatan uji untuk simulasi X(t) = 1 + 0,5t + 2B(t).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gerak Brown dan simulasi lintasan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kenaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup optimasi pemrograman paralel GPU.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan kapan resolusi Δt cukup kecil). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Memeriksa kenaikan variasi kuadratik hasil simulasi) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kenaikan</h3></summary>
+  <summary><h3>E. Memeriksa kenaikan variasi kuadratik hasil simulasi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan secara tepat dalam rangkaian gerak Brown dan simulasi lintasan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kenaikan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memverifikasi kebenaran generator gerak Brown dengan memeriksa apakah rata-rata Σ (ΔB_k)² mendekati T.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan dalam gerak Brown dan simulasi lintasan</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Cek satu lintasan acak memiliki Q_N ≈ T saat N besar.</li>
+    <li>Cek deviasi SD(Q_N) = T√(2/N).</li>
+    <li>Menggunakan uji ini sebagai detektor kesalahan lupa faktor √Δt.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kenaikan sebagaimana dirumuskan pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Istilah penyusunnya — memeriksa kenaikan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gerak Brown dan simulasi lintasan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji variasi kuadratik mendeteksi langsung bug paling fatal dalam simulasi, yaitu mengalikan Z_k dengan Δt alih-alih √Δt (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kenaikan diringkas oleh pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kenaikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Hitung Q_N = Σ (B_{k+1} - B_k)² pada satu lintasan. 2) Jika lupa √Δt, Q_N menjadi sangat kecil (≈ Δt·T). 3) Jika benar, Q_N ≈ T.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kenaikan dari awal sampai akhir: rumusan soal, penerapan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) pada memeriksa kenaikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kenaikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kenaikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada T = 1 dan N = 1.000 (Δt = 0,001): kode benar memberi Q_N ≈ 1,00 ± 0,045; kode salah (memakai Δt) memberi Q_N ≈ 0,001 (1.000 kali terlalu kecil!). Latihan: taksir Q_N bila seseorang salah menggunakan Δt^(1/4) pada T = 1, N = 100.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gerak Brown dan simulasi lintasan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menyertakan kode sumber lengkap berbagai bahasa pemrograman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gerak Brown dan simulasi lintasan untuk dipakai pada bab berikutnya, "Kajian kasus getaran partikel dalam zat cair". Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kenaikan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kenaikan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gerak Brown dan simulasi lintasan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Mencatat hasil simulasi dan seed reproduksibilitas). Ke depan, hasil analisis ini dipakai langsung pada pembuka Bab 18: Kajian kasus getaran partikel dalam zat cair dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
@@ -4190,224 +3038,174 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus getaran partikel dalam zat cair</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Proses Brownian (Wiener): Pengantar" (Bidang Matematika, cabang Probabilitas, kelompok 06. Proses Kontinu dan Lanjut S1). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus getaran partikel dalam zat cair sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini memadukan seluruh perangkat Buku 28 dalam satu kajian kasus terpadu: membaca data pergeseran partikel koloid, menaksir difusivitas, menguji kewajaran model gerak Brown, memprediksi peluang melewati batas, dan menyusun laporan akhir.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Membaca data pergeseran partikel koloid</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus getaran partikel dalam zat cair. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengekstrak data posisi 1D partikel tersuspensi dalam zat cair beserta selang pencatatan Δt dan satuan mikrometer.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus getaran partikel dalam zat cair</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menetapkan satuan posisi (µm) dan waktu (detik).</li>
+    <li>Menghitung kenaikan diskret Δx_k = x(t_k) - x(t_{k-1}).</li>
+    <li>Memeriksa apakah rata-rata kenaikan dekat dengan nol (tanpa aliran cairan).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Probabilitas: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus getaran partikel dalam zat cair, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Langkah pertama analisis data Brownian adalah memisahkan potensi aliran konveksi (μ ≠ 0) dari komponen difusi acak (σ) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Daftar posisi x(t_k) dan waktu t_k. 2) Hitung seluruh Δx_k. 3) Hitung rata-rata Δx̄ dan rata-rata kuadrat (1/n) Σ (Δx_k)².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Data uji 5 selang berjarak Δt = 1 s: x = [0,0, +1,2, +0,4, +2,0, +1,1, -0,3] µm. Kenaikan Δx = [+1,2, -0,8, +1,6, -0,9, -1,4]. Rata-rata Δx̄ = -0,06 µm (sangat dekat nol, indikasi tidak ada aliran kuat). Jumlah kuadrat kenaikan Σ (Δx_k)² = 1,44 + 0,64 + 2,56 + 0,81 + 1,96 = 7,41 µm². Latihan: hitung ulang Δx dan Σ (Δx_k)² untuk data x = [0,0, -0,5, +0,7, +0,1, -1,0].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus getaran partikel dalam zat cair dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengolahan citra mikroskop video otomatis berada di luar ruang lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus getaran partikel dalam zat cair. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada penutup Bab 17: Gerak Brown dan simulasi lintasan. Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (B. Menganalisis difusivitas dan variasi kuadratik) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menganalisis</h3></summary>
+  <summary><h3>B. Menganalisis difusivitas dan variasi kuadratik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus getaran partikel dalam zat cair. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menganalisis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menaksir parameter skala σ dan koefisien difusi D = σ²/2 serta memeriksa kecocokannya dengan skala √t.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menganalisis dalam kajian kasus getaran partikel dalam zat cair</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung σ̂² = Σ (Δx_k)² / T.</li>
+    <li>Menghitung D̂ = σ̂² / 2 (µm²/s).</li>
+    <li>Mengecek apakah posisi kuadrat rata-rata pada waktu lebih panjang tumbuh linear terhadap t.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganalisis, dibaca persis dalam pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Unsur istilah yang menyusunnya (menganalisis) diurai lebih dulu, sebab kekeliruan pada kajian kasus getaran partikel dalam zat cair umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Hubungan langsung variasi kuadratik dan difusivitas adalah [X, X]_T = σ² T = 2 D T sehingga D̂ = [X, X]_T / (2T) (Ross, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganalisis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganalisis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Bagi Σ (Δx_k)² dengan total waktu T. 2) Dapatkan σ̂² dan σ̂ = √σ̂². 3) Bagi σ̂² dengan 2 untuk memperoleh D̂.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus getaran partikel dalam zat cair yang memuat menganalisis: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada menganalisis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganalisis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganalisis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dari data subbab A (T = 5 s, Σ (Δx_k)² = 7,41 µm²): σ̂² = 7,41/5 = 1,482 µm²/s, sehingga σ̂ ≈ 1,217 µm/√s dan D̂ = 1,482/2 = 0,741 µm²/s. Latihan: hitung σ̂² dan D̂ bila pada 10 s diperoleh jumlah kuadrat kenaikan sebesar 18,0 µm².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus getaran partikel dalam zat cair dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menghitung ketidakpastian kuantil distribusi chi-kuadrat secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (A. Membaca data pergeseran partikel koloid). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (C. Menyimpulkan peluang partikel keluar dari wadah sempit) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menyimpulkan peluang partikel keluar dari wadah sempit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus getaran partikel dalam zat cair. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan taksiran σ̂ untuk memprediksi peluang partikel menyentuh dinding batas +a sebelum waktu T dengan prinsip refleksi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus getaran partikel dalam zat cair</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Mengonversi batas dinding a ke skor baku z = a / (σ̂ √T).</li>
+    <li>Menghitung P(M(T) ≥ a) = 2(1 - Φ(z)).</li>
+    <li>Menghitung rata-rata waktu menyentuh salah satu dari dua dinding [-a, +a] via (a/σ̂)².</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus getaran partikel dalam zat cair. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk gerak Brown berskala σ, ekspektasi waktu keluar dari selang simetris [-a, +a] tepat sama dengan E[T] = a² / σ² = a² / (2D) (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1) Tentukan jarak dinding a (µm). 2) Hitung P(M(T) ≥ a) = 2(1 - Φ(a/(σ̂√T))). 3) Hitung E[T_{-a, a}] = a² / σ̂².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus getaran partikel dalam zat cair yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan σ̂ = 1,217 µm/√s (σ̂² = 1,482) dan dinding di ±5 µm: dalam T = 16 s, σ̂√T = 4,869 µm, z = 5/4,869 ≈ 1,027, peluang menyentuh +5 µm adalah 2(1 - Φ(1,027)) ≈ 0,3044. Rata-rata waktu menyentuh salah satu dinding adalah 25 / 1,482 ≈ 16,87 s. Latihan: hitung E[T] bila jarak dinding diperlebar menjadi ±10 µm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus getaran partikel dalam zat cair. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Efek hidrodinamika dinding dekat (wall drag) tidak dimasukkan dalam model pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (B. Menganalisis difusivitas dan variasi kuadratik). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (D. Menyusun laporan analisis geraknya secara utuh) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Menyusun laporan analisis geraknya secara utuh</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus getaran partikel dalam zat cair. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum seluruh temuan kasus dalam format laporan satu halaman yang siap diaudit.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus getaran partikel dalam zat cair</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Bagian 1: data dan pengecekan drift.</li>
+    <li>Bagian 2: estimasi σ̂, D̂, dan variasi kuadratik.</li>
+    <li>Bagian 3: prediksi waktu keluar dinding dan asumsi berlakunya model.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus getaran partikel dalam zat cair. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Laporan kasus Brownian yang utuh selalu menggabungkan estimasi numerik, satuan eksplisit, dan batasan asumsi fisik (Durrett, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Sajikan nilai terukur dan satuannya. 2) Cantumkan peluang prinsip refleksi dan E[T]. 3) Tambahkan peringatan bahwa n = 5 hanya memberikan taksiran awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Ringkasan laporan: partikel koloid pada Δt = 1 s (T = 5 s) tidak menunjukkan drift berarti (Δx̄ = -0,06 µm), memiliki σ̂ ≈ 1,22 µm/√s (D̂ ≈ 0,74 µm²/s), dan rata-rata waktu mencapai dinding ±5 µm sekitar 16,9 s. Rekomendasi: kumpulkan minimal n ≥ 100 langkah untuk memperkecil galat baku estimasi. Latihan: susun satu paragraf kesimpulan laporan untuk D̂ = 0,5 µm²/s dan dinding ±4 µm.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus getaran partikel dalam zat cair. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membuat berkas eksternal otomatis di luar dokumen markdown.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus getaran partikel dalam zat cair. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (C. Menyimpulkan peluang partikel keluar dari wadah sempit). Ke depan, hasil analisis ini dipakai langsung pada subbab berikutnya (E. Mencatat hasil penutup dan jembatan ke materi lanjut) dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Mencatat hasil penutup dan jembatan ke materi lanjut</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus getaran partikel dalam zat cair. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menutup Buku 28 dengan daftar periksa kompetensi akhir serta peta jalan menuju Buku 29–30 dan kalkulus stokastik S2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus getaran partikel dalam zat cair</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Daftar 5 kompetensi inti yang wajib dikuasai sebelum lanjut.</li>
+    <li>Peta keterkaitan menuju Buku 30 (persamaan Kolmogorov tingkat hitung).</li>
+    <li>Pratinjau topik S2: integral Itô, martingale kontinu, dan persamaan diferensial stokastik.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus getaran partikel dalam zat cair umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penguasaan sifat distribusi, kovariansi, variasi kuadratik, dan prinsip refleksi menjadi bekal utama untuk mempelajari kalkulus stokastik formal di jenjang S2 (Lawler, 2006).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1) Centang seluruh kompetensi inti (aksioma, N(0,t), min(s,t), [B,B]_t=t, refleksi). 2) Tentukan langkah belajar berikutnya pada rumpun 06.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Setelah menuntaskan Buku 28, pembaca siap membedakan variasi kuadratik t dari variasi total ∞ dan menghitung peluang waktu keluar E[T_{-a,b}] = ab secara mandiri sebelum melangkah ke persamaan Kolmogorov pada Buku 30. Latihan: buat satu pertanyaan refleksi yang menghubungkan [B,B]_t = t dengan simulasi diskret.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus getaran partikel dalam zat cair. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup pengantar Proses Brownian (Wiener) Buku 28; kalkulus stokastik formal dimulai pada jenjang S2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Proses Kontinu dan Lanjut S1. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Ke belakang, subbab ini bertumpu pada subbab sebelumnya (D. Menyusun laporan analisis geraknya secara utuh). Ke depan, hasil analisis ini dipakai langsung pada persamaan Kolmogorov tingkat hitung (Buku 30) serta kalkulus stokastik S2 dalam rangkaian kajian proses Brownian Buku 28.</p>
 
   </details>
 
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Durrett, R. (2016). <em>Essentials of Stochastic Processes</em> (3rd ed.). Springer. ISBN 978-3-319-45613-3.</li>
+  <li>Lawler, G. F. (2006). <em>Introduction to Stochastic Processes</em> (2nd ed.). Chapman &amp; Hall/CRC. ISBN 978-1-58488-651-8.</li>
+  <li>Norris, J. R. (1997). <em>Markov Chains</em>. Cambridge University Press. ISBN 0-521-48181-3.</li>
+  <li>Ross, S. M. (2019). <em>Introduction to Probability Models</em> (12th ed.). Academic Press / Elsevier. ISBN 978-0-12-814346-9.</li>
+</ul>
