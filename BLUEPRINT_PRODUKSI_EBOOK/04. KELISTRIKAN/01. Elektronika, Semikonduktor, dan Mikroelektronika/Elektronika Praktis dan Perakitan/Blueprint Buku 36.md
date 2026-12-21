@@ -606,7 +606,7 @@
   <p><em>Noise floor</em> osiloskop tampak 10 kali lebih besar saat memakai probe 10x karena seluruh tegangan derau internal penguat vertikal ikut dikalikan faktor 10 pada tampilan layar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan mode 1x hanya untuk sinyal sangat lemah (<50 mV) berfrekuensi rendah (<1 MHz) yang memerlukan lantai derau minimum.</li><li>Jadikan probe tetap 10x sebagai pilihan baku untuk hampir seluruh penelusuran digital, analog, dan catu daya meja kerja.</li><li>Apabila memakai probe bersakelar 1x/10x, selotip sakelar di posisi 10X atau beri label warna tegas sebelum menyentuh node bertegangan tinggi.</li></ol>
+  <ol><li>Gunakan mode 1x hanya untuk sinyal sangat lemah (&lt;50 mV) berfrekuensi rendah (&lt;1 MHz) yang memerlukan lantai derau minimum.</li><li>Jadikan probe tetap 10x sebagai pilihan baku untuk hampir seluruh penelusuran digital, analog, dan catu daya meja kerja.</li><li>Apabila memakai probe bersakelar 1x/10x, selotip sakelar di posisi 10X atau beri label warna tegas sebelum menyentuh node bertegangan tinggi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengukur <em>ripple</em> 2 mVpp pada rel 1,2 V inti analog dengan probe 10x tenggelam dalam <em>noise floor</em> 10 mVpp osiloskop. Dengan beralih sementara ke probe 1x khusus + BW limit 20 MHz, ripple 2 mVpp menjadi terlihat jelas. Latihan: (1) Apa risiko utama memakai probe sakelar 1x/10x saat mengukur 200 V? [Jawaban: jika sakelar tak sengaja berada di 1x, <em>bandwidth</em> turun ke ~10 MHz dan tegangan 200 V berpotensi merusak input scope]. (2) Berapa bandwidth tipikal probe pasif 1x dibanding 10x? [Jawaban: 1x umumnya hanya ~6–35 MHz, sedangkan 10x mencapai 100–500 MHz].</p>
@@ -1114,7 +1114,7 @@
   <p>Infinite persistence menyimpan seluruh jejak gelombang terdahulu di layar sehingga satu glitch yang terjadi sekali dalam 10.000 siklus tetap terlihat jelas sebagai garis menyimpang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Aktifkan mode <em>persistence</em> tak terhingga (<em>infinite persistence</em>) agar anomali sesekali menumpuk terlihat di layar.</li><li>Setel <em>runt trigger</em> atau <em>pulse width trigger</em> lebih sempit dari lebar pulsa sah terpendek (misalnya <10 ns).</li><li>Setelah kejadian tertangkap, perkecil <em>timebase</em> untuk menelusuri pemicunya terhadap tepi <em>clock</em> atau sinyal <em>enable</em>.</li></ol>
+  <ol><li>Aktifkan mode <em>persistence</em> tak terhingga (<em>infinite persistence</em>) agar anomali sesekali menumpuk terlihat di layar.</li><li>Setel <em>runt trigger</em> atau <em>pulse width trigger</em> lebih sempit dari lebar pulsa sah terpendek (misalnya &lt;10 ns).</li><li>Setelah kejadian tertangkap, perkecil <em>timebase</em> untuk menelusuri pemicunya terhadap tepi <em>clock</em> atau sinyal <em>enable</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah counter digital melompat dari hitungan 3 langsung ke 5 setiap beberapa detik. Mengaktifkan Peak Detect dan infinite persistence pada pin CLOCK memperlihatkan spike pantulan 15 ns akibat sakelar mekanis tanpa debounce. Latihan: (1) Apa bedanya glitch dengan runt pulse? [Jawaban: glitch adalah pulsa sempit yang dapat mencapai penuh HIGH/LOW, runt adalah pulsa terpotong yang gagal mencapai level penuh]. (2) Solusi perangkat keras dasar untuk bounce sakelar? [Jawaban: filter RC dengan Schmitt <em>trigger</em> atau rangkaian latch RS].</p>
@@ -1419,7 +1419,7 @@
   <p>Insertion force adalah rasa tahanan mekanis pegas saat kaki komponen dimasukkan ke lubang <em>breadboard</em>; hilangnya tahanan ini menandakan klip sudah gagal menjepit kontak dengan andal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Ukur tegangan keluaran adaptor di luar papan terlebih dahulu dan pastikan polaritas kabel masuk sesuai tanda +/− rel.</li><li>Verifikasi tidak ada hubung singkat antara rel VCC dan GND dengan mode resistansi/bunyi sebelum menyambungkan suplai.</li><li>Setelah sesi selesai, simpan <em>breadboard</em> bebas debu dan hindari memaksakan kaki komponen tebal (>0,8 mm) masuk ke klip.</li></ol>
+  <ol><li>Ukur tegangan keluaran adaptor di luar papan terlebih dahulu dan pastikan polaritas kabel masuk sesuai tanda +/− rel.</li><li>Verifikasi tidak ada hubung singkat antara rel VCC dan GND dengan mode resistansi/bunyi sebelum menyambungkan suplai.</li><li>Setelah sesi selesai, simpan <em>breadboard</em> bebas debu dan hindari memaksakan kaki komponen tebal (&gt;0,8 mm) masuk ke klip.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setelah 3 tahun dipakai praktikum, satu kolom <em>breadboard</em> terasa 'empuk' saat dimasuki kabel jumper dan memicu sambungan terputus-putus. Menandai area itu dengan spidol merah atau mengganti papan langsung menghemat jam debugging. Latihan: (1) Di mana posisi garis putih/strip pada bodi kapasitor elektrolit? [Jawaban: menandai kaki negatif/katoda]. (2) Apa akibat menyimpan breadboard terbuka di meja berdebu? [Jawaban: debu dan kelembapan memicu oksidasi serta kebocoran resistansi tinggi antar-baris].</p>
@@ -1696,7 +1696,7 @@
   <p>Worst-case analysis memastikan arus LED tidak melewati batas rating dioda pada kondisi paling ekstrem (catu tinggi, V_f rendah, resistor −5%) dan masih terlihat terang pada kondisi sebaliknya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Hitung nilai resistor nominal dari target arus I_f: R = (V_CC − V_f) / I_f, lalu bulatkan ke nilai standar seri E12/E24 terdekat.</li><li>Hitung arus terburuk (<em>worst-case</em>) dengan toleransi suplai & resistor: I_f(max) = (V_CC,max − V_f,min) / R_min dan I_f(min) = (V_CC,min − V_f,max) / R_max.</li><li>Pastikan disipasi daya resistor memenuhi batas aman: P_R(max) = I_f(max)² × R_max (sisakan margin minimal 2× dari rating daya resistor).</li></ol>
+  <ol><li>Hitung nilai resistor nominal dari target arus I_f: R = (V_CC − V_f) / I_f, lalu bulatkan ke nilai standar seri E12/E24 terdekat.</li><li>Hitung arus terburuk (<em>worst-case</em>) dengan toleransi suplai & resistor: I_f(max) = (V_CC,max − V_f,min) / R_min dan I_f(min) = (V_CC,min − V_f,max) / R_max.</li><li>Pastikan disipasi daya resistor memenuhi batas aman: P_R(max) = I_f(max)² × R_min = (V_CC,max − V_f,min)² / R_min (sisakan margin minimal 2× dari rating daya resistor) (sisakan margin minimal 2× dari rating daya resistor).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada V_S = 5,0 V (±5% → 4,75–5,25 V), LED V_f = 2,0 V (1,8–2,2 V), target I_f = 15 mA: R = (5,0 − 2,0) / 0,015 = 200 Ω (±5% → 190–210 Ω). Arus ekstrem I_f(max) = (5,25 − 1,8) / 190 ≈ 18,2 mA (P_R(max) ≈ 0,063 W, aman dengan resistor 1/4 W); I_f(min) = (4,75 − 2,2) / 210 ≈ 12,1 mA. Latihan: (1) Hitung resistor nominal untuk LED merah (V_f = 2,0 V) pada rel 12 V dengan I_f = 10 mA! [Jawaban: (12 − 2) / 0,010 = 1.000 Ω / 1 kΩ]. (2) Berapa daya yang dibuang resistor 1 kΩ tersebut? [Jawaban: 0,01² × 1000 = 0,1 W, pakai resistor 0,25 W agar dingin].</p>
@@ -2158,7 +2158,7 @@
   <p>Pelacakan penurunan milivolt memanfaatkan fakta bahwa tembaga papan tetap memiliki hambatan beberapa miliohm; arus injeksi kecil menciptakan gradien tegangan yang menunjuk langsung ke komponen korslet.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan catu daya meja (<em>bench PSU</em>) berbatas arus rendah (misalnya 100–300 mA) agar jalur PCB tidak terbakar saat mengetes korsleting.</li><li>Amati titik paling cepat hangat menggunakan termometer IR atau penguapan tipis alkohol isopropil (IPA) pada komponen.</li><li>Sebagai alternatif presisi, gunakan multimeter miliohm untuk melacak penurunan tegangan terkecil menuju lokasi hubung singkat.</li></ol>
+  <ol><li>Gunakan catu daya meja (<em>bench PSU</em>) berbatas arus rendah (misalnya 100–300 mA) agar jalur PCB tidak terbakar saat mengetes korsleting.</li><li>Amati titik paling cepat hangat menggunakan termometer IR atau penguapan tipis alkohol isopropil (IPA) pada komponen.</li><li>Sebagai alternatif presisi, gunakan multimeter mode tegangan DC resolusi 0,1 mV (metode jatuh tegangan Kelvin) untuk melacak titik bertegangan terkecil terhadap GND menuju lokasi hubung singkat saat arus injeksi rendah aktif.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rel 3,3 V menunjukkan 0,8 Ω terhadap GND di mana ada 14 kapasitor <em>decoupling</em> paralel. Dengan injeksi 1 V dibatasi 0,5 A, seluruh komponen tetap dingin kecuali satu kapasitor keramik C7 yang cepat mengeringkan tetes IPA—langsung ketemu dalam 30 detik. Latihan: (1) Mengapa tidak boleh menyuntikkan 5 V arus tinggi langsung untuk 'membakar' korsleting? [Jawaban: berisiko merusak jalur tembaga tipis PCB atau membakar IC sehat]. (2) Berapa tegangan injeksi aman awal saat melacak korsleting pada papan logika 3,3 V? [Jawaban: ≤1 V dengan batas arus rendah].</p>
