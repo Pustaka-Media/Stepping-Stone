@@ -399,7 +399,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung Σ(Y_ij − Ȳ_i·)² untuk tiap kelompok secara terpisah. 2) Jumlahkan seluruh kelompok untuk memperoleh SSW. 3) Verifikasi bahwa SSB + SSW sama persis dengan SST.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A, simpangan kuadrat tiap kelompok adalah 10, 10, dan 10 (karena setiap kelompok berbentuk 14.0 ± 0, ±1, ±2 → 0+1+1+4+4 = 10). Maka SSW = 10 + 10 + 10 = 30,00. Verifikasi: SSB + SSW = 63,33 + 30,00 = 93,33 = SST. Latihan: Hitung SSW untuk satu kelompok berisi data [4, 7, 9, 12].</p>
+  <p>Contoh: Pada Dataset A, simpangan kuadrat tiap kelompok adalah 10, 10, dan 10 (karena setiap kelompok berpola Ȳ_i· ± 0, ±1, ±2 → 0+1+1+4+4 = 10). Maka SSW = 10 + 10 + 10 = 30,00. Verifikasi: SSB + SSW = 63,33 + 30,00 = 93,33 = SST. Latihan: Hitung SSW untuk satu kelompok berisi data [4, 7, 9, 12].</p>
   <h4>Batas Cakupan</h4>
   <p>Dalam buku ini SSW mengasumsikan seluruh galat murni berasal dari variasi acak tanpa pemblokan.</p>
   <h4>Keterkaitan</h4>
@@ -622,7 +622,7 @@
   <ul>
     <li>SS bersifat kumulatif dan tumbuh seiring bertambahnya observasi</li>
     <li>Kuadrat tengah (MS) mengubah total energi keragaman menjadi varians rata-rata per derajat bebas</li>
-    <li>Contoh numerik: SSB = 65 vs SSW = 30 vs kasus N besar</li>
+    <li>Contoh numerik: SSB = 63,33 vs SSW = 30,00 vs kasus N besar</li>
     <li>Rujukan: Montgomery (2012), Bab 3.3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2569,7 +2569,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung SSB = 5·Σ(Ȳ_i − 27,25)² dan SSW = 4 × 10 = 40,00. 2) Bagi dengan df₁ = 3 dan df₂ = 16. 3) Evaluasi F = MSB/MSW serta η² dan ω².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: Tabel ANOVA memberi F(3, 16) = 43,17, p < 0,0001 (tolak H₀). Ukuran efek sangat besar: η² = 323,75/363,75 = 0,890 (89,0%) dan ω² = 0,863 (86,4%). Latihan: Hitung ulang SST memakai rumus faktor koreksi FK = T²/20.</p>
+  <p>Contoh kasus: Tabel ANOVA memberi F(3, 16) = 43,17, p < 0,0001 (tolak H₀). Ukuran efek sangat besar: η² = 323,75/363,75 = 0,890 (89,0%) dan ω² = 0,863 (86,3%). Latihan: Hitung ulang SST memakai rumus faktor koreksi FK = T²/20.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada skala panen kontinu (kg/petak).</p>
   <h4>Keterkaitan</h4>
