@@ -27,11 +27,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Adegan <code>240 frame</code> @ <code>24 FPS</code> = <code>10 s</code>; jika <code>1 frame</code> Cycles butuh <code>45 s</code>, total render tunggal = <code>240 × 45 = 10.800 s = 3 jam</code>. Latihan: Hitung waktu render <code>180 frame</code> @ <code>30 s/frame</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Posisi Rendering 3D terhadap Rumpun Animasi dan Grafika Komputer (Bab 1: Peta Cakupan dan Evolusi Rendering 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Posisi Rendering 3D terhadap Rumpun Animasi dan Grafika Komputer; tidak mengulang Buku 07–10, menyerahkan kelanjutan ke 1.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan Awal Buku 11 (pasca Buku 07–10); menopang 1.B (Rendering Offline (Path Tracing) vs Real-Time (Rasterisasi & Hybrid)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mencampur revisi kode shader kustom di dalam scene layout final produksi. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em>.</p>
+  <p>Jangan mencampur revisi kode shader kustom di dalam scene layout final produksi. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>B. Rendering Offline (Path Tracing) vs Real-Time (Rasterisasi & Hybrid)</h3></summary>
@@ -51,11 +51,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Target <code>120 FPS</code> memberi anggaran <code>1000 / 120 = 8,33 ms/frame</code>; jika lighting memakan <code>3,5 ms</code>, tersisa <code>4,83 ms</code> untuk geometri, AI, dan post-process. Latihan: Hitung sisa anggaran pada <code>60 FPS</code> bila pass render memakan <code>11,2 ms</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Rendering Offline (Path Tracing) vs Real-Time (Rasterisasi & Hybrid) (Bab 1: Peta Cakupan dan Evolusi Rendering 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Rendering Offline (Path Tracing) vs Real-Time (Rasterisasi & Hybrid); tidak mengulang 1.A, menyerahkan kelanjutan ke 1.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 1.A (Posisi Rendering 3D terhadap Rumpun Animasi dan Grafika Komputer); menopang 1.C (Peta Mesin Render Utama: Cycles, Eevee, Unity URP/HDRP, dan UE5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menuntut akurasi kaustik tak bias dari rasterisasi tanpa trik aproksimasi. Sumber: <em>Akenine-Möller, Haines & Hoffman (2018), Real-Time Rendering, ed. 4.</em>.</p>
+  <p>Jangan menuntut akurasi kaustik tak bias dari rasterisasi tanpa trik aproksimasi. Sumber: <em>Akenine-Möller, Haines & Hoffman (2018), Real-Time Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>C. Peta Mesin Render Utama: Cycles, Eevee, Unity URP/HDRP, dan UE5</h3></summary>
@@ -75,11 +75,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Adegan interior dengan <code>40</code> lampu area pada <code>1080p</code>: Eevee merender <code>0,4 s/frame</code>, Cycles <code>256 spp</code> butuh <code>28 s/frame</code> (rasio <code>70×</code>). Latihan: Bandingkan total waktu <code>300 frame</code> kedua mesin.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Peta Mesin Render Utama: Cycles, Eevee, Unity URP/HDRP, dan UE5 (Bab 1: Peta Cakupan dan Evolusi Rendering 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Peta Mesin Render Utama: Cycles, Eevee, Unity URP/HDRP, dan UE5; tidak mengulang 1.B, menyerahkan kelanjutan ke 1.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 1.B (Rendering Offline (Path Tracing) vs Real-Time (Rasterisasi & Hybrid)); menopang 1.D (Besaran Radiometri Inti untuk Seniman Lighting).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memindahkan scene antara Blender dan UE5 tanpa memverifikasi skala unit (meter vs sentimeter). Sumber: <em>Blender Manual — Render Engines (Cycles & Eevee); Epic Games UE5 Docs.</em>.</p>
+  <p>Jangan memindahkan scene antara Blender dan UE5 tanpa memverifikasi skala unit (meter vs sentimeter). Sumber: <em>Blender Manual — Render Engines (Cycles & Eevee); Epic Games UE5 Docs.</em></p>
   </details>
   <details>
   <summary><h3>D. Besaran Radiometri Inti untuk Seniman Lighting</h3></summary>
@@ -99,11 +99,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Lampu titik <code>400 cd</code> pada jarak <code>2 m</code> memberi iluminansi <code>400 / 2² = 100 lux</code>; pada <code>4 m</code> turun menjadi <code>400 / 16 = 25 lux</code>. Latihan: Hitung iluminansi pada jarak <code>5 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Besaran Radiometri Inti untuk Seniman Lighting (Bab 1: Peta Cakupan dan Evolusi Rendering 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Besaran Radiometri Inti untuk Seniman Lighting; tidak mengulang 1.C, menyerahkan kelanjutan ke 1.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 1.C (Peta Mesin Render Utama: Cycles, Eevee, Unity URP/HDRP, dan UE5); menopang 1.E (Persamaan Rendering Kajiya Secara Intuitif).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menggunakan nilai intensitas sembarang sambil mengubah exposure kamera secara acak. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em>.</p>
+  <p>Jangan menggunakan nilai intensitas sembarang sambil mengubah exposure kamera secara acak. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>E. Persamaan Rendering Kajiya Secara Intuitif</h3></summary>
@@ -123,11 +123,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bila <code>L_e = 0</code>, <code>f_r = 0,2</code> konstan (Lambertian <code>ρ = 0,628</code>), cahaya sejajar <code>L_i = 5</code> pada <code>θ_i = 60°</code> (<code>cos 60° = 0,5</code>), kontribusi langsung = <code>0,2 × 5 × 0,5 = 0,5</code>. Latihan: Hitung ulang untuk <code>θ_i = 0°</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Persamaan Rendering Kajiya Secara Intuitif (Bab 1: Peta Cakupan dan Evolusi Rendering 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Persamaan Rendering Kajiya Secara Intuitif; tidak mengulang 1.D, menyerahkan kelanjutan ke 2.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 1.D (Besaran Radiometri Inti untuk Seniman Lighting); menopang 2.A (Penelusuran Sinar Primer, Sekunder, dan Pantulan (Bounces)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengabaikan suku kosinus saat mengevaluasi kecerahan lampu yang datang miring. Sumber: <em>Kajiya (1986), The Rendering Equation; Pharr, Jakob & Humphreys (2023).</em>.</p>
+  <p>Jangan mengabaikan suku kosinus saat mengevaluasi kecerahan lampu yang datang miring. Sumber: <em>Kajiya (1986), The Rendering Equation; Pharr, Jakob & Humphreys (2023).</em></p>
   </details>
 </details>
 
@@ -154,11 +154,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada <code>1920×1080</code> (<code>2.073.600 piksel</code>) dengan <code>128 spp</code>, jumlah sinar primer saja = <code>265.420.800 sinar</code>. Latihan: Hitung sinar primer pada <code>3840×2160</code> @ <code>64 spp</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Penelusuran Sinar Primer, Sekunder, dan Pantulan (Bounces) (Bab 2: Dasar Path Tracing dan Sampling Monte Carlo); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Penelusuran Sinar Primer, Sekunder, dan Pantulan (Bounces); tidak mengulang 1.E, menyerahkan kelanjutan ke 2.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 1.E (Persamaan Rendering Kajiya Secara Intuitif); menopang 2.B (Varians, Noise, dan Konvergensi Monte Carlo).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel max bounces 0 untuk diffuse pada interior yang hanya diterangi cahaya jendela. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em>.</p>
+  <p>Jangan menyetel max bounces 0 untuk diffuse pada interior yang hanya diterangi cahaya jendela. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>B. Varians, Noise, dan Konvergensi Monte Carlo</h3></summary>
@@ -178,11 +178,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika <code>100 spp</code> menghasilkan noise <code>0,08</code>, mencapai noise <code>0,02</code> (turun <code>4×</code>) butuh <code>100 × 4² = 1.600 spp</code>. Latihan: Berapa spp untuk menurunkan noise dari <code>0,06</code> ke <code>0,03</code>?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Varians, Noise, dan Konvergensi Monte Carlo (Bab 2: Dasar Path Tracing dan Sampling Monte Carlo); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Varians, Noise, dan Konvergensi Monte Carlo; tidak mengulang 2.A, menyerahkan kelanjutan ke 2.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 2.A (Penelusuran Sinar Primer, Sekunder, dan Pantulan (Bounces)); menopang 2.C (Importance Sampling dan Multiple Importance Sampling (MIS)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menggandakan sampel dari 1.000 ke 2.000 spp lalu berharap noise turun separuhnya (hanya turun ~29%). Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em>.</p>
+  <p>Jangan menggandakan sampel dari 1.000 ke 2.000 spp lalu berharap noise turun separuhnya (hanya turun ~29%). Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>C. Importance Sampling dan Multiple Importance Sampling (MIS)</h3></summary>
@@ -202,11 +202,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika dua strategi sampling memberi PDF <code>p_1 = 0,8</code> dan <code>p_2 = 0,2</code>, bobot MIS strategi 1 = <code>0,8 / (0,8 + 0,2) = 0,8</code>. Latihan: Hitung bobot jika <code>p_1 = 0,3</code> dan <code>p_2 = 0,9</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Importance Sampling dan Multiple Importance Sampling (MIS) (Bab 2: Dasar Path Tracing dan Sampling Monte Carlo); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Importance Sampling dan Multiple Importance Sampling (MIS); tidak mengulang 2.B, menyerahkan kelanjutan ke 2.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 2.B (Varians, Noise, dan Konvergensi Monte Carlo); menopang 2.D (Adaptive Sampling dan Ambang Batas Noise).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mematikan MIS pada lampu area besar yang berdekatan dengan permukaan logam kasar. Sumber: <em>Veach (1997), Robust Monte Carlo Methods; Pharr, Jakob & Humphreys (2023).</em>.</p>
+  <p>Jangan mematikan MIS pada lampu area besar yang berdekatan dengan permukaan logam kasar. Sumber: <em>Veach (1997), Robust Monte Carlo Methods; Pharr, Jakob & Humphreys (2023).</em></p>
   </details>
   <details>
   <summary><h3>D. Adaptive Sampling dan Ambang Batas Noise</h3></summary>
@@ -226,11 +226,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika <code>60%</code> piksel berhenti di <code>128 spp</code> dan <code>40%</code> lanjut hingga <code>512 spp</code>, rata-rata sampel = <code>0,6×128 + 0,4×512 = 281,6 spp</code> (hemat <code>45%</code> dibanding <code>512 spp</code> penuh). Latihan: Hitung rata-rata bila rasio <code>70%/30%</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Adaptive Sampling dan Ambang Batas Noise (Bab 2: Dasar Path Tracing dan Sampling Monte Carlo); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Adaptive Sampling dan Ambang Batas Noise; tidak mengulang 2.C, menyerahkan kelanjutan ke 2.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 2.C (Importance Sampling dan Multiple Importance Sampling (MIS)); menopang 2.E (Fireflies, Clamping, dan Pengelolaan Energi Ekstrem).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel noise threshold terlalu tinggi (mis. 0,2) saat merender animasi karena memicu flickering. Sumber: <em>Blender Manual — Cycles Sampling & Adaptive Sampling.</em>.</p>
+  <p>Jangan menyetel noise threshold terlalu tinggi (mis. 0,2) saat merender animasi karena memicu flickering. Sumber: <em>Blender Manual — Cycles Sampling & Adaptive Sampling.</em></p>
   </details>
   <details>
   <summary><h3>E. Fireflies, Clamping, dan Pengelolaan Energi Ekstrem</h3></summary>
@@ -250,11 +250,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sampel tunggal bernilai <code>120</code> di antara <code>63</code> sampel bernilai <code>1</code> menghasilkan rata-rata <code>(120 + 63)/64 = 2,86</code>; setelah clamp di <code>10</code> menjadi <code>(10 + 63)/64 = 1,14</code>. Latihan: Hitung rata-rata dengan clamp di <code>20</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Fireflies, Clamping, dan Pengelolaan Energi Ekstrem (Bab 2: Dasar Path Tracing dan Sampling Monte Carlo); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Fireflies, Clamping, dan Pengelolaan Energi Ekstrem; tidak mengulang 2.D, menyerahkan kelanjutan ke 3.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 2.D (Adaptive Sampling dan Ambang Batas Noise); menopang 3.A (Workflow Metallic-Roughness vs Specular-Glossiness).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan melakukan clamping direct light terlalu rendah karena memotong detail highlight lampu studio. Sumber: <em>Blender Manual — Light Paths & Clamping.</em>.</p>
+  <p>Jangan melakukan clamping direct light terlalu rendah karena memotong detail highlight lampu studio. Sumber: <em>Blender Manual — Light Paths & Clamping.</em></p>
   </details>
 </details>
 
@@ -279,13 +279,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan ruang warna Non-Color/Linear untuk peta Metallic, Roughness, Normal, dan Ambient Occlusion; sRGB hanya untuk Base Color.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Peta Glossiness <code>0,35</code> (9-bit/8-bit: <code>89/255</code>) dikonversi ke Roughness = <code>1 - 0,35 = 0,65</code> (<code>166/255</code>). Latihan: Konversi nilai 8-bit <code>204</code> pada Glossiness ke nilai Roughness 8-bit.</p>
+  <p>Contoh: Peta Glossiness <code>0,35</code> (8-bit: <code>89/255</code>) dikonversi ke Roughness = <code>1 - 0,35 = 0,65</code> (<code>166/255</code>). Latihan: Konversi nilai 8-bit <code>204</code> pada Glossiness ke nilai Roughness 8-bit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Workflow Metallic-Roughness vs Specular-Glossiness (Bab 3: Arsitektur Pipeline PBR dan Material Produksi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Workflow Metallic-Roughness vs Specular-Glossiness; tidak mengulang 2.E, menyerahkan kelanjutan ke 3.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 2.E (Fireflies, Clamping, dan Pengelolaan Energi Ekstrem); menopang 3.B (Konservasi Energi dan Pengaturan Principled BSDF).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memuat peta Roughness atau Normal dalam color space sRGB karena merusak kurva gamma material. Sumber: <em>Akenine-Möller, Haines & Hoffman (2018), Real-Time Rendering, ed. 4.</em>.</p>
+  <p>Jangan memuat peta Roughness atau Normal dalam color space sRGB karena merusak kurva gamma material. Sumber: <em>Akenine-Möller, Haines & Hoffman (2018), Real-Time Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>B. Konservasi Energi dan Pengaturan Principled BSDF</h3></summary>
@@ -305,11 +305,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Base Color linier <code>0,98</code> memantulkan hampir seluruh cahaya sehingga bayangan lokal hilang dan noise bounce membengkak. Latihan: Ubah sRGB <code>230</code> (<code>230/255 = 0,902</code>) ke linier dengan aproksimasi <code>x^2,2</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Konservasi Energi dan Pengaturan Principled BSDF (Bab 3: Arsitektur Pipeline PBR dan Material Produksi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Konservasi Energi dan Pengaturan Principled BSDF; tidak mengulang 3.A, menyerahkan kelanjutan ke 3.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 3.A (Workflow Metallic-Roughness vs Specular-Glossiness); menopang 3.C (Normal Map, Bump Map, dan Konvensi OpenGL vs DirectX).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memakai nilai Base Color murni (0,0,0) atau putih murni (1,1,1) pada material realistis. Sumber: <em>Blender Manual — Principled BSDF; Burley (2012), Physically Based Shading at Disney.</em>.</p>
+  <p>Jangan memakai nilai Base Color murni (0,0,0) atau putih murni (1,1,1) pada material realistis. Sumber: <em>Blender Manual — Principled BSDF; Burley (2012), Physically Based Shading at Disney.</em></p>
   </details>
   <details>
   <summary><h3>C. Normal Map, Bump Map, dan Konvensi OpenGL vs DirectX</h3></summary>
@@ -329,11 +329,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Piksel normal OpenGL bernilai RGB <code>(128, 200, 230)</code> dikonversi ke DirectX menjadi <code>(128, 55, 230)</code>. Latihan: Konversi RGB <code>(100, 64, 240)</code> dari DirectX ke OpenGL.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Normal Map, Bump Map, dan Konvensi OpenGL vs DirectX (Bab 3: Arsitektur Pipeline PBR dan Material Produksi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Normal Map, Bump Map, dan Konvensi OpenGL vs DirectX; tidak mengulang 3.B, menyerahkan kelanjutan ke 3.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 3.B (Konservasi Energi dan Pengaturan Principled BSDF); menopang 3.D (Subsurface Scattering (SSS) untuk Kulit, Lilin, dan Organik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengaktifkan sRGB atau kompresi BC1 pada tangent-space normal map (gunakan BC5/Normalmap). Sumber: <em>Unreal Engine Docs — Normal Map Compression & Flip Green Channel.</em>.</p>
+  <p>Jangan mengaktifkan sRGB atau kompresi BC1 pada tangent-space normal map (gunakan BC5/Normalmap). Sumber: <em>Unreal Engine Docs — Normal Map Compression & Flip Green Channel.</em></p>
   </details>
   <details>
   <summary><h3>D. Subsurface Scattering (SSS) untuk Kulit, Lilin, dan Organik</h3></summary>
@@ -353,11 +353,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika radius RGB disetel <code>(1,0, 0,2, 0,1)</code> dengan scale <code>0,01 m</code>, jarak hamburan merah = <code>10 mm</code>, hijau = <code>2 mm</code>, biru = <code>1 mm</code>. Latihan: Hitung jarak hamburan jika scale dinaikkan ke <code>0,02 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Subsurface Scattering (SSS) untuk Kulit, Lilin, dan Organik (Bab 3: Arsitektur Pipeline PBR dan Material Produksi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Subsurface Scattering (SSS) untuk Kulit, Lilin, dan Organik; tidak mengulang 3.C, menyerahkan kelanjutan ke 3.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 3.C (Normal Map, Bump Map, dan Konvensi OpenGL vs DirectX); menopang 3.E (Material Transmisif, Kaca Tipis vs Tebal, dan Dispersi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa Apply Scale pada objek di Blender sebelum menyetel radius SSS. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em>.</p>
+  <p>Jangan lupa Apply Scale pada objek di Blender sebelum menyetel radius SSS. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>E. Material Transmisif, Kaca Tipis vs Tebal, dan Dispersi</h3></summary>
@@ -377,11 +377,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinar masuk dari udara (<code>n_1 = 1,0</code>) ke kaca (<code>n_2 = 1,5</code>) pada <code>θ_1 = 30°</code> (<code>sin 30° = 0,5</code>): <code>sin θ_2 = 0,5 / 1,5 = 0,333</code> → <code>θ_2 ≈ 19,5°</code>. Latihan: Hitung <code>θ_2</code> untuk air (<code>n_2 = 1,333</code>).</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Material Transmisif, Kaca Tipis vs Tebal, dan Dispersi (Bab 3: Arsitektur Pipeline PBR dan Material Produksi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Material Transmisif, Kaca Tipis vs Tebal, dan Dispersi; tidak mengulang 3.D, menyerahkan kelanjutan ke 4.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 3.D (Subsurface Scattering (SSS) untuk Kulit, Lilin, dan Organik); menopang 4.A (Arsitektur Backend Komputasi: CPU, CUDA, OptiX, HIP, dan Metal).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menaruh kaca jendela satu bidang polos ke material refraksi padat tanpa ketebalan atau mode thin-walled. Sumber: <em>Blender Manual — Glass BSDF & Principled BSDF Transmission.</em>.</p>
+  <p>Jangan menaruh kaca jendela satu bidang polos ke material refraksi padat tanpa ketebalan atau mode thin-walled. Sumber: <em>Blender Manual — Glass BSDF & Principled BSDF Transmission.</em></p>
   </details>
 </details>
 
@@ -406,13 +406,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Aktifkan Persistent Data saat merender turntables atau animasi kamera statis agar BVH tidak dibangun ulang setiap frame.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>20</code> tekstur 4K RGBA8 + mipmaps (<code>1,33×</code>) membutuhkan <code>20 × 67,1 × 1,33 ≈ 1.785 MB ≈ 1,74 GB</code> VRAM. Latihan: Hitung VRAM untuk <code>12</code> tekstur 2K RGBA8 dengan mipmaps.</p>
+  <p>Contoh: <code>20</code> tekstur 4K RGBA8 + mipmaps (<code>1,33×</code>) membutuhkan <code>20 × 67,1 × 1,33 ≈ 1.785 MB ≈ 1,79 GB (basis desimal)</code> VRAM. Latihan: Hitung VRAM untuk <code>12</code> tekstur 2K RGBA8 dengan mipmaps.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Arsitektur Backend Komputasi: CPU, CUDA, OptiX, HIP, dan Metal (Bab 4: Blender Cycles untuk Look-Dev dan Produksi Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Arsitektur Backend Komputasi: CPU, CUDA, OptiX, HIP, dan Metal; tidak mengulang 3.E, menyerahkan kelanjutan ke 4.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 3.E (Material Transmisif, Kaca Tipis vs Tebal, dan Dispersi); menopang 4.B (Light Tree dan Pengelolaan Ratusan Lampu).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mencampur CPU + GPU lambat pada sistem GPU cepat karena tile terakhir CPU dapat menjadi bottleneck. Sumber: <em>Blender Manual — Cycles GPU Rendering.</em>.</p>
+  <p>Jangan mencampur CPU + GPU lambat pada sistem GPU cepat karena tile terakhir CPU dapat menjadi bottleneck. Sumber: <em>Blender Manual — Cycles GPU Rendering.</em></p>
   </details>
   <details>
   <summary><h3>B. Light Tree dan Pengelolaan Ratusan Lampu</h3></summary>
@@ -432,11 +432,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Adegan kota berisi <code>512</code> lampu jalan: traversal pohon biner hanya mengevaluasi ~<code>log₂(512) = 9</code> level dibanding <code>512</code> uji linier. Latihan: Hitung kedalaman logaritmik untuk <code>1.024</code> lampu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Light Tree dan Pengelolaan Ratusan Lampu (Bab 4: Blender Cycles untuk Look-Dev dan Produksi Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Light Tree dan Pengelolaan Ratusan Lampu; tidak mengulang 4.A, menyerahkan kelanjutan ke 4.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 4.A (Arsitektur Backend Komputasi: CPU, CUDA, OptiX, HIP, dan Metal); menopang 4.C (Denoising Produksi: OpenImageDenoise (OIDN) vs OptiX Denoiser).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa memeriksa apakah emissive material disetel Emit sampling Auto/None jika menimbulkan noise di objek kecil. Sumber: <em>Blender Manual — Cycles Light Tree; Conty & Kulla (2018), Importance Sampling of Many Lights.</em>.</p>
+  <p>Jangan lupa memeriksa apakah emissive material disetel Emit sampling Auto/None jika menimbulkan noise di objek kecil. Sumber: <em>Blender Manual — Cycles Light Tree; Conty & Kulla (2018), Importance Sampling of Many Lights.</em></p>
   </details>
   <details>
   <summary><h3>C. Denoising Produksi: OpenImageDenoise (OIDN) vs OptiX Denoiser</h3></summary>
@@ -456,11 +456,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menggabungkan <code>256 spp</code> + OIDN (<code>1,5 s</code>) menggantikan <code>1.024 spp</code> mentah (<code>4×</code> lebih lama) dengan SNR perseptual setara. Latihan: Hitung penghematan waktu pada <code>120 frame</code> jika <code>256 spp</code> butuh <code>20 s/frame</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Denoising Produksi: OpenImageDenoise (OIDN) vs OptiX Denoiser (Bab 4: Blender Cycles untuk Look-Dev dan Produksi Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Denoising Produksi: OpenImageDenoise (OIDN) vs OptiX Denoiser; tidak mengulang 4.B, menyerahkan kelanjutan ke 4.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 4.B (Light Tree dan Pengelolaan Ratusan Lampu); menopang 4.D (Light Linking dan Shadow Linking untuk Kontrol Artistik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan merender final 16 spp lalu berharap denoiser dapat merekonstruksi pantulan kaca yang hilang. Sumber: <em>Intel OpenImageDenoise Documentation; Blender Manual — Denoising.</em>.</p>
+  <p>Jangan merender final 16 spp lalu berharap denoiser dapat merekonstruksi pantulan kaca yang hilang. Sumber: <em>Intel OpenImageDenoise Documentation; Blender Manual — Denoising.</em></p>
   </details>
   <details>
   <summary><h3>D. Light Linking dan Shadow Linking untuk Kontrol Artistik</h3></summary>
@@ -480,11 +480,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menambahkan rim light <code>800 W</code> khusus ke koleksi karakter tanpa menyentuh dinding latar menjaga rasio kontras latar tetap <code>1:2</code>. Latihan: Susun 3 koleksi Light Linking untuk adegan dialog dua karakter.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Light Linking dan Shadow Linking untuk Kontrol Artistik (Bab 4: Blender Cycles untuk Look-Dev dan Produksi Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Light Linking dan Shadow Linking untuk Kontrol Artistik; tidak mengulang 4.C, menyerahkan kelanjutan ke 4.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 4.C (Denoising Produksi: OpenImageDenoise (OIDN) vs OptiX Denoiser); menopang 4.E (Optimalisasi Geometri: Instancing, Linked Duplicates, dan Tiling).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengandalkan Light Linking untuk memperbaiki tata letak lampu utama yang secara mendasar salah arah. Sumber: <em>Blender Manual — Light Linking & Shadow Linking.</em>.</p>
+  <p>Jangan mengandalkan Light Linking untuk memperbaiki tata letak lampu utama yang secara mendasar salah arah. Sumber: <em>Blender Manual — Light Linking & Shadow Linking.</em></p>
   </details>
   <details>
   <summary><h3>E. Optimalisasi Geometri: Instancing, Linked Duplicates, dan Tiling</h3></summary>
@@ -504,11 +504,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: <code>1.000</code> pohon masing-masing <code>50 MB</code> geometri: unik = <code>50 GB</code> (gagal VRAM); instanced = <code>50 MB + 1.000 × 64 B ≈ 50,06 MB</code>. Latihan: Hitung selisih memori untuk <code>500</code> batu berukuran <code>8 MB</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Optimalisasi Geometri: Instancing, Linked Duplicates, dan Tiling (Bab 4: Blender Cycles untuk Look-Dev dan Produksi Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Optimalisasi Geometri: Instancing, Linked Duplicates, dan Tiling; tidak mengulang 4.D, menyerahkan kelanjutan ke 5.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 4.D (Light Linking dan Shadow Linking untuk Kontrol Artistik); menopang 5.A (Arsitektur Rasterisasi Eevee Next dan Raytracing Layar).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menekan Apply pada Realize Instances sebelum mengirim scene hutan ke render farm. Sumber: <em>Blender Manual — Instancing & Memory Optimization.</em>.</p>
+  <p>Jangan menekan Apply pada Realize Instances sebelum mengirim scene hutan ke render farm. Sumber: <em>Blender Manual — Instancing & Memory Optimization.</em></p>
   </details>
 </details>
 
@@ -535,11 +535,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Frame <code>1920×1080</code> dengan <code>64</code> sampel Eevee selesai dalam <code>0,6 s</code> dibanding <code>24 s</code> di Cycles (percepatan <code>40×</code>). Latihan: Hitung durasi render animasi <code>1.440 frame</code> (<code>1 menit @ 24 FPS</code>).</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Arsitektur Rasterisasi Eevee Next dan Raytracing Layar (Bab 5: Blender Eevee: Rasterisasi Cepat dan Look-Dev Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Arsitektur Rasterisasi Eevee Next dan Raytracing Layar; tidak mengulang 4.E, menyerahkan kelanjutan ke 5.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 4.E (Optimalisasi Geometri: Instancing, Linked Duplicates, dan Tiling); menopang 5.B (Light Probes: Irradiance Volume, Reflection Cubemap, dan Plane).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan berharap pantulan sempurna benda di belakang kamera muncul di kaca Eevee tanpa Reflection Probe. Sumber: <em>Blender Manual — Eevee Render Engine.</em>.</p>
+  <p>Jangan berharap pantulan sempurna benda di belakang kamera muncul di kaca Eevee tanpa Reflection Probe. Sumber: <em>Blender Manual — Eevee Render Engine.</em></p>
   </details>
   <details>
   <summary><h3>B. Light Probes: Irradiance Volume, Reflection Cubemap, dan Plane</h3></summary>
@@ -559,11 +559,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Grid Irradiance <code>8 × 6 × 4</code> menghasilkan <code>192</code> titik tangkap cahaya; menaikkannya ke <code>16 × 12 × 8</code> menjadi <code>1.536</code> (<code>8×</code> lebih berat). Latihan: Hitung total probe untuk grid <code>10 × 10 × 5</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Light Probes: Irradiance Volume, Reflection Cubemap, dan Plane (Bab 5: Blender Eevee: Rasterisasi Cepat dan Look-Dev Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Light Probes: Irradiance Volume, Reflection Cubemap, dan Plane; tidak mengulang 5.A, menyerahkan kelanjutan ke 5.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 5.A (Arsitektur Rasterisasi Eevee Next dan Raytracing Layar); menopang 5.C (Virtual Shadow Maps dan Pengendalian Bias/Jarak Bayangan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan membiarkan titik probe berada tepat di dalam geometri dinding sehingga menghasilkan bercak hitam. Sumber: <em>Blender Manual — Eevee Light Probes.</em>.</p>
+  <p>Jangan membiarkan titik probe berada tepat di dalam geometri dinding sehingga menghasilkan bercak hitam. Sumber: <em>Blender Manual — Eevee Light Probes.</em></p>
   </details>
   <details>
   <summary><h3>C. Virtual Shadow Maps dan Pengendalian Bias/Jarak Bayangan</h3></summary>
@@ -583,11 +583,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rentang clip kamera <code>0,01–10.000 m</code> memperburuk presisi kedalaman dibanding <code>0,1–500 m</code> (rentang dinamis turun dari <code>10⁶</code> ke <code>5×10³</code>). Latihan: Bandingkan rasio clip <code>0,05–1.000 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Virtual Shadow Maps dan Pengendalian Bias/Jarak Bayangan (Bab 5: Blender Eevee: Rasterisasi Cepat dan Look-Dev Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Virtual Shadow Maps dan Pengendalian Bias/Jarak Bayangan; tidak mengulang 5.B, menyerahkan kelanjutan ke 5.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 5.B (Light Probes: Irradiance Volume, Reflection Cubemap, dan Plane); menopang 5.D (Transparansi Alfa: Dithered vs Blended dan Masalah Urutan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan membiarkan Clip End kamera default 10.000 m untuk adegan close-up ruangan kecil. Sumber: <em>Blender Manual — Eevee Shadows; Akenine-Möller et al. (2018).</em>.</p>
+  <p>Jangan membiarkan Clip End kamera default 10.000 m untuk adegan close-up ruangan kecil. Sumber: <em>Blender Manual — Eevee Shadows; Akenine-Möller et al. (2018).</em></p>
   </details>
   <details>
   <summary><h3>D. Transparansi Alfa: Dithered vs Blended dan Masalah Urutan</h3></summary>
@@ -607,11 +607,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada <code>16</code> sampel render, mode Dithered memiliki <code>16</code> tingkat kerapatan efektif per piksel untuk meredam bintik halus. Latihan: Tentukan mode alfa ideal untuk 3 aset (daun pohon, jendela tunggal, asap tipis).</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Transparansi Alfa: Dithered vs Blended dan Masalah Urutan (Bab 5: Blender Eevee: Rasterisasi Cepat dan Look-Dev Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Transparansi Alfa: Dithered vs Blended dan Masalah Urutan; tidak mengulang 5.C, menyerahkan kelanjutan ke 5.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 5.C (Virtual Shadow Maps dan Pengendalian Bias/Jarak Bayangan); menopang 5.E (Post-Processing Layar Real-Time: Bloom, GTAO, dan Depth of Field).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menggunakan mode Blended untuk seluruh rambut karakter berlapis karena urutan gambar akan berkedip. Sumber: <em>Blender Manual — Eevee Material Settings.</em>.</p>
+  <p>Jangan menggunakan mode Blended untuk seluruh rambut karakter berlapis karena urutan gambar akan berkedip. Sumber: <em>Blender Manual — Eevee Material Settings.</em></p>
   </details>
   <details>
   <summary><h3>E. Post-Processing Layar Real-Time: Bloom, GTAO, dan Depth of Field</h3></summary>
@@ -631,11 +631,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika objek memiliki emissive <code>4,0</code> dan threshold bloom <code>1,5</code>, kelebihan energi pendar = <code>4,0 - 1,5 = 2,5</code>. Latihan: Hitung kelebihan energi untuk lampu <code>2,8</code> dengan threshold <code>1,0</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Post-Processing Layar Real-Time: Bloom, GTAO, dan Depth of Field (Bab 5: Blender Eevee: Rasterisasi Cepat dan Look-Dev Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Post-Processing Layar Real-Time: Bloom, GTAO, dan Depth of Field; tidak mengulang 5.D, menyerahkan kelanjutan ke 5.F, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 5.D (Transparansi Alfa: Dithered vs Blended dan Masalah Urutan); menopang 5.F (Transisi Aset dan Paritas Visual antara Eevee dan Cycles).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menaikkan intensitas bloom berlebihan sampai mengaburkan detail wajah atau tipografi scene. Sumber: <em>Blender Manual — Real-Time Compositor & Eevee Post-Processing.</em>.</p>
+  <p>Jangan menaikkan intensitas bloom berlebihan sampai mengaburkan detail wajah atau tipografi scene. Sumber: <em>Blender Manual — Real-Time Compositor & Eevee Post-Processing.</em></p>
   </details>
   <details>
   <summary><h3>F. Transisi Aset dan Paritas Visual antara Eevee dan Cycles</h3></summary>
@@ -655,11 +655,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Selisih pencahayaan rata-rata (mean luminance) di bawah <code>5%</code> antara Eevee dan Cycles menjaga akurasi grading animatic. Latihan: Catat 4 node shader Cycles yang harus diberi fallback ringan di Eevee.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Transisi Aset dan Paritas Visual antara Eevee dan Cycles (Bab 5: Blender Eevee: Rasterisasi Cepat dan Look-Dev Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Transisi Aset dan Paritas Visual antara Eevee dan Cycles; tidak mengulang 5.E, menyerahkan kelanjutan ke 6.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 5.E (Post-Processing Layar Real-Time: Bloom, GTAO, dan Depth of Field); menopang 6.A (Arsitektur URP: Forward vs Forward+ vs Deferred Rendering Path).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan membuat dua versi pohon material terpisah jika cukup memakai node Mix/Switch berbasis Is Cycles. Sumber: <em>Blender Manual — Shader Nodes Compatibility.</em>.</p>
+  <p>Jangan membuat dua versi pohon material terpisah jika cukup memakai node Mix/Switch berbasis Is Cycles. Sumber: <em>Blender Manual — Shader Nodes Compatibility.</em></p>
   </details>
 </details>
 
@@ -686,11 +686,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada mobile GPU tile-based dengan <code>4× MSAA</code>, Forward rendering menghindari biaya bandwidth G-buffer <code>4×16 B = 64 B/piksel</code> milik Deferred. Latihan: Hitung ukuran G-buffer pada <code>1920×1080</code> dengan <code>32 B/piksel</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Arsitektur URP: Forward vs Forward+ vs Deferred Rendering Path (Bab 6: Unity URP: Rendering Efisien untuk Multiplatform dan Mobile); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Arsitektur URP: Forward vs Forward+ vs Deferred Rendering Path; tidak mengulang 5.F, menyerahkan kelanjutan ke 6.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 5.F (Transisi Aset dan Paritas Visual antara Eevee dan Cycles); menopang 6.B (Lightmapping dengan Progressive Lightmapper dan Light Probes).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengaktifkan Deferred rendering di proyek mobile lawas tanpa mengukur beban thermal throttling. Sumber: <em>Unity Documentation — URP Rendering Paths.</em>.</p>
+  <p>Jangan mengaktifkan Deferred rendering di proyek mobile lawas tanpa mengukur beban thermal throttling. Sumber: <em>Unity Documentation — URP Rendering Paths.</em></p>
   </details>
   <details>
   <summary><h3>B. Lightmapping dengan Progressive Lightmapper dan Light Probes</h3></summary>
@@ -710,11 +710,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Lantai <code>10×10 m</code> (<code>100 m²</code>) pada <code>20 texels/m</code> membutuhkan <code>100 × 20² = 40.000 texel</code> (~<code>200×200</code> piksel). Latihan: Hitung texel untuk ruangan total <code>150 m²</code> pada <code>10 texels/m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Lightmapping dengan Progressive Lightmapper dan Light Probes (Bab 6: Unity URP: Rendering Efisien untuk Multiplatform dan Mobile); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Lightmapping dengan Progressive Lightmapper dan Light Probes; tidak mengulang 6.A, menyerahkan kelanjutan ke 6.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 6.A (Arsitektur URP: Forward vs Forward+ vs Deferred Rendering Path); menopang 6.C (Shadow Cascades, Distance, dan Resolusi Peta Bayangan URP).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menaikkan lightmap resolution hingga 4096×4096 untuk seluruh props kecil yang jauh dari kamera. Sumber: <em>Unity Documentation — Progressive Lightmapper & Light Probes.</em>.</p>
+  <p>Jangan menaikkan lightmap resolution hingga 4096×4096 untuk seluruh props kecil yang jauh dari kamera. Sumber: <em>Unity Documentation — Progressive Lightmapper & Light Probes.</em></p>
   </details>
   <details>
   <summary><h3>C. Shadow Cascades, Distance, dan Resolusi Peta Bayangan URP</h3></summary>
@@ -734,11 +734,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Shadow distance <code>100 m</code> dengan split 10% pada peta <code>2048 px</code> mengalokasikan <code>10 m</code> pertama dengan resolusi <code>~205 px/m</code>. Latihan: Hitung kerapatan jika jarak diturunkan ke <code>40 m</code> dengan split 25%.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Shadow Cascades, Distance, dan Resolusi Peta Bayangan URP (Bab 6: Unity URP: Rendering Efisien untuk Multiplatform dan Mobile); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Shadow Cascades, Distance, dan Resolusi Peta Bayangan URP; tidak mengulang 6.B, menyerahkan kelanjutan ke 6.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 6.B (Lightmapping dengan Progressive Lightmapper dan Light Probes); menopang 6.D (GPU Instancing, SRP Batcher, dan Optimasi Draw Calls).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel shadow distance 500 m untuk game interior koridor sempit. Sumber: <em>Unity Documentation — URP Shadows & Cascades.</em>.</p>
+  <p>Jangan menyetel shadow distance 500 m untuk game interior koridor sempit. Sumber: <em>Unity Documentation — URP Shadows & Cascades.</em></p>
   </details>
   <details>
   <summary><h3>D. GPU Instancing, SRP Batcher, dan Optimasi Draw Calls</h3></summary>
@@ -758,11 +758,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memangkas <code>1.200</code> SetPass calls menjadi <code>120</code> dengan shader seragam menurunkan waktu CPU render thread dari <code>11 ms</code> menjadi <code>2,8 ms</code>. Latihan: Hitung selisih persen penghematan waktu tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada GPU Instancing, SRP Batcher, dan Optimasi Draw Calls (Bab 6: Unity URP: Rendering Efisien untuk Multiplatform dan Mobile); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada GPU Instancing, SRP Batcher, dan Optimasi Draw Calls; tidak mengulang 6.C, menyerahkan kelanjutan ke 6.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 6.C (Shadow Cascades, Distance, dan Resolusi Peta Bayangan URP); menopang 6.E (Volume Framework URP untuk Post-Processing Berbasis Ruang).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mencampur puluhan varian shader unik hanya untuk mengganti satu angka warna atau roughness. Sumber: <em>Unity Documentation — SRP Batcher & GPU Instancing.</em>.</p>
+  <p>Jangan mencampur puluhan varian shader unik hanya untuk mengganti satu angka warna atau roughness. Sumber: <em>Unity Documentation — SRP Batcher & GPU Instancing.</em></p>
   </details>
   <details>
   <summary><h3>E. Volume Framework URP untuk Post-Processing Berbasis Ruang</h3></summary>
@@ -782,11 +782,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pemain berjarak <code>1,5 m</code> di dalam zona transisi Blend Distance <code>3,0 m</code> menerima campuran <code>t = 1,5 / 3,0 = 0,5</code> (50%) efek gua. Latihan: Hitung <code>t</code> pada jarak <code>2,4 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Volume Framework URP untuk Post-Processing Berbasis Ruang (Bab 6: Unity URP: Rendering Efisien untuk Multiplatform dan Mobile); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Volume Framework URP untuk Post-Processing Berbasis Ruang; tidak mengulang 6.D, menyerahkan kelanjutan ke 7.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 6.D (GPU Instancing, SRP Batcher, dan Optimasi Draw Calls); menopang 7.A (Pencahayaan Fisik Penuh: Lux, Lumen, EV100, dan Kamera Fisik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mematikan opsi HDR pada URP Asset sambil mengharapkan Bloom bekerja hanya pada lampu terang. Sumber: <em>Unity Documentation — URP Volumes & Post-Processing.</em>.</p>
+  <p>Jangan mematikan opsi HDR pada URP Asset sambil mengharapkan Bloom bekerja hanya pada lampu terang. Sumber: <em>Unity Documentation — URP Volumes & Post-Processing.</em></p>
   </details>
 </details>
 
@@ -813,11 +813,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada <code>f/16</code> (<code>N² = 256</code>), shutter <code>1/125 s</code> (<code>t = 0,008</code>), <code>ISO 100</code>: <code>EV100 = log₂(256 × 125) = log₂(32.000) ≈ 14,97</code> (Sunny 16). Latihan: Hitung EV100 untuk <code>f/2.8</code>, <code>1/60 s</code>, <code>ISO 100</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Pencahayaan Fisik Penuh: Lux, Lumen, EV100, dan Kamera Fisik (Bab 7: Unity HDRP: Visual Fotorealistik untuk PC, Konsol, dan Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Pencahayaan Fisik Penuh: Lux, Lumen, EV100, dan Kamera Fisik; tidak mengulang 6.E, menyerahkan kelanjutan ke 7.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 6.E (Volume Framework URP untuk Post-Processing Berbasis Ruang); menopang 7.B (Screen-Space GI, Ambient Occlusion, dan Reflections HDRP).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menggabungkan lampu 100.000 lux dengan exposure default 0 karena layar akan terbakar putih. Sumber: <em>Unity Documentation — HDRP Physical Light Units & Exposure.</em>.</p>
+  <p>Jangan menggabungkan lampu 100.000 lux dengan exposure default 0 karena layar akan terbakar putih. Sumber: <em>Unity Documentation — HDRP Physical Light Units & Exposure.</em></p>
   </details>
   <details>
   <summary><h3>B. Screen-Space GI, Ambient Occlusion, dan Reflections HDRP</h3></summary>
@@ -837,11 +837,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di <code>1440p</code>, pass SSGI resolusi penuh (<code>3,68 juta piksel</code>) memakan <code>~3,2 ms</code>; mode Half Resolution hanya <code>0,92 juta piksel</code> (~<code>1,1 ms</code>). Latihan: Hitung pengurangan jumlah piksel persentase pada mode Half Resolution.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Screen-Space GI, Ambient Occlusion, dan Reflections HDRP (Bab 7: Unity HDRP: Visual Fotorealistik untuk PC, Konsol, dan Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Screen-Space GI, Ambient Occlusion, dan Reflections HDRP; tidak mengulang 7.A, menyerahkan kelanjutan ke 7.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 7.A (Pencahayaan Fisik Penuh: Lux, Lumen, EV100, dan Kamera Fisik); menopang 7.C (Adaptive Probe Volumes (APV) dan Streaming Cahaya Global).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengaktifkan kualitas Ultra SSR pada kaca buram roughness > 0,6 di mana Reflection Probe sudah cukup. Sumber: <em>Unity Documentation — HDRP Screen-Space GI & Reflections.</em>.</p>
+  <p>Jangan mengaktifkan kualitas Ultra SSR pada kaca buram roughness > 0,6 di mana Reflection Probe sudah cukup. Sumber: <em>Unity Documentation — HDRP Screen-Space GI & Reflections.</em></p>
   </details>
   <details>
   <summary><h3>C. Adaptive Probe Volumes (APV) dan Streaming Cahaya Global</h3></summary>
@@ -861,11 +861,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Adegan luar ruang <code>300×300 m</code> yang menggunakan probe halus hanya di zona bangunan (<code>50×50 m</code>) menghemat memori APV drastis dibanding grid seragam <code>1 m</code> (<code>90.000</code> sel dasar). Latihan: Hitung penghematan rasio area tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Adaptive Probe Volumes (APV) dan Streaming Cahaya Global (Bab 7: Unity HDRP: Visual Fotorealistik untuk PC, Konsol, dan Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Adaptive Probe Volumes (APV) dan Streaming Cahaya Global; tidak mengulang 7.B, menyerahkan kelanjutan ke 7.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 7.B (Screen-Space GI, Ambient Occlusion, dan Reflections HDRP); menopang 7.D (Volumetric Fog, Clouds, dan Pencahayaan Atmosferik HDRP).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menaruh dinding berketebalan 0 (single plane) pada interior yang memakai APV tanpa mengaktifkan Backface Tolerance. Sumber: <em>Unity Documentation — Adaptive Probe Volumes.</em>.</p>
+  <p>Jangan menaruh dinding berketebalan 0 (single plane) pada interior yang memakai APV tanpa mengaktifkan Backface Tolerance. Sumber: <em>Unity Documentation — Adaptive Probe Volumes.</em></p>
   </details>
   <details>
   <summary><h3>D. Volumetric Fog, Clouds, dan Pencahayaan Atmosferik HDRP</h3></summary>
@@ -885,11 +885,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Meningkatkan froxel menjadi <code>320 × 180 × 128</code> menghasilkan <code>7.372.800</code> sel (<code>8×</code> beban memori dan shader). Latihan: Hitung jumlah froxel untuk grid <code>200 × 112 × 64</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Volumetric Fog, Clouds, dan Pencahayaan Atmosferik HDRP (Bab 7: Unity HDRP: Visual Fotorealistik untuk PC, Konsol, dan Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Volumetric Fog, Clouds, dan Pencahayaan Atmosferik HDRP; tidak mengulang 7.C, menyerahkan kelanjutan ke 7.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 7.C (Adaptive Probe Volumes (APV) dan Streaming Cahaya Global); menopang 7.E (Ray Tracing Perangkat Keras (DXR) dan Path Tracer HDRP).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memakai mean free path 1 meter untuk seluruh ruangan besar kecuali sedang membuat adegan badai kabut ekstrem. Sumber: <em>Unity Documentation — HDRP Volumetric Fog & Physically Based Sky.</em>.</p>
+  <p>Jangan memakai mean free path 1 meter untuk seluruh ruangan besar kecuali sedang membuat adegan badai kabut ekstrem. Sumber: <em>Unity Documentation — HDRP Volumetric Fog & Physically Based Sky.</em></p>
   </details>
   <details>
   <summary><h3>E. Ray Tracing Perangkat Keras (DXR) dan Path Tracer HDRP</h3></summary>
@@ -909,11 +909,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengombinasikan HDRP Raytraced Reflections pada cermin + SSR di lantai kasar menjaga waktu frame <code>< 16,6 ms</code> pada GPU RTX. Latihan: Tentukan 3 efek raytraced paling berdampak visual pada interior arsitektur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Ray Tracing Perangkat Keras (DXR) dan Path Tracer HDRP (Bab 7: Unity HDRP: Visual Fotorealistik untuk PC, Konsol, dan Film); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Ray Tracing Perangkat Keras (DXR) dan Path Tracer HDRP; tidak mengulang 7.D, menyerahkan kelanjutan ke 8.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 7.D (Volumetric Fog, Clouds, dan Pencahayaan Atmosferik HDRP); menopang 8.A (Konsep Virtualized Geometry dan Klaster Segitiga Nanite).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengaktifkan Path Tracing interaktif tanpa menargetkan frame accumulation limit pada proyek game. Sumber: <em>Unity Documentation — HDRP Ray Tracing & Path Tracing.</em>.</p>
+  <p>Jangan mengaktifkan Path Tracing interaktif tanpa menargetkan frame accumulation limit pada proyek game. Sumber: <em>Unity Documentation — HDRP Ray Tracing & Path Tracing.</em></p>
   </details>
 </details>
 
@@ -940,11 +940,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Aset patung <code>10 juta</code> segitiga yang di layar hanya menempati <code>200×200 px</code> (<code>40.000 px</code>) di-render oleh klaster beresolusi sub-piksel tanpa menggambar jutaan segitiga tak terlihat. Latihan: Hitung estimasi jumlah klaster dasar untuk mesh <code>128.000</code> segitiga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Konsep Virtualized Geometry dan Klaster Segitiga Nanite (Bab 8: Unreal Engine 5: Geometri Nanite dan Arsitektur Render Modern); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Konsep Virtualized Geometry dan Klaster Segitiga Nanite; tidak mengulang 7.E, menyerahkan kelanjutan ke 8.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 7.E (Ray Tracing Perangkat Keras (DXR) dan Path Tracer HDRP); menopang 8.B (Rasterizer Perangkat Lunak vs Perangkat Keras di Nanite).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengaktifkan Nanite tanpa mengecek apakah material memakai translucent/masked alpha overdraw ekstrem. Sumber: <em>Epic Games Documentation — Nanite Virtualized Geometry.</em>.</p>
+  <p>Jangan mengaktifkan Nanite tanpa mengecek apakah material memakai translucent/masked alpha overdraw ekstrem. Sumber: <em>Epic Games Documentation — Nanite Virtualized Geometry.</em></p>
   </details>
   <details>
   <summary><h3>B. Rasterizer Perangkat Lunak vs Perangkat Keras di Nanite</h3></summary>
@@ -964,11 +964,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kartu daun alpha masked <code>80%</code> transparan memicu <code>5×</code> overdraw di area kanopi; menggantinya dengan geometri daun padat menghilangkan biaya pixel discard. Latihan: Sebutkan 2 penyebab overdraw tinggi di adegan hutan Nanite.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Rasterizer Perangkat Lunak vs Perangkat Keras di Nanite (Bab 8: Unreal Engine 5: Geometri Nanite dan Arsitektur Render Modern); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Rasterizer Perangkat Lunak vs Perangkat Keras di Nanite; tidak mengulang 8.A, menyerahkan kelanjutan ke 8.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 8.A (Konsep Virtualized Geometry dan Klaster Segitiga Nanite); menopang 8.C (World Position Offset (WPO) dan Animasi Angin pada Nanite).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengandalkan kartu alpha plane tipis raksasa untuk memodelkan dedaunan rapat di UE5. Sumber: <em>Epic Games Documentation — Nanite Visualization & Performance.</em>.</p>
+  <p>Jangan mengandalkan kartu alpha plane tipis raksasa untuk memodelkan dedaunan rapat di UE5. Sumber: <em>Epic Games Documentation — Nanite Visualization & Performance.</em></p>
   </details>
   <details>
   <summary><h3>C. World Position Offset (WPO) dan Animasi Angin pada Nanite</h3></summary>
@@ -988,11 +988,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Membatasi WPO dalam radius <code>50 m</code> dibanding <code>200 m</code> menurunkan area yang dievaluasi sebesar <code>1 - (50/200)² = 93,75%</code>. Latihan: Hitung persentase penurunan area untuk radius <code>40 m</code> vs <code>100 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada World Position Offset (WPO) dan Animasi Angin pada Nanite (Bab 8: Unreal Engine 5: Geometri Nanite dan Arsitektur Render Modern); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada World Position Offset (WPO) dan Animasi Angin pada Nanite; tidak mengulang 8.B, menyerahkan kelanjutan ke 8.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 8.B (Rasterizer Perangkat Lunak vs Perangkat Keras di Nanite); menopang 8.D (Virtual Shadow Maps (VSM) bersama Nanite).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel Max WPO Displacement 500 cm pada rumput yang hanya bergoyang 5 cm. Sumber: <em>Epic Games Documentation — Nanite World Position Offset.</em>.</p>
+  <p>Jangan menyetel Max WPO Displacement 500 cm pada rumput yang hanya bergoyang 5 cm. Sumber: <em>Epic Games Documentation — Nanite World Position Offset.</em></p>
   </details>
   <details>
   <summary><h3>D. Virtual Shadow Maps (VSM) bersama Nanite</h3></summary>
@@ -1012,11 +1012,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pohon jauh yang menggoyang bayangan memicu invalidation terus-menerus; mematikan Shadow WPO pada jarak > <code>30 m</code> mengembalikan status halaman ke Cached (hijau). Latihan: Hitung jumlah halaman jika virtual map berukuran <code>8.192×8.192</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Virtual Shadow Maps (VSM) bersama Nanite (Bab 8: Unreal Engine 5: Geometri Nanite dan Arsitektur Render Modern); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Virtual Shadow Maps (VSM) bersama Nanite; tidak mengulang 8.C, menyerahkan kelanjutan ke 8.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 8.C (World Position Offset (WPO) dan Animasi Angin pada Nanite); menopang 8.E (Keterbatasan Nanite dan Persiapan Aset dari Blender ke UE5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengabaikan merahnya tampilan Cached Page saat mendiagnosis FPS rendah pada adegan outdoor UE5. Sumber: <em>Epic Games Documentation — Virtual Shadow Maps.</em>.</p>
+  <p>Jangan mengabaikan merahnya tampilan Cached Page saat mendiagnosis FPS rendah pada adegan outdoor UE5. Sumber: <em>Epic Games Documentation — Virtual Shadow Maps.</em></p>
   </details>
   <details>
   <summary><h3>E. Keterbatasan Nanite dan Persiapan Aset dari Blender ke UE5</h3></summary>
@@ -1036,11 +1036,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dinding setinggi <code>3,2 m</code> di Blender harus terbaca <code>320 cm</code> di UE5 Details Panel. Latihan: Konversi dimensi ruangan <code>6,5 × 4,2 × 2,8 m</code> ke sentimeter UE5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Keterbatasan Nanite dan Persiapan Aset dari Blender ke UE5 (Bab 8: Unreal Engine 5: Geometri Nanite dan Arsitektur Render Modern); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Keterbatasan Nanite dan Persiapan Aset dari Blender ke UE5; tidak mengulang 8.D, menyerahkan kelanjutan ke 9.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 8.D (Virtual Shadow Maps (VSM) bersama Nanite); menopang 9.A (Arsitektur Hibrida Lumen: Mesh Distance Fields & Screen Traces).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa menonaktifkan kompresi destruktif atau memeriksa arah sumbu Z-up/Y-forward saat mengekspor FBX. Sumber: <em>Epic Games Documentation — Importing Assets & Nanite Requirements.</em>.</p>
+  <p>Jangan lupa menonaktifkan kompresi destruktif atau memeriksa arah sumbu Z-up/Y-forward saat mengekspor FBX. Sumber: <em>Epic Games Documentation — Importing Assets & Nanite Requirements.</em></p>
   </details>
 </details>
 
@@ -1067,11 +1067,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika dinding tebal hanya <code>2 cm</code>, resolusi SDF mungkin melewatkannya dan menyebabkan kebocoran cahaya (light leak); perbesar ketebalan minimum menjadi <code>10–20 cm</code>. Latihan: Sebutkan 3 lapisan penelusuran berurutan Lumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Arsitektur Hibrida Lumen: Mesh Distance Fields & Screen Traces (Bab 9: Unreal Engine 5: Global Illumination dan Reflections dengan Lumen); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Arsitektur Hibrida Lumen: Mesh Distance Fields & Screen Traces; tidak mengulang 8.E, menyerahkan kelanjutan ke 9.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 8.E (Keterbatasan Nanite dan Persiapan Aset dari Blender ke UE5); menopang 9.B (Software Ray Tracing vs Hardware Ray Tracing di Lumen).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan membangun dinding interior dari bidang satu sisi (zero thickness) untuk proyek Lumen. Sumber: <em>Epic Games Documentation — Lumen Technical Details.</em>.</p>
+  <p>Jangan membangun dinding interior dari bidang satu sisi (zero thickness) untuk proyek Lumen. Sumber: <em>Epic Games Documentation — Lumen Technical Details.</em></p>
   </details>
   <details>
   <summary><h3>B. Software Ray Tracing vs Hardware Ray Tracing di Lumen</h3></summary>
@@ -1091,11 +1091,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada skenario cermin ruang pamer, Hardware RT Hit Lighting menghilangkan ketiadaan bayangan halus namun dapat menambah <code>~2,5 ms</code> pada GPU RTX kelas menengah. Latihan: Tentukan mode tepat untuk game konsol 60 FPS vs film arsitektur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Software Ray Tracing vs Hardware Ray Tracing di Lumen (Bab 9: Unreal Engine 5: Global Illumination dan Reflections dengan Lumen); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Software Ray Tracing vs Hardware Ray Tracing di Lumen; tidak mengulang 9.A, menyerahkan kelanjutan ke 9.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 9.A (Arsitektur Hibrida Lumen: Mesh Distance Fields & Screen Traces); menopang 9.C (Menangani Noise, Ghosting, dan Kebocoran Cahaya pada Lumen).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan membiarkan mesh berlubang kompleks tanpa Hardware RT bila mengharapkan pantulan akurat di cermin besar. Sumber: <em>Epic Games Documentation — Lumen Global Illumination and Reflections.</em>.</p>
+  <p>Jangan membiarkan mesh berlubang kompleks tanpa Hardware RT bila mengharapkan pantulan akurat di cermin besar. Sumber: <em>Epic Games Documentation — Lumen Global Illumination and Reflections.</em></p>
   </details>
   <details>
   <summary><h3>C. Menangani Noise, Ghosting, dan Kebocoran Cahaya pada Lumen</h3></summary>
@@ -1115,11 +1115,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Panel LED tipis <code>2×10 cm</code> menghasilkan noise berat di dinding sekitar; mengganti peran iluminansinya ke Rect Light <code>20×30 cm</code> membersihkan noise instan. Latihan: Sebutkan 2 penyebab utama light leak di Lumen.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Menangani Noise, Ghosting, dan Kebocoran Cahaya pada Lumen (Bab 9: Unreal Engine 5: Global Illumination dan Reflections dengan Lumen); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Menangani Noise, Ghosting, dan Kebocoran Cahaya pada Lumen; tidak mengulang 9.B, menyerahkan kelanjutan ke 9.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 9.B (Software Ray Tracing vs Hardware Ray Tracing di Lumen); menopang 9.D (Emissive Materials dan Interaksi dengan Radiance Cache).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menggunakan emissive mesh berukuran milimeter sebagai sumber cahaya utama ruangan. Sumber: <em>Epic Games Documentation — Lumen Troubleshooting & Quality Settings.</em>.</p>
+  <p>Jangan menggunakan emissive mesh berukuran milimeter sebagai sumber cahaya utama ruangan. Sumber: <em>Epic Games Documentation — Lumen Troubleshooting & Quality Settings.</em></p>
   </details>
   <details>
   <summary><h3>D. Emissive Materials dan Interaksi dengan Radiance Cache</h3></summary>
@@ -1139,11 +1139,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Layar TV <code>1,5×0,8 m</code> dengan emissive <code>8,0</code> menerangi sofa di depannya dengan lembut di Lumen tanpa tambahan Rect Light. Latihan: Hitung luas penampang layar TV tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Emissive Materials dan Interaksi dengan Radiance Cache (Bab 9: Unreal Engine 5: Global Illumination dan Reflections dengan Lumen); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Emissive Materials dan Interaksi dengan Radiance Cache; tidak mengulang 9.C, menyerahkan kelanjutan ke 9.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 9.C (Menangani Noise, Ghosting, dan Kebocoran Cahaya pada Lumen); menopang 9.E (Movie Render Queue (MRQ) untuk Output Sinematik UE5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel emissive 1.000+ tanpa memeriksa dampaknya pada clipping bloom dan flickering Lumen. Sumber: <em>Epic Games Documentation — Lumen Emissive Lighting.</em>.</p>
+  <p>Jangan menyetel emissive 1.000+ tanpa memeriksa dampaknya pada clipping bloom dan flickering Lumen. Sumber: <em>Epic Games Documentation — Lumen Emissive Lighting.</em></p>
   </details>
   <details>
   <summary><h3>E. Movie Render Queue (MRQ) untuk Output Sinematik UE5</h3></summary>
@@ -1163,11 +1163,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: <code>Spatial = 2</code> dan <code>Temporal = 8</code> menghasilkan <code>2 × 8 = 16</code> subsampel per frame; <code>240 frame</code> = <code>3.840</code> kali evaluasi scene. Latihan: Hitung total subsampel untuk <code>1×16</code> vs <code>4×4</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Movie Render Queue (MRQ) untuk Output Sinematik UE5 (Bab 9: Unreal Engine 5: Global Illumination dan Reflections dengan Lumen); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Movie Render Queue (MRQ) untuk Output Sinematik UE5; tidak mengulang 9.D, menyerahkan kelanjutan ke 10.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 9.D (Emissive Materials dan Interaksi dengan Radiance Cache); menopang 10.A (Three-Point Lighting dan Pengembangan ke Tata Cahaya Bermotivasi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel Engine Warm-Up = 0 pada adegan Lumen karena frame awal akan tampak gelap atau ber-noise. Sumber: <em>Epic Games Documentation — Movie Render Queue.</em>.</p>
+  <p>Jangan menyetel Engine Warm-Up = 0 pada adegan Lumen karena frame awal akan tampak gelap atau ber-noise. Sumber: <em>Epic Games Documentation — Movie Render Queue.</em></p>
   </details>
 </details>
 
@@ -1194,11 +1194,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Key <code>800 lm</code> dan Fill <code>200 lm</code> di sisi bayangan menghasilkan rasio kontras <code>(800 + 200) / 200 = 5:1</code> (dramatis moderat). Latihan: Hitung rasio kontras jika Fill dinaikkan menjadi <code>400 lm</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Three-Point Lighting dan Pengembangan ke Tata Cahaya Bermotivasi (Bab 10: Tata Cahaya Fotografi dan Sinematografi 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Three-Point Lighting dan Pengembangan ke Tata Cahaya Bermotivasi; tidak mengulang 9.E, menyerahkan kelanjutan ke 10.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 9.E (Movie Render Queue (MRQ) untuk Output Sinematik UE5); menopang 10.B (Suhu Warna (Kelvin) dan Harmoni Kontras Hangat–Dingin).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menempatkan Fill Light sama kuatnya dengan Key Light sehingga subjek tampak datar (flat lighting). Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em>.</p>
+  <p>Jangan menempatkan Fill Light sama kuatnya dengan Key Light sehingga subjek tampak datar (flat lighting). Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em></p>
   </details>
   <details>
   <summary><h3>B. Suhu Warna (Kelvin) dan Harmoni Kontras Hangat–Dingin</h3></summary>
@@ -1218,11 +1218,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Adegan kafe malam memakai lampu meja <code>2.800 K</code> di sisi wajah kanan dan cahaya jendela <code>7.500 K</code> di sisi kiri (selisih <code>4.700 K</code>). Latihan: Tentukan pasangan Kelvin untuk adegan fajar di hutan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Suhu Warna (Kelvin) dan Harmoni Kontras Hangat–Dingin (Bab 10: Tata Cahaya Fotografi dan Sinematografi 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Suhu Warna (Kelvin) dan Harmoni Kontras Hangat–Dingin; tidak mengulang 10.A, menyerahkan kelanjutan ke 10.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 10.A (Three-Point Lighting dan Pengembangan ke Tata Cahaya Bermotivasi); menopang 10.C (Ukuran Sumber Cahaya, Penumbra, dan Kualitas Bayangan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel warna lampu biru murni RGB (0,0,1) karena akan mematikan seluruh kanal warna merah kulit aktor. Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em>.</p>
+  <p>Jangan menyetel warna lampu biru murni RGB (0,0,1) karena akan mematikan seluruh kanal warna merah kulit aktor. Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em></p>
   </details>
   <details>
   <summary><h3>C. Ukuran Sumber Cahaya, Penumbra, dan Kualitas Bayangan</h3></summary>
@@ -1242,11 +1242,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Softbox lebar <code>1,0 m</code> berjarak <code>2,0 m</code> memberi <code>α = 0,5 rad</code> (<code>~28,6°</code>); jika dijauhkan ke <code>4,0 m</code> menjadi <code>0,25 rad</code> (lebih keras). Latihan: Berapa lebar lampu agar pada <code>4,0 m</code> tetap selembut <code>1,0 m</code> di <code>2,0 m</code>?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Ukuran Sumber Cahaya, Penumbra, dan Kualitas Bayangan (Bab 10: Tata Cahaya Fotografi dan Sinematografi 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Ukuran Sumber Cahaya, Penumbra, dan Kualitas Bayangan; tidak mengulang 10.B, menyerahkan kelanjutan ke 10.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 10.B (Suhu Warna (Kelvin) dan Harmoni Kontras Hangat–Dingin); menopang 10.D (Gobo, Cookies, dan Pembentukan Cahaya (Light Shaping)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengecilkan ukuran Area Light jadi 1 cm saat menaikkan intensitasnya kalau Anda menginginkan bayangan potret lembut. Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em>.</p>
+  <p>Jangan mengecilkan ukuran Area Light jadi 1 cm saat menaikkan intensitasnya kalau Anda menginginkan bayangan potret lembut. Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em></p>
   </details>
   <details>
   <summary><h3>D. Gobo, Cookies, dan Pembentukan Cahaya (Light Shaping)</h3></summary>
@@ -1266,11 +1266,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Cahaya menembus gobo berjarak <code>0,5 m</code> dari lampu ke dinding berjarak <code>5,0 m</code> memperbesar pola sebesar <code>5,0 / 0,5 = 10×</code>. Latihan: Hitung perbesaran pola bila gobo digeser ke <code>1,0 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Gobo, Cookies, dan Pembentukan Cahaya (Light Shaping) (Bab 10: Tata Cahaya Fotografi dan Sinematografi 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Gobo, Cookies, dan Pembentukan Cahaya (Light Shaping); tidak mengulang 10.C, menyerahkan kelanjutan ke 10.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 10.C (Ukuran Sumber Cahaya, Penumbra, dan Kualitas Bayangan); menopang 10.E (Pencahayaan Lingkungan dengan HDRI (Image-Based Lighting)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menggunakan gobo resolusi rendah pada close-up sehingga tepi pikselisasi proyeksi terlihat di dinding. Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em>.</p>
+  <p>Jangan menggunakan gobo resolusi rendah pada close-up sehingga tepi pikselisasi proyeksi terlihat di dinding. Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em></p>
   </details>
   <details>
   <summary><h3>E. Pencahayaan Lingkungan dengan HDRI (Image-Based Lighting)</h3></summary>
@@ -1290,11 +1290,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Berkas JPG 8-bit memangkas kecerahan matahari di <code>255</code> (<code>1,0</code>), sehingga rasio matahari:langit hilang; EXR 32-bit mempertahankan rasio <code>500:1</code> untuk bayangan tajam alami. Latihan: Jelaskan fungsi bola abu-abu 18% saat kalibrasi look-dev.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Pencahayaan Lingkungan dengan HDRI (Image-Based Lighting) (Bab 10: Tata Cahaya Fotografi dan Sinematografi 3D); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Pencahayaan Lingkungan dengan HDRI (Image-Based Lighting); tidak mengulang 10.D, menyerahkan kelanjutan ke 11.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 10.D (Gobo, Cookies, dan Pembentukan Cahaya (Light Shaping)); menopang 11.A (Koefisien Absorpsi, Scattering, dan Fungsi Fase Henyey-Greenstein).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memakai gambar PNG/JPG biasa sebagai environment map jika Anda membutuhkan bayangan matahari tajam. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em>.</p>
+  <p>Jangan memakai gambar PNG/JPG biasa sebagai environment map jika Anda membutuhkan bayangan matahari tajam. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em></p>
   </details>
 </details>
 
@@ -1321,11 +1321,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kabut dengan <code>σ_t = 0,05 /m</code> pada jarak <code>20 m</code> meloloskan cahaya <code>T = e^(-0,05 × 20) = e^(-1) ≈ 36,8%</code>. Latihan: Hitung transmitansi pada jarak <code>40 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Koefisien Absorpsi, Scattering, dan Fungsi Fase Henyey-Greenstein (Bab 11: Teknik Atmosfer, Volumetrik, dan Media Berpartisipasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Koefisien Absorpsi, Scattering, dan Fungsi Fase Henyey-Greenstein; tidak mengulang 10.E, menyerahkan kelanjutan ke 11.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 10.E (Pencahayaan Lingkungan dengan HDRI (Image-Based Lighting)); menopang 11.B (Volume Scatter Global vs Bounding Box Lokal).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel anisotropy g = 0,999 karena memicu noise firefly ekstrem pada path tracer. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em>.</p>
+  <p>Jangan menyetel anisotropy g = 0,999 karena memicu noise firefly ekstrem pada path tracer. Sumber: <em>Pharr, Jakob & Humphreys (2023), Physically Based Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>B. Volume Scatter Global vs Bounding Box Lokal</h3></summary>
@@ -1345,11 +1345,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dengan <code>σ_t = 0,02 /m</code>, cahaya dari langit jarak <code>500 m</code> tersisa <code>e^(-10) ≈ 0,0045%</code> jika memakai World Volume global. Latihan: Hitung jarak di mana transmitansi tinggal <code>~5%</code> untuk <code>σ_t = 0,1 /m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Volume Scatter Global vs Bounding Box Lokal (Bab 11: Teknik Atmosfer, Volumetrik, dan Media Berpartisipasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Volume Scatter Global vs Bounding Box Lokal; tidak mengulang 11.A, menyerahkan kelanjutan ke 11.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 11.A (Koefisien Absorpsi, Scattering, dan Fungsi Fase Henyey-Greenstein); menopang 11.C (Step Rate, Max Steps, dan Keseimbangan Noise Volumetrik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memasukkan Volume Scatter langsung ke World Output tanpa node clamping jarak (Map Range/Camera Data). Sumber: <em>Blender Manual — Volume Scatter & World Volumes.</em>.</p>
+  <p>Jangan memasukkan Volume Scatter langsung ke World Output tanpa node clamping jarak (Map Range/Camera Data). Sumber: <em>Blender Manual — Volume Scatter & World Volumes.</em></p>
   </details>
   <details>
   <summary><h3>C. Step Rate, Max Steps, dan Keseimbangan Noise Volumetrik</h3></summary>
@@ -1369,11 +1369,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menembus volume setebal <code>4 m</code> dengan langkah <code>0,1 m</code> butuh <code>40</code> evaluasi; memperhalus ke <code>0,025 m</code> melonjak jadi <code>160</code> evaluasi (<code>4×</code> lebih lama). Latihan: Hitung evaluasi jika tebal volume <code>6 m</code> dengan langkah <code>0,2 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Step Rate, Max Steps, dan Keseimbangan Noise Volumetrik (Bab 11: Teknik Atmosfer, Volumetrik, dan Media Berpartisipasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Step Rate, Max Steps, dan Keseimbangan Noise Volumetrik; tidak mengulang 11.B, menyerahkan kelanjutan ke 11.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 11.B (Volume Scatter Global vs Bounding Box Lokal); menopang 11.D (Rendering Data OpenVDB untuk Awan, Asap, dan Api).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menaikkan Volume Bounces hingga 12 pada asap hitam pekat karena waktu render membengkak tanpa perubahan visual berarti. Sumber: <em>Blender Manual — Cycles Volumes; OpenVDB Documentation.</em>.</p>
+  <p>Jangan menaikkan Volume Bounces hingga 12 pada asap hitam pekat karena waktu render membengkak tanpa perubahan visual berarti. Sumber: <em>Blender Manual — Cycles Volumes; OpenVDB Documentation.</em></p>
   </details>
   <details>
   <summary><h3>D. Rendering Data OpenVDB untuk Awan, Asap, dan Api</h3></summary>
@@ -1393,11 +1393,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Grid temperature berkisar <code>0–1</code> yang langsung masuk ke Kelvin <code>1–10</code> tampak hitam pekat; mengalikan dengan <code>3.500</code> memetakan puncak menjadi api putih hangat <code>3.500 K</code>. Latihan: Tentukan warna perkiraan untuk suhu <code>1.500 K</code>, <code>2.800 K</code>, dan <code>6.500 K</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Rendering Data OpenVDB untuk Awan, Asap, dan Api (Bab 11: Teknik Atmosfer, Volumetrik, dan Media Berpartisipasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Rendering Data OpenVDB untuk Awan, Asap, dan Api; tidak mengulang 11.C, menyerahkan kelanjutan ke 11.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 11.C (Step Rate, Max Steps, dan Keseimbangan Noise Volumetrik); menopang 11.E (Aerial Perspective dan Kedalaman Atmosfer Adegan Outdoor).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menaruh densitas asap konstan tanpa sedikit noise variasi sehingga awan terlihat seperti balok kapas kaku. Sumber: <em>OpenVDB Specification; Blender Manual — Principled Volume.</em>.</p>
+  <p>Jangan menaruh densitas asap konstan tanpa sedikit noise variasi sehingga awan terlihat seperti balok kapas kaku. Sumber: <em>OpenVDB Specification; Blender Manual — Principled Volume.</em></p>
   </details>
   <details>
   <summary><h3>E. Aerial Perspective dan Kedalaman Atmosfer Adegan Outdoor</h3></summary>
@@ -1417,11 +1417,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dengan <code>d_start = 50 m</code> dan <code>d_depth = 200 m</code>, gunung pada jarak <code>150 m</code> menerima kabut <code>(150 - 50) / 200 = 0,5</code> (50%). Latihan: Hitung faktor Mist pada jarak <code>210 m</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Aerial Perspective dan Kedalaman Atmosfer Adegan Outdoor (Bab 11: Teknik Atmosfer, Volumetrik, dan Media Berpartisipasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Aerial Perspective dan Kedalaman Atmosfer Adegan Outdoor; tidak mengulang 11.D, menyerahkan kelanjutan ke 11.F, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 11.D (Rendering Data OpenVDB untuk Awan, Asap, dan Api); menopang 11.F (Pencahayaan Volumetrik Real-Time pada Unity & UE5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan membuat kabut menutupi siluet subjek utama dalam jarak 5–10 m tanpa alasan cerita. Sumber: <em>Epic Games Docs — Exponential Height Fog; Birn (2013).</em>.</p>
+  <p>Jangan membuat kabut menutupi siluet subjek utama dalam jarak 5–10 m tanpa alasan cerita. Sumber: <em>Epic Games Docs — Exponential Height Fog; Birn (2013).</em></p>
   </details>
   <details>
   <summary><h3>F. Pencahayaan Volumetrik Real-Time pada Unity & UE5</h3></summary>
@@ -1441,11 +1441,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika hanya <code>2</code> lampu sorot panggung + <code>1</code> matahari yang mengaktifkan Volumetric Scattering Intensity > 0, biaya pass froxel tetap ~<code>0,8 ms</code>. Latihan: Sebutkan 2 cara meredam artefak stepping pada froxel kabut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Pencahayaan Volumetrik Real-Time pada Unity & UE5 (Bab 11: Teknik Atmosfer, Volumetrik, dan Media Berpartisipasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Pencahayaan Volumetrik Real-Time pada Unity & UE5; tidak mengulang 11.E, menyerahkan kelanjutan ke 12.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 11.E (Aerial Perspective dan Kedalaman Atmosfer Adegan Outdoor); menopang 12.A (Scene-Referred Linear vs Display-Referred Gamma).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan membiarkan 50 lampu titik di koridor sama-sama memicu bayangan volumetrik di GPU mobile/konsol. Sumber: <em>Epic Games Docs — Volumetric Fog; Unity HDRP Volumetric Fog Docs.</em>.</p>
+  <p>Jangan membiarkan 50 lampu titik di koridor sama-sama memicu bayangan volumetrik di GPU mobile/konsol. Sumber: <em>Epic Games Docs — Volumetric Fog; Unity HDRP Volumetric Fog Docs.</em></p>
   </details>
 </details>
 
@@ -1472,11 +1472,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Nilai sRGB tengah <code>0,5</code> (<code>128/255</code>) mewakili kecerahan linier hanya <code>0,5^2,2 ≈ 0,218</code> (bukan 50% cahaya fisik). Latihan: Hitung nilai linier dari sRGB <code>0,73</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Scene-Referred Linear vs Display-Referred Gamma (Bab 12: Manajemen Warna: Linear, ACES, dan AgX); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Scene-Referred Linear vs Display-Referred Gamma; tidak mengulang 11.F, menyerahkan kelanjutan ke 12.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 11.F (Pencahayaan Volumetrik Real-Time pada Unity & UE5); menopang 12.B (ACEScg, Working Space Gamut, dan Kompatibilitas Multi-Studio).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyimpan render intermediate OpenEXR dengan kurva gamma sRGB terpanggang ke dalam piksel. Sumber: <em>OpenColorIO Documentation; Academy ACES Primer.</em>.</p>
+  <p>Jangan menyimpan render intermediate OpenEXR dengan kurva gamma sRGB terpanggang ke dalam piksel. Sumber: <em>OpenColorIO Documentation; Academy ACES Primer.</em></p>
   </details>
   <details>
   <summary><h3>B. ACEScg, Working Space Gamut, dan Kompatibilitas Multi-Studio</h3></summary>
@@ -1496,11 +1496,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Tekstur sRGB merah murni yang tidak dikonversi IDT ke ACEScg tampak terlalu jenuh dan menyala tidak wajar saat disinari cahaya putih. Latihan: Sebutkan 3 komponen utama alur ACES.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada ACEScg, Working Space Gamut, dan Kompatibilitas Multi-Studio (Bab 12: Manajemen Warna: Linear, ACES, dan AgX); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada ACEScg, Working Space Gamut, dan Kompatibilitas Multi-Studio; tidak mengulang 12.A, menyerahkan kelanjutan ke 12.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 12.A (Scene-Referred Linear vs Display-Referred Gamma); menopang 12.C (View Transform: Standard, Filmic, dan AgX di Blender).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mencampur file EXR dalam Rec.709 linear dengan ACEScg tanpa menandai color space di metadata/nama berkas. Sumber: <em>Academy Color Encoding System (ACES) Documentation.</em>.</p>
+  <p>Jangan mencampur file EXR dalam Rec.709 linear dengan ACEScg tanpa menandai color space di metadata/nama berkas. Sumber: <em>Academy Color Encoding System (ACES) Documentation.</em></p>
   </details>
   <details>
   <summary><h3>C. View Transform: Standard, Filmic, dan AgX di Blender</h3></summary>
@@ -1520,11 +1520,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Lampu neon biru intensitas linier <code>16,0</code> (+4 stops) tetap tampak biru bersih dengan inti putih di AgX, bukan blok cyan datar. Latihan: Bandingkan kelebihan AgX terhadap Standard pada adegan api.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada View Transform: Standard, Filmic, dan AgX di Blender (Bab 12: Manajemen Warna: Linear, ACES, dan AgX); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada View Transform: Standard, Filmic, dan AgX di Blender; tidak mengulang 12.B, menyerahkan kelanjutan ke 12.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 12.B (ACEScg, Working Space Gamut, dan Kompatibilitas Multi-Studio); menopang 12.D (Eksposur, Look, dan Pengukuran False Color).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyetel pencahayaan akhir menggunakan View Transform Standard lalu beralih ke AgX di menit terakhir. Sumber: <em>Blender Manual — Color Management (AgX & Filmic).</em>.</p>
+  <p>Jangan menyetel pencahayaan akhir menggunakan View Transform Standard lalu beralih ke AgX di menit terakhir. Sumber: <em>Blender Manual — Color Management (AgX & Filmic).</em></p>
   </details>
   <details>
   <summary><h3>D. Eksposur, Look, dan Pengukuran False Color</h3></summary>
@@ -1544,11 +1544,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika area dahi karakter pada False Color berwarna merah (<code>> +6 EV</code>), turunkan Key Light sebesar <code>2 stops</code> (faktor <code>1/4</code> intensitas). Latihan: Berapa faktor perkalian intensitas untuk naik <code>3 stops</code>?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Eksposur, Look, dan Pengukuran False Color (Bab 12: Manajemen Warna: Linear, ACES, dan AgX); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Eksposur, Look, dan Pengukuran False Color; tidak mengulang 12.C, menyerahkan kelanjutan ke 12.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 12.C (View Transform: Standard, Filmic, dan AgX di Blender); menopang 12.E (LUT, Delivery Formats, dan Perbedaan Rec.709 vs HDR10).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menilai keseimbangan gelap-terang hanya dengan menaikkan kecerahan layar laptop Anda. Sumber: <em>Blender Manual — Color Management & False Color.</em>.</p>
+  <p>Jangan menilai keseimbangan gelap-terang hanya dengan menaikkan kecerahan layar laptop Anda. Sumber: <em>Blender Manual — Color Management & False Color.</em></p>
   </details>
   <details>
   <summary><h3>E. LUT, Delivery Formats, dan Perbedaan Rec.709 vs HDR10</h3></summary>
@@ -1568,11 +1568,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Perbedaan rasio puncak kecerahan HDR10 (<code>1.000 nit</code>) terhadap SDR (<code>100 nit</code>) adalah <code>10×</code> lipat (sekitar <code>+3,3 stops</code> headroom). Latihan: Hitung selisih stop untuk <code>400 nit</code> terhadap <code>100 nit</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada LUT, Delivery Formats, dan Perbedaan Rec.709 vs HDR10 (Bab 12: Manajemen Warna: Linear, ACES, dan AgX); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada LUT, Delivery Formats, dan Perbedaan Rec.709 vs HDR10; tidak mengulang 12.D, menyerahkan kelanjutan ke 13.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 12.D (Eksposur, Look, dan Pengukuran False Color); menopang 13.A (Dekomposisi Beauty Pass: Direct, Indirect, dan Color).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan merender langsung ke format MP4 8-bit terkompresi untuk sequence VFX yang masih butuh compositing. Sumber: <em>OpenColorIO & DaVinci Resolve Color Management Docs.</em>.</p>
+  <p>Jangan merender langsung ke format MP4 8-bit terkompresi untuk sequence VFX yang masih butuh compositing. Sumber: <em>OpenColorIO & DaVinci Resolve Color Management Docs.</em></p>
   </details>
 </details>
 
@@ -1599,11 +1599,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika <code>DiffDir = 0,8</code>, <code>DiffInd = 0,4</code>, dan <code>DiffCol = 0,5</code>, kontribusi Diffuse = <code>(0,8 + 0,4) × 0,5 = 0,6</code>. Latihan: Hitung ulang jika <code>DiffInd</code> dinaikkan <code>+25%</code> di compositor.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Dekomposisi Beauty Pass: Direct, Indirect, dan Color (Bab 13: AOV, Render Passes, dan Pipeline Compositing); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Dekomposisi Beauty Pass: Direct, Indirect, dan Color; tidak mengulang 12.E, menyerahkan kelanjutan ke 13.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 12.E (LUT, Delivery Formats, dan Perbedaan Rec.709 vs HDR10); menopang 13.B (Light Groups untuk Re-Lighting Instan di Compositor).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan melakukan operasi Color Grade langsung di atas Beauty 8-bit saat hanya pantulan logam yang perlu diredupkan. Sumber: <em>Blender Manual — Render Passes & Light Paths.</em>.</p>
+  <p>Jangan melakukan operasi Color Grade langsung di atas Beauty 8-bit saat hanya pantulan logam yang perlu diredupkan. Sumber: <em>Blender Manual — Render Passes & Light Paths.</em></p>
   </details>
   <details>
   <summary><h3>B. Light Groups untuk Re-Lighting Instan di Compositor</h3></summary>
@@ -1623,11 +1623,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: <code>5</code> Light Groups RGB dalam OpenEXR 16-bit half-float (<code>6 B/piksel</code> per grup) pada <code>1080p</code> (<code>2,07 juta piksel</code>) menambah <code>~62 MB</code> tak terkompresi (jauh lebih kecil setelah ZIP/DWAA). Latihan: Hitung overhead mentah untuk <code>4</code> grup pada <code>1080p</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Light Groups untuk Re-Lighting Instan di Compositor (Bab 13: AOV, Render Passes, dan Pipeline Compositing); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Light Groups untuk Re-Lighting Instan di Compositor; tidak mengulang 13.A, menyerahkan kelanjutan ke 13.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 13.A (Dekomposisi Beauty Pass: Direct, Indirect, dan Color); menopang 13.C (Cryptomatte untuk Masking Objek dan Material Otomatis).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa memasukkan Environment/World HDRI ke salah satu Light Group jika ingin mengubah kekuatan langit di compositor. Sumber: <em>Blender Manual — Light Groups.</em>.</p>
+  <p>Jangan lupa memasukkan Environment/World HDRI ke salah satu Light Group jika ingin mengubah kekuatan langit di compositor. Sumber: <em>Blender Manual — Light Groups.</em></p>
   </details>
   <details>
   <summary><h3>C. Cryptomatte untuk Masking Objek dan Material Otomatis</h3></summary>
@@ -1647,11 +1647,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memilih hanya helm karakter di kerumunan <code>200</code> objek memakai Cryptomatte memakan waktu detik tanpa membuat 10 material holdout manual. Latihan: Mengapa kompresi lossy JPEG/DWAA merusak Cryptomatte?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Cryptomatte untuk Masking Objek dan Material Otomatis (Bab 13: AOV, Render Passes, dan Pipeline Compositing); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Cryptomatte untuk Masking Objek dan Material Otomatis; tidak mengulang 13.B, menyerahkan kelanjutan ke 13.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 13.B (Light Groups untuk Re-Lighting Instan di Compositor); menopang 13.D (Depth (Z-Pass), Mist Pass, dan Motion Vector Pass).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menurunkan Cryptomatte ke 16-bit half-float karena bit hash ID objek akan terpotong dan matte gagal dibaca. Sumber: <em>Psyop Cryptomatte Specification; Blender Manual — Cryptomatte.</em>.</p>
+  <p>Jangan menurunkan Cryptomatte ke 16-bit half-float karena bit hash ID objek akan terpotong dan matte gagal dibaca. Sumber: <em>Psyop Cryptomatte Specification; Blender Manual — Cryptomatte.</em></p>
   </details>
   <details>
   <summary><h3>D. Depth (Z-Pass), Mist Pass, dan Motion Vector Pass</h3></summary>
@@ -1671,11 +1671,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Objek bergerak sejauh <code>24 px</code> antar frame pada <code>24 FPS</code> dengan shutter angle <code>180°</code> (<code>0,5 frame</code>) menghasilkan panjang streak blur = <code>24 × 0,5 = 12 px</code>. Latihan: Hitung streak untuk shutter <code>90°</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Depth (Z-Pass), Mist Pass, dan Motion Vector Pass (Bab 13: AOV, Render Passes, dan Pipeline Compositing); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Depth (Z-Pass), Mist Pass, dan Motion Vector Pass; tidak mengulang 13.C, menyerahkan kelanjutan ke 13.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 13.C (Cryptomatte untuk Masking Objek dan Material Otomatis); menopang 13.E (Format Output Multi-Layer OpenEXR dan Strategi Kompresi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memakai Z-Pass langsung sebagai faktor warna kabut tanpa membatasi nilai tak terhingga (infinity latar). Sumber: <em>Blender Manual — Render Passes (Z, Mist, Vector).</em>.</p>
+  <p>Jangan memakai Z-Pass langsung sebagai faktor warna kabut tanpa membatasi nilai tak terhingga (infinity latar). Sumber: <em>Blender Manual — Render Passes (Z, Mist, Vector).</em></p>
   </details>
   <details>
   <summary><h3>E. Format Output Multi-Layer OpenEXR dan Strategi Kompresi</h3></summary>
@@ -1695,11 +1695,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sequence <code>1.000 frame</code> 4K EXR uncompressed (<code>~132 MB/frame</code>) memakan <code>132 GB</code>; dengan kompresi ZIP lossless rata-rata <code>40%</code> turun menjadi <code>~53 GB</code>. Latihan: Hitung penghematan ruang pada <code>500 frame</code> 1080p (<code>32 MB/frame</code> mentah → rasio <code>35%</code>).</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Format Output Multi-Layer OpenEXR dan Strategi Kompresi (Bab 13: AOV, Render Passes, dan Pipeline Compositing); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Format Output Multi-Layer OpenEXR dan Strategi Kompresi; tidak mengulang 13.D, menyerahkan kelanjutan ke 14.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 13.D (Depth (Z-Pass), Mist Pass, dan Motion Vector Pass); menopang 14.A (Panjang Fokal, Ukuran Sensor, dan Sudut Pandang (FOV)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memakai PNG 8-bit untuk menyimpan render master yang akan di-grade berat karena muncul banding di langit. Sumber: <em>Academy OpenEXR Technical Specification.</em>.</p>
+  <p>Jangan memakai PNG 8-bit untuk menyimpan render master yang akan di-grade berat karena muncul banding di langit. Sumber: <em>Academy OpenEXR Technical Specification.</em></p>
   </details>
 </details>
 
@@ -1726,11 +1726,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sensor lebar <code>36 mm</code> dengan lensa <code>50 mm</code> memberi <code>FOV_h = 2 × arctan(36 / 100) ≈ 39,6°</code>. Latihan: Hitung FOV horizontal untuk lensa <code>24 mm</code> pada sensor <code>36 mm</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Panjang Fokal, Ukuran Sensor, dan Sudut Pandang (FOV) (Bab 14: Kamera Sinematik, Lensa, dan Depth of Field); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Panjang Fokal, Ukuran Sensor, dan Sudut Pandang (FOV); tidak mengulang 13.E, menyerahkan kelanjutan ke 14.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 13.E (Format Output Multi-Layer OpenEXR dan Strategi Kompresi); menopang 14.B (Aperture (f-stop), Kedalaman Ruang (DoF), dan Bokeh).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memakai lensa 18 mm jarak dekat untuk close-up wajah hero kecuali memang ingin efek karikatur distorsi hidung. Sumber: <em>Blender Manual — Camera Sensor & Lens; Epic Games Cine Camera Docs.</em>.</p>
+  <p>Jangan memakai lensa 18 mm jarak dekat untuk close-up wajah hero kecuali memang ingin efek karikatur distorsi hidung. Sumber: <em>Blender Manual — Camera Sensor & Lens; Epic Games Cine Camera Docs.</em></p>
   </details>
   <details>
   <summary><h3>B. Aperture (f-stop), Kedalaman Ruang (DoF), dan Bokeh</h3></summary>
@@ -1750,11 +1750,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Lensa <code>85 mm</code> pada <code>f/2.0</code> memiliki bukaan efektif <code>85 / 2 = 42,5 mm</code>; pada <code>f/8.0</code> menyusut ke <code>10,6 mm</code>. Latihan: Hitung diameter bukaan untuk lensa <code>50 mm</code> pada <code>f/1.4</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Aperture (f-stop), Kedalaman Ruang (DoF), dan Bokeh (Bab 14: Kamera Sinematik, Lensa, dan Depth of Field); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Aperture (f-stop), Kedalaman Ruang (DoF), dan Bokeh; tidak mengulang 14.A, menyerahkan kelanjutan ke 14.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 14.A (Panjang Fokal, Ukuran Sensor, dan Sudut Pandang (FOV)); menopang 14.C (Shutter Speed, Shutter Angle, dan Motion Blur Sinematik).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memakai f/0.2 di adegan skala miniatur tanpa menyadari seluruh kota bisa terlihat seperti mainan plastik (tilt-shift). Sumber: <em>Epic Games Documentation — Cine Camera Depth of Field.</em>.</p>
+  <p>Jangan memakai f/0.2 di adegan skala miniatur tanpa menyadari seluruh kota bisa terlihat seperti mainan plastik (tilt-shift). Sumber: <em>Epic Games Documentation — Cine Camera Depth of Field.</em></p>
   </details>
   <details>
   <summary><h3>C. Shutter Speed, Shutter Angle, dan Motion Blur Sinematik</h3></summary>
@@ -1774,11 +1774,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada <code>24 FPS</code> dan shutter <code>180°</code>: <code>t_shutter = 0,5 × (1/24) = 1/48 s ≈ 0,0208 s</code>. Latihan: Hitung <code>t_shutter</code> untuk <code>30 FPS</code> pada shutter <code>180°</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Shutter Speed, Shutter Angle, dan Motion Blur Sinematik (Bab 14: Kamera Sinematik, Lensa, dan Depth of Field); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Shutter Speed, Shutter Angle, dan Motion Blur Sinematik; tidak mengulang 14.B, menyerahkan kelanjutan ke 14.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 14.B (Aperture (f-stop), Kedalaman Ruang (DoF), dan Bokeh); menopang 14.D (Komposisi Kamera: Rule of Thirds, Framing, dan Aspect Ratio).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa mengaktifkan Motion Blur sebelum merender adegan lari atau roda berputar cepat (kecuali bergaya stop-motion). Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em>.</p>
+  <p>Jangan lupa mengaktifkan Motion Blur sebelum merender adegan lari atau roda berputar cepat (kecuali bergaya stop-motion). Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em></p>
   </details>
   <details>
   <summary><h3>D. Komposisi Kamera: Rule of Thirds, Framing, dan Aspect Ratio</h3></summary>
@@ -1798,11 +1798,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Lebar <code>1920 px</code> pada rasio sinema <code>2.39:1</code> memiliki tinggi aktif <code>1920 / 2,39 ≈ 803 px</code> (tersisa <code>138,5 px</code> letterbox atas-bawah di layar 1080p). Latihan: Hitung tinggi untuk rasio <code>1.85:1</code> pada lebar <code>1920 px</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Komposisi Kamera: Rule of Thirds, Framing, dan Aspect Ratio (Bab 14: Kamera Sinematik, Lensa, dan Depth of Field); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Komposisi Kamera: Rule of Thirds, Framing, dan Aspect Ratio; tidak mengulang 14.C, menyerahkan kelanjutan ke 14.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 14.C (Shutter Speed, Shutter Angle, dan Motion Blur Sinematik); menopang 14.E (Efek Optik Lensa: Vignette, Chromatic Aberration, dan Lens Flare).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memotong puncak kepala karakter atau menyentuhkan objek hero tepat di tepi bingkai luar. Sumber: <em>Mascelli (1998), The Five C's of Cinematography.</em>.</p>
+  <p>Jangan memotong puncak kepala karakter atau menyentuhkan objek hero tepat di tepi bingkai luar. Sumber: <em>Mascelli (1998), The Five C's of Cinematography.</em></p>
   </details>
   <details>
   <summary><h3>E. Efek Optik Lensa: Vignette, Chromatic Aberration, dan Lens Flare</h3></summary>
@@ -1822,11 +1822,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menambah vignette halus menggelapkan sudut dari luminansi <code>0,50</code> ke <code>0,43</code> (penurunan <code>14%</code>), menjaga keterbacaan detail bayangan. Latihan: Sebutkan 2 tanda penggunaan efek lensa yang berlebihan pada render amatir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Efek Optik Lensa: Vignette, Chromatic Aberration, dan Lens Flare (Bab 14: Kamera Sinematik, Lensa, dan Depth of Field); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Efek Optik Lensa: Vignette, Chromatic Aberration, dan Lens Flare; tidak mengulang 14.D, menyerahkan kelanjutan ke 15.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 14.D (Komposisi Kamera: Rule of Thirds, Framing, dan Aspect Ratio); menopang 15.A (Master Lighting Rig dan Kontinuitas Antar Shot).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengaktifkan chromatic aberration tebal di seluruh wajah tengah karena menurunkan persepsi ketajaman render. Sumber: <em>Blender Manual — Compositor Lens Distortion & Glare.</em>.</p>
+  <p>Jangan mengaktifkan chromatic aberration tebal di seluruh wajah tengah karena menurunkan persepsi ketajaman render. Sumber: <em>Blender Manual — Compositor Lens Distortion & Glare.</em></p>
   </details>
 </details>
 
@@ -1853,11 +1853,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika adegan berisi <code>15 shot</code> dan butuh revisi suhu cahaya senja, memperbarui Master file menerapkan perubahan serentak di semua shot dalam hitungan detik. Latihan: Susun daftar 4 elemen yang dikunci pada Master Lighting Rig.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Master Lighting Rig dan Kontinuitas Antar Shot (Bab 15: Workflow Rendering untuk Film dan Animasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Master Lighting Rig dan Kontinuitas Antar Shot; tidak mengulang 14.E, menyerahkan kelanjutan ke 15.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 14.E (Efek Optik Lensa: Vignette, Chromatic Aberration, dan Lens Flare); menopang 15.B (View Layers / Render Layers untuk Pemisahan FG, MG, BG).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyalin-tempel (duplicate) setup lampu penuh secara manual ke 15 file shot terpisah. Sumber: <em>Pixar OpenUSD Documentation — Layering & Overrides.</em>.</p>
+  <p>Jangan menyalin-tempel (duplicate) setup lampu penuh secara manual ke 15 file shot terpisah. Sumber: <em>Pixar OpenUSD Documentation — Layering & Overrides.</em></p>
   </details>
   <details>
   <summary><h3>B. View Layers / Render Layers untuk Pemisahan FG, MG, BG</h3></summary>
@@ -1877,11 +1877,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Revisi ekspresi wajah pada shot <code>200 frame</code> hanya perlu merender ulang layer CH (<code>12 s/frame</code>) dibanding seluruh scene (<code>60 s/frame</code>), menghemat <code>80%</code> biaya farm (<code>2,67 jam</code>). Latihan: Hitung penghematan waktu untuk <code>150 frame</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada View Layers / Render Layers untuk Pemisahan FG, MG, BG (Bab 15: Workflow Rendering untuk Film dan Animasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada View Layers / Render Layers untuk Pemisahan FG, MG, BG; tidak mengulang 15.A, menyerahkan kelanjutan ke 15.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 15.A (Master Lighting Rig dan Kontinuitas Antar Shot); menopang 15.C (Manajemen Render Farm dan Distribusi Frame (Chunking)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mematikan koleksi dinding/lantai seluruhnya pada layer karakter karena hilangnya pantulan warna global. Sumber: <em>Blender Manual — View Layers & Holdout/Indirect Only.</em>.</p>
+  <p>Jangan mematikan koleksi dinding/lantai seluruhnya pada layer karakter karena hilangnya pantulan warna global. Sumber: <em>Blender Manual — View Layers & Holdout/Indirect Only.</em></p>
   </details>
   <details>
   <summary><h3>C. Manajemen Render Farm dan Distribusi Frame (Chunking)</h3></summary>
@@ -1901,11 +1901,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Animasi <code>1.200 frame</code> dengan <code>t_frame = 2 menit</code> butuh <code>2.400 menit = 40 jam</code> di 1 mesin, tetapi hanya <code>2,5 jam</code> pada <code>16 node</code> (ditambah overhead ~<code>5–10%</code>). Latihan: Hitung durasi pada <code>10 node</code> untuk <code>900 frame</code> @ <code>3 menit/frame</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Manajemen Render Farm dan Distribusi Frame (Chunking) (Bab 15: Workflow Rendering untuk Film dan Animasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Manajemen Render Farm dan Distribusi Frame (Chunking); tidak mengulang 15.B, menyerahkan kelanjutan ke 15.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 15.B (View Layers / Render Layers untuk Pemisahan FG, MG, BG); menopang 15.D (Mengatasi Flickering Temporal pada Animasi Path Traced).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan langsung mengirim seluruh 1.000 frame ke render farm berbayar tanpa uji 3 frame representatif. Sumber: <em>Deadline / Flamenco Render Manager Documentation.</em>.</p>
+  <p>Jangan langsung mengirim seluruh 1.000 frame ke render farm berbayar tanpa uji 3 frame representatif. Sumber: <em>Deadline / Flamenco Render Manager Documentation.</em></p>
   </details>
   <details>
   <summary><h3>D. Mengatasi Flickering Temporal pada Animasi Path Traced</h3></summary>
@@ -1923,13 +1923,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi animasi hasil render pada kecepatan penuh <code>24 FPS</code>; artefak temporal sering tidak terlihat pada gambar diam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Menaikkan sampel dari <code>64 spp</code> ke <code>256 spp</code> menurunkan varians mentah sebesar <code>2×</code> dan menghentikan tekstur batu berkedip pasca-OIDN. Latihan: Mengapa static seed pada Cycles terlihat mengganggu saat kamera bergerak?</p>
+  <p>Contoh: Menaikkan sampel dari <code>64 spp</code> ke <code>256 spp</code> menurunkan varians mentah sebesar <code>4×</code> (simpangan baku noise turun <code>2×</code>) dan menghentikan tekstur batu berkedip pasca-OIDN. Latihan: Mengapa static seed pada Cycles terlihat mengganggu saat kamera bergerak?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Mengatasi Flickering Temporal pada Animasi Path Traced (Bab 15: Workflow Rendering untuk Film dan Animasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Mengatasi Flickering Temporal pada Animasi Path Traced; tidak mengulang 15.C, menyerahkan kelanjutan ke 15.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 15.C (Manajemen Render Farm dan Distribusi Frame (Chunking)); menopang 15.E (Keterkaitan dengan Output Simulasi dan Animasi (Buku 07–10)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan hanya memeriksa frame 1, 50, dan 100 sebagai gambar diam untuk meloloskan QC animasi. Sumber: <em>Blender Manual — Cycles Sampling Seed & Temporal Stability.</em>.</p>
+  <p>Jangan hanya memeriksa frame 1, 50, dan 100 sebagai gambar diam untuk meloloskan QC animasi. Sumber: <em>Blender Manual — Cycles Sampling Seed & Temporal Stability.</em></p>
   </details>
   <details>
   <summary><h3>E. Keterkaitan dengan Output Simulasi dan Animasi (Buku 07–10)</h3></summary>
@@ -1949,11 +1949,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ketidakselarasan cache <code>30 FPS</code> di dalam timeline <code>24 FPS</code> membuat simulasi kain berjalan <code>24/30 = 0,8×</code> lebih lambat (slow-motion). Latihan: Sebutkan 2 atribut wajib pada OpenVDB agar api dapat dirender.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Keterkaitan dengan Output Simulasi dan Animasi (Buku 07–10) (Bab 15: Workflow Rendering untuk Film dan Animasi); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Keterkaitan dengan Output Simulasi dan Animasi (Buku 07–10); tidak mengulang 15.D, menyerahkan kelanjutan ke 16.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 15.D (Mengatasi Flickering Temporal pada Animasi Path Traced); menopang 16.A (Anggaran Waktu Frame (Frame Budget) dan Profiling Bottleneck).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengarahkan path cache langsung ke folder sementara tanpa mengarsipkannya bersama file master scene. Sumber: <em>Alliance for OpenUSD & Alembic Specification.</em>.</p>
+  <p>Jangan mengarahkan path cache langsung ke folder sementara tanpa mengarsipkannya bersama file master scene. Sumber: <em>Alliance for OpenUSD & Alembic Specification.</em></p>
   </details>
 </details>
 
@@ -1980,11 +1980,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika <code>t_CPU = 10 ms</code> dan <code>t_GPU = 20 ms</code>, frame time = <code>20 ms</code> (<code>50 FPS</code>) → game GPU-bound; memangkas GPU ke <code>14 ms</code> langsung menaikkan FPS ke <code>1000/14 ≈ 71,4 FPS</code>. Latihan: Tentukan bottleneck jika <code>t_CPU = 18 ms</code> dan <code>t_GPU = 11 ms</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Anggaran Waktu Frame (Frame Budget) dan Profiling Bottleneck (Bab 16: Workflow Rendering untuk Game Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Anggaran Waktu Frame (Frame Budget) dan Profiling Bottleneck; tidak mengulang 15.E, menyerahkan kelanjutan ke 16.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 15.E (Keterkaitan dengan Output Simulasi dan Animasi (Buku 07–10)); menopang 16.B (Culling: Frustum, Occlusion, dan Distance Culling).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menurunkan ukuran seluruh tekstur saat profiling sebenarnya menunjukkan CPU bottleneck draw calls. Sumber: <em>Akenine-Möller et al. (2018); Epic Games GPU Profiling Docs.</em>.</p>
+  <p>Jangan menurunkan ukuran seluruh tekstur saat profiling sebenarnya menunjukkan CPU bottleneck draw calls. Sumber: <em>Akenine-Möller et al. (2018); Epic Games GPU Profiling Docs.</em></p>
   </details>
   <details>
   <summary><h3>B. Culling: Frustum, Occlusion, dan Distance Culling</h3></summary>
@@ -2004,11 +2004,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di kota dengan <code>8.000</code> objek, frustum culling menyisakan <code>2.500</code> objek dan occlusion culling memotongnya menjadi <code>650</code> objek yang benar-benar digambar (turun <code>91,9%</code>). Latihan: Hitung persentase sisa objek jika occlusion hanya menyisakan <code>1.250</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Culling: Frustum, Occlusion, dan Distance Culling (Bab 16: Workflow Rendering untuk Game Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Culling: Frustum, Occlusion, dan Distance Culling; tidak mengulang 16.A, menyerahkan kelanjutan ke 16.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 16.A (Anggaran Waktu Frame (Frame Budget) dan Profiling Bottleneck); menopang 16.C (Level of Detail (LOD), HLOD, dan Streaming Tekstur (Mipmaps)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa memeriksa ukuran bounds objek karena bounds terlalu kecil membuat objek mendadak hilang (popping) di tepi layar. Sumber: <em>Unity Documentation — Occlusion Culling; UE5 Visibility Culling Docs.</em>.</p>
+  <p>Jangan lupa memeriksa ukuran bounds objek karena bounds terlalu kecil membuat objek mendadak hilang (popping) di tepi layar. Sumber: <em>Unity Documentation — Occlusion Culling; UE5 Visibility Culling Docs.</em></p>
   </details>
   <details>
   <summary><h3>C. Level of Detail (LOD), HLOD, dan Streaming Tekstur (Mipmaps)</h3></summary>
@@ -2028,11 +2028,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Hero asset <code>20.000</code> segitiga di LOD0 turun ke LOD1 (<code>10.000</code>), LOD2 (<code>5.000</code>), dan LOD3 (<code>2.500</code>). Latihan: Hitung ukuran total rantai mipmap untuk tekstur dasar <code>16 MB</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Level of Detail (LOD), HLOD, dan Streaming Tekstur (Mipmaps) (Bab 16: Workflow Rendering untuk Game Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Level of Detail (LOD), HLOD, dan Streaming Tekstur (Mipmaps); tidak mengulang 16.B, menyerahkan kelanjutan ke 16.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 16.B (Culling: Frustum, Occlusion, dan Distance Culling); menopang 16.D (Temporal Upscaling: TSR, DLSS, dan FSR).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mematikan mipmaps pada tekstur 3D dunia karena memicu shimmering/aliasing berat dan merusak cache tekstur GPU. Sumber: <em>Akenine-Möller et al. (2018), Real-Time Rendering, ed. 4.</em>.</p>
+  <p>Jangan mematikan mipmaps pada tekstur 3D dunia karena memicu shimmering/aliasing berat dan merusak cache tekstur GPU. Sumber: <em>Akenine-Möller et al. (2018), Real-Time Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>D. Temporal Upscaling: TSR, DLSS, dan FSR</h3></summary>
@@ -2052,11 +2052,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Target <code>4K (3840×2160)</code> pada mode Quality (<code>66,7%</code>) merender secara internal di <code>2560×1440</code> (<code>3,69M</code> piksel alih-alih <code>8,29M</code> piksel). Latihan: Hitung resolusi internal untuk mode Performance (<code>50%</code> linear).</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Temporal Upscaling: TSR, DLSS, dan FSR (Bab 16: Workflow Rendering untuk Game Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Temporal Upscaling: TSR, DLSS, dan FSR; tidak mengulang 16.C, menyerahkan kelanjutan ke 16.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 16.C (Level of Detail (LOD), HLOD, dan Streaming Tekstur (Mipmaps)); menopang 16.E (Art Direction Real-Time: Keterbacaan Siluet dan Kontras Value).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menonaktifkan output Velocity/Motion Vector pada material animasi khusus bila memakai TSR atau DLSS. Sumber: <em>Epic Games Docs — Temporal Super Resolution (TSR).</em>.</p>
+  <p>Jangan menonaktifkan output Velocity/Motion Vector pada material animasi khusus bila memakai TSR atau DLSS. Sumber: <em>Epic Games Docs — Temporal Super Resolution (TSR).</em></p>
   </details>
   <details>
   <summary><h3>E. Art Direction Real-Time: Keterbacaan Siluet dan Kontras Value</h3></summary>
@@ -2076,11 +2076,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menurunkan kontras tekstur dinding latar sebesar <code>30%</code> langsung mengangkat keterbacaan karakter yang memakai jubah kontras tinggi. Latihan: Sebutkan 3 cara memandu mata pemain menggunakan tata cahaya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Art Direction Real-Time: Keterbacaan Siluet dan Kontras Value (Bab 16: Workflow Rendering untuk Game Real-Time); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Art Direction Real-Time: Keterbacaan Siluet dan Kontras Value; tidak mengulang 16.D, menyerahkan kelanjutan ke 17.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 16.D (Temporal Upscaling: TSR, DLSS, dan FSR); menopang 17.A (Pencahayaan Alami Interior: Portal Light dan Bounce Jendela).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan membuat setiap sudut ruangan sama terang dan sama jenuh sehingga pemain kebingungan mencari tujuan. Sumber: <em>Unity & Unreal Engine Game Lighting Best Practices.</em>.</p>
+  <p>Jangan membuat setiap sudut ruangan sama terang dan sama jenuh sehingga pemain kebingungan mencari tujuan. Sumber: <em>Birn (2013), Digital Lighting &amp; Rendering, ed. 3; Epic Games UE5 Lighting Docs.</em></p>
   </details>
 </details>
 
@@ -2107,11 +2107,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memasang Portal Light di <code>2</code> jendela besar memangkas varians noise interior hingga <code>~50%</code> pada jumlah sampel sama (setara hemat <code>4×</code> waktu render). Latihan: Sebutkan 2 perbedaan lampu Area biasa vs mode Portal di Cycles.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Pencahayaan Alami Interior: Portal Light dan Bounce Jendela (Bab 17: Visualisasi Arsitektur (ArchViz) dan Interior); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Pencahayaan Alami Interior: Portal Light dan Bounce Jendela; tidak mengulang 16.E, menyerahkan kelanjutan ke 17.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 16.E (Art Direction Real-Time: Keterbacaan Siluet dan Kontras Value); menopang 17.B (Pencahayaan Buatan Arsitektur dan Profil IES).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memberi warna atau daya sendiri pada Area Light yang sudah diaktifkan sebagai Light Portal. Sumber: <em>Blender Manual — Light Portals.</em>.</p>
+  <p>Jangan memberi warna atau daya sendiri pada Area Light yang sudah diaktifkan sebagai Light Portal. Sumber: <em>Blender Manual — Light Portals.</em></p>
   </details>
   <details>
   <summary><h3>B. Pencahayaan Buatan Arsitektur dan Profil IES</h3></summary>
@@ -2131,11 +2131,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menaruh downlight IES <code>1.200 lm</code> berjarak <code>0,4 m</code> dari dinding beton memunculkan scallop simetris tajam yang menghidupkan tekstur cat. Latihan: Mengapa berkas IES lebih baik dari Spot Light polos untuk ArchViz?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Pencahayaan Buatan Arsitektur dan Profil IES (Bab 17: Visualisasi Arsitektur (ArchViz) dan Interior); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Pencahayaan Buatan Arsitektur dan Profil IES; tidak mengulang 17.A, menyerahkan kelanjutan ke 17.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 17.A (Pencahayaan Alami Interior: Portal Light dan Bounce Jendela); menopang 17.C (Kamera Arsitektur: Tilt-Shift (Vertical Correction)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menggeser sumber cahaya IES terlalu dekat ke dinding (1 cm) yang menciptakan hotspot terbakar tak wajar. Sumber: <em>IES LM-63 Standard; Epic Games Docs — IES Light Profiles.</em>.</p>
+  <p>Jangan menggeser sumber cahaya IES terlalu dekat ke dinding (1 cm) yang menciptakan hotspot terbakar tak wajar. Sumber: <em>IES LM-63 Standard; Epic Games Docs — IES Light Profiles.</em></p>
   </details>
   <details>
   <summary><h3>C. Kamera Arsitektur: Tilt-Shift (Vertical Correction)</h3></summary>
@@ -2155,11 +2155,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Alih-alih memiringkan kamera <code>15°</code> ke atas untuk memotret menara <code>40 m</code>, menggeser Shift Y sebesar <code>+0,18</code> meratakan seluruh garis kolom gedung. Latihan: Berapa rentang tinggi kamera nyaman untuk ruang tamu?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Kamera Arsitektur: Tilt-Shift (Vertical Correction) (Bab 17: Visualisasi Arsitektur (ArchViz) dan Interior); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Kamera Arsitektur: Tilt-Shift (Vertical Correction); tidak mengulang 17.B, menyerahkan kelanjutan ke 17.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 17.B (Pencahayaan Buatan Arsitektur dan Profil IES); menopang 17.D (Material Arsitektur Realistis: Kayu, Beton, Kaca, dan Kain).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa mengembalikan Shift Y ke 0 jika berpindah ke sudut bird's-eye view dramatis. Sumber: <em>Blender Manual — Camera Shift; Architectural Photography Guidelines.</em>.</p>
+  <p>Jangan lupa mengembalikan Shift Y ke 0 jika berpindah ke sudut bird's-eye view dramatis. Sumber: <em>Blender Manual — Camera Shift; Architectural Photography Guidelines.</em></p>
   </details>
   <details>
   <summary><h3>D. Material Arsitektur Realistis: Kayu, Beton, Kaca, dan Kain</h3></summary>
@@ -2179,11 +2179,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memadukan peta Roughness kayu dengan rentang <code>0,25–0,48</code> (bukan nilai konstan <code>0,3</code>) membedakan alur urat kayu matte dari lapisan vernis. Latihan: Sebutkan 3 imperfection halus pada kaca jendela nyata.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Material Arsitektur Realistis: Kayu, Beton, Kaca, dan Kain (Bab 17: Visualisasi Arsitektur (ArchViz) dan Interior); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Material Arsitektur Realistis: Kayu, Beton, Kaca, dan Kain; tidak mengulang 17.C, menyerahkan kelanjutan ke 17.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 17.C (Kamera Arsitektur: Tilt-Shift (Vertical Correction)); menopang 17.E (Interaktif ArchViz Real-Time: Paket Tur Virtual UE5 & Web).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memasang tekstur kayu raksasa di mana satu urat kayu selebar 50 cm pada bingkai pintu 80 cm. Sumber: <em>Blender & UE5 ArchViz Material Guides.</em>.</p>
+  <p>Jangan memasang tekstur kayu raksasa di mana satu urat kayu selebar 50 cm pada bingkai pintu 80 cm. Sumber: <em>Blender Manual — Principled BSDF; Epic Games Docs — Physically Based Materials.</em></p>
   </details>
   <details>
   <summary><h3>E. Interaktif ArchViz Real-Time: Paket Tur Virtual UE5 & Web</h3></summary>
@@ -2203,11 +2203,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menyediakan <code>3</code> skenario waktu (Pagi, Siang, Senja) via SunSky UE5 menaikkan durasi evaluasi klien tanpa merender <code>30</code> gambar still terpisah. Latihan: Sebutkan 2 kelebihan Pixel Streaming dibanding file exe besar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Interaktif ArchViz Real-Time: Paket Tur Virtual UE5 & Web (Bab 17: Visualisasi Arsitektur (ArchViz) dan Interior); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Interaktif ArchViz Real-Time: Paket Tur Virtual UE5 & Web; tidak mengulang 17.D, menyerahkan kelanjutan ke 17.F, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 17.D (Material Arsitektur Realistis: Kayu, Beton, Kaca, dan Kain); menopang 17.F (Transisi Data CAD/BIM (Revit, SketchUp, Rhino) ke Pipeline Render).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyerahkan paket ArchViz real-time tanpa menguji performa di GPU laptop standar milik klien. Sumber: <em>Epic Games Docs — Architectural Visualization & Pixel Streaming.</em>.</p>
+  <p>Jangan menyerahkan paket ArchViz real-time tanpa menguji performa di GPU laptop standar milik klien. Sumber: <em>Epic Games Docs — Architectural Visualization & Pixel Streaming.</em></p>
   </details>
   <details>
   <summary><h3>F. Transisi Data CAD/BIM (Revit, SketchUp, Rhino) ke Pipeline Render</h3></summary>
@@ -2227,11 +2227,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menghapus geometri mekanikal tersembunyi di balik plafon memangkas beban segitiga bangunan kantor dari <code>12 juta</code> ke <code>3,5 juta</code> (turun <code>70,8%</code>). Latihan: Sebutkan 2 artefak khas hasil impor SketchUp tanpa cleanup.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Transisi Data CAD/BIM (Revit, SketchUp, Rhino) ke Pipeline Render (Bab 17: Visualisasi Arsitektur (ArchViz) dan Interior); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Transisi Data CAD/BIM (Revit, SketchUp, Rhino) ke Pipeline Render; tidak mengulang 17.E, menyerahkan kelanjutan ke 18.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 17.E (Interaktif ArchViz Real-Time: Paket Tur Virtual UE5 & Web); menopang 18.A (Ekosistem Studio Animasi Indonesia dan Standar Internasional).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan langsung merender file mentah SketchUp sebelum memeriksa arah backface (normal terbalik). Sumber: <em>Epic Games Docs — Datasmith Workflows.</em>.</p>
+  <p>Jangan langsung merender file mentah SketchUp sebelum memeriksa arah backface (normal terbalik). Sumber: <em>Epic Games Docs — Datasmith Workflows.</em></p>
   </details>
 </details>
 
@@ -2258,11 +2258,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Reel berdurasi <code>60–90 detik</code> dengan <code>6–8 shot</code> terkuat jauh lebih efektif daripada 4 menit campuran shot latihan awal. Latihan: Rancang urutan 4 shot unggulan untuk showreel lighting artist.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Ekosistem Studio Animasi Indonesia dan Standar Internasional (Bab 18: Workflow Industri Studio Animasi Indonesia dan Global); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Ekosistem Studio Animasi Indonesia dan Standar Internasional; tidak mengulang 17.F, menyerahkan kelanjutan ke 18.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 17.F (Transisi Data CAD/BIM (Revit, SketchUp, Rhino) ke Pipeline Render); menopang 18.B (Konvensi Penamaan, Struktur Folder, dan Versioning Produksi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan hanya menampilkan gambar diam cantik tanpa membuktikan kemampuan menjaga kontinuitas dalam shot bergerak. Sumber: <em>BEKRAF / Kemenparekraf Subsektor Animasi Reports; Standard VFX Pipeline Guides.</em>.</p>
+  <p>Jangan hanya menampilkan gambar diam cantik tanpa membuktikan kemampuan menjaga kontinuitas dalam shot bergerak. Sumber: <em>BEKRAF / Kemenparekraf Subsektor Animasi Reports; Standard VFX Pipeline Guides.</em></p>
   </details>
   <details>
   <summary><h3>B. Konvensi Penamaan, Struktur Folder, dan Versioning Produksi</h3></summary>
@@ -2282,11 +2282,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: <code>120 frame</code> pada sequence <code>SH020</code> tersimpan sebagai <code>...v003.1001.exr</code> hingga <code>...v003.1120.exr</code> (mulai frame 1001 standar VFX untuk memberi ruang handle pra-roll). Latihan: Tulis nama berkas render versi 2 untuk shot <code>045</code> sequence <code>02</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Konvensi Penamaan, Struktur Folder, dan Versioning Produksi (Bab 18: Workflow Industri Studio Animasi Indonesia dan Global); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Konvensi Penamaan, Struktur Folder, dan Versioning Produksi; tidak mengulang 18.A, menyerahkan kelanjutan ke 18.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 18.A (Ekosistem Studio Animasi Indonesia dan Standar Internasional); menopang 18.C (Komunikasi Revisi: Turntable, Contact Sheet, dan Dailies).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menamai berkas dengan <code>Final_Final_Revisi_Fix_Banget.blend</code>. Sumber: <em>VFX Reference Platform & ASWF Guidelines.</em>.</p>
+  <p>Jangan menamai berkas dengan <code>Final_Final_Revisi_Fix_Banget.blend</code>. Sumber: <em>VFX Reference Platform & ASWF Guidelines.</em></p>
   </details>
   <details>
   <summary><h3>C. Komunikasi Revisi: Turntable, Contact Sheet, dan Dailies</h3></summary>
@@ -2306,11 +2306,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Merender preview dailies pada <code>50%</code> resolusi (<code>960×540</code>) membutuhkan <code>1/4</code> jumlah piksel 1080p sehingga catatan revisi dapat dikumpulkan di hari yang sama. Latihan: Sebutkan 4 informasi wajib pada burn-in dailies.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Komunikasi Revisi: Turntable, Contact Sheet, dan Dailies (Bab 18: Workflow Industri Studio Animasi Indonesia dan Global); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Komunikasi Revisi: Turntable, Contact Sheet, dan Dailies; tidak mengulang 18.B, menyerahkan kelanjutan ke 18.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 18.B (Konvensi Penamaan, Struktur Folder, dan Versioning Produksi); menopang 18.D (Strategi Efisiensi Biaya Cloud Render vs Workstation Lokal).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengirim video preview polos tanpa nomor frame sehingga supervisor kesulitan menunjuk detik kesalahan. Sumber: <em>ShotGrid / ftrack Production Tracking Standards.</em>.</p>
+  <p>Jangan mengirim video preview polos tanpa nomor frame sehingga supervisor kesulitan menunjuk detik kesalahan. Sumber: <em>ShotGrid / ftrack Production Tracking Standards.</em></p>
   </details>
   <details>
   <summary><h3>D. Strategi Efisiensi Biaya Cloud Render vs Workstation Lokal</h3></summary>
@@ -2330,11 +2330,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: <code>600 frame</code> @ <code>5 menit/frame</code> (<code>50 node-jam</code>) dengan tarif <code>USD 0,80/node-jam</code> memakan biaya <code>USD 40</code>; lebih hemat dibanding menunda pengiriman proyek seminggu. Latihan: Hitung biaya untuk <code>1.500 frame</code> @ <code>4 menit/frame</code> dengan tarif <code>USD 0,60/node-jam</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Strategi Efisiensi Biaya Cloud Render vs Workstation Lokal (Bab 18: Workflow Industri Studio Animasi Indonesia dan Global); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Strategi Efisiensi Biaya Cloud Render vs Workstation Lokal; tidak mengulang 18.C, menyerahkan kelanjutan ke 18.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 18.C (Komunikasi Revisi: Turntable, Contact Sheet, dan Dailies); menopang 18.E (Kepatuhan Lisensi Aset, Font, HDRI, dan Kode Mesin).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa memasukkan biaya margin 20–30% untuk putaran revisi dan render ulang shot gagal. Sumber: <em>Cloud Rendering Economics & Pipeline Benchmarks.</em>.</p>
+  <p>Jangan lupa memasukkan biaya margin 20–30% untuk putaran revisi dan render ulang shot gagal. Sumber: <em>Blender Studio &amp; Flamenco Render Farm Documentation (2024).</em></p>
   </details>
   <details>
   <summary><h3>E. Kepatuhan Lisensi Aset, Font, HDRI, dan Kode Mesin</h3></summary>
@@ -2354,11 +2354,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memakai HDRI berlisensi CC-BY mengharuskan pencantuman kredit pembuat di layar credits akhir film. Latihan: Mengapa lisensi Non-Commercial tidak boleh dipakai untuk iklan komersial?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Kepatuhan Lisensi Aset, Font, HDRI, dan Kode Mesin (Bab 18: Workflow Industri Studio Animasi Indonesia dan Global); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Kepatuhan Lisensi Aset, Font, HDRI, dan Kode Mesin; tidak mengulang 18.D, menyerahkan kelanjutan ke 19.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 18.D (Strategi Efisiensi Biaya Cloud Render vs Workstation Lokal); menopang 19.A (Diagnosis Crash Out-of-Memory (VRAM & RAM) pada Render Berat).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengunduh tekstur dari pencarian gambar acak tanpa kejelasan status hak cipta. Sumber: <em>Blender GPL Licensing FAQ; Unreal Engine & Unity EULA.</em>.</p>
+  <p>Jangan mengunduh tekstur dari pencarian gambar acak tanpa kejelasan status hak cipta. Sumber: <em>Blender GPL Licensing FAQ; Unreal Engine & Unity EULA.</em></p>
   </details>
 </details>
 
@@ -2385,11 +2385,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menurunkan <code>10</code> peta RGBA8 8K (<code>268 MB</code> masing-masing = <code>2,68 GB</code>) ke 2K (<code>16,8 MB</code> masing-masing = <code>168 MB</code>) menghemat <code>2,51 GB</code> VRAM. Latihan: Hitung penghematan VRAM untuk <code>4</code> tekstur RGBA8 dari 4K ke 1K.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Diagnosis Crash Out-of-Memory (VRAM & RAM) pada Render Berat (Bab 19: Optimasi, Debugging Visual, dan Quality Control (QC)); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Diagnosis Crash Out-of-Memory (VRAM & RAM) pada Render Berat; tidak mengulang 18.E, menyerahkan kelanjutan ke 19.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 18.E (Kepatuhan Lisensi Aset, Font, HDRI, dan Kode Mesin); menopang 19.B (Katalog Artefak Umum: Banding, Shadow Acne, Moire, dan Fireflies).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menaikkan level Subdivision Surface ke 4 pada seluruh karakter latar kecil yang hanya menempati 20 piksel. Sumber: <em>Blender Manual — Memory Optimization & Simplify.</em>.</p>
+  <p>Jangan menaikkan level Subdivision Surface ke 4 pada seluruh karakter latar kecil yang hanya menempati 20 piksel. Sumber: <em>Blender Manual — Memory Optimization & Simplify.</em></p>
   </details>
   <details>
   <summary><h3>B. Katalog Artefak Umum: Banding, Shadow Acne, Moire, dan Fireflies</h3></summary>
@@ -2409,11 +2409,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dua bidang lantai yang bertumpuk pada <code>z = 0,000 m</code> menyebabkan garis bergerigi z-fighting; menggeser salah satu sebesar <code>2 mm</code> menghapus artefak seketika. Latihan: Pasangkan solusi tepat untuk 3 gejala (moire, banding, shadow acne).</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Katalog Artefak Umum: Banding, Shadow Acne, Moire, dan Fireflies (Bab 19: Optimasi, Debugging Visual, dan Quality Control (QC)); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Katalog Artefak Umum: Banding, Shadow Acne, Moire, dan Fireflies; tidak mengulang 19.A, menyerahkan kelanjutan ke 19.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 19.A (Diagnosis Crash Out-of-Memory (VRAM & RAM) pada Render Berat); menopang 19.C (Look-Dev Turntable Terkalibrasi (Macbeth Chart & Chrome/Gray Ball)).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyamarkan artefak z-fighting dengan blur di compositor; perbaiki langsung posisi geometrinya. Sumber: <em>Akenine-Möller et al. (2018), Real-Time Rendering, ed. 4.</em>.</p>
+  <p>Jangan menyamarkan artefak z-fighting dengan blur di compositor; perbaiki langsung posisi geometrinya. Sumber: <em>Akenine-Möller et al. (2018), Real-Time Rendering, ed. 4.</em></p>
   </details>
   <details>
   <summary><h3>C. Look-Dev Turntable Terkalibrasi (Macbeth Chart & Chrome/Gray Ball)</h3></summary>
@@ -2433,11 +2433,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika nilai piksel rata-rata sisi terang bola abu-abu terbaca <code>0,72</code> linier (bukan ~<code>0,18</code>), maka adegan mengalami overexposure sekitar <code>log₂(0,72/0,18) = +2 stops</code>. Latihan: Hitung selisih stop jika terbaca <code>0,09</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Look-Dev Turntable Terkalibrasi (Macbeth Chart & Chrome/Gray Ball) (Bab 19: Optimasi, Debugging Visual, dan Quality Control (QC)); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Look-Dev Turntable Terkalibrasi (Macbeth Chart & Chrome/Gray Ball); tidak mengulang 19.B, menyerahkan kelanjutan ke 19.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 19.B (Katalog Artefak Umum: Banding, Shadow Acne, Moire, dan Fireflies); menopang 19.D (Checklist Quality Control (QC) Akhir Sebelum Rilis).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengunci nilai shader aset di bawah satu lampu biru gelap karena bisa terlihat rusak di adegan siang hari. Sumber: <em>VFX Look-Development Turntable Standards.</em>.</p>
+  <p>Jangan mengunci nilai shader aset di bawah satu lampu biru gelap karena bisa terlihat rusak di adegan siang hari. Sumber: <em>Academy Color Encoding System (ACES) &amp; Sony Pictures Imageworks OpenColorIO Docs.</em></p>
   </details>
   <details>
   <summary><h3>D. Checklist Quality Control (QC) Akhir Sebelum Rilis</h3></summary>
@@ -2457,11 +2457,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Skrip otomatis Python dapat memindai <code>1.000</code> berkas EXR untuk memastikan ukuran berkas > <code>100 KB</code> guna menangkap frame kosong/corrupt dalam hitungan detik. Latihan: Susun 5 poin QC wajib sebelum ekspor MP4 ke klien.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Checklist Quality Control (QC) Akhir Sebelum Rilis (Bab 19: Optimasi, Debugging Visual, dan Quality Control (QC)); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Checklist Quality Control (QC) Akhir Sebelum Rilis; tidak mengulang 19.C, menyerahkan kelanjutan ke 19.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 19.C (Look-Dev Turntable Terkalibrasi (Macbeth Chart & Chrome/Gray Ball)); menopang 19.E (Arsip Proyek dan Reproduksibilitas Jangka Panjang).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengunggah file ke klien atau platform streaming tanpa memutar ulang file hasil encode final tersebut. Sumber: <em>Netflix & Studio Technical Delivery Specifications.</em>.</p>
+  <p>Jangan mengunggah file ke klien atau platform streaming tanpa memutar ulang file hasil encode final tersebut. Sumber: <em>Netflix & Studio Technical Delivery Specifications.</em></p>
   </details>
   <details>
   <summary><h3>E. Arsip Proyek dan Reproduksibilitas Jangka Panjang</h3></summary>
@@ -2481,11 +2481,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengompres seluruh arsip scene dan cache yang sudah dibersihkan memangkas ukuran proyek dari <code>180 GB</code> ke <code>72 GB</code> (hemat <code>60%</code>). Latihan: Sebutkan 3 item yang wajib dicatat di README arsip proyek.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Arsip Proyek dan Reproduksibilitas Jangka Panjang (Bab 19: Optimasi, Debugging Visual, dan Quality Control (QC)); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Arsip Proyek dan Reproduksibilitas Jangka Panjang; tidak mengulang 19.D, menyerahkan kelanjutan ke 20.A, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 19.D (Checklist Quality Control (QC) Akhir Sebelum Rilis); menopang 20.A (Peran OpenUSD sebagai Tulang Punggung Scene Description).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan hanya menyimpan file <code>.blend</code> tanpa folder tekstur atau versi mesin yang digunakan. Sumber: <em>ASWF Digital Preservation Best Practices.</em>.</p>
+  <p>Jangan hanya menyimpan file <code>.blend</code> tanpa folder tekstur atau versi mesin yang digunakan. Sumber: <em>ASWF Digital Preservation Best Practices.</em></p>
   </details>
 </details>
 
@@ -2512,11 +2512,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Satu perubahan posisi kamera pada layer <code>cam_override.usda</code> otomatis terbarui di file utama tanpa mengekspor ulang <code>15 GB</code> geometri lingkungan. Latihan: Kapan Anda memilih <code>.usda</code> dibanding <code>.usdc</code>?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Peran OpenUSD sebagai Tulang Punggung Scene Description (Bab 20: Integrasi Lintas Engine: USD, MaterialX, dan Pipeline Hibrida); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Peran OpenUSD sebagai Tulang Punggung Scene Description; tidak mengulang 19.E, menyerahkan kelanjutan ke 20.B, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 19.E (Arsip Proyek dan Reproduksibilitas Jangka Panjang); menopang 20.B (MaterialX dan Portabilitas Material PBR Lintas Render Engine).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan menyimpan seluruh adegan kota raksasa dalam format teks .usda jika ukuran file membengkak ratusan MB. Sumber: <em>Alliance for OpenUSD Documentation.</em>.</p>
+  <p>Jangan menyimpan seluruh adegan kota raksasa dalam format teks .usda jika ukuran file membengkak ratusan MB. Sumber: <em>Alliance for OpenUSD Documentation.</em></p>
   </details>
   <details>
   <summary><h3>B. MaterialX dan Portabilitas Material PBR Lintas Render Engine</h3></summary>
@@ -2536,11 +2536,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Baking <code>5</code> peta PBR untuk <code>1</code> aset hero memakan waktu <code>30 s</code> namun menjamin tampilan identik 100% di Unity, UE5, dan Blender. Latihan: Sebutkan 2 node Blender yang sebaiknya di-bake sebelum ekspor ke Unity.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada MaterialX dan Portabilitas Material PBR Lintas Render Engine (Bab 20: Integrasi Lintas Engine: USD, MaterialX, dan Pipeline Hibrida); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada MaterialX dan Portabilitas Material PBR Lintas Render Engine; tidak mengulang 20.A, menyerahkan kelanjutan ke 20.C, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 20.A (Peran OpenUSD sebagai Tulang Punggung Scene Description); menopang 20.C (Baking Cahaya & Normal untuk Transisi Offline ke Real-Time).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengharapkan node shader prosedural kompleks berpindah utuh otomatis lewat file FBX. Sumber: <em>ASWF MaterialX Specification; OpenPBR Standard.</em>.</p>
+  <p>Jangan mengharapkan node shader prosedural kompleks berpindah utuh otomatis lewat file FBX. Sumber: <em>ASWF MaterialX Specification; OpenPBR Standard.</em></p>
   </details>
   <details>
   <summary><h3>C. Baking Cahaya & Normal untuk Transisi Offline ke Real-Time</h3></summary>
@@ -2560,11 +2560,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memangkas mesh patung dari <code>2 juta</code> segitiga ke <code>15.000</code> segitiga + Normal Map 2K menurunkan beban vertex <code>99,25%</code> sambil mempertahankan detail permukaan. Latihan: Mengapa padding margin wajib ada di UV bake?</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Baking Cahaya & Normal untuk Transisi Offline ke Real-Time (Bab 20: Integrasi Lintas Engine: USD, MaterialX, dan Pipeline Hibrida); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Baking Cahaya & Normal untuk Transisi Offline ke Real-Time; tidak mengulang 20.B, menyerahkan kelanjutan ke 20.D, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 20.B (MaterialX dan Portabilitas Material PBR Lintas Render Engine); menopang 20.D (Workflow Hibrida: Previz di Eevee/UE5, Final di Cycles/MRQ).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mem-bake normal map tanpa mengaktifkan Smooth Shading atau Weighted Normals pada low-poly mesh. Sumber: <em>Blender Manual — Render Baking; Unity & UE5 Asset Baking Docs.</em>.</p>
+  <p>Jangan mem-bake normal map tanpa mengaktifkan Smooth Shading atau Weighted Normals pada low-poly mesh. Sumber: <em>Blender Manual — Render Baking; Unity & UE5 Asset Baking Docs.</em></p>
   </details>
   <details>
   <summary><h3>D. Workflow Hibrida: Previz di Eevee/UE5, Final di Cycles/MRQ</h3></summary>
@@ -2584,11 +2584,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menyetujui tata letak <code>8</code> kamera di Eevee dalam <code>2 jam</code> mencegah <code>16 jam</code> render ulang Cycles akibat perubahan sudut kamera mendadak. Latihan: Sebutkan 3 data kamera wajib saat ekspor dari previz ke final.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Workflow Hibrida: Previz di Eevee/UE5, Final di Cycles/MRQ (Bab 20: Integrasi Lintas Engine: USD, MaterialX, dan Pipeline Hibrida); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Workflow Hibrida: Previz di Eevee/UE5, Final di Cycles/MRQ; tidak mengulang 20.C, menyerahkan kelanjutan ke 20.E, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 20.C (Baking Cahaya & Normal untuk Transisi Offline ke Real-Time); menopang 20.E (Tren Masa Depan: Neural Rendering, 3D Gaussian Splatting, dan AI Denoising).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengubah aspect ratio atau sensor size kamera di mesin final tanpa menyelaraskannya dengan edit previz. Sumber: <em>Epic Games Virtual Production & Previz Docs.</em>.</p>
+  <p>Jangan mengubah aspect ratio atau sensor size kamera di mesin final tanpa menyelaraskannya dengan edit previz. Sumber: <em>Epic Games Virtual Production & Previz Docs.</em></p>
   </details>
   <details>
   <summary><h3>E. Tren Masa Depan: Neural Rendering, 3D Gaussian Splatting, dan AI Denoising</h3></summary>
@@ -2608,11 +2608,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rekonstruksi halaman gedung bersejarah via Gaussian Splatting hanya butuh waktu tangkap foto <code>30 menit</code> dibanding <code>2 minggu</code> pemodelan manual untuk latar shot tertentu. Latihan: Sebutkan 1 kelebihan dan 1 keterbatasan Gaussian Splatting dibanding mesh PBR.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Tren Masa Depan: Neural Rendering, 3D Gaussian Splatting, dan AI Denoising (Bab 20: Integrasi Lintas Engine: USD, MaterialX, dan Pipeline Hibrida); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Tren Masa Depan: Neural Rendering, 3D Gaussian Splatting, dan AI Denoising; tidak mengulang 20.D, menyerahkan kelanjutan ke 21.A, dan tidak mencakup shader GLSL/HLSL (Buku 01–06).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 20.D (Workflow Hibrida: Previz di Eevee/UE5, Final di Cycles/MRQ); menopang 21.A (Perancangan Adegan, Moodboard, dan Target Visual Ganda).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengandalkan aset neural statis untuk objek utama yang memerlukan perubahan cahaya ekstrem atau deformasi animasi. Sumber: <em>Kerbl et al. (2023), 3D Gaussian Splatting for Real-Time Radiance Field Rendering.</em>.</p>
+  <p>Jangan mengandalkan aset neural statis untuk objek utama yang memerlukan perubahan cahaya ekstrem atau deformasi animasi. Sumber: <em>Kerbl et al. (2023), 3D Gaussian Splatting for Real-Time Radiance Field Rendering.</em></p>
   </details>
 </details>
 
@@ -2639,11 +2639,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menetapkan rasio kontras interior <code>4:1</code> dengan Key jendela <code>6.500 K</code> dan lampu gantung <code>2.800 K</code> mengunci arah artistik di kedua mesin sejak awal. Latihan: Tentukan 3 metrik keberhasilan proyek akhir Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Perancangan Adegan, Moodboard, dan Target Visual Ganda (Bab 21: Proyek Akhir Terpadu: Pipeline Produksi dari Cycles ke Unreal Engine); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Perancangan Adegan, Moodboard, dan Target Visual Ganda; tidak mengulang 20.E, menyerahkan kelanjutan ke 21.B, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 20.E (Tren Masa Depan: Neural Rendering, 3D Gaussian Splatting, dan AI Denoising); menopang 21.B (Tahap Produksi 1: Look-Dev & Master Render di Blender Cycles).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mulai menempatkan puluhan lampu dan efek sebelum konsep cerita dan moodboard disetujui. Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em>.</p>
+  <p>Jangan mulai menempatkan puluhan lampu dan efek sebelum konsep cerita dan moodboard disetujui. Sumber: <em>Birn (2013), Digital Lighting & Rendering, ed. 3.</em></p>
   </details>
   <details>
   <summary><h3>B. Tahap Produksi 1: Look-Dev & Master Render di Blender Cycles</h3></summary>
@@ -2663,11 +2663,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Adegan final berisi <code>4</code> Light Groups (<code>Sun, Sky, Interior_Warm, Neon</code>) memungkinkan revisi keseimbangan siang-malam dalam <code>5 menit</code> di compositor. Latihan: Sebutkan 3 AOV wajib yang harus dimasukkan ke master EXR.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Tahap Produksi 1: Look-Dev & Master Render di Blender Cycles (Bab 21: Proyek Akhir Terpadu: Pipeline Produksi dari Cycles ke Unreal Engine); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Tahap Produksi 1: Look-Dev & Master Render di Blender Cycles; tidak mengulang 21.A, menyerahkan kelanjutan ke 21.C, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 21.A (Perancangan Adegan, Moodboard, dan Target Visual Ganda); menopang 21.C (Tahap Produksi 2: Rekonstruksi dan Optimasi di Unreal Engine 5).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan melakukan grading destruktif di viewport tanpa menyimpan render mentah EXR linier. Sumber: <em>Blender Manual — Cycles & Compositor Workflow.</em>.</p>
+  <p>Jangan melakukan grading destruktif di viewport tanpa menyimpan render mentah EXR linier. Sumber: <em>Blender Manual — Cycles & Compositor Workflow.</em></p>
   </details>
   <details>
   <summary><h3>C. Tahap Produksi 2: Rekonstruksi dan Optimasi di Unreal Engine 5</h3></summary>
@@ -2687,11 +2687,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Penyesuaian Exposure EV100 sebesar <code>+0,3</code> dan intensitas matahari selaras membuat mean luminance UE5 berada dalam <code>5%</code> terhadap referensi Cycles. Latihan: Sebutkan 2 penyesuaian material yang paling sering diperlukan saat impor dari Blender ke UE5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Tahap Produksi 2: Rekonstruksi dan Optimasi di Unreal Engine 5 (Bab 21: Proyek Akhir Terpadu: Pipeline Produksi dari Cycles ke Unreal Engine); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Tahap Produksi 2: Rekonstruksi dan Optimasi di Unreal Engine 5; tidak mengulang 21.B, menyerahkan kelanjutan ke 21.D, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 21.B (Tahap Produksi 1: Look-Dev & Master Render di Blender Cycles); menopang 21.D (Compositing, Color Grading, dan Perakitan Deliverables).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan lupa memeriksa apakah dinding interior cukup tebal (> 10 cm) agar Lumen bebas kebocoran cahaya. Sumber: <em>Epic Games Documentation — Lumen, Nanite & Cine Camera.</em>.</p>
+  <p>Jangan lupa memeriksa apakah dinding interior cukup tebal (> 10 cm) agar Lumen bebas kebocoran cahaya. Sumber: <em>Epic Games Documentation — Lumen, Nanite & Cine Camera.</em></p>
   </details>
   <details>
   <summary><h3>D. Compositing, Color Grading, dan Perakitan Deliverables</h3></summary>
@@ -2711,11 +2711,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Video berdurasi <code>15 s</code> pada bitrate <code>20 Mbps</code> menghasilkan ukuran file ≈ <code>(20 × 15) / 8 = 37,5 MB</code>. Latihan: Hitung ukuran file video <code>60 s</code> pada bitrate <code>16 Mbps</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Compositing, Color Grading, dan Perakitan Deliverables (Bab 21: Proyek Akhir Terpadu: Pipeline Produksi dari Cycles ke Unreal Engine); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Compositing, Color Grading, dan Perakitan Deliverables; tidak mengulang 21.C, menyerahkan kelanjutan ke 21.E, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 21.C (Tahap Produksi 2: Rekonstruksi dan Optimasi di Unreal Engine 5); menopang 21.E (Evaluasi Akhir, Breakdown Portofolio, dan Arah Pengembangan).</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan mengandalkan satu format MP4 terkompresi sebagai satu-satunya arsip proyek akhir. Sumber: <em>Academy ACES & OpenEXR Technical Specifications.</em>.</p>
+  <p>Jangan mengandalkan satu format MP4 terkompresi sebagai satu-satunya arsip proyek akhir. Sumber: <em>Academy ACES & OpenEXR Technical Specifications.</em></p>
   </details>
   <details>
   <summary><h3>E. Evaluasi Akhir, Breakdown Portofolio, dan Arah Pengembangan</h3></summary>
@@ -2735,10 +2735,10 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menyajikan perbandingan <code>Cycles 32 s/frame</code> vs <code>UE5 Lumen 22 ms/frame</code> (rasio <code>~1.454×</code> lebih cepat) disertai side-by-side frame langsung membuktikan nilai jual artist di mata studio. Latihan: Tulis 3 kalimat ringkasan teknis untuk deskripsi proyek akhir di portofolio Anda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada Evaluasi Akhir, Breakdown Portofolio, dan Arah Pengembangan (Bab 21: Proyek Akhir Terpadu: Pipeline Produksi dari Cycles ke Unreal Engine); bukan kode shader (Buku 01–06) atau rigging/simulasi/mocap (Buku 07–10).</p>
+  <p>Fokus pada Evaluasi Akhir, Breakdown Portofolio, dan Arah Pengembangan; tidak mengulang 21.D, menyerahkan kelanjutan ke produksi lanjutan, dan tidak mengulas ulang rig/simulasi/mocap (Buku 07–10).</p>
   <h4>Keterkaitan</h4>
   <p>Melanjutkan 21.D (Compositing, Color Grading, dan Perakitan Deliverables); menopang Penutup Buku 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Jangan memublikasikan hasil render portofolio tanpa kredit lisensi untuk aset atau HDRI pihak ketiga yang dipakai. Sumber: <em>Pharr, Jakob & Humphreys (2023); Akenine-Möller et al. (2018).</em>.</p>
+  <p>Jangan memublikasikan hasil render portofolio tanpa kredit lisensi untuk aset atau HDRI pihak ketiga yang dipakai. Sumber: <em>Pharr, Jakob & Humphreys (2023); Akenine-Möller et al. (2018).</em></p>
   </details>
 </details>
