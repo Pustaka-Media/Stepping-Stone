@@ -251,13 +251,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Koreksi volume kaca terhadap suhu referensi 20 °C: V_20 = V_T × [1 - α(T - 20)], dengan α ≈ 2,5×10^-5 /°C (kaca borosilikat) dan koefisien muai air γ ≈ 2,1×10^-4 /°C.</p>
+  <p>Koreksi volume kaca terhadap suhu referensi 20 °C: V_20 = V_T × [1 - γ_kaca(T - 20)], dengan koefisien muai volume γ_kaca ≈ 1,0×10^-5 /°C (kaca borosilikat; linear ≈ 3,3×10^-6 /°C) dan koefisien muai air γ ≈ 2,1×10^-4 /°C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Buat daftar periksa sumber bias untuk alur kerja penimbangan → pelarutan → pengenceran → pengukuran. Kalibrasi ulang alat gelas dengan air deionisasi pada suhu terukur bila selisih suhu ruang melebihi ±3 °C dari 20 °C.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Larutan berair dipipet tepat 25,00 mL pada 28 °C menggunakan pipet gondok borosilikat yang dikalibrasi 20 °C. Pemuaian air (2,1×10^-4 × 8 = 0,168%) mendominasi pemuaian kaca (0,020%), menurunkan massa air sekitar 0,15%. Latihan: hitung galat paralaks 0,04 mL pada volume titran 10 mL dibanding 40 mL.</p>
+  <p>Larutan berair dipipet tepat 25,00 mL pada 28 °C menggunakan pipet gondok borosilikat yang dikalibrasi 20 °C. Pemuaian air (2,1×10^-4 × 8 = 0,168%) mendominasi pemuaian kaca (0,008%), menurunkan massa air sekitar 0,16%. Latihan: hitung galat paralaks 0,04 mL pada volume titran 10 mL dibanding 40 mL.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada kesalahan prosedural kimia basah dan instrumen dasar; tidak mencakup kalibrasi elektronik tingkat komponen sirkuit.</p>
@@ -1530,7 +1530,7 @@
   <p>Siapkan minimal 5 konsentrasi baku merata pada rentang kerja → ukur sinyal → hitung b dan a → hitung s_(y/x) (simpangan baku residual) untuk mengukur seberapa rapat titik menempel pada garis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kalibrasi 5 standar [0; 2; 4; 6; 8] mg/L menghasilkan absorbansi [0,002; 0,164; 0,320; 0,482; 0,638]. Didapat b = 0,0795 L/mg, a = 0,0032, s_(y/x) = 0,0024. Latihan: hitung ketidakpastian kemiringan s_b dan intersep s_a.</p>
+  <p>Kalibrasi 5 standar [0; 2; 4; 6; 8] mg/L menghasilkan absorbansi [0,002; 0,164; 0,320; 0,482; 0,638]. Didapat b = 0,0795 L/mg, a = 0,0032, s_(y/x) = 0,0019. Latihan: hitung ketidakpastian kemiringan s_b dan intersep s_a.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membahas regresi linear satu variabel tanpa bobot; tidak mencakup regresi nonlinear polinomial derajat tinggi atau PLS.</p>
@@ -1602,7 +1602,7 @@
   <p>Baca x_0 = (y_0 - a)/b → hitung s_(y/x) → hitung s_x0 memasukkan m (ulangan sampel) dan n (titik standar) → kalikan t_(α/2, n-2) untuk interval kepercayaan x_0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari kalibrasi Bab 9A (n = 5, b = 0,0795, s_(y/x) = 0,0024, ȳ = 0,3212, S_xx = 40), sampel tunggal (m = 1) memberi y_0 = 0,320 → x_0 = 3,98 mg/L dan s_x0 = 0,033 mg/L (df = 3, t = 3,182 → CI ±0,11 mg/L). Latihan: bandingkan s_x0 jika sampel diukur dekat ujung atas (y_0 = 0,63).</p>
+  <p>Dari kalibrasi Bab 9A (n = 5, b = 0,0795, s_(y/x) = 0,0019, ȳ = 0,3212, S_xx = 40), sampel tunggal (m = 1) memberi y_0 = 0,320 → x_0 = 3,98 mg/L dan s_x0 = 0,026 mg/L (df = 3, t = 3,182 → CI ±0,08 mg/L). Latihan: bandingkan s_x0 jika sampel diukur dekat ujung atas (y_0 = 0,63).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan kalibrasi OLS homoskedastik; untuk rentang konsentrasi lebar beralih ke Bab 9D (WLS).</p>
@@ -1753,7 +1753,7 @@
   <p>Pipet alikuot sampel sama ke 5 labu ukur → tambahkan baku 0, 1×, 2×, 3×, 4× perkiraan kadar → encerkan ke tanda batas → ukur sinyal → regresi sinyal vs konsentrasi baku tambahan → hitung c_x = a / b.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Lima labu (V_t = 50 mL, V_x = 10 mL sampel) ditambah baku Cu menghasilkan konsentrasi tambahan [0; 0,5; 1,0; 1,5; 2,0] mg/L dan sinyal [0,180; 0,315; 0,448; 0,582; 0,715]. Regresi memberi a = 0,1804; b = 0,2674 → c_labu = 0,675 mg/L → c_asli = 0,675 × (50/10) = 3,37 mg/L. Latihan: hitung ketidakpastian s_cx.</p>
+  <p>Lima labu (V_t = 50 mL, V_x = 10 mL sampel) ditambah baku Cu menghasilkan konsentrasi tambahan [0; 0,5; 1,0; 1,5; 2,0] mg/L dan sinyal [0,180; 0,315; 0,448; 0,582; 0,715]. Regresi memberi a = 0,1806; b = 0,2674 → c_labu = 0,675 mg/L → c_asli = 0,6754 × (50/10) = 3,38 mg/L. Latihan: hitung ketidakpastian s_cx.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Mengasumsikan respon linear sepanjang seluruh rentang penambahan; gagal bila kurva mulai melengkung di konsentrasi atas.</p>
