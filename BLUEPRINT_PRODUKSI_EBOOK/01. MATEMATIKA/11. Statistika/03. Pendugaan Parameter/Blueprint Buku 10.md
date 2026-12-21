@@ -1800,7 +1800,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: (1) cari bracket [a, b] di mana U(a) &gt; 0 dan U(b) &lt; 0; (2) hitung titik tengah m; (3) persempit interval menjadi separuh; (4) hentikan saat (b − a)/2 &lt; tol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada Weibull (Bab 12F), kita menemukan ruas kiri di k = 1 bernilai +0,9109 (&gt; 0). Jika di k = 4 bernilai negatif, maka bracket [1, 4] menjamin adanya akar k̂ ∈ (1, 4). Dalam 10 iterasi bisection, lebar interval menyusut menjadi 3/2¹⁰ ≈ 0,00293. Latihan: tentukan berapa iterasi bisection minimum agar galat ≤ 0,001 dari interval awal [1, 5].</p>
+  <p>Pada Weibull (Bab 12F), kita menemukan ruas kiri di k = 1 bernilai +0,9230 (&gt; 0). Jika di k = 4 bernilai negatif, maka bracket [1, 4] menjamin adanya akar k̂ ∈ (1, 4). Dalam 10 iterasi bisection, lebar interval menyusut menjadi 3/2¹⁰ ≈ 0,00293. Latihan: tentukan berapa iterasi bisection minimum agar galat ≤ 0,001 dari interval awal [1, 5].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas optimisasi Brent atau golden-section search secara mendalam.</p>
   <h4>Keterkaitan</h4>
