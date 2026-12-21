@@ -208,7 +208,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa apakah ayunan musiman melebar ketika level naik. 2. Terapkan logaritma bila rasio puncak/lembah tampak stabil. 3. Bagi total penjualan bulanan dengan jumlah hari bila membandingkan antar-bulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Penjualan Februari (28 hari) terlihat turun 9% dari Januari (31 hari), padahal rata-rata penjualan hariannya justru sama. Latihan: hitung ulang rasio penjualan harian untuk dua bulan tersebut.</p>
+  <p>Penjualan Februari (28 hari) terlihat turun 9,7% dari Januari (31 hari), padahal rata-rata penjualan hariannya justru sama. Latihan: hitung ulang rasio penjualan harian untuk dua bulan tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Estimasi parameter λ maksimum likelihood diserahkan ke perangkat lunak.</p>
   <h4>Keterkaitan</h4>
@@ -313,7 +313,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Cek perilaku visual terhadap guncangan besar. 2. Bandingkan hasil regresi tren versus diferensiasi pertama. 3. Gunakan uji akar unit sebagai penguat keputusan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Harga saham harian umumnya berperilaku mendekati random walk (guncangan permanen), sedangkan suhu rata-rata harian kembali ke siklus normal. Latihan: jelaskan perbedaan interval ramalan h = 10 pada kedua jenis tren.</p>
+  <p>Harga saham harian umumnya berperilaku mendekati random walk (guncangan permanen), sedangkan suhu rata-rata harian kembali ke siklus normal. Misalnya untuk random walk dengan σ = 4, setengah lebar interval 95% (±1,96·σ·√h) naik dari ±7,84 pada h = 1 menjadi ±24,79 pada h = 10. Latihan: jelaskan perbedaan perilaku interval ramalan h = 10 pada kedua jenis tren.</p>
   <h4>Batas Cakupan</h4>
   <p>Penurunan formal distribusi Dickey-Fuller di luar cakupan pengantar.</p>
   <h4>Keterkaitan</h4>
@@ -1768,7 +1768,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Lengkapi kolom ℓ_t untuk α = 0,2 dan α = 0,8. 2. Hitung e_t² tiap baris. 3. Jumlahkan menjadi SSE masing-masing.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk data [60, 66, 62, 68, 65] dengan ℓ_0 = 60: α = 0,2 meredam ayunan (ℓ_1=61,2; ℓ_2=61,36), sedangkan α = 0,8 mengejar tiap lompatan (ℓ_1=64,8; ℓ_2=62,56). Latihan: hitung SSE total kedua nilai α dan tentukan pemenangnya.</p>
+  <p>Untuk data [60, 66, 62, 68, 65] dengan ℓ_0 = 60: α = 0,2 meredam ayunan (ℓ_1 = 60,00; ℓ_2 = 61,20; ℓ_3 = 61,36), sedangkan α = 0,8 mengejar tiap lompatan (ℓ_1 = 60,00; ℓ_2 = 64,80; ℓ_3 = 62,56). Latihan: hitung SSE total kedua nilai α dan tentukan pemenangnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Optimasi numerik penuh memakai gradien dilakukan di perangkat lunak.</p>
   <h4>Keterkaitan</h4>
@@ -1818,7 +1818,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung jumlah geometrik φ untuk h = 1, 5, 10. 2. Kalikan dengan b_T. 3. Tambahkan ke ℓ_T.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan ℓ_T = 100, b_T = 10, dan φ = 0,85: untuk h = 1 diperoleh 108,50; h = 5 diperoleh 131,54 (vs 150 linier). Latihan: hitung batas asimtotik saat h → ∞.</p>
+  <p>Dengan ℓ_T = 100, b_T = 10, dan φ = 0,85: untuk h = 1 diperoleh 108,50; h = 5 diperoleh 131,52 (vs 150 linier). Latihan: hitung batas asimtotik saat h → ∞.</p>
   <h4>Batas Cakupan</h4>
   <p>Nilai φ biasanya dibatasi 0,8 ≤ φ ≤ 0,98.</p>
   <h4>Keterkaitan</h4>
