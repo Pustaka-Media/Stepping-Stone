@@ -78,7 +78,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung batas bawah $F(a)$ dan batas atas $F(b)$, periksa $0 \le F(a) \le F(b) \le 1$, lalu ambil selisihnya; gunakan komplemen untuk menghitung ekor kanan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk model botol $N(500, 4^2)$ dengan $LSL = 492$ mL dan $USL = 508$ mL diperoleh $F(492) = 0{,}0228$, $F(508) = 0{,}9772$, sehingga luas di dalam batas mutu adalah $0{,}9772 - 0{,}0228 = 0{,}9545$. Latihan: hitung luas selang $[496, 504]$ mL.</p>
+  <p>Untuk model botol $N(500, 4^2)$ dengan $LSL = 492$ mL dan $USL = 508$ mL diperoleh $F(492) = 0{,}0228$, $F(508) = 0{,}9772$, sehingga luas di dalam batas mutu adalah $0{,}97725 - 0{,}02275 = 0{,}9545$ (dibulatkan dari nilai eksak). Latihan: hitung luas selang $[496, 504]$ mL.</p>
   <h4>Batas Cakupan</h4>
   <p>Kalkulus integrasi simbolik lanjutan menjadi cakupan cabang Kalkulus, bukan buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -241,7 +241,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bila menemukan $z$ negatif, tukar ke nilai positif memakai $\Phi(-z) = 1 - \Phi(z)$ lalu pastikan jumlah ekor kiri dan kanan tidak melebihi $1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena $\Phi(2{,}00) = 0{,}9772$, maka $\Phi(-2{,}00) = 1 - 0{,}9772 = 0{,}0228$ dan peluang di antara $-2$ sampai $2$ adalah $2(0{,}9772) - 1 = 0{,}9545$. Latihan: buktikan $P(-1 \le Z \le 1) = 0{,}6827$ dari $\Phi(1) = 0{,}8413$.</p>
+  <p>Karena $\Phi(2{,}00) = 0{,}9772$, maka $\Phi(-2{,}00) = 1 - 0{,}9772 = 0{,}0228$ dan peluang di antara $-2$ sampai $2$ adalah $2(0{,}97725) - 1 = 0{,}9545$ (dibulatkan dari nilai eksak). Latihan: buktikan $P(-1 \le Z \le 1) = 0{,}6827$ dari $\Phi(1) = 0{,}8413$.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan deret ekspansi numerik $\Phi(z)$ tidak wajib dihafal di buku ini.</p>
   <h4>Keterkaitan</h4>
@@ -404,7 +404,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Kalikan peluang cacat total dengan $100\%$ untuk persen atau $10^6$ untuk PPM, lalu terjemahkan ke jumlah botol cacat per lot produksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada botol $N(500, 4^2)$, peluang di luar $[492, 508]$ adalah $0{,}0455$ atau $45{,}500{,}3$ PPM (sekitar $455$ botol per $10{,}000$ botol). Pada $N(501{,}5, 3{,}5^2)$, turun menjadi $34{,}966{,}4$ PPM meski cacat atas naik menjadi $3{,}16\%$. Latihan: hitung botol cacat per $50{,}000$ unit.</p>
+  <p>Pada botol $N(500, 4^2)$, peluang di luar $[492, 508]$ adalah $0{,}0455$ atau $45.500{,}3$ PPM (sekitar $455$ botol per $10.000$ botol). Pada $N(501{,}5, 3{,}5^2)$, turun menjadi $34.966{,}4$ PPM meski cacat atas naik menjadi $3{,}16\%$. Latihan: hitung botol cacat per $50.000$ unit.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis biaya denda dan klaim garansi hanya disinggung sebatas konteks soal.</p>
   <h4>Keterkaitan</h4>
@@ -593,7 +593,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Setiap kali membuka buku atau perangkat lunak statistik baru (`scipy.stats.expon` memakai `scale`$= \beta$), cek dulu definisi parameter yang digunakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lampu rata-rata $800$ jam memiliki $\beta = 800$ jam dan $\lambda = 0{,}00125/\text{jam}$. Jika diubah ke menit, $\beta = 48{,}000$ menit dan $\lambda = 1/48{,}000$ per menit. Latihan: ubah $\lambda = 12$/jam menjadi $\lambda$ per menit dan $\beta$ dalam detik.</p>
+  <p>Lampu rata-rata $800$ jam memiliki $\beta = 800$ jam dan $\lambda = 0{,}00125/\text{jam}$. Jika diubah ke menit, $\beta = 48.000$ menit dan $\lambda = 1/48.000$ per menit. Latihan: ubah $\lambda = 12$/jam menjadi $\lambda$ per menit dan $\beta$ dalam detik.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya konsistensi parameterisasi; pendugaan MLE $\hat{\lambda} = 1/\bar{t}$ berada di buku inferensi.</p>
   <h4>Keterkaitan</h4>
@@ -1232,7 +1232,7 @@
   <h4>Keterkaitan</h4>
   <p>Diterapkan kembali saat menafsirkan peluang batas waktu di Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira $e^{\bar{y}}$ adalah rata-rata data asli, padahal nilainya adalah taksiran *<em>median</em>* data asli.</p>
+  <p>Mengira $e^{\bar{y}}$ adalah rata-rata data asli, padahal nilainya adalah taksiran <em>median</em> data asli.</p>
   <p><strong>Catatan:</strong> Transformasi balik eksponensial dari rata-rata skala log memetakan ke median skala asli.</p>
 </details>
 
@@ -1278,7 +1278,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $y_0 = g(x_0)$, evaluasi peluang Normal di skala $Y$, lalu kembalikan kuantil hasil dengan fungsi invers $x_p = e^{y_p}$ atau $x_p = y_p^2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika $Y = \ln(X)$ didekati $N(2{,}22, 1{,}14^2)$, peluang latensi melebihi $30$ ms ($y_0 = \ln 30 = 3{,}40$) adalah $P(Z \gt (3{,}40 - 2{,}22)/1{,}14) = P(Z \gt 1{,}04) = 0{,}1492$. Latihan: hitung kuantil ke-95 dalam ms.</p>
+  <p>Jika $Y = \ln(X)$ didekati $N(2{,}29, 1{,}14^2)$ ($\bar{y}_{\ln} = 2{,}2943$), peluang latensi melebihi $30$ ms ($y_0 = \ln 30 = 3{,}4012$) adalah $P(Z \gt (3{,}4012 - 2{,}2943)/1{,}14) = P(Z \gt 0{,}9710) = 0{,}1658$. Latihan: hitung kuantil ke-95 dalam ms.</p>
   <h4>Batas Cakupan</h4>
   <p>Koreksi bias transformasi balik rata-rata tingkat lanjut tidak diwajibkan.</p>
   <h4>Keterkaitan</h4>
@@ -1304,7 +1304,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pertahankan empat desimal pada kolom transformasi dan beri tanda kurung pada satuan skala asli di judul kolom.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada baris ringkasan data latensi tercatat: asli ($\bar{x}=16{,}57$, $g_1=1{,}5908$), akar ($\bar{y}=3{,}60$, $g_1=0{,}9672$), dan log ($\bar{y}=2{,}22$, $g_1=0{,}1229$). Latihan: lengkapi tabel untuk data $[5, 10, 20, 45, 90]$.</p>
+  <p>Pada baris ringkasan data latensi tercatat: asli ($\bar{x}=16{,}57$, $g_1=1{,}5908$), akar ($\bar{y}=3{,}61$ dari eksak $3{,}6056$, $g_1=0{,}9672$), dan log ($\bar{y}=2{,}29$ dari eksak $2{,}2943$, $g_1=0{,}1229$). Latihan: lengkapi tabel untuk data $[5, 10, 20, 45, 90]$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya tabel kerja transformasi sederhana, tanpa rumus Box-Cox terstandar.</p>
   <h4>Keterkaitan</h4>
@@ -1578,7 +1578,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Tambahkan kolom verifikasi jumlah $P_{\text{tot}}$ pada lembar kerja agar kesalahan tanda langsung terlihat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada baris $\mathrm{Exp}(0{,}2)$ dengan $L=3, U=10$: $0{,}4512 + 0{,}4135 + 0{,}1353 = 1{,}0000$. Pada baris $\mathrm{Beta}(2,5)$ dengan $L=0{,}3, U=0{,}5$: $0{,}5798 + 0{,}3108 + 0{,}1094 = 1{,}0000$. Latihan: cek baris $N(501{,}5, 3{,}5^2)$.</p>
+  <p>Pada baris $\mathrm{Exp}(0{,}2)$ dengan $L=3, U=10$: $0{,}4512 + 0{,}4135 + 0{,}1353 = 1.0000$. Pada baris $\mathrm{Beta}(2,5)$ dengan $L=0{,}3, U=0{,}5$: $0{,}5798 + 0{,}3108 + 0{,}1094 = 1.0000$. Latihan: cek baris $N(501{,}5, 3{,}5^2)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada validasi tabel kerja sederhana.</p>
   <h4>Keterkaitan</h4>
@@ -1817,7 +1817,7 @@
   <p>Menggabungkan peluang Normal dengan keputusan jumlah unit dan peristiwa berulang sederhana.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Menaksir banyaknya botol cacat dalam satu lot $10{,}000$ botol.</li>
+    <li>Menaksir banyaknya botol cacat dalam satu lot $10.000$ botol.</li>
     <li>Mencari rata-rata baru $\mu$ setelah mesin digeser agar cacat bawah maksimal $0{,}5\%$.</li>
     <li>Membandingkan dua mesin dengan pasangan $(\mu, \sigma)$ berbeda.</li>
   </ul>
@@ -1826,7 +1826,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung dulu peluang cacat per unit memakai Normal, lalu kalikan dengan ukuran lot untuk menerjemahkan ke jumlah unit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Soal 7: bandingkan jumlah botol cacat per $10{,}000$ unit antara Mesin A $N(500, 4^2)$ dan Mesin B $N(501{,}5, 3{,}5^2)$ pada $[492, 508]$. Soal 8: ke nilai berapa $\mu$ Mesin A harus disetel agar $P(X \lt 492) = 0{,}0050$ ($z = -2{,}5758$)?</p>
+  <p>Soal 7: bandingkan jumlah botol cacat per $10.000$ unit antara Mesin A $N(500, 4^2)$ dan Mesin B $N(501{,}5, 3{,}5^2)$ pada $[492, 508]$. Soal 8: ke nilai berapa $\mu$ Mesin A harus disetel agar $P(X \lt 492) = 0{,}0050$ ($z = -2{,}5758$)?</p>
   <h4>Batas Cakupan</h4>
   <p>Distribusi binomial eksak untuk probabilitas jumlah cacat berlebih dibahas di buku sebaran diskret.</p>
   <h4>Keterkaitan</h4>
@@ -1852,7 +1852,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan langkah kerja Anda baris demi baris; tandai selisih kecil akibat pembulatan $z$ dua desimal tabel cetak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jawaban kunci: S1 ($0{,}1056$; $0{,}1056$; $0{,}8664$), S2 ($0{,}6827$; $0{,}0228$), S3 ($0{,}9650$), S4 ($490{,}69$ mL), S5 ($119{,}22$), S6 ($4{,}00$ mL), S7 (Mesin A $455$ vs Mesin B $350$ botol per $10{,}000$), S8 ($492 + 2{,}5758 \cdot 4 = 502{,}30$ mL).</p>
+  <p>Jawaban kunci: S1 ($0{,}1056$; $0{,}1056$; $0{,}8664$), S2 ($0{,}6827$; $0{,}0228$), S3 ($0{,}9650$), S4 ($490{,}69$ mL), S5 ($119{,}22$), S6 ($4{,}00$ mL), S7 (Mesin A $455$ vs Mesin B $350$ botol per $10.000$), S8 ($492 + 2{,}5758 \cdot 4 = 502{,}30$ mL).</p>
   <h4>Batas Cakupan</h4>
   <p>Pembulatan tabel cetak dapat berbeda hingga $\pm 0{,}0005$ dibanding hasil komputasi.</p>
   <h4>Keterkaitan</h4>
@@ -1900,7 +1900,7 @@
     <li>Meninjau kembali soal yang rawan jebakan ragam.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam sebagian besar buku statistika, angka kedua pada $N(\mu, \sigma^2)$ adalah *<em>ragam</em>*, sehingga simpangan baku adalah $\sigma = \sqrt{\sigma^2}$ (Montgomery, 2019).</p>
+  <p>Dalam sebagian besar buku statistika, angka kedua pada $N(\mu, \sigma^2)$ adalah <em>ragam</em>, sehingga simpangan baku adalah $\sigma = \sqrt{\sigma^2}$ (Montgomery, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Setiap kali bertemu notasi $N(a, b)$, tanyakan dulu apakah $b$ dinyatakan dengan kuadrat atau tanpa kuadrat, lalu cek satuan soal.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2022,7 +2022,7 @@
   <p>Menutup latihan Eksponensial/Gamma sebelum masuk ke cerita lampu penuh Bab 15.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencampur nilai peluang bertahan $0{,}5353$ dengan peluang gagal $0{,}4647$.</p>
-  <p><strong>Catatan:</strong> Perhatikan S5 dan S6: $0{,}4647 + 0{,}5353 = 1{,}0000$, bukti langsung sifat tanpa ingatan.</p>
+  <p><strong>Catatan:</strong> Perhatikan S5 dan S6: $0{,}4647 + 0{,}5353 = 1.0000$, bukti langsung sifat tanpa ingatan.</p>
 </details>
 
 <details>
@@ -2037,11 +2037,11 @@
     <li>Cek keselarasan hasil terhadap logika waktu tunggu nyata.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada $\mathrm{Gamma}(4, 2)$, koefisien variasi turun menjadi $CV = 1/\sqrt{4} = 0{,}5000$ dibanding $1{,}0000$ pada Eksponensial tunggal (Montgomery, 2019).</p>
+  <p>Pada $\mathrm{Gamma}(4, 2)$, koefisien variasi turun menjadi $CV = 1/\sqrt{4} = 0{,}5000$ dibanding $1.0000$ pada Eksponensial tunggal (Montgomery, 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan $CV$ antar-soal untuk melihat bagaimana penjumlahan tahap membuat variasi relatif menyempit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ketika tahap bertambah dari $\alpha = 1$ (loket) ke $\alpha = 3$ (S3) lalu $\alpha = 4$ (S4), $CV$ turun berturut-turut dari $1{,}0000 \to 0{,}5774 \to 0{,}5000$. Latihan: berapa $\alpha$ agar $CV = 0{,}25$?</p>
+  <p>Ketika tahap bertambah dari $\alpha = 1$ (loket) ke $\alpha = 3$ (S3) lalu $\alpha = 4$ (S4), $CV$ turun berturut-turut dari $1.0000 \to 0{,}5774 \to 0{,}5000$. Latihan: berapa $\alpha$ agar $CV = 0{,}25$?</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya analisis variasi relatif.</p>
   <h4>Keterkaitan</h4>
@@ -2289,7 +2289,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pisahkan kontribusi $LSL$ dan $USL$ agar tim produksi langsung tahu arah perbaikan mesin yang paling mendesak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada botol $N(501{,}5, 3{,}5^2)$: bawah $LSL=492$ menyumbang $3{,}300$ PPM ($0{,}33\%$), atas $USL=508$ menyumbang $31{,}600$ PPM ($3{,}16\%$), total $34{,}966{,}4$ PPM (lulus $96{,}50\%$). Latihan: susun baris serupa untuk $N(500, 4^2)$.</p>
+  <p>Pada botol $N(501{,}5, 3{,}5^2)$: bawah $LSL=492$ menyumbang $3.320{,}9$ PPM ($0{,}33\%$), atas $USL=508$ menyumbang $31.645{,}4$ PPM ($3{,}16\%$), total $34.966{,}4$ PPM (dibulatkan dari nilai eksak) (lulus $96{,}50\%$). Latihan: susun baris serupa untuk $N(500, 4^2)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Toleransi pembulatan PPM sampai 1 desimal.</p>
   <h4>Keterkaitan</h4>
@@ -2400,7 +2400,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $3 C_p$ untuk memperoleh batas $z$, baca $\Phi(z)$, lalu hitung total cacat $2(1 - \Phi(3 C_p)) \times 10^6$ PPM.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada botol $N(500, 4^2)$ ($C_p = 0{,}6667$), $3 C_p = 2{,}00$, sehingga lulus $= 95{,}45\%$ ($45{,}500{,}3$ PPM). Jika $\sigma$ ditekan menjadi $2$ mL ($C_p = 1{,}3333$), $3 C_p = 4{,}00$ dan cacat anjlok ke $63{,}3$ PPM. Latihan: hitung PPM untuk $C_p = 1{,}00$.</p>
+  <p>Pada botol $N(500, 4^2)$ ($C_p = 0{,}6667$), $3 C_p = 2{,}00$, sehingga lulus $= 95{,}45\%$ ($45.500{,}3$ PPM). Jika $\sigma$ ditekan menjadi $2$ mL ($C_p = 1{,}3333$), $3 C_p = 4{,}00$ dan cacat anjlok ke $63{,}3$ PPM. Latihan: hitung PPM untuk $C_p = 1{,}00$.</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan pergeseran $1{,}5\sigma$ jangka panjang yang dipakai pada konvensi Six Sigma komersial.</p>
   <h4>Keterkaitan</h4>
@@ -2452,7 +2452,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Urutkan baris dari kinerja terendah hingga target ideal untuk memudahkan presentasi manajemen.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tabel mutu menampilkan: Mesin A ($C_p=0{,}67, C_{pk}=0{,}67, 45{,}500$ PPM), Mesin B ($C_p=0{,}76, C_{pk}=0{,}62, 34{,}966$ PPM), dan Target ($C_p=1{,}33, C_{pk}=1{,}33, 63$ PPM). Latihan: tambahkan baris untuk $N(500, 2{,}67^2)$ ($C_p = 1{,}00$).</p>
+  <p>Tabel mutu menampilkan: Mesin A ($C_p=0{,}67, C_{pk}=0{,}67, 45.500$ PPM), Mesin B ($C_p=0{,}76, C_{pk}=0{,}62, 34.966$ PPM), dan Target ($C_p=1{,}33, C_{pk}=1{,}33, 63$ PPM). Latihan: tambahkan baris untuk $N(500, 2{,}67^2)$ ($C_p = 1{,}00$).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya menyertakan perhitungan teoritis tanpa biaya perombakan mesin.</p>
   <h4>Keterkaitan</h4>
@@ -2529,22 +2529,22 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Skor $z_L, z_U$ dan peluang tiap ekor untuk ketiga mesin.</li>
-    <li>Total cacat dalam persen dan PPM per $10{,}000$ botol.</li>
+    <li>Total cacat dalam persen dan PPM per $10.000$ botol.</li>
     <li>Perhitungan indeks kapabilitas $C_p$ dan $C_{pk}$.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada Mesin C ($N(500, 3{,}5^2)$): $z_U = 8/3{,}5 = 2{,}2857$, sehingga $P(\text{luar}) = 2(1 - \Phi(2{,}2857)) = 0{,}0223$ ($22{,}272$ PPM) dan $C_p = C_{pk} = 0{,}7619$ (Devore, 2016).</p>
+  <p>Pada Mesin C ($N(500, 3{,}5^2)$): $z_U = 8/3{,}5 = 2{,}2857$, sehingga $P(\text{luar}) = 2(1 - \Phi(2{,}2857)) = 0{,}0223$ ($22.272$ PPM) dan $C_p = C_{pk} = 0{,}7619$ (Devore, 2016).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan langkah terstandar yang sama pada ketiga mesin agar angka dapat dibandingkan langsung tanpa bias pembulatan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ringkasan hitung: Mesin A ($45{,}500$ PPM, $C_p=C_{pk}=0{,}6667$); Mesin B ($34{,}966$ PPM, $C_p=0{,}7619, C_{pk}=0{,}6190$); Mesin C ($22{,}272$ PPM, $C_p=C_{pk}=0{,}7619$). Kalibrasi pusat saja memotong cacat Mesin B lebih dari sepertiga! Latihan: hitung penghematan botol per $100{,}000$ unit.</p>
+  <p>Ringkasan hitung: Mesin A ($45.500$ PPM, $C_p=C_{pk}=0{,}6667$); Mesin B ($34.966$ PPM, $C_p=0{,}7619, C_{pk}=0{,}6190$); Mesin C ($22.272$ PPM, $C_p=C_{pk}=0{,}7619$). Kalibrasi pusat saja memotong cacat Mesin B lebih dari sepertiga! Latihan: hitung penghematan botol per $100.000$ unit.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menyertakan estimasi biaya per mL isi berlebih (<em>overfill cost</em>).</p>
   <h4>Keterkaitan</h4>
   <p>Memverifikasi kembali langkah hitung yang dilatih di Bab 3 dan Bab 17.</p>
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan Mesin B lebih buruk dari Mesin A sebelum melihat total PPM.</p>
-  <p><strong>Catatan:</strong> Hanya dengan memusatkan Mesin B ke $500{,}0$ mL, total cacat turun dari $350$ menjadi $223$ botol per $10{,}000$.</p>
+  <p><strong>Catatan:</strong> Hanya dengan memusatkan Mesin B ke $500{,}0$ mL, total cacat turun dari $350$ menjadi $223$ botol per $10.000$.</p>
 </details>
 
 <details>
@@ -2554,12 +2554,12 @@
   <p>Mengevaluasi apakah sasaran mutu dapat dicapai lewat kalibrasi saja atau butuh penurunan variasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Membandingkan hasil Mesin C ($22{,}272$ PPM) terhadap target industri $C_{pk} \ge 1{,}33$.</li>
+    <li>Membandingkan hasil Mesin C ($22.272$ PPM) terhadap target industri $C_{pk} \ge 1{,}33$.</li>
     <li>Menghitung $\sigma$ wajib ($\sigma = 2{,}00$ mL untuk $C_{pk}=1{,}33$; $\sigma = 2{,}67$ mL untuk $C_{pk}=1{,}00$).</li>
     <li>Menyimpulkan status Normal tetap cocok tetapi variasi masih terlalu besar.</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target $C_p = 1{,}00$ mensyaratkan $\sigma \le 16/6 = 2{,}6667$ mL; target $C_p = 1{,}3333$ mensyaratkan $\sigma \le 16/8 = 2{,}0000$ mL (Walpole dkk., 2017).</p>
+  <p>Target $C_p = 1{,}00$ mensyaratkan $\sigma \le 16/6 = 2{,}6667$ mL; target $C_p = 1{,}3333$ mensyaratkan $\sigma \le 16/8 = 2.0000$ mL (Walpole dkk., 2017).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan $\sigma$ saat ini ($3{,}5$ mL) dengan target ($2{,}67$ dan $2{,}00$ mL) dalam persentase penurunan yang harus dikejar tim teknik.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2585,11 +2585,11 @@
     <li>Bagian 3 dan 4 menyajikan Rekomendasi Bertahap serta Batasan Analisis (sampel dan keausan).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Laporan yang efektif memadukan angka presisi ($\text{PPM}, C_p, C_{pk}$) dengan terjemahan operasional (jumlah botol cacat per lot $10{,}000$ unit) (Hogg dkk., 2019).</p>
+  <p>Laporan yang efektif memadukan angka presisi ($\text{PPM}, C_p, C_{pk}$) dengan terjemahan operasional (jumlah botol cacat per lot $10.000$ unit) (Hogg dkk., 2019).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan kalimat langsung tanpa jargon berlebihan, tempatkan tabel ringkas di tengah, dan tutup dengan satu tindakan segera yang terukur.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kalimat pembuka rekomendasi: <em>Kalibrasi ulang Mesin B ke $500{,}0$ mL segera menurunkan potensi cacat dari $350$ menjadi $223$ botol per $10{,}000$ unit (hemat $36{,}3\%$); tahap berikutnya menargetkan $\sigma \le 2{,}67$ mL.</em> Latihan: tulis ringkasan eksekutif lima baris.</p>
+  <p>Contoh kalimat pembuka rekomendasi: <em>Kalibrasi ulang Mesin B ke $500{,}0$ mL segera menurunkan potensi cacat dari $350$ menjadi $223$ botol per $10.000$ unit (hemat $36{,}3\%$); tahap berikutnya menargetkan $\sigma \le 2{,}67$ mL.</em> Latihan: tulis ringkasan eksekutif lima baris.</p>
   <h4>Batas Cakupan</h4>
   <p>Format laporan merupakan templat ringkas 1–2 halaman untuk pembaca non-statistik.</p>
   <h4>Keterkaitan</h4>
@@ -2615,7 +2615,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa konsistensi seluruh angka dari baris pertama hingga terakhir dan cantumkan tanggal analisis serta batas cakupan buku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Arsip akhir memuat empat baris lengkap dari $45{,}500$ PPM (Mesin A) hingga $63{,}3$ PPM (Target $\sigma=2{,}0$ mL). Latihan: gunakan templat tabel ini untuk menganalisis satu proses pengukuran nyata di sekitar Anda.</p>
+  <p>Arsip akhir memuat empat baris lengkap dari $45.500$ PPM (Mesin A) hingga $63{,}3$ PPM (Target $\sigma=2{,}0$ mL). Latihan: gunakan templat tabel ini untuk menganalisis satu proses pengukuran nyata di sekitar Anda.</p>
   <h4>Batas Cakupan</h4>
   <p>Arsip hanya mencakup satu variabel volume pengisian tanpa analisis multivariat.</p>
   <h4>Keterkaitan</h4>
