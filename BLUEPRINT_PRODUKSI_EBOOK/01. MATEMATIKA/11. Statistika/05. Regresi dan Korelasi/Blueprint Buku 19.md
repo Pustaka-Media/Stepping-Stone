@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan regresi linier</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui menerangkan peubah dengan peubah lain; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan regresi linier sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan gagasan inti regresi linier sederhana: memodelkan nilai harapan satu peubah respon menggunakan satu peubah penjelas melalui satu garis lurus terbaik.</p>
 
   <details>
   <summary><h3>A. Menerangkan peubah dengan peubah lain</h3></summary>
@@ -15,41 +15,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menerangkan peubah dengan peubah lain secara tepat dalam rangkaian gagasan regresi linier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menerangkan peubah dengan peubah lain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami perbedaan peubah penjelas (prediktor) X dan peubah respon Y serta alasan membangun hubungan fungsional rata-rata (Montgomery et al., 2021, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menerangkan peubah dengan peubah lain dalam gagasan regresi linier</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Identifikasi peran X sebagai penjelas dan Y sebagai respon</li>
+    <li>Perbedaan hubungan deterministik dan hubungan statistik</li>
+    <li>Nilai harapan bersyarat E(Y | X = x) sebagai objek utama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menerangkan peubah dengan peubah lain dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — menerangkan peubah dengan peubah lain — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan regresi linier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dalam regresi linier sederhana, hubungan antara <em>peubah penjelas</em> X dan <em>peubah respon</em> Y tidak bersifat pasti seperti hukum fisika ideal, melainkan mengandung variasi acak sehingga kita memodelkan rata-rata bersyarat E(Y | X = x) = &beta;<sub>0</sub> + &beta;<sub>1</sub>x.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menerangkan peubah dengan peubah lain bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menerangkan peubah dengan peubah lain dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tentukan terlebih dahulu peubah mana yang diukur sebagai masukan/penjelas (X) dan mana yang menjadi keluaran/respon (Y).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan regresi linier diambil kasus yang memuat menerangkan peubah dengan peubah lain, lalu menerangkan peubah dengan peubah lain dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menerangkan peubah dengan peubah lain dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menerangkan peubah dengan peubah lain harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada studi konsumsi bahan bakar mobil: berat kendaraan (kg) berperan sebagai X, sedangkan konsumsi bensin (liter/100 km) berperan sebagai Y. Dua mobil dengan berat sama tetap dapat memiliki konsumsi sedikit berbeda karena gaya mengemudi. Latihan: pada hubungan jam belajar dan nilai ujian, mana X dan mana Y? (Kunci: X = jam belajar, Y = nilai ujian.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan regresi linier. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas pemilihan peran X dan Y serta konsep rata-rata bersyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menerangkan peubah dengan peubah lain meletakkan bekal bagi seluruh rangkaian gagasan regresi linier. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan gagasan regresi linier dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pintu masuk seluruh Buku 19; analisis korelasi simetris dibahas terpisah pada Buku 22.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap regresi hanya cocok untuk hubungan eksak tanpa variasi acak.</p>
   </details>
 
   <details>
@@ -58,41 +49,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan regresi linier. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan regresi linier.</p>
+  <p>Menganalisis satu himpunan data sederhana berukuran kecil untuk melihat bagaimana nilai Y berubah rata-rata seiring kenaikan X (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam gagasan regresi linier</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pasangan data (x<sub>i</sub>, y<sub>i</sub>) untuk i = 1, ..., n</li>
+    <li>Pola umum kenaikan atau penurunan nilai rata-rata Y</li>
+    <li>Tujuan awal merangkum tren data dengan satu garis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan regresi linier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Sebuah contoh kasus regresi selalu disajikan dalam pasangan pengamatan terurut (x<sub>1</sub>, y<sub>1</sub>), (x<sub>2</sub>, y<sub>2</sub>), ..., (x<sub>n</sub>, y<sub>n</sub>) dengan ukuran contoh n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Susun data berpasangan, hitung rata-rata x&#772; dan y&#772;, lalu amati arah gerak y saat x naik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Lima pengamatan biaya produksi (X = unit, Y = ribu rupiah): (1, 12), (2, 17), (3, 21), (4, 26), (5, 34). Di sini x&#772; = 3 dan y&#772; = (12 + 17 + 21 + 26 + 34)/5 = 110/5 = 22. Terlihat Y naik sekitar 5 ribu per unit tambahan. Latihan: tentukan x&#772; dan y&#772; bila ada tambahan titik keenam (6, 40). (Kunci: x&#772; = 3,5 dan y&#772; = 150/6 = 25.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan regresi linier. Ruang subbab sebelumnya ("Menerangkan peubah dengan peubah lain") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengamatan visual dan rata-rata awal sebelum penurunan rumus kuadrat terkecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menerangkan peubah dengan peubah lain" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menjadi data pembanding bagi perhitungan garis pada Bab 4 sampai Bab 6.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan nilai x dan y dari baris yang tertukar pasangannya.</p>
   </details>
 
   <details>
@@ -101,41 +83,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan regresi linier. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memeriksa apakah tren data benar-benar tampak mendekati garis lurus serta mengecek keberadaan nilai menyimpang jauh (Weisberg, 2014, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan regresi linier</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Uji kewajaran rentang nilai X dan Y</li>
+    <li>Deteksi tren melengkung atau terputus</li>
+    <li>Pencarian titik pencilan awal sebelum memasang garis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan regresi linier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sebelum memasang garis lurus, kita harus memverifikasi bahwa hubungan rata-rata antara X dan Y wajar didekati fungsi linier pada rentang data yang diamati.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan selisih Y antar langkah kenaikan X yang sama (&Delta;y/&Delta;x).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada data Bab 1B: (12&rarr;17: +5), (17&rarr;21: +4), (21&rarr;26: +5), (26&rarr;34: +8). Kenaikan relatif stabil di kisaran 4 sampai 8 per unit sehingga pendekatan linier masuk akal sebagai model awal. Latihan: jika data justru (1, 1), (2, 4), (3, 9), (4, 16), apakah trennya linier? (Kunci: tidak, selisihnya 3, 5, 7 yang terus membesar; itu pola kuadratik.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan regresi linier. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemeriksaan kewajaran linieritas awal secara deskriptif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Mendahului diagnostik sisaan formal di Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memasang garis lurus pada data berbentuk parabola atau eksponensial tajam.</p>
   </details>
 
   <details>
@@ -144,41 +117,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan regresi linier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun simpulan awal mengenai layak tidaknya pemodelan regresi linier sederhana beserta batasan ruang data (Montgomery et al., 2021, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gagasan regresi linier</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menyatakan arah hubungan (positif, negatif, atau datar)</li>
+    <li>Menyebut rentang data X tempat pola diamati</li>
+    <li>Mencatat apakah hubungan linier cukup memadai</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Statistika — sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan regresi linier. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Simpulan awal yang disiplin selalu membatasi klaim tren pada rentang nilai X yang benar-benar teramati (misalnya 1 &le; x &le; 5), bukan untuk seluruh bilangan real.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tuliskan satu kalimat deskriptif memuat arah, objek, dan rentang nilai X.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan regresi linier diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh simpulan: "Untuk 5 pengamatan biaya produksi pada rentang X = 1 sampai 5 unit, terdapat tren kenaikan rata-rata biaya yang cukup linier sekitar 5 ribu rupiah per unit." Latihan: buat simpulan serupa bila Y turun 3 satuan tiap X naik 1 pada X = 10 hingga 20. (Kunci: tren penurunan linier sekitar 3 satuan per kenaikan 1 unit X pada rentang X = 10 sampai 20.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan regresi linier. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar penarikan simpulan deskriptif di tahap eksplorasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan gagasan regresi linier dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan narasi hasil sebelum perhitungan formal Bab 4.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan hubungan sebab-akibat hanya dari tren naik pada data pengamatan.</p>
   </details>
 
   <details>
@@ -187,44 +151,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memasang garis secara tepat dalam rangkaian gagasan regresi linier. Pada akhir subbab, pembaca sanggup membedakan latihan memasang garis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan regresi linier.</p>
+  <p>Melatih intuisi menggambar garis lurus pendekatan secara manual di tengah sebaran titik pengamatan (Weisberg, 2014, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memasang garis dalam gagasan regresi linier</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menempatkan garis melewati titik pusat (x&#772;, y&#772;)</li>
+    <li>Menyeimbangkan titik di atas dan di bawah garis</li>
+    <li>Membandingkan dua garis tebakan memakai jumlah simpangan kuadrat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memasang garis dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (latihan memasang garis) diurai lebih dulu, sebab kekeliruan pada gagasan regresi linier umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap garis tebakan y&#770; = a + bx dapat dinilai mutunya secara langsung dengan menjumlahkan kuadrat jarak tegaknya ke titik data: S = &Sigma;(y<sub>i</sub> &minus; y&#770;<sub>i</sub>)<sup>2</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memasang garis bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memasang garis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pilih dua titik acuan pada sebaran data, tarik garis lurus, lalu hitung S.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan regresi linier diambil kasus yang memuat latihan memasang garis, lalu latihan memasang garis dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memasang garis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memasang garis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk data (1, 2), (2, 4), (3, 5), bandingkan garis G1: y&#770; = 1 + x dengan G2: y&#770; = 0,67 + 1,5x. Pada G1: prediksi (2, 3, 4), sisaan (0, 1, 1), sehingga S<sub>1</sub> = 0 + 1 + 1 = 2. Pada G2: prediksi (2,17, 3,67, 5,17), sisaan (&minus;0,17, 0,33, &minus;0,17), sehingga S<sub>2</sub> &asymp; 0,0289 + 0,1089 + 0,0289 = 0,1667 (jauh lebih baik!). Latihan: apakah garis G3: y&#770; = 2x lebih baik dari G1? (Kunci: prediksi (2, 4, 6), sisaan (0, 0, &minus;1), S<sub>3</sub> = 1, lebih baik dari G1.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan regresi linier dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan perbandingan langsung mutu garis lewat jumlah kuadrat simpangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memasang garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan gagasan regresi linier dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memberi intuisi geometris untuk metode kuadrat terkecil Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan memasang garis, kekeliruan khas pembaca adalah tertukar antara latihan memasang garis dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menilai garis berdasarkan jumlah simpangan biasa &Sigma;(y<sub>i</sub> &minus; y&#770;<sub>i</sub>) yang dapat saling meniadakan.</p>
   </details>
 
   <details>
@@ -233,41 +185,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian gagasan regresi linier. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memperkenalkan konsep sisaan (jarak vertikal titik data ke garis) sebagai alat cek cepat seberapa rapat garis mengikuti data (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam gagasan regresi linier</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi jarak vertikal e<sub>i</sub> = y<sub>i</sub> &minus; y&#770;<sub>i</sub></li>
+    <li>Sisaan positif (data di atas garis) dan negatif (di bawah garis)</li>
+    <li>Keseimbangan pola tanda sisaan sepanjang X</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisaan dipahami mengikuti pakem cabang Statistika — metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan regresi linier, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sisaan pengamatan ke-i didefinisikan sebagai <em>selisih nilai aktual terhadap nilai dugaan garis</em>: e<sub>i</sub> = y<sub>i</sub> &minus; y&#770;<sub>i</sub>. Jarak ini selalu diukur secara tegak (searah sumbu Y).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisaan bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung y&#770;<sub>i</sub> untuk tiap x<sub>i</sub>, lalu kurangkan dari y<sub>i</sub> asli.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan regresi linier diambil kasus yang memuat memeriksa sisaan, lalu memeriksa sisaan dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data (1, 2), (2, 4), (3, 5) dengan garis G3: y&#770; = 2x, nilai dugaan ialah (2, 4, 6), sehingga sisaannya e = (0, 0, &minus;1). Jumlah sisaan &Sigma;e<sub>i</sub> = &minus;1 (belum nol karena bukan garis kuadrat terkecil optimal). Latihan: hitung sisaan titik (4, 10) terhadap garis y&#770; = 1 + 2x. (Kunci: y&#770; = 9, jadi e = 10 &minus; 9 = +1.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan regresi linier. Ruang subbab sebelumnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan perhitungan sisaan dasar pada tingkat Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memasang garis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan regresi linier untuk dipakai pada bab berikutnya, "Diagram sebar dan arah hubungan". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan gagasan regresi linier dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Akan diperdalam di Bab 10; uji kenormalan dan ragam sisaan menjadi milik Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengukur jarak tegak lurus ke garis alih-alih jarak vertikal sepanjang sumbu Y.</p>
   </details>
 
 </details>
@@ -275,7 +218,7 @@
 <details>
 <summary><h2>Bab 2: Diagram sebar dan arah hubungan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan diagram sebar dan arah hubungan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih pembacaan diagram sebar (scatter plot) untuk mengenali arah, kekuatan visual, bentuk tren, dan pencilan sebelum melakukan perhitungan apa pun.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -283,41 +226,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian diagram sebar dan arah hubungan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membaca dan menafsirkan diagram sebar untuk membedakan hubungan positif, negatif, dan tanpa pola linier (Weisberg, 2014, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam diagram sebar dan arah hubungan</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Arah naik dari kiri bawah ke kanan atas (positif)</li>
+    <li>Arah turun dari kiri atas ke kanan bawah (negatif)</li>
+    <li>Pola awan titik mendatar tanpa arah jelas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram sebar dan arah hubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Diagram sebar memplot setiap pasangan (x<sub>i</sub>, y<sub>i</sub>) pada bidang kartesius dengan peubah penjelas X pada sumbu mendatar dan peubah respon Y pada sumbu tegak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tinjau posisi rata-rata Y pada separuh kiri sumbu X dibanding separuh kanan sumbu X.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada data suhu ruangan (&deg;C) vs waktu pendinginan kopi (menit): saat suhu ruangan naik, waktu pendinginan memanjang sehingga titik bergerak naik ke kanan (hubungan positif). Pada data umur mobil vs harga jual: titik bergerak turun ke kanan (hubungan negatif). Latihan: arah apa yang muncul antara jarak tempuh lari dan sisa bahan bakar tangki? (Kunci: negatif.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam diagram sebar dan arah hubungan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Interpretasi visual arah hubungan dua peubah kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian diagram sebar dan arah hubungan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menjadi prasyarat visual sebelum menaksir tanda kemiringan Bab 5.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menukar sumbu mendatar dan tegak sehingga makna hubungan terbalik.</p>
   </details>
 
   <details>
@@ -326,44 +260,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian diagram sebar dan arah hubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa aspek bentuk, kekuatan sebaran, dan pencilan secara bersama-sama pada satu diagram sebar (Montgomery et al., 2021, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam diagram sebar dan arah hubungan</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bentuk: linier vs melengkung</li>
+    <li>Kekuatan: titik rapat di sekitar garis vs tersebar lebar</li>
+    <li>Titik pencilan atau titik ungkit jauh pada sumbu X</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di diagram sebar dan arah hubungan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pembacaan diagram sebar yang lengkap selalu mengulas empat unsur baku: <em>bentuk</em> (form), <em>arah</em> (direction), <em>kekuatan</em> (strength), dan <em>penyimpangan khusus</em> (outliers/clusters).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan daftar periksa empat unsur tersebut untuk setiap grafik yang dianalisis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Satu himpunan data memperlihatkan titik rapat mengikuti garis turun, kecuali satu titik di kanan atas yang jauh terpisah. Laporan yang benar tidak hanya menyebut 'negatif kuat', melainkan mencatat adanya satu pencilan berpengaruh. Latihan: sebutkan empat unsur untuk awan titik naik perlahan dengan satu klaster terpisah. (Kunci: bentuk linier, arah positif, kekuatan sedang/lemah, ada dua kelompok terpisah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini diagram sebar dan arah hubungan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit kualitatif empat unsur diagram sebar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Mencegah salah pilih model pada data berkelompok atau nonlinier.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam diagram sebar dan arah hubungan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya menyebut 'berhubungan positif' tanpa melaporkan kelengkungan atau pencilan.</p>
   </details>
 
   <details>
@@ -372,41 +294,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian diagram sebar dan arah hubungan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun putusan apakah data siap dimodelkan dengan regresi linier sederhana, perlu transformasi, atau perlu pemisahan kelompok (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam diagram sebar dan arah hubungan</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Linier rapat/sedang: lanjut ke kuadrat terkecil</li>
+    <li>Pola melengkung jelas: tunda regresi linier murni</li>
+    <li>Ada kelompok berbeda: selidiki peubah pembeda</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada diagram sebar dan arah hubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tidak semua data yang menunjukkan hubungan kuat layak langsung dipasang garis lurus; bentuk lengkung seperti kurva U menandakan model linier sederhana akan menghasilkan bias sistematis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ambil keputusan tiga cabang: lanjut, selidiki pencilan, atau ubah bentuk model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang diagram sebar dan arah hubungan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika diagram sebar kecepatan mobil (X) vs konsumsi bahan bakar (Y) membentuk kurva U (boros saat terlalu pelan maupun terlalu cepat), maka regresi linier sederhana bukan pilihan tepat. Latihan: apa keputusan terbaik bila satu titik ternyata salah ketik satuan? (Kunci: koreksi atau tandai titik salah input lalu periksa ulang diagram sebar.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam diagram sebar dan arah hubungan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penambilan keputusan pemodelan berdasarkan bukti visual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengantar ke perumusan model Bab 3.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memaksakan garis lurus pada kurva berbentuk U atau L.</p>
   </details>
 
   <details>
@@ -415,44 +328,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian diagram sebar dan arah hubungan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam diagram sebar dan arah hubungan.</p>
+  <p>Mendokumentasikan temuan diagram sebar termasuk skala sumbu, ukuran contoh n, dan koordinat titik mencolok (Weisberg, 2014, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam diagram sebar dan arah hubungan</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mencatat nama dan satuan kedua sumbu</li>
+    <li>Mencatat jumlah titik n dan rentang [x<sub>min</sub>, x<sub>max</sub>]</li>
+    <li>Mencatat koordinat titik pencilan bila ada</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada diagram sebar dan arah hubungan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Catatan visual yang rapi wajib mencantumkan rentang X dan Y sehingga pembaca tahu apakah sumbu terpotong atau diperluas secara tidak wajar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan templat singkat: n, rentang X, rentang Y, empat unsur pola, dan koordinat anomali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram sebar dan arah hubungan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh catatan: n = 20 | X = luas rumah [40, 180] m<sup>2</sup> | Y = harga [300, 1500] juta Rp | pola: linier positif cukup rapat | anomali: titik (175, 420) jauh di bawah tren. Latihan: mengapa koordinat (175, 420) penting dicatat sejak awal? (Kunci: karena terletak di ujung kanan X dan menyimpang jauh, berpotensi menarik garis ke bawah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam diagram sebar dan arah hubungan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar pencatatan eksplorasi grafik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan diagram sebar dan arah hubungan dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung keterlacakan saat menyusun laporan kasus Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Tidak menuliskan satuan pengukuran di samping label sumbu.</p>
   </details>
 
   <details>
@@ -461,44 +362,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian diagram sebar dan arah hubungan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghubungkan sebaran vertikal pada diagram sebar dengan besarnya sisaan yang akan muncul setelah garis dipasang (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam diagram sebar dan arah hubungan</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Lebar pita vertikal titik terhadap garis tren</li>
+    <li>Keseragaman lebar pita dari kiri ke kanan</li>
+    <li>Tanda awal penyebaran bentuk kipas (heteroskedastisitas)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisaan dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — memeriksa sisaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam diagram sebar dan arah hubungan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika jarak vertikal titik-titik ke garis tren makin melebar seiring bertambahnya X (pola corong/kipas), maka sisaan model kelak tidak akan memiliki ragam konstan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisaan bertumpu pada pakem cabang ini: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan lebar sebaran vertikal di sepertiga kiri grafik versus sepertiga kanan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi diagram sebar dan arah hubungan diambil kasus yang memuat memeriksa sisaan, lalu memeriksa sisaan dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data pendapatan rumah tangga (X) vs belanja liburan (Y), pada pendapatan rendah titik berjarak &plusmn;1 juta, sedangkan pada pendapatan tinggi berjarak &plusmn;10 juta. Ini sinyal awal ragam tak konstan. Latihan: ke mana rujukan analisis formal ragam sisaan tak konstan? (Kunci: Buku 20 tentang diagnostik regresi.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam diagram sebar dan arah hubungan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengamatan dini keseragaman lebar sisaan langsung dari diagram sebar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal diagram sebar dan arah hubungan untuk dipakai pada bab berikutnya, "Bentuk model regresi". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan diagram sebar dan arah hubungan dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memberi pengantar intuitif bagi pemeriksaan sisaan Bab 10 dan Buku 20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisaan, kekeliruan khas pembaca adalah tertukar antara memeriksa sisaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira pola kipas melebar tidak memengaruhi keandalan garis ramalan.</p>
   </details>
 
 </details>
@@ -506,7 +395,7 @@
 <details>
 <summary><h2>Bab 3: Bentuk model regresi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui intersep dan kemiringan; Suku sisaan; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bentuk model regresi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan persamaan matematis model regresi linier sederhana populasi, memisahkan komponen garis sistematis dari suku galat acak.</p>
 
   <details>
   <summary><h3>A. Intersep dan kemiringan</h3></summary>
@@ -514,45 +403,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan intersep dan kemiringan secara tepat dalam rangkaian bentuk model regresi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok intersep tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami notasi dan makna parameter populasi intersep &beta;<sub>0</sub> dan kemiringan &beta;<sub>1</sub> serta pembedaannya dari taksiran contoh b<sub>0</sub>, b<sub>1</sub> (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok intersep dalam bentuk model regresi</li>
-    <li>Pokok kemiringan pada subbab ini</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Model populasi: Y<sub>i</sub> = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>i</sub> + &epsilon;<sub>i</sub></li>
+    <li>Garis taksiran contoh: y&#770;<sub>i</sub> = b<sub>0</sub> + b<sub>1</sub>x<sub>i</sub></li>
+    <li>Beda parameter tetap (&beta;) vs statistik contoh (b)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti intersep dan kemiringan sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — intersep; kemiringan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk model regresi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Model populasi membedakan bagian tetap <em>intersep</em> (&beta;<sub>0</sub>) dan <em>kemiringan</em> (&beta;<sub>1</sub>) yang tidak diketahui, serta taksiran dari data contoh yaitu b<sub>0</sub> dan b<sub>1</sub> (sering juga ditulis &beta;&#770;<sub>0</sub>, &beta;&#770;<sub>1</sub>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur intersep dan kemiringan diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi intersep dan kemiringan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan simbol Yunani untuk populasi dan huruf Latin/topi untuk taksiran contoh secara konsisten.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus intersep dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada intersep dan kemiringan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data intersep yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang intersep dan kemiringan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika model populasi tertulis Y<sub>i</sub> = 50 + 2,5x<sub>i</sub> + &epsilon;<sub>i</sub>, maka &beta;<sub>0</sub> = 50 dan &beta;<sub>1</sub> = 2,5. Dari data contoh 10 pengamatan, kita mungkin memperoleh b<sub>0</sub> = 48,7 dan b<sub>1</sub> = 2,61. Latihan: sebutkan perbedaan antara y&#770;<sub>i</sub> dan E(Y<sub>i</sub>). (Kunci: E(Y<sub>i</sub>) adalah rata-rata populasi sejati, sedangkan y&#770;<sub>i</sub> adalah taksirannya dari contoh.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk model regresi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Suku sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada ketepatan notasi parameter populasi vs statistik contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, intersep dan kemiringan meletakkan bekal bagi seluruh rangkaian bentuk model regresi. Ke depan, hasilnya diteruskan ke "Suku sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil intersep dan kemiringan sebagai bahan mentahnya.</p>
+  <p>Menjadi bahasa baku di seluruh Buku 19 dan Buku 20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada intersep dan kemiringan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bentuk model regresi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis y&#770;<sub>i</sub> = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>i</sub> + &epsilon;<sub>i</sub> (mencampurkan taksiran contoh dengan galat populasi).</p>
   </details>
 
   <details>
@@ -561,41 +437,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan suku sisaan secara tepat dalam rangkaian bentuk model regresi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai suku sisaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan suku galat populasi (&epsilon;<sub>i</sub>) yang tak teramati dari sisaan contoh (e<sub>i</sub>) yang dapat dihitung dari data (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok suku sisaan dalam bentuk model regresi</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Galat populasi &epsilon;<sub>i</sub> = Y<sub>i</sub> &minus; (&beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>i</sub>)</li>
+    <li>Sisaan contoh e<sub>i</sub> = y<sub>i</sub> &minus; (b<sub>0</sub> + b<sub>1</sub>x<sub>i</sub>)</li>
+    <li>Asumsi dasar E(&epsilon;<sub>i</sub>) = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti suku sisaan sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Istilah penyusunnya — suku sisaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk model regresi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Suku galat acak &epsilon;<sub>i</sub> mewakili seluruh faktor lain yang memengaruhi Y di luar X serta kesalahan pengukuran. Karena &beta;<sub>0</sub> dan &beta;<sub>1</sub> tidak diketahui, kita menaksir &epsilon;<sub>i</sub> memakai sisaan teramati e<sub>i</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur suku sisaan diringkas oleh pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi suku sisaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan tanda selalu: Aktual dikurangi Dugaan (Y &minus; &mu; atau y &minus; y&#770;).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus suku sisaan dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada suku sisaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data suku sisaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang suku sisaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bila model sejati adalah Y = 10 + 3x + &epsilon; dan titik teramati (2, 18), maka nilai galat sejatinya &epsilon; = 18 &minus; 16 = +2. Jika garis taksiran kita y&#770; = 9 + 3,2x, maka dugaan di x = 2 ialah 15,4 sehingga sisaan e = 18 &minus; 15,4 = +2,6. Latihan: mengapa e tidak selalu sama dengan &epsilon;? (Kunci: karena b<sub>0</sub> dan b<sub>1</sub> hanyalah taksiran contoh.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bentuk model regresi. Ruang subbab sebelumnya ("Intersep dan kemiringan") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembedaan konseptual antara &epsilon; dan e beserta asumsi rata-rata nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Intersep dan kemiringan" sebagai bekal masuk; tanpa bekal itu, suku sisaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil suku sisaan sebagai bahan mentahnya.</p>
+  <p>Dasar bagi Bab 10 (sisaan) dan inferensi Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sisaan e<sub>i</sub> sama persis dengan galat sejati &epsilon;<sub>i</sub>.</p>
   </details>
 
   <details>
@@ -604,41 +471,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bentuk model regresi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menuliskan model regresi linier sederhana lengkap untuk tiga skenario bidang ilmu berbeda (Wackerly et al., 2008, Bab 11).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam bentuk model regresi</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Model ekonomi: pendapatan vs pengeluaran</li>
+    <li>Model pertanian: dosis pupuk vs hasil panen</li>
+    <li>Model fisika/teknik: beban vs perpanjangan pegas dengan variasi ukur</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk model regresi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sifat 'linier' dalam regresi linier sederhana merujuk pada <em>linieritas dalam parameter</em> (&beta;<sub>0</sub> dan &beta;<sub>1</sub>), bukan semata-mata harus berbentuk garis lurus pada X mentah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Nyatakan definisi X, Y, satuan keduanya, dan rumus model lengkap beserta indeks i.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk model regresi yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh model pertanian: Y<sub>i</sub> = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>i</sub> + &epsilon;<sub>i</sub> (i = 1, ..., n), di mana x<sub>i</sub> adalah dosis pupuk (kg/ha) dan Y<sub>i</sub> adalah hasil gabah (ton/ha). Latihan: apakah model Y = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sup>2</sup> + &epsilon; masih linier dalam parameter? (Kunci: ya, karena &beta;<sub>0</sub> dan &beta;<sub>1</sub> berpangkat satu dan tidak saling dikalikan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk model regresi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Suku sisaan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan notasi model ke beragam konteks ilmiah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Suku sisaan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan perumusan model untuk soal cerita Bab 15 dan Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan indeks pengamatan i dan suku galat &epsilon;<sub>i</sub> pada model teoretis.</p>
   </details>
 
   <details>
@@ -647,41 +505,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bentuk model regresi. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bentuk model regresi.</p>
+  <p>Memeriksa kelengkapan komponen model dan kesesuaian satuan parameter &beta;<sub>0</sub> dan &beta;<sub>1</sub> (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam bentuk model regresi</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Satuan &beta;<sub>0</sub> sama dengan satuan Y</li>
+    <li>Satuan &beta;<sub>1</sub> sama dengan satuan Y per satuan X</li>
+    <li>Satuan &epsilon;<sub>i</sub> sama dengan satuan Y</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk model regresi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Uji dimensi merupakan cara tercepat memverifikasi rumusan model: setiap suku di sisi kanan persamaan Y<sub>i</sub> = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>i</sub> + &epsilon;<sub>i</sub> harus memiliki satuan fisis yang identik dengan Y.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tulis satuan setiap suku di bawah persamaan dan periksa pencoretan satuan pada &beta;<sub>1</sub>x<sub>i</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika Y dalam rupiah dan X dalam unit barang, maka &beta;<sub>0</sub> bersatuan rupiah, &beta;<sub>1</sub> bersatuan rupiah/unit, hasil kali &beta;<sub>1</sub>x<sub>i</sub> bersatuan (rupiah/unit)&times;unit = rupiah, dan &epsilon;<sub>i</sub> bersatuan rupiah. Latihan: apa satuan &beta;<sub>1</sub> jika X adalah suhu (&deg;C) dan Y adalah daya listrik (kWh)? (Kunci: kWh/&deg;C.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk model regresi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi dimensi pada persamaan regresi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Mencegah salah tafsir koefisien pada Bab 7 dan Bab 8.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menulis satuan &beta;<sub>1</sub> sama dengan satuan Y saja tanpa membagi satuan X.</p>
   </details>
 
   <details>
@@ -690,44 +539,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian bentuk model regresi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendokumentasikan spesifikasi model teoretis dan model dugaan contoh secara terpisah dan jelas (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam bentuk model regresi</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menuliskan persamaan populasi untuk teori</li>
+    <li>Menuliskan persamaan garis dugaan untuk prediksi</li>
+    <li>Mencantumkan definisi variabel dan rentang domain</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada bentuk model regresi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemisahan tertulis antara 'Model Populasi' dan 'Persamaan Regresi Dugaan' mencegah kerancuan notasi di dalam laporan penelitian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan blok spesifikasi dua baris ditambah keterangan satuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bentuk model regresi diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh catatan: Model populasi: Y<sub>i</sub> = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>i</sub> + &epsilon;<sub>i</sub>. Garis dugaan (n = 12, X &isin; [10, 40] &deg;C): y&#770; = 15,2 + 1,85x. Latihan: sebutkan komponen mana yang hilang bila seseorang menulis 'y&#770; = 15,2 + 1,85x + &epsilon;'. (Kunci: simbol &epsilon; tidak seharusnya ada pada garis dugaan y&#770;.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bentuk model regresi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kerapian notasi spesifikasi model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bentuk model regresi untuk dipakai pada bab berikutnya, "Garis kuadrat terkecil". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan bentuk model regresi dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 3 sebelum penurunan metode kuadrat terkecil Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyisipkan suku galat acak &epsilon; di dalam persamaan prediksi y&#770;.</p>
   </details>
 
 </details>
@@ -735,7 +572,7 @@
 <details>
 <summary><h2>Bab 4: Garis kuadrat terkecil</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan garis kuadrat terkecil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan metode kuadrat terkecil biasa (OLS) yang memilih b0 dan b1 untuk meminimalkan jumlah kuadrat sisaan.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -743,41 +580,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian garis kuadrat terkecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan fungsi tujuan jumlah kuadrat sisaan Q(b<sub>0</sub>, b<sub>1</sub>) dan menurunkan persamaan normal (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam garis kuadrat terkecil</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Fungsi tujuan Q = &Sigma;(y<sub>i</sub> &minus; b<sub>0</sub> &minus; b<sub>1</sub>x<sub>i</sub>)<sup>2</sup></li>
+    <li>Turunan parsial &part;Q/&part;b<sub>0</sub> = 0 dan &part;Q/&part;b<sub>1</sub> = 0</li>
+    <li>Dua persamaan normal simultan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam garis kuadrat terkecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Metode <em>kuadrat terkecil biasa</em> (ordinary least squares, OLS) mencari pasangan (b<sub>0</sub>, b<sub>1</sub>) yang meminimalkan Q(b<sub>0</sub>, b<sub>1</sub>) = &Sigma;(y<sub>i</sub> &minus; b<sub>0</sub> &minus; b<sub>1</sub>x<sub>i</sub>)<sup>2</sup>. Syarat stasioner menghasilkan dua <em>persamaan normal</em>: nb<sub>0</sub> + b<sub>1</sub>&Sigma;x<sub>i</sub> = &Sigma;y<sub>i</sub> dan b<sub>0</sub>&Sigma;x<sub>i</sub> + b<sub>1</sub>&Sigma;x<sub>i</sub><sup>2</sup> = &Sigma;x<sub>i</sub>y<sub>i</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung n, &Sigma;x<sub>i</sub>, &Sigma;y<sub>i</sub>, &Sigma;x<sub>i</sub><sup>2</sup>, dan &Sigma;x<sub>i</sub>y<sub>i</sub> lalu selesaikan kedua persamaan normal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis kuadrat terkecil yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk data (1, 2), (2, 4), (3, 5): n = 3, &Sigma;x = 6, &Sigma;y = 11, &Sigma;x<sup>2</sup> = 14, &Sigma;xy = 25. Persamaan normal: 3b<sub>0</sub> + 6b<sub>1</sub> = 11 dan 6b<sub>0</sub> + 14b<sub>1</sub> = 25. Kalikan persamaan pertama dengan 2 lalu kurangkan: 2b<sub>1</sub> = 3 &rarr; b<sub>1</sub> = 1,5. Substitusi: 3b<sub>0</sub> + 9 = 11 &rarr; b<sub>0</sub> = 2/3 &asymp; 0,667. Latihan: cek nilai Q(2/3, 1,5). (Kunci: sisaan (&minus;1/6, +2/6, &minus;1/6), Q = 1/36 + 4/36 + 1/36 = 1/6 &asymp; 0,167.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis kuadrat terkecil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan dan pemecahan persamaan normal untuk data kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian garis kuadrat terkecil. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi landasan matematis bagi rumus cepat Bab 5 dan Bab 6.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi jumlah kuadrat atau salah tanda saat mengurangkan kedua persamaan normal.</p>
   </details>
 
   <details>
@@ -786,41 +614,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian garis kuadrat terkecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa bahwa pasangan (b<sub>0</sub>, b<sub>1</sub>) memenuhi kedua sifat aljabar wajib garis kuadrat terkecil (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam garis kuadrat terkecil</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Sifat 1: jumlah seluruh sisaan &Sigma;e<sub>i</sub> = 0</li>
+    <li>Sifat 2: garis selalu melewati titik pusat (x&#772;, y&#772;)</li>
+    <li>Sifat 3: &Sigma;x<sub>i</sub>e<sub>i</sub> = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis kuadrat terkecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Solusi persamaan normal selalu menjamin dua cek cepat bebas kalkulator berat: (1) &Sigma;e<sub>i</sub> = 0, (2) b<sub>0</sub> + b<sub>1</sub>x&#772; = y&#772;, dan (3) &Sigma;x<sub>i</sub>e<sub>i</sub> = 0 (sisaan tak berkorelasi linier dengan X).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Substitusikan (b<sub>0</sub>, b<sub>1</sub>) kembali ke ketiga sifat cek tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi garis kuadrat terkecil diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada hasil Bab 4A (b<sub>0</sub> = 2/3, b<sub>1</sub> = 1,5, x&#772; = 2, y&#772; = 11/3): b<sub>0</sub> + b<sub>1</sub>x&#772; = 2/3 + 3 = 11/3 = y&#772; (cocok!). Sisaan e = (&minus;1/6, +2/6, &minus;1/6) memberi &Sigma;e = 0 (cocok!) dan &Sigma;xe = 1(&minus;1/6) + 2(2/6) + 3(&minus;1/6) = 0 (cocok!). Latihan: apakah garis y&#770; = 1 + x memenuhi sifat 1? (Kunci: &Sigma;e = 0+1+1 = 2 &ne; 0, gagal.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis kuadrat terkecil. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit identitas wajib solusi OLS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan garis kuadrat terkecil dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi kebiasaan verifikasi setelah setiap perhitungan garis.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan garis hasil hitung tanpa memverifikasi bahwa ia melewati (x&#772;, y&#772;).</p>
   </details>
 
   <details>
@@ -829,44 +648,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian garis kuadrat terkecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa solusi kuadrat terkecil merupakan titik minimum global unik ketika tidak semua x<sub>i</sub> bernilai sama (Wackerly et al., 2008, Bab 11).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam garis kuadrat terkecil</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Syarat keunikan: S<sub>xx</sub> = &Sigma;(x<sub>i</sub> &minus; x&#772;)<sup>2</sup> positif</li>
+    <li>Jika semua x<sub>i</sub> sama, kemiringan b<sub>1</sub> tak terdefinisi</li>
+    <li>Sifat minimum unik dari fungsi kuadrat cembung</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis kuadrat terkecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selama terdapat variasi pada nilai X (artinya ada minimal dua nilai x<sub>i</sub> berbeda sehingga S<sub>xx</sub> &gt; 0), fungsi Q(b<sub>0</sub>, b<sub>1</sub>) berbentuk parabola cembung ketat dengan satu titik minimum tunggal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan minimal ada dua nilai X berbeda sebelum menerapkan rumus OLS.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika seluruh pengamatan diambil pada X = 5 (yaitu (5, 10), (5, 12), (5, 14)), maka S<sub>xx</sub> = 0 sehingga kita tidak bisa menentukan kemiringan garis! Latihan: berapa nilai S<sub>xx</sub> untuk data x = (2, 2, 2, 2)? (Kunci: 0, garis OLS tidak unik.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis kuadrat terkecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Syarat eksistensi dan ketunggalan solusi kuadrat terkecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Melengkapi dasar teoretis Bab 4A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam garis kuadrat terkecil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memaksakan rumus b<sub>1</sub> ketika semua pengamatan memiliki nilai X identik.</p>
   </details>
 
   <details>
@@ -875,41 +682,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian garis kuadrat terkecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencatat seluruh jumlah dasar (n, &Sigma;x, &Sigma;y, &Sigma;x<sup>2</sup>, &Sigma;xy), persamaan normal, dan nilai Q minimum secara rapi (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam garis kuadrat terkecil</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tabel ringkas lima jumlah dasar</li>
+    <li>Hasil b<sub>0</sub> dan b<sub>1</sub> beserta ketelitian desimal</li>
+    <li>Nilai minimum SSE = Q(b<sub>0</sub>, b<sub>1</sub>)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada garis kuadrat terkecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menyimpan lima jumlah dasar memungkinkan siapa saja menghitung ulang b<sub>0</sub>, b<sub>1</sub>, dan SSE (jumlah kuadrat sisaan) tanpa mengulang penjumlahan dari awal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Simpan minimal empat angka desimal di tahap antara sebelum membulatkan hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh catatan: n = 3, &Sigma;x = 6, &Sigma;y = 11, &Sigma;x<sup>2</sup> = 14, &Sigma;xy = 25 &rarr; b<sub>0</sub> = 0,6667, b<sub>1</sub> = 1,5000, SSE = 0,1667. Latihan: mengapa pembulatan terlalu dini pada b<sub>1</sub> berbahaya? (Kunci: mengubah nilai b<sub>0</sub> dan merusak identitas &Sigma;e = 0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis kuadrat terkecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar ketelitian numerik pencatatan OLS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menyiapkan templat tabel kerja Bab 11.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan b<sub>1</sub> menjadi 1 angka desimal lalu memakainya untuk menghitung b<sub>0</sub>.</p>
   </details>
 
   <details>
@@ -918,41 +716,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memasang garis secara tepat dalam rangkaian garis kuadrat terkecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memasang garis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih membandingkan nilai Q garis kuadrat terkecil terhadap dua garis tebakan lain pada data yang sama (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memasang garis dalam garis kuadrat terkecil</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung Q untuk garis tebakan visual</li>
+    <li>Menghitung Q untuk garis konstan y&#770; = y&#772;</li>
+    <li>Memverifikasi bahwa Q<sub>OLS</sub> selalu terkecil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memasang garis sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — latihan memasang garis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis kuadrat terkecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Garis mendatar y&#770; = y&#772; menghasilkan Q = S<sub>yy</sub> = &Sigma;(y<sub>i</sub> &minus; y&#772;)<sup>2</sup> (jumlah kuadrat total). Setiap garis OLS dengan b<sub>1</sub> &ne; 0 pasti memberi SSE &lt; S<sub>yy</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memasang garis diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memasang garis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan nilai SSE garis OLS langsung terhadap nilai S<sub>yy</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memasang garis dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada latihan memasang garis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memasang garis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memasang garis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada data (1, 2), (2, 4), (3, 5) dengan y&#772; = 11/3: S<sub>yy</sub> = (2&minus;11/3)<sup>2</sup> + (4&minus;11/3)<sup>2</sup> + (5&minus;11/3)<sup>2</sup> = 25/9 + 1/9 + 16/9 = 42/9 &asymp; 4,667. Sementara SSE garis OLS hanya 0,167 (turun sangat drastis!). Latihan: jika garis OLS memberi SSE = 5 pada data itu, apa artinya? (Kunci: pasti ada kesalahan hitung karena SSE tidak pernah melebihi S<sub>yy</sub> = 4,667.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam garis kuadrat terkecil. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan perbandingan langsung efisiensi garis OLS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memasang garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memasang garis sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Bab 1E dan Bab 4A dengan gagasan pengurangan ragam (R<sup>2</sup> di Buku 20).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan uji batas atas SSE &le; S<sub>yy</sub> saat memeriksa jawaban.</p>
   </details>
 
   <details>
@@ -961,41 +750,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian garis kuadrat terkecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa ketiga identitas sisaan (&Sigma;e = 0, &Sigma;xe = 0, dan &Sigma;y&#770;e = 0) pada solusi kuadrat terkecil (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam garis kuadrat terkecil</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>&Sigma;e<sub>i</sub> = 0 (rata-rata sisaan nol)</li>
+    <li>&Sigma;x<sub>i</sub>e<sub>i</sub> = 0 (tegak lurus terhadap X)</li>
+    <li>&Sigma;y&#770;<sub>i</sub>e<sub>i</sub> = 0 (tegak lurus terhadap nilai dugaan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisaan, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di garis kuadrat terkecil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Secara geometris, vektor sisaan e tegak lurus (ortogonal) terhadap kolom 1, kolom x, dan vektor ramalan y&#770;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kalikan y&#770;<sub>i</sub> dengan e<sub>i</sub> untuk tiap baris lalu jumlahkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang garis kuadrat terkecil yang memuat memeriksa sisaan: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada memeriksa sisaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada data Bab 4A: y&#770; = (2,167, 3,667, 5,167) dan e = (&minus;0,167, +0,333, &minus;0,167). Maka &Sigma;y&#770;<sub>i</sub>e<sub>i</sub> = (2,167)(&minus;0,167) + (3,667)(0,333) + (5,167)(&minus;0,167) = (&minus;1/6)(13/6 + 31/6) + (2/6)(22/6) = &minus;44/36 + 44/36 = 0! Latihan: berapa nilai rata-rata dari y&#770;<sub>i</sub>? (Kunci: selalu sama dengan y&#772; = 11/3.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini garis kuadrat terkecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemeriksaan sifat ortogonalitas sisaan OLS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memasang garis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal garis kuadrat terkecil untuk dipakai pada bab berikutnya, "Menghitung kemiringan". Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 4 sebelum rumus ringkas kemiringan Bab 5.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira &Sigma;e<sub>i</sub> = 0 sudah membuktikan tidak ada pola melengkung pada data.</p>
   </details>
 
 </details>
@@ -1003,7 +783,7 @@
 <details>
 <summary><h2>Bab 5: Menghitung kemiringan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung kemiringan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyederhanakan persamaan normal menjadi rumus langsung b1 = Sxy / Sxx yang cepat, stabil secara numerik, dan mudah dipakai.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -1011,44 +791,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menghitung kemiringan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung kemiringan b<sub>1</sub> menggunakan bentuk deviasi S<sub>xy</sub> / S<sub>xx</sub> dan bentuk jumlah mentah (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menghitung kemiringan</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>S<sub>xx</sub> = &Sigma;(x<sub>i</sub> &minus; x&#772;)<sup>2</sup> = &Sigma;x<sub>i</sub><sup>2</sup> &minus; n x&#772;<sup>2</sup></li>
+    <li>S<sub>xy</sub> = &Sigma;(x<sub>i</sub> &minus; x&#772;)(y<sub>i</sub> &minus; y&#772;) = &Sigma;x<sub>i</sub>y<sub>i</sub> &minus; n x&#772;y&#772;</li>
+    <li>Rumus kemiringan: b<sub>1</sub> = S<sub>xy</sub> / S<sub>xx</sub></li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menghitung kemiringan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dari kedua persamaan normal pada Bab 4A, eliminasi b<sub>0</sub> menghasilkan rumus tertutup yang sangat ringkas: b<sub>1</sub> = S<sub>xy</sub> / S<sub>xx</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pilih bentuk deviasi bila x&#772; dan y&#772; bulat; gunakan rumus mentah bila rata-rata berupa desimal panjang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung kemiringan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada data Bab 1B: (1, 12), (2, 17), (3, 21), (4, 26), (5, 34), n = 5, x&#772; = 3, y&#772; = 22. Deviasi x: (&minus;2, &minus;1, 0, 1, 2) &rarr; S<sub>xx</sub> = 4+1+0+1+4 = 10. Deviasi y: (&minus;10, &minus;5, &minus;1, 4, 12). Maka S<sub>xy</sub> = (&minus;2)(&minus;10) + (&minus;1)(&minus;5) + 0(&minus;1) + 1(4) + 2(12) = 20+5+0+4+24 = 53. Jadi b<sub>1</sub> = 53/10 = 5,3. Latihan: cek S<sub>xx</sub> memakai &Sigma;x<sup>2</sup> &minus; n x&#772;<sup>2</sup>. (Kunci: 55 &minus; 5(9) = 10.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung kemiringan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan b<sub>1</sub> lewat rumus deviasi dan rumus jumlah mentah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menghitung kemiringan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Lanjutan langsung dari Bab 4A; dipakai ulang pada Bab 6 dan Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membagi S<sub>xy</sub> dengan S<sub>yy</sub> alih-alih S<sub>xx</sub>.</p>
   </details>
 
   <details>
@@ -1057,41 +825,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menghitung kemiringan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa tanda, besaran, dan kesetaraan hasil b<sub>1</sub> terhadap kemiringan antar pasangan titik ujung (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menghitung kemiringan</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Cek tanda S<sub>xy</sub> cocok dengan arah diagram sebar</li>
+    <li>Pastikan S<sub>xx</sub> selalu positif ketat</li>
+    <li>Bandingkan nilai b<sub>1</sub> dengan kemiringan kasar (&Delta;y/&Delta;x)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menghitung kemiringan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena S<sub>xx</sub> selalu positif, tanda kemiringan b<sub>1</sub> sepenuhnya ditentukan oleh tanda S<sub>xy</sub>: positif jika X dan Y cenderung bergerak searah, negatif jika berlawanan arah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Lakukan cek kewajaran kasar (y<sub>max</sub> &minus; y<sub>min</sub>)/(x<sub>max</sub> &minus; x<sub>min</sub>) sebagai pembanding skala.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung kemiringan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data Bab 5A, selisih ujung adalah (34 &minus; 12)/(5 &minus; 1) = 22/4 = 5,5, sangat dekat dengan b<sub>1</sub> = 5,3! Bila hitungan Anda menghasilkan 53 atau 0,53, cek segera faktor pembagi S<sub>xx</sub>. Latihan: jika S<sub>xy</sub> = &minus;24 dan S<sub>xx</sub> = 12, berapa b<sub>1</sub>? (Kunci: &minus;2.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung kemiringan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Cek kewajaran tanda dan orde besaran b<sub>1</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menghitung kemiringan dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah salah letak koma desimal atau pembagi tertukar.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Salah menghitung S<sub>xx</sub> menjadi negatif karena lupa menguadratkan tanda minus.</p>
   </details>
 
   <details>
@@ -1100,44 +859,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menghitung kemiringan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung kemiringan.</p>
+  <p>Menyimpulkan pengaruh perubahan skala atau pergeseran satuan X dan Y terhadap nilai numerik b<sub>1</sub> (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menghitung kemiringan</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pergeseran X + c atau Y + d tidak mengubah b<sub>1</sub></li>
+    <li>Mengalikan Y dengan k mengalikan b<sub>1</sub> dengan k</li>
+    <li>Mengalikan X dengan m membagi b<sub>1</sub> dengan m</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung kemiringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menggeser asal pengukuran (misalnya dari tahun 2020 menjadi t = tahun &minus; 2020) menjaga nilai b<sub>1</sub> tetap sama persis, sementara mengubah satuan (misalnya meter ke sentimeter) menskalakan b<sub>1</sub> secara proporsional.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Terapkan aturan b<sub>1,baru</sub> = (k/m) b<sub>1,lama</sub> saat Y* = kY + d dan X* = mX + c.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung kemiringan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data Bab 5A, b<sub>1</sub> = 5,3 ribu rupiah/unit. Jika Y diubah ke rupiah penuh (k = 1000), maka b<sub>1,baru</sub> = 5.300 rupiah/unit. Jika X diubah ke lusin (m = 1/12), maka b<sub>1,baru</sub> = 5,3 / (1/12) = 63,6 ribu rupiah/lusin. Latihan: apakah menambah 10 ke semua nilai Y mengubah b<sub>1</sub>? (Kunci: tidak, b<sub>1</sub> tetap 5,3.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung kemiringan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis sensitivitas b<sub>1</sub> terhadap transformasi linier satuan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menghitung kemiringan dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membantu pemahaman konversi satuan pada soal cerita Bab 15 dan 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira b<sub>1</sub> tidak berubah saat satuan X diganti dari kilogram ke gram.</p>
   </details>
 
   <details>
@@ -1146,44 +893,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menghitung kemiringan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendokumentasikan S<sub>xx</sub>, S<sub>xy</sub>, nilai b<sub>1</sub>, dan satuan eksplisitnya dalam catatan perhitungan standar (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menghitung kemiringan</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Nilai S<sub>xx</sub> beserta satuan (X<sup>2</sup>)</li>
+    <li>Nilai S<sub>xy</sub> beserta satuan (X&middot;Y)</li>
+    <li>Rasio b<sub>1</sub> = S<sub>xy</sub> / S<sub>xx</sub> beserta satuan (Y/X)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menghitung kemiringan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pencatatan S<sub>xx</sub> dan S<sub>xy</sub> secara terpisah mempermudah pengecekan saat b<sub>1</sub> dipakai ulang untuk menghitung b<sub>0</sub>, galat baku di Buku 20, atau korelasi di Buku 22.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tulis ketiga angka dalam satu baris berurutan agar mudah diaudit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Catatan contoh: S<sub>xx</sub> = 10 (unit<sup>2</sup>) | S<sub>xy</sub> = 53 (unit&middot;ribu Rp) | b<sub>1</sub> = 5,3 (ribu Rp/unit). Latihan: sebutkan satuan S<sub>xy</sub> bila X dalam jam dan Y dalam skor. (Kunci: jam&middot;skor.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung kemiringan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kerapian arsip perhitungan kemiringan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Mendukung perhitungan tabel regresi Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung kemiringan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melupakan satuan saat menuliskan nilai b<sub>1</sub>.</p>
   </details>
 
   <details>
@@ -1192,41 +927,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian menghitung kemiringan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa apakah kemiringan b<sub>1</sub> yang telah dihitung benar-benar menghilangkan tren linier pada sisaan (&Sigma;(x<sub>i</sub> &minus; x&#772;)e<sub>i</sub> = 0) (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam menghitung kemiringan</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tulis sisaan dalam bentuk (y<sub>i</sub> &minus; y&#772;) &minus; b<sub>1</sub>(x<sub>i</sub> &minus; x&#772;)</li>
+    <li>Cek bahwa &Sigma;(x<sub>i</sub> &minus; x&#772;)e<sub>i</sub> = S<sub>xy</sub> &minus; b<sub>1</sub>S<sub>xx</sub> = 0</li>
+    <li>Pastikan tak ada tren tersisa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisaan dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung kemiringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Identitas &Sigma;(x<sub>i</sub> &minus; x&#772;)e<sub>i</sub> = S<sub>xy</sub> &minus; b<sub>1</sub>S<sub>xx</sub> adalah bukti aljabar langsung bahwa pemilihan b<sub>1</sub> = S<sub>xy</sub>/S<sub>xx</sub> adalah satu-satunya nilai yang membuat sisaan bebas dari korelasi linier terhadap X.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisaan bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Evaluasi S<sub>xy</sub> &minus; b<sub>1</sub>S<sub>xx</sub> untuk memastikan hasilnya nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung kemiringan diambil kasus yang memuat memeriksa sisaan, lalu memeriksa sisaan dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data Bab 5A: S<sub>xy</sub> &minus; b<sub>1</sub>S<sub>xx</sub> = 53 &minus; (5,3)(10) = 0! Andai seseorang salah menghitung b<sub>1</sub> = 5,0, maka sisaan masih menyimpan tren sisa +3 terhadap X. Latihan: berapa nilai S<sub>xy</sub> &minus; b<sub>1</sub>S<sub>xx</sub> bila b<sub>1</sub> = 5,5? (Kunci: 53 &minus; 55 = &minus;2, masih ada sisa tren negatif.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung kemiringan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit matematis ketepatan nilai kemiringan b<sub>1</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung kemiringan untuk dipakai pada bab berikutnya, "Menghitung intersep". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menghitung kemiringan dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 5 sebelum masuk ke perhitungan intersep Bab 6.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa ketepatan b<sub>1</sub> hanya lewat satu titik data tunggal.</p>
   </details>
 
 </details>
@@ -1234,7 +960,7 @@
 <details>
 <summary><h2>Bab 6: Menghitung intersep</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung intersep sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan perhitungan intersep b0 setelah kemiringan b1 diketahui, menggunakan syarat wajib bahwa garis melewati titik pusat data (x-rata-rata, y-rata-rata).</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -1242,41 +968,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menghitung intersep. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung intersep b<sub>0</sub> = y&#772; &minus; b<sub>1</sub>x&#772; dengan memanfaatkan nilai b<sub>1</sub> dan rata-rata kedua peubah (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menghitung intersep</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus langsung: b<sub>0</sub> = y&#772; &minus; b<sub>1</sub>x&#772;</li>
+    <li>Ketergantungan b<sub>0</sub> pada ketepatan b<sub>1</sub></li>
+    <li>Pembentukan persamaan garis lengkap y&#770; = b<sub>0</sub> + b<sub>1</sub>x</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung intersep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dari persamaan normal pertama nb<sub>0</sub> + b<sub>1</sub>&Sigma;x<sub>i</sub> = &Sigma;y<sub>i</sub>, membagi kedua ruas dengan n langsung menghasilkan rumus intersep: b<sub>0</sub> = y&#772; &minus; b<sub>1</sub>x&#772;.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung x&#772; dan y&#772;, ambil b<sub>1</sub> dengan ketelitian penuh, lalu kurangkan b<sub>1</sub>x&#772; dari y&#772;.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung intersep yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Melanjutkan data Bab 5A (x&#772; = 3, y&#772; = 22, b<sub>1</sub> = 5,3): b<sub>0</sub> = 22 &minus; (5,3)(3) = 22 &minus; 15,9 = 6,1. Maka persamaan garis kuadrat terkecil lengkapnya adalah y&#770; = 6,1 + 5,3x. Latihan: hitung b<sub>0</sub> jika x&#772; = 10, y&#772; = 50, dan b<sub>1</sub> = &minus;2,5. (Kunci: b<sub>0</sub> = 50 &minus; (&minus;25) = 75.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung intersep. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan b<sub>0</sub> dan penulisan persamaan garis akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menghitung intersep. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyambung langsung hasil Bab 5A.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menukar x&#772; dan y&#772; menjadi b<sub>0</sub> = x&#772; &minus; b<sub>1</sub>y&#772; atau menjumlahkan b<sub>1</sub>x&#772; alih-alih mengurangkan.</p>
   </details>
 
   <details>
@@ -1285,41 +1002,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menghitung intersep. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa konsistensi b<sub>0</sub> terhadap satu nilai dugaan tepat di x = x&#772; dan dua titik ujung data (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menghitung intersep</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Cek b<sub>0</sub> + b<sub>1</sub>x&#772; tepat sama dengan y&#772;</li>
+    <li>Periksa nilai y&#770; di x<sub>min</sub> dan x<sub>max</sub></li>
+    <li>Cek apakah tanda b<sub>0</sub> masuk akal secara geometris</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menghitung intersep umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Walaupun b<sub>0</sub> bernilai negatif pada beberapa kasus (misal saat tren positif curam dan x&#772; besar), itu tetap sah secara matematis selama garis melewati (x&#772;, y&#772;) dan melintas di dekat seluruh titik data.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tarik garis mental dari (x&#772;, y&#772;) ke sumbu x = 0 memakai kemiringan b<sub>1</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada garis y&#770; = 6,1 + 5,3x: di x = 1, y&#770; = 11,4 (data aktual 12); di x = 3, y&#770; = 22,0 (sama dengan y&#772;!); di x = 5, y&#770; = 32,6 (data aktual 34). Latihan: jika b<sub>1</sub> = 2 dan (x&#772;, y&#772;) = (10, 15), berapa b<sub>0</sub> dan wajarkah bernilai negatif? (Kunci: b<sub>0</sub> = 15 &minus; 20 = &minus;5; wajar secara geometris karena garis turun 20 satuan saat mundur ke x = 0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung intersep. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi geometris dan numerik nilai intersep b<sub>0</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Melengkapi audit b<sub>1</sub> Bab 5B.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus tanda negatif b<sub>0</sub> karena menganggap intersep tidak boleh negatif.</p>
   </details>
 
   <details>
@@ -1328,41 +1036,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menghitung intersep. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung intersep.</p>
+  <p>Menjelaskan dampak pergeseran titik asal (pemusatan data x* = x &minus; x&#772;) terhadap nilai b<sub>0</sub> (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menghitung intersep</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Model terpusat: y&#770; = b<sub>0</sub>* + b<sub>1</sub>(x &minus; x&#772;)</li>
+    <li>Pada model terpusat, b<sub>0</sub>* selalu tepat sama dengan y&#772;</li>
+    <li>Keuntungan kestabilan numerik dan kemudahan tafsir</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung intersep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Apabila peubah penjelas dipusatkan menjadi x* = x &minus; x&#772;, maka intersep baru b<sub>0</sub>* langsung bermakna 'nilai dugaan rata-rata Y pada nilai rata-rata X', sehingga jauh lebih bermakna secara praktis!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ganti x dengan (x &minus; x&#772;) ketika nilai x = 0 berada jauh di luar rentang data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung intersep diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data Bab 6A, bentuk terpusatnya ialah y&#770; = 22 + 5,3(x &minus; 3). Langsung terlihat bahwa di x = 3 unit, dugaan biaya adalah 22 ribu rupiah. Latihan: tuliskan bentuk terpusat untuk y&#770; = &minus;40 + 3x bila x&#772; = 20. (Kunci: y&#770; = 20 + 3(x &minus; 20).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menghitung intersep. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Keunggulan penulisan model dalam bentuk terpusat (centered predictor).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menghitung intersep dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan pembahasan tafsir intersep Bab 8.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan b<sub>0</sub> tetap sama ketika sumbu X digeser.</p>
   </details>
 
   <details>
@@ -1371,44 +1070,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menghitung intersep. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendokumentasikan rumus substitusi b<sub>0</sub>, bentuk standar y&#770; = b<sub>0</sub> + b<sub>1</sub>x, dan bentuk terpusatnya (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menghitung intersep</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menuliskan rata-rata x&#772; dan y&#772;</li>
+    <li>Menuliskan bentuk standar b<sub>0</sub> + b<sub>1</sub>x</li>
+    <li>Menuliskan satuan b<sub>0</sub> sama dengan Y</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menghitung intersep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menyajikan bentuk standar maupun bentuk terpusat secara berdampingan memudahkan pembaca langsung melihat nilai di x = 0 sekaligus nilai di pusat data.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tuliskan dua baris persamaan beserta rentang domain X yang sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menghitung intersep diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Catatan: x&#772; = 3 unit, y&#772; = 22 ribu Rp, b<sub>1</sub> = 5,3 ribu Rp/unit, b<sub>0</sub> = 6,1 ribu Rp. Standar: y&#770; = 6,1 + 5,3x; terpusat: y&#770; = 22 + 5,3(x &minus; 3) (X &isin; [1, 5]). Latihan: sebutkan satuan b<sub>0</sub> dalam contoh itu. (Kunci: ribu rupiah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung intersep dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kerapian arsip persamaan regresi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menghitung intersep dengan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan bahan rujukan untuk Bab 7 sampai Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan tanda minus ketika b<sub>1</sub> bernilai negatif pada b<sub>0</sub> = y&#772; &minus; b<sub>1</sub>x&#772;.</p>
   </details>
 
   <details>
@@ -1417,41 +1104,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memasang garis secara tepat dalam rangkaian menghitung intersep. Pada akhir subbab, pembaca sanggup membedakan latihan memasang garis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung intersep.</p>
+  <p>Melatih membandingkan efek menggeser intersep b<sub>0</sub> naik atau turun terhadap jumlah kuadrat sisaan SSE saat b<sub>1</sub> dijaga tetap (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memasang garis dalam menghitung intersep</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Uji pergeseran b<sub>0</sub> + &Delta; ke atas dan bawah</li>
+    <li>Bukti aljabar: SSE(b<sub>0</sub> + &Delta;) = SSE(b<sub>0</sub>) + n&Delta;<sup>2</sup></li>
+    <li>Melihat langsung nilai minimum di &Delta; = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memasang garis sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — latihan memasang garis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung intersep, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika kemiringan b<sub>1</sub> sudah tetap, menggeser garis sejajar sebesar &Delta; akan selalu menaikkan jumlah kuadrat sisaan sebesar tepat n&Delta;<sup>2</sup>!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memasang garis diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memasang garis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung kenaikan penalti n&Delta;<sup>2</sup> untuk dua nilai pergeseran berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memasang garis dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada latihan memasang garis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memasang garis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memasang garis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada data Bab 6A (n = 5, b<sub>0</sub> = 6,1, b<sub>1</sub> = 5,3): menggeser b<sub>0</sub> menjadi 7,1 (&Delta; = +1) menaikkan SSE tepat sebesar 5(1)<sup>2</sup> = 5 satuan tanpa perlu menghitung ulang tiap titik! Latihan: berapa kenaikan SSE bila b<sub>0</sub> digeser ke 5,1? (Kunci: 5(&minus;1)<sup>2</sup> = 5 satuan juga.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung intersep. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian praktis keoptimalan b<sub>0</sub> melalui identitas n&Delta;<sup>2</sup>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memasang garis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung intersep untuk dipakai pada bab berikutnya, "Menafsirkan kemiringan". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memasang garis sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 6 dengan pemahaman mendalam tentang peran intersep.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menggeser garis sebesar &Delta; menaikkan SSE hanya sebesar &Delta;<sup>2</sup>.</p>
   </details>
 
 </details>
@@ -1459,7 +1137,7 @@
 <details>
 <summary><h2>Bab 7: Menafsirkan kemiringan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menafsirkan kemiringan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan menerjemahkan nilai angka kemiringan b1 ke dalam bahasa substantif yang akurat, terukur, dan bebas klaim sebab-akibat berlebihan.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -1467,41 +1145,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menafsirkan kemiringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menafsirkan koefisien kemiringan b<sub>1</sub> sebagai rata-rata perubahan dugaan Y untuk setiap kenaikan satu satuan X (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menafsirkan kemiringan</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Kalimat baku memuat kata 'rata-rata' atau 'dugaan'</li>
+    <li>Menyebutkan besaran kenaikan +1 satuan X lengkap dengan satuannya</li>
+    <li>Menyebutkan arah naik (b<sub>1</sub> positif) atau turun (b<sub>1</sub> negatif)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menafsirkan kemiringan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tafsiran baku b<sub>1</sub> adalah: <em>untuk setiap kenaikan 1 [satuan X], rata-rata (nilai dugaan) [peubah Y] diperkirakan meningkat/menurun sebesar |b<sub>1</sub>| [satuan Y]</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hindari kata 'pasti menyebabkan' pada data observasional.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menafsirkan kemiringan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk model biaya produksi y&#770; = 6,1 + 5,3x (X dalam unit, Y dalam ribu rupiah): setiap penambahan produksi 1 unit berasosiasi dengan kenaikan rata-rata biaya sebesar 5,3 ribu rupiah (Rp5.300). Untuk b<sub>1</sub> = &minus;2,4 pada umur mobil (tahun) vs harga (juta Rp): setiap bertambah 1 tahun umur mobil, rata-rata harga jual turun Rp2,4 juta. Latihan: tafsirkan b<sub>1</sub> = 0,85 pada jam belajar vs skor ujian. (Kunci: setiap tambahan 1 jam belajar berasosiasi dengan kenaikan rata-rata skor ujian sebesar 0,85 poin.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menafsirkan kemiringan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pola kalimat tafsiran baku untuk b<sub>1</sub> positif maupun negatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menafsirkan kemiringan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menafsirkan kemiringan dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi inti keterampilan komunikasi statistik Buku 19.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan kata 'rata-rata' sehingga terdengar seolah setiap pengamatan pasti naik tepat sebesar b<sub>1</sub>.</p>
   </details>
 
   <details>
@@ -1510,44 +1179,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menafsirkan kemiringan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa apakah besaran praktis (magnitude) dari kemiringan b<sub>1</sub> bermakna bagi pengambil keputusan ketika dikalikan perubahan nyata &Delta;X (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menafsirkan kemiringan</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tafsiran per perubahan &Delta;X = 10 atau 100 satuan</li>
+    <li>Membandingkan b<sub>1</sub>&Delta;X terhadap rentang nilai Y</li>
+    <li>Menghindari kekeliruan karena satuan X terlalu kecil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menafsirkan kemiringan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Terkadang b<sub>1</sub> tampak sangat kecil (misalnya 0,002) hanya karena satuan X sangat kecil (misalnya rupiah atau gram). Mengalikannya dengan perubahan realistis &Delta;X langsung menampakkan makna praktisnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung perubahan rata-rata &Delta;y&#770; = b<sub>1</sub> &middot; &Delta;X untuk perubahan X yang lazim di lapangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menafsirkan kemiringan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika dosis obat dalam miligram (X) memberi b<sub>1</sub> = 0,04 mmHg/mg pada penurunan tekanan darah (Y), maka kenaikan realistis 100 mg berasosiasi dengan perubahan rata-rata 0,04 &times; 100 = 4 mmHg. Latihan: untuk b<sub>1</sub> = 0,005 kg/gram, berapa perubahan rata-rata Y bila X naik 200 gram? (Kunci: 1 kg.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menafsirkan kemiringan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi makna praktis kemiringan lewat penskalaan &Delta;X.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menafsirkan kemiringan dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan Bab 7A dengan konteks ukuran efek nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyebut kemiringan tidak berarti hanya karena angkanya kecil akibat satuan X yang mikro.</p>
   </details>
 
   <details>
@@ -1556,41 +1213,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menafsirkan kemiringan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan interpretasi asosiatif (data pengamatan) dari interpretasi kausal (eksperimen acak terkontrol) (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menafsirkan kemiringan</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Data observasional hanya menunjukkan asosiasi</li>
+    <li>Klaim sebab-akibat memerlukan rancangan eksperimen acak</li>
+    <li>Peran peubah perancu (confounding variable)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menafsirkan kemiringan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Regresi linier sederhana hanya mengukur pola statistik antara dua peubah; dua hal yang bergerak bersama pada data pengamatan dapat sama-sama dipengaruhi oleh peubah ketiga yang tidak masuk model.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan kata 'berasosiasi' atau 'diperkirakan berbeda sebesar' pada data survei.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menafsirkan kemiringan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh klasik: data jumlah penjual es krim (X) vs angka tenggelam (Y) memiliki b<sub>1</sub> positif. Tafsiran keliru: es krim menyebabkan tenggelam. Peubah perancu sebenarnya adalah suhu/musim panas! Latihan: pada eksperimen acak pemberian pupuk dengan beberapa dosis, apakah tafsiran kausal lebih kuat? (Kunci: ya, karena pengacakan memutus bias peubah perancu.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menafsirkan kemiringan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas logika penarikan kesimpulan kausal pada regresi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan nalar kebijakan sederhana di Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan kata 'mengakibatkan' secara bebas pada data survei tanpa pengacakan.</p>
   </details>
 
   <details>
@@ -1599,41 +1247,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menafsirkan kemiringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencatat tafsiran kemiringan beserta konteks satuan, perubahan &Delta;X bermakna, dan status desain data (observasional/eksperimen) (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menafsirkan kemiringan</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tafsiran per +1 satuan X</li>
+    <li>Tafsiran per perubahan &Delta;X realistis</li>
+    <li>Peringatan batas kausal bila observasional</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menafsirkan kemiringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pencatatan tiga lapis ini memastikan pengambil keputusan membaca angka b<sub>1</sub> secara utuh, tidak berlebihan, dan tepat skala.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tulis dalam tiga kalimat ringkas berurutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menafsirkan kemiringan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Catatan contoh: (1) Per +1 m<sup>2</sup> luas rumah, rata-rata harga naik Rp8,2 juta. (2) Per +10 m<sup>2</sup>, naik Rp82 juta. (3) Data survei pasar, sehingga mencerminkan asosiasi, bukan jaminan kausal renovasi. Latihan: ubah contoh (2) untuk +25 m<sup>2</sup>. (Kunci: Rp205 juta.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menafsirkan kemiringan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format pencatatan tafsiran koefisien untuk laporan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan latihan Bab 14 dan laporan Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menyalin angka b<sub>1</sub> dari keluaran hitung tanpa kalimat makna.</p>
   </details>
 
   <details>
@@ -1642,41 +1281,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memasang garis secara tepat dalam rangkaian menafsirkan kemiringan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memasang garis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih membandingkan kemiringan dua garis berbeda secara visual dan numerik pada satu diagram sebar yang sama (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memasang garis dalam menafsirkan kemiringan</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Garis curam (|b<sub>1</sub>| besar) vs garis landai (|b<sub>1</sub>| kecil)</li>
+    <li>Garis mendatar (b<sub>1</sub> = 0) berarti tak ada perubahan rata-rata linier</li>
+    <li>Dampak memiringkan garis di sekitar titik pusat (x&#772;, y&#772;)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memasang garis dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (latihan memasang garis) diurai lebih dulu, sebab kekeliruan pada menafsirkan kemiringan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap perbedaan sudut kemiringan garis sekitar titik pusat (x&#772;, y&#772;) langsung mencerminkan perbedaan laju perubahan rata-rata Y per satuan X.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memasang garis bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memasang garis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji dua titik pada garis untuk menghitung kembali &Delta;y&#770;/&Delta;x.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menafsirkan kemiringan diambil kasus yang memuat latihan memasang garis, lalu latihan memasang garis dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memasang garis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memasang garis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dua program pelatihan memiliki garis nilai ujian: Program A y&#770; = 60 + 2x dan Program B y&#770; = 65 + 1x (x = jam belajar). Untuk x &lt; 5, Program B unggul; di x = 5 keduanya sama (70); untuk x &gt; 5, Program A unggul. Latihan: di x = 10, berapa selisih nilai dugaan A dibanding B? (Kunci: 80 &minus; 75 = 5 poin.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menafsirkan kemiringan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan laju perubahan dua garis regresi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memasang garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menafsirkan kemiringan dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan intuisi Bab 7A dalam konteks perbandingan dua kelompok.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap garis dengan b<sub>1</sub> lebih besar selalu menghasilkan nilai y&#770; lebih tinggi di semua X.</p>
   </details>
 
   <details>
@@ -1685,41 +1315,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian menafsirkan kemiringan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa apakah tafsiran kemiringan b<sub>1</sub> tetap seragam di seluruh rentang X dengan melihat pola sisaan dari kiri ke kanan (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam menafsirkan kemiringan</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pola sisaan datar acak mendukung kemiringan konstan</li>
+    <li>Pola sisaan melengkung menandakan kemiringan berubah menurut X</li>
+    <li>Sisaan ekstrem di ujung X dapat mendistorsi nilai b<sub>1</sub></li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisaan dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menafsirkan kemiringan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Satu nilai kemiringan tunggal b<sub>1</sub> hanya adil ditafsirkan bila laju perubahan Y memang serupa di bagian kiri, tengah, dan kanan rentang data.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisaan bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cek tanda sisaan (positif/negatif) di daerah kiri, tengah, dan kanan secara berurutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menafsirkan kemiringan diambil kasus yang memuat memeriksa sisaan, lalu memeriksa sisaan dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika sisaan berpola (+, +, &minus;, &minus;, &minus;, +, +), itu tanda kuat bahwa garis lurus terlalu kaku dan kemiringan sejati berubah mengikuti X (hubungan melengkung). Latihan: bagaimana tanda sisaan yang diharapkan untuk kemiringan konstan yang baik? (Kunci: acak bercampur antara positif dan negatif di seluruh rentang X.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menafsirkan kemiringan. Ruang subbab sebelumnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji kewajaran keseragaman kemiringan lewat tanda sisaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memasang garis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menafsirkan kemiringan untuk dipakai pada bab berikutnya, "Menafsirkan intersep dan batasnya". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menafsirkan kemiringan dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 7 dan mengantar ke tafsiran intersep Bab 8.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan satu angka b<sub>1</sub> sebagai konstan padahal pola sisaan jelas melengkung.</p>
   </details>
 
 </details>
@@ -1727,7 +1348,7 @@
 <details>
 <summary><h2>Bab 8: Menafsirkan intersep dan batasnya</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menafsirkan intersep dan batasnya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas kapan intersep b0 memiliki makna fisis yang sah dan kapan ia hanyalah konstanta penyesuai garis tanpa arti nyata.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -1735,44 +1356,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menafsirkan intersep dan batasnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menafsirkan intersep b<sub>0</sub> sebagai nilai dugaan rata-rata Y ketika X = 0 dan menilai kelayakan fisis nilai X = 0 (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menafsirkan intersep dan batasnya</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Tafsiran matematis: y&#770; saat X = 0</li>
+    <li>Uji syarat 1: apakah X = 0 masuk akal secara fisis?</li>
+    <li>Uji syarat 2: apakah X = 0 berada dalam/dekat rentang data?</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menafsirkan intersep dan batasnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Intersep b<sub>0</sub> secara teknis adalah taksiran rata-rata Y ketika X = 0. Namun ia hanya <em>bermakna secara praktis</em> bila kedua syarat terpenuhi: X = 0 mungkin terjadi di dunia nyata dan berada dalam cakupan rentang data.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ajukan dua pertanyaan saringan sebelum menulis tafsiran fisis b<sub>0</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menafsirkan intersep dan batasnya yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada hubungan tinggi badan dewasa (X = 150&ndash;195 cm) vs berat badan (Y, kg), mungkin didapat y&#770; = &minus;85 + 0,9x. Secara matematis b<sub>0</sub> = &minus;85 kg saat tinggi 0 cm, tetapi secara fisis mustahil dan jauh di luar rentang data! Latihan: pada hubungan jam lembur (X = 0&ndash;20 jam) vs gaji mingguan (Y, ribu Rp), apakah b<sub>0</sub> = 1200 bermakna? (Kunci: ya, itu rata-rata gaji pokok mingguan tanpa lembur.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menafsirkan intersep dan batasnya. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi dua syarat makna praktis intersep b<sub>0</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menafsirkan intersep dan batasnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah kesalahan tafsir klasik di Bab 12A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memaksakan cerita fisis yang tidak masuk akal untuk intersep ketika X = 0 mustahil.</p>
   </details>
 
   <details>
@@ -1781,44 +1390,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menafsirkan intersep dan batasnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa cara melaporkan intersep yang tak bermakna fisis tanpa menghilangkan nilai numeriknya dari persamaan garis (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menafsirkan intersep dan batasnya</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>b<sub>0</sub> tetap wajib ditulis dalam persamaan y&#770; = b<sub>0</sub> + b<sub>1</sub>x</li>
+    <li>Berikan catatan eksplisit bahwa x = 0 di luar cakupan</li>
+    <li>Alternatif pemusatan x* = x &minus; x&#772; agar intersep bermakna</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menafsirkan intersep dan batasnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Meskipun b<sub>0</sub> tidak memiliki arti substantif di x = 0, ia tetap mutlak diperlukan dalam rumus prediksi agar garis melalui titik pusat (x&#772;, y&#772;).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jangan pernah menghapus b<sub>0</sub> dari rumus hanya karena tafsirnya tak masuk akal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menafsirkan intersep dan batasnya yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada model tinggi vs berat (y&#770; = &minus;85 + 0,9x), tulis: "Intersep &minus;85 berperan sebagai konstanta penyesuai posisi garis; nilai ini tidak ditafsirkan secara fisis karena X = 0 cm berada di luar rentang data [150, 195] cm." Latihan: apa yang terjadi bila seseorang membuang &minus;85 dan memakai y&#770; = 0,9x untuk tinggi 170 cm? (Kunci: prediksi melonjak menjadi 153 kg, salah total!)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menafsirkan intersep dan batasnya. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur pelaporan b<sub>0</sub> yang bijak dan akurat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguatkan Bab 8A dan solusi pemusatan Bab 6C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghapus intersep b<sub>0</sub> yang bernilai negatif agar terlihat 'lebih masuk akal'.</p>
   </details>
 
   <details>
@@ -1827,41 +1424,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menafsirkan intersep dan batasnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyimpulkan alasan statistik mengapa ketidakpastian taksiran di X = 0 membesar saat rentang data jauh dari nol (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menafsirkan intersep dan batasnya</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Jarak (0 &minus; x&#772;) memperbesar dampak kesalahan kemiringan b<sub>1</sub></li>
+    <li>Perubahan kecil b<sub>1</sub> menggeser b<sub>0</sub> secara drastis</li>
+    <li>Keunggulan pemusatan peubah X</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menafsirkan intersep dan batasnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena b<sub>0</sub> = y&#772; &minus; b<sub>1</sub>x&#772;, kesalahan kecil &Delta;b<sub>1</sub> pada kemiringan akan diperbesar sebesar x&#772; kali pada intersep: &Delta;b<sub>0</sub> = &minus;x&#772;&Delta;b<sub>1</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan |x&#772;| dengan selisih kemiringan kecil untuk melihat kepekaan b<sub>0</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika x&#772; = 2000 (misalnya tahun kalender 2000), perubahan kecil b<sub>1</sub> sebesar 0,1 saja langsung menggeser intersep b<sub>0</sub> sebesar 2000 &times; 0,1 = 200 satuan! Itulah mengapa regresi tahun kalender selalu lebih baik digeser menjadi t = tahun &minus; 2000. Latihan: bila x&#772; = 100 dan b<sub>1</sub> meleset 0,5, berapa pergeseran b<sub>0</sub>? (Kunci: 50 satuan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menafsirkan intersep dan batasnya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kepekaan numerik intersep terhadap jarak x&#772; dari nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menjadi alasan praktis di balik pemusatan peubah X.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap angka b<sub>0</sub> selalu setepat nilai rata-rata y&#772; meski x&#772; sangat besar.</p>
   </details>
 
   <details>
@@ -1870,44 +1458,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menafsirkan intersep dan batasnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencatat status kelayakan tafsir intersep (bermakna / tidak bermakna fisis) dan bentuk terpusat alternatifnya (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menafsirkan intersep dan batasnya</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Status: bermakna di x = 0 atau hanya konstanta penyesuai</li>
+    <li>Alasan singkat (rentang X dan kelayakan fisis)</li>
+    <li>Bentuk terpusat bila X = 0 jauh dari data</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menafsirkan intersep dan batasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pencatatan ini memastikan pembaca laporan langsung tahu apakah angka b<sub>0</sub> boleh dijadikan acuan titik dasar (baseline) atau tidak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cantumkan satu kalimat status tepat di bawah tafsiran kemiringan b<sub>1</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menafsirkan intersep dan batasnya yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh catatan: b<sub>0</sub> = 1200 ribu Rp (bermakna fisis; x = 0 jam lembur berada dalam rentang [0, 20] jam dan menyatakan gaji pokok rata-rata). Latihan: buat catatan serupa untuk model tahun kelahiran (1970&ndash;2005) vs penghasilan. (Kunci: b<sub>0</sub> hanya konstanta penyesuai karena X = 0 tidak bermakna; gunakan X* = tahun &minus; 1970.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menafsirkan intersep dan batasnya. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format standar pelaporan status intersep.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi dokumentasi tafsiran Bab 7D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis tafsiran fisis b<sub>0</sub> tanpa mengecek apakah X = 0 teramati.</p>
   </details>
 
   <details>
@@ -1916,44 +1492,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian menafsirkan intersep dan batasnya. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menafsirkan intersep dan batasnya.</p>
+  <p>Memeriksa apakah pemaksaan garis melewati titik asal (0, 0) menimbulkan bias sisaan sistematis pada data (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam menafsirkan intersep dan batasnya</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perbandingan sisaan model dengan intersep vs tanpa intersep</li>
+    <li>Pada model tanpa intersep, &Sigma;e<sub>i</sub> belum tentu nol</li>
+    <li>Bahaya memaksa b<sub>0</sub> = 0 tanpa alasan kuat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisaan sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (memeriksa sisaan) diurai lebih dulu, sebab kekeliruan pada menafsirkan intersep dan batasnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menghapus intersep hanya karena data tampak 'seharusnya nol di nol' dapat merusak kecocokan garis di rentang data yang diamati bila hubungan aslinya sedikit melengkung di dekat nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisaan diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan nilai SSE dan pola tanda sisaan sebelum memutuskan memakai model tanpa intersep.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisaan dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada memeriksa sisaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada data X = (10, 12, 14) dengan Y = (25, 29, 33): garis berintersep memberi y&#770; = 5 + 2x (SSE = 0, semua sisaan nol!). Jika dipaksa lewat (0, 0) memakai y&#770; = b<sub>1</sub>x, garis wajib miring ke atas dan menghasilkan sisaan besar bertanda tak seimbang. Latihan: kapan model tanpa intersep dibahas secara mendalam? (Kunci: Buku 21, Bab 11 tentang regresi tanpa intersep.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menafsirkan intersep dan batasnya. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peringatan terhadap penghapusan intersep prematur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menafsirkan intersep dan batasnya untuk dipakai pada bab berikutnya, "Meramal dengan model". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisaan sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 8 dengan batas cakupan ke Buku 21.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sisaan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menafsirkan intersep dan batasnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memaksa b<sub>0</sub> = 0 hanya karena 'tidak masuk akal bila X = 0 lalu Y &ne; 0' padahal data jauh dari nol.</p>
   </details>
 
 </details>
@@ -1961,7 +1525,7 @@
 <details>
 <summary><h2>Bab 9: Meramal dengan model</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan meramal dengan model sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas penggunaan garis kuadrat terkecil untuk menghitung ramalan titik (interpolasi vs ekstrapolasi) serta menimbang kewajarannya.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -1969,41 +1533,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian meramal dengan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung ramalan titik y&#770;(x<sub>0</sub>) = b<sub>0</sub> + b<sub>1</sub>x<sub>0</sub> untuk nilai baru x<sub>0</sub> di dalam rentang pengamatan (interpolasi) (Kutner et al., 2005, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam meramal dengan model</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Substitusi langsung x<sub>0</sub> ke persamaan garis dugaan</li>
+    <li>Perbedaan interpolasi (di dalam rentang X) dan ekstrapolasi (di luar rentang X)</li>
+    <li>Makna y&#770;(x<sub>0</sub>) sebagai ramalan rata-rata maupun nilai baru</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam meramal dengan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk nilai baru x<sub>0</sub>, ramalan titik yang sama y&#770;<sub>0</sub> = b<sub>0</sub> + b<sub>1</sub>x<sub>0</sub> digunakan baik untuk menaksir rata-rata E(Y | X = x<sub>0</sub>) maupun satu pengamatan baru Y<sub>0</sub> (ketidakpastian keduanya baru dibedakan pada selang di Buku 20).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa terlebih dahulu apakah x<sub>min</sub> &le; x<sub>0</sub> &le; x<sub>max</sub> sebelum melaporkan hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan model biaya produksi y&#770; = 6,1 + 5,3x pada rentang X &isin; [1, 5], ramalan untuk x<sub>0</sub> = 3,5 unit (interpolasi sah) adalah y&#770;(3,5) = 6,1 + 5,3(3,5) = 6,1 + 18,55 = 24,65 ribu rupiah. Latihan: hitung ramalan untuk x<sub>0</sub> = 2,5 unit dan sebutkan jenisnya. (Kunci: 6,1 + 13,25 = 19,35 ribu rupiah, interpolasi.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam meramal dengan model. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan ramalan titik dan klasifikasi interpolasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian meramal dengan model. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menyiapkan materi selang kepercayaan dan ramalan Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut ramalan titik sebagai angka pasti tanpa variasi acak.</p>
   </details>
 
   <details>
@@ -2012,41 +1567,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian meramal dengan model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa kewajaran angka ramalan terhadap dua titik tetangga terdekat dan batas fisik peubah Y (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam meramal dengan model</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Cek ramalan berada di antara nilai prediksi x<sub>kiri</sub> dan x<sub>kanan</sub></li>
+    <li>Cek batas fisik (misal tidak bernilai negatif bila Y harus positif)</li>
+    <li>Deteksi bahaya ekstrapolasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di meramal dengan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk hubungan linier monoton, ramalan interpolasi di x<sub>0</sub> pasti selalu terletak di antara y&#770;(x<sub>kiri</sub>) dan y&#770;(x<sub>kanan</sub>). Jika hasil hitung keluar dari selang itu, pasti ada salah hitung aritmetika.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lakukan uji apit cepat serta uji akal sehat satuan fisik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang meramal dengan model yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada x<sub>0</sub> = 3,5 (Bab 9A), y&#770;(3) = 22,0 dan y&#770;(4) = 27,3. Ramalan 24,65 terletak tepat di tengah-tengah keduanya (terverifikasi!). Sebaliknya, jika seseorang meramal berat badan bayi memakai ekstrapolasi umur 50 tahun, hasilnya akan melenceng fantastis. Latihan: jika y&#770;(2) = 16,7 dan y&#770;(3) = 22,0, mungkinkah y&#770;(2,5) = 25,0? (Kunci: tidak mungkin, salah hitung.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini meramal dengan model dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit aritmetika dan akal sehat fisik pada ramalan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah kesalahan Bab 12C.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menerima hasil ekstrapolasi yang menabrak batas fisis (misalnya persentase lebih dari 100%).</p>
   </details>
 
   <details>
@@ -2055,41 +1601,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian meramal dengan model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyimpulkan tingkat kepercayaan kualitatif ramalan berdasarkan jarak x<sub>0</sub> terhadap pusat data x&#772; (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam meramal dengan model</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Paling andal di sekitar pusat data x&#772;</li>
+    <li>Makin tidak pasti saat mendekati tepi x<sub>min</sub> atau x<sub>max</sub></li>
+    <li>Sangat berisiko di luar rentang data (ekstrapolasi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam meramal dengan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tidak semua ramalan titik memiliki tingkat keandalan yang sama: ramalan di x<sub>0</sub> = x&#772; paling akurat, sedangkan ramalan yang makin jauh dari x&#772; membawa ketidakpastian makin besar akibat galat kemiringan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Klasifikasikan tiap ramalan sebagai interpolasi pusat, interpolasi tepi, atau ekstrapolasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada rentang data suhu X &isin; [15, 35] &deg;C dengan x&#772; = 25 &deg;C: ramalan di 24 &deg;C berkeandalan tinggi (dekat pusat); di 34 &deg;C sedang (tepi); di 50 &deg;C sangat berisiko (ekstrapolasi jauh di mana pola linier dapat patah). Latihan: mana yang lebih andal, meramal di x = 26 &deg;C atau x = 15 &deg;C? (Kunci: 26 &deg;C karena lebih dekat ke x&#772; = 25 &deg;C.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam meramal dengan model. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penilaian risiko kualitatif lokasi titik ramalan x<sub>0</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menyiapkan intuisi bagi rumus lebar selang prediksi Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ramalan ekstrapolasi sama akuratnya dengan interpolasi di dekat x&#772;.</p>
   </details>
 
   <details>
@@ -2098,41 +1635,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian meramal dengan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mendokumentasikan nilai x<sub>0</sub>, substitusi lengkap, hasil y&#770;<sub>0</sub>, satuan, dan label interpolasi/ekstrapolasi (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam meramal dengan model</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Input x<sub>0</sub> dan posisinya terhadap [x<sub>min</sub>, x<sub>max</sub>]</li>
+    <li>Angka hasil ramalan lengkap dengan satuan</li>
+    <li>Peringatan tertulis jika ekstrapolasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada meramal dengan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Label status interpolasi atau ekstrapolasi wajib ditempelkan tepat di sebelah angka ramalan agar pengguna laporan tidak memakainya di luar domain yang sah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan format: x<sub>0</sub> | status | y&#770;<sub>0</sub> | catatan kehati-hatian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi meramal dengan model diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Catatan contoh: x<sub>0</sub> = 3,5 unit | interpolasi [1, 5] | y&#770;<sub>0</sub> = 24,65 ribu Rp | estimasi titik rata-rata biaya. Latihan: buat catatan serupa untuk x<sub>0</sub> = 10 unit pada model yang sama. (Kunci: x<sub>0</sub> = 10 unit | ekstrapolasi jauh di atas [1, 5] | y&#770;<sub>0</sub> = 59,1 ribu Rp | gunakan sangat hati-hati.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam meramal dengan model. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar pencatatan hasil ramalan titik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan meramal dengan model dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung penyusunan laporan akhir Bab 16 dan Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyampaikan angka ramalan ekstrapolasi tanpa menandainya sebagai ekstrapolasi.</p>
   </details>
 
   <details>
@@ -2141,44 +1669,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memasang garis secara tepat dalam rangkaian meramal dengan model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memasang garis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih membandingkan ramalan di x<sub>0</sub> yang sama dari dua model garis berbeda (garis OLS vs garis rata-rata y&#772;) (Kutner et al., 2005, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memasang garis dalam meramal dengan model</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ramalan garis rata-rata: selalu y&#772; berapa pun x<sub>0</sub></li>
+    <li>Ramalan garis OLS: y&#772; + b<sub>1</sub>(x<sub>0</sub> &minus; x&#772;)</li>
+    <li>Suku koreksi b<sub>1</sub>(x<sub>0</sub> &minus; x&#772;) sebagai nilai tambah X</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memasang garis, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — latihan memasang garis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di meramal dengan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bentuk terpusat menunjukkan secara transparan bagaimana informasi X mengubah ramalan dari sekadar rata-rata umum y&#772; sebesar b<sub>1</sub>(x<sub>0</sub> &minus; x&#772;).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memasang garis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memasang garis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pecah y&#770;<sub>0</sub> menjadi komponen rata-rata dasar (y&#772;) ditambah koreksi posisi X.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang meramal dengan model yang memuat latihan memasang garis: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada latihan memasang garis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memasang garis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memasang garis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada data Bab 9A (x&#772; = 3, y&#772; = 22, b<sub>1</sub> = 5,3): untuk x<sub>0</sub> = 5, ramalan dasar = 22, koreksi = 5,3(5 &minus; 3) = +10,6, sehingga y&#770;<sub>0</sub> = 32,6. Latihan: hitung komponen koreksi untuk x<sub>0</sub> = 1. (Kunci: 5,3(1 &minus; 3) = &minus;10,6, sehingga y&#770;<sub>0</sub> = 11,4.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam meramal dengan model. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dekomposisi aditif ramalan titik terhadap pusat data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memasang garis kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal meramal dengan model untuk dipakai pada bab berikutnya, "Sisaan dan maknanya". Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 9 sebelum masuk ke kajian lengkap sisaan Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memasang garis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa tanda negatif koreksi ketika x<sub>0</sub> lebih kecil dari x&#772;.</p>
   </details>
 
 </details>
@@ -2186,7 +1702,7 @@
 <details>
 <summary><h2>Bab 10: Sisaan dan maknanya</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sisaan dan maknanya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas perhitungan, dekomposisi, dan makna substantif sisaan e_i = y_i - y-topi_i sebagai ukuran ketidaksesuaian garis terhadap data.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -2194,41 +1710,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian sisaan dan maknanya. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sisaan dan maknanya.</p>
+  <p>Menghitung sisaan lengkap untuk seluruh pengamatan dan memahami arti nilai positif, negatif, dan nol (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam sisaan dan maknanya</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Rumus e<sub>i</sub> = y<sub>i</sub> &minus; y&#770;<sub>i</sub></li>
+    <li>e<sub>i</sub> positif berarti data aktual di atas ramalan garis</li>
+    <li>e<sub>i</sub> negatif berarti data aktual di bawah ramalan garis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sisaan dan maknanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sisaan e<sub>i</sub> merangkum seluruh variasi nilai aktual y<sub>i</sub> yang belum dijelaskan oleh garis regresi dugaan y&#770;<sub>i</sub> = b<sub>0</sub> + b<sub>1</sub>x<sub>i</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun empat kolom sejajar: x<sub>i</sub>, y<sub>i</sub>, y&#770;<sub>i</sub>, dan e<sub>i</sub> = y<sub>i</sub> &minus; y&#770;<sub>i</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisaan dan maknanya diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data Bab 5A (y&#770; = 6,1 + 5,3x): (1, 12) &rarr; y&#770;=11,4, e=+0,6; (2, 17) &rarr; y&#770;=16,7, e=+0,3; (3, 21) &rarr; y&#770;=22,0, e=&minus;1,0; (4, 26) &rarr; y&#770;=27,3, e=&minus;1,3; (5, 34) &rarr; y&#770;=32,6, e=+1,4. Perhatikan &Sigma;e = 0,6+0,3&minus;1,0&minus;1,3+1,4 = 0,0! Latihan: hitung jumlah kuadrat sisaan SSE. (Kunci: 0,36+0,09+1,00+1,69+1,96 = 5,10.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sisaan dan maknanya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan dan tafsiran tanda sisaan per titik data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian sisaan dan maknanya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan sisaan dan maknanya dengan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas Bab 1F dan Bab 4F menjadi evaluasi penuh.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan terbalik menjadi y&#770;<sub>i</sub> &minus; y<sub>i</sub> sehingga tanda atas/bawah tertukar.</p>
   </details>
 
   <details>
@@ -2237,41 +1744,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sisaan dan maknanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa identitas aljabar &Sigma;e<sub>i</sub> = 0, &Sigma;x<sub>i</sub>e<sub>i</sub> = 0, serta batas SSE terhadap S<sub>yy</sub> (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam sisaan dan maknanya</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Cek jumlah &Sigma;e<sub>i</sub> &approx; 0 (dalam batas pembulatan)</li>
+    <li>Cek &Sigma;x<sub>i</sub>e<sub>i</sub> &approx; 0</li>
+    <li>Cek SSE = S<sub>yy</sub> &minus; b<sub>1</sub>S<sub>xy</sub></li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada sisaan dan maknanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas pintas SSE = S<sub>yy</sub> &minus; b<sub>1</sub>S<sub>xy</sub> memungkinkan kita memverifikasi jumlah kuadrat sisaan tanpa harus menghitung ulang setiap baris sisaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan hasil penjumlahan &Sigma;e<sub>i</sub><sup>2</sup> dengan rumus pintas S<sub>yy</sub> &minus; b<sub>1</sub>S<sub>xy</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisaan dan maknanya diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data Bab 10A: S<sub>yy</sub> = (&minus;10)<sup>2</sup>+(&minus;5)<sup>2</sup>+(&minus;1)<sup>2</sup>+4<sup>2</sup>+12<sup>2</sup> = 100+25+1+16+144 = 286. Maka S<sub>yy</sub> &minus; b<sub>1</sub>S<sub>xy</sub> = 286 &minus; (5,3)(53) = 286 &minus; 280,9 = 5,10 (tepat sama dengan &Sigma;e<sub>i</sub><sup>2</sup>!). Latihan: cek &Sigma;x<sub>i</sub>e<sub>i</sub>. (Kunci: 1(0,6)+2(0,3)+3(&minus;1,0)+4(&minus;1,3)+5(1,4) = 0,6+0,6&minus;3,0&minus;5,2+7,0 = 0,0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sisaan dan maknanya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit identitas sisaan dan rumus cepat SSE.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan sisaan dan maknanya dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dasar perhitungan varians sisaan s<sup>2</sup> = SSE/(n &minus; 2) di Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung SSE dari hasil pembulatan sisaan 1 angka desimal sehingga tidak cocok dengan S<sub>yy</sub> &minus; b<sub>1</sub>S<sub>xy</sub>.</p>
   </details>
 
   <details>
@@ -2280,41 +1778,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sisaan dan maknanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyimpulkan mutu kecocokan garis secara deskriptif melalui ukuran akar kuadrat rata-rata sisaan s = &radic;[SSE/(n &minus; 2)] (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam sisaan dan maknanya</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Derajat bebas sisaan adalah n &minus; 2 (dua parameter ditaksir)</li>
+    <li>Satuan galat baku sisaan s sama dengan satuan Y</li>
+    <li>Arti s sebagai 'simpangan khas' titik data dari garis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada sisaan dan maknanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Galat baku regresi s = &radic;[SSE / (n &minus; 2)] mengukur ukuran tipikal jarak vertikal titik data terhadap garis kuadrat terkecil dalam satuan asli Y.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bagilah SSE dengan (n &minus; 2) lalu tarik akar kuadratnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada data Bab 10A (n = 5, SSE = 5,10): s<sup>2</sup> = 5,10 / (5 &minus; 2) = 1,70, sehingga s = &radic;1,70 &asymp; 1,30 ribu rupiah. Artinya, biaya aktual biasanya meleset sekitar 1,30 ribu rupiah dari garis dugaan. Latihan: mengapa pembaginya n &minus; 2, bukan n? (Kunci: karena dua derajat bebas dipakai untuk menaksir b<sub>0</sub> dan b<sub>1</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sisaan dan maknanya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tafsiran ukuran tipikal galat sisaan dalam satuan asli Y.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menyiapkan dasar inferensi galat baku di Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membagi SSE dengan n atau n &minus; 1 saat menghitung galat baku regresi s.</p>
   </details>
 
   <details>
@@ -2323,41 +1812,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian sisaan dan maknanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mendokumentasikan daftar sisaan, nilai maksimum |e<sub>i</sub>|, SSE, dan galat baku s dalam laporan ringkas (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam sisaan dan maknanya</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>SSE dan S<sub>yy</sub></li>
+    <li>Galat baku sisaan s beserta satuan</li>
+    <li>Titik pengamatan dengan |e<sub>i</sub>| terbesar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sisaan dan maknanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mencatat pengamatan dengan |e<sub>i</sub>| terbesar menyoroti titik mana yang paling menyimpang dan layak diperiksa ulang kebenaran pencatatannya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tambahkan satu baris khusus untuk pengamatan dengan sisaan mutlak terbesar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sisaan dan maknanya diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Catatan contoh: SSE = 5,10 | S<sub>yy</sub> = 286 | s = 1,30 ribu Rp | sisaan terbesar: pengamatan ke-5 (5, 34) dengan e<sub>5</sub> = +1,40. Latihan: bandingkan s = 1,30 terhadap rentang Y [12, 34]. (Kunci: s sekitar 5,9% dari rentang 22, cukup rapat.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sisaan dan maknanya. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kerapian arsip metrik sisaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan sisaan dan maknanya dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung format tabel Bab 11 dan kajian kasus Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan SSE saja tanpa menyertakan ukuran contoh n dan nilai s.</p>
   </details>
 
   <details>
@@ -2366,41 +1846,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memasang garis secara tepat dalam rangkaian sisaan dan maknanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memasang garis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melatih membaca dampak satu titik bersisaan besar terhadap pergeseran garis kuadrat terkecil (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memasang garis dalam sisaan dan maknanya</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hitung garis dengan dan tanpa titik mencolok</li>
+    <li>Bandingkan perubahan nilai b<sub>1</sub>, b<sub>0</sub>, dan s</li>
+    <li>Kenali sifat kepekaan OLS terhadap pencilan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memasang garis sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (latihan memasang garis) diurai lebih dulu, sebab kekeliruan pada sisaan dan maknanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena OLS meminimalkan <em>kuadrat</em> sisaan, satu pengamatan yang menyimpang 3 kali lebih jauh memberikan penalti 9 kali lebih besar, sehingga dapat menarik garis secara kuat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memasang garis diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memasang garis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Lakukan analisis sensitivitas sederhana: pasang ulang garis tanpa titik ekstrem tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memasang garis dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada latihan memasang garis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memasang garis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memasang garis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika titik ke-5 pada data Bab 10A diubah dari (5, 34) menjadi (5, 44), maka sisaan kuadratnya melonjak drastis dan menarik kemiringan naik tajam dari 5,3 ke 7,3! Latihan: mengapa efeknya menjadi begitu besar? (Kunci: titik itu berada di ujung kanan X dan penaltinya dikuadratkan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sisaan dan maknanya. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemahaman praktis kerentanan OLS terhadap titik pencilan di ujung X.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memasang garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memasang garis sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Bab 10 dengan diagnostik pencilan berpengaruh di Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus titik pencilan secara diam-diam tanpa melaporkannya terlebih dahulu.</p>
   </details>
 
   <details>
@@ -2409,44 +1880,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian sisaan dan maknanya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa apakah sisaan e<sub>i</sub> memiliki pola tersisa (lengkung, berkelompok, atau melebar) saat diurutkan menurut nilai X (Montgomery et al., 2021, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam sisaan dan maknanya</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Urutkan pasangan (x<sub>i</sub>, e<sub>i</sub>) dari X terkecil ke terbesar</li>
+    <li>Amati perubahan tanda (+, &minus;) secara berurutan</li>
+    <li>Tandai pola sistematis yang perlu diperiksa lanjut</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisaan sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (memeriksa sisaan) diurai lebih dulu, sebab kekeliruan pada sisaan dan maknanya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pola sisaan yang ideal tampak seperti pita datar acak di sekitar garis nol tanpa membentuk lengkungan huruf U, kurva S, ataupun bentuk kipas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisaan diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tuliskan barisan tanda e<sub>i</sub> terurut naik menurut X.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisaan dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada memeriksa sisaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada data Bab 10A (terurut X = 1..5), barisan sisaan adalah (+0,6, +0,3, &minus;1,0, &minus;1,3, +1,4) atau tanda (+, +, &minus;, &minus;, +). Dengan n = 5 terlalu sedikit untuk uji formal, tetapi bila pola lengkung serupa bertahan pada n = 30, model linier perlu ditinjau ulang! Latihan: ke mana rujukan uji formal plot sisaan? (Kunci: Buku 20, Bab 8 sampai Bab 10.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sisaan dan maknanya. Ruang subbab sebelumnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemeriksaan visual dan tanda sisaan tingkat awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memasang garis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sisaan dan maknanya untuk dipakai pada bab berikutnya, "Tabel hitung regresi". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisaan sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 10 dengan jembatan ke diagnostik Buku 20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sisaan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sisaan dan maknanya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap sisaan &Sigma;e = 0 berarti tidak ada kelengkungan.</p>
   </details>
 
 </details>
@@ -2454,7 +1913,7 @@
 <details>
 <summary><h2>Bab 11: Tabel hitung regresi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui kolom pengamatan; Kolom hasil kali dan kuadrat; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel hitung regresi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merancang templat tabel kerja standar lima sampai tujuh kolom agar perhitungan Sxx, Syy, Sxy, b1, b0, dan SSE berjalan rapi tanpa salah hitung.</p>
 
   <details>
   <summary><h3>A. Kolom pengamatan</h3></summary>
@@ -2462,41 +1921,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom pengamatan secara tepat dalam rangkaian tabel hitung regresi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom pengamatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun kolom nomor indeks i, pengamatan x<sub>i</sub>, dan y<sub>i</sub> beserta baris jumlah dan rata-rata (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom pengamatan dalam tabel hitung regresi</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kolom indeks i = 1, ..., n</li>
+    <li>Kolom x<sub>i</sub> dan y<sub>i</sub> lengkap dengan satuan di kepala kolom</li>
+    <li>Baris bawah khusus Jumlah (&Sigma;) dan Rata-rata</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom pengamatan sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (kolom pengamatan) diurai lebih dulu, sebab kekeliruan pada tabel hitung regresi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kesalahan paling umum dalam perhitungan manual adalah salah menyalin pasangan data atau salah menghitung ukuran contoh n. Kolom indeks mencegah keduanya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom pengamatan diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom pengamatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Beri nomor urut 1 sampai n di kolom pertama sebelum menyalin angka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom pengamatan dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada kolom pengamatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom pengamatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom pengamatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh kepala tabel: | i | x<sub>i</sub> (unit) | y<sub>i</sub> (ribu Rp) |. Untuk 5 pengamatan, baris &Sigma; menunjukkan &Sigma;x = 15 dan &Sigma;y = 110; baris rata-rata menunjukkan x&#772; = 3 dan y&#772; = 22. Latihan: berapa n bila indeks berjalan dari 1 sampai 12? (Kunci: 12 pengamatan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel hitung regresi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom hasil kali dan kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Struktur dasar kolom input tabel kerja regresi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom pengamatan meletakkan bekal bagi seluruh rangkaian tabel hitung regresi. Ke depan, hasilnya diteruskan ke "Kolom hasil kali dan kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom pengamatan sebagai bahan mentahnya.</p>
+  <p>Menjadi fondasi kolom perhitungan di Bab 11B.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menuliskan satuan di kepala kolom x<sub>i</sub> dan y<sub>i</sub>.</p>
   </details>
 
   <details>
@@ -2505,42 +1955,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom hasil kali dan kuadrat secara tepat dalam rangkaian tabel hitung regresi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom hasil kali dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menambahkan kolom x<sub>i</sub><sup>2</sup>, y<sub>i</sub><sup>2</sup>, dan x<sub>i</sub>y<sub>i</sub> (atau kolom deviasi) untuk memperoleh S<sub>xx</sub>, S<sub>yy</sub>, dan S<sub>xy</sub> (Wackerly et al., 2008, Bab 11).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom hasil kali dalam tabel hitung regresi</li>
-    <li>Pokok kuadrat pada subbab ini</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Metode mentah: kolom x<sub>i</sub><sup>2</sup>, y<sub>i</sub><sup>2</sup>, x<sub>i</sub>y<sub>i</sub></li>
+    <li>Metode deviasi: (x<sub>i</sub> &minus; x&#772;), (y<sub>i</sub> &minus; y&#772;), kuadrat, dan hasil kali</li>
+    <li>Kapan memilih metode deviasi untuk mencegah galat pembulatan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom hasil kali dan kuadrat dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — kolom hasil kali; kuadrat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel hitung regresi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketika nilai x<sub>i</sub> sangat besar dan berdekatan (misalnya 2018, 2019, 2020), metode mentah rentan kehilangan presisi karena pengurangan dua bilangan sangat besar yang hampir sama; metode deviasi jauh lebih stabil secara numerik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom hasil kali dan kuadrat bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom hasil kali dan kuadrat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cek jumlah kolom (x<sub>i</sub> &minus; x&#772;) dan (y<sub>i</sub> &minus; y&#772;) harus tepat nol sebelum mengkuadratkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel hitung regresi diambil kasus yang memuat kolom hasil kali, lalu kolom hasil kali dan kuadrat dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom hasil kali dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom hasil kali dan kuadrat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk data (1, 12), (2, 17), (3, 21), (4, 26), (5, 34): metode mentah memberi &Sigma;x<sup>2</sup> = 55, &Sigma;y<sup>2</sup> = 2706, &Sigma;xy = 383. Maka S<sub>xx</sub> = 55 &minus; 5(9) = 10, S<sub>yy</sub> = 2706 &minus; 5(484) = 286, S<sub>xy</sub> = 383 &minus; 5(3)(22) = 53. Latihan: mengapa S<sub>xx</sub> dengan metode mentah dan deviasi harus sama? (Kunci: identitas aljabar &Sigma;(x<sub>i</sub> &minus; x&#772;)<sup>2</sup> = &Sigma;x<sub>i</sub><sup>2</sup> &minus; n x&#772;<sup>2</sup>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel hitung regresi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom pengamatan") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemilihan antara tabel mentah dan tabel deviasi yang stabil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom pengamatan" sebagai bekal masuk; tanpa bekal itu, kolom hasil kali dan kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tabel hitung regresi dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan data siap pakai bagi Bab 11C.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menulis (&Sigma;x<sub>i</sub>)<sup>2</sup> alih-alih &Sigma;(x<sub>i</sub><sup>2</sup>) saat menghitung S<sub>xx</sub>.</p>
   </details>
 
   <details>
@@ -2549,41 +1989,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel hitung regresi. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel hitung regresi.</p>
+  <p>Memperagakan pengisian tabel hitung regresi lengkap dari awal hingga nilai b<sub>1</sub>, b<sub>0</sub>, SSE, dan s (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel hitung regresi</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pengisian seluruh 4 baris data lengkap</li>
+    <li>Penjumlahan tiap kolom di baris bawah</li>
+    <li>Penurunan b<sub>1</sub>, b<sub>0</sub>, SSE, dan s dari baris jumlah</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel hitung regresi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Satu tabel kerja penuh membuat seluruh alur perhitungan transparan sehingga satu kesalahan aritmetika langsung terlihat saat menjumlahkan kolom.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi ulang penjumlahan tiap kolom dua kali (atas-ke-bawah dan bawah-ke-atas).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel hitung regresi yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Data: (2, 5), (4, 9), (6, 11), (8, 15). Di sini n = 4, &Sigma;x = 20 (x&#772; = 5), &Sigma;y = 40 (y&#772; = 10). Deviasi x: (&minus;3, &minus;1, 1, 3) &rarr; S<sub>xx</sub> = 20. Deviasi y: (&minus;5, &minus;1, 1, 5) &rarr; S<sub>yy</sub> = 52. Hasil kali: (15, 1, 1, 15) &rarr; S<sub>xy</sub> = 32. Jadi b<sub>1</sub> = 32/20 = 1,6; b<sub>0</sub> = 10 &minus; 1,6(5) = 2; SSE = 52 &minus; 1,6(32) = 0,8; s = &radic;(0,8/2) = &radic;0,4 &asymp; 0,632. Latihan: cek y&#770; di x = 6. (Kunci: 2 + 1,6(6) = 11,6; sisaan e = 11 &minus; 11,6 = &minus;0,6.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel hitung regresi. Ruang subbab sebelumnya ("Kolom hasil kali dan kuadrat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh tabel hitung utuh 4 pengamatan dari hulu ke hilir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom hasil kali dan kuadrat" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi acuan langsung bagi latihan Bab 13.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Salah menghitung 52 &minus; 51,2 sehingga menghasilkan SSE negatif atau meleset.</p>
   </details>
 
   <details>
@@ -2592,41 +2023,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel hitung regresi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjalankan empat cek cepat di bawah tabel hitung untuk menangkap salah hitung dalam 30 detik (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel hitung regresi</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Cek 1: S<sub>xx</sub> &gt; 0 dan S<sub>yy</sub> &ge; 0</li>
+    <li>Cek 2: |S<sub>xy</sub>| &le; &radic;(S<sub>xx</sub>S<sub>yy</sub>) (Cauchy-Schwarz)</li>
+    <li>Cek 3: SSE &ge; 0 dan b<sub>0</sub> + b<sub>1</sub>x&#772; = y&#772;</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel hitung regresi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketidaksamaan Cauchy-Schwarz S<sub>xy</sub><sup>2</sup> &le; S<sub>xx</sub>S<sub>yy</sub> menjamin nilai SSE = S<sub>yy</sub> &minus; S<sub>xy</sub><sup>2</sup>/S<sub>xx</sub> tidak pernah negatif. Bila hasil Anda negatif, pasti ada salah hitung di tabel!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Centang keempat cek cepat sebelum menulis persamaan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada contoh Bab 11C: S<sub>xx</sub> = 20 &gt; 0, S<sub>yy</sub> = 52 &gt; 0, S<sub>xy</sub><sup>2</sup> = 1024 &le; 20 &times; 52 = 1040 (lolos!), SSE = 0,8 &ge; 0 (lolos!), b<sub>0</sub> + b<sub>1</sub>x&#772; = 2 + 8 = 10 = y&#772; (lolos!). Latihan: apakah mungkin S<sub>xx</sub> = 10, S<sub>yy</sub> = 10, dan S<sub>xy</sub> = 12? (Kunci: tidak mungkin karena 144 &gt; 100.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel hitung regresi. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji integritas aritmetika berbasis Cauchy-Schwarz.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menjamin akurasi setiap soal latihan Bab 13 dan 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan hasil SSE negatif tanpa mengulang pemeriksaan tabel.</p>
   </details>
 
   <details>
@@ -2635,44 +2057,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian tabel hitung regresi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menambahkan dua kolom terakhir (y&#770;<sub>i</sub> dan e<sub>i</sub>) pada tabel kerja sebagai verifikasi akhir baris demi baris (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam tabel hitung regresi</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kolom y&#770;<sub>i</sub> = b<sub>0</sub> + b<sub>1</sub>x<sub>i</sub></li>
+    <li>Kolom e<sub>i</sub> = y<sub>i</sub> &minus; y&#770;<sub>i</sub></li>
+    <li>Cek &Sigma;y&#770;<sub>i</sub> = &Sigma;y<sub>i</sub> dan &Sigma;e<sub>i</sub> = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisaan dipahami mengikuti pakem cabang Statistika — metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (memeriksa sisaan) diurai lebih dulu, sebab kekeliruan pada tabel hitung regresi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Memeriksa bahwa jumlah kolom ramalan &Sigma;y&#770;<sub>i</sub> tepat sama dengan &Sigma;y<sub>i</sub> dan jumlah kolom sisaan tepat nol mengunci ketepatan seluruh tabel dari awal hingga akhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisaan bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tambahkan dua kolom penutup pada tabel Bab 11C dan jumlahkan ke bawah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel hitung regresi diambil kasus yang memuat memeriksa sisaan, lalu memeriksa sisaan dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada contoh Bab 11C (y&#770; = 2 + 1,6x): y&#770; = (5,2, 8,4, 11,6, 14,8), jumlah = 40,0 = &Sigma;y! Sisaan e = (&minus;0,2, +0,6, &minus;0,6, +0,2), jumlah = 0,0! Kuadrat sisaan = 0,04 + 0,36 + 0,36 + 0,04 = 0,80 = SSE! Latihan: berapa nilai &Sigma;x<sub>i</sub>e<sub>i</sub>? (Kunci: 2(&minus;0,2)+4(0,6)+6(&minus;0,6)+8(0,2) = &minus;0,4+2,4&minus;3,6+1,6 = 0,0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel hitung regresi. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi penutup baris-demi-baris tabel hitung regresi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel hitung regresi untuk dipakai pada bab berikutnya, "Kesalahan umum regresi sederhana". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tabel hitung regresi dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 11 sebelum mengulas kesalahan umum Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisaan, kekeliruan khas pembaca adalah tertukar antara memeriksa sisaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Melewatkan kolom cek y&#770;<sub>i</sub> dan e<sub>i</sub> setelah selesai menghitung b<sub>0</sub> dan b<sub>1</sub>.</p>
   </details>
 
 </details>
@@ -2680,7 +2090,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum regresi sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui menafsirkan intersep di luar jangkauan; Menukar peubah penjelas dan respon; Memakai model untuk meramal jauh; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum regresi sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas tiga kesalahan konseptual yang paling sering terjadi dalam regresi linier sederhana beserta langkah perbaikan praktisnya.</p>
 
   <details>
   <summary><h3>A. Menafsirkan intersep di luar jangkauan</h3></summary>
@@ -2688,44 +2098,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan intersep di luar jangkauan secara tepat dalam rangkaian kesalahan umum regresi sederhana. Pada akhir subbab, pembaca sanggup membedakan menafsirkan intersep di luar jangkauan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum regresi sederhana.</p>
+  <p>Mengenali bahaya menafsirkan intersep b<sub>0</sub> secara fisis ketika X = 0 tidak masuk akal atau jauh di luar rentang data (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menafsirkan intersep di luar jangkauan dalam kesalahan umum regresi sederhana</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Contoh klasik: tinggi badan vs berat badan, umur dewasa vs tekanan darah</li>
+    <li>Kesalahan membaca nilai negatif b<sub>0</sub> sebagai kerusakan model</li>
+    <li>Dampak tidak adanya pengamatan di sekitar X = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menafsirkan intersep di luar jangkauan sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — menafsirkan intersep di luar jangkauan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum regresi sederhana. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Intersep b<sub>0</sub> hanyalah jangkar posisi garis pada sumbu tegak x = 0. Ketika X = 0 jauh dari rentang pengamatan, menafsirkannya secara harfiah hampir selalu menghasilkan pernyataan yang keliru secara fisis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menafsirkan intersep di luar jangkauan diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menafsirkan intersep di luar jangkauan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu cek apakah x = 0 berada di dalam selang [x<sub>min</sub>, x<sub>max</sub>] sebelum menafsirkannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menafsirkan intersep di luar jangkauan dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada menafsirkan intersep di luar jangkauan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menafsirkan intersep di luar jangkauan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menafsirkan intersep di luar jangkauan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Model regresi berat lahir vs usia kehamilan (34&ndash;42 minggu) memberi y&#770; = &minus;3800 + 185x gram. Menafsirkan 'bayi usia 0 minggu berbobot &minus;3,8 kg' adalah kesalahan fatal! Perbaikannya: pusat X pada x* = x &minus; 38 sehingga intersep menyatakan berat rata-rata pada usia 38 minggu (3230 gram). Latihan: hitung berat dugaan di 38 minggu. (Kunci: &minus;3800 + 185(38) = 3230 gram.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum regresi sederhana. Ruang subbab berikutnya ("Menukar peubah penjelas dan respon") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Identifikasi dan koreksi salah tafsir intersep di luar jangkauan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menafsirkan intersep di luar jangkauan meletakkan bekal bagi seluruh rangkaian kesalahan umum regresi sederhana. Ke depan, hasilnya diteruskan ke "Menukar peubah penjelas dan respon", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menafsirkan intersep di luar jangkauan sebagai bahan mentahnya.</p>
+  <p>Mengulang dan menegaskan konsep Bab 8A dan Bab 8B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menafsirkan intersep di luar jangkauan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum regresi sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memaksakan arti literal pada b<sub>0</sub> hanya karena ia muncul pertama kali dalam persamaan.</p>
   </details>
 
   <details>
@@ -2734,45 +2132,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menukar peubah penjelas dan respon secara tepat dalam rangkaian kesalahan umum regresi sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menukar peubah penjelas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mengapa garis regresi Y terhadap X tidak sama dengan hasil membalik aljabar garis regresi X terhadap Y (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menukar peubah penjelas dalam kesalahan umum regresi sederhana</li>
-    <li>Pokok respon pada subbab ini</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>OLS Y atas X meminimalkan jarak vertikal (searah Y)</li>
+    <li>OLS X atas Y meminimalkan jarak mendatar (searah X)</li>
+    <li>Hasil kemiringan b<sub>1(Y|X)</sub> tidak sama dengan 1/b<sub>1(X|Y)</sub> kecuali r = &plusmn;1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menukar peubah penjelas dan respon sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — menukar peubah penjelas; respon — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum regresi sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena fungsi tujuan kuadrat terkecil tidak simetris antara X dan Y, Anda tidak boleh membalik persamaan y&#770; = b<sub>0</sub> + b<sub>1</sub>x secara aljabar untuk meramal X dari Y bila hubungan datanya tidak sempurna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menukar peubah penjelas dan respon diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menukar peubah penjelas dan respon pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tentukan sejak awal peubah mana yang diramal, lalu pasang garis yang meminimalkan sisaan searah peubah itu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menukar peubah penjelas dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada menukar peubah penjelas dan respon, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menukar peubah penjelas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menukar peubah penjelas dan respon dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Misal S<sub>xx</sub> = 10, S<sub>yy</sub> = 20, dan S<sub>xy</sub> = 10. Regresi Y atas X memberi b<sub>1(Y|X)</sub> = 10/10 = 1,0. Regresi X atas Y memberi b<sub>1(X|Y)</sub> = 10/20 = 0,5 (kebalikannya adalah 2,0, bukan 1,0!). Latihan: kapan b<sub>1(Y|X)</sub> &middot; b<sub>1(X|Y)</sub> = 1? (Kunci: hanya saat semua titik tepat segaris tanpa sisaan, yaitu S<sub>xy</sub><sup>2</sup> = S<sub>xx</sub>S<sub>yy</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum regresi sederhana. Ruang subbab sebelumnya ("Menafsirkan intersep di luar jangkauan") dan subbab berikutnya ("Memakai model untuk meramal jauh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan asimetri regresi OLS ketika X dan Y ditukar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan intersep di luar jangkauan" sebagai bekal masuk; tanpa bekal itu, menukar peubah penjelas dan respon kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memakai model untuk meramal jauh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menukar peubah penjelas dan respon sebagai bahan mentahnya.</p>
+  <p>Mencegah salah balik rumus saat meramal nilai X dari Y.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menukar peubah penjelas dan respon rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum regresi sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyelesaikan x = (y &minus; b<sub>0</sub>)/b<sub>1</sub> lalu menganggapnya sebagai garis OLS terbaik untuk meramal X.</p>
   </details>
 
   <details>
@@ -2781,44 +2166,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai model untuk meramal jauh secara tepat dalam rangkaian kesalahan umum regresi sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memakai model untuk meramal jauh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali risiko ekstrapolasi jauh di luar rentang [x<sub>min</sub>, x<sub>max</sub>] tempat pola linier dapat berubah bentuk atau melanggar batas fisis (Kutner et al., 2005, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai model untuk meramal jauh dalam kesalahan umum regresi sederhana</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Garis lurus sering hanya merupakan pendekatan lokal</li>
+    <li>Hubungan biologis dan ekonomi dapat mengalami kejenuhan (datar)</li>
+    <li>Ketidakpastian melebar pesat di luar cakupan data</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai model untuk meramal jauh dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Pembaca dikenalkan pada kosakata pokoknya — memakai model untuk meramal jauh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum regresi sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Data yang tampak sangat linier pada rentang sempit [10, 20] bisa saja melengkung menjadi logistik, kuadratik, atau jenuh di luar rentang itu. Ekstrapolasi jauh adalah spekulasi, bukan ramalan ilmiah yang terjamin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai model untuk meramal jauh bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai model untuk meramal jauh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tandai dengan tegas setiap nilai x<sub>0</sub> di luar [x<sub>min</sub>, x<sub>max</sub>] sebagai ekstrapolasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum regresi sederhana diambil kasus yang memuat memakai model untuk meramal jauh, lalu memakai model untuk meramal jauh dikerjakan mengikuti pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai model untuk meramal jauh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai model untuk meramal jauh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pertumbuhan tinggi tanaman jagung terhadap hari (hari ke-10 sampai 30) sangat linier (+3 cm/hari). Jika diekstrapolasi ke hari ke-300, model meramal tinggi jagung lebih dari 9 meter! Latihan: mengapa model gagal di hari ke-300? (Kunci: pertumbuhan tanaman melambat dan berhenti saat memasuki fase dewasa/jenuh.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum regresi sederhana. Ruang subbab sebelumnya ("Menukar peubah penjelas dan respon") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnosis bahaya ekstrapolasi jauh di luar rentang pengamatan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menukar peubah penjelas dan respon" sebagai bekal masuk; tanpa bekal itu, memakai model untuk meramal jauh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan umum regresi sederhana dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan peringatan Bab 9C dan Bab 9D.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memakai model untuk meramal jauh, kekeliruan khas pembaca adalah tertukar antara memakai model untuk meramal jauh dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengasumsikan garis lurus berlaku selamanya tanpa batas atas atau bawah.</p>
   </details>
 
   <details>
@@ -2827,44 +2200,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum regresi sederhana. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum regresi sederhana.</p>
+  <p>Memberikan protokol koreksi konkret untuk ketiga kesalahan klasik di Bab 12A sampai 12C (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum regresi sederhana</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perbaikan 12A: pusatkan peubah penjelas X* = X &minus; x&#772; atau beri catatan penyesuai</li>
+    <li>Perbaikan 12B: jalankan ulang OLS dengan peubah target di sisi kiri</li>
+    <li>Perbaikan 12C: kumpulkan data tambahan di rentang baru atau batasi klaim pada [x<sub>min</sub>, x<sub>max</sub>]</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum regresi sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap kesalahan umum memiliki prosedur perbaikan standar yang tidak rumit dan langsung mengembalikan validitas analisis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pasangkan setiap gejala kesalahan dengan satu tindakan perbaikan tertulis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika Anda perlu meramal dosis pupuk (X) dari target hasil panen (Y), jangan membalik aljabar garis panen atas pupuk; cukup pasang ulang regresi linier dengan Y sebagai penjelas dan X sebagai respon (atau nyatakan tegas bahwa itu hanya estimasi invers deskriptif). Latihan: sebutkan perbaikan cepat jika X = tahun 2010&ndash;2025. (Kunci: gunakan t = tahun &minus; 2010.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum regresi sederhana. Ruang subbab sebelumnya ("Memakai model untuk meramal jauh") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Checklist perbaikan operasional untuk kesalahan klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai model untuk meramal jauh" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
+  <p>Menjadi rujukan cepat saat mengerjakan Bab 13 sampai Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada cara memperbaiki rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum regresi sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membiarkan masalah tetap ada hanya dengan menuliskan kata 'kira-kira' di akhir kalimat.</p>
   </details>
 
   <details>
@@ -2873,41 +2234,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum regresi sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun daftar periksa audit empat butir sebelum mempublikasikan persamaan regresi linier sederhana (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum regresi sederhana</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sudah cek peran X &rarr; Y?</li>
+    <li>Sudah cek kelayakan tafsir intersep b<sub>0</sub>?</li>
+    <li>Sudah cek batas rentang [x<sub>min</sub>, x<sub>max</sub>] dan &Sigma;e = 0?</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kesalahan umum regresi sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Daftar periksa empat butir yang dicentang setiap selesai menganalisis data secara drastis menekan risiko kesalahan tafsir maupun salah hitung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tambahkan blok centang singkat di akhir setiap laporan regresi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum regresi sederhana yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh audit akhir: [OK] X = suhu, Y = daya listrik; [OK] b<sub>0</sub> ditandai konstanta penyesuai; [OK] semua ramalan berada dalam [18, 36] &deg;C; [OK] &Sigma;e = 0 dan b<sub>0</sub> + b<sub>1</sub>x&#772; = y&#772;. Latihan: butir mana yang gagal bila seseorang memakai model [18, 36] &deg;C untuk meramal pada 5 &deg;C? (Kunci: butir batas rentang / ekstrapolasi.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum regresi sederhana. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar kendali mutu penutup Bab 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum regresi sederhana untuk dipakai pada bab berikutnya, "Latihan menghitung garis". Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup bagian konseptual sebelum rangkaian latihan Bab 13 dan 14.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap selesai setelah mendapatkan angka b<sub>0</sub> dan b<sub>1</sub> dari kalkulator.</p>
   </details>
 
 </details>
@@ -2915,7 +2267,7 @@
 <details>
 <summary><h2>Bab 13: Latihan menghitung garis</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui soal data kecil; Soal data sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menghitung garis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan soal latihan berjenjang untuk menghitung persamaan garis kuadrat terkecil, SSE, dan galat baku sisaan pada data kecil, sedang, dan campuran.</p>
 
   <details>
   <summary><h3>A. Soal data kecil</h3></summary>
@@ -2923,41 +2275,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data kecil secara tepat dalam rangkaian latihan menghitung garis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal data kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih perhitungan cepat garis OLS, b<sub>1</sub>, b<sub>0</sub>, dan SSE pada dua himpunan data berukuran n = 4 dan n = 5 (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal data kecil dalam latihan menghitung garis</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Soal A1: data tren positif rapi (n = 4)</li>
+    <li>Soal A2: data tren negatif (n = 5)</li>
+    <li>Verifikasi wajib &Sigma;e = 0 dan b<sub>0</sub> + b<sub>1</sub>x&#772; = y&#772;</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal data kecil, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (soal data kecil) diurai lebih dulu, sebab kekeliruan pada latihan menghitung garis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gunakan metode deviasi ketika nilai rata-rata x&#772; dan y&#772; berupa bilangan bulat agar perhitungan lebih cepat dan minim salah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal data kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal data kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung x&#772;, y&#772;, S<sub>xx</sub>, S<sub>xy</sub>, S<sub>yy</sub>, b<sub>1</sub>, b<sub>0</sub>, SSE, dan s.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menghitung garis yang memuat soal data kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada soal data kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal data kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal data kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Soal A1: (1, 3), (2, 5), (3, 8), (4, 8). (Kunci: x&#772;=2,5, y&#772;=6, S<sub>xx</sub>=5, S<sub>xy</sub>=9, S<sub>yy</sub>=18, b<sub>1</sub>=1,8, b<sub>0</sub>=1,5, SSE=1,8, s=&radic;0,9&asymp;0,949.) Soal A2: (0, 10), (1, 8), (2, 7), (3, 4), (4, 1). (Kunci: x&#772;=2, y&#772;=6, S<sub>xx</sub>=10, S<sub>xy</sub>=&minus;22, S<sub>yy</sub>=50, b<sub>1</sub>=&minus;2,2, b<sub>0</sub>=10,4, SSE=1,6, s=&radic;(1,6/3)&asymp;0,730.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menghitung garis. Ruang subbab berikutnya ("Soal data sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan perhitungan inti OLS ukuran kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal data kecil meletakkan bekal bagi seluruh rangkaian latihan menghitung garis. Ke depan, hasilnya diteruskan ke "Soal data sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaplikasikan tabel kerja Bab 11.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi SSE dengan n &minus; 2 saat mencari s.</p>
   </details>
 
   <details>
@@ -2966,41 +2309,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data sedang secara tepat dalam rangkaian latihan menghitung garis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal data sedang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih ketelitian aritmetika pada himpunan data berukuran sedang (n = 8) menggunakan rumus jumlah mentah atau deviasi (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal data sedang dalam latihan menghitung garis</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengolah ringkasan jumlah n, &Sigma;x, &Sigma;y, &Sigma;x<sup>2</sup>, &Sigma;y<sup>2</sup>, &Sigma;xy</li>
+    <li>Menghindari pembulatan terlalu dini</li>
+    <li>Melakukan cek Cauchy-Schwarz</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal data sedang dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — soal data sedang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menghitung garis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada data berukuran sedang atau besar, soal sering menyajikan enam jumlah ringkasan agar fokus latihan berada pada ketepatan aljabar rumus OLS.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal data sedang bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal data sedang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ubah enam jumlah ringkasan menjadi S<sub>xx</sub>, S<sub>yy</sub>, dan S<sub>xy</sub> lebih dahulu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menghitung garis diambil kasus yang memuat soal data sedang, lalu soal data sedang dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal data sedang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal data sedang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Soal B1: diketahui n = 8, &Sigma;x = 40, &Sigma;y = 120, &Sigma;x<sup>2</sup> = 240, &Sigma;y<sup>2</sup> = 1900, &Sigma;xy = 660. Tentukan persamaan garis, SSE, dan s. (Kunci: x&#772;=5, y&#772;=15, S<sub>xx</sub>=240&minus;200=40, S<sub>yy</sub>=1900&minus;1800=100, S<sub>xy</sub>=660&minus;600=60; b<sub>1</sub>=60/40=1,5; b<sub>0</sub>=15&minus;7,5=7,5; SSE=100&minus;90=10; s=&radic;(10/6)&asymp;1,291.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menghitung garis. Ruang subbab sebelumnya ("Soal data kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan pengolahan ringkasan statistik ukuran sedang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data kecil" sebagai bekal masuk; tanpa bekal itu, soal data sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan menghitung garis dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan penguasaan rumus mentah Bab 11B.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangi n&middot;x&#772;<sup>2</sup> dengan memakai (&Sigma;x)<sup>2</sup> tanpa membagi n.</p>
   </details>
 
   <details>
@@ -3009,44 +2343,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan menghitung garis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengerjakan soal campuran yang melibatkan perubahan satuan peubah serta pemusatan data x* = x &minus; x&#772; (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan menghitung garis</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Konversi satuan X atau Y pada hasil OLS</li>
+    <li>Penulisan ulang persamaan ke bentuk terpusat</li>
+    <li>Perhitungan ramalan titik untuk satu nilai baru</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan menghitung garis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemahaman sifat penskalaan membuat Anda mampu menyesuaikan persamaan regresi saat satuan laporan berubah tanpa harus mengulang seluruh tabel dari nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan b<sub>1,baru</sub> = (k/m)b<sub>1</sub> dan hitung ulang b<sub>0,baru</sub> lewat titik pusat baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menghitung garis diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Soal C1: dari hasil Soal B1 (y&#770; = 7,5 + 1,5x, x&#772; = 5, y&#772; = 15), (a) tulis bentuk terpusat; (b) hitung ramalan di x = 7; (c) tulis persamaan baru bila Y digandakan 10 kali. (Kunci: (a) y&#770; = 15 + 1,5(x &minus; 5); (b) 18; (c) y&#770;<sub>baru</sub> = 75 + 15x.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menghitung garis. Ruang subbab sebelumnya ("Soal data sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan transformasi linier persamaan regresi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan menghitung garis dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggabungkan Bab 5C, 6C, dan 9A.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada soal campuran, kekeliruan khas pembaca adalah tertukar antara soal campuran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalikan b<sub>1</sub> dengan 10 tetapi lupa ikut mengalikan b<sub>0</sub> dengan 10.</p>
   </details>
 
   <details>
@@ -3055,44 +2377,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan menghitung garis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyajikan langkah pembahasan terperinci bagi Soal A2 dan B1 lengkap dengan cek integritas (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan menghitung garis</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Cek jumlah deviasi nol</li>
+    <li>Cek batas Cauchy-Schwarz S<sub>xy</sub><sup>2</sup> &le; S<sub>xx</sub>S<sub>yy</sub></li>
+    <li>Cek titik pusat (x&#772;, y&#772;)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menghitung garis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Membiasakan audit di setiap langkah pembahasan meminimalkan galat hitung berantai dari b<sub>1</sub> ke b<sub>0</sub> lalu ke SSE.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ikuti urutan tiga pos: hitung S, hitung b, lalu cek SSE dan identitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pembahasan Soal B1: S<sub>xx</sub> = 240 &minus; 8(5<sup>2</sup>) = 40; S<sub>yy</sub> = 1900 &minus; 8(15<sup>2</sup>) = 100; S<sub>xy</sub> = 660 &minus; 8(5)(15) = 60. Cek Cauchy-Schwarz: 60<sup>2</sup> = 3600 &le; 40 &times; 100 = 4000 (sah!). Maka b<sub>1</sub> = 1,5, b<sub>0</sub> = 7,5, cek b<sub>0</sub>+b<sub>1</sub>(5) = 15 = y&#772; (sah!), SSE = 100 &minus; 1,5(60) = 10 (sah!). Latihan: berapa persentase penurunan jumlah kuadrat (S<sub>yy</sub> &minus; SSE)/S<sub>yy</sub>? (Kunci: 90/100 = 90%, yang kelak disebut R<sup>2</sup> di Buku 20.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menghitung garis. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kunci audit langkah penuh atas soal Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Menyiapkan intuisi R<sup>2</sup> untuk Buku 20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan menghitung garis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melewatkan cek Cauchy-Schwarz saat membaca ringkasan jumlah.</p>
   </details>
 
   <details>
@@ -3101,44 +2411,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memasang garis secara tepat dalam rangkaian latihan menghitung garis. Pada akhir subbab, pembaca sanggup membedakan latihan memasang garis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menghitung garis.</p>
+  <p>Melatih penyesuaian garis pada data dengan tambahan satu pengamatan baru di pusat data (x&#772;, y&#772;) (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memasang garis dalam latihan menghitung garis</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menambah titik tepat di (x&#772;, y&#772;) tidak mengubah b<sub>1</sub> maupun b<sub>0</sub></li>
+    <li>Menambah titik di luar (x&#772;, y&#772;) tetapi tepat pada garis tetap menjaga garis</li>
+    <li>Dampak pada nilai s karena n bertambah 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memasang garis sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — latihan memasang garis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menghitung garis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika satu pengamatan baru jatuh tepat di atas garis dugaan (x<sub>0</sub>, y&#770;<sub>0</sub>), maka sisaannya 0 sehingga b<sub>0</sub>, b<sub>1</sub>, dan SSE tidak berubah sama sekali; namun galat baku s mengecil karena pembagi n &minus; 2 membesar!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memasang garis diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memasang garis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Evaluasi sisaan titik baru terhadap garis lama sebelum memutuskan menghitung ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memasang garis dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada latihan memasang garis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memasang garis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memasang garis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada Soal B1 (y&#770; = 7,5 + 1,5x, n = 8, SSE = 10, s = 1,291), bila ditambahkan titik ke-9 tepat di (7, 18), maka y&#770;(7) = 18 sehingga e<sub>9</sub> = 0! Garis tetap sama, SSE tetap 10, dan s baru = &radic;(10/7) &asymp; 1,195 (lebih kecil!). Latihan: apakah s berubah bila titik ke-9 adalah (7, 20)? (Kunci: ya, garis sedikit berubah dan SSE membesar.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menghitung garis. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat titik baru tepat di atas garis OLS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memasang garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memasang garis sebagai bahan mentahnya.</p>
+  <p>Memperdalam pemahaman struktur geometris OLS.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memasang garis rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan menghitung garis. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengulang semua hitungan padahal titik baru memiliki sisaan nol.</p>
   </details>
 
   <details>
@@ -3147,41 +2445,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian latihan menghitung garis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa kelima sisaan pada Soal A2 untuk memastikan jumlah nol dan ketepatan SSE (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam latihan menghitung garis</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Hitung e<sub>i</sub> untuk tiap titik A2</li>
+    <li>Pastikan &Sigma;e<sub>i</sub> = 0 dan &Sigma;x<sub>i</sub>e<sub>i</sub> = 0</li>
+    <li>Cocokkan &Sigma;e<sub>i</sub><sup>2</sup> dengan SSE = 1,6</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisaan dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menghitung garis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Verifikasi manual pada contoh kecil menumbuhkan kepekaan terhadap kesalahan tanda dan ketelitian desimal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisaan bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun daftar (x<sub>i</sub>, y<sub>i</sub>, y&#770;<sub>i</sub>, e<sub>i</sub>) dan jumlahkan kolom e<sub>i</sub> serta e<sub>i</sub><sup>2</sup>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menghitung garis diambil kasus yang memuat memeriksa sisaan, lalu memeriksa sisaan dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada Soal A2 (y&#770; = 10,4 &minus; 2,2x): (0, 10) &rarr; y&#770;=10,4, e=&minus;0,4; (1, 8) &rarr; y&#770;=8,2, e=&minus;0,2; (2, 7) &rarr; y&#770;=6,0, e=+1,0; (3, 4) &rarr; y&#770;=3,8, e=+0,2; (4, 1) &rarr; y&#770;=1,6, e=&minus;0,6. Cek: &Sigma;e = 0,0; &Sigma;e<sup>2</sup> = 0,16+0,04+1,00+0,04+0,36 = 1,60 = SSE! Latihan: cek &Sigma;x<sub>i</sub>e<sub>i</sub>. (Kunci: 0(&minus;0,4)+1(&minus;0,2)+2(1,0)+3(0,2)+4(&minus;0,6) = 0,0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menghitung garis. Ruang subbab sebelumnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit tuntas sisaan Soal A2.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memasang garis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan menghitung garis untuk dipakai pada bab berikutnya, "Latihan menafsirkan koefisien". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan menghitung garis dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 13 sebelum latihan interpretasi Bab 14.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sisaan nol di satu titik menandakan seluruh model tanpa galat.</p>
   </details>
 
 </details>
@@ -3189,7 +2478,7 @@
 <details>
 <summary><h2>Bab 14: Latihan menafsirkan koefisien</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui soal kemiringan; Soal intersep; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menafsirkan koefisien sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengasah keterampilan menulis tafsiran kemiringan dan intersep yang akurat, proporsional, dan terbebas dari klaim kausal berlebihan.</p>
 
   <details>
   <summary><h3>A. Soal kemiringan</h3></summary>
@@ -3197,41 +2486,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kemiringan secara tepat dalam rangkaian latihan menafsirkan koefisien. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal kemiringan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih menulis kalimat tafsiran kemiringan b<sub>1</sub> untuk berbagai konteks positif, negatif, dan bernilai kecil (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal kemiringan dalam latihan menafsirkan koefisien</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Konteks kesehatan: dosis vs tekanan darah</li>
+    <li>Konteks bisnis: iklan vs penjualan</li>
+    <li>Konteks teknik: umur mesin vs biaya perawatan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal kemiringan dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — soal kemiringan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menafsirkan koefisien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji mutu setiap kalimat tafsiran kemiringan memakai tiga cek: ada kata 'rata-rata/dugaan', menyebut '+1 satuan X lengkap', dan tidak mengklaim sebab-akibat jika observasional.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal kemiringan bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal kemiringan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tulis kalimat baku lalu periksa ketiga cek tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan menafsirkan koefisien diambil kasus yang memuat soal kemiringan, lalu soal kemiringan dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal kemiringan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal kemiringan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Soal: tafsirkan (1) b<sub>1</sub> = &minus;1,8 (umur kendaraan dalam tahun vs nilai jual dalam juta Rp); (2) b<sub>1</sub> = 4,2 (belanja iklan dalam juta Rp vs omzet dalam juta Rp). (Kunci: (1) setiap bertambah 1 tahun umur kendaraan, rata-rata nilai jual diperkirakan turun Rp1,8 juta; (2) setiap kenaikan Rp1 juta belanja iklan berasosiasi dengan kenaikan rata-rata omzet Rp4,2 juta.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menafsirkan koefisien. Ruang subbab berikutnya ("Soal intersep") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan penulisan kalimat tafsiran b<sub>1</sub> lintas bidang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kemiringan meletakkan bekal bagi seluruh rangkaian latihan menafsirkan koefisien. Ke depan, hasilnya diteruskan ke "Soal intersep", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan menafsirkan koefisien dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaplikasikan Bab 7A sampai 7D.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'pasti naik tepat Rp4,2 juta' tanpa kata rata-rata.</p>
   </details>
 
   <details>
@@ -3240,41 +2520,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal intersep secara tepat dalam rangkaian latihan menafsirkan koefisien. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal intersep tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih menilai apakah intersep b<sub>0</sub> bermakna fisis atau sekadar konstanta penyesuai pada tiga skenario berbeda (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal intersep dalam latihan menafsirkan koefisien</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Skenario 1: X = 0 masuk akal dan teramati</li>
+    <li>Skenario 2: X = 0 mustahil secara fisik</li>
+    <li>Skenario 3: X = 0 mungkin tetapi jauh di luar rentang data</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal intersep, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (soal intersep) diurai lebih dulu, sebab kekeliruan pada latihan menafsirkan koefisien umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kedua syarat makna praktis (logis secara fisik dan berada dalam/dekat rentang data) harus dipenuhi bersamaan agar b<sub>0</sub> boleh ditafsirkan secara substantif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal intersep.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal intersep, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tulis keputusan 'bermakna' atau 'hanya konstanta penyesuai' beserta satu kalimat alasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menafsirkan koefisien yang memuat soal intersep: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada soal intersep baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal intersep diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal intersep, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Soal: nilai kelayakan tafsir b<sub>0</sub> pada (1) X = jumlah jam parkir [0, 12] jam vs tarif parkir (b<sub>0</sub> = 3000 Rp); (2) X = ukuran sepatu [36, 45] vs tinggi badan (b<sub>0</sub> = 90 cm). (Kunci: (1) bermakna, rata-rata biaya dasar masuk parkir; (2) tidak bermakna karena ukuran sepatu 0 mustahil dan jauh di luar [36, 45].)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menafsirkan koefisien. Ruang subbab sebelumnya ("Soal kemiringan") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan penyaringan dua syarat makna praktis b<sub>0</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kemiringan" sebagai bekal masuk; tanpa bekal itu, soal intersep kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaplikasikan Bab 8A dan 8B.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan b<sub>0</sub> = 90 cm seolah orang berukuran sepatu nol memiliki tinggi 90 cm.</p>
   </details>
 
   <details>
@@ -3283,41 +2554,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan menafsirkan koefisien. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menafsirkan koefisien.</p>
+  <p>Mengerjakan soal campuran yang memadukan perubahan skala &Delta;X, penilaian intersep, dan kewajaran ramalan (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan menafsirkan koefisien</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung dampak kenaikan &Delta;X = 10 atau 50 satuan</li>
+    <li>Menandai ekstrapolasi vs interpolasi</li>
+    <li>Memperbaiki kalimat tafsiran yang keliru</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menafsirkan koefisien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kemampuan mengoreksi kalimat tafsiran yang terlalu berani atau melompat satuan adalah keterampilan kunci dalam membaca laporan statistik publik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uraikan setiap perbaikan menjadi: kesalahan semula dan versi revisi yang benar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Soal: perbaiki kalimat "Dari survei 40 rumah [60&ndash;200 m<sup>2</sup>], model y&#770; = &minus;150 + 12x juta Rp membuktikan bahwa merenovasi tambah 1 m<sup>2</sup> pasti menaikkan harga Rp12 juta dan tanah kosong bernilai &minus;Rp150 juta." (Kunci revisi: hapus klaim kausal 'membuktikan' dan 'pasti', gunakan 'berasosiasi dengan rata-rata perbedaan Rp12 juta', dan tandai &minus;150 hanya konstanta penyesuai di luar rentang [60, 200] m<sup>2</sup>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menafsirkan koefisien. Ruang subbab sebelumnya ("Soal intersep") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan penyuntingan dan perbaikan kalimat tafsiran statistik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal intersep" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Menguji seluruh kepekaan konsep Bab 7 sampai Bab 12.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan kata 'membuktikan' bertahan pada data survei observasional.</p>
   </details>
 
   <details>
@@ -3326,44 +2588,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan menafsirkan koefisien. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menafsirkan koefisien.</p>
+  <p>Menyajikan alasan ringkas di balik setiap kunci jawaban dan menunjukkan contoh kalimat yang tepat vs berlebihan (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan menafsirkan koefisien</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perbandingan kalimat sebelum dan sesudah revisi</li>
+    <li>Penjelasan peran perubahan &Delta;X</li>
+    <li>Batas ruang klaim kausal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menafsirkan koefisien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Membandingkan kalimat salah dan benar secara berdampingan mempercepat pembentukan kepekaan bahasa statistik baku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa apakah setiap revisi masih mempertahankan seluruh angka asli tanpa mengubah makna data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada soal revisi Bab 14C, angka tetap &minus;150 dan 12 (tidak ada data yang diubah); yang dikoreksi adalah klaim kausal, kepastian individual, dan tafsir b<sub>0</sub> di luar domain. Latihan: sebutkan taksiran selisih harga rata-rata untuk rumah yang lebih luas 15 m<sup>2</sup>. (Kunci: 15 &times; 12 = Rp180 juta.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menafsirkan koefisien. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan kontras kalimat tepat vs keliru.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Menutup rangkaian latihan Bab 14A sampai 14C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan menafsirkan koefisien. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengubah angka koefisien saat hanya diminta memperbaiki redaksi tafsir.</p>
   </details>
 
   <details>
@@ -3372,44 +2622,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian latihan menafsirkan koefisien. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengingat kembali bahwa kalimat tafsiran koefisien yang paling rapi pun harus didukung oleh pola sisaan yang wajar tanpa kelengkungan kuat (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam latihan menafsirkan koefisien</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Keterbatasan satu kemiringan pada data melengkung</li>
+    <li>Kewajiban cek ringkas nilai s dan |e<sub>max</sub>|</li>
+    <li>Rujukan ke uji formal di Buku 20</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisaan, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — memeriksa sisaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menafsirkan koefisien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika sisaan menunjukkan pola kurva U yang jelas, menafsirkan b<sub>1</sub> sebagai laju perubahan konstan dapat menyesatkan meski secara bahasa terdengar benar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tambahkan satu kalimat catatan mutu kecocokan (nilai s) di bawah tafsiran koefisien.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menafsirkan koefisien yang memuat memeriksa sisaan: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada memeriksa sisaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh penutup lengkap: "... dengan simpangan baku sisaan s = 1,30 ribu Rp pada rentang [1, 5] unit." Latihan: sebutkan buku mana yang membahas uji t kemiringan dan uji kenormalan sisaan. (Kunci: Buku 20.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menafsirkan koefisien. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kaitan antara kehati-hatian tafsir dan pemeriksaan sisaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan menafsirkan koefisien untuk dipakai pada bab berikutnya, "Soal cerita hubungan pupuk dan hasil". Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 14 sebelum soal cerita Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sisaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melupakan penyebutan galat baku s atau sebaran sisaan saat melapor.</p>
   </details>
 
 </details>
@@ -3417,7 +2655,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita hubungan pupuk dan hasil</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui membaca data; Memasang garis; Menafsirkan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita hubungan pupuk dan hasil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penerapan menyeluruh regresi linier sederhana pada satu soal cerita eksperimen pertanian mengenai dosis pupuk dan hasil panen.</p>
 
   <details>
   <summary><h3>A. Membaca data</h3></summary>
@@ -3425,41 +2663,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita hubungan pupuk dan hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengekstrak peubah penjelas X (dosis pupuk), respon Y (hasil panen), satuan, dan rentang pengamatan dari narasi soal (Wackerly et al., 2008, Bab 11).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita hubungan pupuk dan hasil</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Identifikasi desain data (eksperimen terkontrol pada petak sawah)</li>
+    <li>Menyusun pasangan (x<sub>i</sub>, y<sub>i</sub>)</li>
+    <li>Menghitung n, x&#772;, y&#772;, dan memeriksa tren awal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita hubungan pupuk dan hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Data eksperimen pertanian dengan pengacakan petak memberi dasar lebih kuat bagi interpretasi pengaruh dosis pupuk terhadap hasil panen di dalam rentang dosis yang diuji.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Salin data ke tabel kerja dan periksa apakah tren masih tampak linier.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Data 5 petak: dosis pupuk X (kg/ha) = (20, 40, 60, 80, 100) dan hasil gabah Y (ton/ha) = (4,2, 4,8, 5,5, 6,1, 6,4). Di sini n = 5, x&#772; = 60 kg/ha, y&#772; = 27,0/5 = 5,4 ton/ha. Rentang dosis: [20, 100] kg/ha. Latihan: apakah kenaikan Y tampak mulai melambat di dosis tinggi? (Kunci: ya sedikit, selisihnya +0,6, +0,7, +0,6, +0,3; masih cukup linier sebagai pendekatan awal namun perlu diwaspadai bila diekstrapolasi.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita hubungan pupuk dan hasil. Ruang subbab berikutnya ("Memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ekstraksi data dan pengamatan tren awal soal cerita pertanian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita hubungan pupuk dan hasil. Ke depan, hasilnya diteruskan ke "Memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
+  <p>Menyiapkan input hitungan untuk Bab 15B.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan satuan kg/ha vs ton/ha saat mencatat data.</p>
   </details>
 
   <details>
@@ -3468,44 +2697,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memasang garis secara tepat dalam rangkaian soal cerita hubungan pupuk dan hasil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memasang garis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung persamaan garis kuadrat terkecil, SSE, dan galat baku s untuk data pupuk dan hasil panen Bab 15A (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memasang garis dalam soal cerita hubungan pupuk dan hasil</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menghitung S<sub>xx</sub>, S<sub>yy</sub>, dan S<sub>xy</sub> memakai deviasi</li>
+    <li>Menentukan b<sub>1</sub> dan b<sub>0</sub></li>
+    <li>Verifikasi b<sub>0</sub> + b<sub>1</sub>x&#772; = y&#772; dan hitung SSE</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memasang garis, dibaca persis dalam pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Unsur istilah yang menyusunnya (memasang garis) diurai lebih dulu, sebab kekeliruan pada soal cerita hubungan pupuk dan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Penggunaan deviasi (x<sub>i</sub> &minus; 60) sangat rapi pada dosis kelipatan 20: (&minus;40, &minus;20, 0, 20, 40).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memasang garis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memasang garis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selesaikan tabel deviasi, hitung b<sub>1</sub> dan b<sub>0</sub>, lalu cek Cauchy-Schwarz.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita hubungan pupuk dan hasil yang memuat memasang garis: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada memasang garis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memasang garis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memasang garis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Deviasi x: (&minus;40, &minus;20, 0, 20, 40) &rarr; S<sub>xx</sub> = 1600+400+0+400+1600 = 4000. Deviasi y: (&minus;1,2, &minus;0,6, 0,1, 0,7, 1,0) &rarr; S<sub>yy</sub> = 1,44+0,36+0,01+0,49+1,00 = 3,30. Hasil kali: (48, 12, 0, 14, 40) &rarr; S<sub>xy</sub> = 114. Maka b<sub>1</sub> = 114/4000 = 0,0285 ton/kg; b<sub>0</sub> = 5,4 &minus; 0,0285(60) = 5,4 &minus; 1,71 = 3,69 ton/ha; SSE = 3,30 &minus; 0,0285(114) = 3,30 &minus; 3,249 = 0,051; s = &radic;(0,051/3) = &radic;0,017 &asymp; 0,130 ton/ha. Latihan: cek y&#770;(60). (Kunci: 3,69 + 1,71 = 5,40 ton/ha = y&#772;.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita hubungan pupuk dan hasil. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menafsirkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan penuh garis OLS pada soal cerita pupuk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, memasang garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaplikasikan metode Bab 5, 6, dan 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memasang garis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Salah meletakkan koma desimal pada 114/4000 (menulis 0,285 alih-alih 0,0285).</p>
   </details>
 
   <details>
@@ -3514,44 +2731,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan secara tepat dalam rangkaian soal cerita hubungan pupuk dan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menafsirkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menafsirkan kemiringan b<sub>1</sub> dalam perubahan realistis (+10 atau +20 kg/ha) serta menilai kelayakan tafsir intersep b<sub>0</sub> (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menafsirkan dalam soal cerita hubungan pupuk dan hasil</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Tafsiran per +1 kg/ha dan per +20 kg/ha pupuk</li>
+    <li>Evaluasi batas tafsir b<sub>0</sub> = 3,69 ton/ha (dosis 0 di luar [20, 100])</li>
+    <li>Catatan agronomis kejenuhan dosis tinggi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menafsirkan sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — menafsirkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita hubungan pupuk dan hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dalam konteks pertanian, perubahan +20 kg/ha jauh lebih mudah dipahami petani dibanding +1 kg/ha.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menafsirkan diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menafsirkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan b<sub>1</sub> dengan &Delta;X = 20 kg/ha dan beri catatan status untuk b<sub>0</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menafsirkan dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada menafsirkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menafsirkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menafsirkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Setiap tambahan 20 kg/ha pupuk pada rentang [20, 100] kg/ha diperkirakan meningkatkan rata-rata hasil gabah sebesar 20 &times; 0,0285 = 0,57 ton/ha (570 kg/ha). Intersep 3,69 ton/ha berperan sebagai konstanta penyesuai garis (dosis 0 kg/ha berada di luar rentang uji [20, 100]). Latihan: hitung ramalan untuk dosis 70 kg/ha. (Kunci: 3,69 + 0,0285(70) = 5,685 ton/ha.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita hubungan pupuk dan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memasang garis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerjemahan koefisien regresi ke bahasa penyuluhan pertanian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memasang garis" sebagai bekal masuk; tanpa bekal itu, menafsirkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menafsirkan sebagai bahan mentahnya.</p>
+  <p>Menggabungkan Bab 7B dan Bab 8A pada data nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menafsirkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita hubungan pupuk dan hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjamin hasil akan terus naik 0,57 ton/ha meski dosis didorong ke 500 kg/ha.</p>
   </details>
 
   <details>
@@ -3560,41 +2765,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita hubungan pupuk dan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun simpulan operasional yang memadukan taksiran hasil, ketepatan s, dan peringatan bahaya ekstrapolasi dosis ekstrem (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita hubungan pupuk dan hasil</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ringkasan model y&#770; = 3,69 + 0,0285x pada [20, 100] kg/ha</li>
+    <li>Sebutkan galat baku tipikal s = 0,130 ton/ha</li>
+    <li>Peringatan agronomi: gejala melambat di dosis tinggi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita hubungan pupuk dan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Simpulan operasional yang jujur menyebutkan baik manfaat dosis pupuk maupun batas atas rentang pengujian di mana respon tanaman mulai melandai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Rangkai menjadi satu paragraf ringkas berisi persamaan, makna praktis, nilai s, dan batas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Simpulan contoh: "Model y&#770; = 3,69 + 0,0285x cocok rapat pada data uji (s = 0,130 ton/ha) dan menunjukkan rata-rata kenaikan 0,57 ton/ha per tambahan 20 kg/ha pupuk dalam rentang 20&ndash;100 kg/ha. Jangan mengekstrapolasi jauh di atas 100 kg/ha karena tambahan hasil mulai melambat dan tanaman dapat mengalami kejenuhan." Latihan: bandingkan ramalan 100 kg/ha dengan data aktualnya. (Kunci: y&#770;(100) = 6,54 vs aktual 6,40, sisaan &minus;0,14 ton/ha.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita hubungan pupuk dan hasil. Ruang subbab sebelumnya ("Menafsirkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penarikan simpulan praktis soal cerita eksperimen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menyiapkan narasi laporan Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan catatan perlambatan hasil di ujung dosis 100 kg/ha.</p>
   </details>
 
   <details>
@@ -3603,41 +2799,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita hubungan pupuk dan hasil. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita hubungan pupuk dan hasil.</p>
+  <p>Mendokumentasikan hasil lengkap analisis dosis pupuk dalam format arsip empat baris beserta daftar sisaan (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam soal cerita hubungan pupuk dan hasil</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Arsip: X, Y, n, rentang</li>
+    <li>Arsip: persamaan garis, S<sub>xx</sub>, S<sub>yy</sub>, S<sub>xy</sub>, SSE, s</li>
+    <li>Arsip: sisaan per petak sebagai cek nol</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita hubungan pupuk dan hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pencatatan lengkap memudahkan peneliti pertanian menggabungkan hasil ini dengan percobaan musim berikutnya atau uji inferensi di Buku 20.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan &Sigma;e<sub>i</sub> = 0 tertera pada catatan akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita hubungan pupuk dan hasil diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Sisaan 5 petak: (20: &minus;0,06), (40: &minus;0,03), (60: +0,10), (80: +0,13), (100: &minus;0,14). Cek: &Sigma;e = 0,00; &Sigma;e<sup>2</sup> = 0,0036+0,0009+0,0100+0,0169+0,0196 = 0,0510 = SSE! Latihan: perhatikan pola tanda (&minus;, &minus;, +, +, &minus;); apa maknanya secara visual? (Kunci: titik tengah sedikit di atas garis dan kedua ujung sedikit di bawah, tanda awal lengkungan lembut.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita hubungan pupuk dan hasil. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Arsip audit lengkap soal cerita Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita hubungan pupuk dan hasil untuk dipakai pada bab berikutnya, "Menaksir nilai ramalan". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan soal cerita hubungan pupuk dan hasil dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 15 sebelum pembahasan taksiran ramalan Bab 16.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan cek penjumlahan sisaan pada akhir soal cerita.</p>
   </details>
 
 </details>
@@ -3645,7 +2832,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir nilai ramalan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir nilai ramalan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penaksiran cepat kewajaran nilai ramalan y-topi(x0) dengan membandingkannya terhadap interpolasi linier lokal, rata-rata, dan batas fisis.</p>
 
   <details>
   <summary><h3>A. Contoh pembanding</h3></summary>
@@ -3653,41 +2840,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir nilai ramalan. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai ramalan.</p>
+  <p>Membandingkan tiga cara menaksir respon di x<sub>0</sub>: rata-rata umum y&#772;, interpolasi dua titik tetangga, dan ramalan garis OLS (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir nilai ramalan</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Taksiran naif: y&#772; (mengabaikan X)</li>
+    <li>Taksiran lokal: rata-rata/interpolasi dua titik tetangga</li>
+    <li>Taksiran global linier: y&#770; = b<sub>0</sub> + b<sub>1</sub>x<sub>0</sub></li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir nilai ramalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Membandingkan ramalan garis OLS terhadap rata-rata umum y&#772; dan dua titik tetangga langsung memperlihatkan apakah garis kita seimbang dan mengurangi galat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung ketiga angka taksiran untuk satu nilai x<sub>0</sub> yang sama lalu bandingkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai ramalan yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada data pupuk Bab 15 (x&#772;=60, y&#772;=5,40), tinjau x<sub>0</sub> = 70 kg/ha. Rata-rata umum memberi 5,40; titik tengah tetangga (60, 5,5) dan (80, 6,1) memberi 5,80; garis OLS memberi 5,685 ton/ha (lebih halus karena memanfaatkan seluruh 5 petak!). Latihan: bandingkan pada x<sub>0</sub> = 30 kg/ha. (Kunci: rata-rata umum 5,40; titik tengah (4,2+4,8)/2 = 4,50; OLS = 4,545 ton/ha.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir nilai ramalan. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan tiga pendekatan penaksiran nilai respon.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir nilai ramalan. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas Bab 9E dengan pembanding tetangga lokal.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap satu pasangan titik tetangga lebih andal daripada garis OLS dari seluruh contoh.</p>
   </details>
 
   <details>
@@ -3696,41 +2874,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir nilai ramalan. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai ramalan.</p>
+  <p>Memeriksa apakah selisih antara ramalan OLS dan titik tetangga masih berada dalam kisaran &plusmn;2s (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir nilai ramalan</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hitung selisih |y&#770;(x<sub>0</sub>) &minus; y<sub>tetangga</sub>|</li>
+    <li>Bandingkan terhadap skala simpangan baku sisaan s</li>
+    <li>Deteksi bila ada loncatan tidak wajar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir nilai ramalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika sebuah ramalan OLS di dalam rentang data berbeda lebih dari 2s&ndash;3s dari titik data yang berdekatan di sumbu X, itu sinyal kuat bahwa hubungan sebenarnya tidak linier atau terdapat pencilan besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan selisih terhadap 2s sebagai saringan kewajaran cepat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai ramalan yang memuat memeriksa kewajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada memeriksa kewajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada Bab 16A (s = 0,130, jadi 2s = 0,260): di x<sub>0</sub> = 70, selisih |5,685 &minus; 5,80| = 0,115 &lt; 0,260 (sangat wajar!). Latihan: cek selisih pada x<sub>0</sub> = 30 (|4,545 &minus; 4,50|). (Kunci: 0,045 &lt; 0,260, sangat wajar!)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir nilai ramalan. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Saringan kuantitatif berbasis kelipatan galat baku sisaan s.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 10C dengan audit ramalan.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menilai kewajaran selisih ramalan tanpa membandingkannya dengan skala s.</p>
   </details>
 
   <details>
@@ -3739,44 +2908,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir nilai ramalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyimpulkan tingkat kepercayaan kualitatif ramalan dengan membedakan prediksi rata-rata kelompok dari prediksi satu pengamatan baru (Kutner et al., 2005, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir nilai ramalan</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Ramalan titik keduanya bernilai sama y&#770;<sub>0</sub></li>
+    <li>Sebaran pengamatan individu lebih lebar daripada rata-rata</li>
+    <li>Taksiran kasar individu berada di kisaran y&#770;<sub>0</sub> &plusmn; 2s (pendekatan awal)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir nilai ramalan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Meskipun nilai dugaan titiknya identik, satu pengamatan individu baru selalu lebih bervariasi daripada nilai rata-rata banyak pengamatan pada x<sub>0</sub> yang sama. Rumus selang eksak memakai distribusi t dibahas di Buku 20.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu nyatakan jelas apakah angka ditujukan untuk rata-rata atau satu kasus tunggal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada model pupuk (x<sub>0</sub> = 70 kg/ha, y&#770; = 5,685, s = 0,130), perkiraan rata-rata sangat dekat di 5,69 ton/ha, sedangkan hasil satu petak tunggal masih wajar meleset sekitar &plusmn;0,26 ton/ha (kira-kira 5,4&ndash;5,9 ton/ha). Latihan: mana yang lebih sempit selangnya nanti di Buku 20? (Kunci: selang kepercayaan rata-rata.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir nilai ramalan. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembedaan praktis antara taksiran rata-rata dan taksiran individu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menjembatani Buku 19 ke selang ramalan Buku 20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir nilai ramalan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyatakan hasil satu pengamatan baru pasti tepat sama dengan rata-rata dugaannya.</p>
   </details>
 
   <details>
@@ -3785,41 +2942,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir nilai ramalan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir nilai ramalan.</p>
+  <p>Mendokumentasikan tabel kecil ramalan untuk beberapa nilai x<sub>0</sub> penting beserta label interpolasi/ekstrapolasi dan catatan &plusmn;2s kasar (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir nilai ramalan</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Daftar nilai x<sub>0</sub> yang relevan bagi pengambil keputusan</li>
+    <li>Nilai y&#770;(x<sub>0</sub>) dan status cakupan</li>
+    <li>Catatan bahwa selang formal t dihitung di Buku 20</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai ramalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menyajikan ramalan untuk 3 sampai 5 skenario nilai x<sub>0</sub> memudahkan pembaca melihat sensitivitas hasil tanpa harus menghitung sendiri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun dalam tabel ringkas tiga kolom: x<sub>0</sub>, y&#770;<sub>0</sub>, dan status.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai ramalan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tabel pupuk: 30 kg/ha &rarr; 4,55 ton/ha (interpolasi); 60 kg/ha &rarr; 5,40 ton/ha (pusat data); 90 kg/ha &rarr; 6,26 ton/ha (interpolasi); 130 kg/ha &rarr; 7,40 ton/ha (ekstrapolasi, berisiko!). Latihan: beri catatan singkat untuk baris 130 kg/ha. (Kunci: di luar [20, 100], rawan meleset akibat kejenuhan tanaman.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir nilai ramalan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format penyajian tabel skenario ramalan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memasang garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir nilai ramalan dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendukung pelaporan Bab 17 dan Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan nilai ekstrapolasi tanpa pemisahan label dari interpolasi.</p>
   </details>
 
   <details>
@@ -3828,41 +2976,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memasang garis secara tepat dalam rangkaian menaksir nilai ramalan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memasang garis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih membandingkan keakuratan ramalan garis OLS terhadap dua titik sampel baru (validasi sederhana di luar data latih) (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan memasang garis dalam menaksir nilai ramalan</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Hitung galat ramalan e<sub>baru</sub> = y<sub>baru</sub> &minus; y&#770;(x<sub>baru</sub>)</li>
+    <li>Bandingkan |e<sub>baru</sub>| terhadap s data awal</li>
+    <li>Nilai apakah model tetap layak dipakai</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memasang garis dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — latihan memasang garis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir nilai ramalan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menguji persamaan garis pada beberapa pengamatan baru yang tidak dipakai saat menghitung b<sub>0</sub> dan b<sub>1</sub> adalah cara paling jujur mengukur daya ramal nyata model.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memasang garis bertumpu pada pakem cabang ini: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memasang garis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Substitusikan x<sub>baru</sub> ke garis lama lalu hitung selisihnya terhadap y<sub>baru</sub> aktual.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir nilai ramalan diambil kasus yang memuat latihan memasang garis, lalu latihan memasang garis dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memasang garis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memasang garis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Misal musim tanam berikutnya diuji dua petak baru: (50, 5,20) dan (90, 6,15). Model Bab 15 memberi y&#770;(50) = 5,115 (e = +0,085) dan y&#770;(90) = 6,255 (e = &minus;0,105). Keduanya lebih kecil dari s = 0,130! Latihan: apakah model lolos uji validasi awal ini? (Kunci: ya, kedua galat baru lebih kecil dari 1s.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai ramalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan evaluasi galat pada data baru (holdout intuition).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memasang garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir nilai ramalan dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup latihan ramalan sebelum masuk ke kebijakan Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menilai keandalan ramalan semata-mata dari kecocokan pada data yang sama.</p>
   </details>
 
   <details>
@@ -3871,44 +3010,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian menaksir nilai ramalan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sisaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa apakah pola sisaan di ujung rentang data memberi sinyal bahwa ramalan di dekat batas atas atau bawah cenderung meleset satu arah (Montgomery et al., 2021, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam menaksir nilai ramalan</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Amati tanda sisaan pada dua titik terkecil dan dua titik terbesar</li>
+    <li>Bila sama-sama negatif di ujung kanan, ramalan tepi cenderung terlalu tinggi</li>
+    <li>Sarankan pembaruan data atau model lengkung bila bias bertahan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sisaan, dibaca persis dalam pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir nilai ramalan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sinyal sisaan di tepi rentang sangat berharga karena kesalahan ekstrapolasi paling cepat terjadi tepat di luar tepi data.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sisaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sisaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa tanda e<sub>1</sub>, e<sub>2</sub> serta e<sub>n&minus;1</sub>, e<sub>n</sub> secara khusus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir nilai ramalan yang memuat memeriksa sisaan: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada memeriksa sisaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sisaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sisaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada data pupuk Bab 15E, sisaan paling kanan (x = 100) bernilai &minus;0,14 (data di bawah garis), dan pada petak uji baru x = 90 juga bernilai &minus;0,105 (di bawah garis!). Kedua sinyal selaras bahwa garis sedikit menaksir terlalu tinggi di dosis atas. Latihan: apa implikasinya bagi ramalan di 120 kg/ha? (Kunci: kemungkinan besar akan terlalu optimistis / lebih tinggi dari hasil nyata.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir nilai ramalan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memasang garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembacaan sinyal bias tepi dari sisaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memasang garis" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir nilai ramalan untuk dipakai pada bab berikutnya, "Regresi dan kebijakan sederhana". Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Bab 16 dengan kehati-hatian ramalan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sisaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan tanda sisaan negatif beruntun di ujung atas data.</p>
   </details>
 
 </details>
@@ -3916,7 +3043,7 @@
 <details>
 <summary><h2>Bab 17: Regresi dan kebijakan sederhana</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan regresi dan kebijakan sederhana sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas bagaimana persamaan regresi linier sederhana dipakai secara bijak untuk mendukung keputusan operasional tanpa melampaui batas bukti statistik.</p>
 
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
@@ -3924,41 +3051,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian regresi dan kebijakan sederhana. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan kemiringan b<sub>1</sub> untuk memperkirakan dampak biaya-manfaat sederhana dari perubahan satu peubah kendali (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam regresi dan kebijakan sederhana</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung tambahan hasil per +&Delta;X dari b<sub>1</sub>&Delta;X</li>
+    <li>Membandingkan nilai manfaat tambahan terhadap biaya tambahan</li>
+    <li>Menjaga perubahan &Delta;X tetap di dalam rentang data</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di regresi dan kebijakan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dalam analisis kebijakan sederhana, kemiringan b<sub>1</sub> memberikan taksiran efek marjinal: berapa rata-rata tambahan Y jika masukan X digeser sebesar satu satuan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kalikan perubahan hasil b<sub>1</sub>&Delta;X dengan harga jual Y, lalu bandingkan dengan biaya X.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang regresi dan kebijakan sederhana yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada data pupuk Bab 15 (b<sub>1</sub> = 0,0285 ton/kg gabah): jika harga gabah Rp6.000/kg (Rp6 juta/ton) dan harga pupuk Rp15.000/kg, maka tambahan 1 kg pupuk memberi tambahan pendapatan kotor rata-rata 0,0285 &times; Rp6.000.000 = Rp171.000 dibanding biaya Rp15.000 (sangat menguntungkan dalam rentang 20&ndash;100 kg/ha!). Latihan: bagaimana bila harga gabah turun jadi Rp500/kg? (Kunci: tambahan pendapatan hanya Rp14.250 &lt; biaya Rp15.000, tidak menguntungkan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini regresi dan kebijakan sederhana dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan marjinal b<sub>1</sub> untuk hitungan biaya-manfaat dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian regresi dan kebijakan sederhana. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 7 dan Bab 15 ke pengambilan keputusan nyata.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rumus keuntungan linier ini untuk mendorong pemupukan tak terbatas di atas 100 kg/ha.</p>
   </details>
 
   <details>
@@ -3967,44 +3085,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian regresi dan kebijakan sederhana. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa apakah keputusan kebijakan berbasis regresi melibatkan asumsi kausal yang belum teruji atau pengabaian peubah perancu (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam regresi dan kebijakan sederhana</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Uji apakah data berasal dari eksperimen acak atau survei</li>
+    <li>Identifikasi faktor luar lain yang ikut memengaruhi Y</li>
+    <li>Menilai kebutuhan regresi berganda (Buku 21)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada regresi dan kebijakan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kebijakan nyata yang mengubah X hanya akan menghasilkan efek mendekati b<sub>1</sub> bila perubahan tersebut memang kausal dan tidak tercampur pengaruh faktor lain yang berubah bersamaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tulis daftar minimal dua faktor lain yang tidak ada dalam model sederhana.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika sebuah toko mendapati regresi belanja iklan vs omzet menunjukkan b<sub>1</sub> positif pada data masa lalu, perlu diperiksa apakah iklan selalu dinaikkan tepat saat musim lebaran (peubah perancu musim!). Latihan: buku mana yang membahas memasukkan beberapa faktor penjelas sekaligus? (Kunci: Buku 21 tentang regresi linier berganda.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam regresi dan kebijakan sederhana. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit kelemahan kebijakan dari faktor luar yang diabaikan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Memberi jembatan logis menuju Buku 21.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam regresi dan kebijakan sederhana. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjadikan koefisien b<sub>1</sub> dari data observasional sebagai jaminan hasil kebijakan tanpa uji coba.</p>
   </details>
 
   <details>
@@ -4013,41 +3119,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian regresi dan kebijakan sederhana. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan rekomendasi kebijakan bertahap (pilot kecil di dalam rentang data) beserta tolok ukur evaluasi (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam regresi dan kebijakan sederhana</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rekomendasi tidak melompat ke luar rentang data</li>
+    <li>Cantumkan perkiraan ketidakpastian s atau kisaran &plusmn;2s</li>
+    <li>Tetapkan langkah evaluasi pasca-uji coba</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada regresi dan kebijakan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rekomendasi yang matang selalu mengusulkan pergeseran kecil dalam rentang teruji, disertai evaluasi hasil aktual sebelum memperluas kebijakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tutup rekomendasi dengan target terukur dan tanggal peninjauan ulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh rekomendasi: "Uji kenaikan dosis pupuk dari 60 ke 80 kg/ha pada sebagian lahan dulu; proyeksi rata-rata tambahan gabah ialah +0,57 ton/ha (s = 0,130 ton/ha). Bandingkan hasil panen aktual terhadap proyeksi sebelum menaikkan ke 100 kg/ha." Latihan: sebutkan batas atas aman dari data uji. (Kunci: 100 kg/ha.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam regresi dan kebijakan sederhana. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perumusan kebijakan berbasis bukti yang berhati-hati.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menguatkan Bab 17A dan Bab 17B.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyarankan lonjakan kebijakan ekstrem berbasis ekstrapolasi satu garis.</p>
   </details>
 
   <details>
@@ -4056,41 +3153,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian regresi dan kebijakan sederhana. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam regresi dan kebijakan sederhana.</p>
+  <p>Mendokumentasikan asumsi ekonomi/operasional, nilai b<sub>1</sub> yang dipakai, risiko utama, dan rencana pemantauan dalam ringkasan satu halaman (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam regresi dan kebijakan sederhana</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Persamaan dan rentang data rujukan</li>
+    <li>Asumsi harga/biaya yang dipakai</li>
+    <li>Daftar risiko (ekstrapolasi, perancu, kejenuhan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di regresi dan kebijakan sederhana, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Memisahkan angka statistik (b<sub>1</sub> = 0,0285) dari asumsi harga (Rp6 juta/ton) membuat laporan mudah diperbarui saat harga pasar berubah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tulis blok asumsi terpisah dari blok persamaan regresi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang regresi dan kebijakan sederhana yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Catatan contoh: Model: y&#770; = 3,69 + 0,0285x [20, 100]; Asumsi harga: gabah Rp6.000/kg, pupuk Rp15.000/kg; Risiko: perlambatan hasil di atas 100 kg/ha dan faktor cuaca. Latihan: mengapa cuaca tetap masuk daftar risiko? (Kunci: karena cuaca memengaruhi sisaan &epsilon; dan bisa menggeser hasil panen aktual.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam regresi dan kebijakan sederhana. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa sisaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar pemisahan fakta model dan asumsi keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan format pelaporan proyek Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur asumsi harga langsung ke dalam teks koefisien tanpa menandainya.</p>
   </details>
 
   <details>
@@ -4099,41 +3187,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisaan secara tepat dalam rangkaian regresi dan kebijakan sederhana. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam regresi dan kebijakan sederhana.</p>
+  <p>Memeriksa apakah ada kasus khusus (outlier positif atau negatif) yang berpotensi mengubah keputusan kebijakan secara sepihak (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sisaan dalam regresi dan kebijakan sederhana</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Periksa sisaan pengamatan yang berbiaya atau berdampak besar</li>
+    <li>Uji apakah satu titik menggeser tanda b<sub>1</sub></li>
+    <li>Catat ketahanan rekomendasi terhadap variasi data</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisaan sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (memeriksa sisaan) diurai lebih dulu, sebab kekeliruan pada regresi dan kebijakan sederhana umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keputusan kebijakan bernilai besar tidak boleh bertumpu pada kemiringan garis yang hanya muncul karena satu titik pencilan ekstrem.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisaan diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan nilai b<sub>1</sub> dengan dan tanpa titik bersisaan terbesar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisaan dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada memeriksa sisaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika pada analisis pelatihan karyawan, satu cabang ekstrem menaikkan b<sub>1</sub> dari 0,1 menjadi 1,5, kebijakan pelatihan menyeluruh berisiko merugi! Pastikan cek sensitivitas dilakukan sebelum memutuskan. Latihan: apa tindakan tepat bila ada titik ekstrem? (Kunci: selidiki penyebabnya dan laporkan hasil dengan serta tanpa titik itu.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam regresi dan kebijakan sederhana. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji ketahanan keputusan terhadap pengamatan ekstrem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa sisaan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal regresi dan kebijakan sederhana untuk dipakai pada bab berikutnya, "Kajian kasus hubungan suhu dan pemakaian listrik". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisaan sebagai bahan mentahnya.</p>
+  <p>Menutup Bab 17 sebelum kajian kasus penutup Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menjalankan keputusan anggaran besar tanpa mengecek apakah b<sub>1</sub> stabil.</p>
   </details>
 
 </details>
@@ -4141,7 +3220,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus hubungan suhu dan pemakaian listrik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus hubungan suhu dan pemakaian listrik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini memadukan seluruh alur kerja Buku 19 (eksplorasi, tabel hitung, OLS, tafsir, ramalan, sisaan, dan laporan) pada kasus nyata hubungan suhu harian dan pemakaian listrik.</p>
 
   <details>
   <summary><h3>A. Membaca data</h3></summary>
@@ -4149,41 +3228,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus hubungan suhu dan pemakaian listrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun data kasus suhu harian (X, &deg;C) vs pemakaian listrik (Y, kWh), menentukan peran peubah, dan memeriksa tren awal (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus hubungan suhu dan pemakaian listrik</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menetapkan X = suhu harian rata-rata (&deg;C), Y = pemakaian listrik (kWh)</li>
+    <li>Memeriksa rentang data [20, 35] &deg;C dan n = 6</li>
+    <li>Mengecek kewajaran arah hubungan positif (beban pendingin AC)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus hubungan suhu dan pemakaian listrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Di wilayah beriklim tropis, kenaikan suhu harian biasanya menaikkan pemakaian listrik akibat peningkatan kerja pendingin ruangan (AC).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat seluruh 6 pasangan data, hitung x&#772; dan y&#772;, lalu periksa kenaikan &Delta;y/&Delta;x.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Data 6 hari: (20, 42), (23, 49), (26, 54), (29, 62), (32, 69), (35, 78). Di sini n = 6, &Sigma;x = 165 &rarr; x&#772; = 27,5 &deg;C; &Sigma;y = 354 &rarr; y&#772; = 59,0 kWh. Kenaikan per +3 &deg;C ialah (+7, +5, +8, +7, +9), sangat konsisten dan linier! Latihan: sebutkan satuan kemiringan b<sub>1</sub> untuk kasus ini. (Kunci: kWh/&deg;C.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus hubungan suhu dan pemakaian listrik. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tahap pembacaan dan validasi awal data kajian kasus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus hubungan suhu dan pemakaian listrik. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
+  <p>Mengintegrasikan Bab 1 sampai Bab 3.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menukar suhu menjadi Y dan listrik menjadi X padahal tujuannya meramal beban listrik dari prakiraan suhu.</p>
   </details>
 
   <details>
@@ -4192,44 +3262,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus hubungan suhu dan pemakaian listrik. Pada akhir subbab, pembaca sanggup membedakan menghitung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus hubungan suhu dan pemakaian listrik.</p>
+  <p>Menjalankan perhitungan tabel regresi lengkap untuk memperoleh S<sub>xx</sub>, S<sub>yy</sub>, S<sub>xy</sub>, b<sub>1</sub>, b<sub>0</sub>, SSE, s, dan daftar sisaan (Kutner et al., 2005, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam kajian kasus hubungan suhu dan pemakaian listrik</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Gunakan deviasi (x<sub>i</sub> &minus; 27,5) dan (y<sub>i</sub> &minus; 59,0)</li>
+    <li>Verifikasi Cauchy-Schwarz dan b<sub>0</sub> + b<sub>1</sub>x&#772; = y&#772;</li>
+    <li>Hitung semua 6 sisaan e<sub>i</sub> dan pastikan &Sigma;e<sub>i</sub> = 0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus hubungan suhu dan pemakaian listrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Perhitungan kasus penuh menguji seluruh disiplin numerik dari Bab 4 hingga Bab 11.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung dengan ketelitian penuh lalu verifikasi ulang SSE = S<sub>yy</sub> &minus; b<sub>1</sub>S<sub>xy</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus hubungan suhu dan pemakaian listrik yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Deviasi x: (&minus;7,5, &minus;4,5, &minus;1,5, 1,5, 4,5, 7,5) &rarr; S<sub>xx</sub> = 2(56,25 + 20,25 + 2,25) = 157,5. Deviasi y: (&minus;17, &minus;10, &minus;5, 3, 10, 19) &rarr; S<sub>yy</sub> = 289+100+25+9+100+361 = 884. Hasil kali: (127,5, 45,0, 7,5, 4,5, 45,0, 142,5) &rarr; S<sub>xy</sub> = 372,0. Cek Cauchy-Schwarz: 372<sup>2</sup> = 138.384 &le; 157,5 &times; 884 = 139.230 (sah!). Maka b<sub>1</sub> = 372 / 157,5 &asymp; 2,3619 kWh/&deg;C; b<sub>0</sub> = 59,0 &minus; (2,3619)(27,5) &asymp; 59,0 &minus; 64,9524 = &minus;5,9524 kWh; SSE = 884 &minus; (372)(372/157,5) = 884 &minus; 878,6286 = 5,3714; s = &radic;(5,3714/4) &asymp; 1,1588 kWh. Latihan: cek y&#770;(27,5). (Kunci: &minus;5,9524 + 64,9524 = 59,00 kWh.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus hubungan suhu dan pemakaian listrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Eksekusi penuh metode kuadrat terkecil pada kajian kasus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan Bab 4, 5, 6, 10, dan 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membulatkan b<sub>1</sub> menjadi 2,4 sebelum menghitung b<sub>0</sub> dan SSE.</p>
   </details>
 
   <details>
@@ -4238,44 +3296,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus hubungan suhu dan pemakaian listrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menafsirkan koefisien b<sub>1</sub>, status intersep b<sub>0</sub>, nilai s, serta menghitung ramalan untuk dua skenario suhu baru (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus hubungan suhu dan pemakaian listrik</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Tafsiran b<sub>1</sub> per +1 &deg;C dan per +5 &deg;C</li>
+    <li>Status b<sub>0</sub> = &minus;5,95 kWh (di luar cakupan [20, 35] &deg;C)</li>
+    <li>Ramalan interpolasi (30 &deg;C) dan peringatan ekstrapolasi (42 &deg;C)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus hubungan suhu dan pemakaian listrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Intersep negatif (&minus;5,95 kWh) dalam kasus suhu tropis adalah contoh sempurna mengapa b<sub>0</sub> tidak boleh dipaksakan bermakna fisis di suhu 0 &deg;C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sajikan persamaan, tafsiran skala realistis, status intersep, dan ramalan berlabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus hubungan suhu dan pemakaian listrik diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Simpulan kasus: setiap kenaikan suhu 1 &deg;C berasosiasi dengan kenaikan rata-rata beban listrik sebesar 2,36 kWh (+11,8 kWh untuk kenaikan 5 &deg;C), dengan simpangan baku sisaan s = 1,16 kWh. Intersep &minus;5,95 kWh hanya konstanta penyesuai di luar rentang [20, 35] &deg;C. Ramalan 30 &deg;C (interpolasi): &minus;5,9524 + 2,3619(30) &asymp; 64,9 kWh. Ramalan 42 &deg;C (ekstrapolasi berisiko): &asymp; 93,2 kWh. Latihan: mengapa ramalan 42 &deg;C berisiko? (Kunci: di luar rentang [20, 35] &deg;C; kapasitas AC dapat jenuh atau tarif berubah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus hubungan suhu dan pemakaian listrik. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sintesis hasil statistik menjadi informasi operasional yang akurat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kajian kasus hubungan suhu dan pemakaian listrik dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengintegrasikan Bab 7, 8, 9, 16, dan 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menafsirkan b<sub>0</sub> = &minus;5,95 kWh sebagai 'rumah menghasilkan listrik 5,95 kWh pada suhu 0 &deg;C'.</p>
   </details>
 
   <details>
@@ -4284,44 +3330,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus hubungan suhu dan pemakaian listrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun struktur laporan ringkas empat bagian yang memuat data, persamaan &amp; cek audit, tafsiran/ramalan, serta batas analisis (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus hubungan suhu dan pemakaian listrik</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bagian 1: konteks data dan tujuan</li>
+    <li>Bagian 2: tabel hitung dan verifikasi (Cauchy-Schwarz, &Sigma;e = 0, s)</li>
+    <li>Bagian 3: tafsiran, ramalan berlabel, dan rekomendasi batas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus hubungan suhu dan pemakaian listrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Laporan yang siap diserahkan kepada pembaca non-statistik tetap memuat seluruh bukti teknis utama dalam satu kotak ringkasan yang bersih dan mudah diaudit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun tiga bagian utama ditambah satu catatan batas cakupan menuju Buku 20.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus hubungan suhu dan pemakaian listrik yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh catatan batas cakupan penutup laporan: "Laporan ini menyelesaikan pemodelan kuadrat terkecil sederhana (Buku 19). Untuk menguji keberartian statistik kemiringan (uji t/F), menghitung R<sup>2</sup> formal, memeriksa kenormalan sisaan, serta menyusun selang prediksi 95%, lanjutkan ke Buku 20." Latihan: sebutkan minimal satu nilai yang akan dipakai ulang di Buku 20. (Kunci: S<sub>xx</sub> = 157,5, b<sub>1</sub> = 2,3619, SSE = 5,3714, dan s = 1,1588.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus hubungan suhu dan pemakaian listrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar penyajian laporan akhir regresi sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup seluruh alur kerja Buku 19 dan menyerahkan keluaran ke Buku 20.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyajikan laporan akhir tanpa mencantumkan rentang data [20, 35] &deg;C.</p>
   </details>
 
   <details>
@@ -4330,41 +3364,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus hubungan suhu dan pemakaian listrik. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus hubungan suhu dan pemakaian listrik.</p>
+  <p>Menutup Buku 19 dengan arsip audit sisaan akhir dan peta transisi menuju Buku 20, 21, dan 22 (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus hubungan suhu dan pemakaian listrik</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Verifikasi keenam sisaan kasus suhu-listrik</li>
+    <li>Daftar periksa akhir seluruh kompetensi Buku 19</li>
+    <li>Peta lanjut ke inferensi/diagnostik (Buku 20), regresi berganda (Buku 21), dan korelasi (Buku 22)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus hubungan suhu dan pemakaian listrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Penutupan ini mengunci penguasaan dasar regresi linier sederhana sebelum melangkah ke pengujian hipotesis, diagnostik asumsi, dan koefisien determinasi pada Buku 20.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa ulang daftar centang 5 butir dan simpan arsip nilai ringkas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus hubungan suhu dan pemakaian listrik yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Daftar sisaan kasus (20..35 &deg;C): y&#770; = (41,29, 48,37, 55,46, 62,54, 69,63, 76,71); e = (+0,71, +0,63, &minus;1,46, &minus;0,54, &minus;0,63, +1,29). Cek: &Sigma;e = 0,00; &Sigma;e<sup>2</sup> = 0,50+0,40+2,13+0,29+0,40+1,66 = 5,38 (&asymp; SSE 5,37 akibat pembulatan dua desimal!). Latihan: sebutkan pembeda utama cakupan Buku 19 dan Buku 20. (Kunci: Buku 19 membangun dan menafsirkan garis OLS, sedangkan Buku 20 menguji signifikansi, R<sup>2</sup>, diagnostik sisaan, dan selang ramalan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus hubungan suhu dan pemakaian listrik. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rekapitulasi akhir seluruh isi Buku 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Regresi dan Korelasi. Pada peta cabang Statistika, pokok ini bertumpu pada pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup Buku 19 dan mengantar pembaca ke Buku 20.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan batas cakupan Buku 19 dengan uji t dan F milik Buku 20.</p>
   </details>
 
+</details>
+
+<details>
+<summary><h2>Daftar Pustaka</h2></summary>
+<ul>
+  <li>Draper, N. R., &amp; Smith, H. (1998). <em>Applied Regression Analysis</em> (ed. ke-3). John Wiley &amp; Sons. <a href="https://www.wiley.com/en-ca/Applied+Regression+Analysis,+3rd+Edition-p-9780471170822">https://www.wiley.com/en-ca/Applied+Regression+Analysis,+3rd+Edition-p-9780471170822</a></li>
+  <li>Kutner, M. H., Nachtsheim, C. J., Neter, J., &amp; Li, W. (2005). <em>Applied Linear Statistical Models</em> (ed. ke-5). McGraw-Hill/Irwin. <a href="https://books.google.com/books/about/Applied_Linear_Statistical_Models.html?hl=id&amp;id=0xqCAAAACAAJ">https://books.google.com/books/about/Applied_Linear_Statistical_Models.html?hl=id&amp;id=0xqCAAAACAAJ</a></li>
+  <li>Montgomery, D. C., Peck, E. A., &amp; Vining, G. G. (2021). <em>Introduction to Linear Regression Analysis</em> (ed. ke-6). John Wiley &amp; Sons. <a href="https://www.wiley.com/en-jp/Introduction+to+Linear+Regression+Analysis%2C+6th+Edition-p-9781119578727">https://www.wiley.com/en-jp/Introduction+to+Linear+Regression+Analysis%2C+6th+Edition-p-9781119578727</a></li>
+  <li>Wackerly, D. D., Mendenhall, W., &amp; Scheaffer, R. L. (2008). <em>Mathematical Statistics with Applications</em> (ed. ke-7). Cengage Learning. <a href="https://www.cengage.com/c/mathematical-statistics-with-applications-7e-wackerly-mendenhall-scheaffer/9780495110811">https://www.cengage.com/c/mathematical-statistics-with-applications-7e-wackerly-mendenhall-scheaffer/9780495110811</a></li>
+  <li>Weisberg, S. (2014). <em>Applied Linear Regression</em> (ed. ke-4). John Wiley &amp; Sons. <a href="https://www.wiley.com/en-us/shop/general-introductory-statistics/applied-linear-regression-4th-edition-p-9781118386088">https://www.wiley.com/en-us/shop/general-introductory-statistics/applied-linear-regression-4th-edition-p-9781118386088</a></li>
+</ul>
 </details>
