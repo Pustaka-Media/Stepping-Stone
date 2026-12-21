@@ -204,7 +204,7 @@
 </details>
 <details>
 <summary><h3>C. Pola grounding bintang (star ground) untuk menekan ground bounce</h3></summary>
-<p><strong>Brief:</strong></p><p>Pisahkan jalur balik agar arus beban tidak menggeser referensi rangkaian sensitif.</p>
+<p><strong>Brief:</strong> Pisahkan jalur balik agar arus beban tidak menggeser referensi rangkaian sensitif.</p>
 <h4>Tujuan</h4><p>Gambar dan rakit ground bintang, perkirakan jatuh tegangan jalur balik, lalu ukur beda potensial ground saat beban berubah.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Tempatkan satu titik bintang dekat terminal negatif sumber teregulasi; tarik cabang terpisah ke GND Arduino, sensor, dan beban.</li>
@@ -277,7 +277,7 @@
 <h4>Poin bahasan</h4><ul><li>14 pin digital D0–D13; PWM (~): D3, D5, D6, D9, D10, D11. PWM bukan tegangan analog kontinu.</li><li>D0/RX, D1/TX: UART; D10/SS, D11/MOSI, D12/MISO, D13/SCK: SPI. LED bawaan pada D13.</li><li>A0–A5: 6 masukan analog, ADC 10-bit. A4/SDA dan A5/SCL melayani I²C.</li><li>Logika 5 V; rekomendasi maksimum 20 mA per I/O, batas absolut 40 mA per pin—bukan arus kerja.</li>
 <li>Sumber: Arduino UNO R3 Official Datasheet, SKU A000066; Microchip ATmega328P Datasheet.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>D = digital; A = kanal analog. ADC 10-bit menghasilkan 0–1023. Pada referensi nominal 5 V, langkah ideal 5/1024 = 0,00488 V ≈ 4,88 mV. Tanda ~ menandai PWM.</p>
-<h4>Rumus &amp; prosedur</h4><p>Kode ADC ≈ tegangan masukan ÷ tegangan referensi × 1023. Masukan 2,50 V, referensi 5,00 V → sekitar 512. Cocokkan pin dengan periferal; sisakan D0/D1 untuk UART bila diperlukan. Jangan jadikan 40 mA sasaran kerja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kode ADC ≈ tegangan masukan ÷ tegangan referensi × 1024 (rentang 0–1023). Masukan 2,50 V, referensi 5,00 V → sekitar 512. Cocokkan pin dengan periferal; sisakan D0/D1 untuk UART bila diperlukan. Jangan jadikan 40 mA sasaran kerja.</p>
 <h4>Contoh &amp; latihan</h4><p>Pasang tombol di D2, LED beresistor di D9, sensor analog di A0, dan perangkat I²C di A4/A5. D9 mendukung PWM; A4/A5 adalah SDA/SCL. Pastikan arus tiap I/O ≤ rekomendasi 20 mA.</p>
 <h4>Batas Cakupan</h4><p>Tidak mencakup pemrograman embedded/register C++ (Bidang 02), soldering/flux/ESD (Buku 34), komponen pasif (Buku 38), regulator switching/linier (Buku 39), atau desain PCB/EMI lanjut (Buku 35).</p>
 <h4>Keterkaitan</h4><p>Setelah Bab 4A (perangkat keras papan), sebelum Bab 4C (arsitektur); menjadi acuan perakitan breadboard.</p>
@@ -365,7 +365,7 @@
 </details>
 <details>
 <summary><h3>C. Batas arus per pin I/O (20 mA rekomendasi, 40 mA absolut) dan total die 200 mA</h3></summary>
-<p><strong>Brief:</strong></p><p>Hitung arus beban Uno R3, cek batas per pin dan total ATmega328P, lalu pilih rancangan aman sebelum merangkai breadboard.</p>
+<p><strong>Brief:</strong> Hitung arus beban Uno R3, cek batas per pin dan total ATmega328P, lalu pilih rancangan aman sebelum merangkai breadboard.</p>
 <h4>Tujuan</h4><p>Batasi desain hingga 20 mA per pin; hindari 40 mA absolut dan jaga arus gabungan VCC/GND jauh di bawah 200 mA absolut.</p>
 <h4>Poin bahasan</h4><ul><li>Arus pin keluar saat HIGH, masuk saat LOW; 20 mA ialah rekomendasi, bukan target wajib.</li><li>40 mA per pin dan 200 mA total VCC/GND ialah batas absolut, bukan operasi berkelanjutan. Lolos batas total tidak membenarkan pin melebihi 20 mA.</li><li>Untuk LOW, cek batas sink 100 mA per grup pin; batas ini tidak mengganti batas per pin atau total die.</li><li>Hitung semua arus yang ditarik dari/disalurkan ke pin; kapasitas catu 5 V papan berbeda dari batas arus pin.</li><li>Sumber: Arduino® UNO R3 Official Datasheet (A000066); Microchip ATmega328P Datasheet dan AVR042.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>I<sub>pin</sub> ialah arus satu pin (mA); I<sub>total</sub> jumlah arus VCC/GND ATmega328P (mA). Batas 200 mA berlaku pada die, bukan per pin atau seluruh konektor Uno.</p>
@@ -578,7 +578,7 @@
 </details>
 <details>
 <summary><h3>B. Topologi resistor pull-down dan pencegahan kondisi pin mengambang (floating)</h3></summary>
-<p><strong>Brief:</strong></p><p>Masukan digital LOW saat sakelar terbuka dan HIGH saat terhubung ke 5 V.</p>
+<p><strong>Brief:</strong> Masukan digital LOW saat sakelar terbuka dan HIGH saat terhubung ke 5 V.</p>
 <h4>Tujuan</h4><p>Merakit pull-down di breadboard, menghitung arus cabang, dan memastikan jalur ground agar pin Arduino tidak mengambang.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Pin input terhubung ke resistor 10 kΩ menuju GND dan sakelar menuju 5 V. Terbuka: LOW; tertutup: HIGH.</li>
@@ -808,7 +808,7 @@
 </details>
 <details>
 <summary><h3>B. Header tumpuk (stacking headers) kaki panjang dan clearance mekanis USB-B</h3></summary>
-<p><strong>Brief:</strong></p><p>Ukur tinggi stacking header dan clearance USB-B pada UNO R3 sebelum menumpuk shield; dimensi komponen bervariasi.</p>
+<p><strong>Brief:</strong> Ukur tinggi stacking header dan clearance USB-B pada UNO R3 sebelum menumpuk shield; dimensi komponen bervariasi.</p>
 <h4>Tujuan</h4><p>Pilih header dari tinggi rakitan terukur, cek benturan shield–rumah USB-B, dan catat hasil uji.</p>
 <h4>Poin bahasan</h4><ul><li>Bedakan panjang kaki yang menembus PCB dan tinggi soket di atas PCB; ukur komponen aktual, bukan mengandalkan nama atau foto.</li><li>UNO R3 berukuran 68,6 × 53,4 mm; ukuran papan tidak menentukan tinggi USB-B. Ukur tonjolan konektor dan ruang shield terpisah.</li><li>Cek keselarasan baris header dengan soket shield serta kedalaman kaki; hindari kontak dengan papan bawah atau komponen antarlapisan.</li><li>Contoh: H = 12,0 mm, h = 9,5 mm, margin m = 1,0 mm; K = 12,0 − 9,5 − 1,0 = 1,5 mm.</li><li>Sumber: Arduino UNO R3 Official Datasheet, SKU A000066; praktik pengukuran mekanis rakitan; spesifikasi umum breadboard solderless.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Stacking header: kaki panjang dan soket atas untuk papan berikutnya. Clearance USB-B, C: jarak minimum rumah konektor ke permukaan/komponen yang berpotensi berbenturan. H: ruang vertikal; h: tinggi rakitan pada titik yang sama.</p>
@@ -958,11 +958,11 @@
 <h4>Poin bahasan</h4><ul>
 <li>LCD 4-bit mengirim nibble bergantian melalui D4–D7; konvensi umum: RS=D8, Enable=D9. Verifikasi label atau skema shield.</li>
 <li>Ladder resistor berbagi A0; ukur terhadap GND tanpa tombol dan saat tiap tombol ditekan.</li>
-<li>ADC 10-bit, Vref 5 V: 1 hitungan ideal = 5/1023 = 4,89 mV; 1,00 V ≈ 205 hitungan. Toleransi resistor dan Vref mengubah hasil nyata.</li>
+<li>ADC 10-bit, Vref 5 V: 1 hitungan ideal = 5/1024 ≈ 4,88 mV; 1,00 V ≈ 205 hitungan. Toleransi resistor dan Vref mengubah hasil nyata.</li>
 <li>Pastikan shield cocok dengan header UNO dan logika 5 V. Arus rekomendasi per I/O UNO 20 mA; jangan suplai LCD atau lampu latar dari pin sinyal.</li>
 <li>Sumber: Arduino® UNO R3 Official Datasheet, SKU A000066; Microchip ATmega328P Datasheet. Pemetaan pin dan ambang tombol: rujuk skema atau pengukuran shield.</li>
 </ul>
-<h4>Definisi &amp; notasi</h4><p>ADC mengubah tegangan analog menjadi kode digital. Untuk rentang 0–Vref, N = 1023 × Vin/Vref; Vin ialah tegangan A0. Ladder tombol menghasilkan level Vin berbeda.</p>
+<h4>Definisi &amp; notasi</h4><p>ADC mengubah tegangan analog menjadi kode digital. Untuk rentang 0–Vref, N = (Vin/Vref) × 1024 (dibatasi pada rentang 0–1023); Vin ialah tegangan A0. Ladder tombol menghasilkan level Vin berbeda.</p>
 <h4>Rumus &amp; prosedur</h4><p>Catat pin dari skema, ukur A0–GND dengan multimeter, lalu hitung N. Contoh: Vref=5,00 V dan Vin=2,00 V, N≈1023×2/5=409. Ulangi tiap tombol, tabelkan tegangan/kode, dan bandingkan jarak. Rentang berdekatan berisiko salah klasifikasi; jangan tetapkan ambang tanpa pengukuran berulang.</p>
 <h4>Contoh &amp; latihan</h4><p>Ukur tanpa tombol dan empat tombol: lima keadaan. Contoh 0,50 V≈102 hitungan, 1,00 V≈205; selisih 103. Ulangi tiap keadaan lima kali dan catat minimum–maksimum untuk menilai pemisahan.</p>
 <h4>Batas Cakupan</h4><p>Tidak mencakup pemrograman embedded/register C++, soldering, flux, ESD, teori komponen pasif, regulator switching/linier, atau desain PCB/EMI lanjut.</p>
@@ -1161,7 +1161,7 @@
 <h4>Poin bahasan</h4><ul><li>Semua slave berbagi SCK dan MOSI; MISO hanya boleh tersambung ke jalur bersama bila slave tak terpilih melepasnya (impedansi tinggi).</li><li>Satu CS terpisah per slave: aktif-rendah, level 0 memilih dan 1 melepas. Jaga semua CS=1 saat bus diam dan reset.</li><li>N slave memerlukan N jalur CS independen; 2 slave perlu 2 CS, bukan CS bersama. Verifikasi polaritas, tegangan logika, dan perilaku MISO pada lembar data.</li><li>Breadboard: kawat inti tunggal 22–26 AWG, jalur sesingkat mungkin; kapasitansi antar-strip beberapa pF, frekuensi praktis ≤5 MHz.</li><li>Sumber: lembar data resmi Arduino UNO R3 dan Mega 2560 Rev3; praktik breadboard solderless untuk kawat dan batas frekuensi. Verifikasi CS/MISO pada lembar data periferal.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>CS/SS memilih slave; garis atas (CS̅) berarti aktif-rendah. SCK=clock, MOSI=data pengendali→slave, MISO=data slave→pengendali. Terpilih: CS̅=0. SCK, MOSI, MISO bersama; CS̅ khusus tiap slave.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jalur CS langsung=N untuk N slave; 3 slave→3 CS̅. Matikan daya, telusuri jalur bersama dan CS̅ masing-masing. Sebelum transfer, set semua CS̅=1; set tepat satu ke 0, transfer, lalu kembalikan ke 1. Beberapa slave terpilih dapat menggerakkan MISO bersamaan; jangan asumsikan semua modul melepas MISO.</p>
-<h4>Contoh &amp; latihan</h4><p>2 modul berbagi SCK/MOSI/MISO; gunakan CS̅_A dan CS̅_B pada pin berbeda. Pilih A: A=0, B=1; pilih B: A=1, B=0. Latihan: gambar 4 modul, 5 jalur bersama (SCK, MOSI, MISO, dan 2 jalur CS?); hitung CS̅ dan tandai semuanya saat idle.</p>
+<h4>Contoh &amp; latihan</h4><p>2 modul berbagi SCK/MOSI/MISO; gunakan CS̅_A dan CS̅_B pada pin berbeda. Pilih A: A=0, B=1; pilih B: A=1, B=0. Latihan: gambar 4 modul SPI yang berbagi 3 jalur bus (SCK, MOSI, MISO) dan memiliki 4 jalur CS̅ independen; tandai seluruh CS̅ pada kondisi idle (=1) dan satu CS̅ aktif (=0) saat transfer.</p>
 <h4>Batas Cakupan</h4><p>Tidak mencakup pemrograman embedded/register C++, soldering, flux, ESD, teori komponen pasif, regulator switching/linier, desain PCB, atau EMI lanjut.</p>
 <h4>Keterkaitan</h4><p>Melanjutkan Bab 15B dan menyiapkan Bab 15D: bedakan data bersama dari pemilihan tiap periferal.</p>
 <h4>Kesalahan umum</h4><p>CS̅ bersama memilih beberapa slave; CS̅ mengambang saat power-up dapat memilih slave tanpa sengaja. MISO yang tidak high-impedance dapat konflik meski hanya satu CS̅ dimaksudkan aktif.</p>
@@ -1384,7 +1384,7 @@
 </details>
 <details>
 <summary><h3>C. Asosiasi footprint standar through-hole/SMD dan pembaruan ke PCB</h3></summary>
-<p><strong>Brief:</strong></p><p>Petakan simbol ke footprint di KiCad 9, sinkronkan skematik ke PCB, lalu verifikasi koneksi dan dimensi sebelum fabrikasi.</p>
+<p><strong>Brief:</strong> Petakan simbol ke footprint di KiCad 9, sinkronkan skematik ke PCB, lalu verifikasi koneksi dan dimensi sebelum fabrikasi.</p>
 <h4>Tujuan</h4><p>Tetapkan footprint THT atau SMD, perbarui PCB dari skematik, dan periksa hasil sebelum fabrikasi.</p>
 <h4>Poin bahasan</h4><ul>
 <li>Simbol menyatakan fungsi dan pin; footprint menentukan pad, pitch, dan pola pemasangan. Cocokkan datasheet serta dimensi fisik, bukan sekadar nama.</li>
@@ -1552,7 +1552,7 @@
 <h4>Contoh &amp; latihan</h4><p>Sensor 3 kabel ke UNO R3: VCC→5 V, GND→GND, OUT→A0. Tandai A0 sebagai masukan analog; ukur OUT terhadap GND sebelum menyambungkan dan pastikan dalam rentang masukan. Diagramkan sensor→UNO→keluaran; minta pemeriksa menelusuri 3 sambungan dari tabel tanpa bantuan lisan.</p>
 <h4>Batas Cakupan</h4><p>Tidak mencakup pemrograman embedded/register C++ (Bidang 02), soldering, flux, ESD (Buku 34), teori komponen pasif (Buku 38), regulator switching/linier (Buku 39), atau desain PCB dan EMI lanjut (Buku 35).</p>
 <h4>Keterkaitan</h4><p>Menerjemahkan validasi Bab 20B menjadi dokumen rakit dan pemeriksaan pilot; Bab 20D memakai peta koneksi untuk checklist kesiapan produksi.</p>
-<h4>Kesalahan umum</h4><p>Jangan samakan nomor pin Arduino dengan kaki mikrokontroler, anggap rail breadboard selalu utuh, hilangkan referensi ground, atau abaikan revisi. Mega 2560 memakai I2C pin 20 (SDA) dan 21 (SCL), bukan pin UNO 18/19.</p>
+<h4>Kesalahan umum</h4><p>Jangan samakan nomor pin Arduino dengan kaki mikrokontroler, anggap rail breadboard selalu utuh, hilangkan referensi ground, atau abaikan revisi. Mega 2560 memakai I2C pin 20 (SDA) dan 21 (SCL), bukan pin A4/A5 seperti pada UNO R3.</p>
 </details>
 <details>
 <summary><h3>D. Prosedur burn-in uji ketahanan jangka pendek dan pemantauan suhu komponen</h3></summary>
