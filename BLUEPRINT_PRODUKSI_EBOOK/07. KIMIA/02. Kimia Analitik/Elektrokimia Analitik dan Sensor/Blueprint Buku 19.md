@@ -210,7 +210,7 @@
   <ul>
     <li>Hubungan ΔG = -nFE dan ΔG° = -nFE°</li>
     <li>Konvensi tanda IUPAC untuk potensial reduksi standar</li>
-    <li>Arti fisik konstanta Faraday (96,485,33 C/mol)</li>
+    <li>Arti fisik konstanta Faraday (96.485,33 C/mol)</li>
     <li>Keterkaitan E° sel dengan tetapan kesetimbangan K</li>
   </ul>
 
@@ -1566,7 +1566,7 @@
   <p>Hitung galat relatif akibat interferen B (saat z_A = z_B): %galat ≈ 100% × K^pot_AB × (a_B / a_A). Jaga agar suku ini &lt; 1% untuk analisis kuantitatif teliti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk ISE NO3- dengan K^pot_(NO3-,Cl-) = 6.0e-03, pada a_NO3- = 1,0×10^-4 M dan a_Cl- = 1,0×10^-2 M, galat positif konsentrasi mencapai 60% (pergeseran potensial -12,1 mV). Latihan: hitung aktivitas maksimum Cl- agar galat pengukuran NO3- tetap ≤ 5%.</p>
+  <p>Untuk ISE NO3- dengan K^pot_(NO3-,Cl-) = 6,0×10^-3, pada a_NO3- = 1,0×10^-4 M dan a_Cl- = 1,0×10^-2 M, galat positif konsentrasi mencapai 60% (pergeseran potensial -12,1 mV). Latihan: hitung aktivitas maksimum Cl- agar galat pengukuran NO3- tetap ≤ 5%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Persamaan Nikolsky-Eisenman hanya berlaku ketat bila z_A = z_B dan respons terhadap kedua ion bersifat Nernstian.</p>
