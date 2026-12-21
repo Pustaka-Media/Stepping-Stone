@@ -410,7 +410,7 @@
 <h4>Poin bahasan</h4><p>u_i = p u_{i+1} + q u_{i-1} untuk 1 &lt;= i &lt;= N - 1; syarat batas u_0 = 1, u_N = 0.</p>
 <h4>Definisi &amp; notasi</h4><p>Rumus tertutup: jika p != q, u_i = ((q/p)^N - (q/p)^i) / ((q/p)^N - 1); jika p = q = 0,5, u_i = (N - i) / N.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung rasio r = q / p terlebih dulu, lalu evaluasi (r^N - r^i) / (r^N - 1).</p>
-<h4>Contoh &amp; latihan</h4><p>Kasino: p = 0,45, q = 0,55 (r = 11/9 ≈ 1,2222), modal i = 5, target N = 10. Hitung r^5 = 2,7184 dan r^10 = 7,3896. Peluang bangkrut u_5 = (7,3896 - 2,7184)/(7,3896 - 1) = 4,6712 / 6,3896 = 0,7311 (73,1% bangkrut meski hanya kurang 5% dari adil!). Latihan: Berapa peluang bangkrut jika permainan dibuat adil p = 0,5? Kunci: (10 - 5)/10 = 0,50 (50%).</p>
+<h4>Contoh &amp; latihan</h4><p>Kasino: p = 0,45, q = 0,55 (r = 11/9 ≈ 1,2222), modal i = 5, target N = 10. Hitung r^5 = 2,7274 dan r^10 = 7,4388. Peluang bangkrut u_5 = (7,4388 - 2,7274)/(7,4388 - 1) = 4,7114 / 6,4388 = 0,7317 (73,2% bangkrut meski hanya kurang 5% dari adil!). Latihan: Berapa peluang bangkrut jika permainan dibuat adil p = 0,5? Kunci: (10 - 5)/10 = 0,50 (50%).</p>
 <h4>Batas Cakupan</h4><p>First-step analysis dan rumus eksak bangkrut.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 6 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Menukar syarat batas u_0 = 0 dan u_N = 1 saat ingin mencari peluang bangkrut.</p>
@@ -433,10 +433,10 @@
 <p><strong>Catatan:</strong> Menyimpulkan efek ukuran taruhan (taruhan besar/bold play vs taruhan kecil/timid play) saat p &lt; 0,5.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca memahami mengapa pada permainan yang merugikan (p &lt; 0,5), strategi bertaruh kecil berulang kali justru memperparah peluang bangkrut!</p>
-<h4>Poin bahasan</h4><p>Pada contoh Subbab A (p = 0,45, modal 500k, target 1 juta): taruhan 100k (i=5, N=10) -&gt; menang 26,9%.</p>
+<h4>Poin bahasan</h4><p>Pada contoh Subbab A (p = 0,45, modal 500k, target 1 juta): taruhan 100k (i=5, N=10) -&gt; menang 26,8%.</p>
 <h4>Definisi &amp; notasi</h4><p>Bandingkan jika bertaruh sekaligus 500k (i=1, N=2) -&gt; peluang menang langsung naik ke 45,0%!</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung peluang menang P_N = 1 - u_i pada i=1, N=2 vs i=5, N=10 vs i=50, N=100.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan p = 0,45: sekali taruh 500k -&gt; menang 45,0%. Taruh 100k (N=10) -&gt; menang 26,9%. Taruh 10k (N=100) -&gt; menang kurang dari 0,005%! Latihan: Apa saran matematika terbaik bagi pemain yang tetap ingin menggandakan uang pada permainan tak adil p &lt; 0,5? Kunci: Bertaruh sekaligus sebesar mungkin (bold play) agar peluang menang maksimal dan drift negatif tidak sempat bekerja!</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan p = 0,45: sekali taruh 500k -&gt; menang 45,0%. Taruh 100k (N=10) -&gt; menang 26,8%. Taruh 10k (N=100) -&gt; menang kurang dari 0,005%! Latihan: Apa saran matematika terbaik bagi pemain yang tetap ingin menggandakan uang pada permainan tak adil p &lt; 0,5? Kunci: Bertaruh sekaligus sebesar mungkin (bold play) agar peluang menang maksimal dan drift negatif tidak sempat bekerja!</p>
 <h4>Batas Cakupan</h4><p>Implikasi strategis timid play vs bold play.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Mengira taruhan kecil lebih aman pada permainan dengan p &lt; 0,5.</p>
@@ -449,7 +449,7 @@
 <h4>Poin bahasan</h4><p>Tiga baris perbandingan p = 0,45; 0,50; 0,55.</p>
 <h4>Definisi &amp; notasi</h4><p>Karena i = 5 adalah titik tengah N = 10, peluang menang di p = 0,55 tepat sama dengan peluang bangkrut di p = 0,45!</p>
 <h4>Rumus &amp; prosedur</h4><p>Lengkapi keempat kolom (p, r=q/p, u_5 bangkrut, P_10 menang).</p>
-<h4>Contoh &amp; latihan</h4><p>p=0,45: r=1,222 | u_5=73,1% | menang=26,9%. p=0,50: r=1,000 | u_5=50,0% | menang=50,0%. p=0,55: r=0,818 | u_5=26,9% | menang=73,1%! Latihan: Cek jumlah u_5(0,45) + u_5(0,55)! Kunci: 73,1% + 26,9% = 100,0%.</p>
+<h4>Contoh &amp; latihan</h4><p>p=0,45: r=1,222 | u_5=73,2% | menang=26,8%. p=0,50: r=1,000 | u_5=50,0% | menang=50,0%. p=0,55: r=0,818 | u_5=26,8% | menang=73,2%! Latihan: Cek jumlah u_5(0,45) + u_5(0,55)! Kunci: 73,2% + 26,8% = 100,0%.</p>
 <h4>Batas Cakupan</h4><p>Tabel simetri peluang bangkrut dan menang.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan latihan melangkah acak di Subbab E. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Menghitung rumus p != q dengan memasukkan p = 0,5 (menghasilkan pembagian 0/0!).</p>
@@ -589,7 +589,7 @@
 <h4>Poin bahasan</h4><p>m_i = (N * P_i - i) / (p - q), untuk p != q.</p>
 <h4>Definisi &amp; notasi</h4><p>Rumus ini datang langsung dari identitas Wald E[S_T] = S_0 + E[T] * E[X_i]!</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P_i terlebih dulu, kalikan N, kurangi i, lalu bagi (p - q).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada Bab 6A (i = 5, N = 10, p = 0,45, q = 0,55): P_5 = 0,2689 -&gt; E[S_T] = 10(0,2689) = 2,689. Maka m_5 = (2,689 - 5) / (-0,10) = 23,11 putaran (lebih cepat selesai daripada 25 putaran adil!). Latihan: Mengapa m_5 di p = 0,45 dan p = 0,55 sama persis? Kunci: Karena simetri cermin 0 &lt;-&gt; N membalik E[S_T] dan tanda (p - q) serentak!</p>
+<h4>Contoh &amp; latihan</h4><p>Pada Bab 6A (i = 5, N = 10, p = 0,45, q = 0,55): P_5 = 0,2683 -&gt; E[S_T] = 10(0,2683) = 2,683. Maka m_5 = (2,683 - 5) / (-0,10) = 23,17 putaran (lebih cepat selesai daripada 25 putaran adil!). Latihan: Mengapa m_5 di p = 0,45 dan p = 0,55 sama persis? Kunci: Karena simetri cermin 0 &lt;-&gt; N membalik E[S_T] dan tanda (p - q) serentak!</p>
 <h4>Batas Cakupan</h4><p>Penerapan identitas Wald pada waktu serapan tak adil.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Membagi (N P_i - i) dengan (q - p) sehingga menghasilkan waktu serapan negatif.</p>
@@ -599,7 +599,7 @@
 <p><strong>Catatan:</strong> Mencatat tabel pembanding waktu serapan rata-rata m_5 pada N = 10 untuk p = 0,45; 0,50; dan 0,55.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca melihat puncak waktu serapan terjadi tepat di permainan adil p = 0,50.</p>
-<h4>Poin bahasan</h4><p>p=0,45: m_5 = 23,11 | p=0,50: m_5 = 25,00 | p=0,55: m_5 = 23,11.</p>
+<h4>Poin bahasan</h4><p>p=0,45: m_5 = 23,17 | p=0,50: m_5 = 25,00 | p=0,55: m_5 = 23,17.</p>
 <h4>Definisi &amp; notasi</h4><p>Bias p - q yang kuat justru mempercepat selesainya permainan karena menarik pemain cepat ke salah satu batas.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tambahkan juga nilai ekstrem p = 0,9 (m_5 ≈ 6,25) sebagai pembanding.</p>
 <h4>Contoh &amp; latihan</h4><p>Pada p = 0,9, pemain hampir pasti menang di 10 dalam ~5/0,8 = 6,25 langkah! Latihan: Mengapa pada p = 0,9 waktu serapan tidak pernah kurang dari 5? Kunci: Karena jarak terpendek dari i = 5 ke batas atas 10 adalah tepat 5 langkah.</p>
@@ -614,8 +614,8 @@
 <h4>Tujuan</h4><p>Pembaca mampu menangkap kekeliruan hitung jika m_i keluar lebih kecil dari jarak terpendek ke batas.</p>
 <h4>Poin bahasan</h4><p>Batas bawah mutlak: m_i &gt;= min(i, N - i).</p>
 <h4>Definisi &amp; notasi</h4><p>Tidak mungkin waktu serapan rata-rata lebih singkat dari jumlah langkah minimum menuju batas terdekat!</p>
-<h4>Rumus &amp; prosedur</h4><p>Cek apakah m_5 = 23,11 &gt;= min(5, 5) = 5.</p>
-<h4>Contoh &amp; latihan</h4><p>Seluruh angka di Subbab D (6,25; 23,11; 25,00) &gt;= 5 -&gt; seluruhnya sah secara fisik! Latihan: Bila seorang siswa mendapat m_3 = 2 pada N = 10, mengapa jawabannya pasti salah? Kunci: Karena dari i = 3 dibutuhkan minimal 3 langkah untuk mencapai 0 dan 7 langkah untuk mencapai 10.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek apakah m_5 = 23,17 &gt;= min(5, 5) = 5.</p>
+<h4>Contoh &amp; latihan</h4><p>Seluruh angka di Subbab D (6,25; 23,17; 25,00) &gt;= 5 -&gt; seluruhnya sah secara fisik! Latihan: Bila seorang siswa mendapat m_3 = 2 pada N = 10, mengapa jawabannya pasti salah? Kunci: Karena dari i = 3 dibutuhkan minimal 3 langkah untuk mencapai 0 dan 7 langkah untuk mencapai 10.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 8 menuju jalan acak dengan batas menyerap di Bab 9.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 8 menuju analisis formal rantai Markov berbatas menyerap di Bab 9. Sumber: Norris (1997), Ch. 1.3.</p>
 <h4>Kesalahan umum</h4><p>Tidak memverifikasi batas bawah fisik m_i &gt;= min(i, N - i).</p>
@@ -1102,10 +1102,10 @@
 <p><strong>Catatan:</strong> Menghitung peluang mencapai target kas Rp800.000 (P_3), risiko bangkrut (u_3), dan rata-rata hari menuju salah satu batas (m_3).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca terampil mengevaluasi r^3 dan r^8 dengan ketelitian 4 desimal.</p>
-<h4>Poin bahasan</h4><p>r = 9/11 ≈ 0,8182; r^3 ≈ 0,5477; r^8 ≈ 0,2006.</p>
+<h4>Poin bahasan</h4><p>r = 9/11 ≈ 0,8182; r^3 ≈ 0,5477; r^8 ≈ 0,2008.</p>
 <h4>Definisi &amp; notasi</h4><p>Gunakan identitas Wald m_3 = (8 P_3 - 3) / (p - q) untuk menghitung waktu rata-rata.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P_3 = (1 - r^3) / (1 - r^8), u_3 = 1 - P_3, dan m_3.</p>
-<h4>Contoh &amp; latihan</h4><p>P_3 = (1 - 0,5477) / (1 - 0,2006) = 0,4523 / 0,7994 = 0,5658 (56,6% mencapai target Rp800k!). Risiko bangkrut u_3 = 43,4%! Rata-rata hari: m_3 = (8*0,5658 - 3) / 0,10 = 1,5264 / 0,10 ≈ 15,3 hari! Latihan: Hitung peluang mencapai target jika modal awal dinaikkan menjadi Rp400.000 (i = 4, r^4 ≈ 0,4481)! Kunci: (1 - 0,4481) / 0,7994 = 69,0% (risiko bangkrut turun ke 31,0%!).</p>
+<h4>Contoh &amp; latihan</h4><p>P_3 = (1 - 0,5477) / (1 - 0,2008) = 0,4523 / 0,7994 = 0,5658 (56,6% mencapai target Rp800k!). Risiko bangkrut u_3 = 43,4%! Rata-rata hari: m_3 = (8*0,5658 - 3) / 0,10 = 1,5264 / 0,10 ≈ 15,3 hari! Latihan: Hitung peluang mencapai target jika modal awal dinaikkan menjadi Rp400.000 (i = 4, r^4 ≈ 0,4481)! Kunci: (1 - 0,4481) / 0,7994 = 69,0% (risiko bangkrut turun ke 31,0%!).</p>
 <h4>Batas Cakupan</h4><p>Perhitungan utuh risiko bisnis pedagang kecil.</p>
 <h4>Keterkaitan</h4><p>Menuju kesimpulan manajerial di Subbab D. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Membulatkan r = 0,818 menjadi 0,80 sehingga P_3 melenceng beberapa persen.</p>
@@ -1115,10 +1115,10 @@
 <p><strong>Catatan:</strong> Menyimpulkan rekomendasi modal cadangan bagi pedagang: meski usaha harian untung (p = 0,55 &gt; 0,5), modal Rp300k masih mengandung risiko bangkrut 43,4%!</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat memberikan saran praktis menaikkan cadangan kas awal untuk menekan risiko bangkrut.</p>
-<h4>Poin bahasan</h4><p>i = 3 -&gt; bangkrut 43,4%. i = 4 -&gt; bangkrut 31,0%. i = 5 -&gt; bangkrut 19,2%.</p>
+<h4>Poin bahasan</h4><p>i = 3 -&gt; bangkrut 43,4%. i = 4 -&gt; bangkrut 31,0%. i = 5 -&gt; bangkrut 20,7%.</p>
 <h4>Definisi &amp; notasi</h4><p>Tambahan modal Rp200.000 (dari 300k ke 500k) memangkas risiko bangkrut lebih dari setengahnya!</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai tambah setiap tambahan Rp100.000 modal awal terhadap penurunan u_i.</p>
-<h4>Contoh &amp; latihan</h4><p>Menaikkan modal awal dari Rp300k ke Rp500k meningkatkan peluang tembus target Rp800k dari 56,6% menjadi 80,8% (naik +24,2 poin persen!). Latihan: Apakah menaikkan p ke 0,60 juga efektif menurunkan risiko? Kunci: Ya, jauh lebih efektif lagi karena membalik rasio r menjadi 2/3 ≈ 0,667!</p>
+<h4>Contoh &amp; latihan</h4><p>Menaikkan modal awal dari Rp300k ke Rp500k meningkatkan peluang tembus target Rp800k dari 56,6% menjadi 79,3% (naik +22,7 poin persen!). Latihan: Apakah menaikkan p ke 0,60 juga efektif menurunkan risiko? Kunci: Ya, jauh lebih efektif lagi karena membalik rasio r menjadi 2/3 ≈ 0,667!</p>
 <h4>Batas Cakupan</h4><p>Wawasan manajemen risiko modal kerja.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab E. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Merasa aman memulai usaha bermodal Rp300k semata karena rata-rata laba harian positif.</p>
@@ -1131,7 +1131,7 @@
 <h4>Poin bahasan</h4><p>Kolom: Modal Awal | P_target (800k) | Risiko Bangkrut | Rata-rata Hari.</p>
 <h4>Definisi &amp; notasi</h4><p>Semua angka disusun berdampingan sehingga trade-off modal vs risiko langsung terbaca.</p>
 <h4>Rumus &amp; prosedur</h4><p>Lengkapi ketiga baris dari perhitungan Subbab C dan D.</p>
-<h4>Contoh &amp; latihan</h4><p>Rp300k (i=3): 56,6% | 43,4% | 15,3 hr. Rp400k (i=4): 69,0% | 31,0% | 15,2 hr. Rp500k (i=5): 80,8% | 19,2% | 14,6 hr (r^5 ≈ 0,3667). Latihan: Mengapa rata-rata hari hampir tetap (~15 hari) di ketiga skenario? Kunci: Karena semakin dekat ke target 8, waktu ke atas makin singkat.</p>
+<h4>Contoh &amp; latihan</h4><p>Rp300k (i=3): 56,6% | 43,4% | 15,3 hr. Rp400k (i=4): 69,0% | 31,0% | 15,2 hr. Rp500k (i=5): 79,3% | 20,7% | 13,4 hr (r^5 ≈ 0,3667). Latihan: Mengapa rata-rata hari hampir tetap (~15 hari) di ketiga skenario? Kunci: Karena semakin dekat ke target 8, waktu ke atas makin singkat.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 15 menuju penaksiran peluang bangkrut di Bab 16.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 15 menuju teknik menaksir peluang bangkrut di Bab 16. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Lupa menyertakan rata-rata hari m_i sebagai tolok ukur kecepatan pencapaian target.</p>
@@ -1258,7 +1258,7 @@
 <h4>Poin bahasan</h4><p>Buffer penuh di i = N (paket hilang); buffer kosong di i = 0 (server menganggur).</p>
 <h4>Definisi &amp; notasi</h4><p>Satu kerangka matematika yang sama (Bab 6-8) langsung menyelesaikan tiga masalah berbeda: perjudian, bisnis, dan telekomunikasi!</p>
 <h4>Rumus &amp; prosedur</h4><p>Petakan istilah fisik (kapasitas buffer, paket masuk, paket dilayani) ke (N, p, q).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada router berkapasitas N = 10 paket dengan peluang tiba p = 0,45 dan terlayani q = 0,55 (r = 11/9): dari buffer setengah penuh (i = 5), peluang buffer penuh sebelum kosong adalah u_5 = 1/(1 + r^5) = 26,9%! Latihan: Apa yang harus dilakukan insinyur bila ingin peluang penuh turun drastis? Kunci: Naikkan laju layanan (perkecil p) atau perbesar kapasitas N.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada router berkapasitas N = 10 paket dengan peluang tiba p = 0,45 dan terlayani q = 0,55 (r = 11/9): dari buffer setengah penuh (i = 5), peluang buffer penuh sebelum kosong adalah P_5 = 1/(1 + r^5) = 26,8%! Latihan: Apa yang harus dilakukan insinyur bila ingin peluang penuh turun drastis? Kunci: Naikkan laju layanan (perkecil p) atau perbesar kapasitas N.</p>
 <h4>Batas Cakupan</h4><p>Analogi lintas domain masalah penghancuran.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Menganggap teori jalan acak hanya berguna untuk permainan koin/judi.</p>
@@ -1365,7 +1365,7 @@
 <summary><h2>Daftar Pustaka Utama</h2></summary>
 <p><strong>Catatan:</strong> Rujukan buku teks teori peluang dan proses stokastik resmi yang dipetakan sesuai topik setiap bab.</p>
 <ul>
-<li>Ross, S. M. (2023). <em>Introduction to Probability Models</em> (13th ed., Ch. 4 Markov Chains). Academic Press / Elsevier.</li>
+<li>Ross, S. M. (2023). <em>Introduction to Probability Models</em> (13th ed., Ch. 4 Markov Chains; Ch. 10 Brownian Motion and Stationary Processes). Academic Press / Elsevier.</li>
 <li>Norris, J. R. (1997). <em>Markov Chains</em> (Ch. 1 Discrete-time Markov chains). Cambridge University Press.</li>
 </ul>
 </details>
