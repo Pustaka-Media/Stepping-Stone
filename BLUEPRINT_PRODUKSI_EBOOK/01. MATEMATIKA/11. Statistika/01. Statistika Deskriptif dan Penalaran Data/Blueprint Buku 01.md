@@ -31,9 +31,9 @@
 
 <h2>Daftar Pustaka Utama</h2>
 <ul>
-<li>Freedman, D., Pisani, R., &amp; Purves, R. (2007). <em>Statistics</em> (4th ed.). W. W. Norton &amp; Company. https://www.wiley.com/en-au/shop/general-introductory-statistics/statistics-4th-edition-p-9780393929720</li>
+<li>Freedman, D., Pisani, R., &amp; Purves, R. (2007). <em>Statistics</em> (4th ed.). W. W. Norton &amp; Company. https://wwnorton.com/books/Statistics</li>
 <li>Moore, D. S., McCabe, G. P., &amp; Craig, B. A. (2021). <em>Introduction to the Practice of Statistics</em> (10th ed.). W. H. Freeman. https://books.google.co.id/books?id=99QREAAAQBAJ</li>
-<li>GAISE College Report ASA Revision Committee (2016). <em>Guidelines for Assessment and Instruction in Statistics Education College Report</em>. American Statistical Association. https://www.researchgate.net/publication/318276149_GAISE_2016_PROMOTES_STATISTICAL_LITERACY</li>
+<li>GAISE College Report ASA Revision Committee (2016). <em>Guidelines for Assessment and Instruction in Statistics Education College Report</em>. American Statistical Association. https://www.amstat.org/docs/default-source/amstat-documents/gaisecollege_full.pdf</li>
 </ul>
 
 <details>
@@ -41,7 +41,7 @@
 <p><strong>Catatan:</strong> Bab 1 membahas hakikat statistika dan siklus kerja data beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Perbedaan Statistika Deskriptif, Inferensial, dan Penalaran Data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perbedaan statistika deskriptif, inferensial, dan penalaran data secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: perbedaan statistika deskriptif, inferensial, dan penalaran data secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan statistika deskriptif, inferensial, dan penalaran data, lalu memilih cara membaca hasil sesuai tujuan kajian. Penekanan diberikan pada peran data, konteks, dan ketidakpastian.</p>
   <h4>Poin bahasan</h4><p>Uraikan deskripsi sebagai peringkasan data yang diamati, inferensi sebagai generalisasi berbasis sampel, dan penalaran data sebagai proses menilai bukti serta konteks. Tegaskan bahwa ketiganya berkaitan, tetapi bukan istilah yang saling menggantikan.</p>
@@ -55,7 +55,7 @@
   </details>
   <details>
   <summary><h3>B. Siklus Investigasi Statistika (PPDAC: Problem, Plan, Data, Analysis, Conclusion)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan siklus investigasi statistika (ppdac: problem, plan, data, analysis, conclusion) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: siklus investigasi statistika (PPDAC: problem, plan, data, analysis, conclusion) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan PPDAC sebagai siklus investigasi statistika yang menghubungkan pertanyaan, rancangan, pengumpulan data, analisis, dan kesimpulan. Siklus dapat ditinjau ulang ketika bukti belum memadai.</p>
   <h4>Poin bahasan</h4><p>Bahas Problem sebagai perumusan masalah, Plan sebagai rancangan pengamatan, Data sebagai hasil pengumpulan, Analysis sebagai pengorganisasian dan pemeriksaan bukti, serta Conclusion sebagai jawaban yang dibatasi konteks dan mutu data.</p>
@@ -69,7 +69,7 @@
   </details>
   <details>
   <summary><h3>C. Peran Variabilitas dalam Setiap Pengamatan Empiris</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan peran variabilitas dalam setiap pengamatan empiris secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: peran variabilitas dalam setiap pengamatan empiris secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa memahami variabilitas sebagai perbedaan hasil pengamatan yang wajar dan penting dalam data empiris. Mereka mampu menanyakan sumber variasi sebelum menafsirkan pola atau membandingkan kelompok.</p>
   <h4>Poin bahasan</h4><p>Jelaskan bahwa pengamatan berulang pada objek berbeda atau waktu berbeda dapat menghasilkan nilai berlainan. Sumbernya meliputi variasi alami, kondisi pengukuran, alat, pencatatan, dan pemilihan unit yang diamati.</p>
@@ -83,7 +83,7 @@
   </details>
   <details>
   <summary><h3>D. Jenis Pertanyaan Statistika: Deskriptif, Komparatif, dan Asosiatif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan jenis pertanyaan statistika: deskriptif, komparatif, dan asosiatif secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: jenis pertanyaan statistika: deskriptif, komparatif, dan asosiatif secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali pertanyaan deskriptif, komparatif, dan asosiatif serta menghubungkan masing-masing dengan data yang dibutuhkan. Tujuannya ialah menjaga kesesuaian antara pertanyaan, analisis, dan klaim.</p>
   <h4>Poin bahasan</h4><p>Pertanyaan deskriptif menanyakan ciri satu kelompok; komparatif menanyakan perbedaan antarkelompok; asosiatif menanyakan keterkaitan dua variabel. Tekankan bahwa asosiasi tidak dengan sendirinya menunjukkan sebab-akibat.</p>
@@ -97,7 +97,7 @@
   </details>
   <details>
   <summary><h3>E. Pembedaan Fakta Data, Model, dan Kesimpulan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan pembedaan fakta data, model, dan kesimpulan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: pembedaan fakta data, model, dan kesimpulan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan fakta data yang tercatat, model yang menyederhanakan fenomena, dan kesimpulan yang menafsirkan bukti. Pembedaan ini mencegah asumsi model disajikan seolah-olah hasil pengamatan langsung.</p>
   <h4>Poin bahasan</h4><p>Bahas asal data dan aturan pencatatan; model sebagai representasi dengan asumsi; serta kesimpulan sebagai jawaban terhadap pertanyaan. Jelaskan bahwa interpretasi selalu bergantung pada konteks dan kualitas pengukuran.</p>
@@ -116,7 +116,7 @@
 <p><strong>Catatan:</strong> Bab 2 membahas entitas data, variabel, dan observasi beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Unit Observasi, Individu, Kasus, dan Konteks Pengukuran</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan unit observasi, individu, kasus, dan konteks pengukuran secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: unit observasi, individu, kasus, dan konteks pengukuran secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menentukan unit observasi secara tepat, membedakannya dari individu dan kasus, serta menjelaskan bagaimana konteks pengukuran membatasi makna dan cakupan setiap observasi dalam suatu penelitian.</p>
   <h4>Poin bahasan</h4><p>Uraikan unit sebagai entitas tempat data dicatat, individu sebagai anggota populasi, dan kasus sebagai unit analisis. Bahas pula konteks pengukuran: siapa atau apa yang diukur, kapan, di mana, dan dengan prosedur apa.</p>
@@ -130,7 +130,7 @@
   </details>
   <details>
   <summary><h3>B. Konsep Variabel sebagai Atribut yang Bervariasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan konsep variabel sebagai atribut yang bervariasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: konsep variabel sebagai atribut yang bervariasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan variabel sebagai atribut yang nilainya dapat berbeda antarunit atau waktu, serta membedakan variabel dari nilai hasil pengamatan dan mengenali perannya dalam pencatatan data.</p>
   <h4>Poin bahasan</h4><p>Bahas atribut yang diukur atau diklasifikasikan, variasi nilai antarunit, dan kemungkinan nilai berubah sepanjang waktu. Kenalkan bentuk numerik dan kategoris tanpa membahas pemilihan ringkasan statistik atau analisis lanjut.</p>
@@ -144,7 +144,7 @@
   </details>
   <details>
   <summary><h3>C. Distingsi Variabel Bebas, Terikat, dan Perancu (Confounding)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan distingsi variabel bebas, terikat, dan perancu (confounding) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: distingsi variabel bebas, terikat, dan perancu (confounding) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali peran variabel bebas dan terikat dalam pertanyaan penelitian serta menjelaskan bahwa variabel perancu dapat terkait dengan keduanya, tanpa menyimpulkan hubungan sebab-akibat hanya dari asosiasi.</p>
   <h4>Poin bahasan</h4><p>Jelaskan variabel bebas sebagai faktor penjelas yang ditelaah dan variabel terikat sebagai hasil yang diamati. Perancu berkaitan dengan paparan dan hasil, sehingga asosiasi keduanya dapat memberi gambaran yang menyesatkan.</p>
@@ -158,7 +158,7 @@
   </details>
   <details>
   <summary><h3>D. Data Cross-Sectional, Deret Waktu, dan Panel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan data cross-sectional, deret waktu, dan panel secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: data cross-sectional, deret waktu, dan panel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan data cross-sectional, deret waktu, dan panel berdasarkan unit serta dimensi waktu, kemudian memilih deskripsi struktur yang sesuai dengan cara observasi dikumpulkan.</p>
   <h4>Poin bahasan</h4><p>Cross-sectional mencatat banyak unit pada satu waktu atau periode; deret waktu mencatat satu unit atau agregat berulang sepanjang waktu; panel mengikuti banyak unit yang sama pada beberapa waktu.</p>
@@ -172,7 +172,7 @@
   </details>
   <details>
   <summary><h3>E. Struktur Data Tidy: Baris, Kolom, dan Satu Nilai per Sel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan struktur data tidy: baris, kolom, dan satu nilai per sel secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: struktur data tidy: baris, kolom, dan satu nilai per sel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membaca dan menyusun data dalam format tidy dengan mengenali baris sebagai unit observasi, kolom sebagai variabel, dan setiap sel sebagai satu nilai, disertai pengenal yang jelas.</p>
   <h4>Poin bahasan</h4><p>Terangkan prinsip satu variabel per kolom, satu observasi per baris, dan satu nilai per sel. Bahas nama kolom yang informatif, pengenal unit, serta pencatatan nilai hilang tanpa menggabungkan beberapa informasi dalam satu sel.</p>
@@ -188,10 +188,10 @@
 
 <details>
 <summary><h2>Bab 3: Skala Pengukuran Stevens dan Jenis Variabel</h2></summary>
-<p><strong>Catatan:</strong> Bab 3 membahas skala pengukuran stevens dan jenis variabel beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
+<p><strong>Catatan:</strong> Bab 3 membahas skala pengukuran Stevens dan jenis variabel beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Variabel Kategorik (Nominal dan Ordinal) serta Sifat Operasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan variabel kategorik (nominal dan ordinal) serta sifat operasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: variabel kategorik (nominal dan ordinal) serta sifat operasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan variabel nominal dan ordinal serta menjelaskan operasi yang bermakna pada masing-masing skala, sehingga kode kategori tidak keliru ditafsirkan sebagai besaran numerik yang dapat dihitung.</p>
   <h4>Poin bahasan</h4><p>Nominal mengelompokkan objek tanpa urutan, sedangkan ordinal menetapkan urutan kategori tanpa menjamin jarak antarkategori sama. Keduanya menyatakan kategori; urutan hanya bermakna pada skala ordinal.</p>
@@ -205,7 +205,7 @@
   </details>
   <details>
   <summary><h3>B. Variabel Kuantitatif Diskret dan Kontinu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan variabel kuantitatif diskret dan kontinu secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: variabel kuantitatif diskret dan kontinu secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali variabel kuantitatif diskret dan kontinu dari nilai yang mungkin, serta memilih cara pencatatan yang sesuai tanpa menyamakan ketelitian alat ukur dengan sifat variabel.</p>
   <h4>Poin bahasan</h4><p>Variabel diskret memiliki nilai terpisah yang dapat dihitung, sering berupa bilangan cacah. Variabel kontinu dapat mengambil nilai pada suatu rentang; pencatatan desimalnya bergantung pada ketelitian pengukuran.</p>
@@ -219,7 +219,7 @@
   </details>
   <details>
   <summary><h3>C. Skala Interval versus Skala Rasio dan Makna Nol Mutlak</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan skala interval versus skala rasio dan makna nol mutlak secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: skala interval versus skala rasio dan makna nol mutlak secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan skala interval dan rasio dengan menilai makna nol serta operasi perbandingan yang sah, dan menjelaskan mengapa rasio nilai bermakna hanya pada skala rasio.</p>
   <h4>Poin bahasan</h4><p>Skala interval memiliki urutan dan selisih bermakna, tetapi nolnya bukan ketiadaan besaran. Skala rasio memiliki sifat tersebut sekaligus nol mutlak, sehingga perbandingan kelipatan dapat ditafsirkan.</p>
@@ -233,7 +233,7 @@
   </details>
   <details>
   <summary><h3>D. Implikasi Skala Pengukuran terhadap Ringkasan dan Grafik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan implikasi skala pengukuran terhadap ringkasan dan grafik secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: implikasi skala pengukuran terhadap ringkasan dan grafik secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menghubungkan skala pengukuran dengan ringkasan dan grafik yang sesuai, serta menghindari penyajian yang menambahkan urutan, jarak, atau makna kuantitatif yang tidak didukung data.</p>
   <h4>Poin bahasan</h4><p>Kategori nominal diringkas dengan frekuensi atau proporsi; ordinal mempertahankan urutan. Data kuantitatif dapat diringkas numerik dan ditampilkan menurut nilai, dengan pilihan grafik disesuaikan tujuan serta sifat data.</p>
@@ -247,7 +247,7 @@
   </details>
   <details>
   <summary><h3>E. Kesalahan Umum Mengkodekan Kategori sebagai Angka Numerik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan kesalahan umum mengkodekan kategori sebagai angka numerik secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: kesalahan umum mengkodekan kategori sebagai angka numerik secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengidentifikasi kode angka yang sekadar menjadi label kategori, menjelaskan akibat analisis aritmetika yang keliru, serta merancang pencatatan dan penyajian yang mempertahankan makna variabel.</p>
   <h4>Poin bahasan</h4><p>Kode numerik memudahkan entri dan pengolahan, tetapi tidak otomatis menyatakan besaran. Untuk kategori nominal, angka hanya label; untuk ordinal, angka dapat menyatakan urutan, namun belum menyatakan jarak antartingkat.</p>
@@ -261,7 +261,7 @@
   </details>
   <details>
   <summary><h3>F. Transformasi yang Sah pada Masing-Masing Skala</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan transformasi yang sah pada masing-masing skala secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: transformasi yang sah pada masing-masing skala secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan transformasi yang mempertahankan informasi pada skala nominal, ordinal, interval, dan rasio, serta membedakan perubahan kode yang sah dari perubahan yang merusak makna pengukuran.</p>
   <h4>Poin bahasan</h4><p>Transformasi yang sah harus mempertahankan relasi yang menjadi dasar skala. Nominal mempertahankan kesamaan, ordinal mempertahankan urutan, interval mempertahankan selisih, dan rasio mempertahankan selisih serta rasio terhadap nol mutlak.</p>
@@ -280,7 +280,7 @@
 <p><strong>Catatan:</strong> Bab 4 membahas populasi, kerangka sampling, dan sampel beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Definisi Populasi Target, Populasi Terjangkau, dan Kerangka Sampling</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan definisi populasi target, populasi terjangkau, dan kerangka sampling secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: definisi populasi target, populasi terjangkau, dan kerangka sampling secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menetapkan siapa atau apa yang menjadi sasaran kajian, membedakan sasaran konseptual dari unit yang benar-benar dapat dijangkau, serta menilai apakah daftar calon unit memadai untuk memilih sampel.</p>
   <h4>Poin bahasan</h4><p>Uraikan populasi target sebagai seluruh unit yang menjadi sasaran kesimpulan, populasi terjangkau sebagai bagian yang dapat diakses dalam kondisi penelitian, dan kerangka sampling sebagai daftar atau mekanisme identifikasi unit.</p>
@@ -294,7 +294,7 @@
   </details>
   <details>
   <summary><h3>B. Distingsi Parameter Populasi dan Statistik Sampel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan distingsi parameter populasi dan statistik sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: distingsi parameter populasi dan statistik sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa dapat menjelaskan bahwa parameter merangkum karakteristik populasi, sedangkan statistik dihitung dari sampel, serta mengenali perbedaan keduanya tanpa menganggap nilai sampel pasti sama dengan nilai populasi.</p>
   <h4>Poin bahasan</h4><p>Bahas perbedaan objek yang diringkas, sumber nilai, dan peran dalam penelitian: parameter mendeskripsikan populasi, sementara statistik mendeskripsikan sampel dan dapat digunakan untuk menaksir parameter.</p>
@@ -308,7 +308,7 @@
   </details>
   <details>
   <summary><h3>C. Bias Cakupan (Undercoverage) dan Kesalahan Non-Sampling</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan bias cakupan (undercoverage) dan kesalahan non-sampling secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: bias cakupan (undercoverage) dan kesalahan non-sampling secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali unit populasi yang tidak tercakup kerangka dan membedakan bias cakupan dari kesalahan non-sampling lain, serta menilai bagaimana masalah tersebut dapat membatasi keterwakilan hasil.</p>
   <h4>Poin bahasan</h4><p>Jelaskan undercoverage ketika sebagian unit populasi target tidak memiliki peluang masuk melalui kerangka. Bahas pula nonrespons, kesalahan pengukuran, dan kesalahan pengolahan sebagai sumber kesalahan non-sampling.</p>
@@ -322,7 +322,7 @@
   </details>
   <details>
   <summary><h3>D. Variabilitas Sampling sebagai Sifat Alami Penarikan Sampel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan variabilitas sampling sebagai sifat alami penarikan sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: variabilitas sampling sebagai sifat alami penarikan sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa memahami bahwa sampel berbeda dari populasi dan bahwa pengambilan sampel berulang dapat menghasilkan statistik yang berlainan, tanpa menyamakan variasi alami ini dengan kesalahan pencatatan atau bias.</p>
   <h4>Poin bahasan</h4><p>Perkenalkan variabilitas sampling sebagai perubahan statistik antarsampel yang mungkin diperoleh dari populasi sama dengan prosedur sama. Tekankan sifat alaminya, bahkan ketika pemilihan dilakukan secara cermat.</p>
@@ -335,8 +335,8 @@
   <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
   <details>
-  <summary><h3>E. Notasi Standar Populasi ($N, \mu, \sigma, p$) vs Sampel ($n, \bar{x}, s, \hat{p}$)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan notasi standar populasi ($n, \mu, \sigma, p$) vs sampel ($n, \bar{x}, s, \hat{p}$) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <summary><h3>E. Notasi Standar Populasi (<i>N</i>, μ, σ, <i>p</i>) vs Sampel (<i>n</i>, x̄, <i>s</i>, p̂)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: notasi standar populasi (<i>N</i>, μ, σ, <i>p</i>) versus sampel (<i>n</i>, x̄, <i>s</i>, p̂) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa dapat membaca dan menggunakan notasi lazim untuk ukuran populasi dan sampel, mengaitkan setiap simbol dengan objeknya, serta menghindari pertukaran simbol ketika menjelaskan ringkasan data.</p>
   <h4>Poin bahasan</h4><p>Kenalkan N dan n sebagai ukuran populasi dan sampel, μ dan x̄ sebagai rerata, σ dan s sebagai simpangan baku, serta p dan p̂ sebagai proporsi populasi dan proporsi sampel.</p>
@@ -355,7 +355,7 @@
 <p><strong>Catatan:</strong> Bab 5 membahas teknik penarikan sampel acak dasar beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Penarikan Sampel Acak Sederhana (SRS) Tanpa dan Dengan Pengembalian</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penarikan sampel acak sederhana (srs) tanpa dan dengan pengembalian secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penarikan sampel acak sederhana (SRS) tanpa dan dengan pengembalian secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan pemilihan unit secara acak sederhana, membedakan pengambilan dengan dan tanpa pengembalian, serta menentukan peluang terpilihnya unit atau sampel dalam populasi terbatas.</p>
   <h4>Poin bahasan</h4><p>Bahas kerangka sampel, ukuran populasi N dan sampel n, pengacakan yang memberi peluang setara, serta perbedaan peluang pemilihan pada setiap tahap antara prosedur dengan dan tanpa pengembalian.</p>
@@ -369,7 +369,7 @@
   </details>
   <details>
   <summary><h3>B. Penarikan Sampel Acak Berstrata (Stratified Random Sampling)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penarikan sampel acak berstrata (stratified random sampling) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penarikan sampel acak berstrata (stratified random sampling) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali pembagian populasi ke dalam strata, menjelaskan pemilihan acak di setiap strata, dan membedakan alokasi proporsional dari alokasi yang ditetapkan menurut tujuan atau biaya.</p>
   <h4>Poin bahasan</h4><p>Uraikan strata yang saling lepas dan mencakup populasi, dasar pengelompokan yang relevan, pengambilan sampel di tiap strata, serta pertimbangan alokasi ukuran sampel dan kebutuhan perbandingan antarkelompok.</p>
@@ -383,7 +383,7 @@
   </details>
   <details>
   <summary><h3>C. Penarikan Sampel Klaster (Cluster Sampling) dan Trade-Off Biaya</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penarikan sampel klaster (cluster sampling) dan trade-off biaya secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penarikan sampel klaster (cluster sampling) dan trade-off biaya secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan pengambilan sampel melalui kelompok alami, membedakan unit klaster dari unit pengamatan, dan menilai pertukaran antara biaya operasional, cakupan wilayah, serta keragaman data.</p>
   <h4>Poin bahasan</h4><p>Bahas pembentukan klaster yang mencakup populasi, pemilihan acak sebagian klaster, pencacahan seluruh anggota atau subsampel di dalamnya, serta pengaruh perjalanan dan kemiripan anggota terhadap efisiensi.</p>
@@ -397,7 +397,7 @@
   </details>
   <details>
   <summary><h3>D. Penarikan Sampel Sistematis dan Risiko Periodisitas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penarikan sampel sistematis dan risiko periodisitas secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penarikan sampel sistematis dan risiko periodisitas secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan pemilihan sistematis dengan titik awal acak dan interval tetap, serta mengenali bahwa pola periodik pada urutan kerangka sampel dapat mengganggu keterwakilan.</p>
   <h4>Poin bahasan</h4><p>Jelaskan penyusunan urutan unit, penentuan interval, pemilihan titik awal secara acak, penerapan lompatan tetap, dan pemeriksaan apakah susunan data berkaitan dengan siklus yang seirama dengan interval.</p>
@@ -411,7 +411,7 @@
   </details>
   <details>
   <summary><h3>E. Pengenalan Penarikan Sampel Non-Peluang dan Batas Generalisasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan pengenalan penarikan sampel non-peluang dan batas generalisasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: pengenalan penarikan sampel non-peluang dan batas generalisasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan pemilihan berbasis peluang dari non-peluang, mengenali contoh teknik non-peluang, dan membatasi klaim generalisasi sesuai cara peserta atau unit direkrut.</p>
   <h4>Poin bahasan</h4><p>Kenalkan sampel kemudahan, sukarela, dan purposif; jelaskan bahwa peluang inklusi tidak diketahui atau tidak dikendalikan melalui pengacakan; bahas bias seleksi, cakupan, serta kegunaan eksploratif.</p>
@@ -430,7 +430,7 @@
 <p><strong>Catatan:</strong> Bab 6 membahas desain studi: observasional versus eksperimen terkontrol beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Ciri Utama Studi Observasional dan Risiko Variabel Pengganggu</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan ciri utama studi observasional dan risiko variabel pengganggu secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: ciri utama studi observasional dan risiko variabel pengganggu secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan studi observasional dari eksperimen dan menjelaskan bagaimana variabel pengganggu dapat menghasilkan asosiasi yang menyesatkan tanpa adanya perlakuan yang ditetapkan peneliti.</p>
   <h4>Poin bahasan</h4><p>Peneliti mengamati paparan dan hasil sebagaimana terjadi, tanpa menetapkan perlakuan. Perbedaan usia, kondisi awal, atau pilihan peserta dapat terkait dengan paparan sekaligus hasil dan menjadi sumber perancuan.</p>
@@ -444,7 +444,7 @@
   </details>
   <details>
   <summary><h3>B. Prinsip Dasar Eksperimen: Kontrol, Pengacakan, dan Replikasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan prinsip dasar eksperimen: kontrol, pengacakan, dan replikasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: prinsip dasar eksperimen: kontrol, pengacakan, dan replikasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menguraikan fungsi kontrol, pengacakan, dan replikasi dalam eksperimen serta menjelaskan bagaimana ketiganya membantu membandingkan hasil perlakuan secara lebih adil dan menilai variasi.</p>
   <h4>Poin bahasan</h4><p>Kontrol menyediakan pembanding, pengacakan mengurangi pemilihan sistematis kelompok, dan replikasi menerapkan perlakuan pada banyak unit. Ketiganya berbeda fungsi dan tidak menjamin hasil bebas dari semua bias.</p>
@@ -458,7 +458,7 @@
   </details>
   <details>
   <summary><h3>C. Efek Plasebo, Penyamaran (Blinding), dan Studi Tersamar Ganda</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan efek plasebo, penyamaran (blinding), dan studi tersamar ganda secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: efek plasebo, penyamaran (blinding), dan studi tersamar ganda secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan efek plasebo, fungsi penyamaran bagi peserta dan peneliti, serta alasan studi tersamar ganda dapat mengurangi pengaruh harapan terhadap pelaksanaan dan penilaian hasil.</p>
   <h4>Poin bahasan</h4><p>Plasebo menyerupai perlakuan tetapi tidak mengandung komponen aktif yang diuji. Penyamaran membatasi pengetahuan tentang alokasi; penerapannya perlu menjaga etika, keselamatan, dan kemungkinan membuka kode saat diperlukan.</p>
@@ -472,7 +472,7 @@
   </details>
   <details>
   <summary><h3>D. Perbedaan Asosiasi Statistik dan Hubungan Kausal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perbedaan asosiasi statistik dan hubungan kausal secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: perbedaan asosiasi statistik dan hubungan kausal secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan asosiasi statistik dari hubungan kausal, menyebutkan penjelasan alternatif bagi pola data, dan menyesuaikan kekuatan kesimpulan dengan rancangan serta informasi yang tersedia.</p>
   <h4>Poin bahasan</h4><p>Asosiasi menunjukkan pola keterkaitan variabel, bukan mekanisme sebab-akibat. Kausalitas memerlukan urutan waktu dan pertimbangan penjelasan alternatif, termasuk perancu, bias pemilihan, serta kemungkinan arah hubungan terbalik.</p>
@@ -486,7 +486,7 @@
   </details>
   <details>
   <summary><h3>E. Bahaya Menarik Kesimpulan Kausal dari Survei Cross-Sectional</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan bahaya menarik kesimpulan kausal dari survei cross-sectional secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: bahaya menarik kesimpulan kausal dari survei cross-sectional secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mengapa survei cross-sectional rentan terhadap kesimpulan kausal yang keliru, terutama ketika paparan dan hasil diukur pada waktu yang sama tanpa urutan temporal yang jelas.</p>
   <h4>Poin bahasan</h4><p>Survei cross-sectional menggambarkan paparan dan hasil pada satu rentang waktu. Keterbatasannya mencakup ketidakjelasan mana yang lebih dahulu, kemungkinan kausalitas terbalik, perancu, serta perbedaan partisipasi responden.</p>
@@ -505,7 +505,7 @@
 <p><strong>Catatan:</strong> Bab 7 membahas kualitas data, bias pengukuran, dan validitas beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Validitas Pengukuran versus Reliabilitas Instrumen</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan validitas pengukuran versus reliabilitas instrumen secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: validitas pengukuran versus reliabilitas instrumen secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan ketepatan makna pengukuran dari konsistensi hasil instrumen, lalu menilai keduanya sesuai konstruk, populasi, konteks penggunaan, dan bukti yang tersedia.</p>
   <h4>Poin bahasan</h4><p>Validitas menyangkut kecocokan interpretasi skor dengan konstruk dan tujuan; reliabilitas menyangkut kestabilan atau konsistensi skor. Instrumen dapat konsisten tetapi mengukur hal yang keliru.</p>
@@ -519,7 +519,7 @@
   </details>
   <details>
   <summary><h3>B. Bias Seleksi, Bias Non-Respons, dan Bias Respons</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan bias seleksi, bias non-respons, dan bias respons secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: bias seleksi, bias non-respons, dan bias respons secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali siapa yang masuk atau tidak masuk dalam data, menilai potensi perbedaan antara responden dan nonresponden, serta menjelaskan bagaimana cara bertanya memengaruhi jawaban.</p>
   <h4>Poin bahasan</h4><p>Bias seleksi muncul ketika peluang terpilih berkaitan dengan karakteristik yang diteliti; bias nonrespons terjadi saat sebagian sampel tidak menjawab; bias respons timbul ketika jawaban menyimpang akibat proses pelaporan.</p>
@@ -533,7 +533,7 @@
   </details>
   <details>
   <summary><h3>C. Kesalahan Pengukuran Sistematis versus Acak</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan kesalahan pengukuran sistematis versus acak secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: kesalahan pengukuran sistematis versus acak secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan kesalahan sistematis yang menggeser pengukuran secara terarah dari kesalahan acak yang menghasilkan variasi tidak menentu, serta mengantisipasi dampaknya pada ringkasan data.</p>
   <h4>Poin bahasan</h4><p>Kesalahan sistematis dapat berasal dari kalibrasi, prosedur, atau instrumen dan cenderung menggeser hasil; kesalahan acak berubah antarobservasi. Keduanya berbeda dari variasi nyata antarsubjek.</p>
@@ -547,7 +547,7 @@
   </details>
   <details>
   <summary><h3>D. Definisi Operasional Variabel yang Dapat Direplikasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan definisi operasional variabel yang dapat direplikasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: definisi operasional variabel yang dapat direplikasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menyusun definisi operasional yang menjelaskan variabel, unit pengamatan, prosedur ukur, satuan, aturan pengodean, serta penanganan kondisi khusus agar pengumpulan data dapat diulang.</p>
   <h4>Poin bahasan</h4><p>Definisi operasional mengubah konsep menjadi aturan yang dapat diterapkan konsisten. Uraikan apa yang dihitung atau diukur, pada siapa, kapan, dengan alat dan skala apa, serta bagaimana nilai dicatat.</p>
@@ -561,7 +561,7 @@
   </details>
   <details>
   <summary><h3>E. Audit Awal Kualitas Data dan Deteksi Anomali Pencatatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan audit awal kualitas data dan deteksi anomali pencatatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: audit awal kualitas data dan deteksi anomali pencatatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu melakukan pemeriksaan awal kelengkapan, rentang, konsistensi, duplikasi, dan pola pencatatan, lalu menandai anomali untuk verifikasi tanpa langsung mengubah atau membuang observasi.</p>
   <h4>Poin bahasan</h4><p>Audit awal memeriksa struktur tabel, tipe dan satuan variabel, nilai hilang, kategori tak sah, duplikasi, serta ketidakselarasan antarvariabel. Anomali adalah sinyal untuk ditinjau, bukan bukti otomatis kesalahan.</p>
@@ -580,7 +580,7 @@
 <p><strong>Catatan:</strong> Bab 8 membahas pengumpulan, dokumentasi, dan kamus data beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Perancangan Instrumen Kuesioner dan Prinsip Netralitas Pertanyaan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perancangan instrumen kuesioner dan prinsip netralitas pertanyaan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: perancangan instrumen kuesioner dan prinsip netralitas pertanyaan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini membekali mahasiswa merancang kuesioner yang menghasilkan data relevan, dapat ditafsirkan, dan konsisten. Perhatian utama ialah kesesuaian butir dengan tujuan pengukuran, kejelasan bahasa, serta netralitas pilihan jawaban.</p>
   <h4>Poin bahasan</h4><p>Bahas urutan pertanyaan, satu gagasan per butir, periode rujukan, pilihan jawaban yang lengkap dan tidak tumpang tindih, serta uji coba instrumen. Jelaskan pengaruh redaksi, urutan, dan konteks terhadap respons.</p>
@@ -594,7 +594,7 @@
   </details>
   <details>
   <summary><h3>B. Metadata, Kamus Data (Codebook), dan Satuan Pengukuran</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan metadata, kamus data (codebook), dan satuan pengukuran secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: metadata, kamus data (codebook), dan satuan pengukuran secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini menjelaskan dokumentasi variabel agar data dapat dibaca dan digunakan secara konsisten. Mahasiswa berlatih menghubungkan nama variabel, definisi operasional, kode, satuan, serta aturan pencatatan dengan isi berkas.</p>
   <h4>Poin bahasan</h4><p>Bahas metadata tingkat berkas dan variabel, nama serta label variabel, definisi, tipe data, kode nilai, satuan, sumber, dan penanganan nilai hilang. Bedakan dokumentasi data dari nilai yang tercatat pada setiap baris.</p>
@@ -608,13 +608,13 @@
   </details>
   <details>
   <summary><h3>C. Versi Berkas Data dan Reproduksibilitas Pencatatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan versi berkas data dan reproduksibilitas pencatatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: versi berkas data dan reproduksibilitas pencatatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini membangun kebiasaan menyimpan riwayat perubahan data secara tertib. Mahasiswa memahami cara mengenali versi, mempertahankan data mentah, dan mencatat transformasi agar proses pencatatan dapat ditelusuri serta diulang.</p>
   <h4>Poin bahasan</h4><p>Bahas pemisahan data mentah dan hasil olahan, penamaan berkas yang konsisten, tanggal atau nomor versi, catatan perubahan, serta penyimpanan salinan. Tekankan bahwa perubahan harus terdokumentasi dan tidak menimpa sumber tanpa jejak.</p>
   <h4>Definisi &amp; notasi</h4><p>Versi berkas adalah penanda keadaan berkas pada waktu atau tahap tertentu. Reproduksibilitas pencatatan berarti orang lain dapat memahami asal, perubahan, dan aturan yang menghasilkan berkas yang dianalisis.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tidak diperlukan rumus. Simpan salinan mentah hanya-baca, beri nama berkas yang informatif, catat tanggal, pelaku, perubahan, dan alasan pada log, lalu simpan hasil olahan terpisah beserta aturan transformasinya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Misalnya, survei_2025-03-01_mentah.csv dipertahankan, sedangkan survei_2025-03-03_bersih.csv menjadi hasil olahan. Latihan: buat log yang mencatat koreksi salah ketik tanpa menghapus nilai sumber.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalnya, survei_2025-03-01_mentah.CSV dipertahankan, sedangkan survei_2025-03-03_bersih.CSV menjadi hasil olahan. Latihan: buat log yang mencatat koreksi salah ketik tanpa menghapus nilai sumber.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan mencakup disiplin dasar versi dan pencatatan, bukan pengembangan perangkat lunak, sistem kontrol versi tingkat lanjut, atau otomasi alur kerja. Teknik analisis yang dapat direproduksi dibahas sesuai cakupan buku berikutnya.</p>
   <h4>Keterkaitan</h4><p>Riwayat versi melengkapi metadata dan codebook dengan menjelaskan perubahan yang terjadi pada berkas. Praktik ini membantu pemeriksaan penyajian data dan memberi dasar dokumentasi untuk analisis selanjutnya.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum mencakup menimpa data mentah, memakai nama akhir atau terbaru yang tidak jelas, mengubah kode tanpa memperbarui codebook, dan tidak mencatat alasan koreksi. Semua itu menyulitkan penelusuran hasil.</p>
@@ -622,7 +622,7 @@
   </details>
   <details>
   <summary><h3>D. Format Penyimpanan Data Terbuka (CSV, TSV) dan Konvensi Penulisan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan format penyimpanan data terbuka (csv, tsv) dan konvensi penulisan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: format penyimpanan data terbuka (CSV, TSV) dan konvensi penulisan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini mengenalkan penyimpanan tabel sederhana dalam format teks terbuka agar data mudah dipertukarkan. Mahasiswa belajar membedakan CSV dan TSV serta menerapkan konvensi yang menjaga batas kolom dan keterbacaan nilai.</p>
   <h4>Poin bahasan</h4><p>Bahas pemisah koma pada CSV dan tab pada TSV, baris tajuk, satu observasi per baris, aturan tanda kutip, pengodean karakter, serta konsistensi penulisan nilai hilang. Periksa pemisah desimal agar tidak rancu dengan koma.</p>
@@ -636,7 +636,7 @@
   </details>
   <details>
   <summary><h3>E. Etika Dasar, Anonimisasi, dan Persetujuan Responden</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan etika dasar, anonimisasi, dan persetujuan responden secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: etika dasar, anonimisasi, dan persetujuan responden secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini mengenalkan tanggung jawab dasar saat mengumpulkan dan menyimpan data responden. Mahasiswa memahami perlunya persetujuan yang layak, pembatasan akses, dan pengurangan risiko identifikasi dalam dokumentasi data.</p>
   <h4>Poin bahasan</h4><p>Bahas tujuan pengumpulan, informasi yang disampaikan sebelum persetujuan, kesukarelaan, kerahasiaan, pembatasan akses, serta penghapusan pengenal langsung bila tidak diperlukan. Tekankan bahwa risiko identifikasi dapat tetap ada.</p>
@@ -655,7 +655,7 @@
 <p><strong>Catatan:</strong> Bab 9 membahas pembersihan dan penyiapan data awal beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Identifikasi Nilai Hilang (Missing Values) dan Jenis Pola Hilang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan identifikasi nilai hilang (missing values) dan jenis pola hilang secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: identifikasi nilai hilang (missing values) dan jenis pola hilang secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali nilai yang tidak tercatat, membedakan kode kehilangan dari nilai sah, serta merangkum lokasi dan frekuensinya sebelum analisis. Tujuannya ialah menjaga interpretasi data tanpa menganggap semua kekosongan bermakna sama.</p>
   <h4>Poin bahasan</h4><p>Bahas sel kosong, NA, kode khusus seperti −99, dan pola hilang menurut variabel atau kelompok. Bedakan hilang pada satu butir dari satu baris yang seluruhnya kosong; catat jumlah dan proporsinya dengan penyebut yang jelas.</p>
@@ -669,7 +669,7 @@
   </details>
   <details>
   <summary><h3>B. Penanganan Data Duplikat dan Inkonsistensi Penulisan Kategori</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penanganan data duplikat dan inkonsistensi penulisan kategori secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penanganan data duplikat dan inkonsistensi penulisan kategori secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menemukan baris berulang dan variasi ejaan kategori, lalu menentukan tindakan berdasarkan unit observasi dan aturan pengodean. Pembersihan harus mencegah hitung ganda tanpa menghapus pengamatan sah.</p>
   <h4>Poin bahasan</h4><p>Bahas duplikat identik dan duplikat berdasarkan kunci, seperti ID responden, serta variasi kapitalisasi, spasi, tanda baca, dan ejaan kategori. Bedakan rekaman ganda dari dua kejadian sah yang kebetulan memiliki nilai serupa.</p>
@@ -683,7 +683,7 @@
   </details>
   <details>
   <summary><h3>C. Verifikasi Rentang Nilai Masuk Akal (Plausibility Checks)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan verifikasi rentang nilai masuk akal (plausibility checks) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: verifikasi rentang nilai masuk akal (plausibility checks) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menilai apakah nilai berada dalam rentang yang masuk akal menurut definisi variabel dan konteks pengukuran. Pemeriksaan ini menandai kasus untuk verifikasi, bukan menetapkan bahwa semua nilai tak lazim pasti salah.</p>
   <h4>Poin bahasan</h4><p>Bahas batas teknis dan substantif, nilai di luar rentang, urutan tanggal yang mustahil, serta pemeriksaan konsistensi antarvariabel. Bedakan pelanggaran aturan pasti dari nilai yang hanya jarang atau mengejutkan.</p>
@@ -697,7 +697,7 @@
   </details>
   <details>
   <summary><h3>D. Konversi Tipe Data dan Standarisasi Satuan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan konversi tipe data dan standarisasi satuan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: konversi tipe data dan standarisasi satuan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengubah representasi data ke tipe dan satuan yang sesuai tanpa mengubah makna pengukuran. Konversi yang terdokumentasi membuat perhitungan dan perbandingan antarpengamatan dapat dilakukan secara konsisten.</p>
   <h4>Poin bahasan</h4><p>Bahas teks yang tampak numerik, tanggal, kategori, pemisah desimal, satuan ukur, serta nilai gagal dikonversi. Bedakan kode kategori numerik dari besaran kuantitatif agar operasi aritmetika tidak diterapkan secara keliru.</p>
@@ -711,7 +711,7 @@
   </details>
   <details>
   <summary><h3>E. Transparansi Log Pembersihan Data Tanpa Manipulasi Hasil</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan transparansi log pembersihan data tanpa manipulasi hasil secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: transparansi log pembersihan data tanpa manipulasi hasil secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mendokumentasikan setiap perubahan data agar proses dapat ditinjau dan diulang. Log yang transparan memisahkan perbaikan berbukti dari pilihan analitis serta mencegah pembersihan digunakan untuk mengarahkan hasil.</p>
   <h4>Poin bahasan</h4><p>Bahas pencatatan tanggal, variabel, jumlah baris terdampak, nilai sebelum dan sesudah, aturan, alasan, serta pelaksana. Simpan data mentah terpisah dan laporkan keputusan yang memengaruhi cakupan atau interpretasi.</p>
@@ -725,7 +725,7 @@
   </details>
   <details>
   <summary><h3>F. Perbedaan Pencilan Kesalahan Entri dan Nilai Ekstrem Nyata</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perbedaan pencilan kesalahan entri dan nilai ekstrem nyata secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: perbedaan pencilan kesalahan entri dan nilai ekstrem nyata secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan pencilan akibat kesalahan entri dari nilai ekstrem yang mungkin sah. Penilaian menggabungkan konteks, sumber, dan pola data; posisi jauh dari nilai lain saja tidak cukup untuk menghapus pengamatan.</p>
   <h4>Poin bahasan</h4><p>Bahas salah ketik, salah satuan, salah kode, dan nilai ekstrem nyata yang mungkin mencerminkan variasi populasi. Tandai kasus untuk pemeriksaan, lalu gunakan instrumen atau sumber asal untuk menilai apakah koreksi dapat dibenarkan.</p>
@@ -744,7 +744,7 @@
 <p><strong>Catatan:</strong> Bab 10 membahas tabel distribusi frekuensi data kategorik beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Penyusunan Tabel Frekuensi Absolut, Relatif, dan Persentase</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penyusunan tabel frekuensi absolut, relatif, dan persentase secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penyusunan tabel frekuensi absolut, relatif, dan persentase secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menyusun tabel satu arah untuk merangkum banyaknya pengamatan pada setiap kategori, lalu menyajikan frekuensi dalam bentuk absolut, relatif, dan persentase agar komposisi data kategorik mudah dibaca.</p>
   <h4>Poin bahasan</h4><p>Uraikan penetapan kategori yang saling terpisah dan mencakup seluruh data, pencacahan frekuensi, pemilihan penyebut, serta penamaan kolom dan judul tabel yang menjelaskan populasi atau sampel dan konteks pengamatan.</p>
@@ -754,11 +754,11 @@
   <h4>Batas Cakupan</h4><p>Fokus pada tabel frekuensi satu arah dan perhitungan proporsi dasar. Pembahasan tidak mencakup ukuran pemusatan atau penyebaran, visualisasi kategorik tingkat lanjut, tabel silang, maupun penarikan kesimpulan inferensial.</p>
   <h4>Keterkaitan</h4><p>Tabel frekuensi mengubah daftar kategori menjadi ringkasan yang siap ditafsirkan dan menjadi dasar pembahasan proporsi pada subbab E. Prinsip kelengkapan kategori juga penting saat membaca atau membandingkan tabel.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dicegah meliputi menghitung satu pengamatan lebih dari sekali, menghilangkan kategori tanpa penjelasan, memakai penyebut yang tidak konsisten, serta menyamakan frekuensi absolut dengan persentase.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>B. Aturan Pembulatan Persentase dan Total 100%</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan aturan pembulatan persentase dan total 100% secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: aturan pembulatan persentase dan total 100% secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membulatkan persentase tabel secara transparan, memahami bahwa pembulatan tiap baris dapat mengubah jumlah yang tercetak, serta membedakan ketepatan hitung dari tampilan angka hasil pembulatan.</p>
   <h4>Poin bahasan</h4><p>Bahas ketelitian desimal yang konsisten, jumlah persentase sebelum dan sesudah pembulatan, penyebab total tercetak bukan tepat 100%, dan cara memberi catatan bila penyesuaian tampilan diperlukan.</p>
@@ -768,11 +768,11 @@
   <h4>Batas Cakupan</h4><p>Subbab ini membahas pembulatan dan pelaporan total persentase, bukan metode numerik umum atau pemilihan tingkat ketelitian berdasarkan model. Tidak ada pembahasan estimasi, galat baku, atau ketidakpastian inferensial.</p>
   <h4>Keterkaitan</h4><p>Aturan pembulatan melengkapi penyusunan tabel pada subbab A dan membantu pembaca menafsirkan persentase pada subbab E. Konsistensi tampilan penting saat kategori pada tabel dibandingkan.</p>
   <h4>Kesalahan umum</h4><p>Hindari memaksa total menjadi 100% dengan mengubah angka secara diam-diam, mencampur jumlah desimal, atau menganggap selisih 0,1 poin persentase sebagai kesalahan pencacahan tanpa memeriksa data asal.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>C. Pengurutan Kategori Nominal (Frekuensi/Pareto) vs Ordinal (Alami)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan pengurutan kategori nominal (frekuensi/pareto) vs ordinal (alami) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: pengurutan kategori nominal (frekuensi/Pareto) vs ordinal (alami) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu memilih urutan kategori yang sesuai dengan skala pengukuran dan tujuan penyajian: mempertahankan urutan bermakna pada data ordinal serta menentukan urutan informatif untuk kategori nominal.</p>
   <h4>Poin bahasan</h4><p>Bedakan kategori nominal tanpa tingkatan dari kategori ordinal yang memiliki urutan alami. Untuk nominal, pertimbangkan urutan abjad atau frekuensi menurun; jelaskan alasan pemilihan agar pembaca tidak menyangka urutan itu bermakna.</p>
@@ -782,11 +782,11 @@
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada pengurutan baris tabel satu arah. Tidak membahas diagram Pareto, analisis prioritas sebab, pemodelan kategori ordinal, atau prosedur EDA lanjut untuk membandingkan distribusi.</p>
   <h4>Keterkaitan</h4><p>Urutan kategori memengaruhi kemudahan membaca tabel yang frekuensi dan persentasenya dibahas pada subbab A. Pemilihan urutan yang tepat juga mengurangi risiko pembaca mengira kategori nominal memiliki peringkat.</p>
   <h4>Kesalahan umum</h4><p>Jangan mengurutkan kategori ordinal berdasarkan frekuensi hingga urutan tingkatannya hilang. Sebaliknya, urutan Pareto pada kategori nominal bukan bukti bahwa kategori berfrekuensi besar memiliki nilai atau mutu yang lebih tinggi.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>D. Penggabungan Kategori Kecil dan Risiko Kehilangan Informasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penggabungan kategori kecil dan risiko kehilangan informasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penggabungan kategori kecil dan risiko kehilangan informasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menilai kapan kategori berfrekuensi kecil layak digabung untuk menyederhanakan tabel, menyebutkan dasar penggabungan, dan menjelaskan bahwa penggabungan mengurangi rincian yang dapat dipelajari.</p>
   <h4>Poin bahasan</h4><p>Bahas tujuan ringkas, kesesuaian makna kategori, transparansi aturan pengelompokan, dan pelaporan kategori gabungan. Bedakan penggabungan yang substantif dari tindakan yang hanya dilakukan untuk menyembunyikan nilai kecil.</p>
@@ -796,11 +796,11 @@
   <h4>Batas Cakupan</h4><p>Tidak menetapkan ambang universal untuk kategori kecil dan tidak membahas perlindungan kerahasiaan secara teknis. Fokusnya ialah keputusan penyajian, keterbandingan kategori, dan kehilangan informasi pada tabel deskriptif.</p>
   <h4>Keterkaitan</h4><p>Penggabungan mengubah kategori yang ditampilkan pada tabel subbab A dan dapat memengaruhi urutan frekuensi pada subbab C. Karena itu, aturan penggabungan perlu dinyatakan agar pembaca memahami dasar perbandingan.</p>
   <h4>Kesalahan umum</h4><p>Hindari menggabungkan kategori yang tidak sejenis hanya demi tabel ringkas, menyebut kategori gabungan tanpa menerangkan isinya, atau membandingkan hasil setelah penggabungan dengan tabel terperinci seolah informasinya setara.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>E. Interpretasi Proporsi dan Rasio Dasar pada Tabel Satu Arah</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan interpretasi proporsi dan rasio dasar pada tabel satu arah secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: interpretasi proporsi dan rasio dasar pada tabel satu arah secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membaca proporsi sebagai bagian dari keseluruhan yang ditentukan, menyatakan pembilang dan penyebut secara tepat, serta menghitung rasio dasar tanpa mencampuradukkan rasio dengan proporsi atau persentase.</p>
   <h4>Poin bahasan</h4><p>Jelaskan proporsi kategori terhadap seluruh pengamatan, perbandingan dua frekuensi sebagai rasio, serta pentingnya menyebut kelompok acuan dan penyebut. Tafsirkan hasil hanya untuk populasi atau sampel yang dicakup tabel.</p>
@@ -810,7 +810,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan mencakup interpretasi aritmetis tabel satu arah saja. Tidak membahas rasio risiko, odds, hubungan antarvariabel, generalisasi dari sampel, atau klaim sebab-akibat.</p>
   <h4>Keterkaitan</h4><p>Subbab ini memakai frekuensi dan persentase yang disusun pada subbab A serta aturan pembulatan pada subbab B. Penyebutan penyebut yang jelas menjaga interpretasi tabel tetap sejalan dengan cakupan datanya.</p>
   <h4>Kesalahan umum</h4><p>Jangan menafsirkan 45% sebagai 45 pengamatan tanpa mengetahui n, menyebut rasio 18/12 sebagai proporsi dari seluruh responden, atau membuat klaim tentang kelompok di luar data yang diringkas.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
 </details>
 
@@ -818,8 +818,8 @@
 <summary><h2>Bab 11: Tabel Kontingensi Dua Arah dan Proporsi Bersyarat</h2></summary>
 <p><strong>Catatan:</strong> Bab 11 membahas tabel kontingensi dua arah dan proporsi bersyarat beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Struktur Tabel Kontingensi $r \times c$ dan Frekuensi Marginal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan struktur tabel kontingensi $r \times c$ dan frekuensi marginal secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <summary><h3>A. Struktur Tabel Kontingensi <i>r</i> × <i>c</i> dan Frekuensi Marginal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: struktur tabel kontingensi $r \times c$ dan frekuensi marginal secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan cara membaca susunan kategori pada tabel r × c serta menghubungkan sel, total baris, total kolom, dan total keseluruhan sebagai ringkasan frekuensi dua variabel kategoris.</p>
   <h4>Poin bahasan</h4><p>Baris dan kolom mewakili kategori dua variabel; isi sel adalah frekuensi gabungan. Jumlah setiap baris dan kolom disebut frekuensi marginal, sedangkan jumlah seluruh sel menjadi ukuran sampel.</p>
@@ -829,11 +829,11 @@
   <h4>Batas Cakupan</h4><p>Fokus pada struktur dan pemeriksaan frekuensi, bukan pemilihan ukuran pemusatan atau penyebaran. Pengodean kategori dan pembahasan desain sampel hanya disentuh seperlunya untuk memahami tabel.</p>
   <h4>Keterkaitan</h4><p>Marginal menjadi dasar menghitung distribusi satu variabel, sedangkan isi sel mendukung distribusi bersama dan bersyarat pada subbab berikutnya; tabel juga menyediakan konteks untuk membaca kelompok.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan lazim meliputi menjumlahkan kategori secara keliru, menghilangkan kategori kosong, menganggap marginal sebagai frekuensi sel, atau memperoleh total baris dan kolom yang tidak konsisten dengan N.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>B. Distribusi Bersama (Joint) versus Distribusi Bersyarat (Conditional)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan distribusi bersama (joint) versus distribusi bersyarat (conditional) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: distribusi bersama (joint) versus distribusi bersyarat (conditional) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan distribusi bersama, yang merangkum proporsi pasangan kategori dalam seluruh data, dari distribusi bersyarat, yang merangkum proporsi kategori setelah satu kelompok tertentu ditetapkan.</p>
   <h4>Poin bahasan</h4><p>Proporsi bersama memakai total keseluruhan sebagai penyebut; proporsi bersyarat memakai marginal kelompok yang menjadi syarat. Keduanya menjawab pertanyaan berbeda meskipun bersumber dari sel tabel yang sama.</p>
@@ -843,11 +843,11 @@
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada interpretasi deskriptif proporsi dalam tabel. Tidak digunakan untuk menyimpulkan sebab-akibat, menguji hipotesis, atau mengembangkan kerangka inferensi tentang populasi.</p>
   <h4>Keterkaitan</h4><p>Pemahaman penyebut ini menyiapkan pemilihan arah persentase pada subbab C. Distribusi marginal pada subbab A menyediakan jumlah kelompok yang diperlukan untuk menghitung proporsi bersyarat.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan proporsi bersama dan bersyarat atau membagi dengan total yang tidak menjawab pertanyaan. Persentase bersyarat dalam tiap kelompok yang sama harus berjumlah 100%.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>C. Pemilihan Arah Persentase: Baris vs Kolom Sesuai Pertanyaan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan pemilihan arah persentase: baris vs kolom sesuai pertanyaan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: pemilihan arah persentase: baris vs kolom sesuai pertanyaan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih pemilihan penyebut persentase berdasarkan pertanyaan: persentase baris untuk membandingkan komposisi kategori kolom di dalam tiap baris, atau persentase kolom untuk arah kebalikannya.</p>
   <h4>Poin bahasan</h4><p>Arah persentase ditentukan oleh kelompok pembanding dan kategori hasil yang ingin ditelaah, bukan oleh tampilan tabel. Nyatakan secara eksplisit kelompok yang menjadi penyebut sebelum membandingkan angka.</p>
@@ -857,11 +857,11 @@
   <h4>Batas Cakupan</h4><p>Subbab membahas pilihan dan pembacaan persentase, bukan visualisasi lanjutan atau ukuran asosiasi formal. Tidak membahas koreksi terhadap perancu maupun penalaran kausal.</p>
   <h4>Keterkaitan</h4><p>Persentase baris atau kolom merupakan bentuk distribusi bersyarat dari subbab B. Pilihan yang tepat menjadi prasyarat perbandingan risiko dasar pada subbab D.</p>
   <h4>Kesalahan umum</h4><p>Membalik penyebut dapat mengubah pertanyaan yang dijawab. Hindari membandingkan persentase baris satu kelompok dengan persentase kolom kelompok lain, serta jangan mengabaikan jumlah kasus tiap kelompok.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>D. Membandingkan Kelompok dengan Perbandingan Risiko Dasar</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan membandingkan kelompok dengan perbandingan risiko dasar secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: membandingkan kelompok dengan perbandingan risiko dasar secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan perbandingan proporsi kejadian antarkelompok dengan penyebut yang sesuai, sehingga pembaca dapat membedakan banyaknya kasus dari risiko atau proporsi kejadian dalam kelompok.</p>
   <h4>Poin bahasan</h4><p>Untuk tiap kelompok, hitung kasus kejadian dibagi seluruh anggota kelompok. Bandingkan proporsi tersebut melalui selisih atau rasio risiko dasar, sambil memperhatikan ukuran kelompok dan konteks data.</p>
@@ -871,11 +871,11 @@
   <h4>Batas Cakupan</h4><p>Perbandingan bersifat deskriptif dan tidak membuktikan kelompok menyebabkan perbedaan. Penyesuaian perancu, ketidakpastian estimasi, dan uji inferensial berada di luar cakupan bab ini.</p>
   <h4>Keterkaitan</h4><p>Perhitungan menggunakan distribusi bersyarat dan arah persentase yang tepat dari subbab B–C. Perbedaan komposisi kelompok menjadi perhatian saat membaca tabel teragregasi pada subbab E.</p>
   <h4>Kesalahan umum</h4><p>Jangan membandingkan jumlah kasus tanpa mempertimbangkan ukuran kelompok. Selisih 10 poin persentase bukan rasio 10%, dan rasio risiko tidak terdefinisi bila proporsi pembanding bernilai nol.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>E. Pengantar Paradoks Simpson dalam Tabel Teragregasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan pengantar paradoks simpson dalam tabel teragregasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: pengantar paradoks Simpson dalam tabel teragregasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan kemungkinan bahwa pola gabungan dalam tabel teragregasi berlawanan dengan pola pada setiap subkelompok, serta menekankan perlunya memeriksa komposisi kelompok sebelum menarik kesimpulan.</p>
   <h4>Poin bahasan</h4><p>Paradoks Simpson dapat muncul ketika kelompok memiliki proporsi kejadian berbeda dan proporsi subkelompok tidak sama. Agregasi menggabungkan komposisi yang berlainan sehingga perbandingan keseluruhan dapat berubah arah.</p>
@@ -885,7 +885,7 @@
   <h4>Batas Cakupan</h4><p>Contoh hanya memperlihatkan pembalikan deskriptif akibat komposisi subkelompok. Penentuan sebab-akibat, pemodelan multivariabel, dan metode inferensial untuk mengatasi perancu tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Subbab ini menggabungkan tabel kontingensi, proporsi bersyarat, dan perbandingan risiko. Ia mengingatkan bahwa persentase keseluruhan saja dapat menyembunyikan pola antarkelompok.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap pembalikan sebagai kesalahan hitung atau memilih hasil agregat maupun subkelompok tanpa mempertimbangkan pertanyaan. Periksa penyebut, definisi subkategori, dan komposisi tiap kelompok.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
 </details>
 
@@ -894,7 +894,7 @@
 <p><strong>Catatan:</strong> Bab 12 membahas tabel distribusi frekuensi data kuantitatif beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Penentuan Jumlah Kelas dan Lebar Kelas (Aturan Sturges/Freedman-Diaconis)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penentuan jumlah kelas dan lebar kelas (aturan sturges/freedman-diaconis) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penentuan jumlah kelas dan lebar kelas (aturan Sturges/Freedman–Diaconis) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa dapat memilih jumlah dan lebar kelas yang masuk akal untuk merangkum data kuantitatif, memahami bahwa aturan praktis memberi titik awal, bukan jawaban tunggal, serta menilai akibat pilihan tersebut bagi keterbacaan tabel.</p>
   <h4>Poin bahasan</h4><p>Bandingkan aturan Sturges yang bergantung pada ukuran sampel dengan aturan Freedman–Diaconis yang memakai rentang antarkuartil; jelaskan pembulatan jumlah kelas, penyesuaian lebar, dan perlunya mencakup seluruh rentang data.</p>
@@ -904,11 +904,11 @@
   <h4>Batas Cakupan</h4><p>Cukup gunakan aturan sebagai panduan penyusunan tabel; jangan mengembangkan teori pemilihan bin, optimasi visual, atau analisis eksplorasi lanjut. Pembahasan ukuran pemusatan dan penyebaran secara mendalam berada di Buku 02.</p>
   <h4>Keterkaitan</h4><p>Jumlah dan lebar kelas menentukan interval yang dipakai untuk batas, tepi, titik tengah, serta frekuensi kumulatif pada subbab berikutnya; pilihan bin juga memengaruhi bentuk yang tampak, dibahas pada subbab E.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap Sturges atau Freedman–Diaconis selalu menghasilkan pilihan terbaik, membulatkan k tanpa alasan, atau memilih h yang meninggalkan data di luar tabel; periksa cakupan rentang dan keterbacaan hasil.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>B. Batas Kelas, Tepi Kelas, dan Titik Tengah Kelas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan batas kelas, tepi kelas, dan titik tengah kelas secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: batas kelas, tepi kelas, dan titik tengah kelas secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan batas kelas, tepi kelas, dan titik tengah, lalu menggunakannya secara konsisten untuk menyusun interval data kuantitatif tanpa celah atau tumpang tindih.</p>
   <h4>Poin bahasan</h4><p>Terangkan bahwa batas menyatakan nilai yang dicantumkan pada interval, tepi memisahkan kelas bersebelahan pada skala kontinu, dan titik tengah mewakili pusat interval; jelaskan penyesuaian tepi menurut ketelitian pengukuran.</p>
@@ -918,11 +918,11 @@
   <h4>Batas Cakupan</h4><p>Fokus pada istilah dan konstruksi interval tabel frekuensi; tidak membahas pengelompokan data dengan ketelitian campuran atau metode estimasi lanjutan. Grafik histogram hanya dapat disebut sebagai konteks, bukan materi utama.</p>
   <h4>Keterkaitan</h4><p>Lebar kelas dari subbab A membantu menetapkan batas interval; tepi dan aturan inklusi memastikan frekuensi pada subbab C tidak menghitung pengamatan dua kali atau menghilangkan nilai di antara kelas.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan batas kelas dengan tepi kelas, memakai koreksi 0,5 tanpa mengetahui ketelitian pencatatan, atau menganggap titik tengah sebagai nilai data yang benar-benar teramati.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>C. Frekuensi Kumulatif Kurang Dari dan Lebih Dari</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan frekuensi kumulatif kurang dari dan lebih dari secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: frekuensi kumulatif kurang dari dan lebih dari secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa dapat menghitung dan menafsirkan frekuensi kumulatif kurang dari maupun lebih dari, serta memilih arah penjumlahan yang sesuai dengan pertanyaan tentang banyak pengamatan.</p>
   <h4>Poin bahasan</h4><p>Jelaskan penjumlahan frekuensi dari kelas pertama ke kelas terakhir untuk kumulatif kurang dari, dan dari kelas terakhir ke kelas pertama untuk kumulatif lebih dari; tegaskan arti batas yang digunakan.</p>
@@ -932,11 +932,11 @@
   <h4>Batas Cakupan</h4><p>Bahas tabel dan interpretasi hitungan kumulatif saja; tidak mengembangkan fungsi distribusi empiris atau prosedur inferensial. Perbedaan konvensi batas perlu disebut agar frasa kurang dari dan lebih dari tidak ambigu.</p>
   <h4>Keterkaitan</h4><p>Frekuensi kumulatif memakai frekuensi kelas yang dibentuk pada subbab A dan B; hasilnya menjadi dasar frekuensi relatif kumulatif serta estimasi persentil pada subbab D.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dicegah meliputi menjumlahkan dari arah yang keliru, mengulang frekuensi kelas, dan mengabaikan pemeriksaan total; jelaskan pula bahwa kumulatif lebih dari dapat memakai konvensi batas berbeda.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>D. Frekuensi Relatif Kumulatif dan Estimasi Persentil dari Tabel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan frekuensi relatif kumulatif dan estimasi persentil dari tabel secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: frekuensi relatif kumulatif dan estimasi persentil dari tabel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengubah frekuensi kumulatif menjadi proporsi atau persentase, lalu membaca perkiraan persentil dari tabel berkelompok dengan menyatakan asumsi dan keterbatasan interpolasinya.</p>
   <h4>Poin bahasan</h4><p>Hubungkan frekuensi kumulatif dengan n untuk memperoleh frekuensi relatif kumulatif; jelaskan pencarian kelas persentil dan interpolasi di dalam kelas sebagai pendekatan, bukan nilai data pasti.</p>
@@ -946,11 +946,11 @@
   <h4>Batas Cakupan</h4><p>Estimasi persentil di sini hanya pendekatan dari tabel berkelompok dengan asumsi sebaran merata dalam kelas; tidak membahas kuantil data mentah, ketidakpastian estimasi, atau penalaran inferensial lengkap.</p>
   <h4>Keterkaitan</h4><p>Frekuensi kumulatif dari subbab C menentukan kelas yang memuat posisi persentil; lebar dan tepi kelas dari subbab A–B diperlukan untuk interpolasi, sedangkan pilihan kelas memengaruhi ketelitian hasil.</p>
   <h4>Kesalahan umum</h4><p>Jangan melaporkan interpolasi sebagai persentil eksak, memakai C yang mencakup kelas persentil, mencampur p dengan pn/100, atau lupa mengubah proporsi menjadi persen ketika menyajikan frekuensi relatif.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>E. Dampak Lebar Kelas terhadap Persepsi Bentuk Distribusi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan dampak lebar kelas terhadap persepsi bentuk distribusi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: dampak lebar kelas terhadap persepsi bentuk distribusi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa dapat menjelaskan bagaimana lebar kelas dan titik awal interval memengaruhi bentuk distribusi yang terlihat, serta menghindari kesimpulan berlebihan dari satu tabel berkelompok.</p>
   <h4>Poin bahasan</h4><p>Bahas kompromi antara detail dan kestabilan tampilan: kelas sempit dapat menonjolkan variasi lokal, sedangkan kelas lebar dapat menyamarkan puncak, celah, kemencengan, atau kelompok data.</p>
@@ -960,7 +960,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada pengaruh pengelompokan terhadap persepsi tabel distribusi frekuensi; teknik EDA lanjut, boxplot, violin, dan korelasi termasuk Buku 03 dan tidak dikembangkan di sini.</p>
   <h4>Keterkaitan</h4><p>Subbab ini menutup rangkaian dengan menilai pilihan jumlah dan lebar kelas dari A serta interval dan frekuensi dari B–D; hasilnya menegaskan bahwa tabel adalah ringkasan yang bergantung pada rancangan kelas.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan pola tabel dengan bentuk pasti data mentah, memilih lebar hanya agar tampilan dramatis, atau membandingkan tabel dengan cakupan berbeda tanpa penjelasan; selalu ungkapkan pilihan kelas.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
 </details>
 
@@ -969,7 +969,7 @@
 <p><strong>Catatan:</strong> Bab 13 membahas penyajian grafik data kategorik beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Diagram Batang (Bar Chart) Vertikal, Horizontal, dan Terurut</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram batang (bar chart) vertikal, horizontal, dan terurut secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: diagram batang (bar chart) vertikal, horizontal, dan terurut secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu memilih orientasi diagram batang sesuai nama dan panjang label kategori, menyusun kategori secara alfabetis atau berdasarkan frekuensi, serta membandingkan tinggi batang tanpa mengubah makna data.</p>
   <h4>Poin bahasan</h4><p>Batang mewakili kategori yang terpisah dan memiliki lebar seragam; tinggi atau panjangnya menyatakan frekuensi atau proporsi. Orientasi vertikal dan horizontal menyajikan informasi yang sama, sedangkan urutan perlu dijelaskan.</p>
@@ -979,11 +979,11 @@
   <h4>Batas Cakupan</h4><p>Subbab ini membahas penyajian frekuensi kategori sederhana, bukan pemodelan hubungan, peringkasan numerik mendalam, atau inferensi. Grafik tidak menjelaskan sebab perbedaan dan tidak menggantikan pemeriksaan cara data dikumpulkan.</p>
   <h4>Keterkaitan</h4><p>Frekuensi kategori menjadi dasar bagi diagram berkelompok, bertumpuk, dan Pareto pada subbab berikutnya. Pemilihan skala menghubungkan pembacaan grafik dengan prinsip sumbu nol, sedangkan proporsi membantu membandingkan kelompok berlainan ukuran.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan lazim meliputi membuat batang saling bersentuhan seperti histogram, menghilangkan label atau satuan, serta mengubah urutan tanpa alasan yang dinyatakan. Tinggi batang juga tidak boleh menyatakan angka yang berbeda dari tabel sumber.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>B. Diagram Batang Berkelompok dan Bertumpuk (Grouped &amp; Stacked)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram batang berkelompok dan bertumpuk (grouped &amp; stacked) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: diagram batang berkelompok dan bertumpuk (grouped &amp; stacked) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menyajikan dua variabel kategorik dalam diagram batang berkelompok atau bertumpuk, membaca frekuensi total dan komponen secara tepat, serta memilih bentuk yang paling mendukung tujuan perbandingan.</p>
   <h4>Poin bahasan</h4><p>Diagram berkelompok menempatkan batang subkategori berdampingan untuk membandingkan nilai antarkelompok. Diagram bertumpuk menggabungkan subkategori dalam satu batang total; urutan segmen, legenda, dan skala harus konsisten.</p>
@@ -993,11 +993,11 @@
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada perbandingan deskriptif tabel silang. Grafik bertumpuk tidak selalu memudahkan pembandingan segmen yang bukan dasar batang; subbab ini tidak menguji asosiasi secara inferensial atau membahas ukuran hubungan kategorik.</p>
   <h4>Keterkaitan</h4><p>Diagram ini memperluas diagram batang tunggal dengan menambahkan pengelompokan, sehingga tabel silang menjadi prasyarat penting. Pilihan frekuensi atau proporsi mengaitkannya dengan perbandingan kelompok yang ukurannya tidak sama.</p>
   <h4>Kesalahan umum</h4><p>Jangan membandingkan frekuensi mentah antarkelompok berukuran berbeda seolah penyebutnya sama. Kesalahan lain ialah legenda tidak konsisten, total batang bertumpuk tidak sesuai tabel, atau proporsi dihitung dengan penyebut yang keliru.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>C. Diagram Pareto untuk Prioritas Kategori</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram pareto untuk prioritas kategori secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: diagram Pareto untuk prioritas kategori secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menyusun diagram Pareto untuk mengenali kategori berfrekuensi terbesar dan menetapkan urutan prioritas deskriptif, sambil memahami bahwa urutan grafik saja tidak membuktikan penyebab atau efektivitas tindakan.</p>
   <h4>Poin bahasan</h4><p>Diagram Pareto berupa batang kategori yang diurutkan dari frekuensi terbesar ke terkecil, sering disertai garis persentase kumulatif. Label, jumlah pengamatan, serta dasar pengelompokan kategori perlu dilaporkan.</p>
@@ -1007,11 +1007,11 @@
   <h4>Batas Cakupan</h4><p>Pareto di sini merupakan alat pengurutan deskriptif, bukan hukum universal bahwa sedikit sebab selalu menjelaskan sebagian besar akibat. Penetapan prioritas memerlukan konteks biaya, risiko, mutu data, dan tujuan keputusan.</p>
   <h4>Keterkaitan</h4><p>Diagram Pareto memakai prinsip diagram batang terurut dan menambahkan pembacaan akumulasi. Hasilnya dapat membantu merumuskan pertanyaan lanjutan, tetapi hubungan sebab-akibat memerlukan rancangan dan analisis di luar penyajian grafik.</p>
   <h4>Kesalahan umum</h4><p>Jangan mengurutkan batang secara alfabetis lalu menyebutnya Pareto, atau menghitung persentase kumulatif dari penyebut yang berubah. Garis kumulatif harus berakhir pada 100%, dan kategori perlu saling lepas serta mencakup data.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>D. Diagram Lingkaran (Pie Chart): Kapan Tepat dan Keterbatasannya</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram lingkaran (pie chart): kapan tepat dan keterbatasannya secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: diagram lingkaran (pie chart): kapan tepat dan keterbatasannya secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menilai kapan diagram lingkaran layak digunakan untuk menunjukkan bagian dari satu keseluruhan, mengubah frekuensi menjadi proporsi atau sudut secara benar, dan mengenali keterbatasan perbandingan luas sudut.</p>
   <h4>Poin bahasan</h4><p>Diagram lingkaran membagi satu lingkaran utuh menjadi sektor yang mewakili proporsi kategori. Bentuk ini paling sesuai untuk sedikit kategori yang saling lepas dan mencakup seluruh total, dengan label atau legenda yang terbaca.</p>
@@ -1021,11 +1021,11 @@
   <h4>Batas Cakupan</h4><p>Diagram lingkaran tidak cocok untuk membandingkan banyak kategori, nilai yang berdekatan, atau kelompok dengan total berbeda. Subbab ini tidak mencakup grafik komposisi kompleks; batang sering lebih jelas untuk membandingkan kategori.</p>
   <h4>Keterkaitan</h4><p>Pie chart menyajikan proporsi kategori yang juga dapat ditampilkan sebagai batang, sehingga pemilihan bentuk bergantung pada tugas pembaca. Konsep total dan penyebut menghubungkannya dengan diagram bertumpuk berbasis persentase.</p>
   <h4>Kesalahan umum</h4><p>Hindari memakai diagram lingkaran untuk kategori yang tumpang tindih, total yang tidak diketahui, atau kategori sisa yang tidak dijelaskan. Sudut sektor harus proporsional; efek tiga dimensi dan label berlebihan mengganggu perbandingan.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>E. Prinsip Sumbu Nol dan Skala Proporsional pada Diagram Batang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan prinsip sumbu nol dan skala proporsional pada diagram batang secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: prinsip sumbu nol dan skala proporsional pada diagram batang secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan sumbu nol pada diagram batang frekuensi, mengenali distorsi akibat pemotongan skala, dan memilih skala proporsional dengan interval seragam agar panjang batang mewakili nilai secara jujur.</p>
   <h4>Poin bahasan</h4><p>Batang menyandikan nilai melalui panjang dari garis dasar, sehingga sumbu kuantitatif umumnya dimulai dari nol. Interval skala harus seragam; batas sumbu, satuan, dan setiap pemotongan yang dibenarkan perlu tampak jelas.</p>
@@ -1035,7 +1035,7 @@
   <h4>Batas Cakupan</h4><p>Prinsip ini berfokus pada diagram batang kategorik, bukan pilihan skala untuk semua grafik. Grafik garis dan titik memiliki konvensi berbeda; keputusan skala tetap harus menghindari kesan menyesatkan serta menyebut batas sumbu secara terbuka.</p>
   <h4>Keterkaitan</h4><p>Sumbu nol melengkapi kaidah pembuatan diagram batang vertikal, horizontal, berkelompok, bertumpuk, dan Pareto. Pemeriksaan skala juga membantu pembaca membandingkan proporsi tanpa tertipu pemotongan atau interval yang tidak seragam.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan utama ialah memulai sumbu batang dari nilai bukan nol tanpa penanda yang jelas, memakai interval tak seragam, atau mengubah skala antarpanel. Ketiganya mengacaukan perbandingan panjang dan dapat melebihkan perbedaan.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
 </details>
 
@@ -1044,7 +1044,7 @@
 <p><strong>Catatan:</strong> Bab 14 membahas penyajian grafik dasar data kuantitatif beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Diagram Titik (Dot Plot) untuk Ukuran Sampel Kecil</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram titik (dot plot) untuk ukuran sampel kecil secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: diagram titik (dot plot) untuk ukuran sampel kecil secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu memilih diagram titik untuk data kuantitatif berukuran kecil, menyusun titik secara akurat, dan membaca sebaran nilai tanpa kehilangan pengamatan individual yang penting.</p>
   <h4>Poin bahasan</h4><p>Uraikan sumbu bilangan, penumpukan titik pada nilai berulang, jarak antartitik, serta pembacaan konsentrasi, rentang, dan nilai yang terpisah; tekankan bahwa setiap titik mewakili satu pengamatan.</p>
@@ -1054,11 +1054,11 @@
   <h4>Batas Cakupan</h4><p>Batasi pembahasan pada konstruksi dan pembacaan visual dasar untuk sampel kecil. Jangan memperluasnya menjadi analisis pencilan formal, ukuran pemusatan atau penyebaran mendalam, maupun pemodelan distribusi.</p>
   <h4>Keterkaitan</h4><p>Diagram titik melengkapi tabel data dan diagram batang-daun ketika ukuran sampel memungkinkan semua nilai ditampilkan. Pengamatan pola awal dapat memotivasi ringkasan berikutnya, bukan menggantikan data mentah.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari meliputi menghilangkan titik berulang, memberi jarak sumbu tidak seragam, atau menganggap tinggi tumpukan sebagai frekuensi relatif. Pastikan setiap pengamatan muncul tepat satu kali.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>B. Diagram Batang-Daun (Stem-and-Leaf Plot) dan Pelestarian Nilai Asli</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram batang-daun (stem-and-leaf plot) dan pelestarian nilai asli secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: diagram batang-daun (stem-and-leaf plot) dan pelestarian nilai asli secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membangun diagram batang-daun dari data kuantitatif, mempertahankan keterbacaan nilai pengamatan, serta menjelaskan hubungan antara susunan digit dan frekuensi tiap kelompok.</p>
   <h4>Poin bahasan</h4><p>Bahas pemisahan digit menjadi batang dan daun, pengurutan daun, pemilihan satuan batang, kunci pembacaan, serta konsekuensi pengelompokan. Tunjukkan bahwa setiap daun tetap mewakili nilai data asli.</p>
@@ -1068,11 +1068,11 @@
   <h4>Batas Cakupan</h4><p>Fokus pada data numerik yang jumlahnya tidak terlalu besar dan pilihan satuan batang yang mudah dibaca. Jangan membahas teknik pemadatan ekstrem, transformasi, atau analisis eksploratif lanjutan.</p>
   <h4>Keterkaitan</h4><p>Diagram ini menghubungkan daftar nilai individual dengan ringkasan distribusi, berbeda dari histogram yang mengelompokkan nilai ke dalam kelas. Ia dapat membantu memeriksa data sebelum grafik yang lebih ringkas dibuat.</p>
   <h4>Kesalahan umum</h4><p>Hindari daun yang tidak diurutkan, kunci yang tidak dicantumkan, atau pilihan batang yang membuat grafik terlalu panjang. Jangan menyimpulkan angka tanpa membaca kunci; 2|7 tidak selalu berarti 27.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>C. Histogram Frekuensi vs Histogram Kerapatan (Density)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan histogram frekuensi vs histogram kerapatan (density) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: histogram frekuensi vs histogram kerapatan (density) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan histogram frekuensi dan histogram kerapatan, memilih skala vertikal yang sesuai, serta membaca luas batang ketika lebar kelas tidak sama.</p>
   <h4>Poin bahasan</h4><p>Jelaskan kelas berurutan, batas kelas, lebar kelas, dan batang yang saling berdempetan. Bandingkan tinggi frekuensi dengan tinggi kerapatan; untuk kelas tak sama, frekuensi direpresentasikan oleh luas batang.</p>
@@ -1081,12 +1081,12 @@
   <h4>Contoh &amp; latihan</h4><p>Kelas lebar 5 dengan frekuensi 10 memiliki kerapatan 2. Kelas lebar 10 dengan frekuensi 10 memiliki kerapatan 1; luas keduanya tetap 10. Latihan: hitung kerapatan kelas lebar 4 berfrekuensi 12, yaitu 3.</p>
   <h4>Batas Cakupan</h4><p>Bahas konstruksi dan interpretasi dasar, bukan aturan optimal pemilihan banyak kelas, estimasi kepadatan statistik, atau perbandingan inferensial. Rumus kerapatan digunakan untuk menjelaskan luas, bukan menaksir model.</p>
   <h4>Keterkaitan</h4><p>Histogram merangkum data kuantitatif setelah pengelompokan dan melengkapi diagram titik atau batang-daun. Pilihan kelas memengaruhi tampilan, sehingga grafik tetap perlu dibaca bersama skala dan batas intervalnya.</p>
-  <h4>Kesalahan umum</h4><p>Jangan memberi celah ant batang histogram, menyamakan tinggi dengan frekuensi saat lebar kelas berbeda, atau mengabaikan satuan sumbu. Dengan kelas tak sama, frekuensi dibaca dari luas, bukan tinggi saja.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <h4>Kesalahan umum</h4><p>Jangan memberi celah antarbatang histogram, menyamakan tinggi dengan frekuensi saat lebar kelas berbeda, atau mengabaikan satuan sumbu. Dengan kelas tak sama, frekuensi dibaca dari luas, bukan tinggi saja.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>D. Poligon Frekuensi dan Kurva Ogive Kumulatif</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan poligon frekuensi dan kurva ogive kumulatif secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: poligon frekuensi dan kurva ogive kumulatif secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menyusun poligon frekuensi dan ogive dari tabel distribusi, mengenali informasi yang ditonjolkan masing-masing, serta menghindari penafsiran kurva sebagai data mentah.</p>
   <h4>Poin bahasan</h4><p>Bahas titik tengah kelas dan frekuensinya untuk poligon, serta batas kelas dan frekuensi kumulatif untuk ogive. Tegaskan urutan kelas, titik awal yang sesuai, dan perbedaan pola naik kedua grafik.</p>
@@ -1096,25 +1096,25 @@
   <h4>Batas Cakupan</h4><p>Penyajian dibatasi pada distribusi berkelompok sederhana dan pembacaan tren umum. Jangan menggunakan ogive untuk inferensi, interpolasi presisi, atau estimasi kuantil mendalam yang memerlukan asumsi tambahan.</p>
   <h4>Keterkaitan</h4><p>Poligon dapat memperjelas perubahan frekuensi antarkelas, sedangkan ogive menyoroti akumulasi. Keduanya diturunkan dari tabel yang sama dan dapat dibaca bersama histogram tanpa mengubah data asal.</p>
   <h4>Kesalahan umum</h4><p>Hindari menghubungkan frekuensi pada batas kelas untuk poligon, menjumlah kumulatif secara keliru, atau membuat ogive menurun. Pastikan titik akhir ogive sama dengan jumlah seluruh pengamatan.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>E. Perbandingan Histogram dengan Diagram Batang Data Kategorik</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perbandingan histogram dengan diagram batang data kategorik secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: perbandingan histogram dengan diagram batang data kategorik secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan histogram untuk variabel kuantitatif dari diagram batang untuk kategori, memilih bentuk grafik berdasarkan jenis data, dan menerangkan alasan batang berdempetan atau berjeda.</p>
   <h4>Poin bahasan</h4><p>Bandingkan sumbu horizontal berupa interval numerik berurutan dengan kategori, serta makna tinggi batang. Bahas batang histogram yang berdempetan dan diagram kategorik berjeda, tanpa menganggap kategori memiliki jarak numerik.</p>
   <h4>Definisi &amp; notasi</h4><p>Histogram merangkum nilai kuantitatif dalam interval kelas berurutan; diagram batang kategorik membandingkan frekuensi atau proporsi kategori. Simbol fⱼ dapat menyatakan frekuensi kelas atau kategori sesuai konteks.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Kenali tipe variabel terlebih dahulu. Untuk data kuantitatif, tetapkan interval dan gunakan batang berdempetan; untuk kategori, hitung frekuensi tiap kategori dan beri jarak antarbatan g. Verifikasi total frekuensi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kenali tipe variabel terlebih dahulu. Untuk data kuantitatif, tetapkan interval dan gunakan batang berdempetan; untuk kategori, hitung frekuensi tiap kategori dan beri jarak antarbatang. Verifikasi total frekuensi.</p>
   <h4>Contoh &amp; latihan</h4><p>Nilai tinggi badan dikelompokkan ke interval 150–159 dan 160–169, sehingga sesuai histogram. Jenis buah apel 8, jeruk 5, pir 3 sesuai diagram kategorik; total 16. Latihan: pilih grafik untuk warna favorit.</p>
   <h4>Batas Cakupan</h4><p>Batasi perbandingan pada grafik dasar frekuensi atau proporsi. Jangan membahas desain grafik kategorik kompleks, variabel ordinal secara mendalam, atau perbandingan statistik antargrup yang membutuhkan metode lanjutan.</p>
   <h4>Keterkaitan</h4><p>Pemilihan grafik bergantung pada skala pengukuran yang telah dibahas dalam bab data. Histogram berkaitan dengan distribusi kuantitatif, sedangkan diagram batang kategorik berhubungan dengan ringkasan frekuensi kategori.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi celah pada histogram, merapatkan batang kategori hingga tampak sebagai interval, atau mengurutkan kategori nominal seolah jaraknya bermakna. Selalu nyatakan apa yang diwakili tiap batang.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>F. Identifikasi Awal Bentuk, Puncak, dan Celah Data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan identifikasi awal bentuk, puncak, dan celah data secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: identifikasi awal bentuk, puncak, dan celah data secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengidentifikasi secara awal bentuk distribusi, jumlah puncak yang tampak, dan celah pada grafik kuantitatif, dengan bahasa deskriptif serta kehati-hatian terhadap variasi sampel.</p>
   <h4>Poin bahasan</h4><p>Latih pembacaan bentuk umum, konsentrasi, puncak lokal, celah, dan nilai terpisah pada diagram titik atau histogram. Tekankan bahwa lebar kelas dan ukuran sampel dapat mengubah pola visual yang terlihat.</p>
@@ -1124,7 +1124,7 @@
   <h4>Batas Cakupan</h4><p>Penilaian dibatasi pada deskripsi visual awal; tidak mencakup uji formal kemencengan, identifikasi pencilan berbasis aturan, pemodelan campuran, atau penentuan mekanisme pembentuk data.</p>
   <h4>Keterkaitan</h4><p>Pembacaan bentuk merangkum informasi yang tampak pada diagram titik, batang-daun, histogram, dan poligon. Temuan deskriptif dapat menjadi pertanyaan lanjutan, tetapi bukan kesimpulan inferensial atau penjelasan kausal.</p>
   <h4>Kesalahan umum</h4><p>Hindari menetapkan jumlah puncak secara mutlak dari satu pilihan kelas, menyamakan celah dengan kesalahan data, atau menyimpulkan sebab hanya dari bentuk. Sebutkan grafik dan skala yang mendasari pengamatan.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
 </details>
 
@@ -1133,7 +1133,7 @@
 <p><strong>Catatan:</strong> Bab 15 membahas penyajian data berurut waktu dan deret sederhana beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Grafik Garis Waktu (Time Plot) dan Konvensi Sumbu Horizontal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan grafik garis waktu (time plot) dan konvensi sumbu horizontal secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: grafik garis waktu (time plot) dan konvensi sumbu horizontal secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menyusun grafik garis untuk data berurutan waktu, menetapkan sumbu horizontal secara proporsional, serta membaca perubahan tanpa mengaburkan jarak waktu antarobservasi.</p>
   <h4>Poin bahasan</h4><p>Bahas urutan kronologis, titik yang mewakili observasi, dan garis penghubung sebagai panduan visual. Jarak horizontal harus sebanding dengan selang waktu, bukan sekadar jarak antarlabel.</p>
@@ -1143,11 +1143,11 @@
   <h4>Batas Cakupan</h4><p>Subbab ini membahas konstruksi dan pembacaan visual dasar, bukan pemodelan deret waktu, pemulusan, dekomposisi formal, atau pengujian statistik. Grafik hanya menyajikan pola yang tampak pada data.</p>
   <h4>Keterkaitan</h4><p>Konvensi grafik ini menerapkan prinsip penyajian data deskriptif dan menjadi landasan untuk mengenali pola pada subbab berikutnya. Pemilihan skala yang jujur juga mendukung perbandingan yang tidak menyesatkan.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah mengatur jarak titik sama untuk selang waktu yang berbeda, menghilangkan label satuan, atau memotong sumbu vertikal tanpa penanda sehingga perubahan tampak jauh lebih besar.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>B. Identifikasi Tren, Pola Musiman, dan Lonjakan Sesaat</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan identifikasi tren, pola musiman, dan lonjakan sesaat secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: identifikasi tren, pola musiman, dan lonjakan sesaat secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan kecenderungan jangka panjang, pola berulang menurut musim atau kalender, dan lonjakan sesaat melalui pengamatan grafik, tanpa menganggap pola visual sebagai penjelasan sebab-akibat.</p>
   <h4>Poin bahasan</h4><p>Amati arah umum nilai, pengulangan pada periode tertentu, serta penyimpangan yang hanya muncul sesaat. Catat rentang waktu dan skala pengamatan karena pola dapat terlihat berbeda pada cakupan yang berbeda.</p>
@@ -1157,11 +1157,11 @@
   <h4>Batas Cakupan</h4><p>Identifikasi di sini bersifat deskriptif, bukan penetapan tren dengan regresi atau pemisahan komponen secara formal. Pola berulang yang tampak belum membuktikan mekanisme penyebab maupun keberlanjutannya.</p>
   <h4>Keterkaitan</h4><p>Pembacaan pola bergantung pada grafik waktu yang berskala tepat dan membantu menentukan pertanyaan untuk analisis lanjutan. Perbandingan nilai nominal dan relatif dapat mengubah kesan tentang besarnya perubahan.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyebut setiap kenaikan sebagai tren, menyimpulkan musiman dari satu pengulangan, atau menyebut lonjakan sebagai kejadian luar biasa tanpa memeriksa satuan, cakupan data, dan kemungkinan perubahan pencatatan.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>C. Perbandingan Nilai Nominal versus Nilai Relatif/Indeks</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perbandingan nilai nominal versus nilai relatif/indeks secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: perbandingan nilai nominal versus nilai relatif/indeks secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan perbedaan pembacaan nilai nominal dan nilai relatif atau indeks, serta memilih bentuk penyajian sesuai pertanyaan perbandingan tanpa mencampur perubahan jumlah dengan perubahan proporsi.</p>
   <h4>Poin bahasan</h4><p>Nilai nominal menyatakan besaran pada satuan aslinya, sedangkan nilai relatif membandingkan nilai terhadap acuan. Indeks memudahkan perbandingan perubahan dari dasar yang sama, tetapi tidak menunjukkan besaran asli secara langsung.</p>
@@ -1171,11 +1171,11 @@
   <h4>Batas Cakupan</h4><p>Indeks dalam subbab ini hanya alat deskriptif untuk membandingkan relatif terhadap dasar. Pembobotan indeks, penyesuaian inflasi, dan pemilihan keranjang komoditas berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Penyajian nominal menunjukkan skala aktual, sedangkan indeks menyoroti perubahan relatif dari periode dasar. Kedua bentuk melengkapi grafik waktu dan harus dibaca bersama konteks satuan serta acuan.</p>
   <h4>Kesalahan umum</h4><p>Jangan menafsirkan indeks 125 sebagai kenaikan 125%; terhadap dasar 100, nilainya 25% lebih tinggi. Hindari pula membandingkan indeks dengan periode dasar berbeda tanpa menyelaraskan acuannya.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>D. Kesalahan Membandingkan Interval Waktu yang Tidak Setara</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan kesalahan membandingkan interval waktu yang tidak setara secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: kesalahan membandingkan interval waktu yang tidak setara secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali bahwa jarak waktu yang tidak setara dapat merusak perbandingan visual dan numerik, serta menyajikan data dengan penanda waktu yang jujur atau ukuran laju yang sesuai.</p>
   <h4>Poin bahasan</h4><p>Periksa apakah setiap nilai mewakili durasi, jumlah hari, atau kesempatan pencatatan yang sama. Bulan memiliki panjang berbeda, dan data tahunan tidak setara dengan data bulanan bila diperlakukan seolah berjarak sama.</p>
@@ -1185,11 +1185,11 @@
   <h4>Batas Cakupan</h4><p>Pembagian Δy/Δt memberi laju rata-rata sederhana, bukan model perubahan di antara pengamatan. Penyesuaian hari kerja, agregasi kalender, dan metode interpolasi tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4><p>Konvensi ini melengkapi sumbu waktu pada grafik garis dan mencegah kesan keliru saat membandingkan perubahan. Pemeriksaan interval juga penting sebelum mengenali tren atau lonjakan.</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan jarak visual untuk interval berbeda, membandingkan kenaikan total tanpa memperhatikan durasinya, atau menghitung laju tanpa menyebut satuan dan panjang interval yang digunakan.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
   <details>
   <summary><h3>E. Batas Penyajian Deret Waktu Sebelum Analisis Lanjut</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan batas penyajian deret waktu sebelum analisis lanjut secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: batas penyajian deret waktu sebelum analisis lanjut secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menetapkan batas penafsiran grafik deret waktu sederhana, membedakan deskripsi pola dari kesimpulan analitis, serta menyatakan keterbatasan data sebelum memilih metode lanjutan.</p>
   <h4>Poin bahasan</h4><p>Penyajian menunjukkan urutan nilai dan pola yang tampak, tetapi tidak dengan sendirinya menguraikan penyebab, memisahkan komponen, atau meramalkan nilai. Periksa kelengkapan, satuan, dan perubahan cara pencatatan.</p>
@@ -1199,7 +1199,7 @@
   <h4>Batas Cakupan</h4><p>Tidak membahas peramalan, autokorelasi, model tren, dekomposisi, inferensi, ataupun evaluasi sebab-akibat. Metode tersebut memerlukan tujuan, asumsi, dan pemeriksaan data yang melampaui penyajian dasar.</p>
   <h4>Keterkaitan</h4><p>Batas ini menghubungkan penyajian data dengan pembahasan EDA dan penalaran inferensial pada buku berikutnya. Grafik yang terbaca baik membantu merumuskan pertanyaan, tetapi tidak menggantikan analisis yang sesuai.</p>
   <h4>Kesalahan umum</h4><p>Hindari menyamakan urutan waktu dengan bukti kausal, menganggap tren pasti berlanjut, atau menyembunyikan data hilang dan perubahan definisi. Jangan menyimpulkan lebih luas daripada rentang pengamatan.</p>
-  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 (Distribusi Data &amp; Penyajian Grafik) dan Bab 2 (Hubungan Dua Variabel); Freedman, Pisani, &amp; Purves (2007), Bab 3 (Histogram).</em></p>
   </details>
 </details>
 
@@ -1208,7 +1208,7 @@
 <p><strong>Catatan:</strong> Bab 16 membahas pengenalan ringkasan numerik tingkat orientasi beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Gagasan Umum Letak Pusat: Rata-Rata, Median, dan Modus sebagai Peta Awal</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan gagasan umum letak pusat: rata-rata, median, dan modus sebagai peta awal secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: gagasan umum letak pusat: rata-rata, median, dan modus sebagai peta awal secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenalkan tiga ringkasan letak pusat sebagai peta awal untuk memahami posisi nilai dalam kumpulan data, tanpa menganggap satu ukuran selalu paling tepat. Mahasiswa berlatih membaca makna ringkasan sebelum menafsirkan hasil.</p>
   <h4>Poin bahasan</h4><p>Rata-rata merangkum seluruh nilai, median membagi data terurut menjadi dua bagian, dan modus menunjukkan nilai atau kategori yang paling sering muncul. Ketiganya menjawab pertanyaan tentang pusat dengan cara berbeda.</p>
@@ -1222,7 +1222,7 @@
   </details>
   <details>
   <summary><h3>B. Gagasan Umum Sebaran: Jangkauan dan Variansi sebagai Ukuran Keberagaman</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan gagasan umum sebaran: jangkauan dan variansi sebagai ukuran keberagaman secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: gagasan umum sebaran: jangkauan dan variansi sebagai ukuran keberagaman secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan gagasan bahwa data dengan pusat sama dapat memiliki keberagaman berbeda. Mahasiswa mengenali jangkauan dan variansi sebagai ringkasan awal sebaran, bukan sebagai uraian lengkap tentang bentuk distribusi.</p>
   <h4>Poin bahasan</h4><p>Jangkauan membandingkan nilai maksimum dan minimum, sedangkan variansi merangkum kuadrat penyimpangan dari rata-rata. Jangkauan mudah dibaca tetapi hanya memakai dua nilai; variansi mempertimbangkan seluruh pengamatan.</p>
@@ -1236,7 +1236,7 @@
   </details>
   <details>
   <summary><h3>C. Pemilihan Ringkasan yang Sesuai dengan Skala Data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan pemilihan ringkasan yang sesuai dengan skala data secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: pemilihan ringkasan yang sesuai dengan skala data secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membimbing mahasiswa memilih ringkasan yang selaras dengan skala data. Fokusnya ialah memastikan operasi dan interpretasi angka memiliki makna, bukan menerapkan semua ukuran secara otomatis pada setiap variabel.</p>
   <h4>Poin bahasan</h4><p>Data nominal umumnya diringkas dengan modus; data ordinal dapat diringkas dengan median atau modus. Rata-rata, jangkauan, dan variansi memerlukan nilai numerik dengan jarak yang bermakna, seperti pada skala interval atau rasio.</p>
@@ -1250,7 +1250,7 @@
   </details>
   <details>
   <summary><h3>D. Mengapa Angka Ringkasan Selalu Harus Disertai Konteks dan Ukuran Sampel</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan mengapa angka ringkasan selalu harus disertai konteks dan ukuran sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: mengapa angka ringkasan selalu harus disertai konteks dan ukuran sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan bahwa angka ringkasan tidak berdiri sendiri: pembaca memerlukan konteks variabel, populasi atau kelompok yang diringkas, satuan, waktu, dan ukuran sampel untuk menilai arti serta keterbatasannya.</p>
   <h4>Poin bahasan</h4><p>Rata-rata tanpa satuan atau keterangan kelompok mudah disalahartikan. Ukuran sampel memberi informasi tentang banyaknya pengamatan, tetapi tidak menjamin keterwakilan; cara memperoleh data tetap menentukan batas penafsiran.</p>
@@ -1264,7 +1264,7 @@
   </details>
   <details>
   <summary><h3>E. Batas Cakupan menuju Analisis Pemusatan &amp; Penyebaran (Buku 02)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan batas cakupan menuju analisis pemusatan &amp; penyebaran (buku 02) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: batas cakupan menuju analisis pemusatan &amp; penyebaran (buku 02) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan batas antara pengenalan ringkasan numerik dan kajian pemusatan serta penyebaran yang lebih mendalam. Mahasiswa diarahkan memahami peta konsep sebelum mempelajari sifat, pemilihan, dan interpretasi ukuran secara sistematis.</p>
   <h4>Poin bahasan</h4><p>Bab ini memperkenalkan rata-rata, median, modus, jangkauan, dan variansi sebagai kosakata awal. Buku 02 mengembangkan perhitungan, satuan, sifat, pengaruh pencilan, serta hubungan antarrangkuman secara lebih terperinci.</p>
@@ -1283,7 +1283,7 @@
 <p><strong>Catatan:</strong> Bab 17 membahas membaca grafik dan tabel secara kritis beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Distorsi Skala Sumbu Y dan Pemotongan Baseline pada Batang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan distorsi skala sumbu y dan pemotongan baseline pada batang secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: distorsi skala sumbu y dan pemotongan baseline pada batang secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu mengenali ketika skala sumbu vertikal atau pangkal batang mengubah kesan besar perbedaan, lalu menilai apakah pilihan skala itu sesuai dengan jenis data dan tujuan komunikasi grafik.</p>
   <h4>Poin bahasan</h4><p>Periksa titik awal, batas atas, interval tanda skala, dan keseragaman satuan. Pada grafik batang, panjang batang harus sebanding dengan nilai; sumbu yang dipotong dapat memperbesar selisih secara visual.</p>
@@ -1297,7 +1297,7 @@
   </details>
   <details>
   <summary><h3>B. Manipulasi Area/Volume pada Grafik 3D dan Piktogram</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan manipulasi area/volume pada grafik 3d dan piktogram secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: manipulasi area/volume pada grafik 3D dan piktogram secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan bagaimana luas, volume, atau ukuran simbol dapat membesar-besarkan perbedaan data, serta memilih pembacaan yang mengutamakan nilai numerik dan legenda daripada kesan visual semata.</p>
   <h4>Poin bahasan</h4><p>Pada grafik tiga dimensi, perspektif dan kedalaman mengubah persepsi ukuran; pada piktogram, luas atau volume gambar dapat tumbuh lebih cepat daripada nilai. Periksa apakah simbol diskalakan secara konsisten.</p>
@@ -1311,7 +1311,7 @@
   </details>
   <details>
   <summary><h3>C. Cherry-Picking Rentang Waktu dan Kelompok Pembanding</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan cherry-picking rentang waktu dan kelompok pembanding secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: cherry-picking rentang waktu dan kelompok pembanding secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menilai apakah rentang waktu dan kelompok pembanding dipilih secara seimbang, serta menjelaskan bagaimana pemilihan tersebut dapat mengubah kesan tren atau besar perbedaan tanpa mengubah data dasarnya.</p>
   <h4>Poin bahasan</h4><p>Tinjau titik awal dan akhir periode, kelengkapan pengamatan, musim atau kejadian khusus, serta kesetaraan kelompok. Pembanding yang berubah komposisi atau durasi dapat menghasilkan kesan yang tidak sebanding.</p>
@@ -1324,8 +1324,8 @@
   <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
   <details>
-  <summary><h3>D. Daftar Periksa Verifikasi Judul, Sumber, Satuan, dan $n$</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan daftar periksa verifikasi judul, sumber, satuan, dan $n$ secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <summary><h3>D. Daftar Periksa Verifikasi Judul, Sumber, Satuan, dan <i>n</i></h3></summary>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: daftar periksa verifikasi judul, sumber, satuan, dan $n$ secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan daftar periksa untuk memverifikasi judul, sumber, satuan, dan ukuran sampel n, sehingga konteks, asal, serta cakupan angka dalam tabel atau grafik dapat dinilai sebelum interpretasi.</p>
   <h4>Poin bahasan</h4><p>Cocokkan judul dengan variabel dan populasi; telusuri sumber serta tanggal; pastikan satuan, skala, dan periode dinyatakan; cari n keseluruhan dan per kelompok, termasuk data hilang atau penyebut persentase.</p>
@@ -1339,7 +1339,7 @@
   </details>
   <details>
   <summary><h3>E. Menemukan Klaim Berlebihan dari Ringkasan Visual</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan menemukan klaim berlebihan dari ringkasan visual secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: menemukan klaim berlebihan dari ringkasan visual secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu membedakan informasi yang langsung didukung grafik dari kesimpulan yang melampauinya, dengan menilai cakupan data, ketidakpastian yang tampak, dan bahasa klaim sebelum menerima ringkasan visual.</p>
   <h4>Poin bahasan</h4><p>Uji apakah klaim menyebut lebih dari yang diukur, menggeneralisasi di luar kelompok atau periode, menyiratkan sebab dari hubungan, atau mengabaikan variasi dan kelompok pembanding. Cocokkan setiap frasa dengan bukti.</p>
@@ -1358,7 +1358,7 @@
 <p><strong>Catatan:</strong> Bab 18 membahas pelaporan dan komunikasi hasil deskriptif beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Struktur Ringkasan Eksekutif Berbasis Bukti Data</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan struktur ringkasan eksekutif berbasis bukti data secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: struktur ringkasan eksekutif berbasis bukti data secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menyusun ringkasan eksekutif yang menyampaikan temuan deskriptif utama, konteks data, dan implikasi praktis secara ringkas, berurutan, serta dapat ditelusuri kembali ke tabel atau grafik pendukung.</p>
   <h4>Poin bahasan</h4><p>Bahas urutan konteks dan tujuan, sumber serta cakupan data, dua atau tiga temuan utama, variasi yang relevan, dan penutup yang menyatakan arti temuan tanpa mengubah deskripsi menjadi klaim sebab-akibat.</p>
@@ -1372,7 +1372,7 @@
   </details>
   <details>
   <summary><h3>B. Memilih Tabel vs Grafik vs Teks Narasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan memilih tabel vs grafik vs teks narasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: memilih tabel vs grafik vs teks narasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu memilih tabel, grafik, atau narasi sesuai jenis variabel dan tujuan komunikasi, sehingga pembaca dapat membandingkan nilai, melihat pola, atau memahami konteks tanpa beban visual yang tidak perlu.</p>
   <h4>Poin bahasan</h4><p>Bandingkan kegunaan tabel untuk nilai tepat dan banyak kategori, grafik untuk pola atau perbandingan visual, serta narasi untuk konteks dan sorotan. Periksa skala, label, satuan, dan keterbacaan.</p>
@@ -1386,7 +1386,7 @@
   </details>
   <details>
   <summary><h3>C. Penulisan Kalimat Kuantitatif yang Akurat dan Bebas Jargon</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penulisan kalimat kuantitatif yang akurat dan bebas jargon secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penulisan kalimat kuantitatif yang akurat dan bebas jargon secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menulis kalimat kuantitatif yang tepat, terbaca, dan bebas jargon, dengan angka yang relevan, satuan yang jelas, serta pembanding yang membantu pembaca menafsirkan temuan secara proporsional.</p>
   <h4>Poin bahasan</h4><p>Latih penyebutan jumlah dan persentase secara konsisten, definisi kelompok, pembanding, satuan, serta periode. Gunakan kata yang sesuai kekuatan data; bedakan pengamatan, perkiraan, dan penjelasan kausal.</p>
@@ -1400,7 +1400,7 @@
   </details>
   <details>
   <summary><h3>D. Menyajikan Keterbatasan Data dan Ruang Lingkup Generalisasi</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan menyajikan keterbatasan data dan ruang lingkup generalisasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: menyajikan keterbatasan data dan ruang lingkup generalisasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan keterbatasan data dan ruang lingkup generalisasi, termasuk siapa yang tercakup, bagaimana data diperoleh, serta alasan suatu temuan tidak otomatis berlaku bagi kelompok lain.</p>
   <h4>Poin bahasan</h4><p>Uraikan populasi sasaran, sampel yang diamati, cara pemilihan, waktu, cakupan respons, dan potensi data hilang. Bedakan keterbatasan pengukuran dari batas keterwakilan dan konteks penerapan.</p>
@@ -1414,7 +1414,7 @@
   </details>
   <details>
   <summary><h3>E. Kepatuhan pada Pedoman Literasi Statistik (ASA GAISE)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan kepatuhan pada pedoman literasi statistik (asa gaise) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: kepatuhan pada pedoman literasi statistik (ASA GAISE) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan prinsip literasi statistik ASA GAISE dengan menempatkan data dan konteks sebagai dasar komunikasi, mengakui variasi, serta menyampaikan temuan secara transparan dan bertanggung jawab.</p>
   <h4>Poin bahasan</h4><p>Tekankan pertanyaan yang bermakna, konteks pengumpulan data, variasi, penyajian yang jujur, dan interpretasi yang selaras bukti. Jelaskan sumber, definisi, cakupan, serta keterbatasan agar pembaca menilai klaim.</p>
@@ -1433,7 +1433,7 @@
 <p><strong>Catatan:</strong> Bab 19 membahas integrasi kasus mini dan peta lanjut statistika beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
   <summary><h3>A. Studi Kasus Terpadu: Dari Raw CSV hingga Tabel dan Grafik Ringkas</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan studi kasus terpadu: dari raw csv hingga tabel dan grafik ringkas secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: studi kasus terpadu: dari raw CSV hingga tabel dan grafik ringkas secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini melatih mahasiswa menelusuri satu berkas CSV mentah sampai menjadi tabel dan grafik ringkas yang dapat diperiksa. Fokusnya ialah alur kerja, bukan pemodelan atau penarikan kesimpulan di luar data.</p>
   <h4>Poin bahasan</h4><p>Gunakan data hipotetis waktu perjalanan lima mahasiswa, dalam menit: 2, 3, 3, 4, 8. Periksa baris, kolom, satuan, nilai kosong, dan duplikasi; susun tabel frekuensi serta grafik batang yang sesuai untuk data kuantitatif diskret.</p>
@@ -1447,7 +1447,7 @@
   </details>
   <details>
   <summary><h3>B. Evaluasi Bias Desain dan Kualitas Data pada Kasus Nyata</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan evaluasi bias desain dan kualitas data pada kasus nyata secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: evaluasi bias desain dan kualitas data pada kasus nyata secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini membangun kebiasaan menilai bagaimana rancangan pengumpulan data dan mutu pencatatan membatasi deskripsi. Mahasiswa membedakan masalah cakupan, nonrespons, pengukuran, dan entri tanpa mengklaim sebab yang belum terbukti.</p>
   <h4>Poin bahasan</h4><p>Tinjau kasus survei waktu perjalanan yang hanya dibagikan melalui grup kelas daring. Bahas siapa yang berpeluang menjawab, siapa yang mungkin tidak terjangkau, periode rujukan, kejelasan pertanyaan, dan kemungkinan pencatatan keliru.</p>
@@ -1461,7 +1461,7 @@
   </details>
   <details>
   <summary><h3>C. Penyusunan Narasi Deskriptif yang Tidak Melampaui Bukti</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan penyusunan narasi deskriptif yang tidak melampaui bukti secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: penyusunan narasi deskriptif yang tidak melampaui bukti secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini melatih penulisan narasi yang tepat, ringkas, dan sebanding dengan bukti. Mahasiswa menyajikan pola yang terlihat dalam tabel atau grafik, menyatakan kelompok yang diamati, serta membatasi klaim pada data yang tersedia.</p>
   <h4>Poin bahasan</h4><p>Susun narasi dari pertanyaan, cakupan data, ringkasan angka, pola visual, lalu batas interpretasi. Bedakan pernyataan tentang lima observasi dari klaim tentang semua mahasiswa, dan hindari bahasa sebab-akibat untuk data deskriptif.</p>
@@ -1475,7 +1475,7 @@
   </details>
   <details>
   <summary><h3>D. Audit Ulang Keterlacakan Angka dan Konsistensi Pembulatan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan audit ulang keterlacakan angka dan konsistensi pembulatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: audit ulang keterlacakan angka dan konsistensi pembulatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini membiasakan audit angka agar pembaca dapat menelusuri hasil dari catatan mentah ke tabel, grafik, dan narasi. Mahasiswa memeriksa kesesuaian total, satuan, aturan pembulatan, serta konsistensi pelaporan.</p>
   <h4>Poin bahasan</h4><p>Bangun jejak audit berisi nama berkas, tanggal, definisi variabel, aturan pembersihan, jumlah baris sebelum dan sesudah, tabel turunan, serta pembulatan. Cocokkan angka dalam teks dengan keluaran tabel dan label grafik.</p>
@@ -1489,7 +1489,7 @@
   </details>
   <details>
   <summary><h3>E. Jembatan menuju Ukuran Pemusatan (Buku 02), EDA (Buku 03), dan Penalaran (Buku 04)</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan jembatan menuju ukuran pemusatan (buku 02), eda (buku 03), dan penalaran (buku 04) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Catatan:</strong> Fokus pemeriksaan subbab ini: jembatan menuju ukuran pemusatan (buku 02), eda (buku 03), dan penalaran (buku 04) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Subbab ini memetakan kelanjutan belajar tanpa mendahului isi buku berikutnya. Mahasiswa memahami bahwa ringkasan dasar membuka pertanyaan baru tentang pusat data, bentuk distribusi, dan batas kesimpulan yang dapat ditarik.</p>
   <h4>Poin bahasan</h4><p>Hubungkan tabel dan grafik dasar dengan tiga jalur: ukuran pemusatan pada Buku 02, EDA lanjut pada Buku 03, serta penalaran inferensial pada Buku 04. Jelaskan pertanyaan yang dijawab tiap jalur dan prasyarat datanya.</p>
