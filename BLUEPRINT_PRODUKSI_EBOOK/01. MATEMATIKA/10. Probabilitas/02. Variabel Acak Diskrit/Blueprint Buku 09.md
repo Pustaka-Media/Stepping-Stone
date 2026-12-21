@@ -2812,7 +2812,6 @@
 </details>
 
 <h2>Daftar Pustaka</h2>
-<ul><h2>Daftar Pustaka</h2>
 <ul>
   <li>Bertsekas, D. P., &amp; Tsitsiklis, J. N. (2008). <em>Introduction to Probability</em> (2nd ed.). Athena Scientific. ISBN 978-1-886529-23-6. Tautan: <a href="http://www.athenasc.com/probbook.html">athenasc.com/probbook.html</a>. (Rujukan utama Bab 1, 3, 5, 15, 16, 18).</li>
   <li>Blitzstein, J. K., &amp; Hwang, J. (2019). <em>Introduction to Probability</em> (2nd ed.). Chapman and Hall/CRC. ISBN 978-1-138-36991-7. (Rujukan utama Bab 1, 4, 5, 6, 7, 8, 9, 11, 14, 17, 19).</li>
