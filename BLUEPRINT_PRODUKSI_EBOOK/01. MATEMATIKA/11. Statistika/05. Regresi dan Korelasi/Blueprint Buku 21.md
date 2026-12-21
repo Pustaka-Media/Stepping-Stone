@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan regresi berganda</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui beberapa peubah penjelas sekaligus; Contoh dua penjelas; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan regresi berganda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas regresi sederhana menjadi regresi linier berganda: memodelkan satu peubah respon menggunakan dua atau lebih peubah penjelas secara bersamaan.</p>
 
   <details>
   <summary><h3>A. Beberapa peubah penjelas sekaligus</h3></summary>
@@ -15,41 +15,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beberapa peubah penjelas sekaligus secara tepat dalam rangkaian gagasan regresi berganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok beberapa peubah penjelas sekaligus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa memodelkan respon Y dengan beberapa peubah penjelas sekaligus lebih realistis daripada satu peubah (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok beberapa peubah penjelas sekaligus dalam gagasan regresi berganda</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Persamaan umum E(Y | X) = beta_0 + beta_1 x_1 + ... + beta_p x_p</li>
+    <li>Alasan mengendalikan peubah pengganggu bersama-sama</li>
+    <li>Geometri bidang datar vs garis lurus</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah beberapa peubah penjelas sekaligus, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — beberapa peubah penjelas sekaligus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan regresi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dalam regresi linier berganda dengan p peubah penjelas, nilai harapan bersyarat dimodelkan sebagai E(Y | x<sub>1</sub>, ..., x<sub>p</sub>) = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>1</sub> + ... + &beta;<sub>p</sub>x<sub>p</sub>. Untuk p = 2, model ini berupa bidang datar di ruang tiga dimensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks beberapa peubah penjelas sekaligus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada beberapa peubah penjelas sekaligus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Identifikasi seluruh peubah penjelas yang secara substantif relevan sebelum menyusun model berganda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan regresi berganda yang memuat beberapa peubah penjelas sekaligus: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada beberapa peubah penjelas sekaligus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada beberapa peubah penjelas sekaligus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada beberapa peubah penjelas sekaligus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Harga rumah (Y) tidak hanya bergantung pada luas bangunan (X<sub>1</sub>), tetapi juga pada jarak ke pusat kota (X<sub>2</sub>) dan umur bangunan (X<sub>3</sub>). Memodelkan ketiganya bersama-sama mengurangi variasi sisaan dibanding hanya memakai X<sub>1</sub>. Latihan: bila model memiliki p = 3 peubah penjelas dengan intersep, berapa banyak parameter &beta; yang ditaksir? (Kunci: 4 parameter, yaitu &beta;<sub>0</sub>, &beta;<sub>1</sub>, &beta;<sub>2</sub>, &beta;<sub>3</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan regresi berganda. Ruang subbab berikutnya ("Contoh dua penjelas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep dasar regresi berganda dua peubah ke atas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, beberapa peubah penjelas sekaligus meletakkan bekal bagi seluruh rangkaian gagasan regresi berganda. Ke depan, hasilnya diteruskan ke "Contoh dua penjelas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan regresi sederhana Buku 19 dan 20; model respon biner atau cacah ada di Buku 29.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyusun p buah regresi sederhana terpisah lalu menganggap koefisiennya sama dengan regresi berganda.</p>
   </details>
 
   <details>
@@ -58,41 +49,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua penjelas secara tepat dalam rangkaian gagasan regresi berganda. Pada akhir subbab, pembaca sanggup membedakan contoh dua penjelas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan regresi berganda.</p>
+  <p>Membaca dan menafsirkan satu persamaan regresi berganda dengan dua peubah penjelas secara konkret (Weisberg, 2014, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh dua penjelas dalam gagasan regresi berganda</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Taksiran nilai pas y_hat = b_0 + b_1 x_1 + b_2 x_2</li>
+    <li>Perhitungan prediksi satu titik (x_10, x_20)</li>
+    <li>Arah pengaruh masing-masing penjelas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua penjelas dipahami mengikuti pakem cabang Statistika — sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — contoh dua penjelas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan regresi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Persamaan taksiran untuk dua penjelas adalah &ycirc; = b<sub>0</sub> + b<sub>1</sub>x<sub>1</sub> + b<sub>2</sub>x<sub>2</sub>. Setiap koefisien menimbang sumbangan peubahnya saat peubah lain dipertahankan tetap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua penjelas bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua penjelas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Substitusikan nilai x<sub>1</sub> dan x<sub>2</sub> secara bersamaan beserta satuannya ke dalam persamaan pas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan regresi berganda diambil kasus yang memuat contoh dua penjelas, lalu contoh dua penjelas dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua penjelas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua penjelas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Model penjualan (Y, juta rupiah) terhadap biaya iklan (X<sub>1</sub>, juta rupiah) dan jumlah tenaga penjual (X<sub>2</sub>, orang): &ycirc; = 15,0 + 2,5x<sub>1</sub> + 4,0x<sub>2</sub>. Untuk iklan Rp4 juta dan 3 tenaga penjual, &ycirc; = 15 + 10 + 12 = 37 juta rupiah. Latihan: hitung &ycirc; bila x<sub>1</sub> = 2 dan x<sub>2</sub> = 5. (Kunci: 15 + 5 + 20 = 40 juta rupiah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan regresi berganda. Ruang subbab sebelumnya ("Beberapa peubah penjelas sekaligus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh awal regresi dua penjelas sebelum notasi matriks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Beberapa peubah penjelas sekaligus" sebagai bekal masuk; tanpa bekal itu, contoh dua penjelas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan gagasan regresi berganda dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Tafsiran parsial dibahas lebih tajam pada Bab 4.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menukar urutan nilai x<sub>1</sub> dan x<sub>2</sub> ketika mensubstitusi ke persamaan.</p>
   </details>
 
   <details>
@@ -101,44 +83,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan regresi berganda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa kelayakan awal koefisien regresi berganda melalui tanda, satuan, dan ragam sisaan s (Kutner et al., 2005, Bab 6).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam gagasan regresi berganda</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Derajat bebas galat df = n - p - 1</li>
+    <li>Ragam sisaan MSE = SSE / (n - p - 1)</li>
+    <li>Uji kewajaran tanda b_1 dan b_2 secara domain</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan regresi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada regresi berganda dengan p penjelas dan intersep, kita menaksir p + 1 parameter sehingga derajat bebas galat menjadi df = n - p - 1. Nilai s = &radic;(SSE / (n - p - 1)) mengukur simpangan khas data dari bidang regresi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan n lebih besar secara memadai dari p + 1 agar derajat bebas galat mencukupi untuk inferensi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan regresi berganda yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk n = 20 dan p = 3 peubah penjelas, df = 20 - 3 - 1 = 16. Jika SSE = 64, maka MSE = 64 / 16 = 4 dan s = 2,0 satuan Y. Latihan: jika n = 15 dan p = 2, berapa derajat bebas galat? (Kunci: 15 - 2 - 1 = 12.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan regresi berganda. Ruang subbab sebelumnya ("Contoh dua penjelas") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemeriksaan dasar ukuran contoh dan derajat bebas regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua penjelas" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi dasar uji t parsial (Bab 5) dan uji F simultan (Bab 6).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Tetap memakai df = n - 2 padahal jumlah penjelas p sudah lebih dari satu.</p>
   </details>
 
   <details>
@@ -147,41 +117,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan regresi berganda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun kesimpulan awal regresi berganda yang mencerminkan pengaruh bersama dan kendali peubah lain (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam gagasan regresi berganda</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menyebut seluruh penjelas yang masuk model</li>
+    <li>Memakai frasa 'dengan peubah lain dianggap tetap'</li>
+    <li>Menyertakan satuan Y dan setiap X</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan regresi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perbedaan bahasa terpenting antara regresi sederhana dan berganda adalah klausa 'dengan peubah penjelas lain tetap'. Tanpa klausa itu, makna koefisien parsial mudah disalahpahami.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tulis kesimpulan singkat yang menyebut taksiran pengaruh tiap peubah secara bersyarat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan regresi berganda yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada model &ycirc; = 15 + 2,5x<sub>1</sub> + 4,0x<sub>2</sub>: setiap tambahan 1 juta rupiah biaya iklan berkaitan dengan kenaikan rata-rata penjualan Rp2,5 juta, dengan jumlah tenaga penjual tetap. Latihan: mengapa klausa 'dengan jumlah tenaga penjual tetap' wajib ada? (Kunci: karena bila jumlah tenaga penjual ikut berubah, total perubahan penjualan akan mencakup sumbangan X<sub>2</sub> pula.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan regresi berganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar bahasa kesimpulan pada regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun model berganda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Diperdalam pada Bab 4 (tafsiran koefisien parsial).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan b<sub>1</sub> sebagai efek total X<sub>1</sub> tanpa memperhatikan perubahan X<sub>2</sub>.</p>
   </details>
 
   <details>
@@ -190,44 +151,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun model berganda secara tepat dalam rangkaian gagasan regresi berganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun model berganda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih perumusan persamaan regresi berganda dari masalah nyata dengan dua hingga empat peubah penjelas (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun model berganda dalam gagasan regresi berganda</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menentukan Y dan daftar kandidat X_1 sampai X_p</li>
+    <li>Menulis model populasi lengkap dengan galat epsilon</li>
+    <li>Menentukan jumlah parameter dan derajat bebas galat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun model berganda, dibaca persis dalam pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Unsur istilah yang menyusunnya (latihan menyusun model berganda) diurai lebih dulu, sebab kekeliruan pada gagasan regresi berganda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Langkah perumusan model populasi selalu mencantumkan suku intersep &beta;<sub>0</sub>, suku linier tiap penjelas &beta;<sub>j</sub>x<sub>j</sub>, dan suku galat acak &varepsilon;<sub>i</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun model berganda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun model berganda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa agar tidak ada peubah penjelas yang identik atau turunan linier pasti dari penjelas lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan regresi berganda yang memuat latihan menyusun model berganda: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada latihan menyusun model berganda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun model berganda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun model berganda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Kasus nilai ujian (Y) dipengaruhi jam belajar (X<sub>1</sub>) dan persentase kehadiran (X<sub>2</sub>) pada n = 30 siswa. Model: Y<sub>i</sub> = &beta;<sub>0</sub> + &beta;<sub>1</sub>x<sub>i1</sub> + &beta;<sub>2</sub>x<sub>i2</sub> + &varepsilon;<sub>i</sub>; parameter = 3; df<sub>galat</sub> = 30 - 3 = 27. Latihan: tambahkan durasi tidur (X<sub>3</sub>), berapa parameter dan df<sub>galat</sub>? (Kunci: 4 parameter; df<sub>galat</sub> = 30 - 4 = 26.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan regresi berganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan spesifikasi model regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun model berganda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan bentuk matriks pada Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun model berganda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penduga tak bias, efisien, konsisten, dan cukup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memasukkan total biaya (X<sub>1</sub> + X<sub>2</sub>) bersamaan dengan X<sub>1</sub> dan X<sub>2</sub> sehingga terjadi ketergantungan linier sempurna.</p>
   </details>
 
   <details>
@@ -236,41 +185,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian gagasan regresi berganda. Pada akhir subbab, pembaca sanggup membedakan memeriksa koefisien parsial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan regresi berganda.</p>
+  <p>Membandingkan secara konseptual perubahan nilai koefisien ketika peubah kedua ditambahkan ke dalam model sederhana (Weisberg, 2014, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam gagasan regresi berganda</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perubahan nilai b_1 akibat korelasi antara X_1 dan X_2</li>
+    <li>Mengapa b_1 dapat mengecil, membesar, atau berganti tanda</li>
+    <li>Sinyal awal perlunya memeriksa kolinearitas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa koefisien parsial sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — memeriksa koefisien parsial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan regresi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Koefisien b<sub>1</sub> pada regresi berganda hanya sama persis dengan regresi sederhana apabila X<sub>1</sub> dan X<sub>2</sub> tidak berkorelasi sama sekali (ortogonal) dalam contoh. Jika keduanya berkorelasi, b<sub>1</sub> berubah untuk mengoreksi pengaruh bersama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa koefisien parsial diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa koefisien parsial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan nilai b<sub>1</sub> model satu peubah dengan model dua peubah sebagai pemeriksaan awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa koefisien parsial dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada memeriksa koefisien parsial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa koefisien parsial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa koefisien parsial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika biaya iklan dan jumlah tenaga penjual sering dinaikkan bersamaan, maka model sederhana dengan iklan saja melebih-lebihkan efek iklan karena ikut menyerap efek tenaga penjual. Latihan: kapan b<sub>1</sub> tidak berubah saat X<sub>2</sub> ditambahkan? (Kunci: ketika korelasi contoh antara X<sub>1</sub> dan X<sub>2</sub> tepat nol.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan regresi berganda. Ruang subbab sebelumnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Intuisi awal perubahan koefisien antar model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun model berganda" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan regresi berganda untuk dipakai pada bab berikutnya, "Bentuk model dan notasi matriks ringkas". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa koefisien parsial sebagai bahan mentahnya.</p>
+  <p>Berujung pada Bab 9 (Masalah kolinearitas).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perubahan nilai b<sub>1</sub> saat menambah X<sub>2</sub> selalu menandakan kesalahan perhitungan.</p>
   </details>
 
 </details>
@@ -278,7 +218,7 @@
 <details>
 <summary><h2>Bab 2: Bentuk model dan notasi matriks ringkas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui matriks rancangan; Contoh susunan matriks rancangan; Memeriksa dimensi matriks; Menyimpulkan bentuk taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bentuk model dan notasi matriks ringkas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan penulisan regresi berganda dalam bentuk matriks ringkas y = X beta + epsilon sebagai bahasa standar buku ajar dan perangkat lunak.</p>
 
   <details>
   <summary><h3>A. Matriks rancangan</h3></summary>
@@ -286,41 +226,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan matriks rancangan secara tepat dalam rangkaian bentuk model dan notasi matriks ringkas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok matriks rancangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun vektor respon y, matriks rancangan X, vektor parameter beta, dan vektor galat epsilon secara benar (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok matriks rancangan dalam bentuk model dan notasi matriks ringkas</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Dimensi y (n x 1), X (n x k) dengan k = p + 1, beta (k x 1), epsilon (n x 1)</li>
+    <li>Kolom pertama matriks X berisi angka 1 untuk intersep</li>
+    <li>Persamaan ringkas y = X beta + epsilon</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: matriks rancangan dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — matriks rancangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bentuk model dan notasi matriks ringkas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dengan k = p + 1 parameter, model n pengamatan ditulis ringkas sebagai <strong>y</strong> = <strong>X&beta;</strong> + <strong>&varepsilon;</strong>. Baris ke-i matriks rancangan <strong>X</strong> adalah [1, x<sub>i1</sub>, x<sub>i2</sub>, ..., x<sub>ip</sub>].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada matriks rancangan bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal matriks rancangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu periksa dimensi setiap matriks terlebih dahulu; teori operasi matriks rinci merujuk cabang Aljabar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bentuk model dan notasi matriks ringkas diambil kasus yang memuat matriks rancangan, lalu matriks rancangan dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data matriks rancangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga matriks rancangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk n = 5 pengamatan dan p = 2 penjelas (k = 3 parameter): <strong>y</strong> berukuran 5&times;1, <strong>X</strong> berukuran 5&times;3 dengan kolom pertama seluruhnya 1, <strong>&beta;</strong> berukuran 3&times;1, dan <strong>&varepsilon;</strong> berukuran 5&times;1. Latihan: berapa dimensi matriks <strong>X</strong> bila n = 25 dan p = 4 (dengan intersep)? (Kunci: 25&times;5.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk model dan notasi matriks ringkas. Ruang subbab berikutnya ("Contoh susunan matriks rancangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Notasi matriks ringkas untuk regresi berganda; teori aljabar linier penuh di cabang Aljabar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, matriks rancangan meletakkan bekal bagi seluruh rangkaian bentuk model dan notasi matriks ringkas. Ke depan, hasilnya diteruskan ke "Contoh susunan matriks rancangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan bentuk model dan notasi matriks ringkas dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi bahasa rumus pendugaan kuadrat terkecil di Bab 3.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan kolom angka 1 di sisi kiri matriks <strong>X</strong> pada model berintersep.</p>
   </details>
 
   <details>
@@ -329,41 +260,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh susunan matriks rancangan secara tepat dalam rangkaian bentuk model dan notasi matriks ringkas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh susunan matriks rancangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menulis matriks rancangan X dan vektor y dari satu tabel data kecil beranggota dua peubah penjelas (Kutner et al., 2005, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh susunan matriks rancangan dalam bentuk model dan notasi matriks ringkas</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Transformasi tabel baris-kolom menjadi matriks X</li>
+    <li>Menjaga kesesuaian urutan baris antara y dan X</li>
+    <li>Menandai indeks baris pengamatan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh susunan matriks rancangan, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — contoh susunan matriks rancangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk model dan notasi matriks ringkas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap baris pada tabel data asli langsung dipetakan menjadi satu baris pada <strong>X</strong> dan satu entri pada <strong>y</strong>. Urutan baris tidak boleh tertukar antar vektor dan matriks.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh susunan matriks rancangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh susunan matriks rancangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tulis kolom konstanta 1 paling kiri, diikuti kolom X<sub>1</sub>, lalu X<sub>2</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk model dan notasi matriks ringkas yang memuat contoh susunan matriks rancangan: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada contoh susunan matriks rancangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh susunan matriks rancangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh susunan matriks rancangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Data 3 pengamatan: (x<sub>1</sub>=2, x<sub>2</sub>=1, y=9), (x<sub>1</sub>=4, x<sub>2</sub>=3, y=15), (x<sub>1</sub>=6, x<sub>2</sub>=2, y=17). Maka baris <strong>X</strong> berturut-turut [1, 2, 1], [1, 4, 3], [1, 6, 2], dan <strong>y</strong> = [9, 15, 17]<sup>T</sup>. Latihan: jika ada satu peubah biner 0/1 sebagai X<sub>3</sub>, berapa jumlah kolom matriks <strong>X</strong> berintersep? (Kunci: 4 kolom.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk model dan notasi matriks ringkas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Matriks rancangan") dan subbab berikutnya ("Memeriksa dimensi matriks") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan penulisan konkret matriks rancangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Matriks rancangan" sebagai bekal masuk; tanpa bekal itu, contoh susunan matriks rancangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi matriks", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan ulang pada Bab 3 dan soal cerita Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menukar baris ke-2 matriks <strong>X</strong> tanpa ikut menukar elemen ke-2 vektor <strong>y</strong>.</p>
   </details>
 
   <details>
@@ -372,41 +294,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi matriks secara tepat dalam rangkaian bentuk model dan notasi matriks ringkas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dimensi matriks tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memeriksa kompatibilitas dimensi pada hasil kali X^T X, X^T y, dan (X^T X)^(-1) (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa dimensi matriks dalam bentuk model dan notasi matriks ringkas</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Dimensi X^T X selalu k x k (simetris)</li>
+    <li>Dimensi X^T y selalu k x 1</li>
+    <li>Dimensi hasil akhir b selalu k x 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dimensi matriks, dibaca persis dalam pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Istilah penyusunnya — memeriksa dimensi matriks — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk model dan notasi matriks ringkas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sebelum menghitung angka apa pun, periksa aturan perkalian matriks: jumlah kolom matriks kiri harus sama dengan jumlah baris matriks kanan. Hasil <strong>X<sup>T</sup>X</strong> selalu persegi berukuran k&times;k dan simetris.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dimensi matriks.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dimensi matriks, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lakukan cek dimensi pada setiap faktor rumus kuadrat terkecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk model dan notasi matriks ringkas yang memuat memeriksa dimensi matriks: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada memeriksa dimensi matriks baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dimensi matriks diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dimensi matriks, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk n = 12 dan p = 2 (k = 3): <strong>X<sup>T</sup></strong> (3&times;12) dikali <strong>X</strong> (12&times;3) menghasilkan <strong>X<sup>T</sup>X</strong> (3&times;3). <strong>X<sup>T</sup></strong> (3&times;12) dikali <strong>y</strong> (12&times;1) menghasilkan <strong>X<sup>T</sup>y</strong> (3&times;1). Latihan: berapa dimensi <strong>y_hat</strong> = <strong>Xb</strong> bila n = 12 dan k = 3? (Kunci: (12&times;3)(3&times;1) = 12&times;1.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bentuk model dan notasi matriks ringkas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh susunan matriks rancangan") dan subbab berikutnya ("Menyimpulkan bentuk taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit dimensi matriks pada perhitungan regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh susunan matriks rancangan" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi matriks kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan bentuk taksiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah salah susun perkalian pada Bab 3.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan <strong>XX<sup>T</sup></strong> (n&times;n) alih-alih <strong>X<sup>T</sup>X</strong> (k&times;k).</p>
   </details>
 
   <details>
@@ -415,44 +328,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan bentuk taksiran secara tepat dalam rangkaian bentuk model dan notasi matriks ringkas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan bentuk taksiran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyimpulkan makna entri diagonal dan luar diagonal matriks X^T X dalam ringkasan statistik data (Weisberg, 2014, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan bentuk taksiran dalam bentuk model dan notasi matriks ringkas</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Entri (1,1) dari X^T X sama dengan n</li>
+    <li>Entri baris/kolom 1 lainnya sama dengan jumlah X_j</li>
+    <li>Entri sisanya berupa jumlah kuadrat dan jumlah hasil kali silang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan bentuk taksiran, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — menyimpulkan bentuk taksiran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk model dan notasi matriks ringkas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Matriks <strong>X<sup>T</sup>X</strong> sesungguhnya hanyalah wadah rapi yang memuat ukuran contoh n, jumlah tiap penjelas, jumlah kuadrat, serta jumlah hasil kali silang antar penjelas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan bentuk taksiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan bentuk taksiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan entri (1,1) = n sebagai cek cepat bahwa tidak ada baris yang hilang atau terduplikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk model dan notasi matriks ringkas yang memuat menyimpulkan bentuk taksiran: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada menyimpulkan bentuk taksiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan bentuk taksiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan bentuk taksiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk 3 data (x<sub>1</sub>=2, 4, 6), entri (1,1) = 3, entri (1,2) = 2+4+6 = 12, dan entri (2,2) = 4+16+36 = 56. Latihan: sifat simetri apa yang wajib dipenuhi <strong>X<sup>T</sup>X</strong>? (Kunci: entri (i, j) selalu sama dengan entri (j, i).)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk model dan notasi matriks ringkas. Ruang subbab sebelumnya ("Memeriksa dimensi matriks") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Intuisi statistik isi matriks <strong>X<sup>T</sup>X</strong>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dimensi matriks" sebagai bekal masuk; tanpa bekal itu, menyimpulkan bentuk taksiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan ringkasan aljabar dengan syarat invers di Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan bentuk taksiran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira entri (1,1) matriks <strong>X<sup>T</sup>X</strong> sama dengan 1, padahal sama dengan n.</p>
   </details>
 
   <details>
@@ -461,41 +362,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian bentuk model dan notasi matriks ringkas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa koefisien parsial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan secara singkat kapan matriks X^T X tidak dapat dibalik (singular) akibat ketergantungan linier antar kolom (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam bentuk model dan notasi matriks ringkas</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Syarat kolom matriks X bebas linier (full column rank k)</li>
+    <li>Contoh duplikasi skala (misal meter dan sentimeter)</li>
+    <li>Akibat: koefisien parsial tidak unik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa koefisien parsial, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — memeriksa koefisien parsial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bentuk model dan notasi matriks ringkas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Agar rumus kuadrat terkecil menghasilkan satu vektor koefisien unik, <strong>X<sup>T</sup>X</strong> harus dapat dibalik. Ini mensyaratkan n &ge; k dan tidak ada kolom matriks <strong>X</strong> yang dapat ditulis sebagai kombinasi linier eksak dari kolom-kolom lain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa koefisien parsial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa koefisien parsial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa apakah ada peubah yang merupakan hasil penjumlahan atau kelipatan satuan dari peubah lain sebelum menjalankan regresi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bentuk model dan notasi matriks ringkas yang memuat memeriksa koefisien parsial: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada memeriksa koefisien parsial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa koefisien parsial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa koefisien parsial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Memasukkan panjang dalam meter (X<sub>1</sub>) sekaligus panjang dalam sentimeter (X<sub>2</sub> = 100X<sub>1</sub>) membuat <strong>X<sup>T</sup>X</strong> singular sehingga perangkat lunak otomatis membuang salah satu peubah. Latihan: mengapa n &lt; k juga membuat koefisien tidak unik? (Kunci: karena jumlah persamaan lebih sedikit daripada jumlah parameter yang ingin ditaksir.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bentuk model dan notasi matriks ringkas. Ruang subbab sebelumnya ("Menyimpulkan bentuk taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Syarat keterbalikan matriks untuk keunikan taksiran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan bentuk taksiran" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bentuk model dan notasi matriks ringkas untuk dipakai pada bab berikutnya, "Pendugaan koefisien". Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Jembatan langsung menuju masalah kolinearitas mendekati singular di Bab 9.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan persentase laki-laki dan persentase perempuan sekaligus bersama kolom intersep.</p>
   </details>
 
 </details>
@@ -503,7 +395,7 @@
 <details>
 <summary><h2>Bab 3: Pendugaan koefisien</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui rumus kuadrat terkecil bentuk matriks; Contoh hitung vektor koefisien; Memeriksa hasil taksiran; Menyimpulkan sifat taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendugaan koefisien sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan rumus penduga kuadrat terkecil bentuk matriks b = (X^T X)^(-1) X^T y beserta perhitungan, pemeriksaan, dan sifat statistik dasarnya.</p>
 
   <details>
   <summary><h3>A. Rumus kuadrat terkecil bentuk matriks</h3></summary>
@@ -511,44 +403,37 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus kuadrat terkecil bentuk matriks secara tepat dalam rangkaian pendugaan koefisien. Pada akhir subbab, pembaca sanggup membedakan rumus kuadrat terkecil bentuk matriks dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendugaan koefisien.</p>
+  <p>Menuliskan persamaan normal X^T X b = X^T y dan rumus solusi kuadrat terkecil b = (X^T X)^(-1) X^T y (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok rumus kuadrat terkecil bentuk matriks dalam pendugaan koefisien</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Meminimumkan jumlah kuadrat sisaan SSE = (y - Xb)^T (y - Xb)</li>
+    <li>Persamaan normal matriks X^T X b = X^T y</li>
+    <li>Rumus solusi b = (X^T X)^(-1) X^T y</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rumus kuadrat terkecil bentuk matriks sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — rumus kuadrat terkecil bentuk matriks — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendugaan koefisien, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dengan meminimumkan jumlah kuadrat sisaan SSE(&beta;) = (<strong>y</strong> - <strong>X&beta;</strong>)<sup>T</sup>(<strong>y</strong> - <strong>X&beta;</strong>), diperoleh sistem persamaan normal <strong>X<sup>T</sup>X b</strong> = <strong>X<sup>T</sup>y</strong>. Jika <strong>X<sup>T</sup>X</strong> tak singular, solusinya unik: <strong>b</strong> = (<strong>X<sup>T</sup>X</strong>)<sup>-1</sup><strong>X<sup>T</sup>y</strong>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rumus kuadrat terkecil bentuk matriks diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <p>Ikuti urutan tiga tahap perhitungan penduga kuadrat terkecil matriks.</p>
   <ul>
-    <li>Berangkat dari definisi rumus kuadrat terkecil bentuk matriks pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+    <li>Bentuk <strong>X<sup>T</sup>X</strong> dan <strong>X<sup>T</sup>y</strong>.</li>
+    <li>Hitung invers (<strong>X<sup>T</sup>X</strong>)<sup>-1</sup> (atau selesaikan sistem linier).</li>
+    <li>Kalikan dengan <strong>X<sup>T</sup>y</strong> untuk memperoleh vektor <strong>b</strong>.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rumus kuadrat terkecil bentuk matriks dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada rumus kuadrat terkecil bentuk matriks, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rumus kuadrat terkecil bentuk matriks yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rumus kuadrat terkecil bentuk matriks dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Catatan konseptual: pada kasus khusus p = 1 (dua kolom [1, x]), rumus matriks ini menghasilkan tepat rumus b<sub>0</sub> dan b<sub>1</sub> sederhana di Buku 19. Latihan: mengapa pada regresi berganda praktis komputer lebih sering menggunakan dekomposisi QR daripada membalik <strong>X<sup>T</sup>X</strong> secara langsung? (Kunci: demi kestabilan numerik dan mengurangi galat pembulatan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendugaan koefisien. Ruang subbab berikutnya ("Contoh hitung vektor koefisien") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan ringkas rumus OLS bentuk matriks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus kuadrat terkecil bentuk matriks meletakkan bekal bagi seluruh rangkaian pendugaan koefisien. Ke depan, hasilnya diteruskan ke "Contoh hitung vektor koefisien", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rumus kuadrat terkecil bentuk matriks sebagai bahan mentahnya.</p>
+  <p>Menggunakan notasi matriks dari Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada rumus kuadrat terkecil bentuk matriks rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendugaan koefisien. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis urutan terbalik <strong>X<sup>T</sup>y</strong>(<strong>X<sup>T</sup>X</strong>)<sup>-1</sup> yang dimensinya tidak cocok.</p>
   </details>
 
   <details>
@@ -557,44 +442,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hitung vektor koefisien secara tepat dalam rangkaian pendugaan koefisien. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh hitung vektor koefisien dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung vektor koefisien b pada satu contoh kecil terpusat agar alur perkalian matriks mudah diikuti dengan tangan (Kutner et al., 2005, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh hitung vektor koefisien dalam pendugaan koefisien</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Menyusun hasil X^T X dan X^T y pada contoh dua penjelas ortogonal</li>
+    <li>Membaca solusi b_0, b_1, b_2</li>
+    <li>Membentuk persamaan prediksi y_hat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh hitung vektor koefisien, dibaca persis dalam pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Unsur istilah yang menyusunnya (contoh hitung vektor koefisien) diurai lebih dulu, sebab kekeliruan pada pendugaan koefisien umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada data yang dua penjelasnya terpusat di nol dan saling ortogonal, matriks <strong>X<sup>T</sup>X</strong> berbentuk diagonal sehingga inversnya cukup membalik tiap elemen diagonal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh hitung vektor koefisien.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh hitung vektor koefisien, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa hasil akhir dengan menghitung nilai pas &ycirc;<sub>i</sub> dan sisaan e<sub>i</sub> = y<sub>i</sub> - &ycirc;<sub>i</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendugaan koefisien yang memuat contoh hitung vektor koefisien: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada contoh hitung vektor koefisien baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh hitung vektor koefisien diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh hitung vektor koefisien, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Data n = 4: (1, -1, -1, y=6), (1, -1, +1, y=10), (1, +1, -1, y=12), (1, +1, +1, y=16). Maka <strong>X<sup>T</sup>X</strong> = diag(4, 4, 4) dan <strong>X<sup>T</sup>y</strong> = [44, 12, 8]<sup>T</sup>. Solusi: <strong>b</strong> = [44/4, 12/4, 8/4]<sup>T</sup> = [11, 3, 2]<sup>T</sup>, jadi &ycirc; = 11 + 3x<sub>1</sub> + 2x<sub>2</sub>. Latihan: hitung &ycirc; untuk (x<sub>1</sub>=+1, x<sub>2</sub>=+1) dan sisaannya terhadap y = 16. (Kunci: &ycirc; = 11 + 3 + 2 = 16; e = 0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendugaan koefisien. Ruang subbab sebelumnya ("Rumus kuadrat terkecil bentuk matriks") dan subbab berikutnya ("Memeriksa hasil taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ilustrasi numerik transparan penyelesaian persamaan normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus kuadrat terkecil bentuk matriks" sebagai bekal masuk; tanpa bekal itu, contoh hitung vektor koefisien kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil taksiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sifat invers diagonal juga dipakai untuk melihat galat baku pada Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh hitung vektor koefisien ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap matriks <strong>X<sup>T</sup>X</strong> selalu diagonal untuk data observasional umum.</p>
   </details>
 
   <details>
@@ -603,44 +476,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil taksiran secara tepat dalam rangkaian pendugaan koefisien. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil taksiran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendugaan koefisien.</p>
+  <p>Memeriksa kebenaran numerik vektor b melalui dua sifat ortogonal sisaan X^T e = 0 (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil taksiran dalam pendugaan koefisien</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Jumlah sisaan sum(e_i) = 0</li>
+    <li>Hasil kali tiap kolom penjelas dengan sisaan sama dengan 0</li>
+    <li>Rata-rata nilai pas sama dengan rata-rata Y</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil taksiran, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — memeriksa hasil taksiran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendugaan koefisien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ciri khas taksiran kuadrat terkecil yang tepat adalah vektor sisaan <strong>e</strong> = <strong>y</strong> - <strong>Xb</strong> memenuhi <strong>X<sup>T</sup>e</strong> = <strong>0</strong>. Ini berarti &Sigma;e<sub>i</sub> = 0 dan &Sigma;x<sub>ij</sub>e<sub>i</sub> = 0 untuk setiap penjelas j.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil taksiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil taksiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Kalikan kembali <strong>X<sup>T</sup></strong> dengan vektor sisaan <strong>e</strong>; hasilnya harus nol (sampai pembulatan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendugaan koefisien yang memuat memeriksa hasil taksiran: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada memeriksa hasil taksiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil taksiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil taksiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada contoh B di atas, seluruh empat nilai pas tepat sama dengan y sehingga <strong>e</strong> = [0, 0, 0, 0]<sup>T</sup> dan <strong>X<sup>T</sup>e</strong> = <strong>0</strong> terpenuhi. Latihan: jika ditemukan &Sigma;e<sub>i</sub> = 2,5 pada model berintersep, apa artinya? (Kunci: ada kesalahan hitung pada vektor <strong>b</strong> atau nilai pas &ycirc;.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendugaan koefisien. Ruang subbab sebelumnya ("Contoh hitung vektor koefisien") dan subbab berikutnya ("Menyimpulkan sifat taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi aljabar keabsahan solusi OLS.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hitung vektor koefisien" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil taksiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan sifat taksiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Sifat sama dengan regresi sederhana namun berlaku untuk setiap kolom X.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil taksiran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memeriksa hanya &Sigma;e<sub>i</sub> = 0 tanpa memeriksa &Sigma;x<sub>ij</sub>e<sub>i</sub> = 0.</p>
   </details>
 
   <details>
@@ -649,44 +510,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan sifat taksiran secara tepat dalam rangkaian pendugaan koefisien. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan sifat taksiran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendugaan koefisien.</p>
+  <p>Menyatakan sifat Gauss-Markov (BLUE) dan matriks ragam-peragam Cov(b) = sigma^2 (X^T X)^(-1) secara ringkas (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan sifat taksiran dalam pendugaan koefisien</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ketakbiasan E(b) = beta</li>
+    <li>Matriks ragam-peragam Cov(b) = sigma^2 (X^T X)^(-1)</li>
+    <li>Sifat BLUE: linier, tak bias, ragam terkecil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan sifat taksiran dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Unsur istilah yang menyusunnya (menyimpulkan sifat taksiran) diurai lebih dulu, sebab kekeliruan pada pendugaan koefisien umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Di bawah asumsi nilai harapan galat nol, ragam galat konstan, dan galat tak berkorelasi, penduga <strong>b</strong> bersifat tak bias dengan matriks ragam-peragam Cov(<strong>b</strong>) = &sigma;<sup>2</sup>(<strong>X<sup>T</sup>X</strong>)<sup>-1</sup> serta memiliki ragam terkecil di antara semua penduga linier tak bias (<em>BLUE</em>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan sifat taksiran bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan sifat taksiran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Catat bahwa akar elemen diagonal ke-j dari MSE&middot;(<strong>X<sup>T</sup>X</strong>)<sup>-1</sup> adalah galat baku SE(b<sub>j</sub>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendugaan koefisien diambil kasus yang memuat menyimpulkan sifat taksiran, lalu menyimpulkan sifat taksiran dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan sifat taksiran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan sifat taksiran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada contoh B dengan n = 4, k = 3, elemen diagonal (<strong>X<sup>T</sup>X</strong>)<sup>-1</sup> adalah 1/4 = 0,25. Jika s = 2,0, maka SE(b<sub>1</sub>) = 2,0 &times; &radic;0,25 = 1,0. Latihan: jika seluruh elemen matriks Cov(<strong>b</strong>) ditaksir dengan MSE&middot;(<strong>X<sup>T</sup>X</strong>)<sup>-1</sup>, apakah SE(b<sub>j</sub>) terletak di diagonal atau luar diagonal? (Kunci: akar kuadrat dari elemen diagonal utama.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendugaan koefisien. Ruang subbab sebelumnya ("Memeriksa hasil taksiran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ringkasan sifat teoretis OLS berganda tanpa pembuktian panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil taksiran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan sifat taksiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan pendugaan koefisien dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi sumber rumus SE(b<sub>j</sub>) pada uji t parsial Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan sifat taksiran, kekeliruan khas pembaca adalah tertukar antara menyimpulkan sifat taksiran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap kovarians antar koefisien (elemen luar diagonal) selalu nol.</p>
   </details>
 
   <details>
@@ -695,41 +544,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pendugaan koefisien. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun tabel pencatatan koefisien lengkap untuk setiap parameter model berganda (Weisberg, 2014, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam pendugaan koefisien</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Baris: Intersep, X_1, X_2, ..., X_p</li>
+    <li>Kolom: Taksiran b_j, SE(b_j), Satuan</li>
+    <li>Mencatat n, p, dan SSE di bawah tabel</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendugaan koefisien, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Format pencatatan koefisien yang teratur mencegah salah baca ketika jumlah peubah penjelas meningkat dari dua menjadi lima atau lebih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sertakan satuan asli tiap koefisien (satuan Y per satuan X<sub>j</sub>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendugaan koefisien yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh baris: Intersep (15,0 | SE 3,2 | juta) | Iklan X<sub>1</sub> (2,5 | SE 0,6 | juta/juta) | Tenaga penjual X<sub>2</sub> (4,0 | SE 1,1 | juta/orang). Latihan: mengapa satuan b<sub>1</sub> dan b<sub>2</sub> berbeda? (Kunci: karena pembaginya mengikuti satuan masing-masing peubah X<sub>j</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pendugaan koefisien dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan sifat taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar tabel koefisien awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan sifat taksiran" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendugaan koefisien untuk dipakai pada bab berikutnya, "Tafsiran koefisien parsial". Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dilengkapi kolom t dan p pada Bab 5 serta dipakai kembali pada Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan besarnya nilai mentah b<sub>1</sub> dan b<sub>2</sub> langsung untuk menilai peubah paling penting tanpa memperhatikan satuan X.</p>
   </details>
 
 </details>
@@ -737,7 +577,7 @@
 <details>
 <summary><h2>Bab 4: Tafsiran koefisien parsial</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui makna parsial dengan peubah lain tetap; Contoh tafsiran dua penjelas; Memeriksa arah tafsiran; Menyimpulkan batas tafsiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran koefisien parsial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mendalami makna sebenarnya koefisien regresi parsial b_j, perbedaan arah dengan korelasi sederhana, dan batas penafsirannya.</p>
 
   <details>
   <summary><h3>A. Makna parsial dengan peubah lain tetap</h3></summary>
@@ -745,41 +585,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan makna parsial dengan peubah lain tetap secara tepat dalam rangkaian tafsiran koefisien parsial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai makna parsial dengan peubah lain tetap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan konsep efek parsial (ceteris paribus) sebagai perubahan rata-rata Y per satu satuan X_j ketika seluruh X lain tetap (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok makna parsial dengan peubah lain tetap dalam tafsiran koefisien parsial</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Tafsiran b_j = turunan parsial rata-rata Y terhadap X_j</li>
+    <li>Analogi membandingkan dua kelompok dengan nilai X_lain sama</li>
+    <li>Sifat aditif tanpa interaksi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: makna parsial dengan peubah lain tetap dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — makna parsial dengan peubah lain tetap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran koefisien parsial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada model linier tanpa suku interaksi, koefisien b<sub>j</sub> menyatakan taksiran perubahan rata-rata Y ketika X<sub>j</sub> bertambah tepat 1 satuan sementara semua peubah penjelas lain ditahan konstan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada makna parsial dengan peubah lain tetap bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal makna parsial dengan peubah lain tetap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan setiap interpretasi b<sub>j</sub> selalu menyertakan klausa 'dengan peubah lain tetap'.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran koefisien parsial diambil kasus yang memuat makna parsial dengan peubah lain tetap, lalu makna parsial dengan peubah lain tetap dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data makna parsial dengan peubah lain tetap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga makna parsial dengan peubah lain tetap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada model harga rumah (juta rupiah) = 200 + 8(luas m<sup>2</sup>) - 15(jarak km): dua rumah yang luasnya sama persis namun berbeda jarak 1 km diprediksi rata-rata berselisih harga Rp15 juta lebih murah untuk yang lebih jauh. Latihan: bila dua rumah sama-sama berjarak 5 km, berapa selisih rata-rata harga jika luasnya berbeda 10 m<sup>2</sup>? (Kunci: 8 &times; 10 = Rp80 juta.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran koefisien parsial. Ruang subbab berikutnya ("Contoh tafsiran dua penjelas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tafsiran parsial model linier aditif; model interaksi dibahas lebih lanjut pada analisis lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, makna parsial dengan peubah lain tetap meletakkan bekal bagi seluruh rangkaian tafsiran koefisien parsial. Ke depan, hasilnya diteruskan ke "Contoh tafsiran dua penjelas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tafsiran koefisien parsial dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas kalimat kesimpulan awal Bab 1.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan b<sub>1</sub> sebagai efek ketika X<sub>2</sub> ikut berubah mengikuti tren historis.</p>
   </details>
 
   <details>
@@ -788,41 +619,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tafsiran dua penjelas secara tepat dalam rangkaian tafsiran koefisien parsial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh tafsiran dua penjelas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan tafsiran parsial pada dua contoh praktis yang menunjukkan efek saling mengendalikan antar peubah (Weisberg, 2014, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh tafsiran dua penjelas dalam tafsiran koefisien parsial</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Contoh 1: suhu dan waktu reaksi terhadap hasil</li>
+    <li>Contoh 2: pengalaman dan jam pelatihan terhadap kinerja</li>
+    <li>Perbandingan b_j model berganda vs sederhana</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh tafsiran dua penjelas sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — contoh tafsiran dua penjelas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran koefisien parsial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketika dua peubah penjelas sama-sama memengaruhi Y, memasukkan keduanya memungkinkan kita memisahkan sumbangan masing-masing peubah secara adil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh tafsiran dua penjelas diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh tafsiran dua penjelas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tuliskan satu kalimat tafsiran untuk tiap koefisien b<sub>1</sub> dan b<sub>2</sub> secara sejajar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh tafsiran dua penjelas dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada contoh tafsiran dua penjelas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh tafsiran dua penjelas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh tafsiran dua penjelas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Model kinerja = 40 + 1,8(pengalaman tahun) + 0,5(jam pelatihan). Artinya: di antara pegawai dengan jam pelatihan sama, tiap tambahan 1 tahun pengalaman berkaitan dengan kenaikan rata-rata kinerja 1,8 poin; di antara pegawai dengan pengalaman sama, tiap tambahan 1 jam pelatihan berkaitan dengan kenaikan 0,5 poin. Latihan: jika seorang pegawai tidak berubah jam pelatihannya dan pengalamannya bertambah 3 tahun, berapa prediksi kenaikan kinerjanya? (Kunci: 1,8 &times; 3 = 5,4 poin.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran koefisien parsial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Makna parsial dengan peubah lain tetap") dan subbab berikutnya ("Memeriksa arah tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan interpretasi sejajar untuk dua penjelas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Makna parsial dengan peubah lain tetap" sebagai bekal masuk; tanpa bekal itu, contoh tafsiran dua penjelas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah tafsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh tafsiran dua penjelas sebagai bahan mentahnya.</p>
+  <p>Mencegah salah tafsir umum pada Bab 12 subbab A.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan 1,8 dan 0,5 sebagai satu angka untuk perubahan 1 tahun pengalaman saja.</p>
   </details>
 
   <details>
@@ -831,41 +653,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah tafsiran secara tepat dalam rangkaian tafsiran koefisien parsial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa arah tafsiran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami mengapa tanda koefisien parsial dapat berlawanan dengan tanda korelasi sederhana akibat korelasi antar penjelas (Kutner et al., 2005, Bab 7).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa arah tafsiran dalam tafsiran koefisien parsial</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Kasus pembalikan tanda mirip paradoks Simpson</li>
+    <li>Membedakan asosiasi marginal dari asosiasi bersyarat</li>
+    <li>Kapan tanda berlawanan masuk akal secara domain</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa arah tafsiran, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — memeriksa arah tafsiran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran koefisien parsial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sangat mungkin korelasi sederhana antara X<sub>1</sub> dan Y bernilai positif, sementara koefisien parsial b<sub>1</sub> dalam model yang juga memuat X<sub>2</sub> bernilai negatif. Ini terjadi bila X<sub>1</sub> dan X<sub>2</sub> berkorelasi kuat dan X<sub>2</sub> punya efek dominan pada Y.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa arah tafsiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa arah tafsiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu cek apakah pembalikan tanda masuk akal secara logika lapangan atau justru gejala kolinearitas berat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran koefisien parsial yang memuat memeriksa arah tafsiran: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada memeriksa arah tafsiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa arah tafsiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa arah tafsiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh klasik: secara mentah, konsumsi es krim berkorelasi positif dengan jumlah kejadian tenggelam. Ketika suhu udara dimasukkan ke model berganda, pengaruh es krim mendekati nol karena suhu adalah penyebab bersama keduanya. Latihan: apakah perubahan tanda koefisien saat peubah lain ditambahkan selalu berarti kesalahan rumus? (Kunci: tidak; bisa jadi karena mengendalikan peubah pengganggu atau karena kolinearitas.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran koefisien parsial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh tafsiran dua penjelas") dan subbab berikutnya ("Menyimpulkan batas tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis arah koefisien parsial vs marginal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tafsiran dua penjelas" sebagai bekal masuk; tanpa bekal itu, memeriksa arah tafsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan batas tafsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengarah ke topik kolinearitas pada Bab 9.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghapus peubah pengendali hanya karena membuat tanda b<sub>1</sub> berubah.</p>
   </details>
 
   <details>
@@ -874,41 +687,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan batas tafsiran secara tepat dalam rangkaian tafsiran koefisien parsial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan batas tafsiran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan tiga batas utama dalam menafsirkan koefisien parsial pada data observasional (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan batas tafsiran dalam tafsiran koefisien parsial</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Batas 1: tidak dapat menahan X_lain tetap bila kombinasi mustahil</li>
+    <li>Batas 2: asosiasi bersyarat belum tentu kausal</li>
+    <li>Batas 3: pengaruh peubah terlewat (omitted variable)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan batas tafsiran, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — menyimpulkan batas tafsiran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran koefisien parsial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kalimat 'dengan peubah lain tetap' bisa menyesatkan bila dalam kenyataan mustahil mengubah satu peubah tanpa mengubah peubah lain (misalnya mengubah luas bangunan drastis tanpa mengubah jumlah kamar pada rumah standar).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan batas tafsiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan batas tafsiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan kombinasi nilai (x<sub>1</sub>, x<sub>2</sub>) yang ditafsirkan masih berada di dalam sebaran bersama data latih.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran koefisien parsial yang memuat menyimpulkan batas tafsiran: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada menyimpulkan batas tafsiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan batas tafsiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan batas tafsiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada data rumah, menaikkan luas bangunan dari 50 m<sup>2</sup> menjadi 300 m<sup>2</sup> sambil menahan jumlah kamar tetap 1 kamar adalah ekstrapolasi kombinasi yang tidak realistis. Latihan: apa yang terjadi pada b<sub>1</sub> jika ada peubah penting X<sub>3</sub> yang berkorelasi dengan X<sub>1</sub> tetapi lupa dimasukkan ke model? (Kunci: taksiran b<sub>1</sub> menjadi bias karena menyerap sebagian efek X<sub>3</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran koefisien parsial. Ruang subbab sebelumnya ("Memeriksa arah tafsiran") dan subbab berikutnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas substantif tafsiran parsial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arah tafsiran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan batas tafsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun model berganda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengarah ke pemeriksaan cakupan model pada kajian kasus Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan b<sub>j</sub> sebagai efek kausal pasti pada studi observasional tanpa kontrol eksperimen.</p>
   </details>
 
   <details>
@@ -917,44 +721,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun model berganda secara tepat dalam rangkaian tafsiran koefisien parsial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun model berganda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melatih menulis tafsiran koefisien parsial untuk tiga contoh berbeda termasuk peubah skala persen dan skala ratusan (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun model berganda dalam tafsiran koefisien parsial</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menafsirkan b_j saat X berskala kecil (0,01) atau besar (1000)</li>
+    <li>Menghitung dampak perubahan k satuan X_j</li>
+    <li>Menghindari salah baca satuan intersep</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun model berganda, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — latihan menyusun model berganda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran koefisien parsial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tafsiran satu satuan sering tidak praktis bila X diukur dalam satuan sangat kecil (misalnya persen desimal) atau sangat besar (misalnya miliar). Mengalikan b<sub>j</sub> dengan perubahan wajar (misal 10 satuan) membuat tafsiran lebih bermakna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun model berganda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun model berganda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu kalikan b<sub>j</sub> dengan besar perubahan X<sub>j</sub> yang masuk akal secara lapangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran koefisien parsial yang memuat latihan menyusun model berganda: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada latihan menyusun model berganda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun model berganda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun model berganda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika b<sub>1</sub> = 0,04 juta rupiah per Rp1.000 biaya iklan, lebih jelas dikatakan 'tiap tambahan Rp100.000 iklan berkaitan dengan kenaikan rata-rata Rp4 juta'. Latihan: jika b<sub>2</sub> = -0,25 menit per 1% kenaikan efisiensi mesin, berapa prediksi penghematan waktu untuk kenaikan efisiensi 10%? (Kunci: -0,25 &times; 10 = -2,5 menit.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran koefisien parsial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan batas tafsiran") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan penyesuaian skala tafsiran koefisien parsial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan batas tafsiran" sebagai bekal masuk; tanpa bekal itu, latihan menyusun model berganda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan teori Bab 4 dengan komunikasi hasil Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun model berganda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menafsirkan intersep secara harfiah ketika nilai X<sub>1</sub> = 0 dan X<sub>2</sub> = 0 mustahil secara fisik.</p>
   </details>
 
   <details>
@@ -963,41 +755,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian tafsiran koefisien parsial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa koefisien parsial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan plot sisaan parsial atau cek konsistensi antar model untuk memeriksa keandalan koefisien parsial (Weisberg, 2014, Bab 8).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam tafsiran koefisien parsial</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Cek kestabilan tanda dan besar b_j terhadap satu titik ekstrem</li>
+    <li>Cek apakah galat baku SE(b_j) jauh membengkak</li>
+    <li>Menandai kebutuhan cek VIF</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa koefisien parsial dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koefisien parsial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran koefisien parsial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika mengeluarkan satu pengamatan atau menambah satu peubah penjelas yang mirip membuat b<sub>j</sub> melonjak drastis atau berbalik tanda, artinya koefisien parsial tersebut belum stabil dan perlu diperiksa terhadap pencilan atau kolinearitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa koefisien parsial bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa koefisien parsial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Catat setiap lompatan besar nilai b<sub>j</sub> atau SE(b<sub>j</sub>) saat mengeksplorasi model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran koefisien parsial diambil kasus yang memuat memeriksa koefisien parsial, lalu memeriksa koefisien parsial dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa koefisien parsial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa koefisien parsial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada model dua penjelas, b<sub>1</sub> = 3,2 (SE = 0,5). Saat peubah ketiga X<sub>3</sub> ditambahkan, b<sub>1</sub> berubah menjadi -1,8 (SE = 4,9). Lonjakan SE hampir sepuluh kali lipat adalah tanda kuat adanya kolinearitas tinggi. Latihan: tanda cepat apa yang muncul pada SE(b<sub>j</sub>) ketika kolinearitas parah? (Kunci: nilai SE(b<sub>j</sub>) membengkak besar sehingga uji t menjadi tidak signifikan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran koefisien parsial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnostik kestabilan koefisien parsial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun model berganda" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran koefisien parsial untuk dipakai pada bab berikutnya, "Uji t parsial". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tafsiran koefisien parsial dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Jembatan menuju Bab 5 (uji t parsial) dan Bab 9 (kolinearitas).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung percaya pada b<sub>j</sub> bernilai sangat besar padahal SE(b<sub>j</sub>) juga sangat besar.</p>
   </details>
 
 </details>
@@ -1005,7 +788,7 @@
 <details>
 <summary><h2>Bab 5: Uji t parsial</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui hipotesis tiap koefisien; Contoh uji satu koefisien; Memeriksa nilai t parsial; Menyimpulkan keberartian parsial. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uji t parsial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan pengujian hipotesis bagi masing-masing koefisien regresi berganda secara parsial dengan syarat seluruh peubah lain sudah berada di dalam model.</p>
 
   <details>
   <summary><h3>A. Hipotesis tiap koefisien</h3></summary>
@@ -1013,41 +796,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hipotesis tiap koefisien secara tepat dalam rangkaian uji t parsial. Pada akhir subbab, pembaca sanggup membedakan hipotesis tiap koefisien dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji t parsial.</p>
+  <p>Merumuskan hipotesis nol dan tandingan uji t parsial serta derajat bebasnya df = n - p - 1 (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hipotesis tiap koefisien dalam uji t parsial</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Hipotesis H_0: beta_j = 0 (dengan X lain tetap di model)</li>
+    <li>Statistik uji t_j = b_j / SE(b_j)</li>
+    <li>Derajat bebas df = n - p - 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah hipotesis tiap koefisien, dibaca persis dalam pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Istilah penyusunnya — hipotesis tiap koefisien — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji t parsial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji t parsial menguji H<sub>0</sub>: &beta;<sub>j</sub> = 0 melawan H<sub>1</sub>: &beta;<sub>j</sub> &ne; 0 ketika semua peubah penjelas lain sudah dimasukkan. Statistik ujinya adalah t<sub>j</sub> = b<sub>j</sub> / SE(b<sub>j</sub>) yang mengikuti sebaran t<sub>n-p-1</sub> di bawah H<sub>0</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks hipotesis tiap koefisien.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada hipotesis tiap koefisien, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Baca setiap uji t parsial sebagai uji sumbangan tambahan peubah X<sub>j</sub> terhadap model yang sudah berisi penjelas lainnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji t parsial yang memuat hipotesis tiap koefisien: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada hipotesis tiap koefisien baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada hipotesis tiap koefisien diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada hipotesis tiap koefisien, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada model 3 penjelas dengan n = 24, derajat bebasnya adalah df = 24 - 3 - 1 = 20. Jika b<sub>2</sub> = 1,80 dan SE(b<sub>2</sub>) = 0,60, maka t<sub>2</sub> = 3,00. Karena |3,00| &gt; t<sub>0,025;20</sub> = 2,086, tolak H<sub>0</sub>. Latihan: apa makna menolak H<sub>0</sub> untuk X<sub>2</sub>? (Kunci: X<sub>2</sub> memberi sumbangan linier nyata terhadap Y setelah pengaruh X<sub>1</sub> dan X<sub>3</sub> diperhitungkan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji t parsial. Ruang subbab berikutnya ("Contoh uji satu koefisien") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji t parsial satu koefisien; uji bersama dibahas di Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hipotesis tiap koefisien meletakkan bekal bagi seluruh rangkaian uji t parsial. Ke depan, hasilnya diteruskan ke "Contoh uji satu koefisien", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas uji t sederhana Buku 20 Bab 3.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan uji t parsial gagal tolak sebagai bukti X<sub>j</sub> sama sekali tidak berhubungan dengan Y secara tunggal.</p>
   </details>
 
   <details>
@@ -1056,41 +830,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh uji satu koefisien secara tepat dalam rangkaian uji t parsial. Pada akhir subbab, pembaca sanggup membedakan contoh uji satu koefisien dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji t parsial.</p>
+  <p>Menjalankan pengujian lengkap satu koefisien parsial dan menghitung selang kepercayaannya dari tabel keluaran regresi (Kutner et al., 2005, Bab 6).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh uji satu koefisien dalam uji t parsial</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung t_j = (b_j - beta_j0) / SE(b_j)</li>
+    <li>Menghitung SK 95% b_j plus/minus t_(alpha/2, n-p-1) * SE(b_j)</li>
+    <li>Keputusan dari nilai kritis dan nilai p</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh uji satu koefisien, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — contoh uji satu koefisien — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji t parsial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selang kepercayaan 100(1 - &alpha;)% bagi masing-masing koefisien parsial adalah b<sub>j</sub> &plusmn; t<sub>&alpha;/2, n-p-1</sub> &middot; SE(b<sub>j</sub>), mempertahankan dualitas yang sama dengan uji t parsial dua arah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh uji satu koefisien.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh uji satu koefisien, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jalankan uji t dan hitung selang kepercayaan secara berurutan untuk satu koefisien target.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji t parsial yang memuat contoh uji satu koefisien: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada contoh uji satu koefisien baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh uji satu koefisien diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh uji satu koefisien, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Model dengan n = 19, p = 2 (df = 16): b<sub>1</sub> = 2,40, SE(b<sub>1</sub>) = 1,00, t<sub>0,025;16</sub> = 2,120. Maka t<sub>1</sub> = 2,40 &gt; 2,120 (tolak H<sub>0</sub>). SK 95% = 2,40 &plusmn; 2,120 = [0,28; 4,52]. Latihan: apakah klaim H<sub>0</sub>: &beta;<sub>1</sub> = 3,00 ditolak pada &alpha; = 0,05? (Kunci: gagal ditolak karena 3,00 berada di dalam [0,28; 4,52].)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini uji t parsial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Hipotesis tiap koefisien") dan subbab berikutnya ("Memeriksa nilai t parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur hitung uji t parsial dan selang kepercayaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hipotesis tiap koefisien" sebagai bekal masuk; tanpa bekal itu, contoh uji satu koefisien kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai t parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Format ini dipakai lagi pada latihan Bab 14.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memakai t kritis untuk df = n - 2 alih-alih df = n - p - 1.</p>
   </details>
 
   <details>
@@ -1099,44 +864,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai t parsial secara tepat dalam rangkaian uji t parsial. Pada akhir subbab, pembaca sanggup membedakan memeriksa nilai t parsial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji t parsial.</p>
+  <p>Memahami kemungkinan hasil uji t parsial kontradiktif dengan uji F simultan akibat kolinearitas (Weisberg, 2014, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai t parsial dalam uji t parsial</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Semua uji t gagal tolak namun uji F sangat signifikan</li>
+    <li>Pengaruh galat baku SE(b_j) yang membengkak</li>
+    <li>Menghindari uji t bertubi-tubi tanpa koreksi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa nilai t parsial sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Istilah penyusunnya — memeriksa nilai t parsial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji t parsial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fenomena khas regresi berganda adalah uji F simultan sangat signifikan tetapi masing-masing uji t parsial gagal menolak H<sub>0</sub>. Itu terjadi ketika dua atau lebih penjelas sangat berkorelasi sehingga perangkat lunak kesulitan memisahkan sumbangan unik masing-masing.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa nilai t parsial diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa nilai t parsial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jangan pernah menghapus seluruh peubah sekaligus hanya karena semua uji t tidak signifikan saat uji F signifikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa nilai t parsial dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada memeriksa nilai t parsial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa nilai t parsial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa nilai t parsial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika X<sub>1</sub> dan X<sub>2</sub> memiliki korelasi r = 0,98, model gabungan memberi R<sup>2</sup> = 0,90 (F sangat besar), tetapi masing-masing SE membengkak sehingga p uji t menjadi 0,20 dan 0,25. Latihan: mengapa menghapus kedua peubah itu sekaligus merupakan kesalahan besar? (Kunci: karena bersama-sama mereka menjelaskan 90% keragaman Y.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini uji t parsial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh uji satu koefisien") dan subbab berikutnya ("Menyimpulkan keberartian parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemeriksaan kritis konflik uji t parsial vs uji F.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh uji satu koefisien" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai t parsial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan keberartian parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa nilai t parsial sebagai bahan mentahnya.</p>
+  <p>Diterangkan mekanismenya pada Bab 9 (kolinearitas).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa nilai t parsial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uji t parsial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghapus dua peubah berkorelasi secara serentak karena keduanya memiliki p &gt; 0,05.</p>
   </details>
 
   <details>
@@ -1145,41 +898,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan keberartian parsial secara tepat dalam rangkaian uji t parsial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan keberartian parsial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan kesimpulan keberartian parsial yang menyebutkan peubah lain yang ikut dikendalikan (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan keberartian parsial dalam uji t parsial</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Klausa 'setelah memperhitungkan peubah lain'</li>
+    <li>Membedakan tidak signifikan dari nol tepat</li>
+    <li>Menyertakan SK 95% sebagai rentang efek</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan keberartian parsial dipahami mengikuti pakem cabang Statistika — penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan keberartian parsial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji t parsial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kesimpulan uji t parsial selalu bersyarat pada kumpulan peubah lain yang ada di dalam model. Bila susunan peubah berubah, status keberartian X<sub>j</sub> dapat ikut berubah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan keberartian parsial bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan keberartian parsial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sebutkan secara eksplisit model lengkap mana yang sedang diuji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji t parsial diambil kasus yang memuat menyimpulkan keberartian parsial, lalu menyimpulkan keberartian parsial dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan keberartian parsial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan keberartian parsial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: setelah memperhitungkan umur bangunan dan jarak ke pusat kota, luas bangunan berpengaruh nyata terhadap harga rumah (t = 5,40; df = 36; p &lt; 0,001). Latihan: mengapa status signifikansi X<sub>1</sub> bisa berubah jika X<sub>3</sub> dikeluarkan dari model? (Kunci: karena sumbangan unik X<sub>1</sub> dihitung ulang terhadap himpunan peubah yang tersisa.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji t parsial. Ruang subbab sebelumnya ("Memeriksa nilai t parsial") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ketepatan kalimat kesimpulan uji t parsial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa nilai t parsial" sebagai bekal masuk; tanpa bekal itu, menyimpulkan keberartian parsial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan uji t parsial dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi standar pelaporan pada Bab 17 dan Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan sebuah peubah 'selalu signifikan' terlepas dari peubah lain yang dimasukkan.</p>
   </details>
 
   <details>
@@ -1188,44 +932,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian uji t parsial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa koefisien parsial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghubungkan uji t parsial dengan metode seleksi peubah di mana peubah ber-p besar dipertimbangkan keluar satu per satu (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam uji t parsial</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Uji t parsial sebagai dasar eliminasi mundur</li>
+    <li>Keluarkan satu peubah per langkah lalu taksir ulang</li>
+    <li>Cek perubahan koefisien peubah tersisa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa koefisien parsial sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — memeriksa koefisien parsial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji t parsial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketika menyederhanakan model, jangan pernah membuang semua peubah ber-p besar sekaligus. Keluarkan satu peubah dengan |t| terkecil terlebih dahulu, taksir ulang model, lalu periksa kembali nilai t peubah yang tersisa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa koefisien parsial diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa koefisien parsial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Amati apakah sisaan s memburuk tajam saat peubah tersebut dikeluarkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa koefisien parsial dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada memeriksa koefisien parsial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa koefisien parsial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa koefisien parsial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika X<sub>3</sub> dan X<sub>4</sub> sama-sama memiliki p &gt; 0,05 karena berkorelasi kuat, mengeluarkan X<sub>4</sub> saja sering langsung membuat X<sub>3</sub> menjadi sangat signifikan (p &lt; 0,01). Latihan: mengapa eliminasi dilakukan satu per satu, bukan sekaligus? (Kunci: karena korelasi antar penjelas menyebabkan nilai p peubah lain berubah drastis begitu satu peubah keluar.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini uji t parsial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan keberartian parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prinsip penggunaan uji t parsial dalam penyederhanaan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan keberartian parsial" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji t parsial untuk dipakai pada bab berikutnya, "Uji F simultan". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa koefisien parsial sebagai bahan mentahnya.</p>
+  <p>Mengantar menuju Bab 10 (Pemilihan peubah bertahap).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa koefisien parsial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uji t parsial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membuang semua peubah dengan p &gt; 0,05 dalam satu langkah.</p>
   </details>
 
 </details>
@@ -1233,7 +965,7 @@
 <details>
 <summary><h2>Bab 6: Uji F simultan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui hipotesis bersama seluruh koefisien; Contoh uji F model; Memeriksa nilai F model; Menyimpulkan keberartian simultan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uji F simultan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan tabel ANOVA regresi berganda dan uji F simultan untuk menilai apakah seluruh peubah penjelas secara bersama-sama berarti.</p>
 
   <details>
   <summary><h3>A. Hipotesis bersama seluruh koefisien</h3></summary>
@@ -1241,41 +973,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hipotesis bersama seluruh koefisien secara tepat dalam rangkaian uji F simultan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil hipotesis bersama seluruh koefisien dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merumuskan hipotesis nol uji F simultan H_0: beta_1 = beta_2 = ... = beta_p = 0 (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok hipotesis bersama seluruh koefisien dalam uji F simultan</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>H_0: seluruh kemiringan bersama-sama nol</li>
+    <li>H_1: setidaknya satu beta_j tidak nol</li>
+    <li>Derajat bebas df_reg = p dan df_galat = n - p - 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti hipotesis bersama seluruh koefisien sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — hipotesis bersama seluruh koefisien — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji F simultan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji F simultan menguji hipotesis nol bersama H<sub>0</sub>: &beta;<sub>1</sub> = &beta;<sub>2</sub> = ... = &beta;<sub>p</sub> = 0 melawan H<sub>1</sub>: minimal ada satu j sehingga &beta;<sub>j</sub> &ne; 0. Statistik ujinya F = MSR / MSE = (SSR / p) / (SSE / (n - p - 1)) ~ F<sub>p, n-p-1</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur hipotesis bersama seluruh koefisien diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi hipotesis bersama seluruh koefisien pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Perhatikan bahwa df<sub>reg</sub> kini sama dengan p (banyaknya penjelas), bukan lagi 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus hipotesis bersama seluruh koefisien dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada hipotesis bersama seluruh koefisien, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data hipotesis bersama seluruh koefisien yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang hipotesis bersama seluruh koefisien dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada model dengan p = 3 peubah penjelas dan n = 24 pengamatan: df<sub>reg</sub> = 3, df<sub>galat</sub> = 20, df<sub>total</sub> = 23. Latihan: jika H<sub>0</sub> ditolak pada uji F simultan, apakah itu berarti seluruh tiga peubah penjelas pasti signifikan? (Kunci: tidak, itu hanya berarti setidaknya satu peubah penjelas berbeda dari nol.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini uji F simultan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh uji F model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hipotesis dan derajat bebas uji F simultan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, hipotesis bersama seluruh koefisien meletakkan bekal bagi seluruh rangkaian uji F simultan. Ke depan, hasilnya diteruskan ke "Contoh uji F model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil hipotesis bersama seluruh koefisien sebagai bahan mentahnya.</p>
+  <p>Melengkapi uji t parsial Bab 5.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan penolakan uji F berarti seluruh koefisien &beta;<sub>1</sub> sampai &beta;<sub>p</sub> semuanya tak nol.</p>
   </details>
 
   <details>
@@ -1284,41 +1007,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh uji F model secara tepat dalam rangkaian uji F simultan. Pada akhir subbab, pembaca sanggup membedakan contoh uji F model dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji F simultan.</p>
+  <p>Menyusun tabel ANOVA dan menghitung statistik F simultan untuk model regresi berganda (Kutner et al., 2005, Bab 6).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh uji F model dalam uji F simultan</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung MSR = SSR / p</li>
+    <li>Menghitung MSE = SSE / (n - p - 1)</li>
+    <li>Menghitung F = MSR / MSE dan membandingkan dengan F kritis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh uji F model dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — contoh uji F model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji F simultan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rumus dasar SST = SSR + SSE tetap berlaku penuh pada regresi berganda. Nilai F yang jauh di atas 1 menandakan keragaman rata-rata yang dijelaskan per peubah jauh melampaui keragaman acak sisaan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh uji F model bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh uji F model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun baris Regresi, Galat, dan Total lalu hitung MSR, MSE, dan F.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji F simultan diambil kasus yang memuat contoh uji F model, lalu contoh uji F model dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh uji F model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh uji F model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Diketahui n = 24, p = 3, SSR = 450, SSE = 200. Maka SST = 650, df<sub>reg</sub> = 3, df<sub>galat</sub> = 20, MSR = 450/3 = 150, MSE = 200/20 = 10, sehingga F = 150/10 = 15,00. Karena F = 15,00 &gt; F<sub>0,05;3,20</sub> = 3,10, tolak H<sub>0</sub>. Latihan: hitung F bila SSR = 240, SSE = 320, p = 2, dan n = 19. (Kunci: df<sub>galat</sub> = 16; MSR = 120; MSE = 20; F = 120/20 = 6,00.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam uji F simultan. Ruang subbab sebelumnya ("Hipotesis bersama seluruh koefisien") dan subbab berikutnya ("Memeriksa nilai F model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan tabel ANOVA regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hipotesis bersama seluruh koefisien" sebagai bekal masuk; tanpa bekal itu, contoh uji F model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nilai F model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan uji F simultan dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Langsung menghasilkan R<sup>2</sup> berganda pada Bab 7.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membagi SSR dengan p + 1 (ikut menghitung intersep) alih-alih p.</p>
   </details>
 
   <details>
@@ -1327,41 +1041,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nilai F model secara tepat dalam rangkaian uji F simultan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa nilai F model — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa bahwa identitas F = t^2 tidak lagi berlaku pada regresi berganda dan memeriksa hubungan F dengan R-kuadrat (Weisberg, 2014, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa nilai F model dalam uji F simultan</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus penghubung F = [R^2 / p] / [(1 - R^2) / (n - p - 1)]</li>
+    <li>Mengapa F tidak sama dengan kuadrat salah satu t_j</li>
+    <li>Uji silang jumlah derajat bebas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa nilai F model dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — memeriksa nilai F model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji F simultan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada regresi berganda (p &ge; 2), nilai F tidak lagi sama dengan kuadrat salah satu uji t parsial. Namun F tetap berhubungan pasti dengan R<sup>2</sup> melalui F = (R<sup>2</sup>/p) / ((1 - R<sup>2</sup>)/(n - p - 1)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa nilai F model bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa nilai F model dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan rumus penghubung F dan R<sup>2</sup> sebagai audit cepat terhadap salah ketik tabel ANOVA.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji F simultan diambil kasus yang memuat memeriksa nilai F model, lalu memeriksa nilai F model dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa nilai F model dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa nilai F model harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari contoh B: R<sup>2</sup> = 450/650 = 0,6923. Cek: (0,6923/3) / (0,3077/20) = 0,23077 / 0,015385 = 15,00, tepat sama dengan nilai F sebelumnya. Latihan: jika p = 4, n = 25, dan R<sup>2</sup> = 0,50, hitung F. (Kunci: (0,50/4) / (0,50/20) = 0,125 / 0,025 = 5,00.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam uji F simultan. Ruang subbab sebelumnya ("Contoh uji F model") dan subbab berikutnya ("Menyimpulkan keberartian simultan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji silang aljabar antara uji F dan R<sup>2</sup> berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh uji F model" sebagai bekal masuk; tanpa bekal itu, memeriksa nilai F model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan keberartian simultan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan uji F simultan dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membedakan sifat regresi sederhana (Buku 20 Bab 5) dari berganda.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Berusaha membandingkan F hitung dengan kuadrat t<sub>1</sub> pada model dua peubah atau lebih.</p>
   </details>
 
   <details>
@@ -1370,41 +1075,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan keberartian simultan secara tepat dalam rangkaian uji F simultan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan keberartian simultan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyimpulkan makna uji F simultan dalam urutan yang benar sebelum meninjau uji t parsial tiap peubah (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan keberartian simultan dalam uji F simultan</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Langkah 1: uji F simultan sebagai gerbang awal</li>
+    <li>Langkah 2: bila F signifikan, telusuri uji t parsial</li>
+    <li>Melaporkan F_(p, n-p-1) dan nilai p</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan keberartian simultan, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — menyimpulkan keberartian simultan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji F simultan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Uji F simultan berfungsi sebagai gerbang keseluruhan: jika H<sub>0</sub> bersama gagal ditolak, artinya belum ada bukti model lebih baik daripada rata-rata polos y&#772;, sehingga menafsirkan satu per satu nilai t parsial harus sangat berhati-hati.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan keberartian simultan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan keberartian simultan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sebutkan statistik F, pasangan derajat bebas (p; n - p - 1), dan nilai p secara lengkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji F simultan yang memuat menyimpulkan keberartian simultan: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada menyimpulkan keberartian simultan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan keberartian simultan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan keberartian simultan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: uji F simultan signifikan (F<sub>3,20</sub> = 15,00; p &lt; 0,001), sehingga setidaknya satu dari ketiga peubah penjelas berkontribusi nyata menjelaskan keragaman respon Y. Latihan: mengapa melaporkan uji F sebelum uji t parsial membantu mengurangi temuan palsu? (Kunci: karena uji F melindungi dari risiko kebetulan ketika kita memeriksa banyak uji t sekaligus.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini uji F simultan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa nilai F model") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Urutan interpretasi baku pada regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa nilai F model" sebagai bekal masuk; tanpa bekal itu, menyimpulkan keberartian simultan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai pada Bab 17 Tabel ringkasan model.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memilih satu uji t yang kebetulan p = 0,04 dari 10 penjelas acak meski uji F simultan memberi p = 0,55.</p>
   </details>
 
   <details>
@@ -1413,44 +1109,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian uji F simultan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencatat tabel ANOVA regresi berganda dengan derajat bebas eksplisit p dan n - p - 1 (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam uji F simultan</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Baris: Regresi (db = p), Galat (db = n - p - 1), Total (db = n - 1)</li>
+    <li>Kolom: JK, db, KT, F, p</li>
+    <li>Tambahan R^2 dan s di catatan bawah tabel</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di uji F simultan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menyertakan p dan n - p - 1 di kolom db memudahkan peninjau memverifikasi ukuran contoh sekaligus jumlah peubah penjelas dalam satu pandangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa jumlah baris db (p + (n - p - 1) = n - 1) dan jumlah baris JK (SSR + SSE = SST).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang uji F simultan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Regresi (JK=450, db=3, KT=150, F=15,00, p&lt;0,001) | Galat (JK=200, db=20, KT=10) | Total (JK=650, db=23). Latihan: dari tabel tersebut, berapa nilai n dan s? (Kunci: n = 23 + 1 = 24; s = &radic;10 &approx; 3,16.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji F simultan. Ruang subbab sebelumnya ("Menyimpulkan keberartian simultan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar tabel ANOVA regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan keberartian simultan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji F simultan untuk dipakai pada bab berikutnya, "Koefisien determinasi berganda". Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Digunakan kembali pada Bab 17 dan Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis jumlah kuadrat yang tidak dijumlahkan tepat ke SST.</p>
   </details>
 
 </details>
@@ -1458,7 +1142,7 @@
 <details>
 <summary><h2>Bab 7: Koefisien determinasi berganda</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui r-kuadrat model berganda; Contoh hitung R-kuadrat; Memeriksa kenaikan R-kuadrat; Menyimpulkan daya jelas model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan koefisien determinasi berganda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan koefisien determinasi berganda R-kuadrat serta sifat monoton naiknya saat peubah baru ditambahkan.</p>
 
   <details>
   <summary><h3>A. R-kuadrat model berganda</h3></summary>
@@ -1466,41 +1150,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan r-kuadrat model berganda secara tepat dalam rangkaian koefisien determinasi berganda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai r-kuadrat model berganda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mendefinisikan R-kuadrat berganda sebagai proporsi variasi Y yang diterangkan bersama oleh seluruh p peubah penjelas (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok r-kuadrat model berganda dalam koefisien determinasi berganda</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Rumus R^2 = SSR / SST = 1 - SSE / SST</li>
+    <li>Makna sebagai kuadrat korelasi antara y dan y_hat</li>
+    <li>Rentang 0 sampai 1 pada model berintersep</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti r-kuadrat model berganda sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — r-kuadrat model berganda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien determinasi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sama seperti regresi sederhana, R<sup>2</sup> = SSR / SST = 1 - SSE/SST. Pada regresi berganda, R<sup>2</sup> juga tepat sama dengan kuadrat korelasi Pearson antara nilai amatan y<sub>i</sub> dan nilai prediksi model &ycirc;<sub>i</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur r-kuadrat model berganda diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi r-kuadrat model berganda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan R<sup>2</sup> untuk mengukur kecocokan gabungan seluruh penjelas di dalam contoh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus r-kuadrat model berganda dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada r-kuadrat model berganda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data r-kuadrat model berganda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang r-kuadrat model berganda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika korelasi antara nilai aktual penjualan dan prediksi model tiga peubah adalah 0,90, maka R<sup>2</sup> = 0,90<sup>2</sup> = 0,81 atau 81%. Latihan: bila SST = 800 dan SSE = 240, hitung R<sup>2</sup>. (Kunci: R<sup>2</sup> = 1 - 240/800 = 0,70 atau 70%.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini koefisien determinasi berganda dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh hitung R-kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi R<sup>2</sup> berganda pada model berintersep.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, r-kuadrat model berganda meletakkan bekal bagi seluruh rangkaian koefisien determinasi berganda. Ke depan, hasilnya diteruskan ke "Contoh hitung R-kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil r-kuadrat model berganda sebagai bahan mentahnya.</p>
+  <p>Berbeda dari R<sup>2</sup> terkoreksi (Bab 8) dan model tanpa intersep (Bab 11).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap R<sup>2</sup> sama dengan jumlah kuadrat korelasi sederhana tiap X<sub>j</sub> terhadap Y.</p>
   </details>
 
   <details>
@@ -1509,44 +1184,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hitung R-kuadrat secara tepat dalam rangkaian koefisien determinasi berganda. Pada akhir subbab, pembaca sanggup membedakan contoh hitung R-kuadrat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam koefisien determinasi berganda.</p>
+  <p>Menghitung dan membandingkan R-kuadrat saat satu peubah penjelas baru ditambahkan ke model (Kutner et al., 2005, Bab 7).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh hitung R-kuadrat dalam koefisien determinasi berganda</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>R^2 model awal (p = 1) vs model perluasan (p = 2)</li>
+    <li>Selisih delta R^2 sebagai sumbangan tambahan</li>
+    <li>Pemantauan s bersamaan dengan R^2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh hitung R-kuadrat sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — contoh hitung R-kuadrat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien determinasi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tambahan R<sup>2</sup> saat memasukkan X<sub>2</sub> ke model yang sudah memuat X<sub>1</sub> mengukur seberapa besar penurunan SSE relatif terhadap total SST.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh hitung R-kuadrat diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh hitung R-kuadrat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu periksa apakah s (galat baku regresi) benar-benar turun saat R<sup>2</sup> naik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh hitung R-kuadrat dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada contoh hitung R-kuadrat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh hitung R-kuadrat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh hitung R-kuadrat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Model 1 (X<sub>1</sub> saja, n = 20): SSE = 180, SST = 500, R<sup>2</sup> = 0,64, s = &radic;(180/18) = 3,16. Model 2 (X<sub>1</sub> + X<sub>2</sub>): SSE = 175, R<sup>2</sup> = 0,65, s = &radic;(175/17) = 3,21. Meski R<sup>2</sup> naik tipis, galat s justru naik. Latihan: mengapa s naik padahal SSE turun? (Kunci: karena pembagi derajat bebas turun dari 18 menjadi 17 lebih cepat daripada penurunan SSE.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam koefisien determinasi berganda. Ruang subbab sebelumnya ("R-kuadrat model berganda") dan subbab berikutnya ("Memeriksa kenaikan R-kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh konkret kenaikan R<sup>2</sup> semu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "R-kuadrat model berganda" sebagai bekal masuk; tanpa bekal itu, contoh hitung R-kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kenaikan R-kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh hitung R-kuadrat sebagai bahan mentahnya.</p>
+  <p>Memotivasi pengenalan R<sup>2</sup> terkoreksi pada Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh hitung R-kuadrat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam koefisien determinasi berganda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung memilih Model 2 hanya karena 0,65 lebih besar daripada 0,64.</p>
   </details>
 
   <details>
@@ -1555,44 +1218,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kenaikan R-kuadrat secara tepat dalam rangkaian koefisien determinasi berganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kenaikan R-kuadrat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan secara intuitif mengapa menambah peubah apa pun tidak pernah menurunkan R-kuadrat (Weisberg, 2014, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kenaikan R-kuadrat dalam koefisien determinasi berganda</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Sifat monoton tidak turun dari R^2</li>
+    <li>Akibat: peubah derau acak pun menaikkan R^2 sedikit</li>
+    <li>Bahaya overfitting ketika p mendekati n</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kenaikan R-kuadrat dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — memeriksa kenaikan R-kuadrat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koefisien determinasi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menambah peubah penjelas baru membuat ruang solusi kuadrat terkecil makin luas sehingga nilai minimum SSE tidak pernah membesar. Akibatnya, R<sup>2</sup> tidak pernah turun dan bahkan naik mendekati 1 ketika p mendekati n - 1, walaupun peubah tambahan itu angka acak murni.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kenaikan R-kuadrat bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kenaikan R-kuadrat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jangan pernah membandingkan dua model berbeda jumlah peubah hanya memakai R<sup>2</sup> biasa.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koefisien determinasi berganda diambil kasus yang memuat memeriksa kenaikan R-kuadrat, lalu memeriksa kenaikan R-kuadrat dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kenaikan R-kuadrat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kenaikan R-kuadrat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika Anda punya n = 10 pengamatan dan memasukkan 9 peubah angka acak tanpa hubungan nyata, model akan menghasilkan R<sup>2</sup> = 1,00 sempurna namun gagal total memprediksi data baru. Latihan: apa yang terjadi pada SSE ketika satu peubah acak ditambahkan? (Kunci: SSE tetap sama atau turun sedikit; tidak pernah naik.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koefisien determinasi berganda. Ruang subbab sebelumnya ("Contoh hitung R-kuadrat") dan subbab berikutnya ("Menyimpulkan daya jelas model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kelemahan pokok R<sup>2</sup> biasa pada seleksi model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hitung R-kuadrat" sebagai bekal masuk; tanpa bekal itu, memeriksa kenaikan R-kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan daya jelas model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan koefisien determinasi berganda dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Diperbaiki oleh R<sup>2</sup> terkoreksi di Bab 8 dan seleksi bertahap di Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kenaikan R-kuadrat, kekeliruan khas pembaca adalah tertukar antara memeriksa kenaikan R-kuadrat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan sebanyak mungkin kolom data semata-mata demi mengejar R<sup>2</sup> tertinggi.</p>
   </details>
 
   <details>
@@ -1601,41 +1252,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan daya jelas model secara tepat dalam rangkaian koefisien determinasi berganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan daya jelas model dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyimpulkan daya jelas model berganda dengan menyebut jumlah penjelas p, ukuran contoh n, dan galat baku s (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan daya jelas model dalam koefisien determinasi berganda</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>R^2 tanpa satuan vs s dalam satuan Y</li>
+    <li>Sebutkan p dan n untuk transparansi overfitting</li>
+    <li>Hindari klaim kausal atau prediksi sempurna</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan daya jelas model sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — menyimpulkan daya jelas model — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koefisien determinasi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Melaporkan R<sup>2</sup> bersama p, n, dan s membuat pembaca langsung tahu apakah angka kecocokan yang tinggi didukung derajat bebas yang sehat atau sekadar efek terlalu banyak peubah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan daya jelas model diringkas oleh pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan daya jelas model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu tuliskan empat angka serangkai: R<sup>2</sup>, s, p, dan n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan daya jelas model dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada menyimpulkan daya jelas model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan daya jelas model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan daya jelas model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: model dengan p = 3 penjelas pada n = 40 pengamatan menjelaskan 78,4% variasi harga rumah (R<sup>2</sup> = 0,784; s = 42,5 juta rupiah). Latihan: jika n = 8 dan p = 5 menghasilkan R<sup>2</sup> = 0,91, peringatan apa yang wajib disertakan? (Kunci: peringatan risiko overfitting karena derajat bebas galat tersisa hanya 2.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini koefisien determinasi berganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kenaikan R-kuadrat") dan subbab berikutnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pelaporan seimbang daya jelas model berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kenaikan R-kuadrat" sebagai bekal masuk; tanpa bekal itu, menyimpulkan daya jelas model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun model berganda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan daya jelas model sebagai bahan mentahnya.</p>
+  <p>Digunakan kembali pada Bab 17 dan Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyembunyikan jumlah peubah p ketika memamerkan R<sup>2</sup> tinggi pada contoh kecil.</p>
   </details>
 
   <details>
@@ -1644,44 +1286,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun model berganda secara tepat dalam rangkaian koefisien determinasi berganda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun model berganda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih menghitung R-kuadrat dari nilai korelasi prediksi atau tabel ANOVA pada beberapa kandidat model (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun model berganda dalam koefisien determinasi berganda</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung R^2 dari SSR dan SST</li>
+    <li>Menghitung selisih tambahan R^2 antar model bersarang</li>
+    <li>Menghitung SSE dari R^2 dan SST</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun model berganda, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun model berganda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien determinasi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada model bersarang (model kecil merupakan bagian dari model besar), selisih R<sup>2</sup><sub>besar</sub> - R<sup>2</sup><sub>kecil</sub> selalu nol atau positif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun model berganda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun model berganda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan hubungan SSE = (1 - R<sup>2</sup>)&middot;SST untuk memverifikasi penurunan galat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koefisien determinasi berganda yang memuat latihan menyusun model berganda: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada latihan menyusun model berganda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun model berganda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun model berganda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Soal: SST = 1.000. Model A (1 peubah) memberi R<sup>2</sup> = 0,60; Model B (2 peubah) memberi R<sup>2</sup> = 0,72. Berapa SSE masing-masing dan penurunan SSE? (Kunci: SSE<sub>A</sub> = 400; SSE<sub>B</sub> = 280; penurunan SSE = 120.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini koefisien determinasi berganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan daya jelas model") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan perhitungan cepat R<sup>2</sup> model bersarang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan daya jelas model" sebagai bekal masuk; tanpa bekal itu, latihan menyusun model berganda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan latihan banding R<sup>2</sup> vs R<sup>2</sup> terkoreksi pada Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun model berganda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa bahwa kedua model harus memakai peubah respon Y dan contoh n yang persis sama agar R<sup>2</sup> dapat dibandingkan.</p>
   </details>
 
   <details>
@@ -1690,41 +1320,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian koefisien determinasi berganda. Pada akhir subbab, pembaca sanggup membedakan memeriksa koefisien parsial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam koefisien determinasi berganda.</p>
+  <p>Mengingatkan bahwa R-kuadrat tinggi tidak melindungi model dari koefisien parsial tak stabil atau asumsi sisaan yang rusak (Weisberg, 2014, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam koefisien determinasi berganda</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>R^2 tinggi tetap bisa memuat pola lengkung atau corong</li>
+    <li>Kolinearitas dapat berdampingan dengan R^2 tinggi</li>
+    <li>Periksa plot sisaan sebelum memuji R^2</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa koefisien parsial sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koefisien parsial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien determinasi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Model regresi berganda dapat mencapai R<sup>2</sup> = 0,92 sekaligus memiliki kolinearitas parah dan heteroskedastisitas berat. Oleh sebab itu, pemeriksaan sisaan dan VIF tetap wajib.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa koefisien parsial diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa koefisien parsial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan R<sup>2</sup> bersama plot sisaan terhadap nilai pas dan statistik kolinearitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa koefisien parsial dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada memeriksa koefisien parsial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa koefisien parsial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa koefisien parsial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah model penjualan dengan R<sup>2</sup> = 0,93 masih menunjukkan sisaan melengkung tajam saat promosi sangat tinggi. Artinya hubungan nonlinier masih belum tertangkap. Latihan: apakah R<sup>2</sup> tinggi meniadakan kebutuhan memeriksa plot sisaan? (Kunci: tidak.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini koefisien determinasi berganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Integrasi evaluasi R<sup>2</sup> dengan diagnostik sisaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun model berganda" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal koefisien determinasi berganda untuk dipakai pada bab berikutnya, "Koefisien determinasi terkoreksi". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa koefisien parsial sebagai bahan mentahnya.</p>
+  <p>Mengarah ke Bab 9 (kolinearitas).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti memeriksa sisaan segera setelah R<sup>2</sup> melampaui 0,90.</p>
   </details>
 
 </details>
@@ -1732,7 +1353,7 @@
 <details>
 <summary><h2>Bab 8: Koefisien determinasi terkoreksi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui koreksi derajat bebas; Contoh banding R-kuadrat dan terkoreksi; Memeriksa penalti peubah; Menyimpulkan pilihan ukuran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan koefisien determinasi terkoreksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan koefisien determinasi terkoreksi (adjusted R-squared) yang memberi penalti terhadap penambahan peubah tidak berguna.</p>
 
   <details>
   <summary><h3>A. Koreksi derajat bebas</h3></summary>
@@ -1740,41 +1361,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan koreksi derajat bebas secara tepat dalam rangkaian koefisien determinasi terkoreksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil koreksi derajat bebas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendefinisikan rumus R-kuadrat terkoreksi menggunakan perbandingan MSE terhadap MST (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok koreksi derajat bebas dalam koefisien determinasi terkoreksi</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus R^2_adj = 1 - MSE / MST = 1 - (1 - R^2)*(n - 1)/(n - p - 1)</li>
+    <li>Penalti ketika p bertambah tanpa penurunan SSE memadai</li>
+    <li>Bisa bernilai negatif bila model sangat buruk</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah koreksi derajat bebas, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — koreksi derajat bebas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koefisien determinasi terkoreksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>Koefisien determinasi terkoreksi</em> dirumuskan sebagai R<sup>2</sup><sub>adj</sub> = 1 - MSE / MST = 1 - (1 - R<sup>2</sup>)&middot;(n - 1)/(n - p - 1). Nilai ini hanya naik apabila peubah baru mampu menurunkan MSE (ekuivalen dengan statistik |t| peubah baru lebih dari 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks koreksi derajat bebas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada koreksi derajat bebas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan R<sup>2</sup><sub>adj</sub> ketika membandingkan model bersarang maupun tak bersarang dengan jumlah penjelas p berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koefisien determinasi terkoreksi yang memuat koreksi derajat bebas: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada koreksi derajat bebas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada koreksi derajat bebas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada koreksi derajat bebas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika R<sup>2</sup> = 0,64, n = 20, dan p = 1: R<sup>2</sup><sub>adj</sub> = 1 - (0,36)(19/18) = 0,620. Jika p bertambah menjadi 2 dan R<sup>2</sup> hanya naik ke 0,65: R<sup>2</sup><sub>adj</sub> = 1 - (0,35)(19/17) = 0,609 (justru turun). Latihan: kapan R<sup>2</sup><sub>adj</sub> bisa bernilai negatif? (Kunci: ketika R<sup>2</sup> sangat kecil relatif terhadap rasio p/(n - 1), sehingga MSE &gt; MST.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koefisien determinasi terkoreksi. Ruang subbab berikutnya ("Contoh banding R-kuadrat dan terkoreksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi dan sifat penalti R<sup>2</sup> terkoreksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, koreksi derajat bebas meletakkan bekal bagi seluruh rangkaian koefisien determinasi terkoreksi. Ke depan, hasilnya diteruskan ke "Contoh banding R-kuadrat dan terkoreksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjawab kelemahan R<sup>2</sup> biasa di Bab 7.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira R<sup>2</sup><sub>adj</sub> selalu lebih besar daripada R<sup>2</sup> biasa (padahal selalu R<sup>2</sup><sub>adj</sub> &le; R<sup>2</sup>).</p>
   </details>
 
   <details>
@@ -1783,42 +1395,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh banding R-kuadrat dan terkoreksi secara tepat dalam rangkaian koefisien determinasi terkoreksi. Pada akhir subbab, pembaca sanggup membedakan contoh banding R-kuadrat dari terkoreksi dan memilih pendekatan yang tepat untuk masing-masing di dalam koefisien determinasi terkoreksi.</p>
+  <p>Membandingkan R-kuadrat biasa dan terkoreksi pada rangkaian tiga kandidat model berbeda jumlah peubah (Kutner et al., 2005, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh banding R-kuadrat dalam koefisien determinasi terkoreksi</li>
-    <li>Pokok terkoreksi pada subbab ini</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Model A (p = 1), Model B (p = 2), Model C (p = 3)</li>
+    <li>Memilih model berdasarkan R^2_adj tertinggi</li>
+    <li>Menghubungkan dengan penurunan s</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh banding R-kuadrat dan terkoreksi, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — contoh banding R-kuadrat; terkoreksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koefisien determinasi terkoreksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Memilih model dengan R<sup>2</sup><sub>adj</sub> tertinggi secara aljabar selalu sama persis dengan memilih model yang memiliki nilai MSE (atau galat baku regresi s) paling kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh banding R-kuadrat dan terkoreksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh banding R-kuadrat dan terkoreksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun tabel perbandingan berisi kolom p, R<sup>2</sup>, R<sup>2</sup><sub>adj</sub>, dan s secara berdampingan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koefisien determinasi terkoreksi yang memuat contoh banding R-kuadrat: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada contoh banding R-kuadrat dan terkoreksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh banding R-kuadrat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh banding R-kuadrat dan terkoreksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada n = 25: Model A (p=1): R<sup>2</sup>=0,700, R<sup>2</sup><sub>adj</sub>=0,687. Model B (p=2): R<sup>2</sup>=0,760, R<sup>2</sup><sub>adj</sub>=0,738. Model C (p=3): R<sup>2</sup>=0,765, R<sup>2</sup><sub>adj</sub>=0,732. Model terbaik menurut R<sup>2</sup><sub>adj</sub> adalah Model B, bukan Model C. Latihan: model mana yang pasti memiliki nilai s paling kecil? (Kunci: Model B.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam koefisien determinasi terkoreksi. Ruang subbab sebelumnya ("Koreksi derajat bebas") dan subbab berikutnya ("Memeriksa penalti peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi praktis perbandingan R<sup>2</sup><sub>adj</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Koreksi derajat bebas" sebagai bekal masuk; tanpa bekal itu, contoh banding R-kuadrat dan terkoreksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa penalti peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengarah ke seleksi peubah Bab 10.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Tetap memilih Model C karena R<sup>2</sup> biasanya paling tinggi (0,765).</p>
   </details>
 
   <details>
@@ -1827,41 +1429,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa penalti peubah secara tepat dalam rangkaian koefisien determinasi terkoreksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa penalti peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan hubungan antara kenaikan R-kuadrat terkoreksi dan ambang |t| > 1 serta alasan penaltinya termasuk ringan (Weisberg, 2014, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa penalti peubah dalam koefisien determinasi terkoreksi</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>R^2_adj naik jika dan hanya jika |t_j| &gt; 1</li>
+    <li>Ambang |t| &gt; 1 lebih longgar daripada uji nyata alpha = 0,05</li>
+    <li>Selisih R^2 - R^2_adj melebar saat p/n besar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa penalti peubah, dibaca persis dalam pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — memeriksa penalti peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam koefisien determinasi terkoreksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menambah satu peubah baru menaikkan R<sup>2</sup><sub>adj</sub> apabila statistik t parsialnya memenuhi |t| &gt; 1. Karena pada &alpha; = 0,05 nilai kritis t biasanya sekitar 2, model dengan R<sup>2</sup><sub>adj</sub> maksimum masih dapat memuat peubah yang tidak signifikan secara statistik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa penalti peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa penalti peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jangan gunakan R<sup>2</sup><sub>adj</sub> sebagai satu-satunya kriteria seleksi; padukan dengan uji t/F dan kesederhanaan model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang koefisien determinasi terkoreksi yang memuat memeriksa penalti peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada memeriksa penalti peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa penalti peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa penalti peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sebuah peubah dengan t = 1,35 (p = 0,19) tetap menaikkan R<sup>2</sup><sub>adj</sub> sedikit meskipun belum signifikan pada taraf 5%. Latihan: kapan selisih antara R<sup>2</sup> dan R<sup>2</sup><sub>adj</sub> menjadi sangat besar? (Kunci: ketika jumlah peubah p mendekati ukuran contoh n.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam koefisien determinasi terkoreksi. Ruang subbab sebelumnya ("Contoh banding R-kuadrat dan terkoreksi") dan subbab berikutnya ("Menyimpulkan pilihan ukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat kekuatan penalti R<sup>2</sup> terkoreksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh banding R-kuadrat dan terkoreksi" sebagai bekal masuk; tanpa bekal itu, memeriksa penalti peubah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pilihan ukuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Pengantar perbandingan kriteria AIC/BIC atau p-value pada Bab 10.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap R<sup>2</sup><sub>adj</sub> maksimum otomatis hanya menyisakan peubah ber-p &lt; 0,05.</p>
   </details>
 
   <details>
@@ -1870,41 +1463,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pilihan ukuran secara tepat dalam rangkaian koefisien determinasi terkoreksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan pilihan ukuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan kapan memakai R-kuadrat biasa dan kapan memakai R-kuadrat terkoreksi dalam laporan (Draper &amp; Smith, 1998, Bab 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan pilihan ukuran dalam koefisien determinasi terkoreksi</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>R^2 untuk komunikasi deskriptif proporsi variasi</li>
+    <li>R^2_adj untuk perbandingan model berbeda jumlah peubah</li>
+    <li>Selalu laporkan s bersamaan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan pilihan ukuran dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (menyimpulkan pilihan ukuran) diurai lebih dulu, sebab kekeliruan pada koefisien determinasi terkoreksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>R<sup>2</sup> biasa tetap lebih mudah ditafsirkan sebagai persentase variasi yang dijelaskan, sedangkan R<sup>2</sup><sub>adj</sub> dipakai sebagai alat pembanding yang lebih adil antar kandidat model.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan pilihan ukuran bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan pilihan ukuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sajikan keduanya bersama dalam laporan regresi berganda agar tidak ada informasi yang tersembunyi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koefisien determinasi terkoreksi diambil kasus yang memuat menyimpulkan pilihan ukuran, lalu menyimpulkan pilihan ukuran dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan pilihan ukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan pilihan ukuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: Model B menjelaskan 76,0% variasi penjualan dalam contoh (R<sup>2</sup> = 0,760; R<sup>2</sup><sub>adj</sub> = 0,738; s = 3,2 juta), unggul dari Model A dan Model C. Latihan: apakah R<sup>2</sup><sub>adj</sub> dapat ditafsirkan persis sebagai 'persentase variasi Y yang dijelaskan'? (Kunci: tidak secara harfiah, karena ia mengandung koreksi derajat bebas.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini koefisien determinasi terkoreksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa penalti peubah") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan pelaporan ganda R<sup>2</sup> dan R<sup>2</sup><sub>adj</sub>.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa penalti peubah" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pilihan ukuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan koefisien determinasi terkoreksi dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Standar pada tabel ringkasan model Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan R<sup>2</sup><sub>adj</sub> negatif sebagai persentase variasi negatif.</p>
   </details>
 
   <details>
@@ -1913,41 +1497,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian koefisien determinasi terkoreksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa koefisien parsial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memeriksa apakah dua model dengan R-kuadrat terkoreksi hampir sama memiliki stabilitas koefisien dan kesederhanaan yang berbeda (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam koefisien determinasi terkoreksi</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prinsip parsimoni (kesederhanaan) saat selisih tipis</li>
+    <li>Membandingkan tanda dan SE(b_j) antar kandidat</li>
+    <li>Menghindari menambah peubah berkolinearitas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa koefisien parsial dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koefisien parsial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di koefisien determinasi terkoreksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Apabila model dengan 2 peubah memiliki R<sup>2</sup><sub>adj</sub> = 0,735 dan model dengan 4 peubah memiliki R<sup>2</sup><sub>adj</sub> = 0,738, prinsip kesederhanaan mendorong memilih model 2 peubah yang lebih mudah ditafsirkan dan lebih murah pengumpulan datanya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa koefisien parsial bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa koefisien parsial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pilih model yang lebih ringkas bila tambahan peubah hanya menaikkan R<sup>2</sup><sub>adj</sub> sangat tipis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi koefisien determinasi terkoreksi diambil kasus yang memuat memeriksa koefisien parsial, lalu memeriksa koefisien parsial dikerjakan mengikuti pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa koefisien parsial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa koefisien parsial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada kasus penjualan, bila dua peubah tambahan hanya menaikkan R<sup>2</sup><sub>adj</sub> sebesar 0,003 sementara SE(b<sub>1</sub>) melonjak dua kali lipat, tetap pilih model yang lebih sederhana. Latihan: apa keuntungan operasional model lebih sederhana bila akurasi hampir sama? (Kunci: lebih mudah ditafsirkan, lebih stabil, dan membutuhkan lebih sedikit data baru.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini koefisien determinasi terkoreksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan pilihan ukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prinsip parsimoni dalam pemilihan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pilihan ukuran" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal koefisien determinasi terkoreksi untuk dipakai pada bab berikutnya, "Masalah kolinearitas". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan koefisien determinasi terkoreksi dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Bab 8 dengan masalah kolinearitas Bab 9.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengejar selisih R<sup>2</sup><sub>adj</sub> 0,001 dengan menambah tiga peubah yang saling berkorelasi.</p>
   </details>
 
 </details>
@@ -1955,7 +1530,7 @@
 <details>
 <summary><h2>Bab 9: Masalah kolinearitas</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui gejala peubah penjelas berkorelasi; Contoh kolinearitas dua penjelas; Memeriksa faktor inflasi ragam; Menyimpulkan akibat kolinearitas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan masalah kolinearitas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas gejala, pengukuran melalui faktor inflasi ragam (VIF), dampak, dan penanganan masalah multikolinearitas antar peubah penjelas.</p>
 
   <details>
   <summary><h3>A. Gejala peubah penjelas berkorelasi</h3></summary>
@@ -1963,41 +1538,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gejala peubah penjelas berkorelasi secara tepat dalam rangkaian masalah kolinearitas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gejala peubah penjelas berkorelasi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali empat gejala utama kolinearitas (multikolinearitas) dalam regresi linier berganda (Montgomery et al., 2021, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok gejala peubah penjelas berkorelasi dalam masalah kolinearitas</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Uji F signifikan tetapi banyak uji t parsial gagal tolak</li>
+    <li>Galat baku SE(b_j) membengkak besar</li>
+    <li>Tanda koefisien berubah drastis saat data atau peubah berubah sedikit</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti gejala peubah penjelas berkorelasi sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — gejala peubah penjelas berkorelasi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam masalah kolinearitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>Kolinearitas</em> terjadi ketika dua atau lebih peubah penjelas berkorelasi linier kuat satu sama lain. Akibatnya, matriks <strong>X<sup>T</sup>X</strong> mendekati singular sehingga sulit memisahkan sumbangan masing-masing peubah secara presisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur gejala peubah penjelas berkorelasi diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi gejala peubah penjelas berkorelasi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Waspadai gejala gabungan pada nilai F, nilai t, besarnya SE(b<sub>j</sub>), dan kestabilan tanda koefisien.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus gejala peubah penjelas berkorelasi dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada gejala peubah penjelas berkorelasi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data gejala peubah penjelas berkorelasi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang gejala peubah penjelas berkorelasi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada model harga rumah yang memasukkan luas tanah, luas bangunan, dan jumlah kamar bersamaan: ketiganya berkorelasi kuat sehingga nilai p tiap uji t menjadi besar walaupun R<sup>2</sup> = 0,88. Latihan: apakah kolinearitas membuat taksiran b<sub>j</sub> menjadi bias? (Kunci: tidak, secara teoretis b<sub>j</sub> tetap tak bias tetapi ragamnya menjadi sangat besar dan tidak stabil.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini masalah kolinearitas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kolinearitas dua penjelas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gejala konseptual multikolinearitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, gejala peubah penjelas berkorelasi meletakkan bekal bagi seluruh rangkaian masalah kolinearitas. Ke depan, hasilnya diteruskan ke "Contoh kolinearitas dua penjelas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil gejala peubah penjelas berkorelasi sebagai bahan mentahnya.</p>
+  <p>Menjelaskan anomali yang sebelumnya diamati di Bab 4 dan Bab 5.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kolinearitas merusak ketakbiasan b<sub>j</sub> atau selalu merusak prediksi di dalam rentang data.</p>
   </details>
 
   <details>
@@ -2006,44 +1572,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kolinearitas dua penjelas secara tepat dalam rangkaian masalah kolinearitas. Pada akhir subbab, pembaca sanggup membedakan contoh kolinearitas dua penjelas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam masalah kolinearitas.</p>
+  <p>Membandingkan pasangan peubah berkorelasi rendah vs berkorelasi sangat tinggi pada dua penjelas (Weisberg, 2014, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kolinearitas dua penjelas dalam masalah kolinearitas</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bandingkan matriks korelasi r_12 = 0,10 vs r_12 = 0,98</li>
+    <li>Lihat pembengkakan ragam Var(b_1)</li>
+    <li>Interpretasi ketidakpastian geometris bidang datar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kolinearitas dua penjelas sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — contoh kolinearitas dua penjelas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam masalah kolinearitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk dua peubah penjelas, ragam penduga koefisien sebanding dengan 1 / (1 - r<sub>12</sub><sup>2</sup>). Saat r<sub>12</sub> mendekati 1, penyebut mendekati nol sehingga ragam dan SE(b<sub>j</sub>) membengkak tajam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kolinearitas dua penjelas diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kolinearitas dua penjelas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung faktor pembengkakan 1 / (1 - r<sub>12</sub><sup>2</sup>) untuk melihat dampak langsung korelasi antar dua penjelas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kolinearitas dua penjelas dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada contoh kolinearitas dua penjelas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kolinearitas dua penjelas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kolinearitas dua penjelas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika r<sub>12</sub> = 0,10, faktor pembengkakan = 1 / (1 - 0,01) = 1,01 (hampir tidak ada dampak). Jika r<sub>12</sub> = 0,95, faktor = 1 / (1 - 0,9025) = 10,26 (ragam naik lebih dari 10 kali, SE naik lebih dari 3,2 kali). Latihan: hitung faktor pembengkakan bila r<sub>12</sub> = 0,90. (Kunci: 1 / (1 - 0,81) = 1 / 0,19 &approx; 5,26.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam masalah kolinearitas. Ruang subbab sebelumnya ("Gejala peubah penjelas berkorelasi") dan subbab berikutnya ("Memeriksa faktor inflasi ragam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mekanisme kuantitatif kolinearitas pada dua penjelas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gejala peubah penjelas berkorelasi" sebagai bekal masuk; tanpa bekal itu, contoh kolinearitas dua penjelas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa faktor inflasi ragam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kolinearitas dua penjelas sebagai bahan mentahnya.</p>
+  <p>Menjadi rumus langsung VIF<sub>j</sub> pada subbab C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kolinearitas dua penjelas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam masalah kolinearitas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya mengecek korelasi r<sub>12</sub> &gt; 0,5 lalu mengira itu sudah pasti kolinearitas berat.</p>
   </details>
 
   <details>
@@ -2052,44 +1606,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa faktor inflasi ragam secara tepat dalam rangkaian masalah kolinearitas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa faktor inflasi ragam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung dan menafsirkan Variance Inflation Factor (VIF) serta toleransi untuk setiap peubah penjelas (Kutner et al., 2005, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa faktor inflasi ragam dalam masalah kolinearitas</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rumus VIF_j = 1 / (1 - R_j^2)</li>
+    <li>Toleransi = 1 / VIF_j</li>
+    <li>Patokan praktis: VIF &gt; 5 perlu dicermati, VIF &gt; 10 indikasi kuat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa faktor inflasi ragam, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — memeriksa faktor inflasi ragam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam masalah kolinearitas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p><em>Faktor inflasi ragam</em> (VIF) untuk peubah X<sub>j</sub> dihitung sebagai VIF<sub>j</sub> = 1 / (1 - R<sub>j</sub><sup>2</sup>), dengan R<sub>j</sub><sup>2</sup> adalah R<sup>2</sup> dari meregresikan X<sub>j</sub> terhadap seluruh peubah penjelas lainnya. Nilai VIF = 1 berarti tidak ada kolinearitas sama sekali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa faktor inflasi ragam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa faktor inflasi ragam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung VIF<sub>j</sub> untuk setiap penjelas; untuk dua penjelas saja, VIF<sub>1</sub> = VIF<sub>2</sub> = 1 / (1 - r<sub>12</sub><sup>2</sup>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang masalah kolinearitas yang memuat memeriksa faktor inflasi ragam: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada memeriksa faktor inflasi ragam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa faktor inflasi ragam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa faktor inflasi ragam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada model tiga penjelas, jika meregresikan X<sub>1</sub> terhadap X<sub>2</sub> dan X<sub>3</sub> menghasilkan R<sub>1</sub><sup>2</sup> = 0,92, maka VIF<sub>1</sub> = 1 / (1 - 0,92) = 12,5 (di atas ambang 10, kolinearitas kuat). Latihan: jika toleransi sebuah peubah adalah 0,20, berapa nilai VIF-nya? (Kunci: VIF = 1 / 0,20 = 5,0.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam masalah kolinearitas. Ruang subbab sebelumnya ("Contoh kolinearitas dua penjelas") dan subbab berikutnya ("Menyimpulkan akibat kolinearitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengukuran formal kolinearitas dengan VIF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kolinearitas dua penjelas" sebagai bekal masuk; tanpa bekal itu, memeriksa faktor inflasi ragam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan akibat kolinearitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menangkap kolinearitas tiga peubah atau lebih yang tidak terlihat dari korelasi pasangan biasa.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa faktor inflasi ragam ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap aman hanya karena semua korelasi pasangan kecil (padahal bisa ada kombinasi linier tiga peubah).</p>
   </details>
 
   <details>
@@ -2098,41 +1640,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan akibat kolinearitas secara tepat dalam rangkaian masalah kolinearitas. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan akibat kolinearitas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam masalah kolinearitas.</p>
+  <p>Membedakan kapan kolinearitas menjadi masalah serius (inferensi koefisien) vs relatif ringan (prediksi dalam rentang) (Draper &amp; Smith, 1998, Bab 16).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan akibat kolinearitas dalam masalah kolinearitas</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bahaya besar untuk tafsiran koefisien individual</li>
+    <li>Relatif lebih aman untuk prediksi di dalam kombinasi data latih</li>
+    <li>Bahaya besar untuk ekstrapolasi kombinasi X baru</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan akibat kolinearitas sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan akibat kolinearitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di masalah kolinearitas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika tujuan utama hanya memprediksi Y pada kombinasi (x<sub>1</sub>, x<sub>2</sub>) yang masih mengikuti pola korelasi data latih, kolinearitas sedang biasanya tidak banyak merusak prediksi. Namun bila tujuannya menafsirkan efek unik tiap peubah, kolinearitas tinggi adalah hambatan utama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan akibat kolinearitas diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan akibat kolinearitas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sebutkan selalu tujuan analisis saat memutuskan apakah VIF tinggi mengharuskan penghapusan peubah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan akibat kolinearitas dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada menyimpulkan akibat kolinearitas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan akibat kolinearitas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan akibat kolinearitas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika X<sub>1</sub> (tinggi) dan X<sub>2</sub> (berat) berkorelasi tinggi namun masih dalam rentang umum manusia, prediksi kalori tetap stabil. Sebaliknya, klaim 'menambah 1 kg tanpa menambah tinggi' menghasilkan taksiran goyah. Latihan: sebutkan tiga opsi praktis menangani kolinearitas tinggi. (Kunci: hapus salah satu peubah redundan, gabungkan menjadi indeks/rasio, atau tambah data yang lebih bervariasi.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam masalah kolinearitas. Ruang subbab sebelumnya ("Memeriksa faktor inflasi ragam") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dampak kontekstual dan strategi penanganan kolinearitas dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa faktor inflasi ragam" sebagai bekal masuk; tanpa bekal itu, menyimpulkan akibat kolinearitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan akibat kolinearitas sebagai bahan mentahnya.</p>
+  <p>Mengarah ke seleksi peubah Bab 10; regresi ridge lanjutan di luar buku ini.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Panik menghapus peubah penting padahal VIF hanya 2,5.</p>
   </details>
 
   <details>
@@ -2141,44 +1674,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian masalah kolinearitas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mencatat tabel VIF dan korelasi antar penjelas bersama status kolinearitas dalam dokumentasi model (Montgomery et al., 2021, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam masalah kolinearitas</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kolom: Peubah, R_j^2, Toleransi, VIF, Status</li>
+    <li>Menandai nilai VIF &gt; 5 dan VIF &gt; 10</li>
+    <li>Mencatat keputusan tindak lanjut</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada masalah kolinearitas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menyertakan kolom VIF langsung di tabel ringkasan model membantu pembaca menilai apakah nilai p uji t parsial yang besar disebabkan ketiadaan efek nyata atau karena peubah tumpang tindih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tambahkan kolom VIF di samping SE(b<sub>j</sub>) dan nilai p pada setiap tabel regresi berganda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang masalah kolinearitas yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh baris: X<sub>1</sub> (luas tanah): VIF = 11,2 [Tinggi] | X<sub>2</sub> (luas bangunan): VIF = 10,8 [Tinggi] | X<sub>3</sub> (umur): VIF = 1,3 [Aman]. Catatan: disarankan memilih salah satu ukuran luas atau memakai rasio. Latihan: jika semua VIF di bawah 2, apa kesimpulan status kolinearitasnya? (Kunci: kolinearitas sangat rendah dan aman bagi inferensi parsial.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini masalah kolinearitas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan akibat kolinearitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dokumentasi diagnostik kolinearitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan akibat kolinearitas" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal masalah kolinearitas untuk dipakai pada bab berikutnya, "Pemilihan peubah bertahap". Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai pada Bab 17 Tabel ringkasan model.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melaporkan hasil regresi berganda tanpa pernah mencatat nilai VIF.</p>
   </details>
 
 </details>
@@ -2186,7 +1707,7 @@
 <details>
 <summary><h2>Bab 10: Pemilihan peubah bertahap</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui kriteria masuk dan keluar peubah; Contoh seleksi maju; Memeriksa urutan masuk peubah; Menyimpulkan model terpilih. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pemilihan peubah bertahap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara memilih kombinasi peubah penjelas yang ringkas dan bermakna melalui seleksi maju, eliminasi mundur, dan prosedur bertahap.</p>
 
   <details>
   <summary><h3>A. Kriteria masuk dan keluar peubah</h3></summary>
@@ -2194,45 +1715,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kriteria masuk dan keluar peubah secara tepat dalam rangkaian pemilihan peubah bertahap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kriteria masuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan kriteria statistik untuk memasukkan atau mengeluarkan peubah seperti nilai p, F parsial, R-kuadrat terkoreksi, dan AIC/BIC (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kriteria masuk dalam pemilihan peubah bertahap</li>
-    <li>Pokok keluar peubah pada subbab ini</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ambang masuk (alpha_in) dan keluar (alpha_out)</li>
+    <li>Perbandingan R^2_adj, AIC, dan BIC secara ringkas</li>
+    <li>Aturan alpha_in &lt;= alpha_out agar tidak berputar tanpa akhir</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kriteria masuk dan keluar peubah, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (kriteria masuk; keluar peubah) diurai lebih dulu, sebab kekeliruan pada pemilihan peubah bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pemilihan peubah bertahap membutuhkan aturan keputusan tegas: kapan sebuah peubah cukup kuat untuk masuk (misal p &lt; 0,05 atau AIC turun) dan kapan sebuah peubah cukup lemah untuk dikeluarkan (misal p &gt; 0,10). Kriteria <em>AIC</em> dan <em>BIC</em> memberi penalti bagi jumlah parameter agar model tidak terlalu rumit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kriteria masuk dan keluar peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kriteria masuk dan keluar peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tetapkan kriteria masuk/keluar sebelum memulai pencarian peubah; utamakan pula pengetahuan domain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan peubah bertahap yang memuat kriteria masuk: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada kriteria masuk dan keluar peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kriteria masuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kriteria masuk dan keluar peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada prosedur bertahap klasik, sering dipilih &alpha;<sub>masuk</sub> = 0,05 dan &alpha;<sub>keluar</sub> = 0,10. Bila sebuah peubah hanya punya p = 0,08, ia tidak masuk di awal namun tidak langsung terbuang jika sudah ada di model. Latihan: mengapa &alpha;<sub>masuk</sub> tidak boleh lebih besar daripada &alpha;<sub>keluar</sub>? (Kunci: karena peubah yang baru masuk akan langsung memenuhi syarat keluar sehingga algoritma berputar tanpa henti.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan peubah bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh seleksi maju") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aturan dasar kriteria masuk dan keluar peubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kriteria masuk dan keluar peubah meletakkan bekal bagi seluruh rangkaian pemilihan peubah bertahap. Ke depan, hasilnya diteruskan ke "Contoh seleksi maju", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan pembahasan R<sup>2</sup><sub>adj</sub> dari Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kriteria masuk dan keluar peubah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengandalkan algoritma otomatis secara buta dan membuang peubah penting secara teori.</p>
   </details>
 
   <details>
@@ -2241,41 +1749,37 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh seleksi maju secara tepat dalam rangkaian pemilihan peubah bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh seleksi maju dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjalankan langkah demi langkah seleksi maju (forward selection) dari model kosong hingga kondisi berhenti (Kutner et al., 2005, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh seleksi maju dalam pemilihan peubah bertahap</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Mulai dari model tanpa penjelas (hanya intersep)</li>
+    <li>Pilih peubah dengan nilai p terkecil (F terbesar)</li>
+    <li>Ulangi hingga tidak ada kandidat melewati ambang masuk</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh seleksi maju dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (contoh seleksi maju) diurai lebih dulu, sebab kekeliruan pada pemilihan peubah bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p><em>Seleksi maju</em> memulai dari model nol, lalu di tiap langkah menguji semua peubah di luar model dan memasukkan satu peubah yang memberi penurunan SSE terbesar (nilai p parsial terkecil) asalkan p &le; &alpha;<sub>masuk</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh seleksi maju bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <p>Catat p-value, R<sup>2</sup><sub>adj</sub>, dan s pada setiap langkah untuk memudahkan audit.</p>
   <ul>
-    <li>Tulis ulang soal contoh seleksi maju dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+    <li>Mulai dari model intersep saja.</li>
+    <li>Uji semua kandidat yang belum masuk; pilih yang memiliki p parsial terkecil.</li>
+    <li>Masukkan jika p &le; &alpha;<sub>masuk</sub>, lalu ulangi hingga berhenti.</li>
   </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan peubah bertahap diambil kasus yang memuat contoh seleksi maju, lalu contoh seleksi maju dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh seleksi maju dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh seleksi maju harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tiga kandidat: X<sub>1</sub>, X<sub>2</sub>, X<sub>3</sub> (&alpha;<sub>masuk</sub> = 0,05). Langkah 1: p(X<sub>1</sub>)=0,002, p(X<sub>2</sub>)=0,015, p(X<sub>3</sub>)=0,22 &rarr; masukkan X<sub>1</sub>. Langkah 2 (bersama X<sub>1</sub>): p(X<sub>2</sub>)=0,031, p(X<sub>3</sub>)=0,41 &rarr; masukkan X<sub>2</sub>. Langkah 3: p(X<sub>3</sub>)=0,38 &gt; 0,05 &rarr; berhenti. Model terpilih: X<sub>1</sub> + X<sub>2</sub>. Latihan: apa kelemahan utama seleksi maju murni? (Kunci: peubah yang sudah masuk tidak pernah dikeluarkan kembali walau menjadi tidak penting setelah peubah lain masuk.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pemilihan peubah bertahap. Ruang subbab sebelumnya ("Kriteria masuk dan keluar peubah") dan subbab berikutnya ("Memeriksa urutan masuk peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Alur lengkap seleksi maju.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kriteria masuk dan keluar peubah" sebagai bekal masuk; tanpa bekal itu, contoh seleksi maju kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan masuk peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan pemilihan peubah bertahap dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Berbeda dari eliminasi mundur yang dimulai dari model penuh.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan X<sub>1</sub> dan X<sub>2</sub> sekaligus di Langkah 1 berdasarkan uji terpisah.</p>
   </details>
 
   <details>
@@ -2284,41 +1788,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan masuk peubah secara tepat dalam rangkaian pemilihan peubah bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa urutan masuk peubah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami perbedaan hasil yang mungkin muncul antara seleksi maju, eliminasi mundur, dan bertahap saat ada kolinearitas (Draper &amp; Smith, 1998, Bab 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa urutan masuk peubah dalam pemilihan peubah bertahap</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Seleksi maju vs eliminasi mundur dapat memilih himpunan berbeda</li>
+    <li>Dampak korelasi antar kandidat terhadap urutan masuk</li>
+    <li>Langkah bertahap meninjau ulang peubah lama tiap tahap</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa urutan masuk peubah, dibaca persis dalam pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — memeriksa urutan masuk peubah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan peubah bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Apabila dua peubah penjelas saling berkorelasi kuat, metode seleksi maju dan eliminasi mundur dapat menghasilkan model akhir berbeda. Metode <em>bertahap</em> (<em>stepwise</em>) memperbaiki seleksi maju dengan memeriksa ulang seluruh peubah yang sudah berada di model pada tiap langkah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa urutan masuk peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa urutan masuk peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan hasil minimal dua metode (misal maju dan mundur) sebelum menetapkan model akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemilihan peubah bertahap yang memuat memeriksa urutan masuk peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada memeriksa urutan masuk peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa urutan masuk peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa urutan masuk peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika X<sub>1</sub> sangat mirip X<sub>2</sub>, seleksi maju bisa menangkap X<sub>1</sub> lebih dulu lalu menolak X<sub>2</sub>; eliminasi mundur kadang membuang X<sub>1</sub> lebih dulu bila X<sub>2</sub> bekerja baik bersama X<sub>3</sub>. Latihan: langkah tambahan apa yang membedakan metode bertahap dari seleksi maju murni? (Kunci: langkah pemeriksaan untuk mengeluarkan peubah yang sudah masuk bila nilai p-nya kini melewati &alpha;<sub>keluar</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pemilihan peubah bertahap. Ruang subbab sebelumnya ("Contoh seleksi maju") dan subbab berikutnya ("Menyimpulkan model terpilih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan perilaku tiga metode pemilihan peubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh seleksi maju" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan masuk peubah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan model terpilih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 9 (kolinearitas) dan Bab 10.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap satu metode otomatis selalu menemukan 'model sejati' tunggal.</p>
   </details>
 
   <details>
@@ -2327,41 +1822,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan model terpilih secara tepat dalam rangkaian pemilihan peubah bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan model terpilih dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyimpulkan model terpilih beserta peringatan risiko optimisme nilai p pasca seleksi (Weisberg, 2014, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan model terpilih dalam pemilihan peubah bertahap</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Laporkan kriteria dan daftar kandidat awal</li>
+    <li>Waspadai bias overfitting nilai p terlalu kecil</li>
+    <li>Periksa kembali sisaan dan VIF model akhir</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan model terpilih dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan model terpilih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan peubah bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Nilai p pada model akhir hasil seleksi bertahap cenderung tampak terlalu kecil (terlalu optimistis) karena peubahnya dipilih khusus agar cocok pada data contoh tersebut. Oleh sebab itu, selalu laporkan jumlah kandidat awal dan validasi ulang sisaan serta VIF model akhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan model terpilih bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan model terpilih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jadikan model hasil seleksi sebagai kandidat yang tetap wajib diuji diagnostiknya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan peubah bertahap diambil kasus yang memuat menyimpulkan model terpilih, lalu menyimpulkan model terpilih dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan model terpilih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan model terpilih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh kesimpulan: dari 6 kandidat peubah, seleksi bertahap (&alpha;<sub>masuk</sub> = 0,05; &alpha;<sub>keluar</sub> = 0,10) mempertahankan X<sub>1</sub> dan X<sub>2</sub> (R<sup>2</sup><sub>adj</sub> = 0,74; s = 3,1). Nilai p perlu ditafsirkan hati-hati karena berasal dari proses seleksi. Latihan: mengapa validasi pada data baru sangat dianjurkan setelah seleksi peubah? (Kunci: untuk memastikan model tidak sekadar menghafal derau acak pada data latih.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan peubah bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa urutan masuk peubah") dan subbab berikutnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pelaporan jujur hasil pemilihan peubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa urutan masuk peubah" sebagai bekal masuk; tanpa bekal itu, menyimpulkan model terpilih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun model berganda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan pemilihan peubah bertahap dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Dipakai pada Bab 16 (sumbangan peubah) dan Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan model hasil seleksi seolah-olah seluruh peubah telah ditetapkan sejak awal sebelum melihat data.</p>
   </details>
 
   <details>
@@ -2370,44 +1856,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun model berganda secara tepat dalam rangkaian pemilihan peubah bertahap. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun model berganda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemilihan peubah bertahap.</p>
+  <p>Melatih menjalankan satu putaran eliminasi mundur (backward elimination) dari tabel p-value model penuh (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun model berganda dalam pemilihan peubah bertahap</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Mulai dari model penuh berisi semua kandidat</li>
+    <li>Buang satu peubah ber-p terbesar (&gt; alpha_keluar)</li>
+    <li>Ulangi hingga semua peubah tersisa memenuhi syarat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun model berganda dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun model berganda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan peubah bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p><em>Eliminasi mundur</em> dimulai dari model yang memuat seluruh kandidat, lalu membuang satu per satu peubah dengan nilai p parsial terbesar selama p &gt; &alpha;<sub>keluar</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun model berganda bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun model berganda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Taksir ulang model setiap kali tepat satu peubah dikeluarkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan peubah bertahap diambil kasus yang memuat latihan menyusun model berganda, lalu latihan menyusun model berganda dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun model berganda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun model berganda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Soal: model penuh 4 peubah (&alpha;<sub>keluar</sub> = 0,10) memiliki p: X<sub>1</sub>=0,004, X<sub>2</sub>=0,04, X<sub>3</sub>=0,62, X<sub>4</sub>=0,28. Peubah mana yang dikeluarkan pertama kali? (Kunci: hanya X<sub>3</sub> (p = 0,62). Setelah X<sub>3</sub> keluar, model ditaksir ulang dengan X<sub>1</sub>, X<sub>2</sub>, X<sub>4</sub> sebelum memutuskan nasib X<sub>4</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pemilihan peubah bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan model terpilih") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan eliminasi mundur langkah tunggal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan model terpilih" sebagai bekal masuk; tanpa bekal itu, latihan menyusun model berganda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan pemilihan peubah bertahap dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan prinsip Bab 5 subbab E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun model berganda, kekeliruan khas pembaca adalah tertukar antara latihan menyusun model berganda dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung mengeluarkan X<sub>3</sub> dan X<sub>4</sub> bersamaan dalam satu langkah.</p>
   </details>
 
   <details>
@@ -2416,41 +1890,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian pemilihan peubah bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa koefisien parsial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memeriksa apakah peubah kontrol penting secara teori ikut terbuang dan memantau perubahan koefisien peubah utama saat seleksi (Kutner et al., 2005, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam pemilihan peubah bertahap</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Periksa apakah koefisien utama berubah drastis (&gt; 15% - 20%)</li>
+    <li>Pertahankan variabel pengendali wajib bila relevan secara teori</li>
+    <li>Cek kestabilan tanda</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa koefisien parsial dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koefisien parsial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemilihan peubah bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kadang sebuah peubah pengganggu tidak signifikan pada taraf 5%, tetapi ketika dibuang ia menggeser koefisien peubah utama sebesar 30%. Dalam kajian eksplanasi, peubah pengganggu seperti itu tetap layak dipertahankan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa koefisien parsial bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa koefisien parsial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan nilai b<sub>1</sub> sebelum dan sesudah menghapus satu peubah kandidat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemilihan peubah bertahap diambil kasus yang memuat memeriksa koefisien parsial, lalu memeriksa koefisien parsial dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa koefisien parsial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa koefisien parsial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika koefisien utama program pelatihan berubah dari 4,2 menjadi 2,1 begitu masa kerja dihapus, artinya masa kerja penting sebagai pengendali meski p-nya 0,12. Latihan: kapan prinsip teori boleh mengalahkan ambang p = 0,05? (Kunci: ketika peubah tersebut secara substantif merupakan pengendali wajib atau menggeser koefisien utama secara besar.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pemilihan peubah bertahap. Ruang subbab sebelumnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pertimbangan substantif dalam pemilihan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun model berganda" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemilihan peubah bertahap untuk dipakai pada bab berikutnya, "Regresi tanpa intersep". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan pemilihan peubah bertahap dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah mekanisme mekanis yang merusak makna ilmiah model.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Selalu menghapus setiap peubah dengan p = 0,06 tanpa melihat perannya terhadap peubah utama.</p>
   </details>
 
 </details>
@@ -2458,7 +1923,7 @@
 <details>
 <summary><h2>Bab 11: Regresi tanpa intersep</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui model lewat titik asal; Contoh taksiran tanpa intersep; Memeriksa akibat menghapus intersep; Menyimpulkan syarat pemakaian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan regresi tanpa intersep sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan model regresi melalui titik asal (y = beta_1 x_1 + ... + beta_p x_p + epsilon), akibat menghapus intersep, serta syarat ketatnya.</p>
 
   <details>
   <summary><h3>A. Model lewat titik asal</h3></summary>
@@ -2466,44 +1931,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan model lewat titik asal secara tepat dalam rangkaian regresi tanpa intersep. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil model lewat titik asal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan persamaan regresi tanpa intersep dan membedakan matriks rancangan X tanpa kolom angka 1 (Montgomery et al., 2021, Bab 2 &amp; 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok model lewat titik asal dalam regresi tanpa intersep</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Model Y_i = beta_1 x_i1 + ... + beta_p x_ip + epsilon_i</li>
+    <li>Matriks X berukuran n x p tanpa kolom 1</li>
+    <li>Derajat bebas galat df = n - p</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti model lewat titik asal sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — model lewat titik asal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di regresi tanpa intersep, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada <em>regresi tanpa intersep</em> (regresi melalui titik asal), garis atau bidang dipaksa melewati titik (0, 0, ..., 0). Matriks rancangan <strong>X</strong> hanya berisi p kolom penjelas tanpa kolom konstanta 1, dan derajat bebas galat menjadi df = n - p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur model lewat titik asal diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi model lewat titik asal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan model tanpa intersep hanya bila nilai Y = 0 saat seluruh X = 0 benar-benar pasti secara fisik dan teramati dekat asal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus model lewat titik asal dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada model lewat titik asal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data model lewat titik asal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang model lewat titik asal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada kalibrasi instrumen laboratorium di mana konsentrasi zat X = 0 mutlak harus menghasilkan serapan cahaya Y = 0, model tanpa intersep Y = &beta;<sub>1</sub>X + &varepsilon; masuk akal secara teori. Latihan: berapa jumlah parameter dan df<sub>galat</sub> jika model tanpa intersep memiliki p = 2 penjelas dan n = 15? (Kunci: 2 parameter; df<sub>galat</sub> = 15 - 2 = 13.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini regresi tanpa intersep dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh taksiran tanpa intersep") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi dan derajat bebas regresi tanpa intersep.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, model lewat titik asal meletakkan bekal bagi seluruh rangkaian regresi tanpa intersep. Ke depan, hasilnya diteruskan ke "Contoh taksiran tanpa intersep", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil model lewat titik asal sebagai bahan mentahnya.</p>
+  <p>Memperluas diskusi model berintersep di Bab 2 dan Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada model lewat titik asal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam regresi tanpa intersep. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghapus intersep hanya karena nilai p uji t intersep lebih besar dari 0,05.</p>
   </details>
 
   <details>
@@ -2512,44 +1965,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh taksiran tanpa intersep secara tepat dalam rangkaian regresi tanpa intersep. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh taksiran tanpa intersep tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung taksiran kemiringan satu penjelas tanpa intersep b_1 = sum(x_i y_i) / sum(x_i^2) dan membandingkannya dengan model berintersep (Kutner et al., 2005, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh taksiran tanpa intersep dalam regresi tanpa intersep</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Rumus b_1 = sum(xy) / sum(x^2)</li>
+    <li>Perbedaan SSE antara model berintersep dan tanpa intersep</li>
+    <li>Contoh numerik kecil 4 titik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh taksiran tanpa intersep sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — contoh taksiran tanpa intersep — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam regresi tanpa intersep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk satu penjelas tanpa intersep, persamaan normal menyederhana menjadi b<sub>1</sub> = &Sigma;x<sub>i</sub>y<sub>i</sub> / &Sigma;x<sub>i</sub><sup>2</sup>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh taksiran tanpa intersep diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh taksiran tanpa intersep pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung nilai pas &ycirc;<sub>i</sub> = b<sub>1</sub>x<sub>i</sub> dan periksa bahwa rata-rata sisaan tidak lagi dijamin nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh taksiran tanpa intersep dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada contoh taksiran tanpa intersep, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh taksiran tanpa intersep yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh taksiran tanpa intersep dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Data: (1, 2,5), (2, 4,5), (3, 7,0), (4, 9,0). &Sigma;xy = 2,5 + 9,0 + 21,0 + 36,0 = 68,5; &Sigma;x<sup>2</sup> = 1 + 4 + 9 + 16 = 30. Maka b<sub>1</sub> = 68,5 / 30 = 2,283. Nilai pas: 2,283; 4,567; 6,850; 9,133. Sisaan: +0,217; -0,067; +0,150; -0,133 (jumlah = +0,167, bukan 0). Latihan: mengapa jumlah sisaan tidak lagi wajib nol? (Kunci: karena kolom konstanta 1 tidak ada di matriks <strong>X</strong>, sehingga persamaan normal &Sigma;e<sub>i</sub> = 0 tidak lagi terbentuk.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini regresi tanpa intersep dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Model lewat titik asal") dan subbab berikutnya ("Memeriksa akibat menghapus intersep") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan numerik dasar regresi tanpa intersep.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Model lewat titik asal" sebagai bekal masuk; tanpa bekal itu, contoh taksiran tanpa intersep kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akibat menghapus intersep", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh taksiran tanpa intersep sebagai bahan mentahnya.</p>
+  <p>Menunjukkan sifat aljabar yang berubah ketika intersep dihapus.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh taksiran tanpa intersep rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam regresi tanpa intersep. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Tetap memakai pemeriksaan &Sigma;e<sub>i</sub> = 0 untuk menguji model tanpa intersep.</p>
   </details>
 
   <details>
@@ -2558,41 +1999,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akibat menghapus intersep secara tepat dalam rangkaian regresi tanpa intersep. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa akibat menghapus intersep — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami tiga akibat teknis besar ketika intersep dihapus: rata-rata sisaan tidak nol, R-kuadrat berubah definisi, dan risiko bias kemiringan (Weisberg, 2014, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa akibat menghapus intersep dalam regresi tanpa intersep</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>R^2 tanpa intersep memakai penyebut sum(y_i^2), bukan SST</li>
+    <li>R^2 tidak boleh dibandingkan langsung dengan model berintersep</li>
+    <li>Bias berat pada kemiringan bila hubungan sebenarnya melengkung atau punya intersep</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa akibat menghapus intersep dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa akibat menghapus intersep — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di regresi tanpa intersep, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Banyak perangkat lunak menghitung R<sup>2</sup> model tanpa intersep dengan rumus 1 - SSE / &Sigma;y<sub>i</sub><sup>2</sup> (berpusat di nol, bukan di y&#772;). Nilai itu hampir selalu jauh lebih tinggi secara semu sehingga tidak sebanding dengan R<sup>2</sup> model berintersep.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa akibat menghapus intersep bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa akibat menghapus intersep dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu periksa MSE (atau s) dan plot sisaan ketika membandingkan model dengan dan tanpa intersep.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi regresi tanpa intersep diambil kasus yang memuat memeriksa akibat menghapus intersep, lalu memeriksa akibat menghapus intersep dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa akibat menghapus intersep dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa akibat menghapus intersep harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada data berat mobil (800 sampai 2000 kg) dan konsumsi bensin, memaksa garis melewati (0, 0) bisa mengubah kemiringan secara drastis karena tidak ada mobil seberat 0 kg dan hubungan di dekat nol tidak relevan. Latihan: angka mana yang tetap adil untuk membandingkan model berintersep dan tanpa intersep? (Kunci: galat baku regresi s atau MSE, bukan R<sup>2</sup>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam regresi tanpa intersep. Ruang subbab sebelumnya ("Contoh taksiran tanpa intersep") dan subbab berikutnya ("Menyimpulkan syarat pemakaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peringatan teknis perbandingan R<sup>2</sup> dan bias kemiringan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh taksiran tanpa intersep" sebagai bekal masuk; tanpa bekal itu, memeriksa akibat menghapus intersep kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan syarat pemakaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan regresi tanpa intersep dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghindarkan salah baca keluaran perangkat lunak.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Gembira melihat R<sup>2</sup> melonjak dari 0,65 ke 0,98 setelah mencentang opsi 'tanpa intersep'.</p>
   </details>
 
   <details>
@@ -2601,44 +2033,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan syarat pemakaian secara tepat dalam rangkaian regresi tanpa intersep. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan syarat pemakaian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan daftar syarat ketat sebelum memutuskan memakai model tanpa intersep dalam praktik (Draper &amp; Smith, 1998, Bab 1).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan syarat pemakaian dalam regresi tanpa intersep</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Syarat 1: alasan teori/fisik kuat bahwa E(Y | X=0) = 0</li>
+    <li>Syarat 2: data mencakup pengamatan dekat titik asal</li>
+    <li>Syarat 3: plot sisaan tetap acak tanpa bias di ujung bawah</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan syarat pemakaian, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — menyimpulkan syarat pemakaian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam regresi tanpa intersep. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Aturan emasnya adalah tetap mempertahankan intersep kecuali ketiga syarat fisik, cakupan data, dan sisaan semuanya terpenuhi. Membuang intersep karena alasan 'tidak signifikan' sering menimbulkan bias yang lebih merugikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan syarat pemakaian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan syarat pemakaian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji terlebih dahulu model berintersep dan periksa apakah b<sub>0</sub> dekat nol dan sisaan tidak melengkung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang regresi tanpa intersep yang memuat menyimpulkan syarat pemakaian: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada menyimpulkan syarat pemakaian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan syarat pemakaian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan syarat pemakaian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika sebuah studi tentang produksi barang tidak pernah mengamati input X di bawah 100 unit, tetap pertahankan intersep sebagai jangkar lokal rentang [100; 500] meskipun secara teori 0 input menghasilkan 0 produk. Latihan: mengapa model berintersep sering tetap dipakai meski X = 0 secara teori menghasilkan Y = 0? (Kunci: karena hubungan di dekat rentang pengamatan belum tentu membentuk garis lurus yang sama hingga ke titik nol.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam regresi tanpa intersep. Ruang subbab sebelumnya ("Memeriksa akibat menghapus intersep") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Syarat substantif dan statistik penggunaan model tanpa intersep.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa akibat menghapus intersep" sebagai bekal masuk; tanpa bekal itu, menyimpulkan syarat pemakaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup rangkaian teori Bab 1 sampai Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan syarat pemakaian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghapus intersep hanya untuk menghemat satu derajat bebas pada contoh besar.</p>
   </details>
 
   <details>
@@ -2647,41 +2067,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian regresi tanpa intersep. Pada akhir subbab, pembaca sanggup membedakan memeriksa koefisien parsial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam regresi tanpa intersep.</p>
+  <p>Memeriksa apakah koefisien kemiringan berubah drastis saat intersep dihapus sebagai uji kewajaran spesifikasi (Montgomery et al., 2021, Bab 2).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam regresi tanpa intersep</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Bandingkan b_j model berintersep vs tanpa intersep</li>
+    <li>Periksa tanda dan pola sisaan di X terkecil</li>
+    <li>Kembalikan intersep bila sisaan bertanda seragam di tepi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa koefisien parsial sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koefisien parsial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di regresi tanpa intersep, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika menghapus intersep menyebabkan kemiringan bergeser tajam atau membuat semua sisaan di sisi X kecil bertanda sama (misal semua negatif), model tanpa intersep tidak tepat untuk rentang data tersebut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa koefisien parsial diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa koefisien parsial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan nilai s dan pola sisaan di ujung kiri rentang X sebelum menyetujui penghapusan intersep.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa koefisien parsial dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada memeriksa koefisien parsial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa koefisien parsial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa koefisien parsial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada model biaya listrik terhadap jam operasi, menghapus intersep menaikkan b<sub>1</sub> secara palsu karena mengabaikan biaya abonemen tetap. Plot sisaan langsung menunjukkan sisaan positif di jam rendah. Latihan: komponen biaya apa yang diwakili oleh intersep b<sub>0</sub> pada kasus tagihan listrik? (Kunci: biaya tetap bulanan saat pemakaian jam operasi nol.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini regresi tanpa intersep dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan syarat pemakaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnostik cepat spesifikasi tanpa intersep.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan syarat pemakaian" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal regresi tanpa intersep untuk dipakai pada bab berikutnya, "Kesalahan umum regresi berganda". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa koefisien parsial sebagai bahan mentahnya.</p>
+  <p>Terhubung dengan Bab 12 kesalahan umum.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Tidak pernah memeriksa plot sisaan di ujung X terkecil pada model melalui titik asal.</p>
   </details>
 
 </details>
@@ -2689,7 +2100,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum regresi berganda</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui menafsirkan koefisien parsial seperti hubungan sederhana; Menambah peubah demi R-kuadrat; Mengabaikan kolinearitas; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum regresi berganda sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum tiga kesalahan paling sering terjadi pada regresi linier berganda beserta cara sistematis mencegah dan memperbaikinya.</p>
 
   <details>
   <summary><h3>A. Menafsirkan koefisien parsial seperti hubungan sederhana</h3></summary>
@@ -2697,41 +2108,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan koefisien parsial seperti hubungan sederhana secara tepat dalam rangkaian kesalahan umum regresi berganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menafsirkan koefisien parsial seperti hubungan sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi kesalahan menafsirkan koefisien parsial tanpa syarat 'peubah lain tetap' atau membandingkan angka mentah beda satuan (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menafsirkan koefisien parsial seperti hubungan sederhana dalam kesalahan umum regresi berganda</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Mengabaikan klausa ceteris paribus</li>
+    <li>Menyimpulkan peubah terpenting dari nilai mutlak |b_j| mentah</li>
+    <li>Lupa mengoreksi satuan X_j</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menafsirkan koefisien parsial seperti hubungan sederhana sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — menafsirkan koefisien parsial seperti hubungan sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum regresi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kesalahan umum pertama adalah memperlakukan b<sub>j</sub> seperti kemiringan sederhana atau menyimpulkan X<sub>2</sub> lebih penting dari X<sub>1</sub> semata-mata karena |b<sub>2</sub>| &gt; |b<sub>1</sub>| padahal satuannya berbeda jauh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menafsirkan koefisien parsial seperti hubungan sederhana diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menafsirkan koefisien parsial seperti hubungan sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sertakan selalu klausa 'dengan peubah lain tetap' dan satuan asli tiap koefisien.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menafsirkan koefisien parsial seperti hubungan sederhana dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada menafsirkan koefisien parsial seperti hubungan sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menafsirkan koefisien parsial seperti hubungan sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menafsirkan koefisien parsial seperti hubungan sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Model harga rumah: b<sub>1</sub> = 0,008 (juta/cm<sup>2</sup>) dan b<sub>2</sub> = -15 (juta/km). Menyebut jarak jauh lebih penting daripada luas hanya karena 15 &gt; 0,008 adalah keliru karena luas diukur dalam cm<sup>2</sup>. Latihan: cara sederhana apa untuk membandingkan kepentingan relatif kedua peubah secara adil? (Kunci: gunakan perubahan satu simpangan baku X atau koefisien terstandar.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum regresi berganda. Ruang subbab berikutnya ("Menambah peubah demi R-kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan umum pertama pada regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menafsirkan koefisien parsial seperti hubungan sederhana meletakkan bekal bagi seluruh rangkaian kesalahan umum regresi berganda. Ke depan, hasilnya diteruskan ke "Menambah peubah demi R-kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menafsirkan koefisien parsial seperti hubungan sederhana sebagai bahan mentahnya.</p>
+  <p>Merujuk kembali ke Bab 4.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengurutkan prioritas kebijakan dari ukuran angka mentah b<sub>j</sub> tanpa memeriksa satuan.</p>
   </details>
 
   <details>
@@ -2740,44 +2142,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menambah peubah demi R-kuadrat secara tepat dalam rangkaian kesalahan umum regresi berganda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menambah peubah demi R-kuadrat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis bahaya overfitting akibat menambah banyak peubah penjelas hanya demi menaikkan R-kuadrat biasa (Kutner et al., 2005, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menambah peubah demi R-kuadrat dalam kesalahan umum regresi berganda</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Ilusi kecocokan tinggi pada data latih</li>
+    <li>Kegagalan ramalan pada data baru</li>
+    <li>Hilangnya derajat bebas galat n - p - 1</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menambah peubah demi R-kuadrat sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — menambah peubah demi R-kuadrat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum regresi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena R<sup>2</sup> selalu naik saat peubah ditambah, memasukkan peubah yang tidak relevan secara mekanis menghasilkan model rumit yang menghafal derau acak data latih dan tampil buruk pada data baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menambah peubah demi R-kuadrat diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menambah peubah demi R-kuadrat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan R<sup>2</sup> terkoreksi, galat baku s, dan prinsip parsimoni sebagai rem terhadap penambahan peubah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menambah peubah demi R-kuadrat dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada menambah peubah demi R-kuadrat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menambah peubah demi R-kuadrat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menambah peubah demi R-kuadrat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan n = 18 dan p = 12 penjelas, R<sup>2</sup> dapat mencapai 0,92 sementara R<sup>2</sup><sub>adj</sub> anjlok ke 0,72 dan galat ramalan di luar contoh membengkak. Latihan: ukuran sederhana apa yang memberi sinyal dini bahwa jumlah peubah terlalu banyak dibanding contoh? (Kunci: selisih besar antara R<sup>2</sup> dan R<sup>2</sup><sub>adj</sub> atau sisa derajat bebas df<sub>galat</sub> sangat kecil.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum regresi berganda. Ruang subbab sebelumnya ("Menafsirkan koefisien parsial seperti hubungan sederhana") dan subbab berikutnya ("Mengabaikan kolinearitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan umum kedua terkait overfitting.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan koefisien parsial seperti hubungan sederhana" sebagai bekal masuk; tanpa bekal itu, menambah peubah demi R-kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengabaikan kolinearitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menambah peubah demi R-kuadrat sebagai bahan mentahnya.</p>
+  <p>Merujuk kembali ke Bab 7, Bab 8, dan Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menambah peubah demi R-kuadrat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum regresi berganda. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menilai kualitas model berganda hanya dari angka R<sup>2</sup> biasa tertinggi.</p>
   </details>
 
   <details>
@@ -2786,44 +2176,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengabaikan kolinearitas secara tepat dalam rangkaian kesalahan umum regresi berganda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengabaikan kolinearitas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan akibat mengabaikan multikolinearitas ketika melaporkan tanda koefisien atau menghapus peubah tidak signifikan (Weisberg, 2014, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mengabaikan kolinearitas dalam kesalahan umum regresi berganda</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menafsirkan koefisien berbalik tanda sebagai temuan nyata baru</li>
+    <li>Membuang dua peubah berkorelasi secara serentak</li>
+    <li>Tidak pernah memeriksa nilai VIF</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengabaikan kolinearitas, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — mengabaikan kolinearitas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum regresi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mengabaikan kolinearitas membuat analis terkejut oleh koefisien yang tidak masuk akal atau salah membuang prediktor penting padahal keduanya hanya berbagi informasi yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengabaikan kolinearitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengabaikan kolinearitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jadikan pemeriksaan matriks korelasi dan tabel VIF sebagai langkah wajib sebelum menafsirkan uji t parsial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum regresi berganda yang memuat mengabaikan kolinearitas: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada mengabaikan kolinearitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengabaikan kolinearitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengabaikan kolinearitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dua peubah indeks daya beli dan pendapatan per kapita dengan VIF = 18 membuat keduanya tampak tidak signifikan padahal secara bersama sangat kuat menjelaskan penjualan ritel. Latihan: ambang praktis VIF berapa yang mulai perlu dicermati dan ditindaklanjuti? (Kunci: mulai dicermati di atas 5 dan indikasi kuat kolinearitas di atas 10.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum regresi berganda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menambah peubah demi R-kuadrat") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan umum ketiga pada regresi berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menambah peubah demi R-kuadrat" sebagai bekal masuk; tanpa bekal itu, mengabaikan kolinearitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Merujuk kembali ke Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengabaikan kolinearitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melaporkan nilai p uji t parsial tanpa memeriksa VIF.</p>
   </details>
 
   <details>
@@ -2832,44 +2210,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum regresi berganda. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyusun prosedur perbaikan tiga arah untuk ketiga kesalahan umum regresi berganda (Draper &amp; Smith, 1998, Bab 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum regresi berganda</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perbaikan tafsir: tulis satuan dan klausa bersyarat</li>
+    <li>Perbaikan overfitting: pakai R^2_adj, s, seleksi bertahap, atau validasi</li>
+    <li>Perbaikan kolinearitas: buang redundansi, buat rasio/indeks, atau tambah data</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum regresi berganda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sebagian besar masalah regresi berganda dapat diselesaikan melalui disiplin sederhana: perjelas bahasa tafsiran, terapkan penalti jumlah parameter, dan rapikan peubah penjelas yang tumpang tindih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lakukan perbaikan satu langkah pada satu waktu lalu cek kembali R<sup>2</sup><sub>adj</sub>, s, VIF, dan plot sisaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum regresi berganda yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Saat dua ukuran luas (tanah dan bangunan) menyebabkan VIF = 14, solusinya bisa memasukkan luas tanah (X<sub>1</sub>) dan rasio luas bangunan terhadap tanah (X<sub>2</sub>/X<sub>1</sub>) sehingga korelasinya turun drastis sambil mempertahankan informasi. Latihan: keuntungan membuat rasio dibanding membuang salah satu peubah adalah? (Kunci: informasi dari kedua peubah tetap terjaga tanpa tumpang tindih linier yang parah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum regresi berganda. Ruang subbab sebelumnya ("Mengabaikan kolinearitas") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan perbaikan terstruktur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengabaikan kolinearitas" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Dipakai pada kajian kasus Bab 15 dan Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cara memperbaiki ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengubah tiga hal sekaligus sehingga tidak diketahui perbaikan mana yang menyelesaikan masalah.</p>
   </details>
 
   <details>
@@ -2878,44 +2244,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum regresi berganda. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum regresi berganda.</p>
+  <p>Mencatat perbandingan model awal dan model perbaikan untuk menunjukkan dampak penanganan kesalahan umum (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum regresi berganda</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tabel banding: p, R^2, R^2_adj, s, VIF maks, Status</li>
+    <li>Alasan substantif untuk tiap peubah yang dihapus atau digabung</li>
+    <li>Jejak transparansi analisis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum regresi berganda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menyimpan tabel perbandingan sebelum dan sesudah perbaikan membuktikan kepada pembaca bahwa model akhir lebih ringkas, stabil, dan dapat dipertanggungjawabkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun dua sampai tiga baris model kandidat berdampingan dalam satu tabel kecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum regresi berganda diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Model Awal (p=4): R<sup>2</sup>=0,81; R<sup>2</sup><sub>adj</sub>=0,76; s=4,2; VIF maks=14,2. Model Akhir (p=2): R<sup>2</sup>=0,79; R<sup>2</sup><sub>adj</sub>=0,77; s=4,1; VIF maks=1,4. Model akhir jelas lebih sehat dan sederhana. Latihan: mengapa R<sup>2</sup> biasa boleh turun tipis dari 0,81 ke 0,79 pada model yang lebih baik? (Kunci: karena penurunan s dan lonjakan stabilitas VIF jauh lebih berharga daripada tambahan 0,02 R<sup>2</sup>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum regresi berganda. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dokumentasi perbandingan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum regresi berganda untuk dipakai pada bab berikutnya, "Latihan dua peubah penjelas". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan umum regresi berganda dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar tabel ringkasan model Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hanya menyajikan model akhir tanpa catatan model penuh awal dan alasan penyederhanaan.</p>
   </details>
 
 </details>
@@ -2923,7 +2277,7 @@
 <details>
 <summary><h2>Bab 13: Latihan dua peubah penjelas</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui soal data kecil; Soal data sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan dua peubah penjelas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan latihan bertingkat regresi dua peubah penjelas: data kecil, data sedang, soal campuran, dan pembahasan cek silang.</p>
 
   <details>
   <summary><h3>A. Soal data kecil</h3></summary>
@@ -2931,41 +2285,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data kecil secara tepat dalam rangkaian latihan dua peubah penjelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal data kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung nilai pas, sisaan, derajat bebas, MSE, s, dan menafsirkan koefisien pada contoh kecil dua penjelas (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal data kecil dalam latihan dua peubah penjelas</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menghitung y_hat untuk beberapa baris</li>
+    <li>Memeriksa sum(e_i) = 0</li>
+    <li>Menghitung MSE = SSE / (n - 3) dan s</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal data kecil, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — soal data kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan dua peubah penjelas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada model dua peubah berintersep (p = 2), selalu gunakan pembagi derajat bebas galat df = n - 2 - 1 = n - 3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal data kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal data kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Urutkan perhitungan dari nilai pas ke sisaan, jumlah kuadrat sisaan, lalu MSE dan s.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan dua peubah penjelas yang memuat soal data kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada soal data kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal data kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal data kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Soal: model &ycirc; = 5 + 2x<sub>1</sub> + 3x<sub>2</sub> untuk n = 6, diketahui SSE = 27. Hitung df<sub>galat</sub>, MSE, s, dan prediksi untuk (x<sub>1</sub>=2, x<sub>2</sub>=4). (Kunci: df = 6 - 3 = 3; MSE = 27/3 = 9; s = 3,0; &ycirc; = 5 + 4 + 12 = 21.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan dua peubah penjelas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal data sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan perhitungan dasar dua peubah penjelas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal data kecil meletakkan bekal bagi seluruh rangkaian latihan dua peubah penjelas. Ke depan, hasilnya diteruskan ke "Soal data sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkuat Bab 1 sampai Bab 3.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memakai df = n - 2 = 4 pada model dua penjelas.</p>
   </details>
 
   <details>
@@ -2974,41 +2319,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data sedang secara tepat dalam rangkaian latihan dua peubah penjelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal data sedang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis keluaran ringkasan regresi dua penjelas pada ukuran contoh sedang n = 25 sampai 40 (Weisberg, 2014, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal data sedang dalam latihan dua peubah penjelas</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Membaca tabel koefisien dan galat baku</li>
+    <li>Menghitung uji t parsial dan SK 95%</li>
+    <li>Membandingkan R^2 dan R^2_adj</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal data sedang sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — soal data sedang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua peubah penjelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada data sedang, fokus latihan bergeser dari aritmatika matriks ke pembacaan keluaran perangkat lunak dan ketepatan interpretasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal data sedang diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal data sedang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Lakukan tiga cek cepat: df = n - 3, tanda koefisien wajar, dan bandingkan R<sup>2</sup> vs R<sup>2</sup><sub>adj</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal data sedang dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada soal data sedang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal data sedang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal data sedang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Soal: n = 28, p = 2 (df = 25), b<sub>1</sub> = 3,20 (SE = 0,80), b<sub>2</sub> = -1,10 (SE = 1,00), R<sup>2</sup> = 0,72. Hitung t<sub>1</sub>, t<sub>2</sub>, dan R<sup>2</sup><sub>adj</sub>. (Kunci: t<sub>1</sub> = 4,00 signifikan pada 5%; t<sub>2</sub> = -1,10 tidak signifikan pada 5% (t<sub>0,025;25</sub> = 2,060); R<sup>2</sup><sub>adj</sub> = 1 - (0,28)(27/25) = 0,6976.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan dua peubah penjelas. Ruang subbab sebelumnya ("Soal data kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan pembacaan keluaran model dua penjelas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data kecil" sebagai bekal masuk; tanpa bekal itu, soal data sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal data sedang sebagai bahan mentahnya.</p>
+  <p>Menerapkan Bab 5 dan Bab 8 sekaligus.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap R<sup>2</sup><sub>adj</sub> lebih besar daripada 0,72.</p>
   </details>
 
   <details>
@@ -3017,41 +2353,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan dua peubah penjelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyelesaikan soal campuran meliputi cek kolinearitas VIF, eliminasi satu peubah, dan perubahan nilai s (Kutner et al., 2005, Bab 7).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan dua peubah penjelas</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Menghitung VIF dari korelasi r_12</li>
+    <li>Memprediksi dampak membuang peubah tak signifikan</li>
+    <li>Menafsirkan koefisien parsial</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan dua peubah penjelas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan p = 2 penjelas, hubungan VIF<sub>1</sub> = VIF<sub>2</sub> = 1 / (1 - r<sub>12</sub><sup>2</sup>) sangat cepat dihitung tanpa perangkat lunak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tentukan status kolinearitas dari r<sub>12</sub> terlebih dahulu sebelum menilai nilai t parsial.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Soal: pada dua penjelas diketahui r<sub>12</sub> = 0,92. Hitung VIF kedua peubah dan nilai status kolinearitasnya. (Kunci: VIF = 1 / (1 - 0,92<sup>2</sup>) = 1 / (1 - 0,8464) = 1 / 0,1536 &approx; 6,51; termasuk kolinearitas sedang-tinggi yang perlu dicermati.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dua peubah penjelas. Ruang subbab sebelumnya ("Soal data sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan terpadu dua penjelas dan VIF.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Mengaitkan Bab 5, Bab 8, dan Bab 9.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung 1 / (1 - r<sub>12</sub>) lupa mengkuadratkan r<sub>12</sub>.</p>
   </details>
 
   <details>
@@ -3060,41 +2387,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan dua peubah penjelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyajikan pembahasan dan metode verifikasi silang antar rumus untuk seluruh soal Bab 13 (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan dua peubah penjelas</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Verifikasi df, MSE, s, dan R^2_adj</li>
+    <li>Verifikasi F = (R^2/p) / ((1 - R^2)/df)</li>
+    <li>Menyoroti titik rawan salah hitung</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua peubah penjelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada soal B di atas, statistik F simultan dapat langsung dicek dari R<sup>2</sup> = 0,72, p = 2, df = 25.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu cek ulang R<sup>2</sup><sub>adj</sub> dengan rumus MSE / MST bila SST diketahui.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Cek F soal B: F = (0,72/2) / (0,28/25) = 0,36 / 0,0112 = 32,14 (sangat signifikan). Ini juga sejalan dengan t<sub>1</sub> = 4,00 yang signifikan. Latihan: mengapa R<sup>2</sup><sub>adj</sub> akan naik tipis bila X<sub>2</sub> (t = -1,10) dipertahankan? (Kunci: karena |t<sub>2</sub>| = 1,10 &gt; 1.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan dua peubah penjelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan dan validasi silang Bab 13.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun model berganda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Memperkuat intuisi hubungan t, F, dan R<sup>2</sup><sub>adj</sub>.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung R<sup>2</sup><sub>adj</sub> memakai (n - 2) alih-alih (n - 3) untuk dua penjelas.</p>
   </details>
 
   <details>
@@ -3103,44 +2421,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun model berganda secara tepat dalam rangkaian latihan dua peubah penjelas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun model berganda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih menulis model dua penjelas termasuk merancang contoh di mana peubah kedua menjadi pengendali penting (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun model berganda dalam latihan dua peubah penjelas</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Menyusun persamaan populasi dua penjelas</li>
+    <li>Menulis dua kalimat tafsiran bersyarat</li>
+    <li>Menyebutkan kombinasi X yang tidak boleh diekstrapolasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun model berganda sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun model berganda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua peubah penjelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keterampilan menulis spesifikasi model yang tepat sama pentingnya dengan keterampilan menghitung angkanya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun model berganda diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun model berganda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan setiap peubah memiliki satuan jelas dan peran substantif (prediktor utama atau pengendali).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun model berganda dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada latihan menyusun model berganda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun model berganda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun model berganda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kasus: konsumsi bahan bakar mobil (Y, liter/100 km) dimodelkan terhadap berat kendaraan (X<sub>1</sub>, ton) dan kapasitas mesin (X<sub>2</sub>, liter). Persamaan: Y = &beta;<sub>0</sub> + &beta;<sub>1</sub>X<sub>1</sub> + &beta;<sub>2</sub>X<sub>2</sub> + &varepsilon;. Latihan: sebutkan kombinasi (X<sub>1</sub>, X<sub>2</sub>) yang termasuk ekstrapolasi tak realistis. (Kunci: misalnya mobil sangat berat 3 ton bermesin 0,6 liter atau mobil ringan 0,7 ton bermesin 6,0 liter.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan dua peubah penjelas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan perumusan dan batas domain model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun model berganda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun model berganda sebagai bahan mentahnya.</p>
+  <p>Jembatan menuju Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun model berganda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan dua peubah penjelas. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis rumus model populasi tanpa menyertakan suku galat acak &varepsilon;<sub>i</sub>.</p>
   </details>
 
   <details>
@@ -3149,41 +2455,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian latihan dua peubah penjelas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa koefisien parsial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa apakah kesimpulan uji t parsial pada soal latihan tetap stabil jika ada kolinearitas atau pencilan (Weisberg, 2014, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam latihan dua peubah penjelas</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Menilai kembali signifikansi saat VIF &gt; 5</li>
+    <li>Mengingat syarat sisaan untuk validitas p</li>
+    <li>Menyusun catatan kehati-hatian</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa koefisien parsial dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koefisien parsial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua peubah penjelas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap hasil uji t parsial selalu bersyarat pada dua hal: tidak ada pelanggaran berat asumsi sisaan dan tidak ada kolinearitas ekstrem yang merusak presisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa koefisien parsial bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa koefisien parsial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tambahkan catatan singkat status VIF dan sisaan pada setiap kesimpulan dua penjelas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan dua peubah penjelas diambil kasus yang memuat memeriksa koefisien parsial, lalu memeriksa koefisien parsial dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa koefisien parsial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa koefisien parsial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada soal C (VIF = 6,51), bila b<sub>2</sub> tidak signifikan, jangan langsung menyimpulkan X<sub>2</sub> tak berguna sebelum mencoba model hanya dengan X<sub>2</sub> dan membandingkan R<sup>2</sup><sub>adj</sub> serta s. Latihan: bila X<sub>1</sub> dan X<sub>2</sub> sangat berkorelasi, mana yang lebih terganggu, akurasi prediksi dalam rentang atau tafsiran efek unik tiap peubah? (Kunci: tafsiran efek unik tiap peubah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan dua peubah penjelas. Ruang subbab sebelumnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengingat integrasi diagnostik kolinearitas dan sisaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun model berganda" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan dua peubah penjelas untuk dipakai pada bab berikutnya, "Latihan uji parsial dan simultan". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan dua peubah penjelas dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan latihan uji parsial dan simultan di Bab 14.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap selesai begitu nilai t dan R<sup>2</sup> selesai dihitung.</p>
   </details>
 
 </details>
@@ -3191,7 +2488,7 @@
 <details>
 <summary><h2>Bab 14: Latihan uji parsial dan simultan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui soal uji t; Soal uji F; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan uji parsial dan simultan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengasah keterampilan melakukan dan membandingkan uji t parsial serta uji F simultan pada berbagai skenario regresi berganda.</p>
 
   <details>
   <summary><h3>A. Soal uji t</h3></summary>
@@ -3199,44 +2496,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal uji t secara tepat dalam rangkaian latihan uji parsial dan simultan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal uji t tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyelesaikan rangkaian uji t parsial dan selang kepercayaan pada model dengan 3 sampai 4 peubah penjelas (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal uji t dalam latihan uji parsial dan simultan</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung t_j = b_j / SE(b_j)</li>
+    <li>Menentukan df = n - p - 1</li>
+    <li>Menyusun keputusan pada alpha = 0,05</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal uji t, dibaca persis dalam pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — soal uji t — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan uji parsial dan simultan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap koefisien diuji terhadap derajat bebas galat yang sama yaitu n - p - 1, dengan syarat semua peubah lain sudah berada dalam model.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal uji t.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal uji t, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tandai peubah mana yang lolos dan mana yang belum lolos pada taraf nyata yang ditetapkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan uji parsial dan simultan yang memuat soal uji t: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada soal uji t baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal uji t diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal uji t, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Soal: model p = 3, n = 24 (df = 20, t<sub>0,025;20</sub> = 2,086). Diberikan b<sub>1</sub>=4,2 (SE=1,4), b<sub>2</sub>=0,8 (SE=0,5), b<sub>3</sub>=-2,6 (SE=0,8). Mana yang signifikan? (Kunci: t<sub>1</sub>=3,00 [tolak H<sub>0</sub>], t<sub>2</sub>=1,60 [gagal tolak H<sub>0</sub>], t<sub>3</sub>=-3,25 [tolak H<sub>0</sub>]. Jadi X<sub>1</sub> dan X<sub>3</sub> signifikan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan uji parsial dan simultan. Ruang subbab berikutnya ("Soal uji F") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan terfokus uji t parsial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal uji t meletakkan bekal bagi seluruh rangkaian latihan uji parsial dan simultan. Ke depan, hasilnya diteruskan ke "Soal uji F", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperdalam Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal uji t ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai df = n - 2 untuk uji t parsial padahal ada 3 peubah penjelas.</p>
   </details>
 
   <details>
@@ -3245,41 +2530,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal uji F secara tepat dalam rangkaian latihan uji parsial dan simultan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal uji F dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melengkapi tabel ANOVA regresi berganda dan memutuskan uji F simultan pada taraf nyata 5% (Kutner et al., 2005, Bab 6).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal uji F dalam latihan uji parsial dan simultan</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Menghitung SSR, SSE, MSR, MSE, dan F</li>
+    <li>Membandingkan F terhadap F kritis (p; n - p - 1)</li>
+    <li>Menghitung R^2 dan R^2_adj dari tabel yang sama</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal uji F sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (soal uji F) diurai lebih dulu, sebab kekeliruan pada latihan uji parsial dan simultan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Uji F simultan memberi penilaian global sebelum kita menelusuri satu per satu koefisien individual.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal uji F diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal uji F pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek jumlah JK dan db terlebih dahulu sebelum membagi untuk mendapat MSR dan MSE.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal uji F dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada soal uji F, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal uji F yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal uji F dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Soal: n = 30, p = 4, SST = 900, SSE = 400. Hitung SSR, df<sub>reg</sub>, df<sub>galat</sub>, MSR, MSE, F, dan R<sup>2</sup>. (Kunci: SSR = 500; df<sub>reg</sub> = 4; df<sub>galat</sub> = 25; MSR = 125; MSE = 16; F = 125/16 = 7,8125; R<sup>2</sup> = 500/900 = 0,5556. Karena F = 7,81 &gt; F<sub>0,05;4,25</sub> = 2,76, tolak H<sub>0</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan uji parsial dan simultan. Ruang subbab sebelumnya ("Soal uji t") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan tabel ANOVA dan uji F simultan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal uji t" sebagai bekal masuk; tanpa bekal itu, soal uji F kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal uji F sebagai bahan mentahnya.</p>
+  <p>Memperdalam Bab 6.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membagi SSE dengan 29 (n - 1) alih-alih 25 (n - p - 1).</p>
   </details>
 
   <details>
@@ -3288,41 +2564,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan uji parsial dan simultan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menganalisis kasus paradoks ketika uji F sangat signifikan tetapi semua uji t parsial tidak signifikan, dan sebaliknya (Weisberg, 2014, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan uji parsial dan simultan</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Skenario F signifikan tetapi semua t gagal tolak</li>
+    <li>Skenario uji F tidak signifikan tetapi satu t kebetulan p = 0,04</li>
+    <li>Merumuskan diagnosis dan tindakan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan uji parsial dan simultan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menguasai dua skenario paradoks ini menghindarkan analis dari kesalahan interpretasi yang paling kerap muncul di laporan regresi berganda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa VIF pada skenario pertama dan periksa jumlah penjelas p vs ukuran contoh n pada skenario kedua.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan uji parsial dan simultan diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Soal: n = 40, p = 3 menghasilkan F = 24,5 (p &lt; 0,001), R<sup>2</sup> = 0,67, tetapi nilai p ketiga uji t adalah 0,18; 0,24; dan 0,31. Apa penyebab paling mungkin dan langkah pertama? (Kunci: kolinearitas kuat antar penjelas; langkah pertama adalah menghitung VIF tiap peubah dan memeriksa matriks korelasi.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan uji parsial dan simultan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal uji F") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan skenario paradoks uji t vs uji F.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal uji F" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan uji parsial dan simultan dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengintegrasikan Bab 5, Bab 6, dan Bab 9.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menghapus semua tiga peubah dari contoh di atas karena nilai p masing-masing &gt; 0,05.</p>
   </details>
 
   <details>
@@ -3331,41 +2598,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan uji parsial dan simultan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyajikan pembahasan dan kunci cek silang lengkap untuk latihan uji parsial dan simultan (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan uji parsial dan simultan</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Uji silang F dari R^2 pada soal B</li>
+    <li>Penjelasan skenario F tak signifikan dengan satu t = 0,04</li>
+    <li>Konsistensi bahasa kesimpulan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji parsial dan simultan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada soal B, R<sup>2</sup> = 0,5556 dengan p = 4, df = 25 memberi F = (0,5556/4)/(0,4444/25) = 0,1389/0,01778 = 7,81, tepat cocok dengan tabel ANOVA.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Biasakan selalu melakukan cek silang F-R<sup>2</sup> pada setiap soal ANOVA berganda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan uji parsial dan simultan diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada skenario kedua (F tidak signifikan, tapi 1 dari 10 uji t punya p = 0,04): peluang menemukan minimal satu hasil positif palsu secara kebetulan pada taraf 5% meningkat tajam saat melakukan 10 uji serentak, sehingga temuan itu tidak kuat. Latihan: berapa R<sup>2</sup><sub>adj</sub> soal B (n=30, p=4, R<sup>2</sup>=0,5556)? (Kunci: 1 - (0,4444)(29/25) = 0,4844.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan uji parsial dan simultan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan sistematis Bab 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan uji parsial dan simultan dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat akurasi pelaporan statistik.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap satu t signifikan sudah cukup meski uji F keseluruhan gagal tolak pada model banyak penjelas.</p>
   </details>
 
   <details>
@@ -3374,41 +2632,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian latihan uji parsial dan simultan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa koefisien parsial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menegaskan perlunya mengecek perubahan koefisien dan galat baku saat berpindah dari model penuh ke model hasil penyederhanaan (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam latihan uji parsial dan simultan</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Bandingkan b_j dan SE(b_j) model penuh vs ringkas</li>
+    <li>Amati apakah SE(b_j) menyusut saat peubah redundan dibuang</li>
+    <li>Verifikasi tidak ada pergeseran tanda tak terduga</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa koefisien parsial sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — memeriksa koefisien parsial — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan uji parsial dan simultan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika penghapusan satu peubah redundan menyebabkan SE peubah yang tersisa langsung menyusut drastis sementara s tidak memburuk, itu tanda kuat bahwa peubah yang dibuang memang memicu kolinearitas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa koefisien parsial diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa koefisien parsial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat rasio penurunan SE(b<sub>j</sub>) untuk mendokumentasikan manfaat penyederhanaan model.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa koefisien parsial dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada memeriksa koefisien parsial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa koefisien parsial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa koefisien parsial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada soal A, membuang X<sub>2</sub> (t = 1,60) layak diuji. Setelah dibuang, periksa kembali apakah t<sub>1</sub> dan t<sub>3</sub> tetap kuat serta apakah s dan R<sup>2</sup><sub>adj</sub> membaik atau tetap setara. Latihan: jika membuang X<sub>2</sub> justru membuat s melonjak besar, apa keputusan terbaik? (Kunci: pertahankan kembali X<sub>2</sub> karena ia berkontribusi menurunkan galat model.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan uji parsial dan simultan. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemeriksaan stabilitas koefisien pasca uji parsial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan uji parsial dan simultan untuk dipakai pada bab berikutnya, "Soal cerita model nilai ujian". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa koefisien parsial sebagai bahan mentahnya.</p>
+  <p>Jembatan menuju soal cerita Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Tidak pernah menaksir ulang model setelah menghapus satu peubah.</p>
   </details>
 
 </details>
@@ -3416,7 +2665,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita model nilai ujian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui membaca data nilai ujian; Menyusun matriks rancangan; Menafsirkan koefisien ujian; Menyimpulkan daya jelas model. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita model nilai ujian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan seluruh langkah regresi berganda pada satu soal cerita terpadu: memodelkan nilai ujian mahasiswa dari jam belajar dan kehadiran.</p>
 
   <details>
   <summary><h3>A. Membaca data nilai ujian</h3></summary>
@@ -3424,41 +2673,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data nilai ujian secara tepat dalam rangkaian soal cerita model nilai ujian. Pada akhir subbab, pembaca sanggup membedakan membaca data nilai ujian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita model nilai ujian.</p>
+  <p>Mengekstrak peubah respon, dua peubah penjelas, satuan, dan konteks kasus dari narasi nilai ujian (Kutner et al., 2005, Bab 6).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data nilai ujian dalam soal cerita model nilai ujian</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Y = nilai ujian akhir (0 sampai 100)</li>
+    <li>X_1 = jam belajar mandiri per minggu (jam)</li>
+    <li>X_2 = persentase kehadiran kuliah (%) pada n = 23 mahasiswa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data nilai ujian sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — membaca data nilai ujian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita model nilai ujian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kasus ini mempelajari faktor penentu nilai ujian akhir (Y) pada n = 23 mahasiswa menggunakan jam belajar per minggu (X<sub>1</sub>, rentang 2 sampai 14 jam) dan persentase kehadiran (X<sub>2</sub>, rentang 50% sampai 100%).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data nilai ujian diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data nilai ujian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Identifikasi batas fisik respon Y (tidak bisa di atas 100 atau di bawah 0) serta derajat bebas df = 23 - 2 - 1 = 20.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data nilai ujian dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada membaca data nilai ujian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data nilai ujian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data nilai ujian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Rentang nilai Y yang masuk akal adalah 0 sampai 100 poin. Setiap prediksi model yang menembus 100 poin menandakan batas model linier atau ekstrapolasi. Latihan: berapa banyak parameter yang ditaksir pada model dua penjelas berintersep ini? (Kunci: 3 parameter, yaitu &beta;<sub>0</sub>, &beta;<sub>1</sub>, dan &beta;<sub>2</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita model nilai ujian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun matriks rancangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemahaman konteks dan batas fisik kasus nilai ujian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data nilai ujian meletakkan bekal bagi seluruh rangkaian soal cerita model nilai ujian. Ke depan, hasilnya diteruskan ke "Menyusun matriks rancangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data nilai ujian sebagai bahan mentahnya.</p>
+  <p>Menerapkan prinsip Bab 1 pada domain pendidikan.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa skor ujian memiliki batas atas 100 sehingga menerima prediksi 108 tanpa catatan.</p>
   </details>
 
   <details>
@@ -3467,44 +2707,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun matriks rancangan secara tepat dalam rangkaian soal cerita model nilai ujian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun matriks rancangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menulis bentuk umum matriks rancangan X (23 x 3) dan vektor y (23 x 1) serta tiga baris sampelnya (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun matriks rancangan dalam soal cerita model nilai ujian</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Kolom 1 berisi angka 1, kolom 2 jam belajar, kolom 3 kehadiran</li>
+    <li>Cek dimensi X^T X (3 x 3) dan b (3 x 1)</li>
+    <li>Menjaga kesesuaian urutan baris mahasiswa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun matriks rancangan dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Pembaca dikenalkan pada kosakata pokoknya — menyusun matriks rancangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita model nilai ujian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Matriks rancangan <strong>X</strong> berukuran 23&times;3 dengan baris ke-i = [1, x<sub>i1</sub>, x<sub>i2</sub>], vektor <strong>y</strong> berukuran 23&times;1, dan vektor parameter <strong>&beta;</strong> = [&beta;<sub>0</sub>, &beta;<sub>1</sub>, &beta;<sub>2</sub>]<sup>T</sup> berukuran 3&times;1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun matriks rancangan bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun matriks rancangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tulis tiga baris pertama secara konkret untuk memverifikasi kesesuaian satuan dan urutan kolom.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita model nilai ujian diambil kasus yang memuat menyusun matriks rancangan, lalu menyusun matriks rancangan dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun matriks rancangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun matriks rancangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Misal 3 mahasiswa pertama: (x<sub>1</sub>=4, x<sub>2</sub>=70, y=62), (x<sub>1</sub>=10, x<sub>2</sub>=90, y=85), (x<sub>1</sub>=6, x<sub>2</sub>=80, y=71). Baris <strong>X</strong> adalah [1, 4, 70], [1, 10, 90], [1, 6, 80] dan entri awal <strong>y</strong> adalah [62, 85, 71]<sup>T</sup>. Latihan: berapa dimensi hasil perkalian <strong>X<sup>T</sup>X</strong>? (Kunci: 3&times;3.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita model nilai ujian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data nilai ujian") dan subbab berikutnya ("Menafsirkan koefisien ujian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penyusunan notasi matriks pada kasus nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data nilai ujian" sebagai bekal masuk; tanpa bekal itu, menyusun matriks rancangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan koefisien ujian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan soal cerita model nilai ujian dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan langsung Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun matriks rancangan, kekeliruan khas pembaca adalah tertukar antara menyusun matriks rancangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan nilai persen kehadiran sebagai 0,70 di satu baris dan 70 di baris lain.</p>
   </details>
 
   <details>
@@ -3513,41 +2741,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan koefisien ujian secara tepat dalam rangkaian soal cerita model nilai ujian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menafsirkan koefisien ujian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menafsirkan hasil taksiran b_0, b_1, b_2 serta hasil uji t parsial masing-masing koefisien nilai ujian (Weisberg, 2014, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menafsirkan koefisien ujian dalam soal cerita model nilai ujian</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Persamaan y_hat = 22,0 + 2,8 x_1 + 0,40 x_2</li>
+    <li>Uji t parsial dengan df = 20</li>
+    <li>Tafsiran perubahan 10% kehadiran</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menafsirkan koefisien ujian, dibaca persis dalam pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — menafsirkan koefisien ujian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita model nilai ujian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dari analisis diperoleh &ycirc; = 22,0 + 2,8x<sub>1</sub> + 0,40x<sub>2</sub> dengan SE(b<sub>1</sub>) = 0,70 (t<sub>1</sub> = 4,00; p &lt; 0,001) dan SE(b<sub>2</sub>) = 0,16 (t<sub>2</sub> = 2,50; p = 0,021). Nilai t kritis dua arah (df = 20, &alpha; = 0,05) adalah 2,086.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menafsirkan koefisien ujian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menafsirkan koefisien ujian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan perubahan 10 poin persen untuk X<sub>2</sub> agar tafsiran lebih terasa secara praktis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita model nilai ujian yang memuat menafsirkan koefisien ujian: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada menafsirkan koefisien ujian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menafsirkan koefisien ujian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menafsirkan koefisien ujian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Tafsiran: dengan kehadiran sama, tiap tambahan 1 jam belajar per minggu berkaitan dengan kenaikan rata-rata nilai 2,8 poin. Dengan jam belajar sama, tiap tambahan 10% kehadiran berkaitan dengan kenaikan rata-rata nilai 4,0 poin (0,40 &times; 10). Latihan: prediksi nilai mahasiswa yang belajar 8 jam/minggu dengan kehadiran 85%. (Kunci: 22,0 + 2,8(8) + 0,40(85) = 22,0 + 22,4 + 34,0 = 78,4 poin.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita model nilai ujian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun matriks rancangan") dan subbab berikutnya ("Menyimpulkan daya jelas model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Interpretasi parsial dan prediksi kasus nilai ujian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun matriks rancangan" sebagai bekal masuk; tanpa bekal itu, menafsirkan koefisien ujian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan daya jelas model", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan Bab 4 dan Bab 5.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan b<sub>0</sub> = 22,0 sebagai prediksi pasti nilai mahasiswa yang tidak pernah hadir dan tidak pernah belajar (padahal ekstrapolasi jauh).</p>
   </details>
 
   <details>
@@ -3556,41 +2775,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan daya jelas model secara tepat dalam rangkaian soal cerita model nilai ujian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan daya jelas model tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menilai daya jelas gabungan model nilai ujian melalui uji F, R-kuadrat, R-kuadrat terkoreksi, s, dan VIF (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan daya jelas model dalam soal cerita model nilai ujian</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Evaluasi R^2 = 0,76 dan R^2_adj = 0,736</li>
+    <li>Cek F = (0,76/2)/(0,24/20) = 31,67</li>
+    <li>Cek VIF rendah (1,25) dan batas klaim kausal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan daya jelas model sebagaimana dirumuskan pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan daya jelas model — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita model nilai ujian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dengan R<sup>2</sup> = 0,76, diperoleh R<sup>2</sup><sub>adj</sub> = 1 - (0,24)(22/20) = 0,736 dan F = 31,67 (df = 2; 20; p &lt; 0,001). Korelasi antara X<sub>1</sub> dan X<sub>2</sub> adalah r<sub>12</sub> = 0,45 sehingga VIF = 1/(1 - 0,2025) = 1,25 (sangat aman).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan daya jelas model diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan daya jelas model pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Sebutkan bahwa sisa 24% variasi nilai berasal dari faktor lain yang belum diukur seperti kemampuan awal dan tingkat kesulitan soal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan daya jelas model dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada menyimpulkan daya jelas model, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan daya jelas model yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan daya jelas model dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kesimpulan: kedua peubah bersama-sama menjelaskan 76% variasi nilai ujian (R<sup>2</sup><sub>adj</sub> = 73,6%), tanpa masalah kolinearitas (VIF = 1,25). Karena data bersifat observasional, ini menunjukkan hubungan kuat, bukan bukti kausal mutlak. Latihan: mengapa menaikkan X<sub>1</sub> ke 30 jam/minggu tidak boleh diprediksi langsung dengan persamaan ini? (Kunci: karena ekstrapolasi jauh di luar rentang 2 sampai 14 jam dan hasil bisa menembus 100.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita model nilai ujian. Ruang subbab sebelumnya ("Menafsirkan koefisien ujian") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesimpulan menyeluruh kasus nilai ujian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan koefisien ujian" sebagai bekal masuk; tanpa bekal itu, menyimpulkan daya jelas model kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan daya jelas model sebagai bahan mentahnya.</p>
+  <p>Mengintegrasikan Bab 6 sampai Bab 9.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan mahasiswa yang tidak belajar sama sekali pasti akan lulus hanya dengan mengandalkan kehadiran 100%.</p>
   </details>
 
   <details>
@@ -3599,41 +2809,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita model nilai ujian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencatat seluruh ringkasan kasus nilai ujian beserta batas pemakaian dan saran pengumpulan peubah tambahan (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam soal cerita model nilai ujian</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Arsip: n, p, persamaan pas, t, F, R^2, R^2_adj, VIF</li>
+    <li>Batas rentang X_1 [2; 14] dan X_2 [50; 100]</li>
+    <li>Usulan peubah berikut: nilai prasyarat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita model nilai ujian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pencatatan ringkas memastikan pengajar atau analis akademik dapat membandingkan model antar semester secara konsisten.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lengkapi angka utama dengan rentang validitas X<sub>1</sub> dan X<sub>2</sub> serta catatan status sisaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita model nilai ujian yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Catatan arsip: Model Nilai v1.0 | n=23, p=2 | &ycirc;=22,0+2,8x<sub>1</sub>+0,40x<sub>2</sub> | R<sup>2</sup>=0,76; R<sup>2</sup><sub>adj</sub>=0,736 | F<sub>2,20</sub>=31,67 | VIF=1,25 | Rentang sah: x<sub>1</sub> [2;14], x<sub>2</sub> [50;100]. Usulan revisi: pertimbangkan nilai mata kuliah prasyarat. Latihan: apa manfaat mencatat rentang sah kedua peubah sekaligus? (Kunci: mencegah ekstrapolasi pada mahasiswa di luar profil historis kelas.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita model nilai ujian. Ruang subbab sebelumnya ("Menyimpulkan daya jelas model") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar pengarsipan kajian kasus berganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan daya jelas model" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita model nilai ujian untuk dipakai pada bab berikutnya, "Menaksir sumbangan peubah". Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan latihan menaksir sumbangan peubah di Bab 16.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpan persamaan regresi tanpa mencatat rentang data latih.</p>
   </details>
 
 </details>
@@ -3641,7 +2842,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir sumbangan peubah</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui contoh banding sumbangan peubah; Memeriksa kewajaran sumbangan; Menyimpulkan sumbangan peubah; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir sumbangan peubah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas cara menilai sumbangan relatif tiap peubah penjelas melalui tambahan R-kuadrat, selisih SSE, dan perbandingan hati-hati koefisien terstandar.</p>
 
   <details>
   <summary><h3>A. Contoh banding sumbangan peubah</h3></summary>
@@ -3649,41 +2850,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh banding sumbangan peubah secara tepat dalam rangkaian menaksir sumbangan peubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh banding sumbangan peubah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung tambahan sumbangan R-kuadrat (semi-parsial) ketika masing-masing peubah ditambahkan terakhir ke model (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh banding sumbangan peubah dalam menaksir sumbangan peubah</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Delta R^2 saat X_1 ditambahkan setelah X_2</li>
+    <li>Delta R^2 saat X_2 ditambahkan setelah X_1</li>
+    <li>Perbedaan urutan masuk bila X_1 dan X_2 berkorelasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh banding sumbangan peubah sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — contoh banding sumbangan peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir sumbangan peubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sumbangan tambahan (<em>incremental contribution</em>) sebuah peubah diukur dari penurunan SSE atau kenaikan R<sup>2</sup> saat peubah itu ditambahkan terakhir ke model yang sudah memuat semua peubah lain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh banding sumbangan peubah diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh banding sumbangan peubah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan &Delta;R<sup>2</sup> masing-masing peubah terhadap total R<sup>2</sup> model penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh banding sumbangan peubah dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada contoh banding sumbangan peubah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh banding sumbangan peubah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh banding sumbangan peubah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika model penuh (X<sub>1</sub>+X<sub>2</sub>) memberi R<sup>2</sup> = 0,76; model X<sub>2</sub> saja memberi 0,46; model X<sub>1</sub> saja memberi 0,61. Maka sumbangan tambahan X<sub>1</sub> setelah X<sub>2</sub> = 0,76 - 0,46 = 0,30 (30%), sedangkan sumbangan tambahan X<sub>2</sub> setelah X<sub>1</sub> = 0,76 - 0,61 = 0,15 (15%). Latihan: mengapa 0,30 + 0,15 = 0,45 lebih kecil daripada total R<sup>2</sup> = 0,76? (Kunci: karena sisa 0,31 adalah variasi bersama yang tumpang tindih antara X<sub>1</sub> dan X<sub>2</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir sumbangan peubah. Ruang subbab berikutnya ("Memeriksa kewajaran sumbangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengukuran sumbangan tambahan antar peubah penjelas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh banding sumbangan peubah meletakkan bekal bagi seluruh rangkaian menaksir sumbangan peubah. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran sumbangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh banding sumbangan peubah sebagai bahan mentahnya.</p>
+  <p>Menjelaskan konsep partisi variasi saat penjelas berkorelasi.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menuntut jumlah sumbangan tambahan selalu tepat sama dengan R<sup>2</sup> total.</p>
   </details>
 
   <details>
@@ -3692,41 +2884,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran sumbangan secara tepat dalam rangkaian menaksir sumbangan peubah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kewajaran sumbangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan koefisien regresi terstandar (beta*) untuk membandingkan skala pengaruh secara bebas satuan (Kutner et al., 2005, Bab 7).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran sumbangan dalam menaksir sumbangan peubah</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Rumus b_j* = b_j * (s_xj / s_y)</li>
+    <li>Tafsiran dalam satuan simpangan baku</li>
+    <li>Keterbatasan b_j* saat sampel berubah atau ada kolinearitas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kewajaran sumbangan, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (memeriksa kewajaran sumbangan) diurai lebih dulu, sebab kekeliruan pada menaksir sumbangan peubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p><em>Koefisien terstandar</em> b<sub>j</sub>* = b<sub>j</sub> &middot; (s<sub>xj</sub> / s<sub>y</sub>) menyatakan seberapa banyak simpangan baku Y berubah ketika X<sub>j</sub> naik 1 simpangan baku, dengan peubah lain tetap. Ukuran ini meniadakan perbedaan satuan antar X<sub>j</sub>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kewajaran sumbangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kewajaran sumbangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan koefisien terstandar hanya untuk membandingkan di dalam dataset yang sama, bukan antar penelitian dengan sebaran berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir sumbangan peubah yang memuat memeriksa kewajaran sumbangan: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada memeriksa kewajaran sumbangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kewajaran sumbangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kewajaran sumbangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika s<sub>y</sub> = 10, b<sub>1</sub> = 2,8 (s<sub>x1</sub> = 2,5), dan b<sub>2</sub> = 0,40 (s<sub>x2</sub> = 12,0): maka b<sub>1</sub>* = 2,8 &times; 2,5/10 = 0,70 dan b<sub>2</sub>* = 0,40 &times; 12,0/10 = 0,48. Jadi per 1 simpangan baku, X<sub>1</sub> memberi efek lebih besar. Latihan: bila X<sub>1</sub> diubah satuannya dari jam ke menit, apakah b<sub>1</sub>* berubah? (Kunci: tidak berubah, karena bebas satuan.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir sumbangan peubah. Ruang subbab sebelumnya ("Contoh banding sumbangan peubah") dan subbab berikutnya ("Menyimpulkan sumbangan peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengenalan koefisien terstandar untuk perbandingan bebas satuan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh banding sumbangan peubah" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran sumbangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan sumbangan peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjawab pertanyaan pada Bab 12 subbab A.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan langsung b<sub>1</sub>* dari dua sampel yang memiliki simpangan baku s<sub>x</sub> sangat berbeda.</p>
   </details>
 
   <details>
@@ -3735,41 +2918,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan sumbangan peubah secara tepat dalam rangkaian menaksir sumbangan peubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan sumbangan peubah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyimpulkan peubah mana yang memberi sumbangan unik terbesar sambil mengakui bagian variasi bersama (Weisberg, 2014, Bab 4).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan sumbangan peubah dalam menaksir sumbangan peubah</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pisahkan variasi unik vs variasi bersama</li>
+    <li>Jangan hanya mengandalkan satu ukuran</li>
+    <li>Kaitkan dengan biaya pengumpulan data</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan sumbangan peubah, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (menyimpulkan sumbangan peubah) diurai lebih dulu, sebab kekeliruan pada menaksir sumbangan peubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menilai pentingnya sebuah peubah sebaiknya mempertimbangkan tiga sudut: (1) sumbangan unik &Delta;R<sup>2</sup>, (2) koefisien terstandar |b<sub>j</sub>*|, dan (3) kemudahan/biaya memperoleh data peubah tersebut di dunia nyata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan sumbangan peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan sumbangan peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sebutkan secara jujur bila ada tumpang tindih variasi yang besar antara dua peubah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir sumbangan peubah yang memuat menyimpulkan sumbangan peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada menyimpulkan sumbangan peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan sumbangan peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan sumbangan peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada kasus nilai ujian, jam belajar memiliki sumbangan unik lebih besar (30%) daripada kehadiran (15%), namun variasi bersama sebesar 31% menunjukkan mahasiswa yang rajin hadir juga cenderung belajar lebih lama. Latihan: jika biaya mengukur X<sub>3</sub> sangat mahal namun &Delta;R<sup>2</sup> hanya 0,01, apakah layak dipertahankan? (Kunci: biasanya tidak layak untuk efisiensi operasional.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir sumbangan peubah. Ruang subbab sebelumnya ("Memeriksa kewajaran sumbangan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesimpulan praktis peringkat sumbangan peubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran sumbangan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan sumbangan peubah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung pengambilan keputusan pada Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap satu peubah pasti penyebab utama hanya karena &Delta;R<sup>2</sup>-nya terbesar.</p>
   </details>
 
   <details>
@@ -3778,44 +2952,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir sumbangan peubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mencatat tabel sumbangan peubah yang menyandingkan b_j, b_j*, Delta R^2, dan biaya/kemudahan ukur (Draper &amp; Smith, 1998, Bab 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir sumbangan peubah</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kolom: Peubah, b_j, b_j*, Delta R^2, t_j, p</li>
+    <li>Menuliskan R^2 penuh dan bagian tumpang tindih</li>
+    <li>Catatan praktis</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir sumbangan peubah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menyandingkan keempat indikator dalam satu tabel membuat perbandingan antar peubah transparan bagi pembaca teknis maupun manajerial.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan baris jumlah &Delta;R<sup>2</sup> tidak melebihi R<sup>2</sup> penuh (bila tidak ada penekanan khusus).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: X<sub>1</sub> (b=2,8 | b*=0,70 | &Delta;R<sup>2</sup>=0,30 | t=4,00) | X<sub>2</sub> (b=0,40 | b*=0,48 | &Delta;R<sup>2</sup>=0,15 | t=2,50) | R<sup>2</sup> penuh = 0,76 (tumpang tindih = 0,31). Latihan: jika dua peubah benar-benar tidak berkorelasi (r<sub>12</sub> = 0), berapa nilai bagian tumpang tindih? (Kunci: tepat nol.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir sumbangan peubah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan sumbangan peubah") dan subbab berikutnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format pencatatan peringkat sumbangan peubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan sumbangan peubah" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun model berganda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Melengkapi tabel ringkasan model Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir sumbangan peubah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melaporkan hanya |b<sub>j</sub>| mentah tanpa satuan atau sumbangan tambahan.</p>
   </details>
 
   <details>
@@ -3824,44 +2986,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun model berganda secara tepat dalam rangkaian menaksir sumbangan peubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun model berganda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih menghitung sumbangan tambahan Delta R^2 dan koefisien terstandar dari satu set ringkasan data dua penjelas (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun model berganda dalam menaksir sumbangan peubah</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Hitung Delta R^2 masing-masing peubah</li>
+    <li>Hitung b_1* dan b_2*</li>
+    <li>Tentukan peubah dengan sumbangan unik lebih besar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun model berganda dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — latihan menyusun model berganda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir sumbangan peubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Latihan ini memadukan rumus R<sup>2</sup> bersarang dan pembakuan simpangan baku dalam satu perhitungan ringkas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun model berganda bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun model berganda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa satuan sebelum membagi s<sub>xj</sub> dengan s<sub>y</sub>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir sumbangan peubah diambil kasus yang memuat latihan menyusun model berganda, lalu latihan menyusun model berganda dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun model berganda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun model berganda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Soal: model penuh R<sup>2</sup> = 0,80; X<sub>1</sub> saja 0,55; X<sub>2</sub> saja 0,45. Diketahui s<sub>y</sub>=20, s<sub>x1</sub>=5, s<sub>x2</sub>=4, b<sub>1</sub>=2,0, b<sub>2</sub>=3,0. Hitung &Delta;R<sup>2</sup> dan b* tiap peubah. (Kunci: &Delta;R<sup>2</sup> X<sub>1</sub> = 0,35; &Delta;R<sup>2</sup> X<sub>2</sub> = 0,25. b<sub>1</sub>* = 2,0&times;5/20 = 0,50; b<sub>2</sub>* = 3,0&times;4/20 = 0,60. X<sub>1</sub> unggul pada &Delta;R<sup>2</sup>, sedangkan X<sub>2</sub> sedikit unggul pada b*.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir sumbangan peubah. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan numerik perbandingan sumbangan peubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun model berganda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir sumbangan peubah dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan bahwa dua ukuran sumbangan bisa berbeda peringkat tipis saat data berkorelasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun model berganda, kekeliruan khas pembaca adalah tertukar antara latihan menyusun model berganda dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira b<sub>j</sub>* selalu menghasilkan urutan yang sama persis dengan &Delta;R<sup>2</sup> pada setiap data.</p>
   </details>
 
   <details>
@@ -3870,44 +3020,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian menaksir sumbangan peubah. Pada akhir subbab, pembaca sanggup membedakan memeriksa koefisien parsial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir sumbangan peubah.</p>
+  <p>Memeriksa apakah kolinearitas tinggi membuat nilai sumbangan unik Delta R^2 tampak kecil meski total R^2 besar (Kutner et al., 2005, Bab 7).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam menaksir sumbangan peubah</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sumbangan unik mengecil saat tumpang tindih membesar</li>
+    <li>Membandingkan model dengan dan tanpa pasangan peubah</li>
+    <li>Menandai kebutuhan pemeriksaan VIF</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa koefisien parsial dipahami mengikuti pakem cabang Statistika — metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — memeriksa koefisien parsial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir sumbangan peubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Saat dua peubah sangat berkorelasi (misal r = 0,97), keduanya bisa sama-sama mencatat &Delta;R<sup>2</sup> kecil (misal 0,02) padahal bersama-sama menghasilkan R<sup>2</sup> = 0,85. Ini bukan berarti keduanya tidak penting, melainkan informasi keduanya saling menggantikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa koefisien parsial bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa koefisien parsial dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tafsirkan &Delta;R<sup>2</sup> selalu bersamaan dengan VIF.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir sumbangan peubah diambil kasus yang memuat memeriksa koefisien parsial, lalu memeriksa koefisien parsial dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa koefisien parsial dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa koefisien parsial harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada r<sub>12</sub> = 0,97, variasi bersama bisa mencapai 0,81 sementara sumbangan unik masing-masing hanya 0,02. Latihan: mengapa salah bila kedua peubah itu langsung dianggap tidak berguna? (Kunci: karena jika keduanya dibuang sekaligus, R<sup>2</sup> langsung jatuh dari 0,85 mendekati nol.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir sumbangan peubah. Ruang subbab sebelumnya ("Latihan menyusun model berganda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kewaspadaan terhadap sumbangan unik di bawah kolinearitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun model berganda" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir sumbangan peubah untuk dipakai pada bab berikutnya, "Tabel ringkasan model". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir sumbangan peubah dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperkuat pemahaman Bab 9 dan Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa koefisien parsial, kekeliruan khas pembaca adalah tertukar antara memeriksa koefisien parsial dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpulkan suatu peubah tidak berpengaruh hanya karena &Delta;R<sup>2</sup>-nya kecil saat berpasangan dengan kembarannya.</p>
   </details>
 
 </details>
@@ -3915,7 +3053,7 @@
 <details>
 <summary><h2>Bab 17: Tabel ringkasan model</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui kolom peubah; Kolom koefisien; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel ringkasan model sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyatukan seluruh hasil regresi berganda (koefisien, galat baku, t, p, SK, VIF, ANOVA, R-kuadrat, dan diagnostik) dalam satu tabel ringkasan siap pakai.</p>
 
   <details>
   <summary><h3>A. Kolom peubah</h3></summary>
@@ -3923,41 +3061,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom peubah secara tepat dalam rangkaian tabel ringkasan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom peubah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan daftar baris dan kolom identitas peubah pada tabel ringkasan model berganda (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom peubah dalam tabel ringkasan model</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Baris: Intersep, setiap penjelas X_1 sampai X_p</li>
+    <li>Kolom identitas: Nama peubah, Simbol, Satuan, Rentang data</li>
+    <li>Baris catatan kaki: n, p, df_galat</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom peubah dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — kolom peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel ringkasan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menyertakan kolom satuan dan rentang data langsung di sebelah nama peubah mencegah pembaca salah menafsirkan skala atau melakukan ekstrapolasi di luar batas data latih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom peubah bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom peubah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun baris penjelas berurutan secara logis (prediktor utama terlebih dahulu, lalu pengendali).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel ringkasan model diambil kasus yang memuat kolom peubah, lalu kolom peubah dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom peubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom peubah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh baris identitas: Luas bangunan (X<sub>1</sub> | m<sup>2</sup> | [45; 220]) | Jarak pusat kota (X<sub>2</sub> | km | [1; 18]) | Umur bangunan (X<sub>3</sub> | tahun | [0; 35]). Latihan: mengapa menyertakan rentang data pada tabel ringkasan model sangat membantu pengguna? (Kunci: agar pengguna langsung mengetahui wilayah interpolasi yang sah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel ringkasan model dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom koefisien") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Desain kolom identitas peubah pada tabel ringkasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom peubah meletakkan bekal bagi seluruh rangkaian tabel ringkasan model. Ke depan, hasilnya diteruskan ke "Kolom koefisien", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tabel ringkasan model dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Merangkum kebutuhan pelaporan dari Bab 1 sampai Bab 16.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menulis kode X1, X2, X3 tanpa nama, satuan, atau rentang nilai.</p>
   </details>
 
   <details>
@@ -3966,41 +3095,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom koefisien secara tepat dalam rangkaian tabel ringkasan model. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom koefisien dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menetapkan kolom angka statistik wajib di sebelah setiap baris peubah pada tabel ringkasan model (Kutner et al., 2005, Bab 6).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom koefisien dalam tabel ringkasan model</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kolom: b_j, SE(b_j), t_j, nilai p, SK 95%, VIF</li>
+    <li>Baris footer: F, df, p-F, R^2, R^2_adj, s</li>
+    <li>Status pemeriksaan sisaan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom koefisien dipahami mengikuti pakem cabang Statistika — bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — kolom koefisien — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel ringkasan model. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Gabungan enam kolom statistik per peubah plus satu baris footer kecocokan global memberikan gambaran lengkap tanpa harus membuka berkas keluaran mentah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom koefisien bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom koefisien dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan tanda titik koma pada selang kepercayaan dan pembulatan konsisten 2 sampai 3 angka signifikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel ringkasan model diambil kasus yang memuat kolom koefisien, lalu kolom koefisien dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom koefisien dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom koefisien harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Header standar: Peubah (Satuan) | b<sub>j</sub> | SE | t | p | SK 95% [L; U] | VIF. Catatan kaki: F<sub>p, n-p-1</sub>, p, R<sup>2</sup>, R<sup>2</sup><sub>adj</sub>, s, dan status sisaan. Latihan: kolom mana yang tidak memiliki nilai VIF bermakna? (Kunci: baris Intersep.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ringkasan model. Ruang subbab sebelumnya ("Kolom peubah") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standar kolom statistik tabel ringkasan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom peubah" sebagai bekal masuk; tanpa bekal itu, kolom koefisien kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tabel ringkasan model dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memudahkan audit cepat di Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyembunyikan SE, SK 95%, atau VIF dan hanya mencetak b<sub>j</sub> serta tanda bintang signifikansi.</p>
   </details>
 
   <details>
@@ -4009,41 +3129,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel ringkasan model. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel ringkasan model.</p>
+  <p>Mengisi satu contoh tabel ringkasan model lengkap untuk kasus tiga peubah penjualan ritel (Weisberg, 2014, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel ringkasan model</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pengisian 3 peubah + intersep</li>
+    <li>Footer lengkap ANOVA dan R^2</li>
+    <li>Ringkasan status sisaan dan VIF</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel ringkasan model, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Contoh terisi memberi templat konkret yang dapat langsung digunakan ulang dalam laporan tugas akhir, riset, maupun proyek bisnis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan seluruh angka pada tabel saling konsisten (t = b / SE dan SK simetris di sekitar b).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel ringkasan model diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh (n=32, p=3, df=28): Intersep 10,0 (SE 3,0) | Iklan 2,40 (SE 0,60; t=4,00; p&lt;0,001; SK [1,17; 3,63]; VIF=1,4) | Diskon 1,50 (SE 0,50; t=3,00; p=0,006; SK [0,48; 2,52]; VIF=1,6) | Tenaga 3,10 (SE 1,00; t=3,10; p=0,004; SK [1,05; 5,15]; VIF=1,3). Footer: R<sup>2</sup>=0,78; R<sup>2</sup><sub>adj</sub>=0,756; F<sub>3,28</sub>=33,1; s=4,2. Latihan: cek apakah t<sub>iklan</sub> = 4,00 tepat sama dengan b/SE. (Kunci: ya, 2,40 / 0,60 = 4,00.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ringkasan model. Ruang subbab sebelumnya ("Kolom koefisien") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Templat pengisian lengkap tabel ringkasan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom koefisien" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tabel ringkasan model dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengarah langsung ke kajian kasus Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengisi angka t yang tidak cocok dengan rasio b / SE akibat salah salin baris.</p>
   </details>
 
   <details>
@@ -4052,44 +3163,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel ringkasan model. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memeriksa konsistensi silang seluruh kolom tabel ringkasan model sebelum disertakan dalam laporan akhir (Draper &amp; Smith, 1998, Bab 5).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel ringkasan model</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Cek t_j = b_j / SE(b_j)</li>
+    <li>Cek b_j tepat di tengah SK 95%</li>
+    <li>Cek F = (R^2/p) / ((1 - R^2)/df_galat)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel ringkasan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Tiga pemeriksaan hitung cepat tersebut dapat menangkap sebagian besar kesalahan salin tempel antar perangkat lunak dan dokumen laporan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa pula kesesuaian tanda antara b<sub>j</sub>, t<sub>j</sub>, dan batas SK 95%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel ringkasan model yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada contoh C di atas: cek F = (0,78/3) / (0,22/28) = 0,26 / 0,007857 = 33,09 &approx; 33,1 (cocok). Cek R<sup>2</sup><sub>adj</sub> = 1 - (0,22)(31/28) = 0,7564 (cocok). Latihan: jika p = 0,004 sementara SK 95% tertulis [-1,0; 5,2], kesalahan apa yang terjadi? (Kunci: SK memuat 0 tidak mungkin sejalan dengan p &lt; 0,05 dua arah; ada salah salin angka.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ringkasan model. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa koefisien parsial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur audit konsistensi tabel ringkasan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa koefisien parsial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjamin akurasi laporan akhir Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menerbitkan tabel ringkasan tanpa pernah mengecek konsistensi dualitas SK dan nilai p.</p>
   </details>
 
   <details>
@@ -4098,41 +3197,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa koefisien parsial secara tepat dalam rangkaian tabel ringkasan model. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa koefisien parsial tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyertakan satu catatan ringkas tentang kestabilan koefisien parsial, kolinearitas, dan asumsi sisaan di bawah tabel (Montgomery et al., 2021, Bab 9).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa koefisien parsial dalam tabel ringkasan model</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Status VIF maksimum</li>
+    <li>Status plot sisaan (linearitas, ragam, Q-Q)</li>
+    <li>Status analisis sensitivitas bila ada titik berpengaruh</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa koefisien parsial, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (memeriksa koefisien parsial) diurai lebih dulu, sebab kekeliruan pada tabel ringkasan model umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Satu paragraf pendek tepat di bawah tabel sudah cukup memberi jaminan penuh bahwa angka di dalam tabel telah melewati pemeriksaan diagnostik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa koefisien parsial.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa koefisien parsial, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tuliskan temuan maksimum VIF, nilai sisaan terstandar terbesar, dan ada tidaknya pola grafik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel ringkasan model yang memuat memeriksa koefisien parsial: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada memeriksa koefisien parsial baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa koefisien parsial diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa koefisien parsial, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh catatan: 'Seluruh VIF &le; 1,6 (kolinearitas rendah). Plot sisaan terhadap nilai pas acak dan merata; Q-Q plot mendekati lurus; |e/s| maks = 2,1. Tidak ditemukan titik berpengaruh ekstrem.' Latihan: mengapa catatan tiga kalimat ini sangat menaikkan kepercayaan pembaca? (Kunci: karena membuktikan bahwa seluruh syarat keabsahan inferensi telah diperiksa.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel ringkasan model. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutupan standar tabel ringkasan model.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa koefisien parsial kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel ringkasan model untuk dipakai pada bab berikutnya, "Kajian kasus model penjualan tiga peubah". Pada peta cabang Statistika, pokok ini bertumpu pada pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Persiapan langsung untuk kajian kasus penutup Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Meletakkan tabel penuh angka tanpa satu kalimat pun tentang status diagnostik sisaan.</p>
   </details>
 
 </details>
@@ -4140,7 +3230,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus model penjualan tiga peubah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Regresi Linier Berganda dan Pemilihan Model" (Bidang Matematika, cabang Statistika, kelompok 05. Regresi dan Korelasi). Isi bab bergerak melalui membaca data penjualan; Menyusun model tiga peubah; Menganalisis penjualan; Menyimpulkan model penjualan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus model penjualan tiga peubah sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini memandu kajian kasus utuh model regresi linier berganda penjualan dengan tiga peubah penjelas hingga laporan rekomendasi akhir.</p>
 
   <details>
   <summary><h3>A. Membaca data penjualan</h3></summary>
@@ -4148,41 +3238,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data penjualan secara tepat dalam rangkaian kajian kasus model penjualan tiga peubah. Pada akhir subbab, pembaca sanggup membedakan membaca data penjualan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus model penjualan tiga peubah.</p>
+  <p>Membaca konteks bisnis, satuan, rentang data, dan tujuan keputusan pada studi kasus penjualan tiga peubah (Montgomery et al., 2021, Bab 3).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data penjualan dalam kajian kasus model penjualan tiga peubah</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>n = 34 gerai ritel</li>
+    <li>Y = penjualan bulanan (juta rupiah)</li>
+    <li>X_1 = biaya iklan (juta), X_2 = jumlah staf (orang), X_3 = luas gerai (m^2)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data penjualan sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (membaca data penjualan) diurai lebih dulu, sebab kekeliruan pada kajian kasus model penjualan tiga peubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kasus penutup menganalisis n = 34 gerai ritel serupa. Peubah respon Y adalah penjualan bulanan (juta rupiah) dengan kandidat X<sub>1</sub> = biaya iklan (rentang 2 sampai 12 juta), X<sub>2</sub> = jumlah staf (rentang 4 sampai 15 orang), dan X<sub>3</sub> = luas gerai (rentang 60 sampai 240 m<sup>2</sup>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data penjualan diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data penjualan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat derajat bebas galat model penuh df = 34 - 3 - 1 = 30 dan periksa potensi kolinearitas antara jumlah staf dan luas gerai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data penjualan dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada membaca data penjualan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data penjualan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data penjualan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Gerai yang lebih luas biasanya juga mempekerjakan lebih banyak staf, sehingga kolinearitas antara X<sub>2</sub> dan X<sub>3</sub> wajar untuk diperiksa sejak awal. Latihan: mengapa penting memastikan seluruh 34 gerai berada dalam kategori produk serupa? (Kunci: agar variasi penjualan tidak tercampur oleh perbedaan jenis bisnis gerai.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus model penjualan tiga peubah. Ruang subbab berikutnya ("Menyusun model tiga peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tahap pemahaman data kasus penjualan tiga peubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data penjualan meletakkan bekal bagi seluruh rangkaian kajian kasus model penjualan tiga peubah. Ke depan, hasilnya diteruskan ke "Menyusun model tiga peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data penjualan sebagai bahan mentahnya.</p>
+  <p>Menyatukan seluruh materi Buku 21 Bab 1 sampai Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur gerai kecil dan hypermarket besar dalam satu model linier sederhana tanpa indikator kategori.</p>
   </details>
 
   <details>
@@ -4191,44 +3272,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun model tiga peubah secara tepat dalam rangkaian kajian kasus model penjualan tiga peubah. Pada akhir subbab, pembaca sanggup membedakan menyusun model tiga peubah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus model penjualan tiga peubah.</p>
+  <p>Menulis model populasi dan notasi matriks rancangan serta mengevaluasi hasil taksiran model penuh tiga peubah (Kutner et al., 2005, Bab 6).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun model tiga peubah dalam kajian kasus model penjualan tiga peubah</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Model Y = beta_0 + beta_1 X_1 + beta_2 X_2 + beta_3 X_3 + epsilon</li>
+    <li>Matriks X berukuran 34 x 4</li>
+    <li>Evaluasi b_j, SE, t, p, dan VIF</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun model tiga peubah, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (menyusun model tiga peubah) diurai lebih dulu, sebab kekeliruan pada kajian kasus model penjualan tiga peubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Taksiran model penuh (df = 30, t<sub>0,025;30</sub> = 2,042): &ycirc; = 18,0 + 3,20x<sub>1</sub> + 2,50x<sub>2</sub> + 0,12x<sub>3</sub>. Nilai SE masing-masing: SE(b<sub>1</sub>)=0,64 (t=5,00; p&lt;0,001; VIF=1,2), SE(b<sub>2</sub>)=1,00 (t=2,50; p=0,018; VIF=2,9), SE(b<sub>3</sub>)=0,08 (t=1,50; p=0,144; VIF=2,8). Nilai R<sup>2</sup> = 0,810; R<sup>2</sup><sub>adj</sub> = 0,791; s = 6,4 juta.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun model tiga peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun model tiga peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun hasil ke dalam tabel ringkasan model format Bab 17 dan cek konsistensi F dari R<sup>2</sup>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus model penjualan tiga peubah yang memuat menyusun model tiga peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada menyusun model tiga peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun model tiga peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun model tiga peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Cek F simultan = (0,810/3) / (0,190/30) = 0,270 / 0,006333 = 42,63 (p &lt; 0,001). Model keseluruhan sangat signifikan dan seluruh VIF di bawah 3,0. Latihan: mengapa X<sub>3</sub> (luas gerai) gagal signifikan (p = 0,144) pada model penuh? (Kunci: kemungkinan besar karena variasi luas sebagian sudah diwakili oleh jumlah staf X<sub>2</sub>.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus model penjualan tiga peubah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data penjualan") dan subbab berikutnya ("Menganalisis penjualan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Evaluasi model penuh tiga peubah penjualan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data penjualan" sebagai bekal masuk; tanpa bekal itu, menyusun model tiga peubah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menganalisis penjualan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan Bab 2, Bab 5, Bab 6, Bab 8, dan Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun model tiga peubah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan luas gerai sama sekali tidak berkaitan dengan penjualan tanpa memeriksa hubungannya bersama jumlah staf.</p>
   </details>
 
   <details>
@@ -4237,41 +3306,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis penjualan secara tepat dalam rangkaian kajian kasus model penjualan tiga peubah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menganalisis penjualan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan model penuh tiga peubah dengan kandidat model ringkas dua peubah serta memeriksa sisaan (Weisberg, 2014, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menganalisis penjualan dalam kajian kasus model penjualan tiga peubah</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Evaluasi eliminasi X_3 (p = 0,144)</li>
+    <li>Bandingkan R^2, R^2_adj, s, dan VIF kedua model</li>
+    <li>Verifikasi plot sisaan dan prediksi satu gerai baru</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menganalisis penjualan dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Unsur istilah yang menyusunnya (menganalisis penjualan) diurai lebih dulu, sebab kekeliruan pada kajian kasus model penjualan tiga peubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setelah mengeluarkan X<sub>3</sub>, model dua peubah (df = 31) menghasilkan: &ycirc; = 22,5 + 3,25x<sub>1</sub> + 3,40x<sub>2</sub>, R<sup>2</sup> = 0,796, R<sup>2</sup><sub>adj</sub> = 0,783, s = 6,5 juta, VIF = 1,18. Selisih R<sup>2</sup><sub>adj</sub> hanya 0,008 (0,791 vs 0,783) dan s hanya berbeda 0,1 juta.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menganalisis penjualan bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menganalisis penjualan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Evaluasi pertukaran antara ketepatan tipis (+0,008 R<sup>2</sup><sub>adj</sub>) dan kesederhanaan model 2 peubah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus model penjualan tiga peubah diambil kasus yang memuat menganalisis penjualan, lalu menganalisis penjualan dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menganalisis penjualan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menganalisis penjualan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Koefisien b<sub>1</sub> (iklan) hampir tidak berubah (3,20 menjadi 3,25), menandakan kestabilan tinggi. Koefisien b<sub>2</sub> (staf) naik dari 2,50 menjadi 3,40 karena kini juga menyerap sebagian efek ukuran gerai. Latihan: prediksi penjualan gerai baru dengan iklan Rp6 juta dan 8 staf menurut model 2 peubah. (Kunci: 22,5 + 3,25(6) + 3,40(8) = 22,5 + 19,5 + 27,2 = 69,2 juta rupiah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus model penjualan tiga peubah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun model tiga peubah") dan subbab berikutnya ("Menyimpulkan model penjualan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis perbandingan model dan pemeriksaan stabilitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun model tiga peubah" sebagai bekal masuk; tanpa bekal itu, menganalisis penjualan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan model penjualan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kajian kasus model penjualan tiga peubah dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan Bab 10 (seleksi peubah) dan Bab 16 (sumbangan peubah).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memilih model tanpa membandingkan pergeseran koefisien b<sub>2</sub> dan nilai s.</p>
   </details>
 
   <details>
@@ -4280,41 +3340,32 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan model penjualan secara tepat dalam rangkaian kajian kasus model penjualan tiga peubah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan model penjualan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memilih dan menyimpulkan model akhir penjualan berdasarkan prinsip parsimoni, ketepatan, dan kewajaran operasional (Draper &amp; Smith, 1998, Bab 15).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan model penjualan dalam kajian kasus model penjualan tiga peubah</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pilihan model ringkas 2 peubah vs 3 peubah disertai alasan</li>
+    <li>Tafsiran parsial dengan satuan juta rupiah</li>
+    <li>Batas rentang interpolasi dan kehati-hatian kausal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan model penjualan sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (menyimpulkan model penjualan) diurai lebih dulu, sebab kekeliruan pada kajian kasus model penjualan tiga peubah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika tujuan operasional adalah perencanaan bulanan gerai eksisting (di mana luas gerai jarang berubah), model dua peubah (biaya iklan dan jumlah staf) lebih praktis, lebih ringkas, dan memiliki VIF sangat rendah (1,18), dengan kehilangan daya jelas sangat kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan model penjualan diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan model penjualan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jelaskan secara eksplisit bahwa dalam model 2 peubah, koefisien jumlah staf ikut mewakili kapasitas fisik gerai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan model penjualan dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada menyimpulkan model penjualan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan model penjualan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan model penjualan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kesimpulan: setiap tambahan Rp1 juta iklan berkaitan dengan kenaikan rata-rata penjualan Rp3,25 juta (dengan jumlah staf tetap), sedangkan tiap tambahan 1 staf (bersama skala gerai terkait) berkaitan dengan Rp3,40 juta. Model berlaku pada rentang iklan 2 sampai 12 juta dan staf 4 sampai 15 orang. Latihan: kapan model tiga peubah tetap lebih baik dilaporkan? (Kunci: saat ingin merencanakan pembangunan gerai baru di mana keputusan luas gerai dan jumlah staf ditentukan terpisah.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus model penjualan tiga peubah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganalisis penjualan") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengambilan keputusan model akhir yang kontekstual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis penjualan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan model penjualan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan model penjualan sebagai bahan mentahnya.</p>
+  <p>Memadukan evaluasi statistik dan kebutuhan bisnis nyata.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap hanya ada satu jawaban benar mutlak tanpa mempertimbangkan tujuan pemakaian model.</p>
   </details>
 
   <details>
@@ -4323,44 +3374,43 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus model penjualan tiga peubah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun laporan eksekutif lengkap satu halaman beserta lampiran tabel model dan jembatan ke topik lanjutan Buku 29 (Montgomery et al., 2021, Bab 10).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus model penjualan tiga peubah</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Ringkasan eksekutif keputusan utama</li>
+    <li>Tabel ringkasan model (2 dan 3 peubah) + status sisaan</li>
+    <li>Keterbatasan dan transisi ke model lanjutan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus model penjualan tiga peubah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Laporan penutup memuat empat blok ringkas: (1) tujuan dan ruang lingkup 34 gerai, (2) perbandingan model 3 peubah vs 2 peubah, (3) bukti diagnostik sisaan dan VIF, dan (4) rekomendasi alokasi iklan/staf beserta batas rentang interpolasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tutup laporan dengan catatan bahwa untuk respon biner (misal gerai mencapai target ya/tidak) atau data cacah (jumlah transaksi), gunakan model linier terumumkan pada Buku 29.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus model penjualan tiga peubah yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Struktur akhir: Ringkasan Eksekutif | Tabel Perbandingan Model | Bukti Diagnostik (VIF &le; 2,9; sisaan acak; Q-Q normal; |e/s| maks 2,2) | Rekomendasi &amp; Batasan | Catatan Tindak Lanjut (eksperimen A/B iklan untuk menguji kausalitas). Latihan: mengapa saran uji A/B iklan bernilai tambah di akhir laporan? (Kunci: karena regresi data observasional hanya membuktikan asosiasi, bukan sebab-akibat pasti.)</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus model penjualan tiga peubah. Ruang subbab sebelumnya ("Menyimpulkan model penjualan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup lengkap kajian kasus dan seluruh Buku 21.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan model penjualan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Regresi dan Korelasi. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup rangkaian regresi linier (Buku 19 sampai 21) dan mengantar ke model lanjutan (Buku 29).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penduga tak bias, efisien, konsisten, dan cukup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menutup laporan penjualan tanpa menyebut batasan observasional dan rentang data sah.</p>
   </details>
 
+</details>
+
+<details>
+<summary><h2>Daftar Pustaka</h2></summary>
+<ul>
+  <li>Draper, N. R., &amp; Smith, H. (1998). <em>Applied Regression Analysis</em> (ed. ke-3). John Wiley &amp; Sons. <a href="https://www.wiley.com/en-ca/Applied+Regression+Analysis,+3rd+Edition-p-9780471170822">https://www.wiley.com/en-ca/Applied+Regression+Analysis,+3rd+Edition-p-9780471170822</a></li>
+  <li>Kutner, M. H., Nachtsheim, C. J., Neter, J., &amp; Li, W. (2005). <em>Applied Linear Statistical Models</em> (ed. ke-5). McGraw-Hill/Irwin. <a href="https://books.google.com/books/about/Applied_Linear_Statistical_Models.html?hl=id&amp;id=0xqCAAAACAAJ">https://books.google.com/books/about/Applied_Linear_Statistical_Models.html?hl=id&amp;id=0xqCAAAACAAJ</a></li>
+  <li>Montgomery, D. C., Peck, E. A., &amp; Vining, G. G. (2021). <em>Introduction to Linear Regression Analysis</em> (ed. ke-6). John Wiley &amp; Sons. <a href="https://www.wiley.com/en-jp/Introduction+to+Linear+Regression+Analysis%2C+6th+Edition-p-9781119578727">https://www.wiley.com/en-jp/Introduction+to+Linear+Regression+Analysis%2C+6th+Edition-p-9781119578727</a></li>
+  <li>Wackerly, D. D., Mendenhall, W., &amp; Scheaffer, R. L. (2008). <em>Mathematical Statistics with Applications</em> (ed. ke-7). Cengage Learning. <a href="https://www.cengage.com/c/mathematical-statistics-with-applications-7e-wackerly-mendenhall-scheaffer/9780495110811">https://www.cengage.com/c/mathematical-statistics-with-applications-7e-wackerly-mendenhall-scheaffer/9780495110811</a></li>
+  <li>Weisberg, S. (2014). <em>Applied Linear Regression</em> (ed. ke-4). John Wiley &amp; Sons. <a href="https://www.wiley.com/en-us/shop/general-introductory-statistics/applied-linear-regression-4th-edition-p-9781118386088">https://www.wiley.com/en-us/shop/general-introductory-statistics/applied-linear-regression-4th-edition-p-9781118386088</a></li>
+</ul>
 </details>
