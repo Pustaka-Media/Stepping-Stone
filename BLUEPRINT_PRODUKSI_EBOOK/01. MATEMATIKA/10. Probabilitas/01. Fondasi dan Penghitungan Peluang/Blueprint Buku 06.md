@@ -1130,7 +1130,7 @@
   <h4>Poin bahasan</h4><p>Aproksimasi eksponensial selalu sedikit <em>meremehkan</em> nilai eksak karena $1-x\le e^{-x}$.</p>
   <h4>Definisi &amp; notasi</h4><p>Ketidaksamaan $1-x\le e^{-x}$ untuk semua $x\in\mathbb{R}$ memastikan $1-e^{-\binom{n}{2}/D}$ menjadi batas bawah dari nilai eksak (Blitzstein &amp; Hwang, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung selisih $\Delta = P_{\text{eksak}} - P_{\text{eksp}}$ pada tiap $n$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $n=10$, selisih $+0{,}09$ poin persen ($11{,}69\%$ vs $11{,}60\%$); untuk $n=20$, $+0{,}56$ poin persen; untuk $n=30$, $+1{,}00$ poin persen ($70{,}63\%$ vs $69{,}63\%$); untuk $n=50$, $+0{,}48$ poin persen ($97{,}04\%$ vs $96{,}56\%$). Latihan: jelaskan mengapa selisih mengecil lagi saat $n=50$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk $n=10$, selisih $+0{,}09$ poin persen ($11{,}69\%$ vs $11{,}60\%$); untuk $n=20$, $+0{,}56$ poin persen; untuk $n=30$, $+1{,}00$ poin persen ($70{,}63\%$ vs $69{,}63\%$); untuk $n=50$, $+0{,}53$ poin persen ($97{,}04\%$ vs $96{,}51\%$). Latihan: jelaskan mengapa selisih mengecil lagi saat $n=50$.</p>
   <h4>Batas Cakupan</h4><p>Evaluasi numerik dasar.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan akurasi rumus cepat Bab 6.C.</p>
   <h4>Kesalahan umum</h4><p>Menganggap aproksimasi eksponensial melebih-lebihkan peluang bentrokan.</p>
@@ -1267,7 +1267,7 @@
   <p><strong>Catatan:</strong> Membangun peta kasar dari $10^{-1}$ hingga $10^{-6}$ agar pembaca punya rasa skala.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengaitkan lima orde besaran peluang dengan contoh fisik yang akrab.</p>
-  <h4>Poin bahasan</h4><p>Skala: $10^{-1}$ ($1$ dadu genap/kurang dari 2), $10^{-2}$ ($1\%$), $10^{-3}$ ($3$ dadu mata 6 hampir $0{,}0046$), $10^{-6}$ ($20$ koin angka semua $1/1.048.576$).</p>
+  <h4>Poin bahasan</h4><p>Skala: $10^{-1}$ (menebak $1$ digit acak dari $0$–$9$, $1/10 = 10\%$), $10^{-2}$ ($1\%$), $10^{-3}$ ($3$ dadu mata 6 hampir $0{,}0046$), $10^{-6}$ ($20$ koin angka semua $1/1.048.576$).</p>
   <h4>Definisi &amp; notasi</h4><p>Kalibrasi skala logaritmik membantu mencegah penyamarataan semua peluang kecil menjadi "sama-sama mustahil" (Kahneman, 2011).</p>
   <h4>Rumus &amp; prosedur</h4><p>Konversi setiap peluang kecil ke bentuk "$1$ dalam $M$" dengan $M=1/p$.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: $20$ lemparan koin berturut-turut angka memiliki peluang $1/2^{20}=1/1.048.576$ (skala $1$ dalam sejuta), jauh lebih besar dari $30$ lemparan berturut-turut angka ($1$ dalam semiliar). Latihan: ubah $p=0{,}0004$ menjadi bentuk "$1$ dalam $M$".</p>
