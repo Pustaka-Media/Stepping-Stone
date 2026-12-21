@@ -6,7 +6,7 @@
 <p><strong>Catatan:</strong> Menetapkan batas cakupan Buku 08 terhadap Buku 07 dan 09–11, laju frame produksi, spektrum gaya karakter, serta tata kelola aset rigged.</p>
 <details>
 <summary><h3>A. Peta Cakupan Walk Cycle dan Facial terhadap Buku Terkait</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memisahkan fokus animasi karakter (lokomosi, idle, akting, wajah, lip sync) dari rigging dasar, simulasi fisika, mocap, dan rendering.</p>
+<p><strong>Catatan:</strong> Pemisahan fokus animasi karakter (lokomosi, idle, akting, wajah, lip sync) dari rigging dasar, simulasi fisika, mocap, dan rendering.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memisahkan fokus animasi karakter (lokomosi, idle, akting, wajah, lip sync) dari rigging dasar, simulasi fisika, mocap, dan rendering.</p>
 <h4>Poin bahasan</h4><ul><li>Buku 08 berfokus penuh pada menghidupkan karakter yang sudah ter-rig: walk/run cycle, idle, transisi, facial animation, FACS, dan lip sync di Blender maupun Maya.</li><li>Menghemat waktu revisi lintas divisi dengan mencegah animator mengedit geometri/skinning dasar secara liar di dalam file shot.</li></ul>
@@ -19,7 +19,7 @@
 </details>
 <details>
 <summary><h3>B. Laju Frame (FPS), Tempo Akting, dan Anggaran Klip</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menentukan FPS standar film, iklan, dan game serta menghitung jumlah frame siklus dari durasi target.</p>
+<p><strong>Catatan:</strong> Penentuan FPS standar film, iklan, dan game serta menghitung jumlah frame siklus dari durasi target.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menentukan FPS standar film, iklan, dan game serta menghitung jumlah frame siklus dari durasi target.</p>
 <h4>Poin bahasan</h4><ul><li>Laju frame mengontrol resolusi waktu gerak; pemilihan 24, 30, atau 60 FPS memengaruhi jumlah frame <em>blocking</em> dan ukuran berkas runtime.</li><li>Memastikan tempo langkah seragam ketika tim animator berkolaborasi lintas target media (cutscene film 24 FPS vs gameplay 60 FPS).</li></ul>
@@ -32,7 +32,7 @@
 </details>
 <details>
 <summary><h3>C. Spektrum Gaya: Realistis, Stylized, dan Kartun</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyesuaikan amplitudo pose, timing, dan deformasi antara gaya realistis, stylized, dan kartun klasik.</p>
+<p><strong>Catatan:</strong> Penyesuaian amplitudo pose, timing, dan deformasi antara gaya realistis, stylized, dan kartun klasik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyesuaikan amplitudo pose, timing, dan deformasi antara gaya realistis, stylized, dan kartun klasik.</p>
 <h4>Poin bahasan</h4><ul><li>Keberhasilan karakter bergantung pada konsistensi gaya: <em>overshoot</em> dan <em>squash-and-stretch</em> besar cocok di kartun tetapi terasa aneh di drama realistis.</li><li>Menjaga kesatuan visual antar-animator dalam produksi seri atau game indie multi-karakter.</li></ul>
@@ -45,7 +45,7 @@
 </details>
 <details>
 <summary><h3>D. Persiapan Aset Rigged dari Buku 07 di Blender dan Maya</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memeriksa kelayakan rig melalui sistem referensi/linking dan tes rentang gerak (<em>ROM test</em>) sebelum animasi dimulai.</p>
+<p><strong>Catatan:</strong> Pemeriksaan kelayakan rig melalui sistem referensi/linking dan tes rentang gerak (<em>ROM test</em>) sebelum animasi dimulai.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memeriksa kelayakan rig melalui sistem referensi/linking dan tes rentang gerak (<em>ROM test</em>) sebelum animasi dimulai.</p>
 <h4>Poin bahasan</h4><ul><li>File animasi wajib memisahkan rig sumber (referenced/linked) dari kunci gerak agar pembaruan rig tidak merusak pekerjaan animator.</li><li>Mencegah kerusakan permanen akibat mengedit mesh atau rig langsung di dalam puluhan file shot berbeda.</li></ul>
@@ -58,7 +58,7 @@
 </details>
 <details>
 <summary><h3>E. Penamaan Klip, Versi, dan Struktur Berkas Animasi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menerapkan konvensi penamaan klip dan folder agar integrasi ke state machine engine serta review tim bebas konflik.</p>
+<p><strong>Catatan:</strong> Penerapan konvensi penamaan klip dan folder agar integrasi ke state machine engine serta review tim bebas konflik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan konvensi penamaan klip dan folder agar integrasi ke state machine engine serta review tim bebas konflik.</p>
 <h4>Poin bahasan</h4><ul><li>Struktur nama yang konsisten mempercepat pelacakan revisi, otomatisasi skrip ekspor, dan pemetaan <em>state</em> di Unity/Unreal.</li><li>Memudahkan pipeline CI/CD ekspor glTF/FBX otomatis tanpa salah menimpa klip produksi.</li></ul>
@@ -75,7 +75,7 @@
 <p><strong>Catatan:</strong> Membahas prinsip klasik penguat daya hidup karakter 3D: konservasi volume, antisipasi, follow-through, kejelasan siluet, dan kontras tempo.</p>
 <details>
 <summary><h3>A. Konservasi Volume pada Squash &amp; Stretch 3D</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menjaga volume karakter tetap konstan saat mengalami pemipihan atau peregangan di sumbu vertikal.</p>
+<p><strong>Catatan:</strong> Penjagaan volume karakter tetap konstan saat mengalami pemipihan atau peregangan di sumbu vertikal.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjaga volume karakter tetap konstan saat mengalami pemipihan atau peregangan di sumbu vertikal.</p>
 <h4>Poin bahasan</h4><ul><li>Berbeda dari gambar 2D bebas, model 3D akan tampak mengembang atau mengempis tidak wajar jika skala sumbu tidak saling mengkompensasi.</li><li>Memberi kesan elastisitas otot dan bobot pada <em>down pose</em> lari, lompat kartun, dan <em>recoil</em> pukulan.</li></ul>
@@ -88,7 +88,7 @@
 </details>
 <details>
 <summary><h3>B. Antisipasi dan Pelepasan Energi Gerak</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa membangun gerak persiapan berlawanan arah (<em>anticipation</em>) sebelum aksi utama agar gerakan mudah dibaca penonton.</p>
+<p><strong>Catatan:</strong> Pembangunan gerak persiapan berlawanan arah (<em>anticipation</em>) sebelum aksi utama agar gerakan mudah dibaca penonton.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membangun gerak persiapan berlawanan arah (<em>anticipation</em>) sebelum aksi utama agar gerakan mudah dibaca penonton.</p>
 <h4>Poin bahasan</h4><ul><li>Gerak tanpa antisipasi terasa mendadak dan kehilangan kekuatan; antisipasi mengarahkan mata penonton ke arah aksi berikutnya.</li><li>Sangat vital pada serangan game agar pemain memiliki jendela baca (<em>telegraphing</em>) sebelum menerima kerusakan.</li></ul>
@@ -101,7 +101,7 @@
 </details>
 <details>
 <summary><h3>C. Follow-Through dan Overlapping Action pada Anggota Tubuh</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menghilangkan kesan kaku robotik dengan memberi jeda waktu (<em>phase offset</em>) pada bagian tubuh yang mengikuti gerak inti.</p>
+<p><strong>Catatan:</strong> Penghilangan kesan kaku robotik dengan memberi jeda waktu (<em>phase offset</em>) pada bagian tubuh yang mengikuti gerak inti.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghilangkan kesan kaku robotik dengan memberi jeda waktu (<em>phase offset</em>) pada bagian tubuh yang mengikuti gerak inti.</p>
 <h4>Poin bahasan</h4><ul><li>Bagian tubuh tidak pernah berhenti serentak; pinggul bergerak lebih dulu, disusul dada, bahu, lengan atas, lengan bawah, tangan, hingga aksesori.</li><li>Membuat gerak tampak memiliki massa, kelenturan otot, dan kelembaman alami.</li></ul>
@@ -114,7 +114,7 @@
 </details>
 <details>
 <summary><h3>D. Kejelasan Silhouette dan Line of Action dari Kamera Utama</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menguji pose kunci dalam siluet hitam solid dan garis aksi (<em>line of action</em>) agar maksud karakter terbaca seketika.</p>
+<p><strong>Catatan:</strong> Pengujian pose kunci dalam siluet hitam solid dan garis aksi (<em>line of action</em>) agar maksud karakter terbaca seketika.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguji pose kunci dalam siluet hitam solid dan garis aksi (<em>line of action</em>) agar maksud karakter terbaca seketika.</p>
 <h4>Poin bahasan</h4><ul><li>Pose yang tampak keren dari sudut kerja bebas (<em>perspective viewport</em>) bisa tampak membingungkan bila dilihat dari kamera penonton.</li><li>Meningkatkan keterbacaan visual <em>gameplay</em> dan kejelasan penceritaan emosional film dalam kurang dari 0,5 detik.</li></ul>
@@ -127,7 +127,7 @@
 </details>
 <details>
 <summary><h3>E. Moving Hold, Stagger, dan Kontras Tempo</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menjaga karakter tetap hidup saat berhenti (<em>moving hold</em>) dan menghindari ritme gerak yang datar dan monoton.</p>
+<p><strong>Catatan:</strong> Penjagaan karakter tetap hidup saat berhenti (<em>moving hold</em>) dan menghindari ritme gerak yang datar dan monoton.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjaga karakter tetap hidup saat berhenti (<em>moving hold</em>) dan menghindari ritme gerak yang datar dan monoton.</p>
 <h4>Poin bahasan</h4><ul><li>Pause yang benar-benar beku selama lebih dari 8–10 frame membuat karakter 3D terlihat mati seperti patung (<em>freezing</em>).</li><li>Menciptakan <em>comic timing</em> tajam di iklan dan kedalaman emosional dramatis pada adegan dialog.</li></ul>
@@ -144,7 +144,7 @@
 <p><strong>Catatan:</strong> Membedah anatomi empat pose kunci Richard Williams, mekanika roll kaki anti-sliding, counter-rotation bahu, jalur figure-eight panggul, dan audit loop.</p>
 <details>
 <summary><h3>A. Anatomi Empat Pose Kunci: Contact, Down, Passing, dan Up</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyusun empat pose utama pada setengah siklus langkah (satu langkah tunggal) untuk mendapatkan ritme jalan yang kokoh.</p>
+<p><strong>Catatan:</strong> Penyusunan empat pose utama pada setengah siklus langkah (satu langkah tunggal) untuk mendapatkan ritme jalan yang kokoh.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun empat pose utama pada setengah siklus langkah (satu langkah tunggal) untuk mendapatkan ritme jalan yang kokoh.</p>
 <h4>Poin bahasan</h4><ul><li>Empat pose kunci Richard Williams membentuk kerangka universal seluruh variasi walk cycle manusia maupun karakter bipedal.</li><li>Menjadi standar baku pembuatan klip lokomosi pertama dalam seluruh portofolio animator karakter.</li></ul>
@@ -157,7 +157,7 @@
 </details>
 <details>
 <summary><h3>B. Ketinggian Panggul, Roll Kaki, dan Pencegahan Foot Sliding</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengontrol transisi <em>heel-strike → flat → ball-roll → toe-off</em> dengan kurva linear pada fase kontak agar telapak bebas selip.</p>
+<p><strong>Catatan:</strong> Pengontrolan transisi <em>heel-strike → flat → ball-roll → toe-off</em> dengan kurva linear pada fase kontak agar telapak bebas selip.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengontrol transisi <em>heel-strike → flat → ball-roll → toe-off</em> dengan kurva linear pada fase kontak agar telapak bebas selip.</p>
 <h4>Poin bahasan</h4><ul><li>Foot sliding adalah cacat paling mudah terdeteksi penonton; penyebab utamanya adalah kurva interpolasi <code>Bezier</code> melengkung saat kaki menempel di lantai.</li><li>Menjaga karakter terasa menapak berat di tanah pada <em>gameplay</em> dan bebas efek 'berjalan di atas es'.</li></ul>
@@ -170,7 +170,7 @@
 </details>
 <details>
 <summary><h3>C. Ayunan Lengan, Counter-Rotation Bahu, dan Torsi Tulang Belakang</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menerapkan rotasi berlawanan (<em>contra-rotation</em>) antara panggul dan bahu agar keseimbangan sudut tubuh tetap terjaga.</p>
+<p><strong>Catatan:</strong> Penerapan rotasi berlawanan (<em>contra-rotation</em>) antara panggul dan bahu agar keseimbangan sudut tubuh tetap terjaga.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan rotasi berlawanan (<em>contra-rotation</em>) antara panggul dan bahu agar keseimbangan sudut tubuh tetap terjaga.</p>
 <h4>Poin bahasan</h4><ul><li>Saat kaki kanan maju membawa sisi kanan panggul ke depan, bahu kanan secara alami berputar ke belakang untuk menetralkan momentum sudut.</li><li>Menghasilkan jalan manusiawi yang rileks; absennya <em>counter-rotation</em> langsung membuat karakter tampak kaku atau sedang baris-berbaris.</li></ul>
@@ -183,7 +183,7 @@
 </details>
 <details>
 <summary><h3>D. Jalur Arc Panggul (Figure-Eight) dan Pergeseran Berat Lateral</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa membentuk jalur ayunan angka delapan (<em>figure-eight</em>) panggul yang menggabungkan translasi vertikal (bob) dan lateral (sway).</p>
+<p><strong>Catatan:</strong> Pembentukan jalur ayunan angka delapan (<em>figure-eight</em>) panggul yang menggabungkan translasi vertikal (bob) dan lateral (sway).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membentuk jalur ayunan angka delapan (<em>figure-eight</em>) panggul yang menggabungkan translasi vertikal (bob) dan lateral (sway).</p>
 <h4>Poin bahasan</h4><ul><li>Berat badan tidak boleh menggantung di garis tengah kosong; panggul wajib bergeser ke atas kaki tumpu setiap kali salah satu kaki terangkat.</li><li>Menghindari kesan karakter meluncur di atas rel kereta yang lurus dan tidak punya perpindahan beban.</li></ul>
@@ -196,7 +196,7 @@
 </details>
 <details>
 <summary><h3>E. Audit Loop Walk Cycle dengan Copy-Mirror Pose dan Pre/Post Infinity</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memastikan sambungan akhir-ke-awal siklus mulus tanpa sentakan kecepatan (<em>pop/hitch</em>) menggunakan ekstensi kurva periodik.</p>
+<p><strong>Catatan:</strong> Pemastian sambungan akhir-ke-awal siklus mulus tanpa sentakan kecepatan (<em>pop/hitch</em>) menggunakan ekstensi kurva periodik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memastikan sambungan akhir-ke-awal siklus mulus tanpa sentakan kecepatan (<em>pop/hitch</em>) menggunakan ekstensi kurva periodik.</p>
 <h4>Poin bahasan</h4><ul><li>Loop yang tampak rapi pada frame 1–24 sering menyentak di frame 24→1 karena kemiringan tangen ujung tidak sejajar.</li><li>Menghilangkan <em>stutter</em> periodik yang sangat mengganggu pada karakter pemain yang berjalan terus-menerus.</li></ul>
@@ -213,7 +213,7 @@
 <p><strong>Catatan:</strong> Membahas modifikasi timing/spacing untuk berat badan, bahasa tubuh emosi, asimetri/pincang, perbandingan in-place vs root motion, serta navigasi medan.</p>
 <details>
 <summary><h3>A. Memodifikasi Timing dan Spacing untuk Berat Badan Berbeda</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengubah karakter massa (ringan, normal, berat/raksasa) melalui durasi siklus, waktu kontak ganda, dan kedalaman <em>down pose</em>.</p>
+<p><strong>Catatan:</strong> Pengubahan karakter massa (ringan, normal, berat/raksasa) melalui durasi siklus, waktu kontak ganda, dan kedalaman <em>down pose</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengubah karakter massa (ringan, normal, berat/raksasa) melalui durasi siklus, waktu kontak ganda, dan kedalaman <em>down pose</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Massa besar menghasilkan kelembaman tinggi: langkah lebih jarang, telapak lebih lama di tanah, dan tubuh merendah lebih dalam saat menumpu beban.</li><li>Membuat pemain langsung mengenali bobot musuh (ringan/lincah vs tank/berat) hanya dari pola langkahnya.</li></ul>
@@ -226,7 +226,7 @@
 </details>
 <details>
 <summary><h3>B. Bahasa Tubuh Kepribadian: Percaya Diri, Lelah, dan Mengendap</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menerjemahkan sifat emosional ke dalam parameter konkret: kemiringan tulang belakang, posisi kepala, dan bukaan dada.</p>
+<p><strong>Catatan:</strong> Penerjemahan sifat emosional ke dalam parameter konkret: kemiringan tulang belakang, posisi kepala, dan bukaan dada.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerjemahkan sifat emosional ke dalam parameter konkret: kemiringan tulang belakang, posisi kepala, dan bukaan dada.</p>
 <h4>Poin bahasan</h4><ul><li>Emosi karakter paling jelas terbaca dari postur inti (<em>torso/chest</em>) dan ritme kepala bahkan sebelum penonton melihat ekspresi wajah.</li><li>Menghidupkan karakter NPC sehingga kota/dunia game tidak terlihat seperti klon yang berjalan dengan animasi seragam.</li></ul>
@@ -239,7 +239,7 @@
 </details>
 <details>
 <summary><h3>C. Asimetri Halus, Pincang (Limp), dan Variasi Gaya Natural</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memecah simetri sempurna menjadi siklus asimetris untuk karakter cedera, pincang, atau sekadar lebih manusiawi.</p>
+<p><strong>Catatan:</strong> Pemecahan simetri sempurna menjadi siklus asimetris untuk karakter cedera, pincang, atau sekadar lebih manusiawi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memecah simetri sempurna menjadi siklus asimetris untuk karakter cedera, pincang, atau sekadar lebih manusiawi.</p>
 <h4>Poin bahasan</h4><ul><li>Copy-mirror menghasilkan efisiensi tinggi, tetapi manusia nyata hampir selalu memiliki perbedaan halus antar-sisi kiri dan kanan.</li><li>Menambah realisme naratif bagi karakter yang baru terluka dalam pertempuran (<em>low-HP walk</em> di game).</li></ul>
@@ -252,7 +252,7 @@
 </details>
 <details>
 <summary><h3>D. Perbandingan Walk Cycle In-Place vs Root Motion</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memilih arsitektur perpindahan karakter yang tepat berdasarkan kebutuhan game engine, jaringan <em>multiplayer</em>, atau film.</p>
+<p><strong>Catatan:</strong> Pemilihan arsitektur perpindahan karakter yang tepat berdasarkan kebutuhan game engine, jaringan <em>multiplayer</em>, atau film.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih arsitektur perpindahan karakter yang tepat berdasarkan kebutuhan game engine, jaringan <em>multiplayer</em>, atau film.</p>
 <h4>Poin bahasan</h4><ul><li>Keputusan <em>in-place</em> vs <em>root motion</em> memengaruhi cara programmer mengendalikan kecepatan karakter, fisika, dan replikasi jaringan.</li><li>Mencegah <em>foot sliding</em> sistemik dan memperlancar serah terima antara animator dan <em>gameplay programmer</em>.</li></ul>
@@ -265,7 +265,7 @@
 </details>
 <details>
 <summary><h3>E. Navigasi Walk Cycle di Tanjakan, Turunan, dan Tikungan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyesuaikan kemiringan tubuh, panjang langkah, dan sudut tumpu kaki saat karakter menaiki tangga, menuruni lereng, atau berbelok.</p>
+<p><strong>Catatan:</strong> Penyesuaian kemiringan tubuh, panjang langkah, dan sudut tumpu kaki saat karakter menaiki tangga, menuruni lereng, atau berbelok.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyesuaikan kemiringan tubuh, panjang langkah, dan sudut tumpu kaki saat karakter menaiki tangga, menuruni lereng, atau berbelok.</p>
 <h4>Poin bahasan</h4><ul><li>Kaki dan torso tidak tetap horizontal di medan miring; pusat massa wajib selalu jatuh di atas bidang tumpu kaki.</li><li>Meningkatkan kualitas <em>layer</em> animasi pada game petualangan 3D dan <em>IK foot placement</em> runtime.</li></ul>
@@ -282,7 +282,7 @@
 <p><strong>Catatan:</strong> Membahas perbedaan mekanis jalan vs lari (airborne phase), condong tubuh dan push-off, jalur vertikal panggul terbalik, smudge/smear kartun, dan blending kecepatan.</p>
 <details>
 <summary><h3>A. Perbedaan Mekanis Jalan vs Lari: Double Support vs Airborne</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa membedakan ciri kinematika dasar lari yang memiliki fase melayang (kedua kaki di udara) dan tidak pernah memiliki <em>double support</em>.</p>
+<p><strong>Catatan:</strong> Pembedaan ciri kinematika dasar lari yang memiliki fase melayang (kedua kaki di udara) dan tidak pernah memiliki <em>double support</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan ciri kinematika dasar lari yang memiliki fase melayang (kedua kaki di udara) dan tidak pernah memiliki <em>double support</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Lari bukan sekadar jalan yang dipercepat; transisi ke lari mengubah struktur dukungan tubuh dari <em>selalu menapak</em> menjadi <em>tolakan–melayang–mendarat</em>.</li><li>Memastikan animasi lari terasa bertenaga dan tidak seperti orang berjalan tergesa-gesa.</li></ul>
@@ -295,7 +295,7 @@
 </details>
 <details>
 <summary><h3>B. Condong Tubuh (Forward Lean) dan Ekstensi Push-Off</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengatur sudut condong depan dan garis lurus pendorong dari ujung kaki belakang hingga kepala saat bertolak.</p>
+<p><strong>Catatan:</strong> Pengaturan sudut condong depan dan garis lurus pendorong dari ujung kaki belakang hingga kepala saat bertolak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengatur sudut condong depan dan garis lurus pendorong dari ujung kaki belakang hingga kepala saat bertolak.</p>
 <h4>Poin bahasan</h4><ul><li>Saat berlari, pusat massa karakter bergerak melewati titik tumpu ke depan sehingga setiap langkah menangkap tubuh sekaligus memantulkannya lagi.</li><li>Menciptakan ilusi kecepatan horizontal yang meyakinkan bahkan pada kamera <em>treadmill</em> (<em>in-place</em>).</li></ul>
@@ -308,7 +308,7 @@
 </details>
 <details>
 <summary><h3>C. Jalur Vertikal Panggul Terbalik dan Kompresi Benturan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa membalik posisi tinggi-rendah panggul dibanding jalan: titik tertinggi terjadi saat <em>airborne</em> dan terendah saat <em>absorption</em>.</p>
+<p><strong>Catatan:</strong> Pembalikan posisi tinggi-rendah panggul dibanding jalan: titik tertinggi terjadi saat <em>airborne</em> dan terendah saat <em>absorption</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membalik posisi tinggi-rendah panggul dibanding jalan: titik tertinggi terjadi saat <em>airborne</em> dan terendah saat <em>absorption</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Pada walk cycle, panggul paling tinggi di <code>Passing</code> (kaki lurus menopang); pada run cycle, panggul paling tinggi justru di udara (<code>Airborne</code>).</li><li>Memberi nuansa elastis dan energi kinetik nyata yang membuat karakter tidak tampak mengambang.</li></ul>
@@ -321,7 +321,7 @@
 </details>
 <details>
 <summary><h3>D. Sprint Kartun, Smear Frame, dan Multiple Extremes</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menerapkan teknik klasik kartun untuk kecepatan ultra-tinggi: <em>smear</em>, <em>multiple arms/legs</em>, dan siklus 8–10 frame.</p>
+<p><strong>Catatan:</strong> Penerapan teknik klasik kartun untuk kecepatan ultra-tinggi: <em>smear</em>, <em>multiple arms/legs</em>, dan siklus 8–10 frame.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menerapkan teknik klasik kartun untuk kecepatan ultra-tinggi: <em>smear</em>, <em>multiple arms/legs</em>, dan siklus 8–10 frame.</p>
 <h4>Poin bahasan</h4><ul><li>Ketika siklus lari lebih pendek dari 10 frame (24 FPS), mata tidak lagi mampu mengurai setiap pose kaki sehingga butuh aksen optik seperti <em>smear</em>.</li><li>Memberikan sensasi energi eksplosif pada proyek iklan, serial anak, dan <em>stylized action game</em>.</li></ul>
@@ -334,7 +334,7 @@
 </details>
 <details>
 <summary><h3>E. Variasi Jog, Run, Sprint dan Blending Kecepatan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyelaraskan fase kaki antar-klip (<em>phase sync</em>) agar perpindahan dari jalan ke lari ke sprint di game engine mulus.</p>
+<p><strong>Catatan:</strong> Penyelarasan fase kaki antar-klip (<em>phase sync</em>) agar perpindahan dari jalan ke lari ke sprint di game engine mulus.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyelaraskan fase kaki antar-klip (<em>phase sync</em>) agar perpindahan dari jalan ke lari ke sprint di game engine mulus.</p>
 <h4>Poin bahasan</h4><ul><li>Transisi antara dua siklus yang fase awalnya berbeda akan memicu kaki berputar silang atau melompat saat engine melakukan <em>cross-fade</em>.</li><li>Kunci utama menghasilkan <em>locomotion blend</em> mulus pada game third-person AAA.</li></ul>
@@ -351,7 +351,7 @@
 <p><strong>Catatan:</strong> Membahas pernapasan organik, pergeseran berat halus, kedipan dan fidget non-repetitif, transisi start/stop, serta turn-in-place.</p>
 <details>
 <summary><h3>A. Siklus Napas Organik: Dada, Bahu, dan Tulang Belakang</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menghidupkan karakter yang diam berdiri melalui gerak pernapasan bertahap yang memiliki jeda alami antara inhalasi dan ekshalasi.</p>
+<p><strong>Catatan:</strong> Penghidupan karakter yang diam berdiri melalui gerak pernapasan bertahap yang memiliki jeda alami antara inhalasi dan ekshalasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghidupkan karakter yang diam berdiri melalui gerak pernapasan bertahap yang memiliki jeda alami antara inhalasi dan ekshalasi.</p>
 <h4>Poin bahasan</h4><ul><li>Karakter yang tidak bernapas langsung terbaca seperti boneka plastik; napas menjadi fondasi seluruh <em>idle cycle</em>.</li><li>Membuat adegan diam dialog, layar pemilihan karakter, dan menu utama game terasa bernyawa.</li></ul>
@@ -364,7 +364,7 @@
 </details>
 <details>
 <summary><h3>B. Weight Shift dan Micro-Adjustment saat Berdiri</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menghindari postur patung dengan memindahkan titik tumpu berat secara halus dari kaki kanan ke kiri setiap beberapa detik.</p>
+<p><strong>Catatan:</strong> Penghindaran postur patung dengan memindahkan titik tumpu berat secara halus dari kaki kanan ke kiri setiap beberapa detik.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghindari postur patung dengan memindahkan titik tumpu berat secara halus dari kaki kanan ke kiri setiap beberapa detik.</p>
 <h4>Poin bahasan</h4><ul><li>Manusia jarang berdiri dengan berat 50:50 sempurna lebih dari beberapa detik; secara refleks pinggul bergeser ke satu kaki (<em>contrapposto</em>).</li><li>Mencegah karakter terlihat membosankan dan mengulang-ulang gerak kecil terlalu cepat.</li></ul>
@@ -377,7 +377,7 @@
 </details>
 <details>
 <summary><h3>C. Kedipan Mata Alami, Saccade, dan Fidget Non-Repetitif</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memecah repetisi mekanis pada <em>idle</em> menggunakan variasi interval kedip mata, gerakan lirik mata (<em>saccade</em>), dan <em>fidget</em> acak.</p>
+<p><strong>Catatan:</strong> Pemecahan repetisi mekanis pada <em>idle</em> menggunakan variasi interval kedip mata, gerakan lirik mata (<em>saccade</em>), dan <em>fidget</em> acak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memecah repetisi mekanis pada <em>idle</em> menggunakan variasi interval kedip mata, gerakan lirik mata (<em>saccade</em>), dan <em>fidget</em> acak.</p>
 <h4>Poin bahasan</h4><ul><li>Jika kedipan mata selalu muncul tepat setiap 2,0 detik dalam loop, penonton segera sadar karakter hanyalah program berulang.</li><li>Menjaga kesan natural karakter NPC dan protagonis selama pemain diam membaca dialog atau peta.</li></ul>
@@ -390,7 +390,7 @@
 </details>
 <details>
 <summary><h3>D. Transisi Idle-ke-Walk (Start) dan Walk-ke-Idle (Stop)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa merancang klip jembatan akselerasi dan deselerasi sehingga karakter tidak langsung 'meledak' berjalan dalam 1 frame.</p>
+<p><strong>Catatan:</strong> Perancangan klip jembatan akselerasi dan deselerasi sehingga karakter tidak langsung 'meledak' berjalan dalam 1 frame.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merancang klip jembatan akselerasi dan deselerasi sehingga karakter tidak langsung 'meledak' berjalan dalam 1 frame.</p>
 <h4>Poin bahasan</h4><ul><li>Tanpa klip <em>start/stop</em>, perpindahan instan dari <em>idle</em> ke <em>walk</em> terasa ringan, patah, dan kehilangan bobot tubuh.</li><li>Meningkatkan bobot (<em>game feel</em>) dan kualitas <em>cutscene</em> ketika karakter mulai bergerak atau berhenti di depan lawan bicara.</li></ul>
@@ -403,7 +403,7 @@
 </details>
 <details>
 <summary><h3>E. Turn-in-Place (90° dan 180°) dengan Inersia Pinggul-Kepala</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menggerakkan karakter berputar di tempat (<code>90°</code> atau <code>180°</code>) mengikuti urutan alami mata → kepala → bahu → panggul → kaki.</p>
+<p><strong>Catatan:</strong> Penggerakan karakter berputar di tempat (<code>90°</code> atau <code>180°</code>) mengikuti urutan alami mata → kepala → bahu → panggul → kaki.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggerakkan karakter berputar di tempat (<code>90°</code> atau <code>180°</code>) mengikuti urutan alami mata → kepala → bahu → panggul → kaki.</p>
 <h4>Poin bahasan</h4><ul><li>Memutar kapsul karakter secara instan di tempat tanpa langkah kaki membuat sepatu karakter tampak berputar seperti gasing.</li><li>Menjadikan orientasi NPC menghadap pemain saat diajak bicara terasa sangat sinematik dan berbobot.</li></ul>
@@ -420,7 +420,7 @@
 <p><strong>Catatan:</strong> Membahas struktur otot ekspresi, matematika morph target/blendshape beserta limitasi liniernya, corrective combo shape, pemisahan kiri-kanan, dan hierarki kontrol wajah.</p>
 <details>
 <summary><h3>A. Kelompok Otot Ekspresi Utama dan Lipatan Kulit Alami</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memetakan otot penggerak utama wajah (<em>frontalis</em>, <em>corrugator</em>, <em>orbicularis oculi/oris</em>, <em>zygomaticus</em>, <em>depressor</em>) ke arah lipatan kulit.</p>
+<p><strong>Catatan:</strong> Pemetaan otot penggerak utama wajah (<em>frontalis</em>, <em>corrugator</em>, <em>orbicularis oculi/oris</em>, <em>zygomaticus</em>, <em>depressor</em>) ke arah lipatan kulit.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memetakan otot penggerak utama wajah (<em>frontalis</em>, <em>corrugator</em>, <em>orbicularis oculi/oris</em>, <em>zygomaticus</em>, <em>depressor</em>) ke arah lipatan kulit.</p>
 <h4>Poin bahasan</h4><ul><li>Ekspresi realistis tidak hanya menarik sudut bibir; otot wajah menekan lemak dan kulit sehingga membentuk kerutan tegak lurus terhadap arah tarikan otot.</li><li>Mencegah ekspresi karakter terlihat seperti topeng karet yang hanya meregangkan kulit tanpa volume pipi atau kerutan alis.</li></ul>
@@ -433,7 +433,7 @@
 </details>
 <details>
 <summary><h3>B. Matematika Morph Target / Blendshape dan Limitasi Linier</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memahami rumus penjumlahan <em>delta vertex</em> pada blendshape serta keterbatasan lintasan lurus saat rotasi rahang atau kelopak.</p>
+<p><strong>Catatan:</strong> Pemahaman rumus penjumlahan <em>delta vertex</em> pada blendshape serta keterbatasan lintasan lurus saat rotasi rahang atau kelopak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memahami rumus penjumlahan <em>delta vertex</em> pada blendshape serta keterbatasan lintasan lurus saat rotasi rahang atau kelopak.</p>
 <h4>Poin bahasan</h4><ul><li>Blendshape memindahkan setiap vertex dari pose netral (<code>P_0</code>) ke target (<code>P_k</code>) di sepanjang garis lurus, bukan busur melingkar.</li><li>Mendorong penggunaan tulang rotasi atau <em>in-between shape key</em> untuk gerak melingkar demi mencegah klip bola mata.</li></ul>
@@ -446,7 +446,7 @@
 </details>
 <details>
 <summary><h3>C. In-Between Shape Key dan Corrective Combo Shape</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengatasi penyusutan linier dengan <em>in-between</em> dan memperbaiki benturan ekstrem saat dua ekspresi aktif bersamaan menggunakan <em>combo shape</em>.</p>
+<p><strong>Catatan:</strong> Penanganan penyusutan linier dengan <em>in-between</em> dan memperbaiki benturan ekstrem saat dua ekspresi aktif bersamaan menggunakan <em>combo shape</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengatasi penyusutan linier dengan <em>in-between</em> dan memperbaiki benturan ekstrem saat dua ekspresi aktif bersamaan menggunakan <em>combo shape</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Kombinasi dua shape kuat seperti <code>smile</code> + <code>mouthOpen</code> hampir selalu menggelembung atau menipiskan pipi jika hanya dijumlahkan secara mentah.</li><li>Menghasilkan lipatan pipi dan sudut bibir bersih pada akting <em>close-up</em> film maupun dialog game AAA.</li></ul>
@@ -459,7 +459,7 @@
 </details>
 <details>
 <summary><h3>D. Pemisahan Kiri-Kanan (Split Shape) dan Konvensi Penamaan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memecah ekspresi simetris menjadi sisi kiri (<code>_L</code>) dan kanan (<code>_R</code>) agar animator dapat menciptakan asimetri emosional yang hidup.</p>
+<p><strong>Catatan:</strong> Pemecahan ekspresi simetris menjadi sisi kiri (<code>_L</code>) dan kanan (<code>_R</code>) agar animator dapat menciptakan asimetri emosional yang hidup.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memecah ekspresi simetris menjadi sisi kiri (<code>_L</code>) dan kanan (<code>_R</code>) agar animator dapat menciptakan asimetri emosional yang hidup.</p>
 <h4>Poin bahasan</h4><ul><li>Wajah manusia hampir tidak pernah bergerak 100% simetris; pemisahan <em>left/right</em> sangat penting untuk ekspresi ragu, sinis, atau senyum miring.</li><li>Memudahkan animator menyusun ekspresi <em>sneer</em>, kerlingan mata, dan variasi emosi campuran tanpa membuat dua kali lipat sculpt manual.</li></ul>
@@ -472,7 +472,7 @@
 </details>
 <details>
 <summary><h3>E. Hierarki Kontrol Wajah: Rahang, Bibir, Mata, dan Alis</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengorganisasi kontrol <em>UI picker / on-face controllers</em> ke dalam lapisan besar-ke-kecil yang intuitif bagi animator.</p>
+<p><strong>Catatan:</strong> Pengorganisasian kontrol <em>UI picker / on-face controllers</em> ke dalam lapisan besar-ke-kecil yang intuitif bagi animator.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengorganisasi kontrol <em>UI picker / on-face controllers</em> ke dalam lapisan besar-ke-kecil yang intuitif bagi animator.</p>
 <h4>Poin bahasan</h4><ul><li>Rig wajah yang efisien mengikuti alur berpikir Jason Osipa: kunci gerak besar (kepala &amp; rahang) lebih dulu, baru bentuk mulut, mata, alis, dan detail kecil.</li><li>Mempercepat kecepatan <em>blocking</em> dialog dan ekspresi hingga 2–3× serta mempermudah pembersihan F-Curve.</li></ul>
@@ -489,7 +489,7 @@
 <p><strong>Catatan:</strong> Membahas edge loop konsentris mata/mulut, pendekatan hybrid tulang+blendshape, sticky lips, rigging lidah/gigi, dan anggaran data wajah untuk game.</p>
 <details>
 <summary><h3>A. Edge Loop Konsentris Mata, Mulut, dan Garis Nasolabial</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memastikan topologi mesh wajah mengalir melingkar mengikuti otot agar ekspresi tidak pecah (<em>pinching</em>) saat terdeformasi kuat.</p>
+<p><strong>Catatan:</strong> Pemastian topologi mesh wajah mengalir melingkar mengikuti otot agar ekspresi tidak pecah (<em>pinching</em>) saat terdeformasi kuat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memastikan topologi mesh wajah mengalir melingkar mengikuti otot agar ekspresi tidak pecah (<em>pinching</em>) saat terdeformasi kuat.</p>
 <h4>Poin bahasan</h4><ul><li>Kualitas animasi wajah sangat dibatasi oleh arah aliran poligon; tanpa loop konsentris, kelopak dan bibir akan berkerut menyilang.</li><li>Mencegah robekan shading dan artefak bayangan hitam di sudut mata/bibir saat <em>close-up</em>.</li></ul>
@@ -502,7 +502,7 @@
 </details>
 <details>
 <summary><h3>B. Pendekatan Hybrid: Tulang Rahang/Mata + Blendshape Ekspresi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menggabungkan keunggulan rotasi busur tulang untuk rahang/mata dengan kelenturan pahatan blendshape untuk ekspresi otot.</p>
+<p><strong>Catatan:</strong> Penggabungan keunggulan rotasi busur tulang untuk rahang/mata dengan kelenturan pahatan blendshape untuk ekspresi otot.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggabungkan keunggulan rotasi busur tulang untuk rahang/mata dengan kelenturan pahatan blendshape untuk ekspresi otot.</p>
 <h4>Poin bahasan</h4><ul><li>Tulang sangat efisien dan bebas penyusutan linier untuk engsel (<code>jaw</code>, <code>eyeball</code>, <code>eyelid</code>, <code>tongue</code>), sedangkan blendshape unggul untuk lipatan organik kulit.</li><li>Standar industri utama pada hampir semua game modern (Unreal MetaHuman, Unity) dan film animasi.</li></ul>
@@ -515,7 +515,7 @@
 </details>
 <details>
 <summary><h3>C. Sticky Lips dan Pemisahan Bibir Atas-Bawah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menciptakan efek bibir yang saling menempel sejenak (<em>zipper/sticky</em>) di tengah atau tepi saat mulut baru mulai terbuka.</p>
+<p><strong>Catatan:</strong> Penciptaan efek bibir yang saling menempel sejenak (<em>zipper/sticky</em>) di tengah atau tepi saat mulut baru mulai terbuka.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menciptakan efek bibir yang saling menempel sejenak (<em>zipper/sticky</em>) di tengah atau tepi saat mulut baru mulai terbuka.</p>
 <h4>Poin bahasan</h4><ul><li>Pada manusia nyata, bibir tidak selalu membuka serentak dari tepi ke tepi; kelembapan membuat bibir berpisah secara bertahap dari tengah ke samping atau sebaliknya.</li><li>Meningkatkan realisme mikro pada adegan <em>close-up</em> dialog film dan iklan karakter.</li></ul>
@@ -528,7 +528,7 @@
 </details>
 <details>
 <summary><h3>D. Rigging Lidah, Gigi, dan Volume Rongga Mulut</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengatur posisi relatif gigi atas (statis terhadap tengkorak), gigi bawah (mengikuti rahang), dan rantai lidah 3–4 segmen.</p>
+<p><strong>Catatan:</strong> Pengaturan posisi relatif gigi atas (statis terhadap tengkorak), gigi bawah (mengikuti rahang), dan rantai lidah 3–4 segmen.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengatur posisi relatif gigi atas (statis terhadap tengkorak), gigi bawah (mengikuti rahang), dan rantai lidah 3–4 segmen.</p>
 <h4>Poin bahasan</h4><ul><li>Mulut tanpa gigi dan lidah yang benar akan terlihat seperti lubang hitam kosong ketika karakter berbicara atau tertawa lebar.</li><li>Memberi detail artikulasi akurat pada konsonan 'L', 'T', 'D', 'N', dan 'TH' di shot <em>close-up</em>.</li></ul>
@@ -541,7 +541,7 @@
 </details>
 <details>
 <summary><h3>E. Anggaran Blendshape dan Kompresi Data Wajah untuk Game</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menghitung memori VRAM dan biaya <em>vertex shader</em> dari jumlah blendshape agar performa game tetap stabil pada 30/60 FPS.</p>
+<p><strong>Catatan:</strong> Penghitungan memori VRAM dan biaya <em>vertex shader</em> dari jumlah blendshape agar performa game tetap stabil pada 30/60 FPS.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghitung memori VRAM dan biaya <em>vertex shader</em> dari jumlah blendshape agar performa game tetap stabil pada 30/60 FPS.</p>
 <h4>Poin bahasan</h4><ul><li>Setiap blendshape menambah data <em>delta</em> posisi/normal per vertex yang harus disimpan di memori dan dihitung GPU tiap frame.</li><li>Memastikan karakter kerumunan (<em>crowd NPC</em>) di game tidak menghabiskan RAM/VRAM atau menurunkan FPS di konsol genggam.</li></ul>
@@ -558,7 +558,7 @@
 <p><strong>Catatan:</strong> Membahas kinematika rahang (rotasi+translasi), wide vs narrow bibir, lip roll-in/out, volume pipi/puff, serta asimetri sneer.</p>
 <details>
 <summary><h3>A. Kinematika Rahang: Engsel Rotasi dan Translasi Maju-Bawah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mensimulasikan gerak buka rahang nyata yang memadukan rotasi engsel di <em>condyle</em> dengan sedikit luncuran maju-bawah.</p>
+<p><strong>Catatan:</strong> Simulasi gerak buka rahang nyata yang memadukan rotasi engsel di <em>condyle</em> dengan sedikit luncuran maju-bawah.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mensimulasikan gerak buka rahang nyata yang memadukan rotasi engsel di <em>condyle</em> dengan sedikit luncuran maju-bawah.</p>
 <h4>Poin bahasan</h4><ul><li>Rahang manusia tidak berputar di satu poros pintu kaku di bawah telinga; saat membuka lebar, sendi <em>temporomandibular (TMJ)</em> sedikit bergeser maju.</li><li>Membuat teriakan, tawa lepas, dan bunyi vokal terbuka ('AA/AW') terlihat kuat dan anatomis.</li></ul>
@@ -571,7 +571,7 @@
 </details>
 <details>
 <summary><h3>B. Pelebaran (Wide) vs Pengerucutan (Narrow/Funnel) Bibir</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menguasai sumbu bentuk bibir utama yang membedakan vokal senyum lebar ('EE/IH') dan vokal membulat maju ('OO/UW/W').</p>
+<p><strong>Catatan:</strong> Penguasaan sumbu bentuk bibir utama yang membedakan vokal senyum lebar ('EE/IH') dan vokal membulat maju ('OO/UW/W').</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguasai sumbu bentuk bibir utama yang membedakan vokal senyum lebar ('EE/IH') dan vokal membulat maju ('OO/UW/W').</p>
 <h4>Poin bahasan</h4><ul><li>Perubahan bentuk horizontal bibir memberikan kontras visual paling kuat dalam membaca dialog bahkan tanpa suara.</li><li>Membuat <em>lip sync</em> tetap terbaca jelas meski kamera berada agak jauh atau dilihat dari sudut tiga perempat.</li></ul>
@@ -584,7 +584,7 @@
 </details>
 <details>
 <summary><h3>C. Roll Bibir Masuk (Roll-In) dan Keluar (Roll-Out)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menganimasikan perputaran tepi bibir ke dalam (<em>lip tuck/roll-in</em> untuk konsonan 'F/V/M') dan ke luar (<em>pout/roll-out</em> untuk cemberut/kiss).</p>
+<p><strong>Catatan:</strong> Penganimasian perputaran tepi bibir ke dalam (<em>lip tuck/roll-in</em> untuk konsonan 'F/V/M') dan ke luar (<em>pout/roll-out</em> untuk cemberut/kiss).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menganimasikan perputaran tepi bibir ke dalam (<em>lip tuck/roll-in</em> untuk konsonan 'F/V/M') dan ke luar (<em>pout/roll-out</em> untuk cemberut/kiss).</p>
 <h4>Poin bahasan</h4><ul><li>Menggerakkan bibir hanya ke atas-bawah membuat konsonan 'F/V' terlihat seperti bibir terpotong rata, bukan tergulung ke gigi.</li><li>Menciptakan perbedaan tajam antar-konsonan bibir sehingga akting dialog tampak profesional dan artikulatif.</li></ul>
@@ -597,7 +597,7 @@
 </details>
 <details>
 <summary><h3>D. Volume Pipi, Puff, dan Respons terhadap Ekspresi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menjaga pipi ikut bereaksi terhadap dorongan sudut bibir (senyum), tarikan rahang (menguap), atau udara (<em>cheek puff</em>).</p>
+<p><strong>Catatan:</strong> Penjagaan pipi ikut bereaksi terhadap dorongan sudut bibir (senyum), tarikan rahang (menguap), atau udara (<em>cheek puff</em>).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjaga pipi ikut bereaksi terhadap dorongan sudut bibir (senyum), tarikan rahang (menguap), atau udara (<em>cheek puff</em>).</p>
 <h4>Poin bahasan</h4><ul><li>Pipi yang mati kaku saat mulut tersenyum lebar membuat karakter tampak seperti mengalami kelumpuhan wajah atau memakai topeng keras.</li><li>Menyempurnakan kesan volume elastis wajah di bawah pencahayaan <em>rim light</em> dan <em>side key light</em>.</li></ul>
@@ -610,7 +610,7 @@
 </details>
 <details>
 <summary><h3>E. Asimetri Bibir, Sneer, dan Ekspresi Sinis/Ragu</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memecah kesimetrisan pose wajah untuk membangun ekspresi kompleks seperti jijik sebelah (<em>sneer</em>), ragu, sinis, dan senyum miring.</p>
+<p><strong>Catatan:</strong> Pemecahan kesimetrisan pose wajah untuk membangun ekspresi kompleks seperti jijik sebelah (<em>sneer</em>), ragu, sinis, dan senyum miring.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memecah kesimetrisan pose wajah untuk membangun ekspresi kompleks seperti jijik sebelah (<em>sneer</em>), ragu, sinis, dan senyum miring.</p>
 <h4>Poin bahasan</h4><ul><li>Simetri murni tampak formal dan kaku; asimetri kecil (<code>10–30%</code>) seketika memberi karakter niat batin, subteks, dan kepribadian.</li><li>Membuat adegan dialog film dan <em>cutscene</em> game sarat subteks emosional tanpa perlu menambah kalimat naskah.</li></ul>
@@ -627,7 +627,7 @@
 <p><strong>Catatan:</strong> Membahas eye darts anti-dead-stare, fleshy eye, kedipan ekspresif, kontrol alis, serta dilasi pupil dan squint untuk shot close-up.</p>
 <details>
 <summary><h3>A. Arah Pandang (Eye Darts) dan Mencegah Dead Stare</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menjaga mata karakter tampak berpikir dan sadar lingkungan melalui lonjakan pandang cepat (<em>eye darts</em>) dan perpindahan fokus antar-mata.</p>
+<p><strong>Catatan:</strong> Penjagaan mata karakter tampak berpikir dan sadar lingkungan melalui lonjakan pandang cepat (<em>eye darts</em>) dan perpindahan fokus antar-mata.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjaga mata karakter tampak berpikir dan sadar lingkungan melalui lonjakan pandang cepat (<em>eye darts</em>) dan perpindahan fokus antar-mata.</p>
 <h4>Poin bahasan</h4><ul><li>Mata adalah titik pusat perhatian penonton; bila mata diam menatap lurus selama lebih dari 2 detik, karakter langsung tampak kosong (<em>dead stare</em>).</li><li>Menghidupkan karakter seketika dalam adegan berpikir, ragu, atau mendengarkan dialog lawan bicara.</li></ul>
@@ -640,7 +640,7 @@
 </details>
 <details>
 <summary><h3>B. Fleshy Eye: Pelacakan Otomatis Kelopak terhadap Bola Mata</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengaitkan sedikit gerak kelopak atas dan bawah ke rotasi bola mata agar kulit di sekitar mata terasa melekat lembut pada kornea.</p>
+<p><strong>Catatan:</strong> Pengaitan sedikit gerak kelopak atas dan bawah ke rotasi bola mata agar kulit di sekitar mata terasa melekat lembut pada kornea.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengaitkan sedikit gerak kelopak atas dan bawah ke rotasi bola mata agar kulit di sekitar mata terasa melekat lembut pada kornea.</p>
 <h4>Poin bahasan</h4><ul><li>Kornea mata menonjol sedikit melengkung; saat bola mata melihat ke atas, kelopak atas terdorong naik; saat melihat ke bawah, kelopak atas ikut turun menutup sebagian iris.</li><li>Meningkatkan realisme wajah pada setiap <em>eye dart</em> tanpa membebani animator membuat kunci kelopak ganda.</li></ul>
@@ -653,7 +653,7 @@
 </details>
 <details>
 <summary><h3>C. Kedipan Ekspresif: Cepat, Lembut, dan Antisipatif</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa merancang variasi durasi dan kurva kedipan sesuai emosi serta memanfaatkan kedipan sebagai jembatan transisi arah pandang.</p>
+<p><strong>Catatan:</strong> Perancangan variasi durasi dan kurva kedipan sesuai emosi serta memanfaatkan kedipan sebagai jembatan transisi arah pandang.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merancang variasi durasi dan kurva kedipan sesuai emosi serta memanfaatkan kedipan sebagai jembatan transisi arah pandang.</p>
 <h4>Poin bahasan</h4><ul><li>Manusia jarang berkedip simetris lambat; kelopak menutup jauh lebih cepat daripada saat membuka kembali.</li><li>Menjadikan kedipan bukan sekadar jadwal biologis, melainkan alat penekanan akting dan pemindah fokus penonton.</li></ul>
@@ -666,7 +666,7 @@
 </details>
 <details>
 <summary><h3>D. Kontrol Alis: Inner, Outer, Furrow, dan Makna Emosional</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memecah pergerakan alis menjadi bagian dalam (<em>inner</em>), tengah (<em>mid</em>), dan luar (<em>outer</em>) untuk membangun nuansa emosi presisi.</p>
+<p><strong>Catatan:</strong> Pemecahan pergerakan alis menjadi bagian dalam (<em>inner</em>), tengah (<em>mid</em>), dan luar (<em>outer</em>) untuk membangun nuansa emosi presisi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memecah pergerakan alis menjadi bagian dalam (<em>inner</em>), tengah (<em>mid</em>), dan luar (<em>outer</em>) untuk membangun nuansa emosi presisi.</p>
 <h4>Poin bahasan</h4><ul><li>Satu tombol alis naik-turun saja tidak cukup membedakan antara <em>terkejut</em>, <em>sedih memohon</em>, dan <em>marah tajam</em>.</li><li>Memperjelas emosi karakter dari jarak <em>medium shot</em> hingga <em>wide shot</em> bahkan saat mulut tertutup diam.</li></ul>
@@ -679,7 +679,7 @@
 </details>
 <details>
 <summary><h3>E. Dilasi Pupil, Squint, dan Ketajaman Fokus Close-Up</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menambah detail mikro penyempitan mata bawah (<em>squint</em>) dan ukuran pupil untuk shot <em>close-up</em> dramatis film dan iklan.</p>
+<p><strong>Catatan:</strong> Penambahan detail mikro penyempitan mata bawah (<em>squint</em>) dan ukuran pupil untuk shot <em>close-up</em> dramatis film dan iklan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menambah detail mikro penyempitan mata bawah (<em>squint</em>) dan ukuran pupil untuk shot <em>close-up</em> dramatis film dan iklan.</p>
 <h4>Poin bahasan</h4><ul><li>Kelopak mata bawah yang menyipit ringan (<em>squint</em>) adalah pembeda utama antara tatapan bingung/tajam dan tatapan datar tak bernyawa.</li><li>Mengangkat kualitas <em>hero shot</em> iklan produk dan adegan klimaks film animasi ke level sinematik.</li></ul>
@@ -696,7 +696,7 @@
 <p><strong>Catatan:</strong> Membahas konsep Facial Action Coding System (AU), pembedaan senyum Duchenne vs sosial, serta resep enam emosi dasar dan pemetaan ARKit.</p>
 <details>
 <summary><h3>A. Pengantar FACS dan Penomoran Action Unit (AU) Kunci</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menggunakan bahasa anatomi objektif FACS untuk mendeskripsikan ekspresi wajah tanpa bias subjektif.</p>
+<p><strong>Catatan:</strong> Penggunaan bahasa anatomi objektif FACS untuk mendeskripsikan ekspresi wajah tanpa bias subjektif.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggunakan bahasa anatomi objektif FACS untuk mendeskripsikan ekspresi wajah tanpa bias subjektif.</p>
 <h4>Poin bahasan</h4><ul><li>Alih-alih berkata 'alisnya terlihat sedih', FACS mengurai ekspresi menjadi nomor gerak otot baku (<em>Action Unit</em> / AU) yang dapat diukur lintas budaya.</li><li>Menjadi kamus komunikasi universal antara sutradara, rigger wajah, dan tim animator.</li></ul>
@@ -709,7 +709,7 @@
 </details>
 <details>
 <summary><h3>B. Emosi Bahagia (Senyum Duchenne) vs Senyum Sosial</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa membedakan senyum tulus (<em>Duchenne smile</em>) dari senyum sopan/palsu (<em>social/Pan Am smile</em>) hanya dari keterlibatan otot mata (<code>AU6</code>).</p>
+<p><strong>Catatan:</strong> Pembedaan senyum tulus (<em>Duchenne smile</em>) dari senyum sopan/palsu (<em>social/Pan Am smile</em>) hanya dari keterlibatan otot mata (<code>AU6</code>).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan senyum tulus (<em>Duchenne smile</em>) dari senyum sopan/palsu (<em>social/Pan Am smile</em>) hanya dari keterlibatan otot mata (<code>AU6</code>).</p>
 <h4>Poin bahasan</h4><ul><li>Senyum yang hanya menarik sudut bibir (<code>AU12</code>) terasa dingin, sopan kaku, atau palsu; senyum tulus selalu mengaktifkan pipi dan kerutan sudut mata (<code>AU6</code>).</li><li>Sangat berguna untuk menciptakan <em>acting subtext</em> (mis. karakter tersenyum sopan sambil menyembunyikan rasa kesal).</li></ul>
@@ -722,7 +722,7 @@
 </details>
 <details>
 <summary><h3>C. Emosi Sedih, Takut, dan Terkejut: Perbedaan AU Atas-Bawah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa membedakan tiga emosi yang sama-sama menaikkan alis dalam (<code>AU1</code>) dengan memeriksa <code>AU4</code>, <code>AU5</code>, <code>AU15</code>, dan <code>AU20</code>.</p>
+<p><strong>Catatan:</strong> Pembedaan tiga emosi yang sama-sama menaikkan alis dalam (<code>AU1</code>) dengan memeriksa <code>AU4</code>, <code>AU5</code>, <code>AU15</code>, dan <code>AU20</code>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membedakan tiga emosi yang sama-sama menaikkan alis dalam (<code>AU1</code>) dengan memeriksa <code>AU4</code>, <code>AU5</code>, <code>AU15</code>, dan <code>AU20</code>.</p>
 <h4>Poin bahasan</h4><ul><li>Pemula sering membuat ekspresi <em>takut</em> dan <em>terkejut</em> terlihat hampir identik; kuncinya ada pada kerutan alis (<code>AU4</code>) dan tarikan mulut horizontal (<code>AU20</code>).</li><li>Menjamin ekspresi emosional karakter terbaca tepat oleh audiens internasional tanpa ambiguitas.</li></ul>
@@ -735,7 +735,7 @@
 </details>
 <details>
 <summary><h3>D. Emosi Marah dan Jijik: Kompresi Tengah Wajah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyusun emosi intens bervalensi negatif (<em>anger</em> &amp; <em>disgust</em>) melalui penyempitan alis, kerutan hidung, dan penekanan bibir.</p>
+<p><strong>Catatan:</strong> Penyusunan emosi intens bervalensi negatif (<em>anger</em> &amp; <em>disgust</em>) melalui penyempitan alis, kerutan hidung, dan penekanan bibir.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun emosi intens bervalensi negatif (<em>anger</em> &amp; <em>disgust</em>) melalui penyempitan alis, kerutan hidung, dan penekanan bibir.</p>
 <h4>Poin bahasan</h4><ul><li>Kedua emosi ini sama-sama mengerutkan area tengah wajah (<em>glabella</em> &amp; <em>bridge of nose</em>), tetapi dibedakan oleh ketegangan mata vs angkatan bibir atas.</li><li>Membangun karakter antagonis atau reaksi komedi yang tegas dan mudah dibedakan.</li></ul>
@@ -748,7 +748,7 @@
 </details>
 <details>
 <summary><h3>E. Pemetaan AU ke Blendshape ARKit/Standard Game Engine</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyelaraskan kode anatomi FACS dengan 52 nama blendshape standar Apple ARKit / Unity / Unreal agar kompatibel dengan <em>facial tracker</em>.</p>
+<p><strong>Catatan:</strong> Penyelarasan kode anatomi FACS dengan 52 nama blendshape standar Apple ARKit / Unity / Unreal agar kompatibel dengan <em>facial tracker</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyelaraskan kode anatomi FACS dengan 52 nama blendshape standar Apple ARKit / Unity / Unreal agar kompatibel dengan <em>facial tracker</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Sebagian besar pipeline game modern memakai standar penamaan 52 blendshape ARKit sebagai jembatan antar-aplikasi maupun <em>live mocap</em> ponsel.</li><li>Mempercepat integrasi aset karakter dengan <em>iPhone Live Link Face</em> maupun library <em>retargeting</em> wajah di Buku 10.</li></ul>
@@ -765,20 +765,20 @@
 <p><strong>Catatan:</strong> Membahas perbedaan fonem vs viseme, membaca waveform audio, aturan lead 1–2 frame, dua kanal utama Osipa, kontras dialog, dan audit mute.</p>
 <details>
 <summary><h3>A. Perbedaan Fonem (Bunyi) vs Viseme (Bentuk Visual Mulut)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengelompokkan puluhan bunyi bahasa (<em>fonem</em>) menjadi himpunan bentuk visual mulut (<em>viseme</em>) yang ringkas dan efisien.</p>
+<p><strong>Catatan:</strong> Pengelompokan puluhan bunyi bahasa (<em>fonem</em>) menjadi himpunan bentuk visual mulut (<em>viseme</em>) yang ringkas dan efisien.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengelompokkan puluhan bunyi bahasa (<em>fonem</em>) menjadi himpunan bentuk visual mulut (<em>viseme</em>) yang ringkas dan efisien.</p>
 <h4>Poin bahasan</h4><ul><li>Penonton tidak perlu satu bentuk bibir unik untuk setiap huruf; banyak bunyi berbeda terlihat identik di depan kamera (mis. <code>P</code>, <code>B</code>, dan <code>M</code> semuanya menutup bibir rapat).</li><li>Menyederhanakan kerja <em>lip sync</em> tanpa mengorbankan keterbacaan artikulasi penonton.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Fonem: satuan bunyi terkecil bahasa (mis. ~40–44 fonem di Inggris, ~30–34 di Indonesia); Viseme: kelompok fonem yang menghasilkan bentuk bibir/rahang visual serupa (biasanya disederhanakan menjadi <code>8–12</code> viseme utama).</p>
 <h4>Rumus &amp; prosedur</h4><p>Kelompok viseme praktis: (1) <code>BMP</code> (tutup rapat), (2) <code>FV</code> (bibir bawah ke gigi atas), (3) <code>TH/L/N/T/D</code> (ujung lidah), (4) <code>S/Z/C</code> (gigi rapat tipis), (5) <code>OO/W/U</code> (corong maju), (6) <code>EE/I</code> (lebar tipis), (7) <code>AA/A</code> (rahang terbuka lebar), (8) <code>O/OH</code> (bulat terbuka), (9) <code>Rest</code>.</p>
-<h4>Contoh &amp; latihan</h4><p>Contoh: Kalimat Indonesia 'Bapak membawa bola' memiliki 16 huruf, tetapi pada kanal bibir utama diawali 3 hentakan <em>viseme</em> <code>BMP</code> ('B', 'p', 'm', 'b') yang harus menutup rapat diselingi vokal terbuka 'a' dan bulat 'o'. Latihan: Uraikan kata 'PUSTAKA' menjadi urutan viseme berurutan beserta perkiraan status rahang (tutup/sedang/lebar).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kalimat Indonesia 'Bapak membawa bola' memiliki 16 huruf, tetapi pada kanal bibir utama memuat penutupan bibir <em>viseme</em> <code>BMP</code> pada 'B', 'p', 'm', 'mb', dan 'b' yang harus menutup rapat diselingi vokal terbuka 'a' dan bulat 'o'. Latihan: Uraikan kata 'PUSTAKA' menjadi urutan viseme berurutan beserta perkiraan status rahang (tutup/sedang/lebar).</p>
 <h4>Batas Cakupan</h4><p>Untuk iklan berbahasa Indonesia, perhatikan pengucapan vokal terbuka jernih ('A/I/U/E/O') yang lebih tegas ketimbang reduksi vokal bahasa Inggris.</p>
 <h4>Keterkaitan</h4><p>Menggunakan mekanika rahang, bibir, dan lidah dari Bab 8–9 serta menjadi dasar koartikulasi di Bab 13. Sumber: Preston Blair (1994), <em>Cartoon Animation</em>.</p>
 <h4>Kesalahan umum</h4><p>Memaksa setiap huruf ejaan tertulis menjadi satu <em>pose</em> mulut penuh sehingga karakter tampak mengunyah berlebihan (<em>letter-by-letter flapping</em>).</p>
 </details>
 <details>
 <summary><h3>B. Membaca Waveform Audio dan Menandai Ketukan Vokal</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menempatkan penanda waktu (<em>markers/dope sheet</em>) tepat pada puncak energi vokal dan jeda konsonan menggunakan <em>waveform</em>.</p>
+<p><strong>Catatan:</strong> Penempatan penanda waktu (<em>markers/dope sheet</em>) tepat pada puncak energi vokal dan jeda konsonan menggunakan <em>waveform</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menempatkan penanda waktu (<em>markers/dope sheet</em>) tepat pada puncak energi vokal dan jeda konsonan menggunakan <em>waveform</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Telinga dapat tertipu bila hanya menebak waktu dialog; visualisasi <em>waveform</em> memperlihatkan awal suku kata, jeda napas, dan konsonan letup secara presisi.</li><li>Menghasilkan ritme dialog yang sinkron sempurna dengan intonasi aktor pengisi suara.</li></ul>
@@ -791,7 +791,7 @@
 </details>
 <details>
 <summary><h3>C. Aturan Antisipasi Audio: Frame Lead 1–2 Frame</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menggeser pose visual mulut lebih awal <code>1–2 frame</code> sebelum bunyi terdengar agar persepsi mata-telinga terasa tepat sinkron.</p>
+<p><strong>Catatan:</strong> Penggeseran pose visual mulut lebih awal <code>1–2 frame</code> sebelum bunyi terdengar agar persepsi mata-telinga terasa tepat sinkron.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menggeser pose visual mulut lebih awal <code>1–2 frame</code> sebelum bunyi terdengar agar persepsi mata-telinga terasa tepat sinkron.</p>
 <h4>Poin bahasan</h4><ul><li>Secara biologis, otot mulut membentuk pose lebih dulu sepersekian detik sebelum gelombang suara keluar dari rongga mulut dan otak memproses visual sedikit lebih lambat dari pendengaran.</li><li>Menghilangkan kesan dialog tampak terlambat seperti film sulih suara (<em>bad dubbing</em>).</li></ul>
@@ -804,7 +804,7 @@
 </details>
 <details>
 <summary><h3>D. Dua Kanal Utama Osipa: Bukaan Rahang dan Lebar/Maju Bibir</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyusun fondasi lip sync cepat dan bersih dengan memisahkan kurva <code>Open/Close</code> (rahang) dan <code>Wide/Narrow</code> (bibir) seperti metode Jason Osipa.</p>
+<p><strong>Catatan:</strong> Penyusunan fondasi lip sync cepat dan bersih dengan memisahkan kurva <code>Open/Close</code> (rahang) dan <code>Wide/Narrow</code> (bibir) seperti metode Jason Osipa.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun fondasi lip sync cepat dan bersih dengan memisahkan kurva <code>Open/Close</code> (rahang) dan <code>Wide/Narrow</code> (bibir) seperti metode Jason Osipa.</p>
 <h4>Poin bahasan</h4><ul><li>Kesalahan terbesar pemula adalah memadukan seluruh otot wajah sekaligus; memisahkan rahang (<code>Open</code>) dan lebar bibir (<code>Wide/Narrow</code>) memungkinkan 80% dialog selesai dengan rapi.</li><li>Membuat proses <em>lip sync</em> sangat cepat direvisi tanpa merusak sinkronisasi vertikal ketika sutradara meminta perubahan bentuk bibir.</li></ul>
@@ -817,7 +817,7 @@
 </details>
 <details>
 <summary><h3>E. Menyusun Kontras Dinamis pada Dialog Cepat dan Berbisik</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyesuaikan amplitudo bukaan mulut berdasarkan volume dan emosi suara: berbisik, bicara santai, hingga berteriak.</p>
+<p><strong>Catatan:</strong> Penyesuaian amplitudo bukaan mulut berdasarkan volume dan emosi suara: berbisik, bicara santai, hingga berteriak.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyesuaikan amplitudo bukaan mulut berdasarkan volume dan emosi suara: berbisik, bicara santai, hingga berteriak.</p>
 <h4>Poin bahasan</h4><ul><li>Mulut yang selalu membuka 100% pada bisikan membuat dialog terlihat lebay; dinamika volume harus tercermin langsung di amplitudo rahang.</li><li>Menghasilkan dialog berirama yang enak dilihat dan tidak membuat mata penonton kelelahan (<em>visual chatter</em>).</li></ul>
@@ -830,7 +830,7 @@
 </details>
 <details>
 <summary><h3>F. Audit Lip Sync dengan Mode Mute dan Tampak Tiga Perempat</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menguji kejelasan baca dialog tanpa bantuan suara (<em>mute test</em>) dan memastikan bentuk bibir maju tetap terbaca dari sudut 3/4 dan samping.</p>
+<p><strong>Catatan:</strong> Pengujian kejelasan baca dialog tanpa bantuan suara (<em>mute test</em>) dan memastikan bentuk bibir maju tetap terbaca dari sudut 3/4 dan samping.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menguji kejelasan baca dialog tanpa bantuan suara (<em>mute test</em>) dan memastikan bentuk bibir maju tetap terbaca dari sudut 3/4 dan samping.</p>
 <h4>Poin bahasan</h4><ul><li>Sering kali animasi mulut terasa lumayan di depan kamera <em>front</em> hanya karena telinga mengisi kekurangannya; tes <em>mute</em> memaksa kebenaran visual.</li><li>Menemukan kesalahan artikulasi halus jauh lebih cepat sebelum masuk tahap render final.</li></ul>
@@ -847,7 +847,7 @@
 <p><strong>Catatan:</strong> Membahas koartikulasi antar-fonem, menghindari over-articulation, timing offset rahang-bibir-lidah, pembersihan F-Curve, dan integrasi aksen kepala.</p>
 <details>
 <summary><h3>A. Koartikulasi: Pengaruh Vokal Sebelum dan Sesudah Konsonan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menjaga kelancaran bicara dengan membiarkan bentuk bibir vokal mendatang mulai terbentuk sejak konsonan sebelumnya diucapkan.</p>
+<p><strong>Catatan:</strong> Penjagaan kelancaran bicara dengan membiarkan bentuk bibir vokal mendatang mulai terbentuk sejak konsonan sebelumnya diucapkan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjaga kelancaran bicara dengan membiarkan bentuk bibir vokal mendatang mulai terbentuk sejak konsonan sebelumnya diucapkan.</p>
 <h4>Poin bahasan</h4><ul><li>Saat berbicara nyata, otot wajah tidak menunggu satu bunyi selesai 100% baru bersiap untuk bunyi berikutnya; bentuk bibir saling menumpuk (<em>blend</em>).</li><li>Mengubah <em>lip sync</em> kaku mekanis menjadi ucapan cair dan alami seperti aktor manusia.</li></ul>
@@ -860,7 +860,7 @@
 </details>
 <details>
 <summary><h3>B. Menghindari Over-Articulation pada Suku Kata Lemah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memangkas <em>keyframe</em> berlebihan pada dialog cepat agar mulut tidak bergetar (<em>chattering</em>) atau tampak mengunyah karet.</p>
+<p><strong>Catatan:</strong> Pemangkasan <em>keyframe</em> berlebihan pada dialog cepat agar mulut tidak bergetar (<em>chattering</em>) atau tampak mengunyah karet.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memangkas <em>keyframe</em> berlebihan pada dialog cepat agar mulut tidak bergetar (<em>chattering</em>) atau tampak mengunyah karet.</p>
 <h4>Poin bahasan</h4><ul><li>Suku kata tak bertekanan sering kali hampir tidak terlihat pada wajah asli; menaruh pose penuh di setiap fonem justru menghancurkan realisme.</li><li>Meningkatkan keterbacaan visual sekaligus menghemat waktu <em>polish</em> dan jumlah keyframe ekspor game.</li></ul>
@@ -873,7 +873,7 @@
 </details>
 <details>
 <summary><h3>C. Timing Offset antara Rahang, Bibir, Pipi, dan Lidah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memberikan sedikit perbedaan waktu (<em>offset</em>) antar-organ wajah agar tidak semua bagian berhenti tepat pada frame yang sama.</p>
+<p><strong>Catatan:</strong> Pemberian sedikit perbedaan waktu (<em>offset</em>) antar-organ wajah agar tidak semua bagian berhenti tepat pada frame yang sama.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memberikan sedikit perbedaan waktu (<em>offset</em>) antar-organ wajah agar tidak semua bagian berhenti tepat pada frame yang sama.</p>
 <h4>Poin bahasan</h4><ul><li>Sama seperti lengan dan tangan, bagian lunak wajah memiliki kelembaman berbeda dibanding tulang rahang yang keras.</li><li>Membuat tekstur lembut kulit wajah terasa elastis pada shot <em>close-up</em> resolusi tinggi.</li></ul>
@@ -886,7 +886,7 @@
 </details>
 <details>
 <summary><h3>D. Pembersihan F-Curve Lip Sync dan Kontrol Overshoot</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa merapikan kurva animasi wajah di Graph Editor untuk menghilangkan lonjakan liar (<em>spikes</em>), goyangan berlebih (<em>overshoot</em>), dan <em>tangent kink</em>.</p>
+<p><strong>Catatan:</strong> Perapian kurva animasi wajah di Graph Editor untuk menghilangkan lonjakan liar (<em>spikes</em>), goyangan berlebih (<em>overshoot</em>), dan <em>tangent kink</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merapikan kurva animasi wajah di Graph Editor untuk menghilangkan lonjakan liar (<em>spikes</em>), goyangan berlebih (<em>overshoot</em>), dan <em>tangent kink</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Animasi wajah yang dipenuhi keyframe padat sering mengalami <em>overshoot</em> tersembunyi di antara frame ketika memakai tangen <code>Auto-Clamped</code> atau <code>Spline</code> biasa.</li><li>Mencegah <em>mesh clipping</em>, <em>jitter</em>, dan membengkaknya ukuran berkas animasi di game engine.</li></ul>
@@ -899,7 +899,7 @@
 </details>
 <details>
 <summary><h3>E. Integrasi Kepala, Leher, dan Aksen Kalimat pada Lip Sync</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyelaraskan anggukan kepala, miring leher, dan tarikan napas dengan penekanan kata (<em>vocal stress</em>) agar dialog terasa penuh perasaan.</p>
+<p><strong>Catatan:</strong> Penyelarasan anggukan kepala, miring leher, dan tarikan napas dengan penekanan kata (<em>vocal stress</em>) agar dialog terasa penuh perasaan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyelaraskan anggukan kepala, miring leher, dan tarikan napas dengan penekanan kata (<em>vocal stress</em>) agar dialog terasa penuh perasaan.</p>
 <h4>Poin bahasan</h4><ul><li>Bahkan <em>lip sync</em> paling sempurna pun akan tampak seperti boneka <em>ventriloquist</em> jika kepala dan leher membeku diam saat bicara.</li><li>Menyatukan animasi bibir dengan akting seluruh tubuh sehingga dialog benar-benar memikat penonton.</li></ul>
@@ -916,7 +916,7 @@
 <p><strong>Catatan:</strong> Membahas layering ekspresi di atas lip sync, jembatan transisi memakai kedipan, emosi campuran, micro-expressions, dan audit keterbacaan jarak.</p>
 <details>
 <summary><h3>A. Melapisi Ekspresi Dasar di Atas Lip Sync Tanpa Konflik</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memisahkan kanal emosi (alis, mata, pipi, sudut senyum dasar) dari kanal bicara (rahang, <code>Wide/Narrow</code>, konsonan) memakai <em>Animation Layers</em>.</p>
+<p><strong>Catatan:</strong> Pemisahan kanal emosi (alis, mata, pipi, sudut senyum dasar) dari kanal bicara (rahang, <code>Wide/Narrow</code>, konsonan) memakai <em>Animation Layers</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memisahkan kanal emosi (alis, mata, pipi, sudut senyum dasar) dari kanal bicara (rahang, <code>Wide/Narrow</code>, konsonan) memakai <em>Animation Layers</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Jika ekspresi marah dan artikulasi bicara ditulis pada lapisan kurva tunggal, setiap revisi emosi mengharuskan animator menata ulang seluruh dialog.</li><li>Memungkinkan sutradara meminta revisi 'buat dia terdengar lebih cemas saat mengucapkan baris ini' dalam hitungan menit.</li></ul>
@@ -929,7 +929,7 @@
 </details>
 <details>
 <summary><h3>B. Jembatan Transisi Emosi Menggunakan Kedipan dan Gerak Kepala</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menghindari perubahan ekspresi mendadak yang tampak 'bocor' (<em>morphing</em>) dengan menyembunyikan perubahan di balik kedipan mata atau gerak kepala.</p>
+<p><strong>Catatan:</strong> Penghindaran perubahan ekspresi mendadak yang tampak 'bocor' (<em>morphing</em>) dengan menyembunyikan perubahan di balik kedipan mata atau gerak kepala.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menghindari perubahan ekspresi mendadak yang tampak 'bocor' (<em>morphing</em>) dengan menyembunyikan perubahan di balik kedipan mata atau gerak kepala.</p>
 <h4>Poin bahasan</h4><ul><li>Manusia jarang mengganti ekspresi wajah dalam garis lurus mekanis; perubahan pikiran hampir selalu ditandai oleh satu kedip cepat atau peralihan pandang.</li><li>Menciptakan momen perubahan batin (<em>thought process</em>) yang meyakinkan pada <em>close-up</em> film animasi.</li></ul>
@@ -942,7 +942,7 @@
 </details>
 <details>
 <summary><h3>C. Emosi Campuran (Bittersweet, Sarcasm, dan Nervous Smile)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa meracik ekspresi berlapis yang menunjukkan dua perasaan bertentangan sekaligus — mis. bibir tersenyum sementara alis tetap sedih/cemas.</p>
+<p><strong>Catatan:</strong> Peracikan ekspresi berlapis yang menunjukkan dua perasaan bertentangan sekaligus — mis. bibir tersenyum sementara alis tetap sedih/cemas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Meracik ekspresi berlapis yang menunjukkan dua perasaan bertentangan sekaligus — mis. bibir tersenyum sementara alis tetap sedih/cemas.</p>
 <h4>Poin bahasan</h4><ul><li>Karakter tiga dimensi yang menarik jarang hanya 100% senang atau 100% sedih; konflik batin di wajah justru membuat penonton terikat secara emosional.</li><li>Meningkatkan kualitas penceritaan naratif dan <em>acting subtext</em> pada film pendek maupun <em>cutscene</em> RPG.</li></ul>
@@ -955,9 +955,9 @@
 </details>
 <details>
 <summary><h3>D. Ekspresi Mikro (Micro-Expressions) dan Reaksi Tertahan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyisipkan kilasan emosi sejati yang sangat singkat (<code>4–12 frame</code>) sebelum karakter menutupinya kembali dengan ekspresi sosial.</p>
+<p><strong>Catatan:</strong> Penyisipan kilasan emosi sejati yang sangat singkat (<code>2–6 frame</code> pada 24 FPS) sebelum karakter menutupinya kembali dengan ekspresi sosial.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Menyisipkan kilasan emosi sejati yang sangat singkat (<code>4–12 frame</code>) sebelum karakter menutupinya kembali dengan ekspresi sosial.</p>
+<h4>Tujuan</h4><p>Menyisipkan kilasan emosi sejati yang sangat singkat (<code>2–6 frame</code> pada 24 FPS) sebelum karakter menutupinya kembali dengan ekspresi sosial.</p>
 <h4>Poin bahasan</h4><ul><li>Menurut riset Paul Ekman, emosi terpendam sering bocor selama seperlima hingga setengah detik sebelum kontrol sadar mengambil alih.</li><li>Memberi petunjuk halus (<em>foreshadowing</em>) tentang motif asli karakter antagonis atau misteri dalam cerita.</li></ul>
 <h4>Definisi &amp; notasi</h4><p>Ekspresi mikro (<em>micro-expression</em>): kemunculan ekspresi involuntari berdurasi sangat pendek (<code>1/25</code> hingga <code>1/5</code> detik, atau <strong><code>2–6 frame</code></strong> @ 24 FPS) pada satu atau beberapa AU kunci (mis. kilasan jijik <code>AU9</code> atau marah <code>AU4</code>).</p>
 <h4>Rumus &amp; prosedur</h4><p>Prosedur: (1) bangun pose dasar netral/sopan; (2) sisipkan puncak kilasan AU tersembunyi selama <code>3–5 frame</code> tepat setelah pemicu dialog; (3) kembalikan cepat ke pose sosial disertai gerak <em>eye dart</em> atau menelan ludah.</p>
@@ -968,7 +968,7 @@
 </details>
 <details>
 <summary><h3>E. Audit Keterbacaan Ekspresi dari Jarak Close-Up hingga Wide Shot</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyesuaikan intensitas pose wajah berdasarkan ukuran bingkai kamera (<em>shot framing</em>) agar emosi tidak hilang di layar jauh atau berlebihan di jarak dekat.</p>
+<p><strong>Catatan:</strong> Penyesuaian intensitas pose wajah berdasarkan ukuran bingkai kamera (<em>shot framing</em>) agar emosi tidak hilang di layar jauh atau berlebihan di jarak dekat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyesuaikan intensitas pose wajah berdasarkan ukuran bingkai kamera (<em>shot framing</em>) agar emosi tidak hilang di layar jauh atau berlebihan di jarak dekat.</p>
 <h4>Poin bahasan</h4><ul><li>Intensitas ekspresi <code>0,3</code> yang sempurna pada <em>extreme close-up</em> akan sama sekali tidak terlihat pada <em>wide shot</em> di mana kepala hanya sebesar 40 piksel.</li><li>Mencegah revisi mahal akibat animator memoles detail mikro yang tak terlihat di kamera akhir.</li></ul>
@@ -985,7 +985,7 @@
 <p><strong>Catatan:</strong> Membahas perencanaan acting beat dari naskah, thumbnailing &amp; Golden Pose, alur stepped blocking ke spline polish, pencegahan twinning, dan staging kamera.</p>
 <details>
 <summary><h3>A. Merencanakan Acting Beat dari Naskah dan Audio</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memecah satu adegan dialog menjadi unit-unit perubahan niat atau pikiran (<em>acting beats</em>) sebelum menyentuh kontrol rig.</p>
+<p><strong>Catatan:</strong> Pemecahan satu adegan dialog menjadi unit-unit perubahan niat atau pikiran (<em>acting beats</em>) sebelum menyentuh kontrol rig.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memecah satu adegan dialog menjadi unit-unit perubahan niat atau pikiran (<em>acting beats</em>) sebelum menyentuh kontrol rig.</p>
 <h4>Poin bahasan</h4><ul><li>Akting yang buruk biasanya terjadi karena animator langsung menggerakkan kontrol dari frame 1 tanpa memahami apa yang <em>sedang dipikirkan</em> karakter.</li><li>Menciptakan penceritaan karakter yang terstruktur, tajam, dan tidak terasa seperti gerakan acak tak bermakna.</li></ul>
@@ -998,7 +998,7 @@
 </details>
 <details>
 <summary><h3>B. Thumbnailing, Referensi Video, dan Pemilihan Golden Pose</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa merekam referensi akting diri sendiri dan membuat sketsa cepat (<em>thumbnails</em>) untuk menemukan <em>Golden Pose</em> paling kuat di setiap <em>beat</em>.</p>
+<p><strong>Catatan:</strong> Perekaman referensi akting diri sendiri dan membuat sketsa cepat (<em>thumbnails</em>) untuk menemukan <em>Golden Pose</em> paling kuat di setiap <em>beat</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merekam referensi akting diri sendiri dan membuat sketsa cepat (<em>thumbnails</em>) untuk menemukan <em>Golden Pose</em> paling kuat di setiap <em>beat</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Referensi video bukan untuk disalin mentah (<em>rotoscope</em>), melainkan untuk menangkap timing bobot alami, <em>micro-pause</em>, dan asimetri yang sering luput dari imajinasi.</li><li>Menghemat banyak jam revisi di 3D karena seluruh komposisi masalah <em>staging</em> diselesaikan lebih awal di atas kertas/video.</li></ul>
@@ -1011,7 +1011,7 @@
 </details>
 <details>
 <summary><h3>C. Alur Kerja Stepped Blocking hingga Spline Polish</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menjaga kendali penuh atas pose dan timing melalui tahapan disiplin: <em>Blocking → Breakdowns → Spline → Polish</em>.</p>
+<p><strong>Catatan:</strong> Penjagaan kendali penuh atas pose dan timing melalui tahapan disiplin: <em>Blocking → Breakdowns → Spline → Polish</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menjaga kendali penuh atas pose dan timing melalui tahapan disiplin: <em>Blocking → Breakdowns → Spline → Polish</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Melompat langsung ke kurva <em>Bezier/Spline</em> sejak awal membuat karakter tampak mengapung (<em>floaty</em>) dan menyulitkan evaluasi keputusan timing.</li><li>Standar kerja seluruh studio animasi besar (Pixar, DreamWorks, AAA game cinematics) untuk menjaga konsistensi kualitas.</li></ul>
@@ -1024,7 +1024,7 @@
 </details>
 <details>
 <summary><h3>D. Kontras Pose (Twinning Prevention) dan Berat Emosional</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memutus kesimetrisan tangan/kaki kiri-kanan (<em>twinning</em>) serta menciptakan kontras vertikal-horizontal untuk memperkuat emosi.</p>
+<p><strong>Catatan:</strong> Pemutusan kesimetrisan tangan/kaki kiri-kanan (<em>twinning</em>) serta menciptakan kontras vertikal-horizontal untuk memperkuat emosi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memutus kesimetrisan tangan/kaki kiri-kanan (<em>twinning</em>) serta menciptakan kontras vertikal-horizontal untuk memperkuat emosi.</p>
 <h4>Poin bahasan</h4><ul><li>Manusia jarang mengangkat kedua tangan tepat sejajar ke tinggi yang sama sambil berdiri lurus simetris; pose kembar (<em>twinning</em>) langsung terasa buatan dan membosankan.</li><li>Membuat <em>acting shot</em> terlihat alami, penuh kepribadian, dan enak dipandang meski diam di satu frame.</li></ul>
@@ -1037,7 +1037,7 @@
 </details>
 <details>
 <summary><h3>E. Staging Kamera, Arah Pandang Layar, dan Keterbacaan Shot</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menempatkan kamera, jarak focal length, dan arah pandang karakter agar aksi utama menjadi pusat perhatian tunggal tanpa gangguan visual.</p>
+<p><strong>Catatan:</strong> Penempatan kamera, jarak focal length, dan arah pandang karakter agar aksi utama menjadi pusat perhatian tunggal tanpa gangguan visual.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menempatkan kamera, jarak focal length, dan arah pandang karakter agar aksi utama menjadi pusat perhatian tunggal tanpa gangguan visual.</p>
 <h4>Poin bahasan</h4><ul><li>Pose terbaik sekalipun akan gagal jika tertutup tiang properti, berada di tepi gelap, atau terpotong pada sudut pandang yang membingungkan.</li><li>Menyatukan kerja animator dengan bahasa sinematografi sehingga hasil akhir tampil layaknya film produksi studio.</li></ul>
@@ -1054,7 +1054,7 @@
 <p><strong>Catatan:</strong> Membahas perancangan state machine, BlendSpace 1D/2D, layer masking tubuh atas/bawah, animation events, serta optimasi runtime/LOD.</p>
 <details>
 <summary><h3>A. Merancang State Machine: Idle, Walk, Run, Jump, dan Emote</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyusun peta status animasi (<em>state machine</em>) beserta kondisi transisi dan durasi <em>cross-fade</em> untuk mengendalikan karakter di game.</p>
+<p><strong>Catatan:</strong> Penyusunan peta status animasi (<em>state machine</em>) beserta kondisi transisi dan durasi <em>cross-fade</em> untuk mengendalikan karakter di game.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun peta status animasi (<em>state machine</em>) beserta kondisi transisi dan durasi <em>cross-fade</em> untuk mengendalikan karakter di game.</p>
 <h4>Poin bahasan</h4><ul><li>Klip animasi tunggal tidak berguna di game sampai diikat dalam logika transisi yang mencegah loncatan pose kasar antar aksi.</li><li>Menghilangkan celah miskomunikasi saat animator menyerahkan daftar klip ke <em>gameplay programmer</em> (Unity Animator / Unreal AnimBP).</li></ul>
@@ -1067,7 +1067,7 @@
 </details>
 <details>
 <summary><h3>B. BlendSpace 1D/2D untuk Lokomosi Multi-Arah</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menginterpolasi mulus antara kecepatan (<code>1D</code>) maupun gabungan kecepatan dan arah gerak (<code>2D</code>: maju, mundur, <em>strafe</em> kiri/kanan).</p>
+<p><strong>Catatan:</strong> Interpolasi mulus antara kecepatan (<code>1D</code>) maupun gabungan kecepatan dan arah gerak (<code>2D</code>: maju, mundur, <em>strafe</em> kiri/kanan).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menginterpolasi mulus antara kecepatan (<code>1D</code>) maupun gabungan kecepatan dan arah gerak (<code>2D</code>: maju, mundur, <em>strafe</em> kiri/kanan).</p>
 <h4>Poin bahasan</h4><ul><li>Pada game modern, karakter jarang hanya berjalan lurus di satu kecepatan; <em>BlendSpace</em> memadukan beberapa klip dasar menjadi ratusan variasi arah secara otomatis.</li><li>Menghasilkan pergerakan karakter halus responsif untuk game RPG, <em>shooter</em>, maupun <em>open-world</em>.</li></ul>
@@ -1080,7 +1080,7 @@
 </details>
 <details>
 <summary><h3>C. Layer Masking: Menggabungkan Lokomosi Bawah dan Ekspresi/Aksi Atas</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memakai <em>avatar/bone mask</em> untuk memutar animasi melambai, menembak, atau berbicara di tubuh bagian atas sementara kaki tetap berlari.</p>
+<p><strong>Catatan:</strong> Pemakaian <em>avatar/bone mask</em> untuk memutar animasi melambai, menembak, atau berbicara di tubuh bagian atas sementara kaki tetap berlari.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memakai <em>avatar/bone mask</em> untuk memutar animasi melambai, menembak, atau berbicara di tubuh bagian atas sementara kaki tetap berlari.</p>
 <h4>Poin bahasan</h4><ul><li>Tanpa <em>layer masking</em>, animator terpaksa membuat klip kombinasi terpisah untuk setiap aksi (<code>Walk+Wave</code>, <code>Run+Wave</code>, <code>Idle+Wave</code>), melipatgandakan beban kerja secara eksponensial.</li><li>Menghemat lebih dari 50% biaya produksi klip animasi karakter pada game skala menengah–besar.</li></ul>
@@ -1093,7 +1093,7 @@
 </details>
 <details>
 <summary><h3>D. Animation Events (Footstep, Audio Dialog, dan VFX Trigger)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyisipkan penanda waktu presisi di dalam klip untuk memicu suara langkah kaki, partikel debu, atau sinkronisasi dialog audio.</p>
+<p><strong>Catatan:</strong> Penyisipan penanda waktu presisi di dalam klip untuk memicu suara langkah kaki, partikel debu, atau sinkronisasi dialog audio.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyisipkan penanda waktu presisi di dalam klip untuk memicu suara langkah kaki, partikel debu, atau sinkronisasi dialog audio.</p>
 <h4>Poin bahasan</h4><ul><li>Memicu suara langkah kaki dengan <em>timer</em> acak di kode sering meleset dari momen sepatu benar-benar menyentuh tanah; <em>Animation Event</em> mengikat pemicu tepat ke frame kontak.</li><li>Menyatukan respons audio, visual, dan animasi karakter sehingga terasa solid dan imersif.</li></ul>
@@ -1106,7 +1106,7 @@
 </details>
 <details>
 <summary><h3>E. Optimasi Runtime: Keyframe Reduction, Kompresi, dan LOD Animasi</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menekan penggunaan RAM, ukuran file paket game, dan beban CPU evaluasi tulang tanpa merusak kontak kaki atau ketajaman <em>lip sync</em>.</p>
+<p><strong>Catatan:</strong> Penekanan penggunaan RAM, ukuran file paket game, dan beban CPU evaluasi tulang tanpa merusak kontak kaki atau ketajaman <em>lip sync</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menekan penggunaan RAM, ukuran file paket game, dan beban CPU evaluasi tulang tanpa merusak kontak kaki atau ketajaman <em>lip sync</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Ratusan klip hasil <em>bake</em> rapat 60 FPS yang mengandung ribuan keyframe datar redundan akan memakan puluhan megabyte memori secara sia-sia.</li><li>Menjaga FPS tinggi dan waktu muat (<em>loading time</em>) cepat pada platform mobile, konsol, maupun web (<em>WebGL/WebGPU</em>).</li></ul>
@@ -1123,7 +1123,7 @@
 <p><strong>Catatan:</strong> Membahas ekspor glTF 2.0 (skeleton+morph target), FBX untuk Unity/Unreal, Alembic/USD untuk film/iklan, baking rig ke deform, dan checklist re-import test.</p>
 <details>
 <summary><h3>A. Ekspor glTF 2.0: Animasi Skeleton dan Morph Target Weights</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengonfigurasi ekspor glTF 2.0/GLB yang memuat hierarki tulang deformasi sekaligus array bobot <em>morph target</em> wajah dalam satu berkas standar web/game.</p>
+<p><strong>Catatan:</strong> Konfigurasi ekspor glTF 2.0/GLB yang memuat hierarki tulang deformasi sekaligus array bobot <em>morph target</em> wajah dalam satu berkas standar web/game.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengonfigurasi ekspor glTF 2.0/GLB yang memuat hierarki tulang deformasi sekaligus array bobot <em>morph target</em> wajah dalam satu berkas standar web/game.</p>
 <h4>Poin bahasan</h4><ul><li>glTF 2.0 adalah standar terbuka modern yang mendukung animasi <code>translation</code>, <code>rotation</code> (quaternion), <code>scale</code>, dan kanal <code>weights</code> untuk ekspresi wajah.</li><li>Standar utama pengiriman karakter 3D interaktif ke WebGL, Three.js, Godot, Babylon.js, serta AR/VR modern.</li></ul>
@@ -1136,7 +1136,7 @@
 </details>
 <details>
 <summary><h3>B. Ekspor FBX untuk Unity dan Unreal Engine</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyetel konvensi sumbu, skala, <code>Add Leaf Bones</code>, dan pemisahan <em>mesh</em> vs <em>anim-only</em> saat mengekspor ke Unity/Unreal via FBX.</p>
+<p><strong>Catatan:</strong> Penyetelan konvensi sumbu, skala, <code>Add Leaf Bones</code>, dan pemisahan <em>mesh</em> vs <em>anim-only</em> saat mengekspor ke Unity/Unreal via FBX.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyetel konvensi sumbu, skala, <code>Add Leaf Bones</code>, dan pemisahan <em>mesh</em> vs <em>anim-only</em> saat mengekspor ke Unity/Unreal via FBX.</p>
 <h4>Poin bahasan</h4><ul><li>FBX tetap menjadi jembatan industri paling umum antara Blender/Maya dengan Unity dan Unreal Engine, namun rentan error skala dan rotasi bila opsi ekspornya keliru.</li><li>Memastikan integrasi halus antara tim DCC dan programmer engine tanpa perlu mengedit ulang ratusan <em>import setting</em>.</li></ul>
@@ -1149,7 +1149,7 @@
 </details>
 <details>
 <summary><h3>C. Alembic (.abc) dan USD untuk Pipa Film dan Iklan</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memilih format cache geometri (<em>Alembic</em>) atau deskripsi adegan berlapis (<em>OpenUSD</em>) ketika targetnya adalah <em>render offline</em> film dan iklan.</p>
+<p><strong>Catatan:</strong> Pemilihan format cache geometri (<em>Alembic</em>) atau deskripsi adegan berlapis (<em>OpenUSD</em>) ketika targetnya adalah <em>render offline</em> film dan iklan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memilih format cache geometri (<em>Alembic</em>) atau deskripsi adegan berlapis (<em>OpenUSD</em>) ketika targetnya adalah <em>render offline</em> film dan iklan.</p>
 <h4>Poin bahasan</h4><ul><li>Pada produksi film dan iklan yang bebas batasan shader real-time, geometri penuh beserta deformasi otot kompleks, <em>corrective sculpt</em>, dan simulasi kain sering diekspor sebagai <em>cache</em> vertex.</li><li>Memungkinkan departemen <em>lighting/compositing</em> me-render ribuan frame bebas <em>bug rig</em> atau perbedaan versi <em>plugin</em>.</li></ul>
@@ -1162,7 +1162,7 @@
 </details>
 <details>
 <summary><h3>D. Baking Animasi Wajah dan Tubuh dari Rig Kontrol ke Deform</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa membekukan seluruh efek constraint IK, driver ekspresi, <em>combo shape</em>, dan <em>animation layer</em> menjadi keyframe lokal bersih sebelum ekspor.</p>
+<p><strong>Catatan:</strong> Pembekuan seluruh efek constraint IK, driver ekspresi, <em>combo shape</em>, dan <em>animation layer</em> menjadi keyframe lokal bersih sebelum ekspor.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Membekukan seluruh efek constraint IK, driver ekspresi, <em>combo shape</em>, dan <em>animation layer</em> menjadi keyframe lokal bersih sebelum ekspor.</p>
 <h4>Poin bahasan</h4><ul><li>Engine game dan format <code>.abc/.glb/.fbx</code> tidak dapat menjalankan <em>expression/driver Python</em>, <em>NLA layer</em>, maupun constraint khusus Blender/Maya.</li><li>Langkah wajib terakhir yang menjamin 'apa yang dilihat di viewport DCC = apa yang tampil di runtime/render'.</li></ul>
@@ -1175,7 +1175,7 @@
 </details>
 <details>
 <summary><h3>E. Checklist Re-Import Test dan Verifikasi Bebas Artefak Pasca-Ekspor</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa melakukan uji impor ulang berkas ekspor di proyek kosong baru untuk menangkap error sumbu, jumlah tulang, durasi, dan bobot wajah sebelum serah terima.</p>
+<p><strong>Catatan:</strong> Pelaksanaan uji impor ulang berkas ekspor di proyek kosong baru untuk menangkap error sumbu, jumlah tulang, durasi, dan bobot wajah sebelum serah terima.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Melakukan uji impor ulang berkas ekspor di proyek kosong baru untuk menangkap error sumbu, jumlah tulang, durasi, dan bobot wajah sebelum serah terima.</p>
 <h4>Poin bahasan</h4><ul><li>Jangan pernah mengasumsikan file ekspor berhasil hanya karena tombol 'Export' selesai tanpa pesan <em>error</em> merah.</li><li>Menghapus 90% bolak-balik revisi teknis antara animator dan tim <em>integration/technical artist</em>.</li></ul>
@@ -1192,7 +1192,7 @@
 <p><strong>Catatan:</strong> Membahas rubrik audit walk/run dan facial/lip sync, diagnostik masalah umum, studi kasus end-to-end maskot 10 detik, serta serah terima ke Buku 09–11.</p>
 <details>
 <summary><h3>A. Rubrik Audit Kualitas Walk/Run Cycle (Keseimbangan, Arc, dan Berat)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa mengevaluasi kualitas klip lokomosi secara objektif memakai rubrik 5 kriteria terukur sebelum disetujui masuk produksi.</p>
+<p><strong>Catatan:</strong> Evaluasi kualitas klip lokomosi secara objektif memakai rubrik 5 kriteria terukur sebelum disetujui masuk produksi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Mengevaluasi kualitas klip lokomosi secara objektif memakai rubrik 5 kriteria terukur sebelum disetujui masuk produksi.</p>
 <h4>Poin bahasan</h4><ul><li>Kritik subjektif seperti 'jalannya kurang enak' tidak dapat ditindaklanjuti; rubrik terukur mengubah revisi menjadi daftar perbaikan konkret.</li><li>Mempercepat proses <em>daily review</em> di studio dan membantu animator belajar mandiri dengan standar industri.</li></ul>
@@ -1205,7 +1205,7 @@
 </details>
 <details>
 <summary><h3>B. Rubrik Audit Kualitas Facial Animation dan Lip Sync</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menilai kejelasan akting wajah dan akurasi sinkronisasi dialog memakai rubrik objektif berbasis <em>mute test</em>, <em>eye darts</em>, dan <em>FACS</em>.</p>
+<p><strong>Catatan:</strong> Penilaian kejelasan akting wajah dan akurasi sinkronisasi dialog memakai rubrik objektif berbasis <em>mute test</em>, <em>eye darts</em>, dan <em>FACS</em>.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menilai kejelasan akting wajah dan akurasi sinkronisasi dialog memakai rubrik objektif berbasis <em>mute test</em>, <em>eye darts</em>, dan <em>FACS</em>.</p>
 <h4>Poin bahasan</h4><ul><li>Kualitas wajah diukur dari kejujuran emosi dan presisi waktu, bukan sekadar banyaknya jumlah gerakan mulut.</li><li>Menjamin standar konsisten pada proyek yang melibatkan beberapa animator wajah sekaligus.</li></ul>
@@ -1218,7 +1218,7 @@
 </details>
 <details>
 <summary><h3>C. Diagnostik Masalah Umum: Foot Sliding, Popping, dan Chattering</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa memetakan gejala cacat animasi paling umum langsung ke akar penyebab matematis/rigging beserta langkah perbaikan tercepatnya.</p>
+<p><strong>Catatan:</strong> Pemetaan gejala cacat animasi paling umum langsung ke akar penyebab matematis/rigging beserta langkah perbaikan tercepatnya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Memetakan gejala cacat animasi paling umum langsung ke akar penyebab matematis/rigging beserta langkah perbaikan tercepatnya.</p>
 <h4>Poin bahasan</h4><ul><li>Mengetahui cara mendiagnosis <em>popping</em> atau <em>chattering</em> dalam hitungan detik menghemat jam kerja berulang saat mendekati tenggat produksi.</li><li>Menjadi panduan pemecahan masalah cepat (<em>troubleshooting cheat-sheet</em>) bagi tim animator junior maupun senior.</li></ul>
@@ -1231,7 +1231,7 @@
 </details>
 <details>
 <summary><h3>D. Studi Kasus End-to-End: Maskot 10 Detik (Idle → Walk → Stop → Bicara)</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa merangkai seluruh materi Buku 08 ke dalam satu proyek utuh berdurasi 10 detik (240 frame @ 24 FPS) dari persiapan aset hingga ekspor tervalidasi.</p>
+<p><strong>Catatan:</strong> Perangkaian seluruh materi Buku 08 ke dalam satu proyek utuh berdurasi 10 detik (240 frame @ 24 FPS) dari persiapan aset hingga ekspor tervalidasi.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Merangkai seluruh materi Buku 08 ke dalam satu proyek utuh berdurasi 10 detik (240 frame @ 24 FPS) dari persiapan aset hingga ekspor tervalidasi.</p>
 <h4>Poin bahasan</h4><ul><li>Studi kasus terpadu membuktikan keterhubungan antara <em>idle</em>, lokomosi, transisi, akting, ekspresi FACS, <em>lip sync</em>, dan validasi ekspor <code>.glb/.fbx</code>.</li><li>Dapat langsung digunakan sebagai proyek portofolio unggulan animator karakter 3D yang menampilkan lokomosi sekaligus akting wajah.</li></ul>
@@ -1244,7 +1244,7 @@
 </details>
 <details>
 <summary><h3>E. Serah Terima Produksi dan Jembatan ke Buku 09–11</h3></summary>
-<p><strong>Catatan:</strong> Memeriksa menyusun paket serah terima bersih (<em>handoff package</em>) berisi berkas baked, laporan QC, dan metadata bagi divisi fisika sekunder, mocap, serta rendering.</p>
+<p><strong>Catatan:</strong> Penyusunan paket serah terima bersih (<em>handoff package</em>) berisi berkas baked, laporan QC, dan metadata bagi divisi fisika sekunder, mocap, serta rendering.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Menyusun paket serah terima bersih (<em>handoff package</em>) berisi berkas baked, laporan QC, dan metadata bagi divisi fisika sekunder, mocap, serta rendering.</p>
 <h4>Poin bahasan</h4><ul><li>Pekerjaan animator baru benar-benar tuntas ketika divisi hilir dapat langsung memuat aset tanpa menanyakan ulang lokasi file, jumlah frame, atau FPS.</li><li>Menutup siklus produksi animasi karakter secara profesional sesuai standar studio modern.</li></ul>
