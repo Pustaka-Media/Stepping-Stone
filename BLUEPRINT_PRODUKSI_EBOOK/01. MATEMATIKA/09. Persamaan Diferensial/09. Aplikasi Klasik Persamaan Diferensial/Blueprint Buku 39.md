@@ -8,9 +8,9 @@
 
 <p><strong>Rujukan Utama:</strong></p>
 <ul>
-  <li><strong>[S1]</strong> Alexander, C. K., &amp; Sadiku, M. N. O. (2021). <em>Fundamentals of Electric Circuits</em> (7th ed.). McGraw-Hill (Ch. 7–8, First/Second-Order Circuits; Ch. 14, Frequency Response).</li>
-  <li><strong>[S2]</strong> Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2021). <em>Elementary Differential Equations and Boundary Value Problems</em> (12th ed.). Wiley (Ch. 3, Mechanical &amp; Electrical Vibrations).</li>
-  <li><strong>[S3]</strong> Edwards, C. H., &amp; Penney, D. E. (2014). <em>Differential Equations and Boundary Value Problems: Computing and Modeling</em> (5th ed.). Pearson.</li>
+  <li><strong>[S1]</strong> Alexander, C. K., &amp; Sadiku, M. N. O. (2021). <em>Fundamentals of Electric Circuits</em> (7th ed.). McGraw-Hill (Ch. 1–2, Basic Laws; Ch. 4.3, Superposition; Ch. 7–8, First/Second-Order Circuits; Ch. 9 &amp; 11, Sinusoids &amp; AC Power; Ch. 10.4, Frequency-Domain Superposition; Ch. 14, Frequency Response).</li>
+  <li><strong>[S2]</strong> Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2021). <em>Elementary Differential Equations and Boundary Value Problems</em> (12th ed.). Wiley (Ch. 2.1, First-Order Linear; Ch. 3.4–3.5 &amp; 3.7, Vibrations &amp; Electrical Circuits; Ch. 8, Numerical Methods: Euler &amp; Runge-Kutta).</li>
+  <li><strong>[S3]</strong> Edwards, C. H., &amp; Penney, D. E. (2014). <em>Differential Equations and Boundary Value Problems: Computing and Modeling</em> (5th ed.). Pearson (Ch. 2.4–2.6, Numerical Methods; Ch. 3.4 &amp; 3.6–3.7, Oscillations &amp; RLC Circuits).</li>
 </ul>
 
 <details>
@@ -1314,7 +1314,7 @@
   <p><strong>Catatan:</strong> Konteks Bab 11.E — Cara membaca grafik Bode praktis pada <em>Model Sirkuit Listrik: RLC, Transien, dan Resonansi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu langkah audit: cek 0 dB, cari titik $-3$ dB, ukur kemiringan dekade.</p>
+  <p>Pembaca mampu melakukan langkah audit grafik Bode: memeriksa acuan 0 dB, menentukan titik $-3$ dB, dan mengukur kemiringan per dekade.</p>
   <h4>Poin bahasan</h4>
   <p>Aspek utama Cara membaca grafik Bode praktis: Menarik informasi penguatan, <em>cut-off</em>, dan redaman dari satu gambar. Rujukan bab: [S1] Ch. 14.2.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1364,7 +1364,7 @@
   <p><strong>Catatan:</strong> Konteks Bab 12.B — Konsep <em>margin</em> fasa sederhana pada <em>Model Sirkuit Listrik: RLC, Transien, dan Resonansi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu selisih sudut fasa terhadap $-180^\circ$ saat penguatan tepat 0 dB.</p>
+  <p>Pembaca mampu menghitung selisih sudut fasa terhadap $-180^\circ$ saat penguatan tepat 0 dB.</p>
   <h4>Poin bahasan</h4>
   <p>Aspek utama Konsep <em>margin</em> fasa sederhana: Mengenal batas aman terhadap osilasi tak diinginkan pada loop umpan balik. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7, [S3] Ch. 3.6.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1546,7 +1546,7 @@
   <p><strong>Catatan:</strong> Konteks Bab 13.E — Ringkasan aturan desain cepat pada <em>Model Sirkuit Listrik: RLC, Transien, dan Resonansi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu pemetaan kebutuhan $\to$ komponen keluaran.</p>
+  <p>Pembaca mampu memetakan kebutuhan penyaringan frekuensi ke pemilihan titik keluaran komponen RLC.</p>
   <h4>Poin bahasan</h4>
   <p>Aspek utama Ringkasan aturan desain cepat: Daftar periksa pemilihan topologi filter sesuai target sinyal. Rujukan bab: [S1] Ch. 14.5.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1604,7 +1604,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Rumus kunci: $v_s(t) = \frac{4V_m}{\pi}\left(\sin\omega_0 t + \frac{1}{3}\sin 3\omega_0 t + \dots\right)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $R=10\,\Omega$ ($Q=10$), harmonik pertama di $\omega_0=200$ lolos penuh ($|H|=1$), sedangkan harmonik ke-3 di $600$ rad/s ($X \approx 267\,\Omega$) teredam ke $|H| \approx 0,037$! Latihan: Hitung redaman harmonik ke-5.</p>
+  <p>Pada $R=10\,\Omega$ ($Q=10$), harmonik pertama di $\omega_0=200$ lolos penuh ($|H|=1$), sedangkan harmonik ke-3 di $600$ rad/s ($X \approx 267\,\Omega$) teredam ke $|H| \approx 0,0375$! Latihan: Hitung redaman harmonik ke-5.</p>
   <h4>Batas Cakupan</h4>
   <p>Contoh nyata sinergi deret Fourier dan PD rangkaian.</p>
   <h4>Keterkaitan</h4>
@@ -1894,7 +1894,7 @@
   <p><strong>Catatan:</strong> Konteks Bab 16.E — Daftar periksa validasi desain pada <em>Model Sirkuit Listrik: RLC, Transien, dan Resonansi</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu cek rezim redaman, <em>overshoot</em>, rating V kapasitor, rating W resistor, dan toleransi.</p>
+  <p>Pembaca mampu memeriksa rezim redaman, overshoot, rating tegangan kapasitor, rating daya resistor, dan toleransi komponen.</p>
   <h4>Poin bahasan</h4>
   <p>Aspek utama Daftar periksa validasi desain: Lima pengecekan wajib sebelum merakit rangkaian RLC nyata. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7.</p>
   <h4>Definisi &amp; notasi</h4>
