@@ -47,7 +47,7 @@
     <li>Kelebihan tabel untuk masalah simetris berdimensi besar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tabel hasil (*payoff table*) memetakan fungsi $V(a_i, s_j)$ untuk satu himpunan tindakan $A$ dan satu himpunan keadaan $S$. Pohon keputusan memperluasnya menjadi graf berarah tak bersiklus (*directed acyclic graph*) berbentuk pohon berakar.</p>
+  <p>Tabel hasil (<em>payoff table</em>) memetakan fungsi $V(a_i, s_j)$ untuk satu himpunan tindakan $A$ dan satu himpunan keadaan $S$. Pohon keputusan memperluasnya menjadi graf berarah tak bersiklus (<em>directed acyclic graph</em>) berbentuk pohon berakar.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Kriteria pemilihan: gunakan tabel jika $|T| = 1$ (satu tahap) dan daftar aksi simetris; gunakan pohon jika $|T| \ge 2$ atau jika aksi yang tersedia di tahap kedua bergantung pada keadaan alam yang terjadi (struktur asimetris).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -68,13 +68,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Alternatif tindakan sebagai variabel terkendali pengambil keputusan</li>
-    <li>Keadaan alam (*states of nature*) sebagai ketidakpastian eksternal</li>
-    <li>Hasil akhir (*payoff*) sebagai konsekuensi bersih dari kombinasi keduanya</li>
+    <li>Keadaan alam (<em>states of nature</em>) sebagai ketidakpastian eksternal</li>
+    <li>Hasil akhir (<em>payoff</em>) sebagai konsekuensi bersih dari kombinasi keduanya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Model keputusan didefinisikan oleh tripel $(A, S, V)$ dengan $A = \{a_1, \dots, a_m\}$ himpunan alternatif, $S = \{s_1, \dots, s_n\}$ himpunan keadaan alam, dan $V: A \times S \to \mathbb{R}$ fungsi konsekuensi (Clemen &amp; Reilly, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah inventarisasi: (1) pastikan alternatif saling meniadakan (*mutually exclusive*) dan mencakup opsi 'tidak melakukan apa-apa'; (2) pastikan keadaan alam saling lepas dan lengkap secara kolektif (*MECE*); (3) ukur setiap hasil dalam satuan tunggal yang konsisten (mis. juta rupiah nilai kini).</p>
+  <p>Langkah inventarisasi: (1) pastikan alternatif saling meniadakan (<em>mutually exclusive</em>) dan mencakup opsi 'tidak melakukan apa-apa'; (2) pastikan keadaan alam saling lepas dan lengkap secara kolektif (<em>MECE</em>); (3) ukur setiap hasil dalam satuan tunggal yang konsisten (mis. juta rupiah nilai kini).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus sewa kios bazar: $A = \{\text{sewa besar, sewa kecil, batal}\}$, $S = \{\text{ramai, sedang, sepi}\}$, dan $V$ adalah laba bersih dalam juta rupiah (mis. sewa besar saat ramai = $+18$, saat sepi = $-10$; batal di semua keadaan = $0$). Latihan: lengkapi unsur $(A, S, V)$ untuk keputusan membawa payung atau tidak.</p>
   <h4>Batas Cakupan</h4>
@@ -92,12 +92,12 @@
   <p>Merumuskan syarat berlakunya kriteria nilai harap moneter sebagai panduan pilihan di dalam pohon keputusan.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Makna netralitas risiko (*risk neutrality*) pada skala proyek relatif kecil</li>
+    <li>Makna netralitas risiko (<em>risk neutrality</em>) pada skala proyek relatif kecil</li>
     <li>Prinsip pilihan berdasarkan ekspektasi dibandingkan skenario tunggal</li>
     <li>Indikator kapan kriteria EMV mulai perlu didampingi ukuran risiko lain</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria *Expected Monetary Value* (EMV) mengasumsikan pengambil keputusan bersikap netral risiko, yaitu fungsi utilitas $u(x) = \alpha x + \beta$ dengan $\alpha &gt; 0$ sehingga $\arg\max E[u(X)] = \arg\max E[X]$ (Hillier &amp; Lieberman, 2021).</p>
+  <p>Kriteria <em>Expected Monetary Value</em> (EMV) mengasumsikan pengambil keputusan bersikap netral risiko, yaitu fungsi utilitas $u(x) = \alpha x + \beta$ dengan $\alpha &gt; 0$ sehingga $\arg\max E[u(X)] = \arg\max E[X]$ (Hillier &amp; Lieberman, 2021).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji kelayakan EMV: (1) cek apakah kerugian terburuk mengancam kelangsungan finansial; (2) cek apakah keputusan bersifat berulang atau portofolio; (3) bila kerugian terburuk dapat menyebabkan kebangkrutan, catat bahwa EMV harus dilengkapi batas risiko atau analisis sensitivitas.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -105,7 +105,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengembangan penuh teori utilitas von Neumann–Morgenstern dan koefisien penghindaran risiko berada di luar Buku 38 (dirujuk ke Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar interpretasi perhitungan EMV di Bab 3 dan diskusi keterbatasan di Bab 17. <strong>Sumber:</strong> Raiffa (1968), Bab 1; Clemen &amp; Reilly (2014), Bab 1–2.</p>
+  <p>Menyiapkan dasar interpretasi perhitungan EMV di Bab 3 dan diskusi keterbatasan di Bab 17. <strong>Sumber:</strong> Raiffa (1968), Bab 1; Clemen &amp; Reilly (2014), Bab 1–2.; Hillier &amp; Lieberman (2021), Bab 16</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap nilai harap selalu aman hanya karena angkanya positif, tanpa memeriksa dampak skenario kerugian terburuk terhadap kapasitas modal.</p>
   </details>
@@ -194,23 +194,23 @@
   <p><strong>Catatan:</strong> Menetapkan konvensi segitiga ujung serta cara mencatat arus kas bersih.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung dan menuliskan nilai hasil akhir (*terminal payoff*) secara konsisten pada setiap daun pohon.</p>
+  <p>Menghitung dan menuliskan nilai hasil akhir (<em>terminal payoff</em>) secara konsisten pada setiap daun pohon.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Simbol segitiga ($\triangle$) sebagai simpul akhir (*terminal node*)</li>
+    <li>Simbol segitiga ($\triangle$) sebagai simpul akhir (<em>terminal node</em>)</li>
     <li>Pemisahan antara pendapatan kotor, biaya sepanjang lintasan, dan hasil bersih</li>
     <li>Konsistensi tanda positif/negatif dan satuan (mis. juta rupiah)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Simpul akhir $T_r$ dilambangkan segitiga ($\triangle$). Jika lintasan dari akar ke $T_r$ melewati biaya cabang $c_1, c_2, \dots, c_t$ dan menghasilkan penerimaan $R_r$, maka payoff bersih adalah $V_r = R_r - \sum_{i=1}^{t} c_i$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pencatatan: (1) telusuri setiap lintasan dari akar ke daun; (2) kurangi semua biaya tambahan yang **belum** dihitung sebelumnya; (3) cantumkan satu angka bersih di kanan segitiga beserta tanda ($+$ atau $-$). Hindari pencampuran *cash flow* bruto dan neto.</p>
+  <p>Langkah pencatatan: (1) telusuri setiap lintasan dari akar ke daun; (2) kurangi semua biaya tambahan yang <strong>belum</strong> dihitung sebelumnya; (3) cantumkan satu angka bersih di kanan segitiga beserta tanda ($+$ atau $-$). Hindari pencampuran <em>cash flow</em> bruto dan neto.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Biaya survei Rp15 juta + biaya konstruksi Rp200 juta + penerimaan pasar tinggi Rp340 juta menghasilkan $V = 340 - (15 + 200) = +125$ juta. Bila pasar rendah memberi Rp140 juta, maka $V = 140 - 215 = -75$ juta. Latihan: hitung $V$ untuk jalur tanpa survei dengan konstruksi Rp200 juta dan penerimaan Rp140 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup metode diskonto arus kas (NPV) multitahun yang baru diperkenalkan singkat pada opsi menunggu di Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup trinitas simbol pohon ($\square, \bigcirc, \triangle$) bersama 2A–2B dan mendukung perhitungan *rollback* (Bab 4). <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 3; Winston (2004), Bab 13.</p>
+  <p>Menutup trinitas simbol pohon ($\square, \bigcirc, \triangle$) bersama 2A–2B dan mendukung perhitungan <em>rollback</em> (Bab 4). <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 3; Winston (2004), Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengurangi biaya konstruksi dua kali—sekali pada cabang awal dan sekali lagi di angka payoff akhir.</p>
   </details>
@@ -219,11 +219,11 @@
   <p><strong>Catatan:</strong> Memastikan struktur percabangan tidak menyisakan celah maupun duplikasi logika.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memvalidasi bahwa setiap simpul keputusan dan peluang memenuhi prinsip *Mutually Exclusive and Collectively Exhaustive* (MECE).</p>
+  <p>Memvalidasi bahwa setiap simpul keputusan dan peluang memenuhi prinsip <em>Mutually Exclusive and Collectively Exhaustive</em> (MECE).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Uji saling meniadakan (*mutually exclusive*) antar cabang sejajar</li>
-    <li>Uji kelengkapan kolektif (*collectively exhaustive*) terhadap seluruh skenario</li>
+    <li>Uji saling meniadakan (<em>mutually exclusive</em>) antar cabang sejajar</li>
+    <li>Uji kelengkapan kolektif (<em>collectively exhaustive</em>) terhadap seluruh skenario</li>
     <li>Menangani kategori residual ('Lainnya') secara terukur</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -249,10 +249,10 @@
   <ul>
     <li>Aturan kiri ke kanan mengikuti urutan terungkapnya informasi</li>
     <li>Mengapa pohon tidak harus memiliki cabang simetris di semua sisi</li>
-    <li>Penandaan cabang berhenti lebih awal (*early termination*)</li>
+    <li>Penandaan cabang berhenti lebih awal (<em>early termination</em>)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada pohon keputusan valid, lintasan dari akar ke daun bersifat monoton terhadap waktu: $t(u) \le t(v)$ untuk setiap busur berarah $(u, v)$. Cabang tidak seragam disebut *asymmetric decision tree* (Clemen &amp; Reilly, 2014).</p>
+  <p>Pada pohon keputusan valid, lintasan dari akar ke daun bersifat monoton terhadap waktu: $t(u) \le t(v)$ untuk setiap busur berarah $(u, v)$. Cabang tidak seragam disebut <em>asymmetric decision tree</em> (Clemen &amp; Reilly, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur tata letak: (1) bagi bidang gambar menjadi kolom tahap waktu ($t=0, t=1, t=2$); (2) tempatkan simpul sesuai kolom saat informasi baru tersedia; (3) biarkan cabang yang selesai lebih awal berhenti di segitiga tanpa dipaksa bercabang palsu.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -313,7 +313,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Data historis 40 bulan mencatat permintaan tinggi 12 bulan, sedang 20 bulan, rendah 8 bulan. Peluangnya $p = [12/40, 20/40, 8/40] = [0,30; 0,50; 0,20]$. Bila payoff dalam Rp juta adalah $[100, 30, -20]$, $\text{EMV} = 0,30(100)+0,50(30)+0,20(-20) = 41$ juta. Latihan: hitung EMV jika salah satu nilai tercatat dalam Rp ribu (mis. $30.000$) dan koreksi satuannya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik *smoothing* statistik atau estimasi Bayesian untuk sampel kecil.</p>
+  <p>Tidak membahas teknik <em>smoothing</em> statistik atau estimasi Bayesian untuk sampel kecil.</p>
   <h4>Keterkaitan</h4>
   <p>Memperkuat 3A dan mencegah galat sistematis saat menghitung pohon besar di Bab 6 dan Bab 18. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Winston (2004), Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -342,7 +342,7 @@
   <h4>Keterkaitan</h4>
   <p>Melengkapi 2C dan langsung mencegah kesalahan hitung ganda yang diulas di Bab 13. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Winston (2004), Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengurangi biaya $c$ di ujung daun **dan** menguranginya lagi setelah menghitung EMV di simpul lingkaran.</p>
+  <p>Mengurangi biaya $c$ di ujung daun <strong>dan</strong> menguranginya lagi setelah menghitung EMV di simpul lingkaran.</p>
   </details>
   <details>
   <summary><h3>D. Interpretasi frekuensi jangka panjang EMV</h3></summary>
@@ -407,7 +407,7 @@
     <li>Kapan median atau modus perlu dicatat berdampingan dengan EMV</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Simpangan baku payoff adalah $\sigma = \sqrt{\sum_{j=1}^{n} p_j (v_j - \text{EMV})^2}$. Ukuran sebaran ini tidak menggantikan EMV dalam *rollback*, melainkan melengkapi profil risiko (Clemen &amp; Reilly, 2014).</p>
+  <p>Simpangan baku payoff adalah $\sigma = \sqrt{\sum_{j=1}^{n} p_j (v_j - \text{EMV})^2}$. Ukuran sebaran ini tidak menggantikan EMV dalam <em>rollback</em>, melainkan melengkapi profil risiko (Clemen &amp; Reilly, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika dua cabang memiliki EMV sama atau hampir sama (selisih $&lt; 5\%$), hitung $\sigma$ dan peluang rugi $P(V &lt; 0)$ untuk memberikan perbandingan risiko yang jujur.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -415,7 +415,7 @@
   <h4>Batas Cakupan</h4>
   <p>Optimisasi portofolio rata-rata–variansi Markowitz berada di luar cakupan Buku 38.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi 3A–3E dan mempersiapkan pembaca menilai profil risiko di Bab 6 serta Bab 17. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Winston (2004), Bab 13.</p>
+  <p>Melengkapi 3A–3E dan mempersiapkan pembaca menilai profil risiko di Bab 6 serta Bab 17. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Winston (2004), Bab 13.; Clemen &amp; Reilly (2014)</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai dua alternatif identik hanya karena EMV-nya sama tanpa melihat bahwa satu alternatif bebas risiko dan lainnya berpotensi rugi besar.</p>
   </details>
@@ -432,20 +432,20 @@
   <p>Menerapkan prinsip bahwa strategi optimal dari awal mengandung pilihan optimal di setiap subpohon.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep induksi mundur (*backward induction*) pada graf pohon hingga</li>
+    <li>Konsep induksi mundur (<em>backward induction</em>) pada graf pohon hingga</li>
     <li>Alasan tidak dapat memilih cabang tahap 1 sebelum nilai tahap 2 diketahui</li>
     <li>Kesesuaian dengan prinsip optimalitas Bellman versi diskret</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk setiap simpul keputusan $D$, nilai optimalnya adalah $V^*(D) = \max_{a \in A(D)} V(\text{ujung } a)$ (maksimasi laba) atau $\min$ (minimasi biaya), dihitung secara rekursif dari daun menuju akar (Raiffa, 1968).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan urut evaluasi: suatu simpul hanya boleh dinilai setelah **seluruh** simpul anaknya memiliki nilai tunggal (baik dari $\triangle$, maupun hasil evaluasi simpul lebih kanan).</p>
+  <p>Aturan urut evaluasi: suatu simpul hanya boleh dinilai setelah <strong>seluruh</strong> simpul anaknya memiliki nilai tunggal (baik dari $\triangle$, maupun hasil evaluasi simpul lebih kanan).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pohon dua tahap memiliki simpul $D_2$ (ekspansi/bertahan) dengan nilai cabang ekspansi $= 80$ dan bertahan $= 55$. Karena $V^*(D_2) = \max(80, 55) = 80$, maka seluruh subpohon $D_2$ digantikan oleh angka $80$ saat menilai simpul $C_1$ di kirinya. Latihan: jelaskan mengapa memilih $D_1$ dari payoff rata-rata tanpa menyingkirkan cabang suboptimal $D_2$ menghasilkan estimasi terlalu rendah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku untuk pohon berhingga (*finite horizon*); pemrograman dinamis kontinu atau *infinite horizon* tidak dibahas di sini.</p>
+  <p>Hanya berlaku untuk pohon berhingga (<em>finite horizon</em>); pemrograman dinamis kontinu atau <em>infinite horizon</em> tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Membangun di atas nilai EMV (Bab 3) dan mengarah langsung ke algoritma *rollback* lengkap (4B–4E). <strong>Sumber:</strong> Raiffa (1968), Bab 2; Hillier &amp; Lieberman (2021), Bab 16.</p>
+  <p>Membangun di atas nilai EMV (Bab 3) dan mengarah langsung ke algoritma <em>rollback</em> lengkap (4B–4E). <strong>Sumber:</strong> Raiffa (1968), Bab 2; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Mencoba menyelesaikan pohon dari kiri ke kanan padahal nilai hasil dari cabang kiri masih bergantung pada pilihan masa depan.</p>
   </details>
@@ -454,7 +454,7 @@
   <p><strong>Catatan:</strong> Menetapkan urutan kerja baku untuk mengevaluasi setiap jenis simpul dari kanan ke kiri.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menjalankan perhitungan *rollback* tanpa melewatkan satu pun simpul pada pohon multitahap.</p>
+  <p>Menjalankan perhitungan <em>rollback</em> tanpa melewatkan satu pun simpul pada pohon multitahap.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Evaluasi simpul peluang dengan penjumlahan tertimbang (EMV)</li>
@@ -462,13 +462,13 @@
     <li>Penulisan nilai antara tepat di atas atau samping tiap simpul</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Operator *rollback*: $V(C) = \sum_{j} p_j V(\text{anak}_j)$ untuk simpul peluang $C$; $V(D) = \max_{i} V(\text{anak}_i)$ untuk simpul keputusan $D$ (laba), atau $\min_i$ (biaya).</p>
+  <p>Operator <em>rollback</em>: $V(C) = \sum_{j} p_j V(\text{anak}_j)$ untuk simpul peluang $C$; $V(D) = \max_{i} V(\text{anak}_i)$ untuk simpul keputusan $D$ (laba), atau $\min_i$ (biaya).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah baku: (1) tandai semua kolom tahap dari kanan ($k$) ke kiri ($0$); (2) selesaikan seluruh simpul di kolom $k$ terlebih dahulu; (3) tuliskan nilai di dalam kotak/di atas simbol; (4) coret cabang kalah (`//`); (5) lanjutkan ke kolom $k-1$ hingga akar tercapai.</p>
+  <p>Langkah baku: (1) tandai semua kolom tahap dari kanan ($k$) ke kiri ($0$); (2) selesaikan seluruh simpul di kolom $k$ terlebih dahulu; (3) tuliskan nilai di dalam kotak/di atas simbol; (4) coret cabang kalah (<code>//</code>); (5) lanjutkan ke kolom $k-1$ hingga akar tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada pohon $D_1 \to \{\text{A}: C_1(100@0,6; 20@0,4), \text{B}: 65\}$: langkah 1 hitung $V(C_1) = 0,6(100)+0,4(20) = 68$; langkah 2 hitung $V(D_1) = \max(68, 65) = 68$ (pilih A, coret B). Latihan: lakukan *rollback* bila cabang B bercabang ke $C_2(90@0,5; 50@0,5)$.</p>
+  <p>Pada pohon $D_1 \to \{\text{A}: C_1(100@0,6; 20@0,4), \text{B}: 65\}$: langkah 1 hitung $V(C_1) = 0,6(100)+0,4(20) = 68$; langkah 2 hitung $V(D_1) = \max(68, 65) = 68$ (pilih A, coret B). Latihan: lakukan <em>rollback</em> bila cabang B bercabang ke $C_2(90@0,5; 50@0,5)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pemotongan *alpha–beta* untuk permainan adversarial dua pemain (milik Buku 39–40).</p>
+  <p>Tidak mencakup pemotongan <em>alpha–beta</em> untuk permainan adversarial dua pemain (milik Buku 39–40).</p>
   <h4>Keterkaitan</h4>
   <p>Merupakan operasionalisasi langsung 4A; digunakan berulang pada Bab 6, 9, 14, 16, dan 18. <strong>Sumber:</strong> Raiffa (1968), Bab 2; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -482,16 +482,16 @@
   <p>Memangkas cabang suboptimal pada diagram pohon sehingga hanya strategi terbaik yang tersisa.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konvensi tanda potong ganda (`||` atau `//`) pada cabang kalah</li>
+    <li>Konvensi tanda potong ganda (<code>||</code> atau <code>//</code>) pada cabang kalah</li>
     <li>Alasan cabang yang dipangkas tetap dipertahankan di gambar (tidak dihapus)</li>
     <li>Kemudahan membaca ulang bila parameter berubah pada uji sensitivitas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika pada simpul keputusan $D$, cabang $a^*$ mencapai $V^*(D)$, maka setiap cabang $a \neq a^*$ dengan $V(a) &lt; V^*(D)$ diberi tanda eliminasi (`//`). Jika terjadi seri ($V(a) = V^*(D)$), keduanya dibiarkan terbuka.</p>
+  <p>Jika pada simpul keputusan $D$, cabang $a^*$ mencapai $V^*(D)$, maka setiap cabang $a \neq a^*$ dengan $V(a) &lt; V^*(D)$ diberi tanda eliminasi (<code>//</code>). Jika terjadi seri ($V(a) = V^*(D)$), keduanya dibiarkan terbuka.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Saat menandai: (1) jangan menghapus cabang kalah dari diagram agar nilai pembanding tetap tampak; (2) cantumkan selisih nilai $\Delta = V^* - V(a)$ bila bermanfaat untuk menilai seberapa tipis keunggulan cabang pemenang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Di simpul $D_2$ diperoleh cabang 'Sewa mesin baru' $= 92$ juta, 'Lembur' $= 84$ juta, dan 'Tolak pesanan' $= 70$ juta. Cabang Lembur diberi `//` ($\Delta = 8$ juta) dan Tolak pesanan diberi `//` ($\Delta = 22$ juta). Latihan: identifikasi cabang mana yang paling rentan berbalik jika biaya sewa naik Rp10 juta.</p>
+  <p>Di simpul $D_2$ diperoleh cabang 'Sewa mesin baru' $= 92$ juta, 'Lembur' $= 84$ juta, dan 'Tolak pesanan' $= 70$ juta. Cabang Lembur diberi <code>//</code> ($\Delta = 8$ juta) dan Tolak pesanan diberi <code>//</code> ($\Delta = 22$ juta). Latihan: identifikasi cabang mana yang paling rentan berbalik jika biaya sewa naik Rp10 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Pemangkasan karena kalah dalam ekspektasi berbeda dari dominasi absolut; pembedaan keduanya dijelaskan di Bab 5.</p>
   <h4>Keterkaitan</h4>
@@ -504,21 +504,21 @@
   <p><strong>Catatan:</strong> Menyediakan prosedur pengecekan mandiri agar kesalahan hitung pada pohon besar cepat tertangkap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memvalidasi akurasi nilai akhir *rollback* melalui metode hitung ulang dan uji batas.</p>
+  <p>Memvalidasi akurasi nilai akhir <em>rollback</em> melalui metode hitung ulang dan uji batas.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Uji batas bawah–atas: nilai simpul peluang wajib berada di antara min dan maks anaknya</li>
-    <li>Verifikasi peluang lintasan total (*path probabilities*) berjumlah 1 di setiap strategi murni</li>
+    <li>Verifikasi peluang lintasan total (<em>path probabilities</em>) berjumlah 1 di setiap strategi murni</li>
     <li>Hitung ulang terpisah untuk strategi pemenang dari akar ke daun</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Sifat pengapit ekspektasi: $\min_j v_j \le \text{EMV}(C) \le \max_j v_j$. Selain itu, untuk strategi terpilih $\pi^*$, total peluang semua daun yang dapat dicapai memenuhi $\sum_{r \in \text{daun}(\pi^*)} P(r) = 1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tiga cek wajib usai *rollback*: (1) cek pengapit di setiap lingkaran; (2) cek tanda positif/negatif payoff; (3) tulis ulang satu strategi pemenang dan hitung nilai harapnya langsung dari daftar daun × peluang lintasan.</p>
+  <p>Tiga cek wajib usai <em>rollback</em>: (1) cek pengapit di setiap lingkaran; (2) cek tanda positif/negatif payoff; (3) tulis ulang satu strategi pemenang dan hitung nilai harapnya langsung dari daftar daun × peluang lintasan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Simpul $C_1$ memiliki anak $+120$ ($p=0,4$) dan $+30$ ($p=0,6$). Jika hasil hitungan tertulis $+132$, uji pengapit langsung menggugurkannya karena $132 &gt; 120$. Nilai benar: $48 + 18 = 66 \in [30, 120]$. Latihan: lakukan uji peluang lintasan pada pohon dua tahap pemenang untuk memastikan totalnya tepat $1,00$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Audit perangkat lunak *spreadsheet* otomatis dibahas sekilas di Bab 12; fokus di sini adalah pemeriksaan matematis manual.</p>
+  <p>Audit perangkat lunak <em>spreadsheet</em> otomatis dibahas sekilas di Bab 12; fokus di sini adalah pemeriksaan matematis manual.</p>
   <h4>Keterkaitan</h4>
   <p>Menjaga keandalan hasil 4B sebelum pengambilan keputusan di Bab 5 dan kasus Bab 14–18. <strong>Sumber:</strong> Raiffa (1968), Bab 2; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -537,13 +537,13 @@
     <li>Larangan keras mencampur Konvensi A dan B dalam satu pohon</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Misalkan lintasan mengandung biaya cabang $c_1$ (tahap 1), $c_2$ (tahap 2), dan hasil akhir $R$. Konvensi A: $V_r = R - c_1 - c_2$ di daun, lalu tidak mengurangi lagi saat *rollback*. Konvensi B: $V_r = R$ di daun, lalu $V(u) = \text{nilai anak} - c_u$ saat mundur.</p>
+  <p>Misalkan lintasan mengandung biaya cabang $c_1$ (tahap 1), $c_2$ (tahap 2), dan hasil akhir $R$. Konvensi A: $V_r = R - c_1 - c_2$ di daun, lalu tidak mengurangi lagi saat <em>rollback</em>. Konvensi B: $V_r = R$ di daun, lalu $V(u) = \text{nilai anak} - c_u$ saat mundur.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih satu konvensi di catatan kaki diagram. Dalam buku ini, Konvensi A (akumulasi bersih di daun) menjadi default untuk pemula, sedangkan Konvensi B dipakai untuk analisis biaya informasi (Bab 9) bila ditandai eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Riset pasar $c_1 = 10$, pembangunan pabrik $c_2 = 100$, penerimaan sukses $R = 250$ ($p=0,7$), gagal $R = 80$ ($p=0,3$). Konvensi A: daun $= [140, -30]$, $E = 0,7(140)+0,3(-30) = 89$. Konvensi B: daun $= [250, 80]$, $E = 0,7(250)+0,3(80) = 199$, lalu kurangi $100$ dan $10$ $= 89$. Latihan: hitung hasil salah jika $c_1$ dikurangi di kedua tahap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Asumsi tidak ada nilai waktu uang (*discount rate* = 0); faktor diskonto diperkenalkan di Bab 11.</p>
+  <p>Asumsi tidak ada nilai waktu uang (<em>discount rate</em> = 0); faktor diskonto diperkenalkan di Bab 11.</p>
   <h4>Keterkaitan</h4>
   <p>Menyatukan aturan biaya 3C dengan algoritma 4B agar siap dipakai pada pohon tiga tahap (Bab 6). <strong>Sumber:</strong> Raiffa (1968), Bab 2; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -563,19 +563,19 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Maksimasi EMV untuk masalah pendapatan/laba bersih</li>
-    <li>Minimasi *Expected Monetary Cost* (EMC) untuk masalah biaya/kerugian</li>
+    <li>Minimasi <em>Expected Monetary Cost</em> (EMC) untuk masalah biaya/kerugian</li>
     <li>Konversi masalah biaya menjadi payoff negatif sebagai cek silang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk laba: $V^*(D) = \max_a \text{EMV}(a)$. Untuk biaya positif $K$: $C^*(D) = \min_a \text{EMC}(a)$, yang setara dengan $-\max_a \text{EMV}(-K)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tuliskan eksplisit di judul diagram: `(Maksimasi Laba)` atau `(Minimasi Biaya)`. Bila memilih biaya minimum, coret cabang dengan angka **lebih besar**.</p>
+  <p>Tuliskan eksplisit di judul diagram: <code>(Maksimasi Laba)</code> atau <code>(Minimasi Biaya)</code>. Bila memilih biaya minimum, coret cabang dengan angka <strong>lebih besar</strong>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Masalah pemeliharaan mesin: opsi 'Servis rutin' memiliki EMC $= 18$ juta; opsi 'Tunggu rusak' memiliki EMC $= 29$ juta. Keputusan optimal adalah 'Servis rutin' (minimum biaya), bukan 'Tunggu rusak'. Latihan: ubah kedua angka menjadi payoff negatif dan verifikasi bahwa $\max(-18, -29) = -18$ memilih opsi yang sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup optimisasi multi-objektif (mis. biaya sekaligus emisi karbon tanpa bobot monetisasi).</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi aturan *rollback* (4B) untuk kasus biaya seperti asuransi atau perawatan (Bab 14). <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 4; Winston (2004), Bab 13.</p>
+  <p>Melengkapi aturan <em>rollback</em> (4B) untuk kasus biaya seperti asuransi atau perawatan (Bab 14). <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 4; Winston (2004), Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Secara otomatis memilih angka terbesar di simpul keputusan karena lupa bahwa satuan kasus tersebut adalah biaya pengeluaran.</p>
   </details>
@@ -612,7 +612,7 @@
   <p>Menulis strategi keputusan optimal lengkap yang mencakup seluruh titik keputusan yang mungkin terjangkau.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan antara keputusan awal (*initial action*) dan strategi (*decision rule*)</li>
+    <li>Perbedaan antara keputusan awal (<em>initial action</em>) dan strategi (<em>decision rule</em>)</li>
     <li>Format penulisan strategi berbentuk aturan bersyarat (JIKA–MAKA)</li>
     <li>Mencantumkan hanya simpul keputusan yang berada pada lintasan pemenang</li>
   </ul>
@@ -637,7 +637,7 @@
   <p>Mengenali dominasi deterministik (ketat/lemah) untuk memangkas cabang tanpa membutuhkan angka peluang.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi dominasi ketat (*strict dominance*) dan dominasi lemah (*weak dominance*)</li>
+    <li>Definisi dominasi ketat (<em>strict dominance</em>) dan dominasi lemah (<em>weak dominance</em>)</li>
     <li>Mengapa alternatif terdominasi tidak mungkin optimal untuk distribusi peluang apa pun</li>
     <li>Batas pemangkasan: kehati-hatian pada struktur bertahap</li>
   </ul>
@@ -650,7 +650,7 @@
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas dominasi deterministik; dominasi stokastik orde pertama/kedua dibahas lanjut di cabang Probabilitas.</p>
   <h4>Keterkaitan</h4>
-  <p>Mempercepat tahap strukturisasi (1E) dan mengurangi beban *rollback* pada Bab 6 dan Bab 12. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 4; Winston (2004), Bab 13.</p>
+  <p>Mempercepat tahap strukturisasi (1E) dan mengurangi beban <em>rollback</em> pada Bab 6 dan Bab 12. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 4; Winston (2004), Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap suatu opsi terdominasi hanya karena rata-ratanya lebih rendah, padahal di satu keadaan tertentu ia justru unggul.</p>
   </details>
@@ -699,15 +699,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jika setiap tahap memiliki $m$ pilihan dan $n$ keadaan alam, jumlah lintasan maksimum pada pohon simetris $T$ tahap tumbuh eksponensial sebesar $(mn)^T$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan skema kode `Tahap.Urutan` (mis. `D1`, `C2.1`, `D3.2`) dan buat tabel pemetaan samping bila jumlah daun melebihi 16 agar setiap baris terhubung ke tepat satu segitiga akhir.</p>
+  <p>Terapkan skema kode <code>Tahap.Urutan</code> (mis. <code>D1</code>, <code>C2.1</code>, <code>D3.2</code>) dan buat tabel pemetaan samping bila jumlah daun melebihi 16 agar setiap baris terhubung ke tepat satu segitiga akhir.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pohon tiga tahap dengan $m=2, n=2$ penuh dapat mencapai $(2\times 2)^3 = 64$ daun jika simetris. Namun bila cabang 'Tolak di tahap 1' berhenti lebih awal dan hanya jalur 'Lanjut' yang berkembang, pohon asimetris praktis biasanya hanya memiliki 8–14 daun. Latihan: hitung jumlah daun maksimum untuk pohon 3 tahap dengan opsi [2, 2, 3] dan peluang [2, 2, 2].</p>
   <h4>Batas Cakupan</h4>
-  <p>Pemangkasan otomatis berbasis komputer (*decision tree software*) tidak dibahas secara teknis; fokus pada keterbacaan analitis.</p>
+  <p>Pemangkasan otomatis berbasis komputer (<em>decision tree software</em>) tidak dibahas secara teknis; fokus pada keterbacaan analitis.</p>
   <h4>Keterkaitan</h4>
   <p>Memperluas konvensi simbol Bab 2 ke skala lebih dalam untuk kasus industri (Bab 18). <strong>Sumber:</strong> Raiffa (1968), Bab 3; Clemen &amp; Reilly (2014), Bab 3–4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggambar pohon tiga tahap tanpa kode simpul sehingga nilai *rollback* tertukar antar cabang sejajar.</p>
+  <p>Menggambar pohon tiga tahap tanpa kode simpul sehingga nilai <em>rollback</em> tertukar antar cabang sejajar.</p>
   </details>
   <details>
   <summary><h3>B. Menghitung akumulasi payoff lintasan bertingkat</h3></summary>
@@ -724,9 +724,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai terminal lintasan $r$ adalah $V_r = \sum_{t=1}^{3} \left(R_{r,t} - c_{r,t}\right)$ dengan $R_{r,t}$ penerimaan dan $c_{r,t}$ biaya pada tahap $t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tabel dengan kolom: `ID Daun | Aksi T1 | Hasil T1 | Aksi T2 | Hasil T2 | Aksi T3 | Hasil T3 | Total Payoff | Peluang Lintasan`. Verifikasi setiap baris sebelum memindahkannya ke diagram.</p>
+  <p>Susun tabel dengan kolom: <code>ID Daun | Aksi T1 | Hasil T1 | Aksi T2 | Hasil T2 | Aksi T3 | Hasil T3 | Total Payoff | Peluang Lintasan</code>. Verifikasi setiap baris sebelum memindahkannya ke diagram.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lintasan `T4`: Uji pilot ($-10$), hasil positif ($0$), bangun modul kecil ($-40$), permintaan tinggi ($0$), ekspansi ($-50$), penerimaan total ($+180$). Maka $V_{T4} = 180 - 10 - 40 - 50 = +80$ juta. Latihan: hitung $V_{T5}$ jika pada lintasan sama biaya ekspansi naik menjadi $65$ dan penerimaan turun menjadi $160$.</p>
+  <p>Lintasan <code>T4</code>: Uji pilot ($-10$), hasil positif ($0$), bangun modul kecil ($-40$), permintaan tinggi ($0$), ekspansi ($-50$), penerimaan total ($+180$). Maka $V_{T4} = 180 - 10 - 40 - 50 = +80$ juta. Latihan: hitung $V_{T5}$ jika pada lintasan sama biaya ekspansi naik menjadi $65$ dan penerimaan turun menjadi $160$.</p>
   <h4>Batas Cakupan</h4>
   <p>Diasumsikan semua angka sudah dalam nilai mata uang setara (nilai kini); penyesuaian diskonto dibahas di Bab 11.</p>
   <h4>Keterkaitan</h4>
@@ -742,7 +742,7 @@
   <p>Memodelkan situasi nyata di mana sebagian keputusan mengakhiri risiko sementara lainnya memperpanjangnya.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh keputusan penghentian dini (*abandonment*) di tahap 2</li>
+    <li>Contoh keputusan penghentian dini (<em>abandonment</em>) di tahap 2</li>
     <li>Contoh opsi hanya tersedia setelah kejadian tertentu terjadi</li>
     <li>Aturan penulisan peluang bersyarat pada cabang lanjutan</li>
   </ul>
@@ -753,7 +753,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Tahap 1: Survei ($-8$). Jika gagal, proyek dihentikan (berakhir di tahap 1, payoff $-8$). Jika lolos, masuk Tahap 2: Bangun versi beta ($-30$). Jika minat tinggi, Tahap 3: Ekspansi nasional vs regional. Total daun hanya 5–7 alih-alih puluhan. Latihan: sebutkan 1 keuntungan analitis membiarkan cabang gagal berhenti dini.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup diagram pengaruh (*influence diagram*); dibatasi pada representasi pohon keputusan.</p>
+  <p>Tidak mencakup diagram pengaruh (<em>influence diagram</em>); dibatasi pada representasi pohon keputusan.</p>
   <h4>Keterkaitan</h4>
   <p>Meneruskan 2E ke kompleksitas tiga tahap dan sangat relevan untuk kasus Bab 16 dan Bab 18. <strong>Sumber:</strong> Raiffa (1968), Bab 3; Clemen &amp; Reilly (2014), Bab 3–4.</p>
   <h4>Kesalahan umum</h4>
@@ -764,11 +764,11 @@
   <p><strong>Catatan:</strong> Menekankan disiplin penyelesaian dari tahap 3 ke tahap 2 lalu tahap 1 tanpa melompat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengeksekusi *rollback* penuh pada pohon tiga tahap dan menyimpan catatan setiap pemangkasan.</p>
+  <p>Mengeksekusi <em>rollback</em> penuh pada pohon tiga tahap dan menyimpan catatan setiap pemangkasan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Isolasi subpohon tahap 3 dan reduksi menjadi satu nilai per simpul</li>
-    <li>Substitusi nilai reduksi ke tahap 2 dan eksekusi ulang *rollback*</li>
+    <li>Substitusi nilai reduksi ke tahap 2 dan eksekusi ulang <em>rollback</em></li>
     <li>Penentuan keputusan terbaik di akar tahap 1</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -793,7 +793,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Menghitung peluang lintasan dengan aturan perkalian berantai</li>
-    <li>Mengekstrak hanya daun yang terjangkau setelah pemangkasan (`//`)</li>
+    <li>Mengekstrak hanya daun yang terjangkau setelah pemangkasan (<code>//</code>)</li>
     <li>Menghitung peluang terjadinya kerugian $P(V &lt; 0)$ pada strategi optimal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -803,11 +803,11 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Strategi pemenang punya 3 daun terjangkau: $+90$ juta ($0,5\times 0,8 = 0,40$), $+10$ juta ($0,5\times 0,2 = 0,10$), dan $-25$ juta ($0,50$). Jumlah peluang: $0,40+0,10+0,50 = 1,00$. EMV $= 36+1-12,5 = +24,5$ juta, namun $P_{\text{rugi}} = 50\%$. Latihan: hitung simpangan baku $\sigma$ dari strategi tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup perhitungan *Value at Risk* (VaR) atau *Conditional VaR* secara formal.</p>
+  <p>Tidak mencakup perhitungan <em>Value at Risk</em> (VaR) atau <em>Conditional VaR</em> secara formal.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan 3F dan 5C dalam skala pohon tiga tahap untuk evaluasi manajerial (Bab 16 dan 18). <strong>Sumber:</strong> Raiffa (1968), Bab 3; Clemen &amp; Reilly (2014), Bab 3–4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung peluang rugi dari **semua** daun di pohon termasuk daun yang berada di balik cabang yang sudah ditolak.</p>
+  <p>Menghitung peluang rugi dari <strong>semua</strong> daun di pohon termasuk daun yang berada di balik cabang yang sudah ditolak.</p>
   </details>
   <details>
   <summary><h3>F. Uji keutuhan struktur dan audit pohon kompleks</h3></summary>
@@ -826,7 +826,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jalankan audit 5 titik sebagai daftar periksa biner (Ya/Tidak) pada draf akhir. Satu jawaban 'Tidak' mewajibkan perbaikan sebelum memo rekomendasi dikirim.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada draf pohon 3 tahap ditemukan satu simpul peluang tahap 3 dengan peluang $[0,4; 0,4]$ (jumlah $0,8$) serta biaya survei tertulis di dua cabang. Keduanya melanggar titik (1) dan (4), sehingga hasil *rollback* wajib dihitung ulang setelah diperbaiki. Latihan: buat checklist verifikasi untuk satu pohon 3 tahap dengan 6 daun.</p>
+  <p>Pada draf pohon 3 tahap ditemukan satu simpul peluang tahap 3 dengan peluang $[0,4; 0,4]$ (jumlah $0,8$) serta biaya survei tertulis di dua cabang. Keduanya melanggar titik (1) dan (4), sehingga hasil <em>rollback</em> wajib dihitung ulang setelah diperbaiki. Latihan: buat checklist verifikasi untuk satu pohon 3 tahap dengan 6 daun.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar dokumentasi perangkat lunak tertentu; berfokus pada validitas matematis model.</p>
   <h4>Keterkaitan</h4>
@@ -849,18 +849,18 @@
   <ul>
     <li>Hubungan antara ketidakpastian, pilihan fleksibel, dan nilai informasi</li>
     <li>Syarat mutlak agar informasi bernilai positif: potensi mengubah keputusan</li>
-    <li>Konsep kerangka *preposterior analysis* sebelum membeli riset</li>
+    <li>Konsep kerangka <em>preposterior analysis</em> sebelum membeli riset</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Nilai informasi $I$ secara umum adalah selisih nilai harap strategi optimal **dengan** informasi sebelum dikurangi biaya $c_I$, dikurangi nilai harap optimal **tanpa** informasi: $\text{VI} = \text{EMV}_{\text{info}} - \text{EMV}_{\text{tanpa}}$ (Howard, 1966).</p>
+  <p>Nilai informasi $I$ secara umum adalah selisih nilai harap strategi optimal <strong>dengan</strong> informasi sebelum dikurangi biaya $c_I$, dikurangi nilai harap optimal <strong>tanpa</strong> informasi: $\text{VI} = \text{EMV}_{\text{info}} - \text{EMV}_{\text{tanpa}}$ (Howard, 1966).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji kualitatif awal sebelum menghitung: (1) apakah Anda masih punya hak memilih tindakan *setelah* laporan datang? (2) adakah hasil laporan yang mungkin membuat Anda memilih aksi berbeda dari aksi awal? Bila tidak, nilai informasi $= 0$.</p>
+  <p>Uji kualitatif awal sebelum menghitung: (1) apakah Anda masih punya hak memilih tindakan <em>setelah</em> laporan datang? (2) adakah hasil laporan yang mungkin membuat Anda memilih aksi berbeda dari aksi awal? Bila tidak, nilai informasi $= 0$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Seorang manajer sudah menandatangani kontrak sewa pabrik yang tidak dapat dibatalkan. Tawaran membeli survei permintaan seharga Rp5 juta memiliki nilai keputusan Rp0 karena informasi itu tidak lagi dapat mengubah tindakan apa pun. Latihan: sebutkan dua kondisi agar survei tersebut bernilai $&gt; 0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Teori informasi Shannon (entropi/bit) berada di luar cakupan Buku 38; fokus kita adalah nilai ekonomi keputusan (*decision-theoretic value*).</p>
+  <p>Teori informasi Shannon (entropi/bit) berada di luar cakupan Buku 38; fokus kita adalah nilai ekonomi keputusan (<em>decision-theoretic value</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka rangkaian Bab 7–10 berdasarkan fondasi *rollback* Bab 4–6. <strong>Sumber:</strong> Howard (1966), hlm. 22–26; Raiffa &amp; Schlaifer (1961), Bab 1.</p>
+  <p>Membuka rangkaian Bab 7–10 berdasarkan fondasi <em>rollback</em> Bab 4–6. <strong>Sumber:</strong> Howard (1966), hlm. 22–26; Raiffa &amp; Schlaifer (1961), Bab 1.</p>
   <h4>Kesalahan umum</h4>
   <p>Membeli data mahal karena merasa 'lebih banyak data selalu lebih baik', padahal tidak ada opsi keputusan yang terpengaruh.</p>
   </details>
@@ -872,14 +872,14 @@
   <p>Membedakan kondisi peramal ideal (tanpa salah) dari survei/pengujian nyata yang memiliki galat.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi informasi sempurna (*perfect information*): reliabilitas $100\%$</li>
-    <li>Definisi informasi sampel/tak sempurna (*imperfect/sample information*)</li>
+    <li>Definisi informasi sempurna (<em>perfect information</em>): reliabilitas $100\%$</li>
+    <li>Definisi informasi sampel/tak sempurna (<em>imperfect/sample information</em>)</li>
     <li>Hubungan ketaksamaan $0 \le \text{EVSI} \le \text{EVPI}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Informasi sempurna mengungkapkan keadaan alam $s_j$ yang pasti terjadi ($P(\text{lapor } s_j \mid s_j) = 1$). Informasi sampel $z_k$ hanya mengubah peluang melalui reliabilitas $P(z_k \mid s_j) &lt; 1$ (Raiffa &amp; Schlaifer, 1961).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan informasi sempurna lebih dahulu untuk memperoleh **plafon harga** maksimum (EVPI). Jika biaya survei sudah melebihi plafon tersebut, hentikan analisis—survei tidak mungkin layak.</p>
+  <p>Gunakan informasi sempurna lebih dahulu untuk memperoleh <strong>plafon harga</strong> maksimum (EVPI). Jika biaya survei sudah melebihi plafon tersebut, hentikan analisis—survei tidak mungkin layak.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika EVPI sebuah keputusan investasi bernilai Rp20 juta, maka survei pasar yang menawarkan biaya Rp25 juta otomatis ditolak tanpa perlu menghitung akurasi maupun pembaruan Bayes-nya. Latihan: urutkan mana yang lebih tinggi antara nilai konsultan akurat $80\%$, akurat $95\%$, dan akurat $100\%$.</p>
   <h4>Batas Cakupan</h4>
@@ -899,7 +899,7 @@
   <ul>
     <li>Biaya eksplisit: tarif lembaga survei, uji laboratorium, lisensi data</li>
     <li>Biaya peluang waktu: penundaan peluncuran atau kehilangan keunggulan awal</li>
-    <li>Pemisahan biaya riset dari *sunk cost* yang sudah keluar</li>
+    <li>Pemisahan biaya riset dari <em>sunk cost</em> yang sudah keluar</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya total informasi adalah $c_{\text{total}} = c_{\text{eksplisit}} + c_{\text{tunda}}$ dengan $c_{\text{tunda}}$ mencerminkan penurunan payoff akibat menunggu hasil riset (bila ada).</p>
@@ -927,7 +927,7 @@
     <li>Tidak adanya fleksibilitas tindakan setelah laporan diterima</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika terdapat satu tindakan $a^*$ sehingga $a^* = \arg\max_a V(a, s_j)$ untuk **semua** $s_j \in S$, maka $\text{EVPI} = 0$ dan akibatnya $\text{EVSI} = 0$ untuk setiap eksperimen.</p>
+  <p>Jika terdapat satu tindakan $a^*$ sehingga $a^* = \arg\max_a V(a, s_j)$ untuk <strong>semua</strong> $s_j \in S$, maka $\text{EVPI} = 0$ dan akibatnya $\text{EVSI} = 0$ untuk setiap eksperimen.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Sebelum membayar riset: buat tabel cepat payoff tiap opsi. Jika satu opsi selalu menang di baris tertinggi mana pun, nilai informasi pasti nol—simpan anggaran riset tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -948,21 +948,21 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Akar pohon sebagai pilihan membeli informasi vs langsung memutuskan</li>
-    <li>Cabang 'dengan info' menempatkan simpul hasil survei **sebelum** simpul keputusan aksi</li>
+    <li>Cabang 'dengan info' menempatkan simpul hasil survei <strong>sebelum</strong> simpul keputusan aksi</li>
     <li>Cabang 'tanpa info' langsung menuju simpul keputusan aksi memakai peluang prior</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Struktur kanonik analisis informasi memiliki akar $D_0$: (1) `Beli Info` $\to$ $C_{\text{hasil survei}}$ $\to$ $D_{\text{aksi}}$ $\to$ $C_{\text{alam}}$; (2) `Tanpa Info` $\to$ $D_{\text{aksi}}$ $\to$ $C_{\text{alam}}$ (Clemen &amp; Reilly, 2014).</p>
+  <p>Struktur kanonik analisis informasi memiliki akar $D_0$: (1) <code>Beli Info</code> $\to$ $C_{\text{hasil survei}}$ $\to$ $D_{\text{aksi}}$ $\to$ $C_{\text{alam}}$; (2) <code>Tanpa Info</code> $\to$ $D_{\text{aksi}}$ $\to$ $C_{\text{alam}}$ (Clemen &amp; Reilly, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan seluruh peluang pada cabang `Tanpa Info` adalah peluang prior $P(s_j)$, sedangkan pada cabang `Beli Info` peluang di $C_{\text{alam}}$ sudah merupakan peluang posterior $P(s_j \mid z_k)$ (dibahas di Bab 10).</p>
+  <p>Pastikan seluruh peluang pada cabang <code>Tanpa Info</code> adalah peluang prior $P(s_j)$, sedangkan pada cabang <code>Beli Info</code> peluang di $C_{\text{alam}}$ sudah merupakan peluang posterior $P(s_j \mid z_k)$ (dibahas di Bab 10).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk proyek properti, akar $D_0$ bercabang 'Sewa konsultan tanah ($-15$ juta)' dan 'Tanpa konsultan (Rp0)'. Di cabang konsultan, hasil 'stabil/labil' muncul lebih dahulu, baru diikuti keputusan 'bangun gedung besar/kecil'. Latihan: jelaskan mengapa urutan 'bangun dulu baru tes tanah' melanggar logika informasi.</p>
   <h4>Batas Cakupan</h4>
   <p>Detail pembaruan peluang posterior dibahas mendalam pada Bab 10; subbab ini hanya memetakan urutan kronologis makro.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi cetak biru struktur bagi Bab 8, Bab 9, Bab 10, Bab 15, dan Bab 16. <strong>Sumber:</strong> Howard (1966), hlm. 22–26; Raiffa &amp; Schlaifer (1961), Bab 1.</p>
+  <p>Menjadi cetak biru struktur bagi Bab 8, Bab 9, Bab 10, Bab 15, dan Bab 16. <strong>Sumber:</strong> Howard (1966), hlm. 22–26; Raiffa &amp; Schlaifer (1961), Bab 1.; Clemen &amp; Reilly (2014)</p>
   <h4>Kesalahan umum</h4>
-  <p>Meletakkan biaya survei di dalam pohon **setelah** keputusan konstruksi utama sehingga pohon tidak mencerminkan manfaat informasi.</p>
+  <p>Meletakkan biaya survei di dalam pohon <strong>setelah</strong> keputusan konstruksi utama sehingga pohon tidak mencerminkan manfaat informasi.</p>
   </details>
 </details>
 
@@ -974,7 +974,7 @@
   <p><strong>Catatan:</strong> Menghitung nilai harap terbaik apabila keadaan alam diketahui sebelum bertindak.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memperoleh nilai *Expected Value with Perfect Information* (EVwPI) dari tabel hasil dan peluang prior.</p>
+  <p>Memperoleh nilai <em>Expected Value with Perfect Information</em> (EVwPI) dari tabel hasil dan peluang prior.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbedaan antara $\max_a E[V(a, S)]$ dan $E[\max_a V(a, S)]$</li>
@@ -982,9 +982,9 @@
     <li>Mengapa $\text{EVwPI} \ge \text{EMV}^*$ selalu berlaku</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>$	ext{EVwPI} = \sum_{j=1}^{n} P(s_j) \cdot \left(\max_{a \in A} V(a, s_j)\right)$, sedangkan $\text{EMV}^* = \max_{a \in A} \sum_{j=1}^{n} P(s_j) V(a, s_j)$. Sesuai ketaksamaan Jensen untuk fungsi $\max$ (cembung), $\text{EVwPI} \ge \text{EMV}^*$ (Raiffa, 1968).</p>
+  <p>$\text{EVwPI} = \sum_{j=1}^{n} P(s_j) \cdot \left(\max_{a \in A} V(a, s_j)\right)$, sedangkan $\text{EMV}^* = \max_{a \in A} \sum_{j=1}^{n} P(s_j) V(a, s_j)$. Sesuai ketaksamaan Jensen untuk fungsi $\max$ (cembung), $\text{EVwPI} \ge \text{EMV}^*$ (Raiffa, 1968).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) untuk setiap kolom keadaan $s_j$, lingkari nilai payoff **terbesar** (maksimasi laba); (2) kalikan tiap nilai terbesar dengan peluang $P(s_j)$; (3) jumlahkan seluruhnya.</p>
+  <p>Prosedur: (1) untuk setiap kolom keadaan $s_j$, lingkari nilai payoff <strong>terbesar</strong> (maksimasi laba); (2) kalikan tiap nilai terbesar dengan peluang $P(s_j)$; (3) jumlahkan seluruhnya.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Tiga aksi (A, B, C) dengan permintaan tinggi ($p=0,4$) memberi $[200, 140, 60]$ dan permintaan rendah ($p=0,6$) memberi $[-40, 20, 50]$. Tanpa info: $\text{EMV} = [56, 68, 54]$, sehingga $\text{EMV}^* = 68$ (pilih B). Dengan info sempurna: pilih A saat tinggi ($200$) dan C saat rendah ($50$), jadi $\text{EVwPI} = 0,4(200)+0,6(50) = 110$. Latihan: hitung ulang EVwPI bila $p(\text{tinggi}) = 0,5$.</p>
   <h4>Batas Cakupan</h4>
@@ -1021,13 +1021,13 @@
   </details>
   <details>
   <summary><h3>C. Kesetaraan matematis EVPI dengan EOL minimum</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan dan memanfaatkan hubungan simetris antara EVPI dan *Expected Opportunity Loss*.</p>
+  <p><strong>Catatan:</strong> Membuktikan dan memanfaatkan hubungan simetris antara EVPI dan <em>Expected Opportunity Loss</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung tabel penyesalan (*opportunity loss / regret*) untuk memverifikasi nilai EVPI secara independen.</p>
+  <p>Menghitung tabel penyesalan (<em>opportunity loss / regret</em>) untuk memverifikasi nilai EVPI secara independen.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi *opportunity loss* $L(a, s_j) = \max_{a'} V(a', s_j) - V(a, s_j)$</li>
+    <li>Definisi <em>opportunity loss</em> $L(a, s_j) = \max_{a'} V(a', s_j) - V(a, s_j)$</li>
     <li>Rumus $\text{EOL}(a) = \sum_j P(s_j) L(a, s_j)$</li>
     <li>Bukti ringkas identitas $\min_a \text{EOL}(a) = \text{EVPI}$</li>
   </ul>
@@ -1042,14 +1042,14 @@
   <h4>Keterkaitan</h4>
   <p>Memberikan metode verifikasi kedua bagi 8B dan dipakai kembali dalam latihan Bab 15. <strong>Sumber:</strong> Raiffa (1968), Bab 2; Berger (1985), Bab 1; Howard (1966).</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa membalik tanda pada *regret* sehingga nilai *opportunity loss* menjadi negatif.</p>
+  <p>Lupa membalik tanda pada <em>regret</em> sehingga nilai <em>opportunity loss</em> menjadi negatif.</p>
   </details>
   <details>
   <summary><h3>D. EVPI pada masalah minimasi biaya</h3></summary>
   <p><strong>Catatan:</strong> Menyesuaikan rumus EVPI untuk keputusan pengeluaran seperti perawatan, garansi, atau pengadaan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung *Expected Value with Perfect Information* dalam konteks biaya tanpa salah tanda.</p>
+  <p>Menghitung <em>Expected Value with Perfect Information</em> dalam konteks biaya tanpa salah tanda.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbedaan $\text{ECwPI}$ (biaya minimum bersyarat) dan $\text{EMC}^*$</li>
@@ -1059,7 +1059,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada masalah biaya $K(a, s_j)$: $\text{ECwPI} = \sum_{j=1}^{n} P(s_j) \min_{a \in A} K(a, s_j)$, sehingga $\text{EVPI} = \text{EMC}^* - \text{ECwPI} \ge 0$ (penghematan biaya maksimum yang diharapkan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Di tiap kolom keadaan, pilih angka biaya **terkecil** untuk membentuk $\text{ECwPI}$, lalu kurangkan dari biaya optimal tanpa informasi $\text{EMC}^*$.</p>
+  <p>Di tiap kolom keadaan, pilih angka biaya <strong>terkecil</strong> untuk membentuk $\text{ECwPI}$, lalu kurangkan dari biaya optimal tanpa informasi $\text{EMC}^*$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Opsi kontrak perbaikan: Tetap (biaya Rp30 juta baik rusak ringan/berat), Variabel (ringan Rp12 juta, berat Rp55 juta). Peluang ringan $0,6$, berat $0,4$. $\text{EMC} = [30; 29,2]$, jadi $\text{EMC}^* = 29,2$. Dengan info sempurna: pilih Variabel saat ringan ($12$) dan Tetap saat berat ($30$), $\text{ECwPI} = 0,6(12)+0,4(30) = 19,2$. Maka $\text{EVPI} = 29,2 - 19,2 = 10,0$ juta. Latihan: cek dengan tabel penyesalan biaya.</p>
   <h4>Batas Cakupan</h4>
@@ -1104,7 +1104,7 @@
   <ul>
     <li>Mengapa EVPI mendekati nol ketika peluang sudah sangat pasti ($p \to 0$ atau $p \to 1$)</li>
     <li>Bentuk grafik segitiga/kurva sepotong-linear $\text{EVPI}(p)$ terhadap $p$</li>
-    <li>Puncak EVPI terjadi tepat di titik impas (*indifference point*) antar dua opsi</li>
+    <li>Puncak EVPI terjadi tepat di titik impas (<em>indifference point</em>) antar dua opsi</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk dua keadaan alam ($p$ dan $1-p$), $\text{EVPI}(p)$ adalah fungsi cekung sepotong-linear yang bernilai $0$ pada $p=0$ dan $p=1$, dan mencapai nilai maksimum di titik $p^*$ tempat dua opsi optimal saling berganti (Clemen &amp; Reilly, 2014).</p>
@@ -1115,7 +1115,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada variasi satu parameter peluang ($p$); sensitivitas multiparameter dibahas terbatas di Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 dan mempersiapkan dasar uji sensitivitas Bab 17. <strong>Sumber:</strong> Raiffa (1968), Bab 2; Berger (1985), Bab 1; Howard (1966).</p>
+  <p>Menutup Bab 8 dan mempersiapkan dasar uji sensitivitas Bab 17. <strong>Sumber:</strong> Raiffa (1968), Bab 2; Berger (1985), Bab 1; Howard (1966).; Clemen &amp; Reilly (2014)</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira bahwa semakin besar $p$ selalu memperbesar nilai informasi, padahal $p=0,99$ justru membuat informasi hampir tak berguna.</p>
   </details>
@@ -1129,17 +1129,17 @@
   <p><strong>Catatan:</strong> Merumuskan kenaikan nilai harap yang benar-benar diperoleh dari tes tidak sempurna.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung *Expected Value of Sample Information* (EVSI) sebelum biaya riset dikurangkan.</p>
+  <p>Menghitung <em>Expected Value of Sample Information</em> (EVSI) sebelum biaya riset dikurangkan.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbedaan $\text{EMV}_{\text{sampel}}$ (sebelum biaya tes) dan $\text{EMV}^*$ (tanpa tes)</li>
-    <li>Posisi EVSI sebagai batas atas harga wajar untuk tes *tertentu*</li>
+    <li>Posisi EVSI sebagai batas atas harga wajar untuk tes <em>tertentu</em></li>
     <li>Hubungan $0 \le \text{EVSI} \le \text{EVPI}$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>$\text{EVSI} = \text{EMV}_{\text{sampel (bruto)}} - \text{EMV}^*$, di mana $\text{EMV}_{\text{sampel (bruto)}} = \sum_{k} P(z_k) \cdot \max_{a \in A} \sum_{j} P(s_j \mid z_k) V(a, s_j)$ (Raiffa &amp; Schlaifer, 1961).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur: (1) lakukan *rollback* penuh pada cabang `Beli Info` **tanpa** mengurangi biaya survei $c_s$; (2) ambil nilai EMV tanpa info ($\text{EMV}^*$); (3) kurangkan untuk memperoleh EVSI.</p>
+  <p>Prosedur: (1) lakukan <em>rollback</em> penuh pada cabang <code>Beli Info</code> <strong>tanpa</strong> mengurangi biaya survei $c_s$; (2) ambil nilai EMV tanpa info ($\text{EMV}^*$); (3) kurangkan untuk memperoleh EVSI.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dari suatu pohon survei dua hasil (positif/negatif): jika positif ($P(z_1)=0,52$) aksi terbaik bernilai $115$ juta; jika negatif ($P(z_2)=0,48$) aksi terbaik bernilai $50$ juta. Maka $\text{EMV}_{\text{sampel}} = 0,52(115)+0,48(50) = 59,8+24 = 83,8$ juta. Jika $\text{EMV}^* = 68$ juta, maka $\text{EVSI} = 83,8 - 68 = 15,8$ juta. Latihan: cek apakah nilai tersebut memenuhi $0 \le \text{EVSI} \le \text{EVPI}$ bila $\text{EVPI} = 42$ juta.</p>
   <h4>Batas Cakupan</h4>
@@ -1154,7 +1154,7 @@
   <p><strong>Catatan:</strong> Menentukan keputusan akhir membeli atau menolak riset setelah memasukkan biayanya.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung *Expected Net Gain of Sampling* (ENGS) dan menafsirkan kriteria tanda.</p>
+  <p>Menghitung <em>Expected Net Gain of Sampling</em> (ENGS) dan menafsirkan kriteria tanda.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Rumus $\text{ENGS} = \text{EVSI} - c_s$</li>
@@ -1164,7 +1164,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$\text{ENGS} = \text{EVSI} - c_s$, dengan $c_s$ biaya total riset (termasuk biaya tunda bila relevan). Kriteria pemilihan: $\text{beli} \iff \text{ENGS} &gt; 0$ (Winston, 2004).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan langsung EVSI dengan $c_s$: (1) bila $\text{EVSI} &gt; c_s$, catat penghematan/keuntungan tambahan sebesar ENGS; (2) bila $\text{EVSI} &lt; c_s$, pilih cabang `Tanpa Info`.</p>
+  <p>Bandingkan langsung EVSI dengan $c_s$: (1) bila $\text{EVSI} &gt; c_s$, catat penghematan/keuntungan tambahan sebesar ENGS; (2) bila $\text{EVSI} &lt; c_s$, pilih cabang <code>Tanpa Info</code>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Melanjutkan 9A dengan $\text{EVSI} = 15,8$ juta. Jika tarif konsultan $c_s = 12$ juta, maka $\text{ENGS} = 15,8 - 12 = +3,8$ juta (layak dibeli). Jika tarifnya $c_s = 20$ juta, maka $\text{ENGS} = -4,2$ juta (tolak, langsung putuskan tanpa survei). Latihan: tentukan tarif maksimum yang masih membuat proyek impas.</p>
   <h4>Batas Cakupan</h4>
@@ -1189,9 +1189,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $\text{EVPI} &gt; 0$, efisiensi informasi didefinisikan sebagai $\eta = \frac{\text{EVSI}}{\text{EVPI}} \times 100\%$. Tes tak informatif ($P(z_k \mid s_j) = P(z_k)$) menghasilkan $\eta = 0\%$, sedangkan tes sempurna memberi $\eta = 100\%$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan $\eta$ sebagai indikator kualitas relatif (persen dari potensi ideal), tetapi selalu gunakan **ENGS** (bukan $\eta$) sebagai penentu akhir pemilihan vendor riset.</p>
+  <p>Gunakan $\eta$ sebagai indikator kualitas relatif (persen dari potensi ideal), tetapi selalu gunakan <strong>ENGS</strong> (bukan $\eta$) sebagai penentu akhir pemilihan vendor riset.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan $\text{EVPI} = 42$ juta, tes di 9A ($	ext{EVSI} = 15,8$ juta) memiliki efisiensi $\eta = (15,8/42)\times 100\% \approx 37,6\%$. Jika ada Tes B dengan $\text{EVSI} = 21$ juta ($\eta = 50\%$) tetapi biayanya Rp19 juta ($\text{ENGS}_B = 2$ juta), maka Tes A ($\text{ENGS}_A = 3,8$ juta) tetap lebih unggul secara finansial. Latihan: hitung $\eta$ bila $\text{EVSI} = 31,5$ juta dan $\text{EVPI} = 42$ juta.</p>
+  <p>Dengan $\text{EVPI} = 42$ juta, tes di 9A ($\text{EVSI} = 15,8$ juta) memiliki efisiensi $\eta = (15,8/42)\times 100\% \approx 37,6\%$. Jika ada Tes B dengan $\text{EVSI} = 21$ juta ($\eta = 50\%$) tetapi biayanya Rp19 juta ($\text{ENGS}_B = 2$ juta), maka Tes A ($\text{ENGS}_A = 3,8$ juta) tetap lebih unggul secara finansial. Latihan: hitung $\eta$ bila $\text{EVSI} = 31,5$ juta dan $\text{EVPI} = 42$ juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Efisiensi tidak terdefinisi ketika $\text{EVPI} = 0$ (tidak ada nilai informasi sejak awal).</p>
   <h4>Keterkaitan</h4>
@@ -1214,7 +1214,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada simpul akar $D_0$ dengan opsi tanpa riset ($a_0$) dan vendor $v_1, \dots, v_K$: pilih $v^* = \arg\max_{v \in \{0, 1, \dots, K\}} \text{ENGS}(v)$ dengan $\text{ENGS}(0) = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buat tabel perbandingan 4 kolom: `Vendor | EVSI | Biaya c | ENGS = EVSI - c`. Pilih baris dengan ENGS terbesar yang bernilai positif; jika semua negatif, pilih `Tanpa Riset`.</p>
+  <p>Buat tabel perbandingan 4 kolom: <code>Vendor | EVSI | Biaya c | ENGS = EVSI - c</code>. Pilih baris dengan ENGS terbesar yang bernilai positif; jika semua negatif, pilih <code>Tanpa Riset</code>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Vendor 1 (cepat): EVSI $= 12$, biaya $= 8$, ENGS $= +4$. Vendor 2 (mendalam): EVSI $= 24$, biaya $= 17$, ENGS $= +7$. Vendor 3 (eksklusif): EVSI $= 30$, biaya $= 26$, ENGS $= +4$. Pemenangnya adalah Vendor 2 ($\text{ENGS} = +7$ juta). Latihan: jika Vendor 1 memotong harga menjadi Rp4 juta, siapa pemenang baru?</p>
   <h4>Batas Cakupan</h4>
@@ -1245,7 +1245,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada batas bawah efektivitas tes; metode mencari akurasi ambang tepat dibahas pada Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkuat 7D dan memberi uji kewarasan (*sanity check*) sebelum menyelesaikan kasus Bab 16. <strong>Sumber:</strong> Raiffa &amp; Schlaifer (1961), Bab 1–2; Winston (2004), Bab 13.</p>
+  <p>Memperkuat 7D dan memberi uji kewarasan (<em>sanity check</em>) sebelum menyelesaikan kasus Bab 16. <strong>Sumber:</strong> Raiffa &amp; Schlaifer (1961), Bab 1–2; Winston (2004), Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira bahwa selama akurasi tes di atas $50\%$, maka EVSI pasti bernilai positif.</p>
   </details>
@@ -1264,13 +1264,13 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketaksamaan verifikasi wajib: $\text{EMV}^* \le \text{EMV}_{\text{sampel (bruto)}} \le \text{EVwPI}$, atau setara dengan $0 \le \text{EVSI} \le \text{EVPI}$ (Hillier &amp; Lieberman, 2021).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bila hasil hitungan menghasilkan $\text{EVSI} &gt; \text{EVPI}$ atau $\text{EVSI} &lt; 0$, **pasti** ada galat perhitungan peluang Bayes atau salah tanda biaya. Hentikan pelaporan dan periksa ulang tabel peluang.</p>
+  <p>Bila hasil hitungan menghasilkan $\text{EVSI} &gt; \text{EVPI}$ atau $\text{EVSI} &lt; 0$, <strong>pasti</strong> ada galat perhitungan peluang Bayes atau salah tanda biaya. Hentikan pelaporan dan periksa ulang tabel peluang.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika diketahui $\text{EVPI} = 18$ juta tetapi hasil hitungan seorang analis menyatakan $\text{EVSI} = 21$ juta, otomatis terdapat kesalahan (biasanya peluang posterior tidak berjumlah 1 atau aksi prior salah pilih). Latihan: sebutkan 3 kemungkinan sumber galat jika hitungan memberi $\text{EVSI} = -3$ juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Validasi mekanisme pembaruan Bayes dibahas terperinci pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dan mengantar langsung ke teknik perhitungan peluang posterior (Bab 10). <strong>Sumber:</strong> Raiffa &amp; Schlaifer (1961), Bab 1–2; Winston (2004), Bab 13.</p>
+  <p>Menutup Bab 9 dan mengantar langsung ke teknik perhitungan peluang posterior (Bab 10). <strong>Sumber:</strong> Raiffa &amp; Schlaifer (1961), Bab 1–2; Winston (2004), Bab 13.; Hillier &amp; Lieberman (2021), Bab 16</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hasil $\text{EVSI} &lt; 0$ sebagai argumen bahwa survei 'merusak informasi' padahal seharusnya minimal $0$ sebelum biaya dikurangkan.</p>
   </details>
@@ -1284,17 +1284,17 @@
   <p><strong>Catatan:</strong> Menyusun matriks keakuratan alat uji/survei dalam bentuk peluang $P(z_k \mid s_j)$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membaca dan memeriksa validitas tabel keakuratan (*likelihood*) sebelum melakukan pembaruan Bayes.</p>
+  <p>Membaca dan memeriksa validitas tabel keakuratan (<em>likelihood</em>) sebelum melakukan pembaruan Bayes.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Perbedaan keakuratan deteksi positif (*sensitivity*) dan negatif (*specificity*)</li>
+    <li>Perbedaan keakuratan deteksi positif (<em>sensitivity</em>) dan negatif (<em>specificity</em>)</li>
     <li>Syarat normalisasi baris/kolom: $\sum_k P(z_k \mid s_j) = 1$ untuk setiap $s_j$</li>
     <li>Peringatan tidak tertukar antara $P(z \mid s)$ dan $P(s \mid z)$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk tiap keadaan alam $s_j$, jumlah peluang seluruh kemungkinan laporan survei $z_1, \dots, z_m$ wajib bernilai 1: $\sum_{k=1}^{m} P(z_k \mid s_j) = 1$ (Berger, 1985).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun tabel dengan baris = keadaan alam $s_j$ dan kolom = hasil tes $z_k$. Periksa bahwa **jumlah setiap baris** sama dengan $1,00$.</p>
+  <p>Susun tabel dengan baris = keadaan alam $s_j$ dan kolom = hasil tes $z_k$. Periksa bahwa <strong>jumlah setiap baris</strong> sama dengan $1,00$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Survei pasar mendeteksi permintaan tinggi dengan benar $80\%$ ($P(+ \mid T) = 0,80$, jadi $P(- \mid T) = 0,20$) dan mendeteksi permintaan rendah dengan benar $70\%$ ($P(- \mid R) = 0,70$, jadi $P(+ \mid R) = 0,30$). Kedua baris tepat berjumlah $1,00$. Latihan: susun tabel serupa jika survei punya akurasi simetris $75\%$ pada kedua kondisi.</p>
   <h4>Batas Cakupan</h4>
@@ -1302,7 +1302,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi input langsung bagi peluang total (10B) dan pembaruan posterior (10C). <strong>Sumber:</strong> Berger (1985), Bab 4; Raiffa &amp; Schlaifer (1961), Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menuliskan $P(\text{permintaan tinggi} \mid \text{tes positif}) = 0,80$ langsung dari akurasi tes (*base-rate fallacy*).</p>
+  <p>Menuliskan $P(\text{permintaan tinggi} \mid \text{tes positif}) = 0,80$ langsung dari akurasi tes (<em>base-rate fallacy</em>).</p>
   </details>
   <details>
   <summary><h3>B. Hukum peluang total dan peluang marginal hasil tes</h3></summary>
@@ -1317,11 +1317,11 @@
     <li>Uji konsistensi $\sum_k P(z_k) = 1$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan peluang prior $P(s_j)$ dan *likelihood* $P(z_k \mid s_j)$: $P(z_k) = \sum_{j=1}^{n} P(s_j) P(z_k \mid s_j)$ (Raiffa &amp; Schlaifer, 1961).</p>
+  <p>Dengan peluang prior $P(s_j)$ dan <em>likelihood</em> $P(z_k \mid s_j)$: $P(z_k) = \sum_{j=1}^{n} P(s_j) P(z_k \mid s_j)$ (Raiffa &amp; Schlaifer, 1961).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kalikan tiap baris tabel *likelihood* dengan prior $P(s_j)$ untuk membentuk tabel peluang gabungan (*joint table*), lalu jumlahkan setiap **kolom** untuk memperoleh $P(z_k)$.</p>
+  <p>Kalikan tiap baris tabel <em>likelihood</em> dengan prior $P(s_j)$ untuk membentuk tabel peluang gabungan (<em>joint table</em>), lalu jumlahkan setiap <strong>kolom</strong> untuk memperoleh $P(z_k)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Prior $P(T)=0,40$, $P(R)=0,60$, *likelihood* dari 10A. Peluang gabungan: $P(T,+) = 0,40(0,80)=0,32$; $P(R,+) = 0,60(0,30)=0,18$; $P(T,-) = 0,40(0,20)=0,08$; $P(R,-) = 0,60(0,70)=0,42$. Marginal: $P(+)=0,32+0,18=0,50$ dan $P(-)=0,08+0,42=0,50$ (jumlah $= 1,00$). Latihan: hitung ulang $P(+)$ dan $P(-)$ jika prior berubah menjadi $P(T)=0,30$ dan $P(R)=0,70$.</p>
+  <p>Prior $P(T)=0,40$, $P(R)=0,60$, <em>likelihood</em> dari 10A. Peluang gabungan: $P(T,+) = 0,40(0,80)=0,32$; $P(R,+) = 0,60(0,30)=0,18$; $P(T,-) = 0,40(0,20)=0,08$; $P(R,-) = 0,60(0,70)=0,42$. Marginal: $P(+)=0,32+0,18=0,50$ dan $P(-)=0,08+0,42=0,50$ (jumlah $= 1,00$). Latihan: hitung ulang $P(+)$ dan $P(-)$ jika prior berubah menjadi $P(T)=0,30$ dan $P(R)=0,70$.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya mencakup ruang keadaan dan hasil survei diskret berhingga.</p>
   <h4>Keterkaitan</h4>
@@ -1350,9 +1350,9 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup pembaruan distribusi kontinu (mis. konjugasi Beta–Binomial atau Normal–Gamma).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi mesin hitung utama bagi cabang `Beli Info` pada Bab 9, 15, dan 16. <strong>Sumber:</strong> Berger (1985), Bab 4; Raiffa &amp; Schlaifer (1961), Bab 2.</p>
+  <p>Menjadi mesin hitung utama bagi cabang <code>Beli Info</code> pada Bab 9, 15, dan 16. <strong>Sumber:</strong> Berger (1985), Bab 4; Raiffa &amp; Schlaifer (1961), Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membagi peluang gabungan dengan prior $P(s_j)$ alih-alih marginal $P(z_k)$ sehingga hanya mengembalikan angka *likelihood*.</p>
+  <p>Membagi peluang gabungan dengan prior $P(s_j)$ alih-alih marginal $P(z_k)$ sehingga hanya mengembalikan angka <em>likelihood</em>.</p>
   </details>
   <details>
   <summary><h3>D. Inversi pohon (tree flipping) untuk analisis survei</h3></summary>
@@ -1371,7 +1371,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah balik pohon: (1) bangun pohon kecil $S \to Z$ dari data mentah; (2) kalikan semua lintasan ke kanan; (3) kelompokkan berdasarkan $Z$ untuk memperoleh $P(z_k)$; (4) susun ulang pohon $Z \to S$ lalu bagi tiap lintasan dengan $P(z_k)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada pohon asli, jalur `T -&gt; +` memiliki peluang $0,40\times 0,80 = 0,32$. Setelah dibalik menjadi `+ -&gt; T`, peluang lintasannya tetap $0,50\times 0,64 = 0,32$. Demikian pula jalur `R -&gt; -` tetap $0,42$ dan `T -&gt; -` tetap $0,08$. Latihan: verifikasi keempat lintasan pada tabel gabungan latihan 10B.</p>
+  <p>Pada pohon asli, jalur <code>T -&gt; +</code> memiliki peluang $0,40\times 0,80 = 0,32$. Setelah dibalik menjadi <code>+ -&gt; T</code>, peluang lintasannya tetap $0,50\times 0,64 = 0,32$. Demikian pula jalur <code>R -&gt; -</code> tetap $0,42$ dan <code>T -&gt; -</code> tetap $0,08$. Latihan: verifikasi keempat lintasan pada tabel gabungan latihan 10B.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku ketika tidak ada kausalitas balik (tindakan keputusan tidak memengaruhi keadaan alam $S$).</p>
   <h4>Keterkaitan</h4>
@@ -1396,7 +1396,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun lembar kerja 3 kolom untuk tabel gabungan dan 3 kolom untuk posterior; verifikasi setiap kolom posterior berjumlah tepat $1,00$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Prior $P(T)=0,4, P(R)=0,6$. *Likelihood* untuk $[+, 0, -]$: jika $T$ adalah $[0,60; 0,25; 0,15]$; jika $R$ adalah $[0,15; 0,30; 0,55]$. Peluang marginal: $P(+)=0,24+0,09=0,33$; $P(0)=0,10+0,18=0,28$; $P(-)=0,06+0,33=0,39$ (jumlah $= 1,00$). Posterior saat $z=0$: $P(T\mid 0)=0,10/0,28\approx 0,357$. Latihan: hitung $P(T\mid +)$ dan $P(T\mid -)$.</p>
+  <p>Prior $P(T)=0,4, P(R)=0,6$. <em>Likelihood</em> untuk $[+, 0, -]$: jika $T$ adalah $[0,60; 0,25; 0,15]$; jika $R$ adalah $[0,15; 0,30; 0,55]$. Peluang marginal: $P(+)=0,24+0,09=0,33$; $P(0)=0,10+0,18=0,28$; $P(-)=0,06+0,33=0,39$ (jumlah $= 1,00$). Posterior saat $z=0$: $P(T\mid 0)=0,10/0,28\approx 0,357$. Latihan: hitung $P(T\mid +)$ dan $P(T\mid -)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada satu putaran survei tiga hasil; survei berulang dua kali berturutan tidak dikembangkan di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1412,18 +1412,18 @@
   <p>Melakukan pengecekan numerik dan uji batas ekstrem terhadap tabel Bayes.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Uji batas ekstrem: bila *likelihood* sama di semua baris, posterior wajib kembali ke prior</li>
+    <li>Uji batas ekstrem: bila <em>likelihood</em> sama di semua baris, posterior wajib kembali ke prior</li>
     <li>Uji arah pembaruan: bukti positif ($P(+ \mid T) &gt; P(+ \mid R)$) wajib menaikkan $P(T \mid +) &gt; P(T)$</li>
     <li>Penanganan pembulatan 4 angka desimal pada langkah antara</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sifat rasio *likelihood* (*Bayes factor*): $\frac{P(T\mid +)}{P(R\mid +)} = \frac{P(T)}{P(R)} \cdot \frac{P(+\mid T)}{P(+\mid R)}$. Bila $P(+\mid T) &gt; P(+\mid R)$, maka wajib $P(T\mid +) &gt; P(T)$.</p>
+  <p>Sifat rasio <em>likelihood</em> (<em>Bayes factor</em>): $\frac{P(T\mid +)}{P(R\mid +)} = \frac{P(T)}{P(R)} \cdot \frac{P(+\mid T)}{P(+\mid R)}$. Bila $P(+\mid T) &gt; P(+\mid R)$, maka wajib $P(T\mid +) &gt; P(T)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sebelum *rollback*, lakukan 2 cek cepat: (1) pastikan tidak ada angka posterior $&gt; 1$ atau $&lt; 0$; (2) pastikan bukti yang mendukung $T$ memang menaikkan peluang $T$ dari priornya.</p>
+  <p>Sebelum <em>rollback</em>, lakukan 2 cek cepat: (1) pastikan tidak ada angka posterior $&gt; 1$ atau $&lt; 0$; (2) pastikan bukti yang mendukung $T$ memang menaikkan peluang $T$ dari priornya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Prior $P(T)=0,40$. Jika sebuah hitungan memberi $P(T\mid +)=0,35$ padahal $P(+\mid T)=0,80 &gt; P(+\mid R)=0,30$, uji arah langsung menyatakan tabel salah (kemungkinan baris tertukar). Latihan: gunakan *Bayes factor* untuk mengecek $P(T\mid +)/P(R\mid +)$ dari angka 10C ($0,64/0,36$ vs $(0,4/0,6)\times(0,8/0,3)$).</p>
+  <p>Prior $P(T)=0,40$. Jika sebuah hitungan memberi $P(T\mid +)=0,35$ padahal $P(+\mid T)=0,80 &gt; P(+\mid R)=0,30$, uji arah langsung menyatakan tabel salah (kemungkinan baris tertukar). Latihan: gunakan <em>Bayes factor</em> untuk mengecek $P(T\mid +)/P(R\mid +)$ dari angka 10C ($0,64/0,36$ vs $(0,4/0,6)\times(0,8/0,3)$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas teknik elisitasi psikologis untuk mengurangi bias jangkar (*anchoring*) secara mendalam.</p>
+  <p>Tidak membahas teknik elisitasi psikologis untuk mengurangi bias jangkar (<em>anchoring</em>) secara mendalam.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 10 dan menyiapkan input bersih bagi Bab 11–18. <strong>Sumber:</strong> Berger (1985), Bab 4; Raiffa &amp; Schlaifer (1961), Bab 2.</p>
   <h4>Kesalahan umum</h4>
@@ -1449,11 +1449,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai opsi menunggu adalah $\text{VO} = \text{EMV}_{\text{tunda}} - \text{EMV}_{\text{segera}}$ (bila positif, menunda lebih baik secara ekspektasi).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan cabang ketiga `Tunda 1 periode` di simpul keputusan awal $D_1$, diikuti simpul peluang pengamatan pasar periode 1, lalu simpul keputusan `Eksekusi` atau `Batal` di periode 2.</p>
+  <p>Tambahkan cabang ketiga <code>Tunda 1 periode</code> di simpul keputusan awal $D_1$, diikuti simpul peluang pengamatan pasar periode 1, lalu simpul keputusan <code>Eksekusi</code> atau <code>Batal</code> di periode 2.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Eksekusi segera memberi $+120$ juta ($p=0,5$) atau $-60$ juta ($p=0,5$), $\text{EMV} = +30$ juta. Jika Anda dapat menunggu 1 tahun untuk melihat tren (tanpa biaya tunda/diskonto) lalu membatalkan bila buruk, payoff menjadi $+120$ ($0,5$) atau $0$ ($0,5$), $\text{EMV} = +60$ juta. Nilai fleksibilitas $= 30$ juta. Latihan: sebutkan 1 alasan mengapa dalam dunia nyata skenario buruk jarang persis Rp0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pemodelan *Black–Scholes* kontinu untuk opsi riil (*real options*) berada di luar cakupan Buku 38.</p>
+  <p>Pemodelan <em>Black–Scholes</em> kontinu untuk opsi riil (<em>real options</em>) berada di luar cakupan Buku 38.</p>
   <h4>Keterkaitan</h4>
   <p>Memperluas struktur pohon tiga tahap (Bab 6) dan menjadi inti kasus Bab 16 dan 18. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 5; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
@@ -1468,13 +1468,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Alasan Rp100 juta tahun depan lebih kecil nilainya dari Rp100 juta hari ini</li>
-    <li>Rumus nilai kini (*present value*) $\text{PV} = V_t / (1 + i)^t$</li>
+    <li>Rumus nilai kini (<em>present value</em>) $\text{PV} = V_t / (1 + i)^t$</li>
     <li>Penerapan diskonto seragam pada seluruh lintasan yang tertunda</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan tingkat diskonto $i &gt; 0$ per periode, nilai kini arus kas $V_t$ yang diterima pada akhir periode $t$ adalah $\text{PV}(V_t) = \frac{V_t}{(1+i)^t}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konversi setiap payoff tertunda ke nilai kini $t=0$ **sebelum** menjalankan *rollback* agar seluruh simpul dibandingkan pada satuan waktu yang sama.</p>
+  <p>Konversi setiap payoff tertunda ke nilai kini $t=0$ <strong>sebelum</strong> menjalankan <em>rollback</em> agar seluruh simpul dibandingkan pada satuan waktu yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $i = 10\%$ per tahun, payoff $+120$ juta di $t=1$ memiliki nilai kini $120 / 1,10 \approx 109,09$ juta. Dengan peluang $0,5$ (dan batal $= 0$), $\text{EMV}_{\text{tunda}} = 0,5(109,09) = 54,55$ juta (masih di atas $+30$ juta eksekusi segera). Latihan: hitung ulang nilai kini bila $i = 20\%$ dan periksa apakah menunggu masih unggul.</p>
   <h4>Batas Cakupan</h4>
@@ -1489,7 +1489,7 @@
   <p><strong>Catatan:</strong> Memasukkan erosi nilai akibat penundaan seperti biaya sewa lahan atau pangsa pasar yang direbut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memodifikasi payoff cabang menunggu dengan biaya menahan (*carrying cost*) dan peluang masuknya pesaing.</p>
+  <p>Memodifikasi payoff cabang menunggu dengan biaya menahan (<em>carrying cost</em>) dan peluang masuknya pesaing.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Biaya eksplisit menahan proyek (izin, sewa cadangan, perawatan)</li>
@@ -1526,7 +1526,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Susun ketiga opsi sebagai tiga cabang utama dari simpul $D_0$. Evaluasi masing-masing secara independen pada satuan nilai kini ($t=0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Eksekusi segera: EMV $= 30$. Survei cepat ($t=0$, biaya $10$): EMV bruto $= 46$, bersih $= 36$. Tunda 1 tahun (tanpa biaya $c_h$, PV diskonto): EMV $= 43$. Pemenang di $t=0$ adalah `Tunda 1 tahun` ($43 &gt; 36 &gt; 30$). Latihan: jika biaya penundaan membuat PV turun $9$ juta, siapa pemenang baru?</p>
+  <p>Eksekusi segera: EMV $= 30$. Survei cepat ($t=0$, biaya $10$): EMV bruto $= 46$, bersih $= 36$. Tunda 1 tahun (tanpa biaya $c_h$, PV diskonto): EMV $= 43$. Pemenang di $t=0$ adalah <code>Tunda 1 tahun</code> ($43 &gt; 36 &gt; 30$). Latihan: jika biaya penundaan membuat PV turun $9$ juta, siapa pemenang baru?</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas opsi hibrida (survei sekaligus tunda paralel).</p>
   <h4>Keterkaitan</h4>
@@ -1536,13 +1536,13 @@
   </details>
   <details>
   <summary><h3>E. Kriteria penghentian dini dan fleksibilitas keluar</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis nilai opsi membatalkan atau menjual aset (*abandonment option*) saat kondisi memburuk.</p>
+  <p><strong>Catatan:</strong> Menganalisis nilai opsi membatalkan atau menjual aset (<em>abandonment option</em>) saat kondisi memburuk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengganti payoff skenario gagal dengan nilai sisa bersih (*salvage value*) yang lebih tinggi dari terus merugi.</p>
+  <p>Mengganti payoff skenario gagal dengan nilai sisa bersih (<em>salvage value</em>) yang lebih tinggi dari terus merugi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Konsep nilai sisa aset (*salvage value*) sebagai batas bawah kerugian</li>
+    <li>Konsep nilai sisa aset (<em>salvage value</em>) sebagai batas bawah kerugian</li>
     <li>Pemangkasan kerugian ekor kiri dalam pohon keputusan</li>
     <li>Dampak opsi keluar terhadap kenaikan EMV proyek</li>
   </ul>
@@ -1581,7 +1581,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah konversi: (1) gambar $m$ cabang dari kotak $D_0$; (2) tambahkan satu lingkaran di ujung setiap cabang; (3) replikasi $n$ cabang peluang identik di tiap lingkaran; (4) salin sel $(i, j)$ secara berurutan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tabel $3 \times 2$ (Aksi: Kecil/Sedang/Besar; Pasar: Naik $0,6$/Turun $0,4$) menghasilkan 3 cabang keputusan, 3 lingkaran peluang, dan $3 \times 2 = 6$ segitiga akhir. Baris `Sedang` dengan $[70, 10]$ dipetakan ke lingkaran $C_2$ dengan cabang Naik ($0,6$) $\to 70$ dan Turun ($0,4$) $\to 10$. Latihan: hitung total simpul peluang dan daun untuk tabel $4 \times 5$.</p>
+  <p>Tabel $3 \times 2$ (Aksi: Kecil/Sedang/Besar; Pasar: Naik $0,6$/Turun $0,4$) menghasilkan 3 cabang keputusan, 3 lingkaran peluang, dan $3 \times 2 = 6$ segitiga akhir. Baris <code>Sedang</code> dengan $[70, 10]$ dipetakan ke lingkaran $C_2$ dengan cabang Naik ($0,6$) $\to 70$ dan Turun ($0,4$) $\to 10$. Latihan: hitung total simpul peluang dan daun untuk tabel $4 \times 5$.</p>
   <h4>Batas Cakupan</h4>
   <p>Konversi balik pohon tiga tahap asimetris ke satu tabel datar tidak dianjurkan karena rentan memunculkan sel kosong yang menyesatkan.</p>
   <h4>Keterkaitan</h4>
@@ -1619,25 +1619,25 @@
   <p><strong>Catatan:</strong> Membersihkan tabel data akuntansi dari biaya masa lalu yang tak dapat ditarik kembali.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi dan mengecualikan *sunk cost* agar keputusan masa depan tidak terdistorsi.</p>
+  <p>Mengidentifikasi dan mengecualikan <em>sunk cost</em> agar keputusan masa depan tidak terdistorsi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi *sunk cost* vs biaya inkremental masa depan</li>
-    <li>Alasan *sunk cost* identik di semua opsi sehingga tidak mengubah selisih EMV</li>
-    <li>Dampak psikologis dan matematis bila *sunk cost* keliru disisipkan</li>
+    <li>Definisi <em>sunk cost</em> vs biaya inkremental masa depan</li>
+    <li>Alasan <em>sunk cost</em> identik di semua opsi sehingga tidak mengubah selisih EMV</li>
+    <li>Dampak psikologis dan matematis bila <em>sunk cost</em> keliru disisipkan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika biaya masa lalu $S_0$ harus tetap dibayar untuk semua alternatif $a_i \in A$, maka $\arg\max_a (\text{EMV}(a) - S_0) = \arg\max_a \text{EMV}(a)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tanyakan satu pertanyaan uji: 'Apakah uang ini tetap hilang walau saya memilih berhenti hari ini?' Jika ya, tandai sebagai *sunk cost* dan keluarkan dari payoff inkremental (atau laporkan terpisah sebagai catatan akuntansi).</p>
+  <p>Tanyakan satu pertanyaan uji: 'Apakah uang ini tetap hilang walau saya memilih berhenti hari ini?' Jika ya, tandai sebagai <em>sunk cost</em> dan keluarkan dari payoff inkremental (atau laporkan terpisah sebagai catatan akuntansi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Perusahaan sudah menghabiskan Rp25 juta untuk studi awal yang tak bisa dikembalikan. Melanjutkan proyek menghasilkan $\text{EMV} = +15$ juta (bersih inkremental), membatalkan memberi Rp0. Secara keputusan tetap `Lanjutkan` karena $+15 &gt; 0$, meski total buku menjadi $-10$ juta dibanding $-25$ juta bila berhenti. Latihan: sebutkan mengapa keputusan tetap sama bila Rp25 juta dimasukkan ke kedua baris.</p>
+  <p>Perusahaan sudah menghabiskan Rp25 juta untuk studi awal yang tak bisa dikembalikan. Melanjutkan proyek menghasilkan $\text{EMV} = +15$ juta (bersih inkremental), membatalkan memberi Rp0. Secara keputusan tetap <code>Lanjutkan</code> karena $+15 &gt; 0$, meski total buku menjadi $-10$ juta dibanding $-25$ juta bila berhenti. Latihan: sebutkan mengapa keputusan tetap sama bila Rp25 juta dimasukkan ke kedua baris.</p>
   <h4>Batas Cakupan</h4>
   <p>Pengecualian biaya terbenam terkait pajak atau amortisasi khusus berada di luar cakupan Buku 38.</p>
   <h4>Keterkaitan</h4>
   <p>Menyiapkan pencegahan kesalahan umum yang diulas tajam di Bab 13. <strong>Sumber:</strong> Winston (2004), Bab 13; Clemen &amp; Reilly (2014), Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menolak proyek ber-EMV inkremental positif hanya karena total kumulatif dengan *sunk cost* masih tampak minus.</p>
+  <p>Menolak proyek ber-EMV inkremental positif hanya karena total kumulatif dengan <em>sunk cost</em> masih tampak minus.</p>
   </details>
   <details>
   <summary><h3>D. Memisahkan biaya tetap dan biaya variabel ke daun</h3></summary>
@@ -1649,7 +1649,7 @@
   <ul>
     <li>Rumus $V(a_i, s_j) = (P - v) \cdot \min(Q_j, K_i) - F_i$</li>
     <li>Penerapan batas kapasitas ($K_i$) saat permintaan melebihi produksi</li>
-    <li>Penambahan nilai sisa untuk stok tak terjual (*salvage*) bila ada</li>
+    <li>Penambahan nilai sisa untuk stok tak terjual (<em>salvage</em>) bila ada</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk masalah kapasitas/persediaan: $V(K_i, Q_j) = P \cdot \min(Q_j, K_i) + s_v \cdot \max(K_i - Q_j, 0) - v \cdot K_i - F_i$, dengan $P$ harga jual, $v$ biaya variabel per unit, $s_v$ nilai sisa, $F_i$ biaya tetap kapasitas $K_i$.</p>
@@ -1658,7 +1658,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Harga $P = 100$ ribu, $v = 60$ ribu, nilai sisa $s_v = 20$ ribu, $F = 0$. Pesan $K = 200$ unit saat permintaan $Q = 150$ unit: terjual $150$ ($15.000$), sisa $50$ ($1.000$), biaya $200\times 60 = 12.000$. Payoff $V = 15.000 + 1.000 - 12.000 = +4.000$ ribu (Rp4 juta). Latihan: hitung $V$ saat $Q = 240$ unit.</p>
   <h4>Batas Cakupan</h4>
-  <p>Masalah persediaan *newsvendor* kontinu analitik dibahas di cabang Riset Operasi lanjutan, bukan di sini.</p>
+  <p>Masalah persediaan <em>newsvendor</em> kontinu analitik dibahas di cabang Riset Operasi lanjutan, bukan di sini.</p>
   <h4>Keterkaitan</h4>
   <p>Menyiapkan perhitungan payoff realistis pada studi kasus produk (Bab 16) dan pabrik (Bab 18). <strong>Sumber:</strong> Winston (2004), Bab 13; Clemen &amp; Reilly (2014), Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -1679,11 +1679,11 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kesetaraan formal: $\text{EMV}_{\text{tabel}}(a_i) = (V p)_i = \sum_{j=1}^{n} V_{ij} p_j = V(C_i)_{\text{pohon}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan *spreadsheet* sederhana (`SUMPRODUCT`) untuk kolom matriks dan bandingkan dengan penjumlahan cabang pohon; selisih absolut wajib $\le 0,01$ satuan.</p>
+  <p>Gunakan <em>spreadsheet</em> sederhana (<code>SUMPRODUCT</code>) untuk kolom matriks dan bandingkan dengan penjumlahan cabang pohon; selisih absolut wajib $\le 0,01$ satuan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Vektor peluang $p = [0,3; 0,5; 0,2]^T$ dan baris tabel aksi B $[100, 40, -50]$ memberi $(V p)_B = 30 + 20 - 10 = 40$. Pohon cabang B wajib memunculkan angka tepat $40$ di atas lingkaran $C_B$. Latihan: buat contoh satu kesalahan ketik pada penyalinan sel yang menyebabkan selisih $12$ satuan dan cara mendeteksinya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup pemrograman makro Excel atau perangkat lunak *add-in* komersial tertentu.</p>
+  <p>Tidak mencakup pemrograman makro Excel atau perangkat lunak <em>add-in</em> komersial tertentu.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 12 dan memperkuat reliabilitas sebelum audit kesalahan (Bab 13). <strong>Sumber:</strong> Winston (2004), Bab 13; Clemen &amp; Reilly (2014), Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -1702,22 +1702,22 @@
   <p>Mengaudit setiap komponen biaya di cabang dan membuang item yang tak dapat dihindari.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh klasik proyek gagal (*escalation of commitment*)</li>
+    <li>Contoh klasik proyek gagal (<em>escalation of commitment</em>)</li>
     <li>Perbedaan perspektif akuntansi historis vs ekonomi ke depan</li>
-    <li>Cara mengoreksi payoff pohon yang tercemar *sunk cost*</li>
+    <li>Cara mengoreksi payoff pohon yang tercemar <em>sunk cost</em></li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Biaya relevan hanya biaya masa depan yang berbeda antar alternatif: $\Delta c(a_1, a_2) = c(a_1) - c(a_2)$ untuk biaya setelah $t=0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji: ubah keputusan dari `Lanjut` ke `Batal`. Komponen biaya yang angkanya tidak berubah sedikit pun harus dikeluarkan dari perbandingan.</p>
+  <p>Uji: ubah keputusan dari <code>Lanjut</code> ke <code>Batal</code>. Komponen biaya yang angkanya tidak berubah sedikit pun harus dikeluarkan dari perbandingan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Analisis keliru mencatat investasi lama Rp50 juta sebagai penalti hanya di cabang `Berhenti` ($-50$), sementara cabang `Lanjut` hanya dikurangi biaya tambahan Rp20 juta. Perbaikan: keluarkan Rp50 juta dari kedua cabang; bandingkan hanya arus kas bersih masa depan. Latihan: identifikasi mana *sunk cost* antara 'biaya izin tahun lalu' dan 'sewa gudang bulan depan'.</p>
+  <p>Analisis keliru mencatat investasi lama Rp50 juta sebagai penalti hanya di cabang <code>Berhenti</code> ($-50$), sementara cabang <code>Lanjut</code> hanya dikurangi biaya tambahan Rp20 juta. Perbaikan: keluarkan Rp50 juta dari kedua cabang; bandingkan hanya arus kas bersih masa depan. Latihan: identifikasi mana <em>sunk cost</em> antara 'biaya izin tahun lalu' dan 'sewa gudang bulan depan'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Bias psikologis *sunk cost fallacy* secara eksperimental dibahas di Bidang Psikologi (Bidang 12).</p>
+  <p>Bias psikologis <em>sunk cost fallacy</em> secara eksperimental dibahas di Bidang Psikologi (Bidang 12).</p>
   <h4>Keterkaitan</h4>
   <p>Menindaklanjuti prinsip pemisahan biaya (12C) dengan contoh diagnosis kesalahan nyata. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 2–4; Raiffa (1968), Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengeluarkan biaya masa depan yang *sebenarnya* masih dapat dibatalkan karena mengiranya sebagai *sunk cost*.</p>
+  <p>Mengeluarkan biaya masa depan yang <em>sebenarnya</em> masih dapat dibatalkan karena mengiranya sebagai <em>sunk cost</em>.</p>
   </details>
   <details>
   <summary><h3>B. Urutan kronologis dan cabang informasi terbalik</h3></summary>
@@ -1727,22 +1727,22 @@
   <p>Mendeteksi dan membalik simpul yang melanggar kausalitas waktu informasi.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Kesalahan menaruh pilihan keputusan *sesudah* kejadian acak yang belum teramati</li>
+    <li>Kesalahan menaruh pilihan keputusan <em>sesudah</em> kejadian acak yang belum teramati</li>
     <li>Dampak: menghasilkan estimasi EMV optimistis palsu (setara info sempurna)</li>
     <li>Prosedur pembalikan posisi simpul ke urutan sebenarnya</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Kesalahan urutan menghasilkan $\sum_j P(s_j) \max_a V(a, s_j) = \text{EVwPI}$ alih-alih $\max_a \sum_j P(s_j) V(a, s_j) = \text{EMV}^*$, melebih-lebihkan proyek sebesar tepat $\text{EVPI}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tanyakan pada setiap simpul keputusan: 'Saat saya berada di kotak ini di dunia nyata, apakah informasi dari cabang di sebelah kiri saya *sudah* tertulis di tangan saya?' Jika belum, geser kotak ke kiri.</p>
+  <p>Tanyakan pada setiap simpul keputusan: 'Saat saya berada di kotak ini di dunia nyata, apakah informasi dari cabang di sebelah kiri saya <em>sudah</em> tertulis di tangan saya?' Jika belum, geser kotak ke kiri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Seorang analis menggambar lingkaran `Permintaan Pasar` di akar lalu baru diikuti kotak `Jumlah Stok` sehingga memperoleh EMV Rp95 juta. Kenyataannya, stok ditentukan sebelum permintaan terjadi; setelah dibalik, EMV sejati turun menjadi Rp68 juta (terjadi inflasi semu Rp27 juta). Latihan: sebutkan mengapa kasus ini selalu memicu *overconfidence* pada proyek baru.</p>
+  <p>Seorang analis menggambar lingkaran <code>Permintaan Pasar</code> di akar lalu baru diikuti kotak <code>Jumlah Stok</code> sehingga memperoleh EMV Rp95 juta. Kenyataannya, stok ditentukan sebelum permintaan terjadi; setelah dibalik, EMV sejati turun menjadi Rp68 juta (terjadi inflasi semu Rp27 juta). Latihan: sebutkan mengapa kasus ini selalu memicu <em>overconfidence</em> pada proyek baru.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku untuk kasus yang memang membeli akses informasi sempurna hipotetis (Bab 8).</p>
   <h4>Keterkaitan</h4>
   <p>Mencegah kekeliruan yang bertentangan dengan aturan kronologi (2E dan 7E). <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 2–4; Raiffa (1968), Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira hasil laporan survei (*imperfect info*) sama dengan keadaan alam sebenarnya sehingga melompati tahap pembaruan Bayes.</p>
+  <p>Mengira hasil laporan survei (<em>imperfect info</em>) sama dengan keadaan alam sebenarnya sehingga melompati tahap pembaruan Bayes.</p>
   </details>
   <details>
   <summary><h3>C. Peluang cabang tidak berjumlah satu atau keliru normalisasi</h3></summary>
@@ -1753,13 +1753,13 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Dampak langsung galat $\sum p_j = 1 + \varepsilon$ terhadap skala EMV</li>
-    <li>Gejala umum: menyalin *likelihood* mentah ke pohon keputusan</li>
+    <li>Gejala umum: menyalin <em>likelihood</em> mentah ke pohon keputusan</li>
     <li>Audit otomatis jumlah peluang tiap lingkaran</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $\sum_{j} p_j = 1 + \varepsilon$ dengan semua payoff bernilai positif konstan $V$, maka EMV bergeser secara palsu sebesar $\varepsilon \cdot V$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan catatan angka $\Sigma p$ di bawah setiap lingkaran selama tahap draf; angka selain `1,00` menghentikan *rollback* seketika.</p>
+  <p>Tambahkan catatan angka $\Sigma p$ di bawah setiap lingkaran selama tahap draf; angka selain <code>1,00</code> menghentikan <em>rollback</em> seketika.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Sebuah lingkaran berisi tiga cabang berpeluang $[0,5; 0,4; 0,2]$ ($\Sigma p = 1,10$) dengan payoff $[100, 100, 100]$. EMV terhitung $110$—jelas mustahil karena melampaui payoff maksimum $100$. Latihan: cek penyebab paling sering terjadinya $\sum p &lt; 1$ pada survei 3 kategori.</p>
   <h4>Batas Cakupan</h4>
@@ -1779,20 +1779,20 @@
   <ul>
     <li>Pola kesalahan umum: mengurangi biaya riset di cabang sekaligus di daun</li>
     <li>Pola kesalahan kedua: memasukkan pajak dan bunga pada payoff bersih setelah pajak</li>
-    <li>Metode *highlight* warna atau kolom audit terpisah</li>
+    <li>Metode <em>highlight</em> warna atau kolom audit terpisah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika biaya $c$ dikurangi dua kali pada lintasan, nilai akhir menjadi $V_{\text{salah}} = V_{\text{benar}} - c$, sehingga secara keliru merugikan cabang berbiaya awal (seperti riset atau ekspansi).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Beri tanda centang merah tepat di sebelah biaya yang telah disatukan ke angka daun; jangan pernah melakukan pengurangan lanjutan di simpul keputusan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Biaya survei Rp15 juta dikurangi di cabang `Beli Survei` dan dikurangi lagi di dalam angka payoff daun sehingga cabang survei tampak rugi Rp15 juta lebih besar dari kenyataan, menyebabkan penolakan survei yang sebenarnya layak ($	ext{ENGS}$ asli $= +8$ juta tampak menjadi $-7$ juta). Latihan: rancang tabel rekonsiliasi 4 kolom untuk mencegah hitung ganda.</p>
+  <p>Biaya survei Rp15 juta dikurangi di cabang <code>Beli Survei</code> dan dikurangi lagi di dalam angka payoff daun sehingga cabang survei tampak rugi Rp15 juta lebih besar dari kenyataan, menyebabkan penolakan survei yang sebenarnya layak ($\text{ENGS}$ asli $= +8$ juta tampak menjadi $-7$ juta). Latihan: rancang tabel rekonsiliasi 4 kolom untuk mencegah hitung ganda.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas standar pelaporan pajak penghasilan badan secara rinci.</p>
   <h4>Keterkaitan</h4>
   <p>Mengunci pemahaman 3C dan 4E terhadap kasus survei Bab 9. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 2–4; Raiffa (1968), Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan nilai laba kotor untuk cabang `Tanpa Survei` dan nilai laba bersih setelah biaya tetap untuk cabang `Survei`.</p>
+  <p>Menggunakan nilai laba kotor untuk cabang <code>Tanpa Survei</code> dan nilai laba bersih setelah biaya tetap untuk cabang <code>Survei</code>.</p>
   </details>
   <details>
   <summary><h3>E. Mengabaikan risiko ekor (tail risk) dan dominasi semu</h3></summary>
@@ -1807,13 +1807,13 @@
     <li>Prosedur menambahkan catatan pengaman batas kerugian</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria kelayakan ganda: $\text{EMV}(a) \ge 0$ **dan** $P(V(a, S) &lt; -M_{\text{toleransi}}) \le \alpha$, di mana $M_{\text{toleransi}}$ batas rugi yang mampu ditanggung modal.</p>
+  <p>Kriteria kelayakan ganda: $\text{EMV}(a) \ge 0$ <strong>dan</strong> $P(V(a, S) &lt; -M_{\text{toleransi}}) \le \alpha$, di mana $M_{\text{toleransi}}$ batas rugi yang mampu ditanggung modal.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Selalu tampilkan nilai minimum (rugi terburuk) dan peluangnya di bawah angka EMV pemenang. Jika rugi terburuk melebihi modal bersih, beri peringatan keras di memo rekomendasi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Opsi spekulatif punya EMV $= +25$ juta ($+50$ juta pada $0,9$; $-200$ juta pada $0,1$). Opsi konservatif punya EMV $= +15$ juta pasti. Bagi unit usaha bermodal Rp100 juta, opsi spekulatif berisiko $10\%$ menyebabkan kebangkrutan meski EMV lebih tinggi Rp10 juta. Latihan: hitung peluang rugi maksimum $\alpha$ yang membuat kedua opsi tampak seimbang bagi pembuat keputusan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Formulasi utilitas eksponensial dan *certainty equivalent* lengkap dirujuk ke Buku 37.</p>
+  <p>Formulasi utilitas eksponensial dan <em>certainty equivalent</em> lengkap dirujuk ke Buku 37.</p>
   <h4>Keterkaitan</h4>
   <p>Menutup Bab 13 dan memberi kewaspadaan praktis sebelum masuk ke latihan Bab 14–18. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 2–4; Raiffa (1968), Bab 4.</p>
   <h4>Kesalahan umum</h4>
@@ -1829,7 +1829,7 @@
   <p><strong>Catatan:</strong> Melatih penyusunan pohon ekspansi bertahap dibandingkan pembangunan penuh langsung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membangun diagram, menghitung *rollback*, dan menulis strategi optimal dua tahap.</p>
+  <p>Membangun diagram, menghitung <em>rollback</em>, dan menulis strategi optimal dua tahap.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tahap 1: bangun pabrik kecil ($-80$ juta) vs pabrik besar ($-180$ juta)</li>
@@ -1841,9 +1841,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) selesaikan $D_2$ di jalur Kecil+Tinggi; (2) hitung $C_1$ (Kecil) dan $C_1$ (Besar); (3) pilih cabang akar maksimum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Di $D_2$: $\max(90, 110) = 110$ (pangkas Ekspansi). $C_{\text{Kecil}} = 0,6(110)+0,4(40) = 66+16 = 82$. $C_{\text{Besar}} = 0,6(140)+0,4(-80) = 84-32 = 52$. Pemenang: `Pabrik Kecil` lalu `Bertahan` (EMV $= +82$ juta). Latihan: pada nilai berapa biaya ekspansi harus turun agar opsi Ekspansi mengalahkan Bertahan?</p>
+  <p>Di $D_2$: $\max(90, 110) = 110$ (pangkas Ekspansi). $C_{\text{Kecil}} = 0,6(110)+0,4(40) = 66+16 = 82$. $C_{\text{Besar}} = 0,6(140)+0,4(-80) = 84-32 = 52$. Pemenang: <code>Pabrik Kecil</code> lalu <code>Bertahan</code> (EMV $= +82$ juta). Latihan: pada nilai berapa biaya ekspansi harus turun agar opsi Ekspansi mengalahkan Bertahan?</p>
   <h4>Batas Cakupan</h4>
-  <p>Nilai waktu uang diasumsikan nol untuk memusatkan fokus pada mekanika *rollback*.</p>
+  <p>Nilai waktu uang diasumsikan nol untuk memusatkan fokus pada mekanika <em>rollback</em>.</p>
   <h4>Keterkaitan</h4>
   <p>Mengintegrasikan Bab 2–5 ke satu kasus utuh. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Winston (2004), Bab 13.</p>
   <h4>Kesalahan umum</h4>
@@ -1879,17 +1879,17 @@
   <p><strong>Catatan:</strong> Membandingkan menanggung risiko penuh vs membeli polis asuransi sebagian.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung EMV setelah memasukkan premi dan batas tanggungan (*deductible*) asuransi.</p>
+  <p>Menghitung EMV setelah memasukkan premi dan batas tanggungan (<em>deductible</em>) asuransi.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Struktur biaya risiko gangguan cuaca ($p=0,25$, kerugian Rp120 juta)</li>
-    <li>Polis asuransi: premi Rp22 juta dengan *deductible* Rp16 juta</li>
+    <li>Polis asuransi: premi Rp22 juta dengan <em>deductible</em> Rp16 juta</li>
     <li>Evaluasi apakah asuransi layak secara EMV vs alasan ketahanan modal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Payoff bersih bila membeli asuransi saat terjadi gangguan: $-(\text{premi} + \text{deductible})$; saat aman: $-\text{premi}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun cabang `Tanpa Asuransi` dan `Beli Asuransi`, lalu bandingkan biaya harap keduanya dan risiko terburuknya.</p>
+  <p>Susun cabang <code>Tanpa Asuransi</code> dan <code>Beli Asuransi</code>, lalu bandingkan biaya harap keduanya dan risiko terburuknya.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Tanpa asuransi: $\text{EMC} = 0,25(120)+0,75(0) = 30$ juta (rugi terburuk $-120$). Dengan asuransi: $\text{EMC} = 22 + 0,25(16) = 26$ juta (rugi terburuk $-38$). Asuransi unggul Rp4 juta secara EMC sekaligus memotong rugi terburuk dari $-120$ ke $-38$. Latihan: hitung batas maksimum premi agar asuransi tetap menguntungkan secara EMC.</p>
   <h4>Batas Cakupan</h4>
@@ -1897,7 +1897,7 @@
   <h4>Keterkaitan</h4>
   <p>Memperkuat 5A dan pertimbangan risiko ekor (13E). <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Winston (2004), Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan *deductible* Rp16 juta sehingga kerugian dengan asuransi dihitung hanya sebesar premi Rp22 juta.</p>
+  <p>Melupakan <em>deductible</em> Rp16 juta sehingga kerugian dengan asuransi dihitung hanya sebesar premi Rp22 juta.</p>
   </details>
   <details>
   <summary><h3>D. Analisis titik impas peluang (p*) dua tahap</h3></summary>
@@ -1963,15 +1963,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Tiga alternatif produksi (Kecil, Sedang, Besar) dan tiga keadaan permintaan</li>
-    <li>Pembentukan tabel *opportunity loss* per kolom</li>
+    <li>Pembentukan tabel <em>opportunity loss</em> per kolom</li>
     <li>Verifikasi identitas $\text{EVPI} = \text{EOL}^*$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Payoff (Rp juta) pada permintaan [Rendah $0,25$; Sedang $0,50$; Tinggi $0,25$]: Kecil $[40, 40, 40]$; Sedang $[10, 70, 70]$; Besar $[-40, 50, 120]$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung $\text{EMV}$ tiap baris; (2) lingkari maks kolom untuk $\text{EVwPI}$; (3) hitung EVPI; (4) bentuk matriks *regret* dan cek $\text{EOL}^*$.</p>
+  <p>Langkah: (1) hitung $\text{EMV}$ tiap baris; (2) lingkari maks kolom untuk $\text{EVwPI}$; (3) hitung EVPI; (4) bentuk matriks <em>regret</em> dan cek $\text{EOL}^*$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>EMV: Kecil $= 40$; Sedang $= 2,5+35+17,5 = 55$; Besar $= -10+25+30 = 45$ $\Rightarrow \text{EMV}^* = 55$ (Sedang). Maks kolom: $[40, 70, 120]$ $\Rightarrow \text{EVwPI} = 0,25(40)+0,50(70)+0,25(120) = 10+35+30 = 75$. Jadi $\text{EVPI} = 75-55 = 20$ juta. Cek EOL: baris Sedang punya *regret* $[30, 0, 50]$, $\text{EOL}(\text{Sedang}) = 0,25(30)+0+0,25(50) = 20$ (cocok). Latihan: hitung $\text{EOL}$ untuk baris Kecil dan Besar.</p>
+  <p>EMV: Kecil $= 40$; Sedang $= 2,5+35+17,5 = 55$; Besar $= -10+25+30 = 45$ $\Rightarrow \text{EMV}^* = 55$ (Sedang). Maks kolom: $[40, 70, 120]$ $\Rightarrow \text{EVwPI} = 0,25(40)+0,50(70)+0,25(120) = 10+35+30 = 75$. Jadi $\text{EVPI} = 75-55 = 20$ juta. Cek EOL: baris Sedang punya <em>regret</em> $[30, 0, 50]$, $\text{EOL}(\text{Sedang}) = 0,25(30)+0+0,25(50) = 20$ (cocok). Latihan: hitung $\text{EOL}$ untuk baris Kecil dan Besar.</p>
   <h4>Batas Cakupan</h4>
   <p>Diasumsikan biaya informasi sempurna nol sebagai acuan plafon.</p>
   <h4>Keterkaitan</h4>
@@ -1981,7 +1981,7 @@
   </details>
   <details>
   <summary><h3>B. Latihan EVSI uji pasar dengan akurasi asimetris</h3></summary>
-  <p><strong>Catatan:</strong> Mengintegrasikan pembaruan Bayes dan *rollback* untuk menghitung nilai uji pasar nyata.</p>
+  <p><strong>Catatan:</strong> Mengintegrasikan pembaruan Bayes dan <em>rollback</em> untuk menghitung nilai uji pasar nyata.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Menyelesaikan perhitungan tabel gabungan, posterior, $\text{EMV}_{\text{sampel}}$, EVSI, dan ENGS.</p>
@@ -1992,11 +1992,11 @@
     <li>Uji pasar: $P(+ \mid \text{Sukses}) = 0,80$, $P(- \mid \text{Gagal}) = 0,75$, biaya $c_s = 12$ juta</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>$	ext{EVSI} = \text{EMV}_{\text{sampel (bruto)}} - \text{EMV}^*$; $\text{ENGS} = \text{EVSI} - c_s$.</p>
+  <p>$\text{EVSI} = \text{EMV}_{\text{sampel (bruto)}} - \text{EMV}^*$; $\text{ENGS} = \text{EVSI} - c_s$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah: (1) hitung $\text{EMV}^*$; (2) hitung $P(+)$ dan $P(-)$; (3) hitung posterior; (4) cari keputusan terbaik di cabang `+` dan `-`; (5) hitung EVSI dan ENGS.</p>
+  <p>Langkah: (1) hitung $\text{EMV}^*$; (2) hitung $P(+)$ dan $P(-)$; (3) hitung posterior; (4) cari keputusan terbaik di cabang <code>+</code> dan <code>-</code>; (5) hitung EVSI dan ENGS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tanpa tes: $\text{EMV}(\text{Luncurkan}) = 0,4(150)+0,6(-60) = 60-36 = +24$ juta (menang vs Batal $0$). Uji pasar: $P(+) = 0,4(0,8)+0,6(0,25) = 0,32+0,15 = 0,47$; $P(-) = 0,08+0,45 = 0,53$. Posterior `+`: $P(S\mid +)=0,32/0,47$, $P(G\mid +)=0,15/0,47$ $\Rightarrow \text{EMV}(\text{Luncurkan}\mid +) = (48-9)/0,47 = 39/0,47 \approx 82,98$ (pilih Luncurkan). Posterior `-`: $P(S\mid -)=0,08/0,53$, $P(G\mid -)=0,45/0,53$ $\Rightarrow \text{EMV}(\text{Luncurkan}\mid -) = (12-27)/0,53 = -15/0,53 \approx -28,30$ (pilih Batal $= 0$). Maka $\text{EMV}_{\text{bruto}} = 0,47(39/0,47) + 0,53(0) = 39,0$ juta! Sehingga $\text{EVSI} = 39 - 24 = 15,0$ juta dan $\text{ENGS} = 15 - 12 = +3,0$ juta (layak). Latihan: hitung $\text{EVPI}$ dan efisiensi $\eta$.</p>
+  <p>Tanpa tes: $\text{EMV}(\text{Luncurkan}) = 0,4(150)+0,6(-60) = 60-36 = +24$ juta (menang vs Batal $0$). Uji pasar: $P(+) = 0,4(0,8)+0,6(0,25) = 0,32+0,15 = 0,47$; $P(-) = 0,08+0,45 = 0,53$. Posterior <code>+</code>: $P(S\mid +)=0,32/0,47$, $P(G\mid +)=0,15/0,47$ $\Rightarrow \text{EMV}(\text{Luncurkan}\mid +) = (48-9)/0,47 = 39/0,47 \approx 82,98$ (pilih Luncurkan). Posterior <code>-</code>: $P(S\mid -)=0,08/0,53$, $P(G\mid -)=0,45/0,53$ $\Rightarrow \text{EMV}(\text{Luncurkan}\mid -) = (12-27)/0,53 = -15/0,53 \approx -28,30$ (pilih Batal $= 0$). Maka $\text{EMV}_{\text{bruto}} = 0,47(39/0,47) + 0,53(0) = 39,0$ juta! Sehingga $\text{EVSI} = 39 - 24 = 15,0$ juta dan $\text{ENGS} = 15 - 12 = +3,0$ juta (layak). Latihan: hitung $\text{EVPI}$ dan efisiensi $\eta$.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada satu tes tunggal dua hasil; tes berlapis ganda tidak diulas di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2021,7 +2021,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bandingkan ENGS serta efisiensi $\eta = \text{EVSI}/\text{EVPI}$ di dalam satu tabel 4 kolom.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Lembaga X: $\eta = 15/36 \approx 41,7\%$, $\text{ENGS}_X = 15 - 12 = +3,0$ juta. Lembaga Y: $\eta = 24/36 \approx 66,7\%$, $\text{ENGS}_Y = 24 - 19,5 = +4,5$ juta. Pemenang: **Lembaga Y** (EMV bersih $= 24 + 4,5 = 28,5$ juta). Latihan: berapa harga maksimum Lembaga Y agar masih mengalahkan Lembaga X?</p>
+  <p>Lembaga X: $\eta = 15/36 \approx 41,7\%$, $\text{ENGS}_X = 15 - 12 = +3,0$ juta. Lembaga Y: $\eta = 24/36 \approx 66,7\%$, $\text{ENGS}_Y = 24 - 19,5 = +4,5$ juta. Pemenang: <strong>Lembaga Y</strong> (EMV bersih $= 24 + 4,5 = 28,5$ juta). Latihan: berapa harga maksimum Lembaga Y agar masih mengalahkan Lembaga X?</p>
   <h4>Batas Cakupan</h4>
   <p>Mengabaikan perbedaan durasi pengerjaan kecuali dinyatakan sebagai biaya tunda.</p>
   <h4>Keterkaitan</h4>
@@ -2048,7 +2048,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $\text{EVSI} = 15$ juta (15B), batas mutlak adalah Rp15 juta. Bila manajemen menginginkan penyangga aman $20\%$, tawaran maksimum negosiasi adalah $0,80 \times 15 = 12$ juta. Latihan: bila vendor meminta Rp14 juta dan akurasi tes turun sehingga $\text{EVSI}$ menjadi Rp11 juta, hitung ENGS aktualnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Bukan teori tawar-menawar permainan (*bargaining game* pada Buku 39).</p>
+  <p>Bukan teori tawar-menawar permainan (<em>bargaining game</em> pada Buku 39).</p>
   <h4>Keterkaitan</h4>
   <p>Melengkapi 15B–15C untuk kebutuhan praktis negosiasi riset. <strong>Sumber:</strong> Raiffa &amp; Schlaifer (1961), Bab 2; Howard (1966), hlm. 22–26.</p>
   <h4>Kesalahan umum</h4>
@@ -2063,17 +2063,17 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Prior sangat kuat ($P(S) = 0,85, P(G) = 0,15$) dengan tes akurasi $60\%$</li>
-    <li>Perhitungan posterior kedua hasil tes (`+` dan `-`)</li>
-    <li>Verifikasi bahwa aksi `Luncurkan` tetap menang di kedua cabang</li>
+    <li>Perhitungan posterior kedua hasil tes (<code>+</code> dan <code>-</code>)</li>
+    <li>Verifikasi bahwa aksi <code>Luncurkan</code> tetap menang di kedua cabang</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $\text{EMV}(\text{Luncurkan} \mid +) &gt; 0$ **dan** $\text{EMV}(\text{Luncurkan} \mid -) &gt; 0$ (dengan aksi awal `Luncurkan`), maka $\text{EVSI} = 0$.</p>
+  <p>Jika $\text{EMV}(\text{Luncurkan} \mid +) &gt; 0$ <strong>dan</strong> $\text{EMV}(\text{Luncurkan} \mid -) &gt; 0$ (dengan aksi awal <code>Luncurkan</code>), maka $\text{EVSI} = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cukup cek cabang yang paling menentang prior (hasil `-`). Jika hasil `-` pun masih memberi $\text{EMV} &gt; 0$, tidak perlu repot menghitung cabang `+`—tes pasti tidak bernilai.</p>
+  <p>Cukup cek cabang yang paling menentang prior (hasil <code>-</code>). Jika hasil <code>-</code> pun masih memberi $\text{EMV} &gt; 0$, tidak perlu repot menghitung cabang <code>+</code>—tes pasti tidak bernilai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Memakai payoff 15B ($+150$ / $-60$), prior $P(S)=0,85$, tes $P(-\mid G)=0,60$, $P(-\mid S)=0,40$. Saat laporan `-`: $P(S,-)=0,34$; $P(G,-)=0,09$. Nilai numerator $\text{EMV}(\text{Luncurkan}\mid -)$ adalah $0,34(150)+0,09(-60) = 51 - 5,4 = +45,6 &gt; 0$. Jadi bahkan saat laporan negatif, keputusan tetap `Luncurkan`! Akibatnya $\text{EVSI} = 0$. Latihan: hitung ulang jika akurasi tes dinaikkan menjadi $90\%$.</p>
+  <p>Memakai payoff 15B ($+150$ / $-60$), prior $P(S)=0,85$, tes $P(-\mid G)=0,60$, $P(-\mid S)=0,40$. Saat laporan <code>-</code>: $P(S,-)=0,34$; $P(G,-)=0,09$. Nilai numerator $\text{EMV}(\text{Luncurkan}\mid -)$ adalah $0,34(150)+0,09(-60) = 51 - 5,4 = +45,6 &gt; 0$. Jadi bahkan saat laporan negatif, keputusan tetap <code>Luncurkan</code>! Akibatnya $\text{EVSI} = 0$. Latihan: hitung ulang jika akurasi tes dinaikkan menjadi $90\%$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada opsi biner `Luncurkan/Batal`; bila ada opsi `Kecil`, hasil `-` bisa jadi bernilai.</p>
+  <p>Berlaku pada opsi biner <code>Luncurkan/Batal</code>; bila ada opsi <code>Kecil</code>, hasil <code>-</code> bisa jadi bernilai.</p>
   <h4>Keterkaitan</h4>
   <p>Mengaplikasikan teorema 9E ke soal numerik nyata. <strong>Sumber:</strong> Raiffa &amp; Schlaifer (1961), Bab 2; Howard (1966), hlm. 22–26.</p>
   <h4>Kesalahan umum</h4>
@@ -2099,15 +2099,15 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Payoff Nasional (Rp juta): Kuat $+240$, Sedang $+60$, Lemah $-140$. Payoff Batal: $0$ pada seluruh keadaan. Biaya uji pasar regional ($c_u$): Rp18 juta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi jumlah prior $0,35+0,40+0,25 = 1,00$ dan pastikan biaya pengembangan masa lalu sudah dikeluarkan sebagai *sunk cost*.</p>
+  <p>Verifikasi jumlah prior $0,35+0,40+0,25 = 1,00$ dan pastikan biaya pengembangan masa lalu sudah dikeluarkan sebagai <em>sunk cost</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Skenario terburuk Nasional adalah $-140$ juta (rugi besar). Jika perusahaan memiliki modal cadangan Rp200 juta, risiko ini besar sehingga opsi uji pasar layak diuji. Latihan: identifikasi satu contoh *sunk cost* dalam proyek peluncuran produk baru ini.</p>
+  <p>Skenario terburuk Nasional adalah $-140$ juta (rugi besar). Jika perusahaan memiliki modal cadangan Rp200 juta, risiko ini besar sehingga opsi uji pasar layak diuji. Latihan: identifikasi satu contoh <em>sunk cost</em> dalam proyek peluncuran produk baru ini.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penetapan harga dinamis ataupun bauran pemasaran kualitatif.</p>
   <h4>Keterkaitan</h4>
   <p>Mengaplikasikan kerangka 1C dan 12C ke kasus menyeluruh. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 5; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan kembali biaya R&amp;D yang sudah habis tahun lalu ke dalam cabang `Luncurkan` maupun `Batal`.</p>
+  <p>Memasukkan kembali biaya R&amp;D yang sudah habis tahun lalu ke dalam cabang <code>Luncurkan</code> maupun <code>Batal</code>.</p>
   </details>
   <details>
   <summary><h3>B. Evaluasi baseline tanpa riset pasar dan EVPI</h3></summary>
@@ -2117,12 +2117,12 @@
   <p>Menghitung $\text{EMV}^*$, $\text{EVwPI}$, dan $\text{EVPI}$ untuk menetapkan batas harga riset.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Evaluasi cabang `Luncurkan Nasional` vs `Batal`</li>
+    <li>Evaluasi cabang <code>Luncurkan Nasional</code> vs <code>Batal</code></li>
     <li>Perhitungan plafon atas EVPI</li>
     <li>Saringan cepat kelayakan biaya survei Rp18 juta</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>$	ext{EMV}_{\text{Nas}} = 0,35(240) + 0,40(60) + 0,25(-140)$; $\text{EVwPI} = 0,35(240) + 0,40(60) + 0,25(0)$.</p>
+  <p>$\text{EMV}_{\text{Nas}} = 0,35(240) + 0,40(60) + 0,25(-140)$; $\text{EVwPI} = 0,35(240) + 0,40(60) + 0,25(0)$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $\text{EMV}^*$, cek apakah $c_u \le \text{EVPI}$. Bila tidak, hentikan pemodelan riset.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2132,26 +2132,26 @@
   <h4>Keterkaitan</h4>
   <p>Menggunakan prosedur Bab 8 langsung pada kasus utama. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 5; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan bahwa pada permintaan Lemah, informasi sempurna menyarankan `Batal` ($0$), bukan `Luncurkan` ($-140$).</p>
+  <p>Melupakan bahwa pada permintaan Lemah, informasi sempurna menyarankan <code>Batal</code> ($0$), bukan <code>Luncurkan</code> ($-140$).</p>
   </details>
   <details>
   <summary><h3>C. Integrasi hasil uji pasar dan pembaruan Bayes</h3></summary>
   <p><strong>Catatan:</strong> Memasukkan matriks keakuratan uji pasar tiga hasil untuk memperoleh posterior.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menghitung peluang marginal laporan (`Baik`, `Netral`, `Buruk`) dan nilai EMV tiap cabang.</p>
+  <p>Menghitung peluang marginal laporan (<code>Baik</code>, <code>Netral</code>, <code>Buruk</code>) dan nilai EMV tiap cabang.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Reliabilitas uji pasar $P(z_k \mid s_j)$ berbentuk $3 \times 3$</li>
     <li>Perhitungan tabel peluang gabungan $3 \times 3$</li>
-    <li>Keputusan bersyarat (`Luncurkan` vs `Batal`) pada setiap hasil laporan</li>
+    <li>Keputusan bersyarat (<code>Luncurkan</code> vs <code>Batal</code>) pada setiap hasil laporan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Matriks *likelihood* `[Baik, Netral, Buruk]`: Kuat $[0,70; 0,20; 0,10]$; Sedang $[0,30; 0,50; 0,20]$; Lemah $[0,10; 0,20; 0,70]$.</p>
+  <p>Matriks <em>likelihood</em> <code>[Baik, Netral, Buruk]</code>: Kuat $[0,70; 0,20; 0,10]$; Sedang $[0,30; 0,50; 0,20]$; Lemah $[0,10; 0,20; 0,70]$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung sel gabungan dengan mengalikan prior, jumlahkan per kolom untuk $P(z_k)$, lalu evaluasi numerator $\text{EMV}(\text{Nas} \mid z_k)$ (bandingkan dengan $0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hasil `Baik` ($P = 0,245+0,12+0,025 = 0,39$): num $= 0,245(240)+0,12(60)+0,025(-140) = 58,8+7,2-3,5 = +62,5$ (pilih Nas). Hasil `Netral` ($P = 0,07+0,20+0,05 = 0,32$): num $= 16,8+12-7 = +21,8$ (pilih Nas). Hasil `Buruk` ($P = 0,035+0,08+0,175 = 0,29$): num $= 8,4+4,8-24,5 = -11,3$ (pilih Batal $= 0$). Maka $\text{EMV}_{\text{bruto}} = 62,5+21,8+0 = 84,3$ juta! Latihan: hitung EVSI dan ENGS (dengan $c_u = 18$ juta).</p>
+  <p>Hasil <code>Baik</code> ($P = 0,245+0,12+0,025 = 0,39$): num $= 0,245(240)+0,12(60)+0,025(-140) = 58,8+7,2-3,5 = +62,5$ (pilih Nas). Hasil <code>Netral</code> ($P = 0,07+0,20+0,05 = 0,32$): num $= 16,8+12-7 = +21,8$ (pilih Nas). Hasil <code>Buruk</code> ($P = 0,035+0,08+0,175 = 0,29$): num $= 8,4+4,8-24,5 = -11,3$ (pilih Batal $= 0$). Maka $\text{EMV}_{\text{bruto}} = 62,5+21,8+0 = 84,3$ juta! Latihan: hitung EVSI dan ENGS (dengan $c_u = 18$ juta).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada uji pasar tunggal; tidak memasukkan modifikasi desain produk di tengah jalan.</p>
   <h4>Keterkaitan</h4>
@@ -2164,25 +2164,25 @@
   <p><strong>Catatan:</strong> Menunjukkan bagaimana menambah alternatif baru dapat mengalahkan survei tradisional.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Memodelkan *soft launch* (biaya terbatas dengan hak ekspansi/batal) dalam pohon yang sama.</p>
+  <p>Memodelkan <em>soft launch</em> (biaya terbatas dengan hak ekspansi/batal) dalam pohon yang sama.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>*Soft launch* berbiaya Rp20 juta, tetapi langsung menghentikan rugi besar saat permintaan Lemah</li>
+    <li><em>Soft launch</em> berbiaya Rp20 juta, tetapi langsung menghentikan rugi besar saat permintaan Lemah</li>
     <li>Bila Kuat/Sedang, lanjut ekspansi nasional (hasil bersih $+210$ / $+35$)</li>
     <li>Bila Lemah, langsung dihentikan (rugi terbatas $-20$)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Payoff *soft launch* (sudah bersih biaya awal): Kuat $+210$, Sedang $+35$, Lemah $-20$.</p>
+  <p>Payoff <em>soft launch</em> (sudah bersih biaya awal): Kuat $+210$, Sedang $+35$, Lemah $-20$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan langsung EMV ketiga cabang akar: `Luncurkan Nasional`, `Uji Pasar + Nasional`, dan `Soft Launch`.</p>
+  <p>Bandingkan langsung EMV ketiga cabang akar: <code>Luncurkan Nasional</code>, <code>Uji Pasar + Nasional</code>, dan <code>Soft Launch</code>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>$\text{EMV}_{\text{soft}} = 0,35(210)+0,40(35)+0,25(-20) = 73,5 + 14 - 5 = +82,5$ juta! Angka ini mengalahkan Nasional ($73,0$) maupun Uji Pasar bersih ($84,3 - 18 = 66,3$), sekaligus memangkas rugi terburuk dari $-140$ ke $-20$. Latihan: hitung selisih keuntungan $\Delta$ antara *Soft Launch* dan `Luncurkan Nasional`.</p>
+  <p>$\text{EMV}_{\text{soft}} = 0,35(210)+0,40(35)+0,25(-20) = 73,5 + 14 - 5 = +82,5$ juta! Angka ini mengalahkan Nasional ($73,0$) maupun Uji Pasar bersih ($84,3 - 18 = 66,3$), sekaligus memangkas rugi terburuk dari $-140$ ke $-20$. Latihan: hitung selisih keuntungan $\Delta$ antara <em>Soft Launch</em> dan <code>Luncurkan Nasional</code>.</p>
   <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan *soft launch* tidak memicu peniruan cepat oleh pesaing besar.</p>
+  <p>Mengasumsikan <em>soft launch</em> tidak memicu peniruan cepat oleh pesaing besar.</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan prinsip opsi keluar (11E) dengan desain kreatif alternatif (1C). <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 5; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Terpaku hanya pada dua opsi awal (`Uji` vs `Nasional`) dan melewatkan desain alternatif bertahap yang jauh lebih unggul.</p>
+  <p>Terpaku hanya pada dua opsi awal (<code>Uji</code> vs <code>Nasional</code>) dan melewatkan desain alternatif bertahap yang jauh lebih unggul.</p>
   </details>
   <details>
   <summary><h3>E. Rekomendasi akhir dan uji ketahanan kasus</h3></summary>
@@ -2193,15 +2193,15 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Perbandingan final 4 strategi (Batal, Uji Pasar, Nasional, Soft Launch)</li>
-    <li>Uji sensitivitas singkat terhadap biaya *soft launch*</li>
+    <li>Uji sensitivitas singkat terhadap biaya <em>soft launch</em></li>
     <li>Penegasan aturan penghentian pada skenario Lemah</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tabel ringkas: `Batal` ($0$); `Uji Pasar` ($66,3$, $\text{ENGS}=-6,7$); `Nasional` ($73,0$, min $-140$); `Soft Launch` ($82,5$, min $-20$).</p>
+  <p>Tabel ringkas: <code>Batal</code> ($0$); <code>Uji Pasar</code> ($66,3$, $\text{ENGS}=-6,7$); <code>Nasional</code> ($73,0$, min $-140$); <code>Soft Launch</code> ($82,5$, min $-20$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan rekomendasi akhir memuat kriteria terukur kapan harus berhenti setelah *soft launch*.</p>
+  <p>Pastikan rekomendasi akhir memuat kriteria terukur kapan harus berhenti setelah <em>soft launch</em>.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Rekomendasi: pilih **Soft Launch** (EMV $+82,5$ juta, unggul Rp9,5 juta dari Nasional dan Rp16,2 juta dari Uji Pasar; rugi terburuk hanya $-20$ juta). Keunggulan bertahan selama biaya tambahan *soft launch* tidak membengkak lebih dari Rp9,5 juta di atas skenario ini. Latihan: tuliskan 3 indikator pasar yang dipakai untuk memutus `lanjut` vs `henti`.</p>
+  <p>Rekomendasi: pilih <strong>Soft Launch</strong> (EMV $+82,5$ juta, unggul Rp9,5 juta dari Nasional dan Rp16,2 juta dari Uji Pasar; rugi terburuk hanya $-20$ juta). Keunggulan bertahan selama biaya tambahan <em>soft launch</em> tidak membengkak lebih dari Rp9,5 juta di atas skenario ini. Latihan: tuliskan 3 indikator pasar yang dipakai untuk memutus <code>lanjut</code> vs <code>henti</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Aspek operasional distribusi fisik berada di luar cakupan cetak biru analitis.</p>
   <h4>Keterkaitan</h4>
@@ -2231,7 +2231,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Evaluasi di 3 titik ($a = 0,6; 0,75; 0,9$) untuk memetakan lereng kenaikan $\text{EVSI}$, lalu lakukan interpolasi linear tepat pada ruas yang melewati garis biaya $c_s$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kasus biner 15B (Luncurkan $+150/-60$, prior $P(S)=0,4$), jika tes simetris berakurasi $a$: saat laporan `-`, numerator $= 0,4(1-a)(150)+0,6a(-60) = 60 - 96a$. Batal dipilih saat $a &gt; 60/96 = 0,625$. Saat $a=0,70$: penghematan dibanding tanpa tes $= 96(0,70)-60 = 7,2$ juta. Saat $a=0,80$: $\text{EVSI} = 16,8$ juta. Maka biaya $c_s = 12$ juta butuh $a^* = (60+12)/96 = 0,75$ ($75\%$). Latihan: hitung $a^*$ bila biaya survei $c_s = 16,8$ juta.</p>
+  <p>Pada kasus biner 15B (Luncurkan $+150/-60$, prior $P(S)=0,4$), jika tes simetris berakurasi $a$: saat laporan <code>-</code>, numerator $= 0,4(1-a)(150)+0,6a(-60) = 60 - 96a$. Batal dipilih saat $a &gt; 60/96 = 0,625$. Saat $a=0,70$: penghematan dibanding tanpa tes $= 96(0,70)-60 = 7,2$ juta. Saat $a=0,80$: $\text{EVSI} = 16,8$ juta. Maka biaya $c_s = 12$ juta butuh $a^* = (60+12)/96 = 0,75$ ($75\%$). Latihan: hitung $a^*$ bila biaya survei $c_s = 16,8$ juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada variasi satu parameter akurasi ($a$); variasi simultan dibahas secara konseptual di 17B.</p>
   <h4>Keterkaitan</h4>
@@ -2244,7 +2244,7 @@
   <p><strong>Catatan:</strong> Memetakan wilayah pilihan optimal pada bidang biaya riset ($c_s$) dan akurasi ($a$).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membaca dan membuat grafik batas pemisah antara `Beli Riset` dan `Tanpa Riset`.</p>
+  <p>Membaca dan membuat grafik batas pemisah antara <code>Beli Riset</code> dan <code>Tanpa Riset</code>.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Sumbu horizontal akurasi ($a$) dan sumbu vertikal biaya ($c_s$)</li>
@@ -2252,11 +2252,11 @@
     <li>Interpretasi titik koordinat aktual $(a_0, c_0)$ dan jarak amannya ke garis batas</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Zona `Beli Riset` adalah himpunan $\{(a, c_s) : c_s &lt; \text{EVSI}(a)\}$; zona `Tanpa Riset` adalah $\{(a, c_s) : c_s &gt; \text{EVSI}(a)\}$ (Clemen &amp; Reilly, 2014).</p>
+  <p>Zona <code>Beli Riset</code> adalah himpunan $\{(a, c_s) : c_s &lt; \text{EVSI}(a)\}$; zona <code>Tanpa Riset</code> adalah $\{(a, c_s) : c_s &gt; \text{EVSI}(a)\}$ (Clemen &amp; Reilly, 2014).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Plot kurva $\text{EVSI}(a)$ menggunakan 3–4 titik hitung, lalu tandai penawaran vendor; jarak vertikal ke kurva adalah ENGS, sedangkan jarak horizontal ke kanan batas adalah cadangan akurasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Melanjutkan 17A: titik batas berada pada $(0,625; 0)$, $(0,75; 12)$, dan $(1,0; 36)$ (garis lurus dengan kemiringan $96$). Sebuah vendor menawarkan $(a=0,85, c=15)$. Karena pada $a=0,85$, nilai batas $\text{EVSI} = 96(0,85)-60 = 21,6 &gt; 15$, titik berada aman di zona `Beli Riset` dengan ENGS $+6,6$ juta. Latihan: klasifikasikan titik $(0,70; 10)$ dan $(0,90; 22)$.</p>
+  <p>Melanjutkan 17A: titik batas berada pada $(0,625; 0)$, $(0,75; 12)$, dan $(1,0; 36)$ (garis lurus dengan kemiringan $96$). Sebuah vendor menawarkan $(a=0,85, c=15)$. Karena pada $a=0,85$, nilai batas $\text{EVSI} = 96(0,85)-60 = 21,6 &gt; 15$, titik berada aman di zona <code>Beli Riset</code> dengan ENGS $+6,6$ juta. Latihan: klasifikasikan titik $(0,70; 10)$ dan $(0,90; 22)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup plot kontur tiga dimensi.</p>
   <h4>Keterkaitan</h4>
@@ -2269,7 +2269,7 @@
   <p><strong>Catatan:</strong> Mengurutkan parameter mana yang paling besar mengguncang EMV saat berubah $\pm 20\%$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Menyusun tabel dan diagram batang *tornado* untuk memprioritaskan fokus pengumpulan data.</p>
+  <p>Menyusun tabel dan diagram batang <em>tornado</em> untuk memprioritaskan fokus pengumpulan data.</p>
   <h4>Poin bahasan</h4>
   <ul>
     <li>Mengubah satu input payoff pada satu waktu (lainnya tetap)</li>
@@ -2281,13 +2281,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) kunci $\text{EMV}_{\text{dasar}}$; (2) uji tiap variabel harga, biaya tetap, dan biaya variabel; (3) catat selisih dan apakah pilihan optimal sempat berganti; (4) urutkan menurun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada suatu proyek (EMV dasar $= 60$ juta), variasi $\pm 20\%$ menghasilkan rentang: Harga jual $[36, 84]$ ($W=48$); Biaya variabel $[46, 74]$ ($W=28$); Biaya tetap $[54, 66]$ ($W=12$). Maka prioritas riset akurasi data harus diarahkan terlebih dahulu ke **Harga jual**, bukan Biaya tetap. Latihan: hitung ulang urutan bila biaya tetap membengkak dua kali lipat.</p>
+  <p>Pada suatu proyek (EMV dasar $= 60$ juta), variasi $\pm 20\%$ menghasilkan rentang: Harga jual $[36, 84]$ ($W=48$); Biaya variabel $[46, 74]$ ($W=28$); Biaya tetap $[54, 66]$ ($W=12$). Maka prioritas riset akurasi data harus diarahkan terlebih dahulu ke <strong>Harga jual</strong>, bukan Biaya tetap. Latihan: hitung ulang urutan bila biaya tetap membengkak dua kali lipat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Analisis *tornado* tidak menangkap interaksi silang dua parameter yang berubah bersamaan.</p>
+  <p>Analisis <em>tornado</em> tidak menangkap interaksi silang dua parameter yang berubah bersamaan.</p>
   <h4>Keterkaitan</h4>
   <p>Mengantar ke validasi ketahanan model pada kasus Bab 18. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 5–6; Raiffa (1968), Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghabiskan waktu berbulan-bulan menyempurnakan taksiran biaya tetap padahal batang *tornado*-nya paling pendek.</p>
+  <p>Menghabiskan waktu berbulan-bulan menyempurnakan taksiran biaya tetap padahal batang <em>tornado</em>-nya paling pendek.</p>
   </details>
   <details>
   <summary><h3>D. Dampak ketidakpastian prior terhadap EVPI</h3></summary>
@@ -2297,7 +2297,7 @@
   <p>Menghitung ulang $\text{EMV}^*$ dan $\text{EVPI}$ pada skenario prior pesimistis, dasar, dan optimistis.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Penggunaan tiga skenario keyakinan (*low, base, high prior*)</li>
+    <li>Penggunaan tiga skenario keyakinan (<em>low, base, high prior</em>)</li>
     <li>Mencari apakah keputusan terbaik konsisten di ketiga skenario</li>
     <li>Peran konsensus prior ketika dua pengambil keputusan berdebat</li>
   </ul>
@@ -2308,7 +2308,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Tim pemasaran yakin $P(\text{tinggi}) = 0,55$, tim keuangan yakin $0,45$. Titik impas model adalah $p^* = 0,30$. Karena baik $0,45$ maupun $0,55$ jauh di atas $0,30$, keputusan tidak berubah sehingga perbedaan pendapat $10\%$ tersebut tidak menghalangi eksekusi. Latihan: bagaimana tindakan Anda bila tim keuangan yakin $0,25$?</p>
   <h4>Batas Cakupan</h4>
-  <p>Pemodelan ketidakpastian tingkat kedua (*hierarchical Bayes*) bukan cakupan buku ini.</p>
+  <p>Pemodelan ketidakpastian tingkat kedua (<em>hierarchical Bayes</em>) bukan cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
   <p>Memanfaatkan 8F dan 14D sebagai pemecah kebuntuan diskusi tim. <strong>Sumber:</strong> Clemen &amp; Reilly (2014), Bab 5–6; Raiffa (1968), Bab 5.</p>
   <h4>Kesalahan umum</h4>
@@ -2323,7 +2323,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Proyek tunggal bernilai sangat besar dibanding total ekuitas</li>
-    <li>Ketidakmampuan mengukur probabilitas objektif (*ambiguity*)</li>
+    <li>Ketidakmampuan mengukur probabilitas objektif (<em>ambiguity</em>)</li>
     <li>Konflik antara EMV tinggi dan preferensi pemangku kepentingan</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2359,7 +2359,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai kini arus kas operasi bersih (Rp juta, sebelum biaya investasi): Besar+Tinggi $= 440$, Besar+Rendah $= 110$; Kecil+Tinggi+Ekspansi $= 360$, Kecil+Tinggi+Tahan $= 260$, Kecil+Rendah $= 145$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan Konvensi A (akumulasi seluruh biaya investasi ke daun) dan beri kode unik `D1`, `C1.1`, `D2.1`, dst.</p>
+  <p>Gunakan Konvensi A (akumulasi seluruh biaya investasi ke daun) dan beri kode unik <code>D1</code>, <code>C1.1</code>, <code>D2.1</code>, dst.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Payoff bersih: Besar+Tinggi $= 240$; Besar+Rendah $= -90$; Kecil+Tinggi+Ekspansi $= 360-90-100 = 170$; Kecil+Tinggi+Tahan $= 260-90 = 170$; Kecil+Rendah $= 145-90 = 55$. Latihan: identifikasi cabang mana yang seri di $D_{2.1}$ dan kriteria sekunder apa yang dipakai.</p>
   <h4>Batas Cakupan</h4>
@@ -2384,7 +2384,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai kini biaya ekspansi $t=1$: $\text{PV}(100) = 100 / 1,10 \approx 90,91$ juta. Total PV investasi bertahap jika ekspansi dilakukan $= 90 + 90,91 = 180,91$ juta (hemat $\approx 19,09$ juta dibanding $-200$ di $t=0$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan angka setelah diskonto secara seragam pada seluruh cabang $t=1$ sebelum menjalankan *rollback*.</p>
+  <p>Gunakan angka setelah diskonto secara seragam pada seluruh cabang $t=1$ sebelum menjalankan <em>rollback</em>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Setelah penyesuaian PV biaya ekspansi ($90,91$), payoff Kecil+Tinggi+Ekspansi naik dari $170$ menjadi $360 - 180,91 \approx 179,09$ juta (mengalahkan Bertahan $170,00$). Latihan: hitung ulang payoff tersebut bila tingkat diskonto naik menjadi $15\%$.</p>
   <h4>Batas Cakupan</h4>
@@ -2404,20 +2404,20 @@
   <ul>
     <li>Reliabilitas survei: $P(+ \mid \text{Tinggi}) = 0,80$, $P(- \mid \text{Rendah}) = 0,75$</li>
     <li>Prior dari 18A: $P(T) = 0,55$, $P(R) = 0,45$</li>
-    <li>Integrasi pohon `Beli Survei` di simpul akar $D_0$</li>
+    <li>Integrasi pohon <code>Beli Survei</code> di simpul akar $D_0$</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Peluang gabungan: $P(T,+) = 0,55(0,80)=0,44$; $P(R,+) = 0,45(0,25)=0,1125$; $P(T,-) = 0,55(0,20)=0,11$; $P(R,-) = 0,45(0,75)=0,3375$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jumlahkan per kolom untuk memperoleh $P(+)$ dan $P(-)$, lalu gunakan rasio untuk menghitung peluang posterior.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Marginal: $P(+) = 0,44 + 0,1125 = 0,5525$; $P(-) = 0,11 + 0,3375 = 0,4475$ (jumlah $= 1,0000$). Posterior `+`: $P(T\mid +) = 0,44/0,5525 \approx 0,7964$; $P(R\mid +) \approx 0,2036$. Posterior `-`: $P(T\mid -) = 0,11/0,4475 \approx 0,2458$; $P(R\mid -) \approx 0,7542$. Latihan: cek kewarasan *Bayes factor* untuk cabang `+`.</p>
+  <p>Marginal: $P(+) = 0,44 + 0,1125 = 0,5525$; $P(-) = 0,11 + 0,3375 = 0,4475$ (jumlah $= 1,0000$). Posterior <code>+</code>: $P(T\mid +) = 0,44/0,5525 \approx 0,7964$; $P(R\mid +) \approx 0,2036$. Posterior <code>-</code>: $P(T\mid -) = 0,11/0,4475 \approx 0,2458$; $P(R\mid -) \approx 0,7542$. Latihan: cek kewarasan <em>Bayes factor</em> untuk cabang <code>+</code>.</p>
   <h4>Batas Cakupan</h4>
   <p>Memfokuskan pada satu kali survei sebelum konstruksi; tidak memasukkan survei kedua.</p>
   <h4>Keterkaitan</h4>
   <p>Menerapkan teknik Bab 10 langsung pada kasus puncak. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Clemen &amp; Reilly (2014), Bab 4–5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memangkas angka posterior terlalu dini menjadi $0,80$ dan $0,20$ sehingga memunculkan bias pada evaluasi *rollback*.</p>
+  <p>Memangkas angka posterior terlalu dini menjadi $0,80$ dan $0,20$ sehingga memunculkan bias pada evaluasi <em>rollback</em>.</p>
   </details>
   <details>
   <summary><h3>D. Penelusuran balik penuh dan strategi kontingensi</h3></summary>
@@ -2427,22 +2427,22 @@
   <p>Menentukan pemenang di $D_0$ serta merumuskan aturan keputusan jika–maka.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Evaluasi `Tanpa Survei`: Kecil (pakai angka 18B: $179,09$ saat Tinggi, $55$ saat Rendah) vs Besar ($240$ / $-90$)</li>
-    <li>Evaluasi `Dengan Survei`: hitung EMV Besar &amp; Kecil di cabang `+` dan `-`</li>
+    <li>Evaluasi <code>Tanpa Survei</code>: Kecil (pakai angka 18B: $179,09$ saat Tinggi, $55$ saat Rendah) vs Besar ($240$ / $-90$)</li>
+    <li>Evaluasi <code>Dengan Survei</code>: hitung EMV Besar &amp; Kecil di cabang <code>+</code> dan <code>-</code></li>
     <li>Penentuan strategi akhir optimal</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Gunakan angka eksak 18B &amp; 18C untuk menghitung seluruh EMV cabang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selesaikan cabang `Tanpa Survei` lebih dahulu untuk $\text{EMV}^*$, lalu cabang `Dengan Survei` (bruto lalu kurangi $c_s = 15$).</p>
+  <p>Selesaikan cabang <code>Tanpa Survei</code> lebih dahulu untuk $\text{EMV}^*$, lalu cabang <code>Dengan Survei</code> (bruto lalu kurangi $c_s = 15$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tanpa survei: $\text{EMV}(\text{Besar}) = 0,55(240)+0,45(-90) = 132-40,5 = 91,50$; $\text{EMV}(\text{Kecil}) = 0,55(179,09)+0,45(55) = 98,50+24,75 = 123,25$ (menang). Dengan survei cabang `+`: $\text{EMV}(\text{Besar}\mid +) = 0,7964(240)+0,2036(-90) \approx 172,81$; $\text{EMV}(\text{Kecil}\mid +) = 0,7964(179,09)+0,2036(55) \approx 153,82$ (pilih Besar). Cabang `-`: $\text{EMV}(\text{Besar}\mid -) \approx -8,88$; $\text{EMV}(\text{Kecil}\mid -) \approx 85,50$ (pilih Kecil). Bruto survei $= 0,5525(172,81)+0,4475(85,50) \approx 95,48+38,26 = 133,74$. Bersih ($-15$) $= 118,74 &lt; 123,25$. **Pemenang: `Bertahap Kecil Tanpa Survei` ($123,25$ juta)**! Latihan: tulis kalimat strategi kontingensi JIKA–MAKA.</p>
+  <p>Tanpa survei: $\text{EMV}(\text{Besar}) = 0,55(240)+0,45(-90) = 132-40,5 = 91,50$; $\text{EMV}(\text{Kecil}) = 0,55(179,09)+0,45(55) = 98,50+24,75 = 123,25$ (menang). Dengan survei cabang <code>+</code>: $\text{EMV}(\text{Besar}\mid +) = 0,7964(240)+0,2036(-90) \approx 172,81$; $\text{EMV}(\text{Kecil}\mid +) = 0,7964(179,09)+0,2036(55) \approx 153,82$ (pilih Besar). Cabang <code>-</code>: $\text{EMV}(\text{Besar}\mid -) \approx -8,88$; $\text{EMV}(\text{Kecil}\mid -) \approx 85,50$ (pilih Kecil). Bruto survei $= 0,5525(172,81)+0,4475(85,50) \approx 95,48+38,26 = 133,74$. Bersih ($-15$) $= 118,74 &lt; 123,25$. **Pemenang: <code>Bertahap Kecil Tanpa Survei</code> ($123,25$ juta)**! Latihan: tulis kalimat strategi kontingensi JIKA–MAKA.</p>
   <h4>Batas Cakupan</h4>
   <p>Angka akhir dibulatkan ke dua desimal juta rupiah.</p>
   <h4>Keterkaitan</h4>
   <p>Puncak integrasi Bab 4, 5, 6, 9, 10, dan 11. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Clemen &amp; Reilly (2014), Bab 4–5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung memilih `Beli Survei` karena nilai bruto ($133,74$) mengalahkan `Tanpa Survei` ($123,25$) tanpa mengurangi biaya $15$ juta.</p>
+  <p>Langsung memilih <code>Beli Survei</code> karena nilai bruto ($133,74$) mengalahkan <code>Tanpa Survei</code> ($123,25$) tanpa mengurangi biaya $15$ juta.</p>
   </details>
   <details>
   <summary><h3>E. Evaluasi EVPI, EVSI, dan efisiensi riset kasus</h3></summary>
@@ -2459,9 +2459,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$\text{EVwPI} = 0,55(240) + 0,45(55) = 132 + 24,75 = 156,75$; $\text{EVPI} = 156,75 - 123,25 = 33,50$ juta.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan ketiga metrik: `EVPI`, `EVSI`, dan `Biaya Survei` untuk rekomendasi negosiasi.</p>
+  <p>Bandingkan ketiga metrik: <code>EVPI</code>, <code>EVSI</code>, dan <code>Biaya Survei</code> untuk rekomendasi negosiasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>$\text{EVSI} = 133,74 - 123,25 = 10,49$ juta; efisiensi $\eta = (10,49/33,50)\times 100\% \approx 31,3\%$. Karena tarif Rp15 juta $&gt; 10,49$ juta, maka $\text{ENGS} = -4,51$ juta. Survei baru layak dibeli jika vendor menurunkan tarif di bawah **Rp10,49 juta**. Latihan: hitung ulang $\text{ENGS}$ bila tarif berhasil dinegosiasikan menjadi Rp8 juta.</p>
+  <p>$\text{EVSI} = 133,74 - 123,25 = 10,49$ juta; efisiensi $\eta = (10,49/33,50)\times 100\% \approx 31,3\%$. Karena tarif Rp15 juta $&gt; 10,49$ juta, maka $\text{ENGS} = -4,51$ juta. Survei baru layak dibeli jika vendor menurunkan tarif di bawah <strong>Rp10,49 juta</strong>. Latihan: hitung ulang $\text{ENGS}$ bila tarif berhasil dinegosiasikan menjadi Rp8 juta.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup negosiasi pembagian risiko biaya riset.</p>
   <h4>Keterkaitan</h4>
@@ -2484,9 +2484,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Verifikasi pengapit akhir: $0 \le \text{EVSI} (10,49) \le \text{EVPI} (33,50)$; $\text{EMV}_{\text{bersih survei}} (118,74) = \text{EMV}^* (123,25) + \text{ENGS} (-4,51)$ (cocok).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tutup kajian kasus dengan satu tabel ringkas 4 baris (`Opsi | EMV | Rugi Terburuk | Status`) beserta daftar 3 asumsi utama yang perlu dipantau saat proyek berjalan.</p>
+  <p>Tutup kajian kasus dengan satu tabel ringkas 4 baris (<code>Opsi | EMV | Rugi Terburuk | Status</code>) beserta daftar 3 asumsi utama yang perlu dipantau saat proyek berjalan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Opsi pemenang `Bertahap Kecil Tanpa Survei` memiliki EMV $+123,25$ juta dan skenario terburuk tetap memberi laba bersih $+55,00$ juta (peluang rugi $0\%$). Tidak ada alasan rasional membeli survei seharga Rp15 juta atau menanggung risiko $-90$ juta dari pabrik besar langsung. Latihan: susun satu paragraf penutup berisi kondisi pasar spesifik yang akan memicu peninjauan ulang keputusan di bulan ke-6.</p>
+  <p>Opsi pemenang <code>Bertahap Kecil Tanpa Survei</code> memiliki EMV $+123,25$ juta dan skenario terburuk tetap memberi laba bersih $+55,00$ juta (peluang rugi $0\%$). Tidak ada alasan rasional membeli survei seharga Rp15 juta atau menanggung risiko $-90$ juta dari pabrik besar langsung. Latihan: susun satu paragraf penutup berisi kondisi pasar spesifik yang akan memicu peninjauan ulang keputusan di bulan ke-6.</p>
   <h4>Batas Cakupan</h4>
   <p>Menandai berakhirnya cakupan Buku 38; topik strategi kompetitif dua pemain dilanjutkan di Buku 39 dan Buku 40.</p>
   <h4>Keterkaitan</h4>
