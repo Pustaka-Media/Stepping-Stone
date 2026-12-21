@@ -19,10 +19,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Akurasi, presisi, resolusi, dan hitungan digit (counts) pada Bab 1 (Fondasi Metrologi Elektronika dan Keselamatan Kerja) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada akurasi, presisi, resolusi, dan hitungan digit (counts)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada akurasi, presisi, resolusi, dan hitungan digit (counts) (acuan numerik: 0,05%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait akurasi, presisi, resolusi, dan hitungan digit (counts)</li>
+    <li>Bedakan kedekatan hasil terhadap nilai acuan, keterulangan, dan perubahan terkecil yang terbaca.</li>
+    <li>Uraikan kontribusi persentase bacaan dan digit terakhir terhadap batas galat pengukuran.</li>
+    <li>Tinjau pengaruh rentang serta jumlah hitungan tampilan pada resolusi dan interpretasi hasil.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet; IEC/EN 61010-1</li>
   </ul>
 
@@ -56,10 +55,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Kategori keselamatan tegangan lebih IEC 61010 (CAT I–CAT IV) pada Bab 1 (Fondasi Metrologi Elektronika dan Keselamatan Kerja) (melibatkan CAT IV, CAT III, Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kategori keselamatan tegangan lebih iec 61010 (cat i–cat iv)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada kategori keselamatan tegangan lebih iec 61010 (cat i–cat iv)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kategori keselamatan tegangan lebih iec 61010 (cat i–cat iv)</li>
+    <li>Petakan kategori CAT I hingga CAT IV menurut posisi titik ukur dalam sistem distribusi.</li>
+    <li>Hubungkan kedekatan sumber dengan tingkat energi transien yang harus ditahan alat ukur.</li>
+    <li>Periksa kesesuaian rating multimeter dan probe sebelum bekerja pada instalasi bertegangan.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet; IEC/EN 61010-1</li>
   </ul>
 
@@ -93,10 +91,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Sekering HRC (High Rupturing Capacity) dan bahaya salah colok pada Bab 1 (Fondasi Metrologi Elektronika dan Keselamatan Kerja) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada sekering hrc (high rupturing capacity) dan bahaya salah colok</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada sekering hrc (high rupturing capacity) dan bahaya salah colok</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait sekering hrc (high rupturing capacity) dan bahaya salah colok</li>
+    <li>Jelaskan peran elemen HRC berisi pasir dalam memutus arus gangguan berenergi tinggi.</li>
+    <li>Bandingkan kapasitas pemutusan sekering dengan arus gangguan potensial pada sumber.</li>
+    <li>Terapkan pemeriksaan jack dan posisi probe sebelum beralih dari pengukuran arus ke tegangan.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet; IEC/EN 61010-1</li>
   </ul>
 
@@ -130,10 +127,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Beban instrumen (loading effect) dan impedansi masukan pada Bab 1 (Fondasi Metrologi Elektronika dan Keselamatan Kerja) (melibatkan Fluke 87V, Rigol DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada beban instrumen (loading effect) dan impedansi masukan</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada beban instrumen (loading effect) dan impedansi masukan (acuan numerik: 10 MΩ, 100 pF, 1 MΩ, 15 pF, 5 MΩ)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait beban instrumen (loading effect) dan impedansi masukan</li>
+    <li>Modelkan impedansi masukan meter sebagai beban paralel pada rangkaian yang diuji.</li>
+    <li>Gunakan ekuivalen Thévenin untuk memperkirakan perubahan tegangan akibat arus instrumen.</li>
+    <li>Bandingkan dampak impedansi meter pada pembagi tegangan tinggi dengan masukan osiloskop.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet; IEC/EN 61010-1</li>
   </ul>
 
@@ -167,10 +163,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengaruh derau, grounding, dan ground loop pada pengukuran pada Bab 1 (Fondasi Metrologi Elektronika dan Keselamatan Kerja) (melibatkan Rigol DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengaruh derau, grounding, dan ground loop pada pengukuran</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengaruh derau, grounding, dan ground loop pada pengukuran</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengaruh derau, grounding, dan ground loop pada pengukuran</li>
+    <li>Bandingkan referensi ground instrumen berbaterai dengan osiloskop meja yang terikat ke PE.</li>
+    <li>Telusuri jalur arus ground loop saat beberapa instrumen terhubung ke rangkaian yang sama.</li>
+    <li>Tentukan titik referensi probe tanpa menghubungkan klip ground ke simpul aktif.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet; IEC/EN 61010-1</li>
   </ul>
 
@@ -211,10 +206,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Prinsip pengukuran tegangan DC dan konversi ADC pada Bab 2 (Multimeter Digital (DMM): Tegangan, Arus, dan True-RMS) (melibatkan Fluke 87V, CMRR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada prinsip pengukuran tegangan dc dan konversi adc</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada prinsip pengukuran tegangan dc dan konversi adc (acuan numerik: 60 dB, 60 Hz, 120 dB, 1 mV, 0,05%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait prinsip pengukuran tegangan dc dan konversi adc</li>
+    <li>Telusuri alur tegangan DC melalui pelemah masukan menuju konverter ADC terintegrasi.</li>
+    <li>Bahas peran integrasi dan delta-sigma dalam resolusi serta penolakan derau mode normal.</li>
+    <li>Pilih rentang ukur dan waktu integrasi sesuai amplitudo sinyal serta komponen derau.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -248,10 +242,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: True-RMS vs Average-Responding dan faktor puncak (Crest Factor) pada Bab 2 (Multimeter Digital (DMM): Tegangan, Arus, dan True-RMS) (melibatkan True-RMS, Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada true-rms vs average-responding dan faktor puncak (crest factor)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada true-rms vs average-responding dan faktor puncak (crest factor) (acuan numerik: 25%, 44%, 10%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait true-rms vs average-responding dan faktor puncak (crest factor)</li>
+    <li>Bandingkan metode average-responding berskala sinus dengan perhitungan True-RMS sinyal aktual.</li>
+    <li>Analisis pengaruh bentuk gelombang dan faktor puncak terhadap rentang ukur meter.</li>
+    <li>Evaluasi kesesuaian meter saat mengukur PWM, penyearah, atau keluaran UPS non-sinusoidal.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -285,10 +278,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran arus DC/AC dan tegangan beban (Burden Voltage) pada Bab 2 (Multimeter Digital (DMM): Tegangan, Arus, dan True-RMS) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran arus dc/ac dan tegangan beban (burden voltage)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran arus dc/ac dan tegangan beban (burden voltage) (acuan numerik: 400 mA, 200 mA, 1,8 mV, 6 mV, 3.000 µA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran arus dc/ac dan tegangan beban (burden voltage)</li>
+    <li>Jelaskan pengukuran arus seri melalui tegangan yang timbul pada resistor shunt internal.</li>
+    <li>Kuantifikasi burden voltage dan dampaknya pada titik kerja rangkaian bertegangan rendah.</li>
+    <li>Pilih jack serta rentang arus berdasarkan besaran kontinu dan kemungkinan lonjakan beban.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -322,10 +314,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Bandwidth AC dan filter low-pass pada penggerak motor VFD pada Bab 2 (Multimeter Digital (DMM): Tegangan, Arus, dan True-RMS) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada bandwidth ac dan filter low-pass pada penggerak motor vfd</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada bandwidth ac dan filter low-pass pada penggerak motor vfd (acuan numerik: 60 Hz, 50 Hz, 8 kHz, 5 kHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait bandwidth ac dan filter low-pass pada penggerak motor vfd</li>
+    <li>Uraikan kandungan frekuensi fundamental dan pulsa switching pada keluaran penggerak VFD.</li>
+    <li>Tinjau pengaruh bandwidth meter terhadap pembacaan AC pada sinyal berfrekuensi campuran.</li>
+    <li>Gunakan filter low-pass untuk menekan komponen PWM, lalu verifikasi keadaan filter sebelum ukur lain.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -359,10 +350,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Fungsi Peak Capture (Min/Max 250 µs) dan relatif (REL Δ) pada Bab 2 (Multimeter Digital (DMM): Tegangan, Arus, dan True-RMS) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada fungsi peak capture (min/max 250 µs) dan relatif (rel δ)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada fungsi peak capture (min/max 250 µs) dan relatif (rel δ) (acuan numerik: 200 ms, 250 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait fungsi peak capture (min/max 250 µs) dan relatif (rel δ)</li>
+    <li>Gunakan REL untuk menghilangkan offset kabel uji atau menetapkan acuan pembacaan baru.</li>
+    <li>Bandingkan waktu tangkap Min/Max dengan kemampuan Peak Capture menghadapi transien singkat.</li>
+    <li>Cocokkan mode penangkapan dengan durasi gangguan agar lonjakan tidak terlewat.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -403,10 +393,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran resistansi 2-kawat dan pengaruh jalur paralel pada Bab 3 (DMM: Resistansi, Kontinuitas, Dioda, dan Kapasitansi) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran resistansi 2-kawat dan pengaruh jalur paralel</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran resistansi 2-kawat dan pengaruh jalur paralel (acuan numerik: 50 MΩ, 0,2%, 100 kΩ, 50 kΩ, 100 µA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran resistansi 2-kawat dan pengaruh jalur paralel</li>
+    <li>Jelaskan metode injeksi arus uji dan pembacaan tegangan untuk menentukan resistansi komponen.</li>
+    <li>Analisis jalur paralel pada PCB yang membuat hasil ukur in-circuit lebih rendah dari nilai komponen.</li>
+    <li>Isolasi catu daya dan, bila perlu, lepaskan satu kaki komponen untuk memperoleh hasil valid.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -440,10 +429,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Uji kontinuitas (beep) dan ambang resistansi buzz pada Bab 3 (DMM: Resistansi, Kontinuitas, Dioda, dan Kapasitansi)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada uji kontinuitas (beep) dan ambang resistansi buzz</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada uji kontinuitas (beep) dan ambang resistansi buzz</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait uji kontinuitas (beep) dan ambang resistansi buzz</li>
+    <li>Bahas arus uji dan ambang resistansi yang memicu buzzer pada pemeriksaan kontinuitas.</li>
+    <li>Gunakan respons audio untuk menelusuri jalur PCB, sambungan terbuka, dan kemungkinan hubung singkat.</li>
+    <li>Tafsirkan bunyi bip sebagai indikasi di bawah ambang, bukan bukti resistansi nol.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -477,10 +465,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Uji sambungan dioda dan deteksi LED / transistor pada Bab 3 (DMM: Resistansi, Kontinuitas, Dioda, dan Kapasitansi) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada uji sambungan dioda dan deteksi led / transistor</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada uji sambungan dioda dan deteksi led / transistor (acuan numerik: 1 mA, 1 mV)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait uji sambungan dioda dan deteksi led / transistor</li>
+    <li>Mode dioda membias maju sambungan PN dengan arus uji terbatas untuk membaca tegangan jatuhnya.</li>
+    <li>Bandingkan pembacaan Schottky, silikon, dan LED dengan kisaran khas bahan serta warna emisinya.</li>
+    <li>Uji BJT dan MOSFET dengan menilai jalur sambungan yang terbias; mode resistansi biasa kurang memadai.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -514,10 +501,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran kapasitansi dan keterbatasan ESR pada Bab 3 (DMM: Resistansi, Kontinuitas, Dioda, dan Kapasitansi) (melibatkan Fluke 87V, SMPS)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran kapasitansi dan keterbatasan esr</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran kapasitansi dan keterbatasan esr (acuan numerik: 9.999 µF, 1%, 470 µF, 420 µF, 22 pF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran kapasitansi dan keterbatasan esr</li>
+    <li>Mode kapasitansi mengestimasi nilai komponen dari respons tegangan terhadap arus pengisian yang diketahui.</li>
+    <li>Nilai ESR tidak selalu terungkap dari pengisian; kapasitor kering dapat memerlukan pengukur ESR khusus.</li>
+    <li>Kosongkan muatan kapasitor dengan prosedur aman sebelum menghubungkannya ke masukan kapasitansi DMM.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -551,10 +537,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran frekuensi, duty cycle, dan konduktansi (nS) pada Bab 3 (DMM: Resistansi, Kontinuitas, Dioda, dan Kapasitansi) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran frekuensi, duty cycle, dan konduktansi (ns)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran frekuensi, duty cycle, dan konduktansi (ns) (acuan numerik: 200 kHz, 0,005%, 99,9%, 50 Hz, 50,01 Hz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran frekuensi, duty cycle, dan konduktansi (ns)</li>
+    <li>Counter frekuensi DMM sesuai untuk memeriksa clock lambat dalam batas rentang dan akurasi alat.</li>
+    <li>Duty cycle merangkum proporsi waktu sinyal berada pada aras aktif selama satu periode pengulangan.</li>
+    <li>Konduktansi dalam nS membantu menilai kebocoran isolasi, tetapi bukan pengganti uji tegangan tinggi.</li>
     <li>Sumber: Fluke 87V Industrial Multimeter Detailed Specifications Sheet</li>
   </ul>
 
@@ -595,10 +580,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Diagram blok DSO: front-end, ADC, memori akuisisi, dan layar pada Bab 4 (Arsitektur Osiloskop Digital (DSO) dan Bandwidth) (melibatkan Rigol DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada diagram blok dso: front-end, adc, memori akuisisi, dan layar</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada diagram blok dso: front-end, adc, memori akuisisi, dan layar (acuan numerik: 31,25 mV, 5 mV)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait diagram blok dso: front-end, adc, memori akuisisi, dan layar</li>
+    <li>Jalur akuisisi DSO berawal dari BNC, melewati pengondisi analog, lalu masuk ke ADC untuk dikonversi.</li>
+    <li>Memori akuisisi menyimpan sampel sebelum prosesor memetakan data menjadi jejak pada layar.</li>
+    <li>Kuantisasi ADC 8-bit membatasi aras vertikal; pembesaran digital tidak memulihkan detail yang hilang.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -632,10 +616,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Bandwidth analog (−3 dB) dan waktu naik osiloskop pada Bab 4 (Arsitektur Osiloskop Digital (DSO) dan Bandwidth) (melibatkan Rigol DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada bandwidth analog (−3 db) dan waktu naik osiloskop</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada bandwidth analog (−3 db) dan waktu naik osiloskop (acuan numerik: 3 dB, 70,7%, 50 MHz, 0,05 GHz, 7,0 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait bandwidth analog (−3 db) dan waktu naik osiloskop</li>
+    <li>Titik bandwidth −3 dB menandai pelemahan amplitudo sinus menjadi sekitar 70,7% dari nilai masukan.</li>
+    <li>Waktu naik instrumen membatasi ketelitian pengukuran tepi; padukan kontribusinya dengan waktu naik sinyal.</li>
+    <li>Pilih bandwidth beberapa kali frekuensi gelombang kotak agar harmonik pembentuk tepinya tetap terukur.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -669,10 +652,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Sample rate real-time (GSa/s) dan pembagian antar kanal pada Bab 4 (Arsitektur Osiloskop Digital (DSO) dan Bandwidth) (melibatkan Rigol DS1054Z, DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada sample rate real-time (gsa/s) dan pembagian antar kanal</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada sample rate real-time (gsa/s) dan pembagian antar kanal (acuan numerik: 4 ns, 50 MHz, 20 ns, 200 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait sample rate real-time (gsa/s) dan pembagian antar kanal</li>
+    <li>Nyquist mengaitkan laju sampel dengan frekuensi tertinggi, sedangkan pengukuran tepi perlu margin lebih besar.</li>
+    <li>ADC bersama membagi laju sampel saat beberapa kanal aktif, sehingga resolusi waktu tiap kanal berkurang.</li>
+    <li>Periksa laju sampel aktual dan jarak antar sampel sebelum menafsirkan sinyal cepat pada banyak kanal.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -706,10 +688,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Kedalaman memori (Memory Depth) dan retensi sample rate pada Bab 4 (Arsitektur Osiloskop Digital (DSO) dan Bandwidth) (melibatkan DS1054Z, UART, SPI)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kedalaman memori (memory depth) dan retensi sample rate</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada kedalaman memori (memory depth) dan retensi sample rate</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kedalaman memori (memory depth) dan retensi sample rate</li>
+    <li>Jumlah titik memori dan rentang tangkapan menentukan laju sampel yang dapat dipertahankan oleh DSO.</li>
+    <li>Perlebar jendela waktu dapat memaksa alat menurunkan laju sampel ketika kapasitas memori telah tercapai.</li>
+    <li>Verifikasi indikator Sa/s setelah mengubah timebase agar detail transien tidak luput akibat pengambilan jarang.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -743,10 +724,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Waveform capture rate dan blind time (waktu buta) pada Bab 4 (Arsitektur Osiloskop Digital (DSO) dan Bandwidth) (melibatkan Rigol DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada waveform capture rate dan blind time (waktu buta)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada waveform capture rate dan blind time (waktu buta) (acuan numerik: 120 ns, 3,6 ms, 0,36%, 99,64%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait waveform capture rate dan blind time (waktu buta)</li>
+    <li>DSO memiliki jeda blind time saat memproses data, sehingga masukan pada interval itu tidak terekam.</li>
+    <li>Laju tangkapan tinggi meningkatkan peluang memperoleh glitch singkat, tetapi tidak menjamin semua kejadian tertangkap.</li>
+    <li>Gunakan persistensi atau pemicu khusus untuk mengungkap anomali langka yang sulit terlihat pada mode Auto.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -787,10 +767,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Perbedaan probe pasif 1× vs 10× (impedansi dan bandwidth) pada Bab 5 (Probe Osiloskop, Kompensasi, dan Pengukuran Aman)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perbedaan probe pasif 1× vs 10× (impedansi dan bandwidth)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada perbedaan probe pasif 1× vs 10× (impedansi dan bandwidth) (acuan numerik: 9 MΩ, 10 MΩ, 1 MΩ, 120 pF, 10 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perbedaan probe pasif 1× vs 10× (impedansi dan bandwidth)</li>
+    <li>Probe 10× menaikkan impedansi masukan dan mengurangi pembebanan rangkaian dibandingkan probe 1×.</li>
+    <li>Pembagi probe 10× meredam tegangan menuju osiloskop sehingga faktor probe harus disetel dengan benar.</li>
+    <li>Pilih probe 10× untuk sinyal cepat atau simpul berimpedansi tinggi agar kapasitansi beban lebih kecil.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; praktik rekayasa integritas sinyal</li>
   </ul>
 
@@ -824,10 +803,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Prosedur kompensasi probe 10× (under vs over-compensated) pada Bab 5 (Probe Osiloskop, Kompensasi, dan Pengukuran Aman) (melibatkan DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada prosedur kompensasi probe 10× (under vs over-compensated)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada prosedur kompensasi probe 10× (under vs over-compensated) (acuan numerik: 1 kHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait prosedur kompensasi probe 10× (under vs over-compensated)</li>
+    <li>Sesuaikan trimmer probe 10× pada keluaran kalibrasi hingga tepi dan puncak gelombang kotak tampak datar.</li>
+    <li>Kompensasi kurang membulatkan tepi, sedangkan kompensasi berlebih menghasilkan overshoot pada respons langkah.</li>
+    <li>Periksa kompensasi sebelum mendiagnosis ringing rangkaian agar distorsi probe tidak disangka gejala sistem.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; praktik rekayasa integritas sinyal</li>
   </ul>
 
@@ -861,10 +839,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Efek induktansi klip buaya ground panjang dan spring ground pada Bab 5 (Probe Osiloskop, Kompensasi, dan Pengukuran Aman) (melibatkan SMPS)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada efek induktansi klip buaya ground panjang dan spring ground</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada efek induktansi klip buaya ground panjang dan spring ground (acuan numerik: 15 pF, 118,6 MHz, 400 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait efek induktansi klip buaya ground panjang dan spring ground</li>
+    <li>Induktansi kabel ground panjang bersama kapasitansi probe membentuk resonansi yang dapat memalsukan ringing.</li>
+    <li>Perkirakan frekuensi resonansi parasitik dari nilai induktansi ground dan kapasitansi masukan probe.</li>
+    <li>Gunakan spring ground atau sambungan pendek saat mengamati tepi cepat untuk mengurangi artefak pengukuran.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; praktik rekayasa integritas sinyal</li>
   </ul>
 
@@ -898,10 +875,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran diferensial (Ch1 − Ch2) vs differential probe pada Bab 5 (Probe Osiloskop, Kompensasi, dan Pengukuran Aman) (melibatkan CMRR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran diferensial (ch1 − ch2) vs differential probe</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran diferensial (ch1 − ch2) vs differential probe (acuan numerik: 200 mV)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran diferensial (ch1 − ch2) vs differential probe</li>
+    <li>Fungsi Math Ch1−Ch2 memperoleh beda tegangan dari dua kanal yang dirujuk ke ground papan yang sama.</li>
+    <li>Pengukuran dua kanal biasa tidak mengisolasi masukan; kedua klip ground tetap terhubung ke bumi osiloskop.</li>
+    <li>Gunakan differential probe berperingkat sesuai untuk titik mengambang dan jangan putuskan ground pelindung osiloskop.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; praktik rekayasa integritas sinyal</li>
   </ul>
 
@@ -935,10 +911,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pemilihan mode kopling input: DC, AC, dan GND pada Bab 5 (Probe Osiloskop, Kompensasi, dan Pengukuran Aman)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pemilihan mode kopling input: dc, ac, dan gnd</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pemilihan mode kopling input: dc, ac, dan gnd (acuan numerik: 10 Hz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pemilihan mode kopling input: dc, ac, dan gnd</li>
+    <li>Kopling DC mempertahankan offset dan riak, sedangkan kopling AC memblokir komponen DC melalui kapasitor seri.</li>
+    <li>Pemilihan kopling AC memungkinkan riak kecil diamati dengan skala vertikal lebih peka tanpa offset besar.</li>
+    <li>Gunakan kopling DC untuk memeriksa level logika; mode GND membantu menetapkan posisi referensi layar.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; praktik rekayasa integritas sinyal</li>
   </ul>
 
@@ -979,10 +954,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Prinsip kerja trigger Edge dan pemilihan mode Auto/Normal/Single pada Bab 6 (Sistem Trigger, Akuisisi, dan Pengukuran Osiloskop)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada prinsip kerja trigger edge dan pemilihan mode auto/normal/single</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada prinsip kerja trigger edge dan pemilihan mode auto/normal/single</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait prinsip kerja trigger edge dan pemilihan mode auto/normal/single</li>
+    <li>Trigger Edge memulai akuisisi saat sinyal melintasi level yang ditentukan pada tepi naik atau turun.</li>
+    <li>Mode Auto memperbarui tampilan tanpa trigger, Normal menunggu kondisi valid, dan Single menangkap satu kejadian.</li>
+    <li>Atur level trigger di sekitar pertengahan amplitudo agar tepi digital terkunci dengan stabil.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -1016,10 +990,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pulse Width trigger dan Holdoff untuk sinyal berulang kompleks pada Bab 6 (Sistem Trigger, Akuisisi, dan Pengukuran Osiloskop) (melibatkan DS1054Z, UART)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pulse width trigger dan holdoff untuk sinyal berulang kompleks</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pulse width trigger dan holdoff untuk sinyal berulang kompleks (acuan numerik: 8 ns, 16 ns, 1 µs, 50 ns, 200 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pulse width trigger dan holdoff untuk sinyal berulang kompleks</li>
+    <li>Trigger Pulse Width memilih pulsa berdasarkan durasi relatif terhadap batas waktu yang ditetapkan.</li>
+    <li>Holdoff menahan pemicu baru sementara agar rangkaian pulsa dalam satu burst tidak mengacaukan tampilan.</li>
+    <li>Sesuaikan Holdoff dengan panjang burst dan jeda antarpaket untuk memperoleh pemicu yang konsisten.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -1053,10 +1026,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mode akuisisi: Normal, Average, dan Peak Detect pada Bab 6 (Sistem Trigger, Akuisisi, dan Pengukuran Osiloskop) (melibatkan DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mode akuisisi: normal, average, dan peak detect</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mode akuisisi: normal, average, dan peak detect (acuan numerik: 4 ns, 12 dB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mode akuisisi: normal, average, dan peak detect</li>
+    <li>Mode Normal menampilkan sampel tiap akuisisi, sedangkan Average mereduksi derau melalui perataan tangkapan berulang.</li>
+    <li>Perataan N rekaman menurunkan derau acak kira-kira sebanding dengan kebalikan akar kuadrat N.</li>
+    <li>Peak Detect mempertahankan nilai ekstrem dalam interval sampel untuk menampakkan pulsa atau glitch sempit.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -1090,10 +1062,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran otomatis vs kursor manual pada Bab 6 (Sistem Trigger, Akuisisi, dan Pengukuran Osiloskop)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran otomatis vs kursor manual</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran otomatis vs kursor manual (acuan numerik: 20 µs, 2,5 µs, 5 µs, 50 kHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran otomatis vs kursor manual</li>
+    <li>Pengukuran otomatis menghitung parameter seperti Vpp, Vrms, frekuensi, waktu naik, dan siklus kerja.</li>
+    <li>Kursor manual menandai titik tertentu untuk mengukur interval waktu, beda tegangan, atau pergeseran fase.</li>
+    <li>Verifikasi pembacaan numerik terhadap bentuk gelombang, terutama saat derau dapat mengganggu deteksi tepi.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -1127,10 +1098,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Analisis spektrum sederhana (FFT) di osiloskop pada Bab 6 (Sistem Trigger, Akuisisi, dan Pengukuran Osiloskop) (melibatkan FFT)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada analisis spektrum sederhana (fft) di osiloskop</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada analisis spektrum sederhana (fft) di osiloskop (acuan numerik: 1 MHz, 3 MHz, 9,5 dB, 5 MHz, 14 dB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait analisis spektrum sederhana (fft) di osiloskop</li>
+    <li>FFT mengubah rekaman domain waktu menjadi spektrum magnitudo terhadap frekuensi untuk menelaah harmonisa sinyal.</li>
+    <li>Pilihan jendela Hanning, Hamming, Blackman, atau Rectangle memengaruhi kebocoran spektrum dan bentuk puncak.</li>
+    <li>Resolusi frekuensi ditentukan oleh laju sampel dan panjang transformasi; rentang dinamis membatasi interpretasi.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (DS1000Z Series)</li>
   </ul>
 
@@ -1171,10 +1141,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Perbedaan mendasar logic analyzer vs osiloskop pada Bab 7 (Logic Analyzer: Sampling, Threshold, dan Kapasitas Kanal) (melibatkan SPI, I2C)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perbedaan mendasar logic analyzer vs osiloskop</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada perbedaan mendasar logic analyzer vs osiloskop (acuan numerik: 12 bit, 0x00)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perbedaan mendasar logic analyzer vs osiloskop</li>
+    <li>Osiloskop merekam bentuk tegangan analog, sedangkan logic analyzer mencuplik kanal digital sebagai status biner.</li>
+    <li>Logic analyzer unggul dalam rekaman banyak kanal dan durasi panjang serta mendukung decoding protokol digital.</li>
+    <li>Gunakan osiloskop untuk menilai ringing, waktu naik, atau level tegangan yang tidak dapat ditampilkan analyzer logika.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1208,10 +1177,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mode Asynchronous (Timing) vs Synchronous (State) sampling pada Bab 7 (Logic Analyzer: Sampling, Threshold, dan Kapasitas Kanal) (melibatkan SPI, Logic Pro 8)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mode asynchronous (timing) vs synchronous (state) sampling</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mode asynchronous (timing) vs synchronous (state) sampling (acuan numerik: 10 MHz, 10 ns, 50 MHz, 2 ns, 25 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mode asynchronous (timing) vs synchronous (state) sampling</li>
+    <li>Mode timing memakai clock internal untuk mengamati durasi pulsa dan perubahan digital terhadap waktu.</li>
+    <li>Mode state mencuplik berdasarkan clock target sehingga sampel merepresentasikan transaksi bus tersinkronisasi.</li>
+    <li>Pilih laju sampling timing beberapa kali lebih tinggi daripada laju transisi tercepat untuk mengurangi aliasing.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1245,10 +1213,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pemilihan tegangan ambang (logic threshold) pada Bab 7 (Logic Analyzer: Sampling, Threshold, dan Kapasitas Kanal) (melibatkan Logic Pro 8, TTL, CMOS)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pemilihan tegangan ambang (logic threshold)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pemilihan tegangan ambang (logic threshold)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pemilihan tegangan ambang (logic threshold)</li>
+    <li>Ambang komparator harus disesuaikan dengan tegangan I/O dan keluarga logika agar status bit terbaca benar.</li>
+    <li>Untuk CMOS, ambang sekitar setengah tegangan catu merupakan titik awal yang sesuai untuk pengaturan threshold.</li>
+    <li>Periksa tegangan bus sebelum akuisisi; setelan 5 V dapat salah membaca perangkat 1,8 V seperti I2C atau QSPI.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1282,10 +1249,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Studi spesifikasi Saleae Logic Pro 8 (digital dan analog) pada Bab 7 (Logic Analyzer: Sampling, Threshold, dan Kapasitas Kanal) (melibatkan Logic Pro 8, SPI)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi spesifikasi saleae logic pro 8 (digital dan analog)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi spesifikasi saleae logic pro 8 (digital dan analog) (acuan numerik: 100 MHz, 2 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi spesifikasi saleae logic pro 8 (digital dan analog)</li>
+    <li>Kanal digital dan analog berbagi sumber daya perangkat, sehingga jumlah kanal aktif memengaruhi laju sampling maksimum.</li>
+    <li>Evaluasi batas laju digital dan analog serta resolusi ADC sebelum memilih konfigurasi pengukuran Logic Pro 8.</li>
+    <li>Kapasitas USB 3.0 diperlukan untuk mendukung laju transfer tinggi; port atau hub USB 2.0 dapat membatasi opsi.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1319,10 +1285,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Keterbatasan bandwidth kabel dan efek kapasitansi input pada Bab 7 (Logic Analyzer: Sampling, Threshold, dan Kapasitas Kanal) (melibatkan I2C)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keterbatasan bandwidth kabel dan efek kapasitansi input</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada keterbatasan bandwidth kabel dan efek kapasitansi input (acuan numerik: 400 kHz, 80 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keterbatasan bandwidth kabel dan efek kapasitansi input</li>
+    <li>Kabel grabber menambah kapasitansi dan induktansi parasitik yang dapat mengubah bentuk tepi bus berkecepatan tinggi.</li>
+    <li>Letakkan sambungan ground analyzer dekat ground target untuk mengurangi lintasan balik dan gangguan pengukuran.</li>
+    <li>Batasi penggunaan kabel klip pada frekuensi tinggi dan evaluasi integritas sinyal jika tepi menjadi lambat atau berdering.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1363,10 +1328,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Decoding bingkai UART (8N1) dan pengukuran baud rate pada Bab 8 (Decoding Protokol Digital: UART, I2C, dan SPI) (melibatkan UART)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada decoding bingkai uart (8n1) dan pengukuran baud rate</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada decoding bingkai uart (8n1) dan pengukuran baud rate (acuan numerik: 8 bit, 8,68 µs, 1 bit, 9,05 µs, 4,1%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait decoding bingkai uart (8n1) dan pengukuran baud rate</li>
+    <li>Bingkai UART 8N1 memuat start bit rendah, delapan bit data LSB terlebih dahulu, dan stop bit tinggi.</li>
+    <li>Ukur durasi satu bit untuk memperoleh baud aktual, lalu bandingkan dengan nilai target sebagai persentase galat.</li>
+    <li>Idle UART berada pada level tinggi; pastikan polaritas dan batas bingkai benar sebelum menafsirkan hasil decoding.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1400,10 +1364,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Decoding I2C: Start, Alamat 7-bit, R/W, ACK/NACK pada Bab 8 (Decoding Protokol Digital: UART, I2C, dan SPI) (melibatkan I2C, Logic Pro 8, EEPROM, 24LC256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada decoding i2c: start, alamat 7-bit, r/w, ack/nack</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada decoding i2c: start, alamat 7-bit, r/w, ack/nack (acuan numerik: 0xEC, 0x76, 0x77, 0x50)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait decoding i2c: start, alamat 7-bit, r/w, ack/nack</li>
+    <li>Amati transisi SDA saat SCL tinggi untuk membedakan kondisi awal dan akhir transaksi I2C.</li>
+    <li>Telusuri pembentukan alamat 7-bit dan bit R/W sebelum menafsirkan byte pada dekoder.</li>
+    <li>Gunakan respons ACK/NACK untuk menilai penerimaan byte dan menelusuri kemungkinan alamat keliru.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1437,10 +1400,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Decoding SPI: mode CPOL/CPHA dan kesalahan /CS pada Bab 8 (Decoding Protokol Digital: UART, I2C, dan SPI) (melibatkan SPI, W25Q128JV, I2C)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada decoding spi: mode cpol/cpha dan kesalahan /cs</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada decoding spi: mode cpol/cpha dan kesalahan /cs (acuan numerik: 1 bit, 0xEF, 0xDE, 0xEF4018)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait decoding spi: mode cpol/cpha dan kesalahan /cs</li>
+    <li>Cocokkan CPOL dan CPHA dengan tepi pencuplikan agar penguraian bit SPI selaras dengan perangkat.</li>
+    <li>Bandingkan level idle SCK dan tepi aktif untuk mengenali Mode 0–3 pada tangkapan bus.</li>
+    <li>Periksa durasi /CS terhadap rangkaian transfer agar akhir transaksi tidak memotong byte.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1474,10 +1436,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Penggunaan mixed-signal debug (digital + analog bersamaan) pada Bab 8 (Decoding Protokol Digital: UART, I2C, dan SPI) (melibatkan Logic Pro 8, SPI)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada penggunaan mixed-signal debug (digital + analog bersamaan)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada penggunaan mixed-signal debug (digital + analog bersamaan) (acuan numerik: 20 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait penggunaan mixed-signal debug (digital + analog bersamaan)</li>
+    <li>Selaraskan kanal analog dan digital pada satu basis waktu untuk menghubungkan transaksi dengan gangguan.</li>
+    <li>Amati perubahan tegangan atau arus bersamaan dengan aktivitas bus untuk menguji dugaan brown-out.</li>
+    <li>Tentukan pemicu akuisisi yang menangkap kejadian lintas domain tanpa memisahkan sesi rekaman.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1511,10 +1472,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pencarian event, trigger protokol, dan ekspor CSV pada Bab 8 (Decoding Protokol Digital: UART, I2C, dan SPI) (melibatkan UART)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pencarian event, trigger protokol, dan ekspor csv</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pencarian event, trigger protokol, dan ekspor csv</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pencarian event, trigger protokol, dan ekspor csv</li>
+    <li>Atur laju sampel dan durasi akuisisi agar transaksi langka tetap terekam dengan resolusi memadai.</li>
+    <li>Manfaatkan pencarian paket dan trigger protokol untuk mengisolasi byte gagal dalam tangkapan panjang.</li>
+    <li>Ekspor hasil dekode ke CSV untuk pengelompokan, penandaan, dan analisis lanjutan menggunakan skrip.</li>
     <li>Sumber: Saleae Logic Pro 8 Product Fact Sheet; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1555,10 +1515,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Teknik tip-and-barrel untuk mengukur riak SMPS pada Bab 9 (Pengukuran Daya, Riak Catu Daya (SMPS), dan Baterai) (melibatkan SMPS, DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada teknik tip-and-barrel untuk mengukur riak smps</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada teknik tip-and-barrel untuk mengukur riak smps (acuan numerik: 20 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait teknik tip-and-barrel untuk mengukur riak smps</li>
+    <li>Pilih aksesori ground berinduktansi rendah agar loop probe tidak menambahkan ringing semu pada riak.</li>
+    <li>Gunakan kopling AC dan batas bandwidth sesuai kebutuhan untuk mengamati komponen riak keluaran SMPS.</li>
+    <li>Bandingkan hasil pengukuran dengan spesifikasi regulator setelah memeriksa setelan probe dan osiloskop.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1592,10 +1551,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mengukur efisiensi konverter DC-DC dengan dua DMM pada Bab 9 (Pengukuran Daya, Riak Catu Daya (SMPS), dan Baterai)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mengukur efisiensi konverter dc-dc dengan dua dmm</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mengukur efisiensi konverter dc-dc dengan dua dmm (acuan numerik: 100%, 90,6%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mengukur efisiensi konverter dc-dc dengan dua dmm</li>
+    <li>Ukur tegangan dan arus masuk serta keluar secara serentak untuk memperoleh daya konverter yang sebanding.</li>
+    <li>Ambil tegangan langsung pada terminal papan agar jatuh tegangan kabel tidak mengacaukan perhitungan.</li>
+    <li>Tafsirkan selisih daya masuk dan keluar sebagai rugi konversi yang berubah terhadap kondisi beban.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1629,10 +1587,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mengukur arus tidur-bangun (IoT) dan burden voltage pada Bab 9 (Pengukuran Daya, Riak Catu Daya (SMPS), dan Baterai)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mengukur arus tidur-bangun (iot) dan burden voltage</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mengukur arus tidur-bangun (iot) dan burden voltage (acuan numerik: 10 µA, 100 mA, 15 µA, 80 mA, 681,5 µA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mengukur arus tidur-bangun (iot) dan burden voltage</li>
+    <li>Hitung arus rata-rata dari kontribusi fase tidur dan aktif beserta proporsi waktunya dalam satu siklus.</li>
+    <li>Pilih metode ukur yang mencakup rentang arus lebar tanpa membebani catu perangkat secara berlebihan.</li>
+    <li>Periksa burden voltage shunt saat beban radio aktif agar penurunan rel tidak memicu reset perangkat.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1666,10 +1623,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Uji respons beban transien (load transient response) pada Bab 9 (Pengukuran Daya, Riak Catu Daya (SMPS), dan Baterai)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada uji respons beban transien (load transient response)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada uji respons beban transien (load transient response) (acuan numerik: 5 µs, 320 mV, 40 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait uji respons beban transien (load transient response)</li>
+    <li>Beri perubahan beban cepat dan amati deviasi keluaran untuk menilai respons dinamis regulator.</li>
+    <li>Hubungkan besar undershoot atau overshoot dengan kapasitansi keluaran, ESR, dan kecepatan loop kendali.</li>
+    <li>Nilai waktu pemulihan serta peredaman osilasi setelah transien, bukan hanya tegangan pada beban tetap.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1703,10 +1659,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran arus bocor dan deteksi hubung singkat dengan 4-digit pada Bab 9 (Pengukuran Daya, Riak Catu Daya (SMPS), dan Baterai) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran arus bocor dan deteksi hubung singkat dengan 4-digit</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran arus bocor dan deteksi hubung singkat dengan 4-digit (acuan numerik: 200 mA, 100 mA, 0,1 mV, 1,2 mV, 3,8 mV)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran arus bocor dan deteksi hubung singkat dengan 4-digit</li>
+    <li>Batasi arus injeksi saat menelusuri short agar jejak PCB dan komponen tidak mengalami kerusakan termal.</li>
+    <li>Petakan beda potensial kecil pada rel VCC untuk memperkirakan arah aliran arus menuju titik gangguan.</li>
+    <li>Gunakan teknik Kelvin dan pembacaan mV DC untuk membedakan gradien resistansi rendah di papan padat.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -1747,10 +1702,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mengukur setup time dan hold time antar dua kanal osiloskop pada Bab 10 (Diagnostik Rangkaian Digital dan Analisis Timing) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mengukur setup time dan hold time antar dua kanal osiloskop</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mengukur setup time dan hold time antar dua kanal osiloskop (acuan numerik: 50%, 14 ns, 9 ns, 10 ns, 5 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mengukur setup time dan hold time antar dua kanal osiloskop</li>
+    <li>Tempatkan probe pada clock dan data, lalu gunakan tepi aktif clock sebagai acuan pengukuran waktu.</li>
+    <li>Ukur interval kestabilan data sebelum dan sesudah clock untuk memperoleh parameter setup serta hold.</li>
+    <li>Bandingkan margin terukur dengan persyaratan datasheet pada kondisi operasi yang relevan, termasuk suhu.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -1784,10 +1738,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pemeriksaan kualitas sinyal clock: jitter, overshoot, dan monotinisitas pada Bab 10 (Diagnostik Rangkaian Digital dan Analisis Timing) (melibatkan CMOS, SPI)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pemeriksaan kualitas sinyal clock: jitter, overshoot, dan monotinisitas</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pemeriksaan kualitas sinyal clock: jitter, overshoot, dan monotinisitas (acuan numerik: 40 MHz, 33%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pemeriksaan kualitas sinyal clock: jitter, overshoot, dan monotinisitas</li>
+    <li>Amati bentuk tepi clock melintasi ambang logika untuk menemukan plateau atau pantulan yang berisiko.</li>
+    <li>Nilai jitter dan overshoot terhadap spesifikasi IC agar kualitas clock tidak ditentukan oleh frekuensi saja.</li>
+    <li>Periksa monotinisitas setiap transisi karena lintasan berulang pada ambang dapat memicu pencuplikan ganda.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -1821,10 +1774,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mengukur propagasi delay dan skew antar jalur paralel pada Bab 10 (Diagnostik Rangkaian Digital dan Analisis Timing)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mengukur propagasi delay dan skew antar jalur paralel</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mengukur propagasi delay dan skew antar jalur paralel (acuan numerik: 50%, 0 ns, 11,4 ns, 18 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mengukur propagasi delay dan skew antar jalur paralel</li>
+    <li>Ukur delay propagasi dari titik lintas 50 persen pada tepi masukan dan keluaran rangkaian.</li>
+    <li>Bandingkan waktu tiba beberapa jalur paralel untuk menentukan skew yang dapat merusak keselarasan data.</li>
+    <li>Samakan ambang ukur dan konfigurasi kanal sebelum menafsirkan selisih waktu antarjalur.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -1858,10 +1810,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Menangkap sinyal reset, brown-out, dan urutan power-up pada Bab 10 (Diagnostik Rangkaian Digital dan Analisis Timing) (melibatkan DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada menangkap sinyal reset, brown-out, dan urutan power-up</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada menangkap sinyal reset, brown-out, dan urutan power-up (acuan numerik: 50 ms, 3 ms, 100%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait menangkap sinyal reset, brown-out, dan urutan power-up</li>
+    <li>Rekonstruksi urutan naik rel 5 V, 3,3 V, dan 1,8 V bersama pelepasan /RESET.</li>
+    <li>Gunakan akuisisi SINGLE empat kanal untuk merekam transien sejak rel utama mulai aktif.</li>
+    <li>Nilai apakah /RESET tetap LOW sampai semua rel mencapai kondisi stabil sesuai ambang rancangan.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -1895,10 +1846,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Melacak derau crosstalk dan pantulan sinyal bus digital pada Bab 10 (Diagnostik Rangkaian Digital dan Analisis Timing)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada melacak derau crosstalk dan pantulan sinyal bus digital</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada melacak derau crosstalk dan pantulan sinyal bus digital</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait melacak derau crosstalk dan pantulan sinyal bus digital</li>
+    <li>Sinkronkan pemicu pada tepi jalur agresor, lalu amati respons sesaat pada jalur korban.</li>
+    <li>Bandingkan waktu dan amplitudo paku tegangan korban dengan transisi bus atau clock agresor.</li>
+    <li>Bedakan crosstalk dari gangguan lain dengan memeriksa keterkaitan derau terhadap aktivitas agresor.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -1939,10 +1889,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mengukur penguatan tegangan (gain) dan titik potong −3 dB filter RC pada Bab 11 (Pengukuran Sinyal Analog, Audio, dan Filter)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mengukur penguatan tegangan (gain) dan titik potong −3 db filter rc</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mengukur penguatan tegangan (gain) dan titik potong −3 db filter rc (acuan numerik: 3 dB, 1 kΩ, 100 nF, 1.592 Hz, 100 Hz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mengukur penguatan tegangan (gain) dan titik potong −3 db filter rc</li>
+    <li>Ukur amplitudo masukan dan keluaran filter pada sapuan frekuensi untuk memperoleh gain aktual.</li>
+    <li>Tentukan titik potong saat respons tegangan turun sekitar 3 dB dari nilai acuan pita lolos.</li>
+    <li>Gunakan rasio tegangan dalam perhitungan desibel dan kaitkan frekuensi potong dengan R serta C.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Fluke 87V Detailed Specifications</li>
   </ul>
 
@@ -1976,10 +1925,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Deteksi clipping, saturasi, dan distorsi penguat op-amp pada Bab 11 (Pengukuran Sinyal Analog, Audio, dan Filter) (melibatkan FFT)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada deteksi clipping, saturasi, dan distorsi penguat op-amp</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada deteksi clipping, saturasi, dan distorsi penguat op-amp</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait deteksi clipping, saturasi, dan distorsi penguat op-amp</li>
+    <li>Amati bentuk keluaran op-amp saat amplitudo masukan dinaikkan menuju batas ayunan tegangan.</li>
+    <li>Kenali clipping dari puncak yang mendatar dan bandingkan batas keluaran dengan rel catu daya.</li>
+    <li>Periksa lekukan sekitar nol pada penguat kelas B sebagai petunjuk distorsi crossover.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Fluke 87V Detailed Specifications</li>
   </ul>
 
@@ -2013,10 +1961,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mode XY (Lissajous) untuk mengukur beda fase dan rasio frekuensi pada Bab 11 (Pengukuran Sinyal Analog, Audio, dan Filter)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mode xy (lissajous) untuk mengukur beda fase dan rasio frekuensi</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mode xy (lissajous) untuk mengukur beda fase dan rasio frekuensi</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mode xy (lissajous) untuk mengukur beda fase dan rasio frekuensi</li>
+    <li>Atur Ch1 sebagai sumbu X dan Ch2 sebagai sumbu Y untuk membentuk pola Lissajous.</li>
+    <li>Tafsirkan garis, elips, atau lingkaran dari pola XY guna menilai beda fase sinyal sinus.</li>
+    <li>Gunakan bentuk dan jumlah lobus untuk membandingkan frekuensi, dengan sinyal periodik yang bersih.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Fluke 87V Detailed Specifications</li>
   </ul>
 
@@ -2050,10 +1997,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran noise floor dan batas kepekaan instrumen pada Bab 11 (Pengukuran Sinyal Analog, Audio, dan Filter) (melibatkan DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran noise floor dan batas kepekaan instrumen</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran noise floor dan batas kepekaan instrumen (acuan numerik: 20 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran noise floor dan batas kepekaan instrumen</li>
+    <li>Ukur keluaran saat masukan osiloskop dilepas atau probe dihubungkan singkat ke ground.</li>
+    <li>Catat Vrms atau Vpp pada skala vertikal sensitif sebagai estimasi derau internal instrumen.</li>
+    <li>Bandingkan sinyal lemah dengan noise floor sebelum menyimpulkan amplitudo yang terukur.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Fluke 87V Detailed Specifications</li>
   </ul>
 
@@ -2087,10 +2033,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran sinyal jembatan sensor (Wheatstone bridge) dengan DMM pada Bab 11 (Pengukuran Sinyal Analog, Audio, dan Filter) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran sinyal jembatan sensor (wheatstone bridge) dengan dmm</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran sinyal jembatan sensor (wheatstone bridge) dengan dmm (acuan numerik: 10,00 mV, 600 mV, 0,1 mV)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran sinyal jembatan sensor (wheatstone bridge) dengan dmm</li>
+    <li>Ukur tegangan diferensial kecil jembatan Wheatstone memakai rentang DC dan resolusi DMM sesuai.</li>
+    <li>Hubungkan pembacaan terhadap tegangan eksitasi serta perubahan resistansi elemen sensor aktif.</li>
+    <li>Pastikan metode ukur tidak membebani atau menghubung-singkat cabang jembatan saat mengakses keluarannya.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Fluke 87V Detailed Specifications</li>
   </ul>
 
@@ -2131,10 +2076,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Verifikasi kalibrasi tahunan dan drift basis waktu pada Bab 12 (Kalibrasi, Pemeliharaan, dan Pencegahan Kesalahan Ukur) (melibatkan Rigol DS1054Z, Fluke 87V, DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada verifikasi kalibrasi tahunan dan drift basis waktu</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada verifikasi kalibrasi tahunan dan drift basis waktu (acuan numerik: 28 °C, 10,000000 MHz, 250 Hz, 0,005%, 100,000 kHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait verifikasi kalibrasi tahunan dan drift basis waktu</li>
+    <li>Tinjau sertifikat kalibrasi dan spesifikasi timebase sebelum menafsirkan ketelitian frekuensi atau waktu.</li>
+    <li>Konversikan deviasi ppm menjadi galat relatif untuk menaksir penyimpangan selama interval ukur.</li>
+    <li>Bedakan banyaknya digit tampilan dari akurasi yang dijamin dalam periode kalibrasi instrumen.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2168,10 +2112,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Inspeksi rutin kabel uji, probe, dan konektor BNC pada Bab 12 (Kalibrasi, Pemeliharaan, dan Pencegahan Kesalahan Ukur)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada inspeksi rutin kabel uji, probe, dan konektor bnc</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada inspeksi rutin kabel uji, probe, dan konektor bnc</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait inspeksi rutin kabel uji, probe, dan konektor bnc</li>
+    <li>Periksa isolasi, kelenturan, ujung probe, dan konektor BNC untuk menemukan kerusakan fisik.</li>
+    <li>Uji kontinuitas kabel DMM serta kestabilan resistansi saat kabel ditekuk perlahan.</li>
+    <li>Singkirkan kabel retak atau berkontak buruk sebelum menghubungkannya ke rangkaian bertegangan.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2205,10 +2148,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Waktu pemanasan (warm-up time) instrumen presisi pada Bab 12 (Kalibrasi, Pemeliharaan, dan Pencegahan Kesalahan Ukur) (melibatkan Rigol DS1054Z, Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada waktu pemanasan (warm-up time) instrumen presisi</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada waktu pemanasan (warm-up time) instrumen presisi</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait waktu pemanasan (warm-up time) instrumen presisi</li>
+    <li>Biarkan instrumen mencapai kestabilan termal sebelum melakukan pengukuran yang menuntut presisi tinggi.</li>
+    <li>Amati perubahan offset akibat pemanasan referensi tegangan dan penguat analog internal.</li>
+    <li>Ikuti waktu warm-up pada datasheet agar kondisi pengukuran sesuai dengan spesifikasi akurasi.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2242,10 +2184,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Daftar kesalahan sistematik dan acak dalam pengukuran pada Bab 12 (Kalibrasi, Pemeliharaan, dan Pencegahan Kesalahan Ukur)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada daftar kesalahan sistematik dan acak dalam pengukuran</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada daftar kesalahan sistematik dan acak dalam pengukuran (acuan numerik: 50 Hz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait daftar kesalahan sistematik dan acak dalam pengukuran</li>
+    <li>Kelompokkan bias tetap seperti loading dan kompensasi probe sebagai sumber kesalahan sistematik.</li>
+    <li>Kenali derau termal dan interferensi sebagai variasi acak yang dapat berubah antarbacaan.</li>
+    <li>Gabungkan kontribusi alat, resolusi, dan beban saat menaksir ketidakpastian hasil ukur.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2279,10 +2220,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Menyimpan dan merawat alat ukur agar berumur panjang pada Bab 12 (Kalibrasi, Pemeliharaan, dan Pencegahan Kesalahan Ukur) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada menyimpan dan merawat alat ukur agar berumur panjang</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada menyimpan dan merawat alat ukur agar berumur panjang (acuan numerik: 40 °C, 60 °C)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait menyimpan dan merawat alat ukur agar berumur panjang</li>
+    <li>Atur penyimpanan DMM dengan melepas baterai untuk masa tidak aktif panjang dan mencegah kebocoran.</li>
+    <li>Jaga alat dari kelembapan, kondensasi, suhu ekstrem, serta penumpukan debu pada panel dan ventilasi.</li>
+    <li>Gulung probe tanpa tekukan tajam dan beri ruang aliran udara pada osiloskop meja.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2323,10 +2263,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Skenario 1: Papan mikrokontroler baru mati total (cold &amp; hot test) pada Bab 13 (Studi Kasus Perbandingan dan Memilih Alat Ukur) (melibatkan UART, SPI)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada skenario 1: papan mikrokontroler baru mati total (cold &amp; hot test)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada skenario 1: papan mikrokontroler baru mati total (cold &amp; hot test) (acuan numerik: 200 mA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait skenario 1: papan mikrokontroler baru mati total (cold &amp; hot test)</li>
+    <li>Mulai dengan pemeriksaan kontinuitas VCC–GND tanpa daya untuk menyingkirkan hubung singkat.</li>
+    <li>Batasi arus catu, lalu petakan tegangan DC setiap rel sebelum menguji rangkaian digital.</li>
+    <li>Amati osilasi kristal dan /RESET, kemudian pastikan firmware mengirim data melalui UART.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -2360,10 +2299,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Skenario 2: Sensor suhu I2C kadang terbaca 0xFF atau gagal pada Bab 13 (Studi Kasus Perbandingan dan Memilih Alat Ukur) (melibatkan I2C, Logic Pro 8, DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada skenario 2: sensor suhu i2c kadang terbaca 0xff atau gagal</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada skenario 2: sensor suhu i2c kadang terbaca 0xff atau gagal (acuan numerik: 100 kHz, 400 kHz, 850 ns, 300 ns, 10 kΩ)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait skenario 2: sensor suhu i2c kadang terbaca 0xff atau gagal</li>
+    <li>Telusuri alamat, ACK/NACK, dan urutan frame I2C melalui dekode logic analyzer.</li>
+    <li>Periksa bentuk tepi SDA dan SCL untuk menilai waktu naik serta kualitas level tegangan.</li>
+    <li>Korelasikan galat protokol dengan bentuk gelombang guna membedakan masalah firmware dan bus fisik.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -2397,10 +2335,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Skenario 3: Motor VFD bergetar dan memutus MCB secara berkala pada Bab 13 (Studi Kasus Perbandingan dan Memilih Alat Ukur) (melibatkan CAT III, Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada skenario 3: motor vfd bergetar dan memutus mcb secara berkala</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada skenario 3: motor vfd bergetar dan memutus mcb secara berkala (acuan numerik: 15%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait skenario 3: motor vfd bergetar dan memutus mcb secara berkala</li>
+    <li>Pilih multimeter True-RMS berfilter low-pass untuk mengukur keluaran PWM VFD secara lebih andal.</li>
+    <li>Sesuaikan kategori CAT alat dan aksesori dengan tegangan serta lingkungan panel yang diuji.</li>
+    <li>Hindari osiloskop meja tanpa probe diferensial terisolasi saat memeriksa keluaran inverter bertegangan tinggi.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -2434,10 +2371,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Skenario 4: Memilih perangkat laboratorium pertama sesuai anggaran pada Bab 13 (Studi Kasus Perbandingan dan Memilih Alat Ukur) (melibatkan CAT III, Rigol DS1054Z, UART, I2C, SPI)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada skenario 4: memilih perangkat laboratorium pertama sesuai anggaran</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada skenario 4: memilih perangkat laboratorium pertama sesuai anggaran (acuan numerik: 100 MHz, 80%, 50 MHz, 95%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait skenario 4: memilih perangkat laboratorium pertama sesuai anggaran</li>
+    <li>Susun prioritas belanja dari DMM aman berakurasi baik, lalu tambah alat sesuai jenis proyek.</li>
+    <li>Untuk pengembangan mikrokontroler, pertimbangkan logic analyzer USB sebelum osiloskop multikanal.</li>
+    <li>Nilai mutu probe, kabel, dan proteksi keselamatan bersama lebar pita serta jumlah kanal alat.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -2471,10 +2407,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Skenario 5: Debug reset intermiten akibat ripple catu daya switching pada Bab 13 (Studi Kasus Perbandingan dan Memilih Alat Ukur) (melibatkan BOR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada skenario 5: debug reset intermiten akibat ripple catu daya switching</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada skenario 5: debug reset intermiten akibat ripple catu daya switching (acuan numerik: 750 mV, 40 µs, 80%, 120 µs, 470 µF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait skenario 5: debug reset intermiten akibat ripple catu daya switching</li>
+    <li>Gunakan DMM untuk memeriksa nilai DC rata-rata rel saat sistem bekerja pada kondisi normal.</li>
+    <li>Atur pemicu osiloskop pada penurunan VDD agar dip singkat saat motor aktif dapat tertangkap.</li>
+    <li>Bandingkan nRESET dan kendali motor dengan rekaman logika untuk mengaitkan reset dan lonjakan beban.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -2508,10 +2443,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Skenario 6: Pengujian kabel USB dan konektor daya intermittent pada Bab 13 (Studi Kasus Perbandingan dan Memilih Alat Ukur) (melibatkan Fluke 87V)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada skenario 6: pengujian kabel usb dan konektor daya intermittent</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada skenario 6: pengujian kabel usb dan konektor daya intermittent</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait skenario 6: pengujian kabel usb dan konektor daya intermittent</li>
+    <li>Rekam nilai Min/Max atau gunakan deteksi transien saat kabel ditekuk perlahan sepanjang jalurnya.</li>
+    <li>Uji kontinuitas sambil menggerakkan konektor untuk menemukan putus sambung yang bergantung posisi.</li>
+    <li>Nilai resistansi total jalur daya dan ground, bukan hanya bunyi buzzer pada kabel yang diam.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -2552,10 +2486,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengujian kontinuitas dan DCR lilitan transformator pada Bab 14 (Pengukuran Komponen Magnetik, Induktor, dan Transformator)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengujian kontinuitas dan dcr lilitan transformator</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengujian kontinuitas dan dcr lilitan transformator (acuan numerik: 10 MΩ)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengujian kontinuitas dan dcr lilitan transformator</li>
+    <li>Bandingkan DCR lilitan untuk membantu mengenali primer dan sekunder berdasarkan ukuran kawatnya.</li>
+    <li>Periksa kesinambungan tiap lilitan saat transformator terlepas dari rangkaian dan sumber daya.</li>
+    <li>Gunakan hasil OL atau resistansi tak wajar sebagai petunjuk kerusakan, bukan satu-satunya bukti.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2589,10 +2522,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Verifikasi rasio lilitan dan polaritas titik transformator pada Bab 14 (Pengukuran Komponen Magnetik, Induktor, dan Transformator)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada verifikasi rasio lilitan dan polaritas titik transformator</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada verifikasi rasio lilitan dan polaritas titik transformator (acuan numerik: 1 kHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait verifikasi rasio lilitan dan polaritas titik transformator</li>
+    <li>Eksitasi primer dengan sinyal AC rendah dan ukur amplitudo primer serta sekunder secara serentak.</li>
+    <li>Gunakan perbandingan amplitudo kedua kanal untuk memperkirakan rasio tegangan antarbelitan.</li>
+    <li>Bandingkan fase gelombang sebelum menyatukan lilitan sekunder agar sambungan tidak saling meniadakan.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2626,10 +2558,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mendeteksi saturasi inti induktor dengan osiloskop pada Bab 14 (Pengukuran Komponen Magnetik, Induktor, dan Transformator) (melibatkan SMPS)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mendeteksi saturasi inti induktor dengan osiloskop</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mendeteksi saturasi inti induktor dengan osiloskop</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mendeteksi saturasi inti induktor dengan osiloskop</li>
+    <li>Pasang resistor shunt dan amati tegangan padanya untuk merekonstruksi arus induktor selama pulsa.</li>
+    <li>Pada kondisi linear, kemiringan arus mencerminkan induktansi dan tegangan yang diterapkan.</li>
+    <li>Perubahan kemiringan yang mendadak menandai penurunan induktansi saat inti mendekati saturasi.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2663,10 +2594,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran induktansi sederhana dengan rangkaian resonansi RL/LC pada Bab 14 (Pengukuran Komponen Magnetik, Induktor, dan Transformator)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran induktansi sederhana dengan rangkaian resonansi rl/lc</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran induktansi sederhana dengan rangkaian resonansi rl/lc (acuan numerik: 10 nF, 159 kHz, 50 kHz, 100 nF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran induktansi sederhana dengan rangkaian resonansi rl/lc</li>
+    <li>Bangun rangkaian LC dengan kapasitor terukur dan amati responsnya untuk menemukan frekuensi resonansi.</li>
+    <li>Hitung induktansi dari frekuensi puncak dan nilai kapasitansi yang diketahui.</li>
+    <li>Pilih kapasitor nonpolar yang sesuai agar tangki resonansi aman menerima tegangan AC.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2700,10 +2630,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Uji ring test cepat untuk transformator switching (flyback) pada Bab 14 (Pengukuran Komponen Magnetik, Induktor, dan Transformator)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada uji ring test cepat untuk transformator switching (flyback)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada uji ring test cepat untuk transformator switching (flyback)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait uji ring test cepat untuk transformator switching (flyback)</li>
+    <li>Suntikkan pulsa sempit ke lilitan tanpa beban, lalu amati osilasi teredam pada osiloskop.</li>
+    <li>Bandingkan jumlah siklus ringing sebagai petunjuk kualitatif faktor kualitas lilitan.</li>
+    <li>Lepaskan beban sekunder sebelum pengujian agar redaman eksternal tidak menyerupai shorted turn.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2744,10 +2673,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mengukur osilator kristal tanpa mematikan osilasi pada Bab 15 (Pengujian Rangkaian Mikrokontroler dan Clock Kristal)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mengukur osilator kristal tanpa mematikan osilasi</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mengukur osilator kristal tanpa mematikan osilasi (acuan numerik: 15 pF, 8 MHz, 18 pF, 100 pF, 7,999 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mengukur osilator kristal tanpa mematikan osilasi</li>
+    <li>Kenali bahwa kapasitansi probe dapat membebani node kristal dan mengubah kestabilan osilasi.</li>
+    <li>Utamakan pengamatan pada XTAL_OUT atau keluaran MCO untuk mengurangi gangguan pada osilator.</li>
+    <li>Pilih probe dan titik ukur dengan mempertimbangkan kapasitansi beban serta kapasitansi parasit rangkaian.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -2781,10 +2709,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Verifikasi pin /RESET, BOOT, dan Watchdog Timer pada Bab 15 (Pengujian Rangkaian Mikrokontroler dan Clock Kristal)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada verifikasi pin /reset, boot, dan watchdog timer</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada verifikasi pin /reset, boot, dan watchdog timer</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait verifikasi pin /reset, boot, dan watchdog timer</li>
+    <li>Pola periodik pada /RESET membantu membedakan timeout Watchdog dari gangguan brown-out atau EMI.</li>
+    <li>Level pin BOOT saat reset menentukan jalur awal eksekusi, sehingga perlu diamati bersama /RESET.</li>
+    <li>Periksa pull-up dan debounce tombol reset agar transisi pin tidak memicu reset palsu.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -2818,10 +2745,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Debug antarmuka SWD/JTAG dengan Logic Analyzer pada Bab 15 (Pengujian Rangkaian Mikrokontroler dan Clock Kristal) (melibatkan SWD, JTAG, Logic Pro 8)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada debug antarmuka swd/jtag dengan logic analyzer</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada debug antarmuka swd/jtag dengan logic analyzer (acuan numerik: 100 kHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait debug antarmuka swd/jtag dengan logic analyzer</li>
+    <li>Rekaman SWCLK dan SWDIO memperlihatkan urutan transaksi serta ada tidaknya respons ACK dari target.</li>
+    <li>Kesesuaian VREF dengan tegangan I/O papan penting agar level logika debugger terbaca benar.</li>
+    <li>Bandingkan frekuensi clock dan aktivitas jalur data untuk melokalisasi kegagalan koneksi SWD/JTAG.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -2855,10 +2781,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran timing interupsi dan latensi eksekusi kode (GPIO toggle) pada Bab 15 (Pengujian Rangkaian Mikrokontroler dan Clock Kristal) (melibatkan UART)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran timing interupsi dan latensi eksekusi kode (gpio toggle)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran timing interupsi dan latensi eksekusi kode (gpio toggle) (acuan numerik: 100 µs, 10 kHz, 18 µs, 18%, 82%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran timing interupsi dan latensi eksekusi kode (gpio toggle)</li>
+    <li>Lebar pulsa GPIO penanda menunjukkan durasi eksekusi fungsi atau ISR secara langsung pada osiloskop.</li>
+    <li>Rasio durasi ISR terhadap periode interupsi memperkirakan porsi waktu CPU yang digunakan.</li>
+    <li>Instruksi pengukuran yang berat dapat mengubah timing; hindari pencatatan lambat di dalam ISR.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -2892,10 +2817,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Deteksi lonjakan arus saat inisialisasi periferal (ADC/Radio) pada Bab 15 (Pengujian Rangkaian Mikrokontroler dan Clock Kristal) (melibatkan BOR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada deteksi lonjakan arus saat inisialisasi periferal (adc/radio)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada deteksi lonjakan arus saat inisialisasi periferal (adc/radio) (acuan numerik: 120 µs, 100 µF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait deteksi lonjakan arus saat inisialisasi periferal (adc/radio)</li>
+    <li>Pulsa GPIO penanda dan rel VCC pada dua kanal mengaitkan waktu inisialisasi dengan perubahan suplai.</li>
+    <li>Amati besar serta durasi penurunan tegangan untuk menilai respons kapasitor bulk terhadap lonjakan arus.</li>
+    <li>Nilai VCC terendah perlu menyisakan margin terhadap ambang BOR agar mikrokontroler tidak reset.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet; Saleae Logic Pro 8 Product Fact Sheet</li>
   </ul>
 
@@ -2936,10 +2860,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Verifikasi frekuensi, duty cycle, dan dead-time sinyal PWM pada Bab 16 (Pengukuran Sinyal Motor, PWM, dan Relay)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada verifikasi frekuensi, duty cycle, dan dead-time sinyal pwm</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada verifikasi frekuensi, duty cycle, dan dead-time sinyal pwm (acuan numerik: 20 kHz, 350 ns, 0 ns, 20 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait verifikasi frekuensi, duty cycle, dan dead-time sinyal pwm</li>
+    <li>Ukur frekuensi, duty cycle, dan jeda antargate untuk menilai kendali PWM pada jembatan H.</li>
+    <li>Dead-time harus mengakomodasi waktu padam MOSFET beserta variasi komponen dan margin rancangan.</li>
+    <li>Pilih titik ukur dan koneksi probe yang aman terhadap tegangan common-mode sisi high-side.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -2973,10 +2896,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Menangkap lonjakan induktif back-EMF dan uji dioda flyback pada Bab 16 (Pengukuran Sinyal Motor, PWM, dan Relay)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada menangkap lonjakan induktif back-emf dan uji dioda flyback</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada menangkap lonjakan induktif back-emf dan uji dioda flyback</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait menangkap lonjakan induktif back-emf dan uji dioda flyback</li>
+    <li>Energi induktif saat arus diputus dapat menghasilkan lonjakan yang membebani transistor driver.</li>
+    <li>Bentuk gelombang tegangan saat relay mati menunjukkan seberapa efektif dioda flyback menjepit transien.</li>
+    <li>Periksa polaritas dioda dan tegangan puncak terhadap rating komponen serta tegangan suplai.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -3010,10 +2932,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengukuran arus motor dengan clamp meter vs shunt resistor pada Bab 16 (Pengukuran Sinyal Motor, PWM, dan Relay)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengukuran arus motor dengan clamp meter vs shunt resistor</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengukuran arus motor dengan clamp meter vs shunt resistor (acuan numerik: 200 mV)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengukuran arus motor dengan clamp meter vs shunt resistor</li>
+    <li>Clamp meter mengukur arus AC/DC tanpa memutus rangkaian, tetapi bandwidth-nya membatasi pengamatan riak PWM.</li>
+    <li>Shunt bernilai rendah memberi sinyal proporsional arus untuk analisis bentuk gelombang dengan osiloskop.</li>
+    <li>Hitung disipasi shunt dari arus dan resistansinya, lalu pastikan rating daya serta metode ukur memadai.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -3047,10 +2968,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Menguji pantulan (bouncing) kontak relay dan sakelar pada Bab 16 (Pengukuran Sinyal Motor, PWM, dan Relay)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada menguji pantulan (bouncing) kontak relay dan sakelar</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada menguji pantulan (bouncing) kontak relay dan sakelar (acuan numerik: 4,2 ms, 10 ms)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait menguji pantulan (bouncing) kontak relay dan sakelar</li>
+    <li>Mode Single Trigger menangkap rangkaian transisi kontak saat sakelar ditekan atau dilepas.</li>
+    <li>Durasi dan jumlah pantulan yang terukur menjadi dasar penentuan filter debounce perangkat lunak atau perangkat keras.</li>
+    <li>Ulangi pengukuran pada beberapa operasi untuk memperoleh batas bouncing yang representatif.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -3084,10 +3004,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Keselamatan isolasi saat menguji inverter dan motor industri pada Bab 16 (Pengukuran Sinyal Motor, PWM, dan Relay) (melibatkan CAT III, CAT IV)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keselamatan isolasi saat menguji inverter dan motor industri</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada keselamatan isolasi saat menguji inverter dan motor industri</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keselamatan isolasi saat menguji inverter dan motor industri</li>
+    <li>Pengukuran inverter bertegangan tinggi memerlukan probe diferensial atau instrumen dengan kategori keselamatan sesuai.</li>
+    <li>Ground osiloskop terhubung ke bumi; menjepitkannya ke titik bertegangan dapat menimbulkan bahaya fatal.</li>
+    <li>Periksa rating CAT, tegangan kerja, dan isolasi probe sebelum mengukur rangkaian motor industri.</li>
     <li>Sumber: Fluke 87V Detailed Specifications; Rigol DS1054Z Specification Sheet</li>
   </ul>
 
@@ -3128,10 +3047,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Antarmuka fisik: USB-TMC, LAN (LXI), dan serial/GPIB pada Bab 17 (Otomasi Pengukuran dan Akuisisi Data (SCPI, USB, LAN)) (melibatkan Rigol DS1054Z, DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada antarmuka fisik: usb-tmc, lan (lxi), dan serial/gpib</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada antarmuka fisik: usb-tmc, lan (lxi), dan serial/gpib</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait antarmuka fisik: usb-tmc, lan (lxi), dan serial/gpib</li>
+    <li>USB-TMC, LAN LXI, serial, dan GPIB menawarkan pilihan koneksi dengan kebutuhan perangkat lunak berbeda.</li>
+    <li>LAN cocok untuk kendali SCPI jarak jauh, sedangkan USB-TMC praktis untuk sambungan langsung ke PC.</li>
+    <li>Perhatikan panjang kabel, driver, alamat jaringan, dan isolasi saat memilih antarmuka akuisisi.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (USB, LAN LXI, GPIB)</li>
   </ul>
 
@@ -3165,10 +3083,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Sintaks dasar perintah SCPI (*IDN?, :MEAS?, :WAV?) pada Bab 17 (Otomasi Pengukuran dan Akuisisi Data (SCPI, USB, LAN))</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada sintaks dasar perintah scpi (*idn?, :meas?, :wav?)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada sintaks dasar perintah scpi (*idn?, :meas?, :wav?) (acuan numerik: 50 mV)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait sintaks dasar perintah scpi (*idn?, :meas?, :wav?)</li>
+    <li>SCPI menggunakan hierarki perintah teks untuk mengatur instrumen dan meminta hasil pengukuran.</li>
+    <li>Kueri identitas, konfigurasi kanal, dan pembacaan Vpp perlu dikirim dalam urutan yang sesuai.</li>
+    <li>Sinkronkan pembacaan dengan status akuisisi agar data tidak diambil sebelum instrumen siap.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (USB, LAN LXI, GPIB)</li>
   </ul>
 
@@ -3202,10 +3119,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Ekspor tangkapan layar dan data gelombang mentah (CSV/BIN) pada Bab 17 (Otomasi Pengukuran dan Akuisisi Data (SCPI, USB, LAN)) (melibatkan UART)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ekspor tangkapan layar dan data gelombang mentah (csv/bin)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada ekspor tangkapan layar dan data gelombang mentah (csv/bin) (acuan numerik: 200 MB, 12 MB, 1,5 MB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ekspor tangkapan layar dan data gelombang mentah (csv/bin)</li>
+    <li>CSV mudah dibaca perangkat lunak analisis, tetapi representasi teks memperbesar berkas dan waktu transfer.</li>
+    <li>Format biner lebih ringkas untuk rekaman panjang, namun memerlukan penafsiran skala dan format sampel.</li>
+    <li>Simpan data gelombang mentah bersama metadata agar analisis ulang tidak bergantung pada tangkapan layar.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (USB, LAN LXI, GPIB)</li>
   </ul>
 
@@ -3239,10 +3155,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengolahan data akuisisi dengan Python (PyVISA / Matplotlib) pada Bab 17 (Otomasi Pengukuran dan Akuisisi Data (SCPI, USB, LAN)) (melibatkan PyVISA)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengolahan data akuisisi dengan python (pyvisa / matplotlib)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengolahan data akuisisi dengan python (pyvisa / matplotlib)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengolahan data akuisisi dengan python (pyvisa / matplotlib)</li>
+    <li>PyVISA mengatur sesi USB/LAN, kueri SCPI, batas waktu, dan pemulihan saat komunikasi terputus.</li>
+    <li>Konversi sampel menjadi skala volt dan detik perlu mengikuti rentang serta basis waktu osiloskop.</li>
+    <li>Statistik, FFT, dan pemeriksaan ambang membantu menguji bentuk gelombang serta menyimpan hasilnya.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (USB, LAN LXI, GPIB)</li>
   </ul>
 
@@ -3276,10 +3191,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Dokumentasi laporan pengujian yang dapat direproduksi pada Bab 17 (Otomasi Pengukuran dan Akuisisi Data (SCPI, USB, LAN)) (melibatkan DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada dokumentasi laporan pengujian yang dapat direproduksi</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada dokumentasi laporan pengujian yang dapat direproduksi (acuan numerik: 20 MHz, 25 °C, 28 mV)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait dokumentasi laporan pengujian yang dapat direproduksi</li>
+    <li>Metadata alat, kalibrasi, probe, kopling, dan laju sampel menjadi dasar pengulangan pengujian.</li>
+    <li>Catatan kondisi beban, batas lulus, tanggal, dan konfigurasi mengikat hasil pada konteks ukur yang jelas.</li>
+    <li>Tangkapan layar harus mempertahankan skala, kanal, dan informasi akuisisi agar data dapat ditafsirkan.</li>
     <li>Sumber: Rigol DS1054Z Specification Sheet (USB, LAN LXI, GPIB)</li>
   </ul>
 
@@ -3320,10 +3234,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Membedakan spesifikasi terjamin (guaranteed) vs tipikal (typical) pada Bab 18 (Studi Komparatif Spesifikasi Instrumen Kelas Meja) (melibatkan Fluke 87V, True-RMS)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada membedakan spesifikasi terjamin (guaranteed) vs tipikal (typical)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada membedakan spesifikasi terjamin (guaranteed) vs tipikal (typical) (acuan numerik: 25 °C, 0,05%, 28 °C)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait membedakan spesifikasi terjamin (guaranteed) vs tipikal (typical)</li>
+    <li>Spesifikasi terjamin menetapkan batas kinerja dalam kondisi uji dan masa kalibrasi yang ditentukan.</li>
+    <li>Nilai tipikal menggambarkan kinerja representatif, bukan batas yang dapat dijadikan kriteria penerimaan.</li>
+    <li>Pemilihan batas QA perlu merujuk toleransi terjamin, rentang operasi, serta ketentuan pengujian.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3357,10 +3270,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Matriks perbandingan: Multimeter vs Osiloskop vs Logic Analyzer pada Bab 18 (Studi Komparatif Spesifikasi Instrumen Kelas Meja) (melibatkan CAT III, SPI, True-RMS)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada matriks perbandingan: multimeter vs osiloskop vs logic analyzer</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada matriks perbandingan: multimeter vs osiloskop vs logic analyzer (acuan numerik: 0,05%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait matriks perbandingan: multimeter vs osiloskop vs logic analyzer</li>
+    <li>Multimeter, osiloskop, dan Logic Analyzer berbeda dalam kanal, resolusi, bandwidth, serta jenis sinyal.</li>
+    <li>Bandingkan memori akuisisi, isolasi, akurasi, dan kemampuan dekode sesuai kebutuhan pengukuran.</li>
+    <li>Pemilihan instrumen mengikuti karakter sinyal dan keselamatan, bukan sekadar jumlah fitur atau kanal.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3394,10 +3306,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Jebakan pemasaran: bandwidth setara vs real-time sample rate pada Bab 18 (Studi Komparatif Spesifikasi Instrumen Kelas Meja) (melibatkan Rigol DS1054Z)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada jebakan pemasaran: bandwidth setara vs real-time sample rate</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada jebakan pemasaran: bandwidth setara vs real-time sample rate (acuan numerik: 100 MHz, 50 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait jebakan pemasaran: bandwidth setara vs real-time sample rate</li>
+    <li>Bandwidth menyatakan respons frekuensi, sedangkan sample rate menentukan kerapatan pencuplikan sinyal.</li>
+    <li>Rasio sample rate terhadap bandwidth dan kedalaman memori memengaruhi ketelitian rekaman transien.</li>
+    <li>Periksa laju sampel tiap kanal saat aktif bersamaan, bukan hanya angka maksimum pada brosur.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3431,10 +3342,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Memahami biaya tersembunyi: probe, kalibrasi, dan aksesori pada Bab 18 (Studi Komparatif Spesifikasi Instrumen Kelas Meja) (melibatkan CAT III)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada memahami biaya tersembunyi: probe, kalibrasi, dan aksesori</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada memahami biaya tersembunyi: probe, kalibrasi, dan aksesori</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait memahami biaya tersembunyi: probe, kalibrasi, dan aksesori</li>
+    <li>Anggaran kepemilikan mencakup probe khusus, kabel, aksesori keselamatan, dan kalibrasi berkala.</li>
+    <li>Probe yang sesuai perlu mendukung rentang frekuensi, tegangan, serta metode ukur rangkaian.</li>
+    <li>Prioritaskan aksesori berperingkat keselamatan tepat agar biaya awal tidak mengorbankan proteksi.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3468,10 +3378,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Evaluasi keausan dan kapan alat ukur harus diganti pada Bab 18 (Studi Komparatif Spesifikasi Instrumen Kelas Meja)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada evaluasi keausan dan kapan alat ukur harus diganti</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada evaluasi keausan dan kapan alat ukur harus diganti</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait evaluasi keausan dan kapan alat ukur harus diganti</li>
+    <li>Kelonggaran konektor, layar meredup, dan kegagalan kalibrasi menandakan penurunan kondisi instrumen.</li>
+    <li>Retak casing atau isolasi probe rusak mengharuskan alat dihentikan dan diberi penanda keselamatan.</li>
+    <li>Keputusan perbaikan atau penggantian mempertimbangkan integritas proteksi, akurasi, dan ketersediaan.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3512,10 +3421,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Daftar periksa keselamatan sebelum menyalakan rangkaian pada Bab 19 (Daftar Periksa Praktis dan Jembatan ke Instrumentasi Lanjut)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada daftar periksa keselamatan sebelum menyalakan rangkaian</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada daftar periksa keselamatan sebelum menyalakan rangkaian (acuan numerik: 150 mA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait daftar periksa keselamatan sebelum menyalakan rangkaian</li>
+    <li>Cocokkan rating tegangan dan kategori CAT instrumen dengan sumber serta lingkungan pengukuran.</li>
+    <li>Periksa posisi kabel, kondisi isolasi probe, dan hubungan VCC–GND sebelum rangkaian diberi daya.</li>
+    <li>Atur batas arus catu rendah untuk pengujian awal, lalu naikkan setelah perilaku rangkaian terverifikasi.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3549,10 +3457,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Alur kerja 4 tahap pelacakan kerusakan (troubleshooting) pada Bab 19 (Daftar Periksa Praktis dan Jembatan ke Instrumentasi Lanjut) (melibatkan SPI)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada alur kerja 4 tahap pelacakan kerusakan (troubleshooting)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada alur kerja 4 tahap pelacakan kerusakan (troubleshooting)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait alur kerja 4 tahap pelacakan kerusakan (troubleshooting)</li>
+    <li>Mulai pelacakan dari pemeriksaan visual, lalu ukur rel DC dan ground menggunakan multimeter.</li>
+    <li>Osiloskop memeriksa clock, reset, dan mutu sinyal sebelum analisis protokol dilakukan.</li>
+    <li>Logic Analyzer menelusuri urutan logika; uji titik tengah rantai membantu mempersempit lokasi gangguan.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3586,10 +3493,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Ringkasan parameter acuan cepat ketiga instrumen utama pada Bab 19 (Daftar Periksa Praktis dan Jembatan ke Instrumentasi Lanjut) (melibatkan Fluke 87V, True-RMS, CAT III, DS1054Z, Logic Pro 8)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ringkasan parameter acuan cepat ketiga instrumen utama</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada ringkasan parameter acuan cepat ketiga instrumen utama (acuan numerik: 0,05%, 20 kHz, 1 kHz, 10 MΩ, 50 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ringkasan parameter acuan cepat ketiga instrumen utama</li>
+    <li>Gunakan batas tegangan, akurasi, impedansi, dan frekuensi Fluke 87V sesuai sinyal yang diuji.</li>
+    <li>Periksa kanal, bandwidth, laju sampel, memori, dan impedansi masukan DS1054Z sebelum akuisisi.</li>
+    <li>Sesuaikan jumlah kanal dan laju sampel Logic Pro 8 dengan kecepatan serta durasi data digital.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3623,10 +3529,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Daftar periksa penyiapan rekaman bukti teknis pada Bab 19 (Daftar Periksa Praktis dan Jembatan ke Instrumentasi Lanjut) (melibatkan I2C)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada daftar periksa penyiapan rekaman bukti teknis</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada daftar periksa penyiapan rekaman bukti teknis (acuan numerik: 240 ns, 300 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait daftar periksa penyiapan rekaman bukti teknis</li>
+    <li>Beri nama kanal sesuai fungsi sinyal dan atur trigger agar peristiwa penting terlihat jelas.</li>
+    <li>Gunakan kursor untuk menandai selisih waktu atau tegangan, lalu sertakan skala dan kondisi akuisisi.</li>
+    <li>Simpan tangkapan layar beranotasi bersama data mentah dan konfigurasi instrumen untuk penelusuran.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
@@ -3660,10 +3565,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Penutup dan jembatan ke cabang Telekomunikasi (Spectrum Analyzer) pada Bab 19 (Daftar Periksa Praktis dan Jembatan ke Instrumentasi Lanjut)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada penutup dan jembatan ke cabang telekomunikasi (spectrum analyzer)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada penutup dan jembatan ke cabang telekomunikasi (spectrum analyzer) (acuan numerik: 2,4 GHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait penutup dan jembatan ke cabang telekomunikasi (spectrum analyzer)</li>
+    <li>Instrumen domain waktu dan penganalisis protokol mendukung verifikasi rangkaian analog serta digital.</li>
+    <li>Pengukuran RF beralih ke domain frekuensi dengan Spectrum Analyzer atau VNA sesuai tujuan analisis.</li>
+    <li>FFT osiloskop berguna untuk inspeksi terbatas, tetapi tidak menggantikan analisis spektrum RF khusus.</li>
     <li>Sumber: Fluke 87V; Rigol DS1054Z; Saleae Logic Pro 8</li>
   </ul>
 
