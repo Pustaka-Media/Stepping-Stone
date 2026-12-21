@@ -2087,7 +2087,7 @@
   </ul>
   </details>
   <details>
-  <summary><h3>E. Ketaksamaan ekspektasi dasar: ekspektasi monotinisitas dan Cauchy-Schwarz bentuk awal</h3></summary>
+  <summary><h3>E. Ketaksamaan ekspektasi dasar: ekspektasi monotonisitas dan Cauchy-Schwarz bentuk awal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
@@ -2273,7 +2273,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Bukti dua baris menggunakan $E[XY]=E[X]E[Y]$ (Subbab 8C).</li>
-    <li>Sifat implisitas satu arah: $X\perp\!\!\!\perp Y\implies\text{Cov}(X,Y)=0$.</li>
+    <li>Sifat implikasi satu arah: $X\perp\!\!\!\perp Y\implies\text{Cov}(X,Y)=0$.</li>
     <li>Peringatan awal bahwa kebalikannya gagal (dibahas penuh di Bab 14).</li>
   </ul>
 
@@ -2374,7 +2374,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: pada $p(x,y)=\frac{xy}{25}$ untuk $1\le x\le y\le 3$ (Subbab 4B): $p_X=(6/25, 10/25, 9/25)\implies E[X]=\frac{6+20+27}{25}=\frac{53}{25}$. $p_Y=(1/25, 6/25, 18/25)\implies E[Y]=\frac{1+12+54}{25}=\frac{67}{25}$. Sementara $E[XY]=\frac{1}{25}(1\cdot 1 + 2\cdot 2 + 3\cdot 3 + 4\cdot 4 + 6\cdot 6 + 9\cdot 9)=\frac{1+4+9+16+36+81}{25}=\frac{147}{25}$. Maka $\text{Cov}(X,Y)=\frac{147}{25}-\frac{53\cdot 67}{625}=\frac{3675-3551}{625}=\frac{124}{625}=0{,}1984&gt;0$.</li>
-    <li>Latihan: pada contoh dua dadu setimbang dengan $X=\min(D_1,D_2)$ dan $Y=\max(D_1,D_2)$, verifikasi bahwa $\text{Cov}(X,Y)&gt;0$ (catatan: $E[XY]=E[D_1D_2]=(7/2)^2=49/4$, $E[X]=91/36$, $E[Y]=161/36$, sehingga $\text{Cov}=\frac{49}{4}-\frac{14651}{1296}=\frac{15876-14651}{1296}=\frac{1225}{1296}\approx 0{,}9452$).</li>
+    <li>Latihan: pada contoh dua dadu setimbang dengan $X=\min(D_1,D_2)$ dan $Y=\max(D_1,D_2)$, verifikasi bahwa $\text{Cov}(X,Y)&gt;0$ (jawaban: $E[XY]=E[D_1D_2]=(7/2)^2=49/4$, $E[X]=91/36$, $E[Y]=161/36$, sehingga $\text{Cov}=\frac{49}{4}-\frac{14651}{1296}=\frac{15876-14651}{1296}=\frac{1225}{1296}\approx 0{,}9452$).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -3489,7 +3489,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Ekspektasi $E[I_A I_B I_C]=P(A\cap B\cap C)$ tidak ditentukan oleh kovariansi pasangan semata.</li>
-    <li>Contoh klasik kejadian saling bebas berpasangan (saling bebas berpasangan) namun tak bebas bersama.</li>
+    <li>Contoh klasik kejadian saling bebas berpasangan namun tak bebas bersama.</li>
     <li>Batas bawah Bonferroni $P(A\cap B)\ge P(A)+P(B)-1$.</li>
   </ul>
 
