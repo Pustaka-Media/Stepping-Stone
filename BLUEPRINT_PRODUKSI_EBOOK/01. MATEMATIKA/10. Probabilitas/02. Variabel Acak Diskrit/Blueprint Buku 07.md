@@ -1659,7 +1659,7 @@
   <p>Hitung μ_4 dan bagi dengan (σ²)² = μ_2²; tafsirkan apakah ekor lebih ringan atau lebih berat daripada distribusi Normal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada lempar 1 koin {0, 1} adil (Z = ±1), diperoleh E[Z⁴] = 1 (sangat ringan/platykurtic, excess kurtosis = −2). Pada cacat kotak (μ_4 ≈ 1,9297, μ_2² ≈ 0,6202), kurtosis ≈ 3,11 (sedikit lebih berat dari Normal). Latihan: hitung kurtosis distribusi seragam {1, 2, 3, 4} (hasil 1,64).</p>
+  <p>Contoh: pada lempar 1 koin {0, 1} adil (Z = ±1), diperoleh E[Z⁴] = 1 (sangat ringan/platykurtic, excess kurtosis = −2). Pada cacat kotak (μ_4 ≈ 1,8070, μ_2² ≈ 0,6202), kurtosis ≈ 2,91 (sedikit lebih ringan dari Normal). Latihan: hitung kurtosis distribusi seragam {1, 2, 3, 4} (hasil 1,64).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pengantar interpretasi ekor tanpa teori statistik nonparametrik.</p>
@@ -2931,7 +2931,7 @@
   <p>Validasi ulang mean memakai rumus ekor Bab 4D: 0,50 + 0,20 + 0,05 = 0,75.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: karena median = 0 dan modus = 0 sementara mean = 0,75, manajer mutu tidak boleh menyimpulkan proses sempurna hanya karena sebagian besar kotak memiliki 0 cacat; 50% kotak tetap punya minimal 1 cacat! Latihan: hitung pula kurtosis distribusi ini (≈ 3,11).</p>
+  <p>Contoh: karena median = 0 dan modus = 0 sementara mean = 0,75, manajer mutu tidak boleh menyimpulkan proses sempurna hanya karena sebagian besar kotak memiliki 0 cacat; 50% kotak tetap punya minimal 1 cacat! Latihan: hitung pula kurtosis distribusi ini (≈ 2,91).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Analisis deskriptif-probabilistik satu lini produksi.</p>
