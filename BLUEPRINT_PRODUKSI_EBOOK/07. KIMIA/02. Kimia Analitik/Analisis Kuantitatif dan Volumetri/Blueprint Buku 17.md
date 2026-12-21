@@ -454,7 +454,7 @@
 </ul>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li>Pada titrasi 50,0 mL 0,0500 M AgNO3 dengan 0,1000 M NaCl (V_ek = 25,0 mL), titik 10,0 mL dan 20,0 mL langsung mendefinisikan cabang awal pCl.</li>
+<li>Pada titrasi 50,0 mL 0,0500 M AgNO3 dengan 0,1000 M NaCl (V_ek = 25,0 mL), titik 10,0 mL ([Ag⁺] = 1,50/60,0 = 0,0250 M → pAg = 1,60; pCl = 8,15) dan 20,0 mL ([Ag⁺] = 0,50/70,0 = 0,00714 M → pAg = 2,15; pCl = 7,60) langsung mendefinisikan cabang awal pCl.</li>
 <li>Latihan: gambar sketsa kurva pAg vs V untuk titrasi 50,0 mL 0,0500 M KBr dengan 0,1000 M AgNO3.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -486,7 +486,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Evaluasi ΔpAg untuk konsentrasi 0,1 M, 0,01 M, dan 0,001 M pada titrasi AgCl.</li>
-<li>Gunakan batas ΔpAg ≥ 2 satuan sebagai acuan kasar untuk deteksi indikator visual yang presisi.</li>
+<li>Gunakan batas ΔpAg ≥ 2 satuan pada rentang ±1% V_ek (atau ≥ 1,0 satuan pada ±0,1% V_ek untuk AgCl) sebagai acuan kasar ketajaman indikator visual.</li>
 </ul>
 <h4>Contoh &amp; latihan</h4>
 <ul>
@@ -752,8 +752,8 @@
 </ul>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li>Sebuah padatan murni seberat 0,3172 g berisi KCl dan NaBr memerlukan 36,14 mL (setelah koreksi blanko) AgNO3 0,1120 M (4,048 mmol); diselesaikan via sistem linear untuk mendapatkan fraksi massa masing-masing.</li>
-<li>Latihan: selesaikan persen massa KCl dan NaBr dari data di atas menggunakan Mr KCl = 74,55 dan Mr NaBr = 102,89.</li>
+<li>Sebuah padatan murni seberat 0,3172 g berisi KCl dan NaBr memerlukan 36,14 mL (setelah koreksi blanko) AgNO3 0,1120 M (4,048 mmol); diselesaikan via sistem linear menjadi m_KCl = 0,2611 g (82,3%) dan m_NaBr = 0,0561 g (17,7%).</li>
+<li>Latihan: hitung ulang persen massa KCl dan NaBr bila sampel 0,3172 g membutuhkan 34,00 mL AgNO3 0,1120 M.</li>
 </ul>
 <h4>Batas Cakupan</h4>
 <p>Prinsip pemilihan strategi; latihan perhitungan beruntun dikumpulkan pada Bab 15.</p>
@@ -2222,7 +2222,7 @@
 </ul>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li>Pada sampel limbah 50,0 mL yang mengandung SCN⁻ murni, penambahan 25,00 mL AgNO3 0,0500 M berlebih lalu dititrasi balik dengan 11,40 mL KSCN 0,0500 M menunjukkan kadar SCN⁻ = 0,680 mmol / 0,050 L = 0,0136 M (789 mg/L).</li>
+<li>Pada sampel limbah 50,0 mL yang mengandung SCN⁻ murni, penambahan 25,00 mL AgNO3 0,0500 M berlebih lalu dititrasi balik dengan 11,40 mL KSCN 0,0500 M menunjukkan kadar SCN⁻ = 0,680 mmol / 0,050 L = 0,0136 M (790 mg/L).</li>
 <li>Latihan: hitung kadar SCN⁻ dalam mg/L menggunakan Mr SCN⁻ = 58,08.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -2245,7 +2245,7 @@
 <li>Gas HCN mematikan bahkan pada konsentrasi rendah (paparan &gt;300 ppm dapat fatal cepat); pK_a HCN = 9,21.</li>
 <li>Seluruh operasi wajib dilakukan di dalam lemari asam (fume hood) dengan detektor gas HCN pribadi/ruang serta penyiapan kotak P3K khusus.</li>
 <li>Limbah sianida wajib dijaga tetap basa (pH &gt; 11) dan TIDAK BOLEH dicampur dengan limbah asam kuat atau asam nitrat dari stasiun Volhard.</li>
-<li>Sumber: OSHA 29 CFR 1910.1200; standar keselamatan laboratorium kimia.</li>
+<li>Sumber: OSHA 29 CFR 1910.1200; Prudent Practices in the Laboratory (National Academies Press, 2011).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <ul>
@@ -2337,7 +2337,7 @@
 </ul>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li>Kebocoran hanya 10 μL KCl 3,5 M ke dalam 100 mL sampel air minum menambah ~1,24 mg/L Cl⁻ palsu!</li>
+<li>Kebocoran hanya 10 μL KCl 3,5 M ke dalam 100 mL sampel air minum menambah ~12,4 mg/L Cl⁻ palsu!</li>
 <li>Latihan: hitung massa Cl⁻ yang masuk jika terjadi kebocoran 50 μL KCl 3,0 M.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -3180,7 +3180,7 @@
 <ul>
 <li>Kecap asin/manis mengandung kadar garam tinggi (sering 5–20% b/v) serta warna hitam pekat yang membuat indikator visual Mohr/Fajans tidak terlihat.</li>
 <li>Pendekatan praktis: (1) pengenceran besar 1:50 atau 1:100 diikuti Mohr (jika warna sudah cukup pudar), (2) titrasi Volhard setelah dekolorisasi/destruksi, atau (3) potensiometrik langsung (paling cepat dan bersih).</li>
-<li>Sumber: AOAC; praktik standar QA/QC industri pangan.</li>
+<li>Sumber: AOAC Official Method 937.09 &amp; 971.27; ASTM D512 (adaptasi potensiometrik).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <ul>
@@ -3216,7 +3216,7 @@
 <li>Di lini produksi, salinometer/konduktometer memberi hasil dalam detik tetapi terganggu oleh gula, asam organik, dan ion lain.</li>
 <li>Spektrofotometri merkuri tiosianat sensitif namun melibatkan reagen merkuri berbahaya.</li>
 <li>Argentometri (khususnya potensiometrik otomatis) tetap menjadi metode referensi akurat untuk rilis batch dan sertifikasi ekspor pangan.</li>
-<li>Sumber: AOAC 937.09/971.27; panduan QA/QC industri makanan.</li>
+<li>Sumber: AOAC Official Method 937.09 &amp; 971.27; ISO 22000:2018.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <ul>
@@ -3257,7 +3257,7 @@
 <li>Larutan infus salin normal (NaCl 0,9% b/v, ~0,154 M Cl⁻) harus memenuhi rentang spesifikasi ketat farmakope (umumnya 95,0%–105,0% dari klaim label).</li>
 <li>Argentometri langsung (Mohr/Fajans) maupun potensiometrik banyak digunakan untuk QC sediaan farmasi injeksi dan garam klorida obat.</li>
 <li>Kelebihan atau kekurangan kadar NaCl infus berisiko menyebabkan ketidakseimbangan elektrolit berat (hipernatremia/hemolisis).</li>
-<li>Sumber: Harris &amp; Lucy (2020) Bab 27; prinsip pengujian farmakope.</li>
+<li>Sumber: Harris &amp; Lucy (2020) Bab 27; Farmakope Indonesia Edisi VI (monografi Natrii Chloridi Injectio).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <ul>
@@ -3329,7 +3329,7 @@
 <li>Klorida dalam serum darah normal berkisar ~98–107 mmol/L; kadar dalam urin 24 jam mencerminkan asupan garam dan fungsi ginjal.</li>
 <li>Secara historis, modifikasi Volhard (Schales–Schales atau titrasi potensiometrik/kulometrik kloridometer) dipakai untuk mengukur klorida biologis.</li>
 <li>Protein serum wajib dideproteinisasi (misal dengan asam tungstat/TCA) jika memakai titrasi klasik agar tidak membungkus endapan AgCl.</li>
-<li>Sumber: konteks kimia klinis dan literatur analitik klasik.</li>
+<li>Sumber: Tietz Textbook of Clinical Chemistry and Molecular Diagnostics (6th ed., Elsevier).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <ul>
@@ -3365,7 +3365,7 @@
 <li>Bak pelapisan perak mengandung kompleks [Ag(CN)2]⁻ dan kelebihan sianida bebas (CN⁻) yang harus dipantau rutin agar lapisan perak merata.</li>
 <li>Kadar CN⁻ bebas ditentukan secara Liebig–Dénigès (Bab 12), sementara kadar Ag total diukur secara Volhard setelah destruksi sianida di lemari asam.</li>
 <li>Kadar Cl⁻ pada bak pelapisan tembaga/nikel asam juga dikontrol via titrasi potensiometrik untuk mencegah cacat permukaan.</li>
-<li>Sumber: literatur analisis kimia industri elektroplating; Skoog dkk. (2022) Bab 13.</li>
+<li>Sumber: Metal Finishing Guidebook and Directory; Skoog dkk. (2022) Bab 13.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <ul>
@@ -3401,7 +3401,7 @@
 <li>Air formasi ladang minyak dan garam industri memiliki kadar Cl⁻ sangat tinggi (puluhan ribu hingga &gt;150.000 mg/L).</li>
 <li>Pengenceran bertingkat besar (misal 1:500 atau 1:1000) wajib dikerjakan secara akurat memakai neraca analitik atau labu ukur kelas A untuk menjaga kesalahan relatif rendah.</li>
 <li>Metode potensiometrik otomatis dengan elektroda Ag lebih unggul dibanding Mohr pada brine pekat karena kebal terhadap warna kuning minyak dan ion besi/sulfida.</li>
-<li>Sumber: ASTM D512; praktik pengujian air formasi industri.</li>
+<li>Sumber: API RP 45 (Recommended Practice for Analysis of Oilfield Waters); ASTM D512.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <ul>
@@ -3414,7 +3414,7 @@
 </ul>
 <h4>Contoh &amp; latihan</h4>
 <ul>
-<li>1,00 mL air formasi diencerkan menjadi 1000 mL; alikuot 100 mL dititrasi 0,0500 M AgNO3 membutuhkan 18,40 mL (0,920 mmol) → dalam 1,00 mL sampel asli = 9,20 mmol Cl⁻ = 326.140 mg/L (salinitas sangat tinggi — indikasi perlu cek presisi pengenceran).</li>
+<li>1,00 mL air formasi diencerkan menjadi 1000 mL; alikuot 100 mL dititrasi 0,0500 M AgNO3 membutuhkan 10,00 mL (0,500 mmol) → dalam 1,00 mL sampel asli = 5,00 mmol Cl⁻ = 177.250 mg/L (~292 g/L NaCl, realistis di bawah batas jenuh ~360 g/L pada suhu kamar).</li>
 <li>Latihan: rancang dua tahap pengenceran yang meminimalkan ketidakpastian pipet untuk sampel brine berkadar ~100.000 mg Cl⁻/L.</li>
 </ul>
 <h4>Batas Cakupan</h4>
@@ -3705,7 +3705,7 @@
 <li>Limbah perak (Ag⁺ sisa) dapat diendapkan sempurna dengan NaCl berlebih menjadi AgCl padat yang disaring, dicuci, dan disimpan untuk pemulihan logam.</li>
 <li>Pemulihan Ag⁰ di laboratorium pendidikan dapat dilakukan dengan mereduksi AgCl dalam suasana basa (atau suspensi asam + serbuk seng/besi).</li>
 <li>Limbah Cr(VI) dapat direduksi terlebih dahulu oleh agen pereduksi berizin (seperti Na2S2O5/bisulfit dalam suasana asam) menjadi Cr(III) yang jauh lebih rendah toksisitasnya sebelum pengendapan hidroksida atau diserahkan ke pengolah B3.</li>
-<li>Sumber: prinsip pengelolaan limbah laboratorium kimia hijau (Prudent Practices).</li>
+<li>Sumber: Prudent Practices in the Laboratory: Handling and Management of Chemical Hazards (National Academies Press, 2011).</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <ul>
