@@ -1039,7 +1039,7 @@
   <p><strong>Catatan:</strong> Konteks Bab 9.E — Ringkasan tanda uji orde nol pada <em>Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu kemiringan konstan, $t_{1/2} \propto [A]_0$, dan waktu habis berhingga.</p>
+  <p>Pembaca mampu mengidentifikasi ciri data reaksi orde nol lewat kemiringan konstan, hubungan $t_{1/2} \propto [A]_0$, dan waktu habis berhingga.</p>
   <h4>Poin bahasan</h4>
   <p>Aspek utama Ringkasan tanda uji orde nol: Tiga identitas utama untuk mengenali data orde nol. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1503,7 +1503,7 @@
   <p><strong>Catatan:</strong> Konteks Bab 13.E — Ringkasan pola kinetika gabungan pada <em>Model Transfer Termal dan Reaksi Kimia: Pendinginan, Campuran, dan Kinetika</em>.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu pemetaan skema $\to$ perilaku $[A], [B], [C]$ di $t \to \infty$.</p>
+  <p>Pembaca mampu memetakan skema reaksi seri, reversibel, dan paralel terhadap profil perilaku $[A], [B], [C]$ saat $t \to \infty$.</p>
   <h4>Poin bahasan</h4>
   <p>Aspek utama Ringkasan pola kinetika gabungan: Membedakan ciri kurva seri, reversibel, dan paralel. Rujukan bab: [S3] Ch. 17.</p>
   <h4>Definisi &amp; notasi</h4>
@@ -1835,7 +1835,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada reaksi autokatalitik, laju memuncak tepat saat $y = M/2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus kunci: $\frac{dy}{dt} = k y\left(1 - rac{y}{M}ight)$.</p>
+  <p>Rumus kunci: $\frac{dy}{dt} = k y\left(1 - \frac{y}{M}\right)$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $M=4,0$ M dan $k=0,2$/mnt, laju reaksi memuncak di $y=2,0$ M sebesar $y'=0,2(2)(0,5)=0,20$ M/mnt. Latihan: Tunjukkan kesamaan bentuknya dengan model populasi logistik.</p>
   <h4>Batas Cakupan</h4>
