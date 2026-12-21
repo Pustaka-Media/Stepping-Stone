@@ -24,11 +24,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan KVL untuk menyusun persamaan diferensial loop tertutup.</p>
   <h4>Poin bahasan</h4>
-  <p>Jumlah aljabar jatuh tegangan komponen sama dengan tegangan sumber $v_s(t)$. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
+  <p>Jumlah aljabar jatuh tegangan komponen sama dengan tegangan sumber $v_s(t)$. Rujukan: [S1] Ch. 2.4 (KVL).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>KVL menyatakan $\sum v_k = 0$ sepanjang satu lintasan tertutup pada setiap saat $t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen terkait hukum kirchhoff tegangan (kvl). 2) Terapkan relasi utama $v_R(t) + v_L(t) + v_C(t) = v_s(t)$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
+  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen. 2) Terapkan relasi utama $v_R(t) + v_L(t) + v_C(t) = v_s(t)$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada loop RLC seri dengan $v_s=10$ V saat $v_R=4$ V dan $v_C=3$ V, tegangan induktor sesaat adalah $v_L = 10-4-3 = 3$ V. Latihan: Tentukan $v_L$ saat $v_R=6$ V dan $v_C=7$ V.</p>
   <h4>Batas Cakupan</h4>
@@ -46,11 +46,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menerapkan KCL untuk memodelkan rangkaian paralel.</p>
   <h4>Poin bahasan</h4>
-  <p>Aturan kekekalan muatan pada simpul rangkaian. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
+  <p>Aturan kekekalan muatan pada simpul rangkaian. Rujukan: [S1] Ch. 2.4 (KCL).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah arus masuk simpul sama dengan jumlah arus keluar simpul.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen terkait hukum kirchhoff arus (kcl). 2) Terapkan relasi utama $\sum i_{\text{masuk}}(t) = \sum i_{\text{keluar}}(t)$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
+  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen. 2) Terapkan relasi utama $\sum i_{\text{masuk}}(t) = \sum i_{\text{keluar}}(t)$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada simpul RLC paralel dengan arus sumber $i_s=2$ A, bila $i_R=0,8$ A dan $i_L=0,7$ A, arus ke kapasitor adalah $i_C = 0,5$ A. Latihan: Tentukan $i_C$ bila $i_R=1,2$ A dan $i_L=1,0$ A.</p>
   <h4>Batas Cakupan</h4>
@@ -68,11 +68,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menuliskan hubungan diferensial dan integral untuk R, L, dan C.</p>
   <h4>Poin bahasan</h4>
-  <p>Persamaan konstitutif R, L, dan C. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
+  <p>Persamaan konstitutif R, L, dan C. Rujukan: [S1] Ch. 2.2 &amp; Ch. 6.2–6.4.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Resistor bersifat aljabar ($v=Ri$), induktor menyimpan energi magnetik ($v=L\,di/dt$), dan kapasitor menyimpan energi listrik ($i=C\,dv/dt$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen terkait hubungan arus-tegangan resistor, induktor, kapasitor. 2) Terapkan relasi utama $v_R = Ri, \quad v_L = L\frac{di}{dt}, \quad i_C = C\frac{dv}{dt}$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
+  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen. 2) Terapkan relasi utama $v_R = Ri, \quad v_L = L\frac{di}{dt}, \quad i_C = C\frac{dv}{dt}$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $L=0,5$ H dengan laju arus $di/dt = 4$ A/s, tegangan induktor $v_L = 0,5 \times 4 = 2$ V. Latihan: Hitung $i_C$ untuk $C=50\,\mu$F jika $dv/dt = 100$ V/s.</p>
   <h4>Batas Cakupan</h4>
@@ -90,11 +90,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung energi tersimpan serta memeriksa kontinuitas arus L dan tegangan C.</p>
   <h4>Poin bahasan</h4>
-  <p>Perhitungan energi magnetik dan listrik sesaat. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
+  <p>Perhitungan energi magnetik dan listrik sesaat. Rujukan: [S1] Ch. 6.2 &amp; Ch. 6.4 (energi).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Energi tidak dapat meloncat seketika pada daya berhingga sehingga $i_L(0^+)=i_L(0^-)$ dan $v_C(0^+)=v_C(0^-)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen terkait energi tersimpan di l dan c. 2) Terapkan relasi utama $w_L = \frac{1}{2} L i^2, \qquad w_C = \frac{1}{2} C v^2$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
+  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen. 2) Terapkan relasi utama $w_L = \frac{1}{2} L i^2, \qquad w_C = \frac{1}{2} C v^2$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $L=0,5$ H dan $i=2$ A, energi induktor $w_L = 0,5(0,5)(4) = 1,0$ J. Latihan: Hitung $w_C$ saat $C=50\,\mu$F dan $v=10$ V.</p>
   <h4>Batas Cakupan</h4>
@@ -112,11 +112,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghubungkan parameter $(L,R,1/C)$ ke $(m,c,k)$.</p>
   <h4>Poin bahasan</h4>
-  <p>Pemetaan satu-ke-satu antara RLC dan osilator mekanik. Rujukan bab: [S1] Ch. 1–2, [S2] Ch. 3.7.</p>
+  <p>Pemetaan satu-ke-satu antara RLC dan osilator mekanik. Rujukan: [S2] Ch. 3.7 (analogi mekanik-listrik).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Persamaan $Lq'' + Rq' + q/C = v_s$ identik secara matematis dengan $mx'' + cx' + kx = F(t)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi loop atau simpul acuan dan polaritas tegangan/arus komponen terkait analogi mekanik pegas-massa-peredam. 2) Terapkan relasi utama $L \leftrightarrow m, \quad R \leftrightarrow c, \quad \frac{1}{C} \leftrightarrow k, \quad q \leftrightarrow x$. 3) Substitusi hukum konstitutif elemen $R, L, C$ dalam satuan SI. 4) Pisahkan suku sumber di ruas kanan dan periksa keseimbangan dimensi.</p>
+  <p>1) Tuliskan persamaan gerak Newton sistem pegas-massa-peredam $mx'' + cx' + kx = F(t)$. 2) Cocokkan koefisien dengan PD RLC seri $Lq'' + Rq' + q/C = v_s(t)$. 3) Gunakan pemetaan $L \leftrightarrow m, R \leftrightarrow c, 1/C \leftrightarrow k, q \leftrightarrow x$. 4) Uji kesetaraan satuan gaya-tegangan serta energi kinetik-magnetik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Rangkaian $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F analog dengan $m=0,5$ kg, $c=100$ N·s/m, dan $k=20.000$ N/m. Latihan: Tentukan nilai analog $k$ jika $C=100\,\mu$F.</p>
   <h4>Batas Cakupan</h4>
@@ -144,7 +144,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tegangan kapasitor meluruh secara eksponensial dari $V_0$ menuju nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan hambatan ekuivalen $R_{\text{th}}$ dan kapasitansi $C$ setelah sakelar berpindah terkait pd pengosongan kapasitor. 2) Terapkan relasi utama $v(t) = V_0 e^{-t/(RC)}, \qquad \tau = RC$. 3) Hitung konstanta waktu $\tau = RC$ serta kondisi awal $v_C(0^+)$ dan nilai mantap $v_C(\infty)$. 4) Susun solusi lengkap dan uji batas $t=0^+$ maupun $t\to\infty$.</p>
+  <p>1) Tentukan hambatan ekuivalen $R_{\text{th}}$ dan kapasitansi $C$ setelah sakelar berpindah. 2) Terapkan relasi utama $v(t) = V_0 e^{-t/(RC)}, \qquad \tau = RC$. 3) Hitung konstanta waktu $\tau = RC$ serta kondisi awal $v_C(0^+)$ dan nilai mantap $v_C(\infty)$. 4) Susun solusi lengkap dan uji batas $t=0^+$ maupun $t\to\infty$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $R=10$ k$\Omega$ dan $C=100\,\mu$F, $\tau=1,0$ s. Jika $V_0=10$ V, pada $t=1$ s diperoleh $v(1)=10e^{-1} \approx 3,68$ V. Latihan: Hitung $v(2)$.</p>
   <h4>Batas Cakupan</h4>
@@ -166,7 +166,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Solusi total menggabungkan nilai tunak $V_s$ dan peluruhan transien $(V_0-V_s)e^{-t/\tau}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan hambatan ekuivalen $R_{\text{th}}$ dan kapasitansi $C$ setelah sakelar berpindah terkait respons langkah pengisian rc. 2) Terapkan relasi utama $v(t) = V_s + (V_0 - V_s)e^{-t/\tau}$. 3) Hitung konstanta waktu $\tau = RC$ serta kondisi awal $v_C(0^+)$ dan nilai mantap $v_C(\infty)$. 4) Susun solusi lengkap dan uji batas $t=0^+$ maupun $t\to\infty$.</p>
+  <p>1) Tentukan hambatan ekuivalen $R_{\text{th}}$ dan kapasitansi $C$ setelah sakelar berpindah. 2) Terapkan relasi utama $v(t) = V_s + (V_0 - V_s)e^{-t/\tau}$. 3) Hitung konstanta waktu $\tau = RC$ serta kondisi awal $v_C(0^+)$ dan nilai mantap $v_C(\infty)$. 4) Susun solusi lengkap dan uji batas $t=0^+$ maupun $t\to\infty$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $V_s=10$ V, $V_0=0$, dan $\tau=1$ s, pada $t=1$ s tegangan mencapai $v(1)=10(1-e^{-1}) \approx 6,32$ V. Latihan: Hitung kapan $v(t)=9$ V.</p>
   <h4>Batas Cakupan</h4>
@@ -188,7 +188,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Arus tertinggi terjadi tepat di $t=0^+$ saat kapasitor kosong seperti hubung singkat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan hambatan ekuivalen $R_{\text{th}}$ dan kapasitansi $C$ setelah sakelar berpindah terkait arus transien selama pengisian. 2) Terapkan relasi utama $i(t) = \frac{V_s - V_0}{R} e^{-t/\tau}$. 3) Hitung konstanta waktu $\tau = RC$ serta kondisi awal $v_C(0^+)$ dan nilai mantap $v_C(\infty)$. 4) Susun solusi lengkap dan uji batas $t=0^+$ maupun $t\to\infty$.</p>
+  <p>1) Tentukan hambatan ekuivalen $R_{\text{th}}$ dan kapasitansi $C$ setelah sakelar berpindah. 2) Terapkan relasi utama $i(t) = \frac{V_s - V_0}{R} e^{-t/\tau}$. 3) Hitung konstanta waktu $\tau = RC$ serta kondisi awal $v_C(0^+)$ dan nilai mantap $v_C(\infty)$. 4) Susun solusi lengkap dan uji batas $t=0^+$ maupun $t\to\infty$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saat $V_s=10$ V, $V_0=0$, $R=10$ k$\Omega$, arus awal $i(0^+)=1$ mA lalu turun menjadi 0,368 mA di $t=1$ s. Latihan: Hitung $i(5)$.</p>
   <h4>Batas Cakupan</h4>
@@ -210,7 +210,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $t=5\tau$, nilai $e^{-5} \approx 0,0067$ sehingga respons telah mencapai 99,3% nilai tunak.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan hambatan ekuivalen $R_{\text{th}}$ dan kapasitansi $C$ setelah sakelar berpindah terkait aturan praktis $5\tau$. 2) Terapkan relasi utama $1 - e^{-5} \approx 0,9933 \; (99,3\%)$. 3) Hitung konstanta waktu $\tau = RC$ serta kondisi awal $v_C(0^+)$ dan nilai mantap $v_C(\infty)$. 4) Susun solusi lengkap dan uji batas $t=0^+$ maupun $t\to\infty$.</p>
+  <p>1) Hitung konstanta waktu $\tau = RC$ pada rangkaian RC aktif. 2) Evaluasi kelipatan waktu $t = n\tau$ untuk $n = 1, 2, 3, 4, 5$. 3) Bandingkan faktor peluruhan $e^{-n}$ terhadap target kesalahan tunak ($0{,}67\%$ pada $5\tau$). 4) Nyatakan kondisi mantap praktis tercapai saat $t \ge 5\tau$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $\tau=1$ s, transien dianggap selesai pada $t=5$ s ($v(5) \approx 9,93$ V). Latihan: Hitung waktu <em>settling</em> 99,3% bila $R=2$ k$\Omega$ dan $C=47\,\mu$F.</p>
   <h4>Batas Cakupan</h4>
@@ -232,7 +232,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Total energi disipasi resistor $\int_0^\infty i^2 R\,dt$ selalu sama dengan $\frac{1}{2}CV_s^2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan hambatan ekuivalen $R_{\text{th}}$ dan kapasitansi $C$ setelah sakelar berpindah terkait daya terdisipasi di resistor. 2) Terapkan relasi utama $W_R = \int_0^\infty \frac{V_s^2}{R} e^{-2t/RC}\,dt = \frac{1}{2} C V_s^2$. 3) Hitung konstanta waktu $\tau = RC$ serta kondisi awal $v_C(0^+)$ dan nilai mantap $v_C(\infty)$. 4) Susun solusi lengkap dan uji batas $t=0^+$ maupun $t\to\infty$.</p>
+  <p>1) Tuliskan arus transien pengosongan/pengisian RC $i(t) = (V_0/R)e^{-t/\tau}$. 2) Kuadratkan arus untuk memperoleh daya sesaat $p_R(t) = i(t)^2 R$. 3) Integrasikan daya dari nol hingga tak hingga $W_R = \int_0^\infty i(t)^2 R\,dt$. 4) Verifikasi $W_R = \frac{1}{2}CV_0^2$ sebagai bukti kekekalan energi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $C=100\,\mu$F dan $V_s=10$ V, energi tersimpan 5 mJ dan energi hilang panas di $R$ juga 5 mJ (efisiensi pengisian 50%). Latihan: Cek apakah nilai $R$ mengubah total panas.</p>
   <h4>Batas Cakupan</h4>
@@ -260,7 +260,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Arus meluruh eksponensial mengikuti konstanta waktu $\tau = L/R$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$ terkait pd peluruhan arus induktor. 2) Terapkan relasi utama $i(t) = I_0 e^{-t/(L/R)}, \qquad \tau = \frac{L}{R}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
+  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$. 2) Terapkan relasi utama $i(t) = I_0 e^{-t/(L/R)}, \qquad \tau = \frac{L}{R}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $R=50\,\Omega$ dan $L=2$ H, $\tau = 0,04$ s. Jika $I_0=2$ A, pada $t=0,04$ s arus turun ke $0,736$ A. Latihan: Hitung $i(0,12)$ s.</p>
   <h4>Batas Cakupan</h4>
@@ -282,7 +282,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Induktor bertindak sebagai <em>open circuit</em> di $t=0^+$ dan <em>short circuit</em> di $t \to \infty$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$ terkait respons langkah rl. 2) Terapkan relasi utama $i(t) = \frac{V_s}{R} + \left(I_0 - \frac{V_s}{R}\right) e^{-t/\tau}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
+  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$. 2) Terapkan relasi utama $i(t) = \frac{V_s}{R} + \left(I_0 - \frac{V_s}{R}\right) e^{-t/\tau}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $V_s=10$ V, $R=50\,\Omega$, $L=2$ H ($I_0=0$), arus tunaknya $0,2$ A dan pada $t=0,04$ s mencapai $0,126$ A. Latihan: Hitung waktu mencapai $0,18$ A.</p>
   <h4>Batas Cakupan</h4>
@@ -304,7 +304,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Saat arus mendekati tunak, laju perubahan $di/dt \to 0$ sehingga $v_L(t) \to 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$ terkait tegangan induktor selama transien. 2) Terapkan relasi utama $v_L(t) = (V_s - I_0 R) e^{-t/\tau}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
+  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$. 2) Terapkan relasi utama $v_L(t) = (V_s - I_0 R) e^{-t/\tau}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $V_s=10$ V dan $I_0=0$, $v_L(0^+)=10$ V lalu di $t=0,04$ s turun ke $3,68$ V. Latihan: Hitung $v_L$ jika sakelar dibuka mendadak.</p>
   <h4>Batas Cakupan</h4>
@@ -326,7 +326,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Memperbesar $R$ <em>memperlambat</em> transien RC ($\tau=RC$) tetapi <em>mempercepat</em> transien RL ($\tau=L/R$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$ terkait perbandingan $\tau$ rc vs rl. 2) Terapkan relasi utama $\tau_{RC} = RC \;\text{vs}\; \tau_{RL} = \frac{L}{R}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
+  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$. 2) Terapkan relasi utama $\tau_{RC} = RC \;\text{vs}\; \tau_{RL} = \frac{L}{R}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika $R$ digandakan dari $50\,\Omega$ ke $100\,\Omega$, $\tau_{RL}$ turun separuh dari $0,04$ s ke $0,02$ s, sementara $\tau_{RC}$ justru naik dua kali lipat. Latihan: Hitung rasio $5\tau_{RC}/5\tau_{RL}$ untuk data Bab 2 dan 3.</p>
   <h4>Batas Cakupan</h4>
@@ -348,7 +348,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hampir semua rangkaian orde satu majemuk dapat disederhanakan memakai $R_{th}$ sehingga $\tau = R_{th}C$ atau $L/R_{th}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$ terkait rangkaian rc/rl setara thevenin. 2) Terapkan relasi utama $\tau = R_{\text{th}} C \quad \text{atau} \quad \tau = \frac{L}{R_{\text{th}}}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
+  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$. 2) Terapkan relasi utama $\tau = R_{\text{th}} C \quad \text{atau} \quad \tau = \frac{L}{R_{\text{th}}}$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dua resistor $10$ k$\Omega$ paralel menghasilkan $R_{th}=5$ k$\Omega$, memangkas $\tau$ dengan $C=100\,\mu$F menjadi $0,5$ s. Latihan: Tentukan $\tau$ bila dua resistor tersebut diserikan.</p>
   <h4>Batas Cakupan</h4>
@@ -370,7 +370,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kontinuitas variabel keadaan menghubungkan solusi tahap pertama dan tahap kedua.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan induktansi $L$, hambatan ekuivalen $R_{\text{th}}$, dan arus awal $i_L(0^+)$ terkait contoh sakelar dua tahap. 2) Terapkan relasi utama $x(t_1^+) = x(t_1^-)$. 3) Hitung konstanta waktu $\tau = L/R$ serta nilai mantap $i_L(\infty)$. 4) Verifikasi kontinuitas arus induktor dan periksa energi magnetik tersimpan.</p>
+  <p>1) Tentukan konfigurasi rangkaian dan konstanta waktu tahap pertama $\tau_1$ pada $0 \le t < t_1$. 2) Evaluasi keadaan akhir tahap pertama ($v_C(t_1^-)$ atau $i_L(t_1^-)$) sebagai syarat awal tahap kedua. 3) Hitung konstanta waktu baru $\tau_2$ setelah sakelar berpindah kedua kali. 4) Sambungkan kedua kurva eksponensial secara kontinu di $t = t_1$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika kapasitor mengisi selama 1 s hingga $v(1)=6,32$ V lalu disambung ke resistor pengosongan baru, maka $v(t)=6,32e^{-(t-1)/\tau_2}$ untuk $t \ge 1$. Latihan: Hitung $v(2)$ bila $\tau_2=0,5$ s.</p>
   <h4>Batas Cakupan</h4>
@@ -398,7 +398,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Persamaan karakteristik RLC seri selalu $Ls^2 + Rs + 1/C = 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial terkait penurunan pd dalam arus dan muatan. 2) Terapkan relasi utama $L\frac{d^2 i}{dt^2} + R\frac{di}{dt} + \frac{1}{C} i = \frac{dv_s}{dt}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $L\frac{d^2 i}{dt^2} + R\frac{di}{dt} + \frac{1}{C} i = \frac{dv_s}{dt}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F, persamaan menjadi $i'' + 200i' + 40.000i = 0$ (tanpa sumber). Latihan: Tulis bentuk PD dalam tegangan kapasitor $v_C(t)$.</p>
   <h4>Batas Cakupan</h4>
@@ -420,7 +420,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Akar karakteristik ditentukan langsung oleh perbandingan $\alpha$ terhadap $\omega_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial terkait faktor redaman $\alpha$ dan frekuensi alami $\omega_0$. 2) Terapkan relasi utama $s_{1,2} = -\alpha \pm \sqrt{\alpha^2 - \omega_0^2}, \quad \alpha = \frac{R}{2L}, \; \omega_0 = \frac{1}{\sqrt{LC}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $s_{1,2} = -\alpha \pm \sqrt{\alpha^2 - \omega_0^2}, \quad \alpha = \frac{R}{2L}, \; \omega_0 = \frac{1}{\sqrt{LC}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama ($R=100, L=0,5, C=50\,\mu$F): $\alpha=100$ rad/s dan $\omega_0=200$ rad/s. Latihan: Tentukan nilai $\alpha$ bila $R$ naik menjadi $250\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -442,7 +442,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio redaman memadatkan tiga parameter komponen ke satu angka tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial terkait rasio redaman tak berdimensi $\zeta$. 2) Terapkan relasi utama $\zeta = \frac{\alpha}{\omega_0} = \frac{R}{2}\sqrt{\frac{C}{L}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $\zeta = \frac{\alpha}{\omega_0} = \frac{R}{2}\sqrt{\frac{C}{L}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama, $\zeta = 100/200 = 0,50$ (berosilasi meluruh). Latihan: Hitung $\zeta$ bila $R=200\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -464,7 +464,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Resistansi kritis adalah batas tercepat kembali ke tunak tanpa osilasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial terkait resistansi kritis $r_{\text{kritis}}$. 2) Terapkan relasi utama $R_{\text{kritis}} = 2\sqrt{\frac{L}{C}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $R_{\text{kritis}} = 2\sqrt{\frac{L}{C}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $L=0,5$ H dan $C=50\,\mu$F, $R_{\text{kritis}} = 2\sqrt{10.000} = 200\,\Omega$. Latihan: Tentukan jenis redaman saat $R=180\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -486,7 +486,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Seluruh elemen pasif positif menghasilkan $\operatorname{Re}(s) \lt 0$ sehingga rangkaian stabil asimtotik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial terkait akar karakteristik pada bidang kompleks. 2) Terapkan relasi utama $\text{Stabil pasif} \iff \operatorname{Re}(s_{1,2}) \lt 0$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $\text{Stabil pasif} \iff \operatorname{Re}(s_{1,2}) \lt 0$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama, $s_{1,2} = -100 \pm j173,21$ rad/s di kuadran kiri bidang-$s$. Latihan: Tentukan letak akar bila $R=250\,\Omega$ ($s_1=-100, s_2=-400$).</p>
   <h4>Batas Cakupan</h4>
@@ -630,7 +630,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Karena PD bersifat linier, superposisi respons alami dan paksa menghasilkan solusi lengkap.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan solusi partikular dari bentuk fungsi paksa sumber tegangan atau arus terkait dekomposisi respons total. 2) Terapkan relasi utama $x(t) = x_{\text{alami}}(t) + x_{\text{paksa}}(t)$. 3) Gabungkan respons alami (homogen) dengan respons paksa (partikular) membentuk solusi total. 4) Terapkan syarat awal pada solusi total, bukan hanya pada respons alami.</p>
+  <p>1) Tentukan solusi partikular dari bentuk fungsi paksa sumber tegangan atau arus. 2) Terapkan relasi utama $x(t) = x_{\text{alami}}(t) + x_{\text{paksa}}(t)$. 3) Gabungkan respons alami (homogen) dengan respons paksa (partikular) membentuk solusi total. 4) Terapkan syarat awal pada solusi total, bukan hanya pada respons alami.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada step RLC seri $V_s=10$ V, $v_C(t) = 10 + e^{-\alpha t}(B_1\cos\omega_d t + B_2\sin\omega_d t)$. Latihan: Pastikan nilai tunak $v_C(\infty)=10$ V.</p>
   <h4>Batas Cakupan</h4>
@@ -652,7 +652,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $\zeta \lt 1$, tegangan kapasitor dapat melampaui tegangan sumber $V_s$ sementara.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan solusi partikular dari bentuk fungsi paksa sumber tegangan atau arus terkait respons langkah dc pada rlc seri. 2) Terapkan relasi utama $\%OS = 100\, e^{-\pi \zeta / \sqrt{1-\zeta^2}}$. 3) Gabungkan respons alami (homogen) dengan respons paksa (partikular) membentuk solusi total. 4) Terapkan syarat awal pada solusi total, bukan hanya pada respons alami.</p>
+  <p>1) Tentukan solusi partikular dari bentuk fungsi paksa sumber tegangan atau arus. 2) Terapkan relasi utama $\%OS = 100\, e^{-\pi \zeta / \sqrt{1-\zeta^2}}$. 3) Gabungkan respons alami (homogen) dengan respons paksa (partikular) membentuk solusi total. 4) Terapkan syarat awal pada solusi total, bukan hanya pada respons alami.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama ($\zeta=0,50$), persen <em>overshoot</em> adalah $100\,e^{-\pi(0,5)/\sqrt{0,75}} \approx 16,3\%$ (puncak $\approx 11,63$ V untuk sumber 10 V). Latihan: Hitung puncak jika $\zeta=0,2$.</p>
   <h4>Batas Cakupan</h4>
@@ -674,7 +674,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah transien meluruh, seluruh arus dan tegangan berosilasi tepat pada frekuensi sumber $\omega$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan solusi partikular dari bentuk fungsi paksa sumber tegangan atau arus terkait respons terhadap eksitasi sinusoidal. 2) Terapkan relasi utama $I_m = \frac{V_m}{\sqrt{R^2 + (\omega L - 1/(\omega C))^2}}$. 3) Gabungkan respons alami (homogen) dengan respons paksa (partikular) membentuk solusi total. 4) Terapkan syarat awal pada solusi total, bukan hanya pada respons alami.</p>
+  <p>1) Nyatakan sumber eksitasi sinusoidal $v_s(t) = V_m\cos(\omega t)$ pada frekuensi sudut tetap $\omega$. 2) Gunakan metode koefisien tak tentu atau fasor untuk memperoleh solusi partikular $x_p(t) = A\cos\omega t + B\sin\omega t$. 3) Hitung amplitudo tunak dan sudut fasa relatif terhadap sumber. 4) Abaikan suku transien homogen yang telah meluruh pada kondisi tunak ($t \gg 5/\alpha$).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama dengan sumber $V_m=10$ V di $\omega=200$ rad/s ($\omega L = 100, 1/\omega C = 100$), arus tunak $I_m = 10/100 = 0,1$ A. Latihan: Hitung $I_m$ bila $\omega=400$ rad/s.</p>
   <h4>Batas Cakupan</h4>
@@ -696,7 +696,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Tanda reaktansi bersih $X = \omega L - 1/(\omega C)$ menentukan apakah arus mendahului atau tertinggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan solusi partikular dari bentuk fungsi paksa sumber tegangan atau arus terkait beda fasa antara tegangan dan arus. 2) Terapkan relasi utama $\theta = \arctan\left(\frac{\omega L - 1/(\omega C)}{R}\right)$. 3) Gabungkan respons alami (homogen) dengan respons paksa (partikular) membentuk solusi total. 4) Terapkan syarat awal pada solusi total, bukan hanya pada respons alami.</p>
+  <p>1) Hitung beda fasa $\varphi = \arctan\bigl((X_L - X_C)/R\bigr)$ pada frekuensi kerja $\omega$. 2) Bandingkan tanda $\varphi$ untuk menentukan sifat rangkaian (induktif bila $X_L > X_C$, kapasitif bila $X_C > X_L$). 3) Ubah nilai $\varphi$ ke derajat dan cek keterlambatan arus terhadap tegangan. 4) Gunakan hubungan $\omega = \omega_0$ sebagai titik acuan fasa nol derajat.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $\omega=400$ rad/s ($X_L=200, X_C=50$), $\theta = \arctan(150/100) \approx 56,3^\circ$ (bersifat induktif). Latihan: Hitung $\theta$ di $\omega=100$ rad/s.</p>
   <h4>Batas Cakupan</h4>
@@ -718,7 +718,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk sinyal masukan rumit, domain Laplace mengubah PD menjadi aljabar rasional.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan solusi partikular dari bentuk fungsi paksa sumber tegangan atau arus terkait respons impuls dan pengantar laplace. 2) Terapkan relasi utama $Z(s) = R + sL + \frac{1}{sC}$. 3) Gabungkan respons alami (homogen) dengan respons paksa (partikular) membentuk solusi total. 4) Terapkan syarat awal pada solusi total, bukan hanya pada respons alami.</p>
+  <p>1) Tentukan solusi partikular dari bentuk fungsi paksa sumber tegangan atau arus. 2) Terapkan relasi utama $Z(s) = R + sL + \frac{1}{sC}$. 3) Gabungkan respons alami (homogen) dengan respons paksa (partikular) membentuk solusi total. 4) Terapkan syarat awal pada solusi total, bukan hanya pada respons alami.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama, $Z(s) = 100 + 0,5s + 20.000/s$. Kutub dari $sZ(s)=0$ tepat memberi $-100 \pm j173,2$ rad/s! Latihan: Cek kesamaan dengan Bab 4.E.</p>
   <h4>Batas Cakupan</h4>
@@ -746,7 +746,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Notasi $j = \sqrt{-1}$ dipakai di teknik elektro agar tidak tertukar dengan arus $i$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$ terkait impedansi r, l, dan c. 2) Terapkan relasi utama $Z = R + j\left(\omega L - \frac{1}{\omega C}\right)$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
+  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$. 2) Terapkan relasi utama $Z = R + j\left(\omega L - \frac{1}{\omega C}\right)$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $\omega=200$ rad/s kasus utama: $Z_L=j100\,\Omega$, $Z_C=-j100\,\Omega$, sehingga $Z = 100+j0\,\Omega$. Latihan: Tulis $Z$ dalam bentuk polar di $\omega=400$ rad/s.</p>
   <h4>Batas Cakupan</h4>
@@ -768,7 +768,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Magnitudo $|Z|$ menentukan besarnya amplitudo arus $I_m = V_m / |Z|$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$ terkait magnitudo dan sudut impedansi. 2) Terapkan relasi utama $|Z| = \sqrt{R^2 + X^2}, \qquad \theta = \operatorname{atan2}(X, R)$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
+  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$. 2) Terapkan relasi utama $|Z| = \sqrt{R^2 + X^2}, \qquad \theta = \operatorname{atan2}(X, R)$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Di $\omega=400$ rad/s ($R=100, X=150$), $|Z| = \sqrt{10.000+22.500} \approx 180,28\,\Omega$. Latihan: Hitung arus puncak $I_m$ untuk $V_m=10$ V.</p>
   <h4>Batas Cakupan</h4>
@@ -790,7 +790,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Karena $\mathbf{V}_L$ dan $\mathbf{V}_C$ berlawanan arah ($180^\circ$), keduanya saling meniadakan pada resonansi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$ terkait diagram fasor tegangan seri. 2) Terapkan relasi utama $V_s = \sqrt{V_R^2 + (V_L - V_C)^2}$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
+  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$. 2) Terapkan relasi utama $V_s = \sqrt{V_R^2 + (V_L - V_C)^2}$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bila $V_R=10$ V, $V_L=100$ V, dan $V_C=100$ V (resonansi $Q=10$), tegangan total tetap $V_s = 10$ V! Latihan: Jelaskan bahaya isolasi saat $Q$ tinggi.</p>
   <h4>Batas Cakupan</h4>
@@ -812,7 +812,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Konduktansi $G=1/R$ dan suseptansi $B=\omega C - 1/(\omega L)$ dijumlahkan langsung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$ terkait admitansi untuk rangkaian paralel. 2) Terapkan relasi utama $Y = \frac{1}{R} + j\left(\omega C - \frac{1}{\omega L}\right)$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
+  <p>1) Ubah setiap cabang paralel menjadi konduktansi $G = 1/R$ dan suseptansi $B_L = -1/(\omega L)$, $B_C = \omega C$. 2) Jumlahkan admitansi kompleks cabang $Y(j\omega) = G + j(B_C - |B_L|)$. 3) Hitung magnitudo $|Y|$ dan sudut fasa $\angle Y$. 4) Tentukan arus total sumber memakai $I = Y V$ atau impedansi ekuivalen $Z = 1/Y$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk paralel $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F di $\omega=200$: $Y = 0,01 + j(0,01 - 0,01) = 0,01$ S. Latihan: Tulis $|Y|$ di $\omega=100$ rad/s.</p>
   <h4>Batas Cakupan</h4>
@@ -834,7 +834,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hanya resistor yang menyerap daya rata-rata; L dan C hanya menyimpan lalu mengembalikan energi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$ terkait daya rata-rata dan faktor daya. 2) Terapkan relasi utama $P = \frac{1}{2} V_m I_m \cos\theta = \frac{1}{2} I_m^2 R$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
+  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$. 2) Terapkan relasi utama $P = \frac{1}{2} V_m I_m \cos\theta = \frac{1}{2} I_m^2 R$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada resonansi seri kasus utama ($V_m=10, R=100, \cos\theta=1$), daya serap maksimum adalah $P = 0,50$ W. Latihan: Hitung daya pada $\omega=400$ rad/s.</p>
   <h4>Batas Cakupan</h4>
@@ -856,7 +856,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pembagi tegangan menghasilkan langsung fungsi transfer $H(\omega)$ filter pasif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$ terkait pembagian tegangan kompleks. 2) Terapkan relasi utama $H(\omega) = \frac{\mathbf{V}_{\text{out}}}{\mathbf{V}_s} = \frac{Z_{\text{out}}}{Z_{\text{total}}}$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
+  <p>1) Ubah sumber sinusoidal ke bentuk fasor dan ganti $L\to j\omega L$, $C\to 1/(j\omega C)$. 2) Terapkan relasi utama $H(\omega) = \frac{\mathbf{V}_{\text{out}}}{\mathbf{V}_s} = \frac{Z_{\text{out}}}{Z_{\text{total}}}$. 3) Hitung impedansi kompleks $Z(j\omega) = R + j(X_L - X_C)$ beserta magnitudo dan sudut fasa. 4) Konversi kembali fasor arus/tegangan ke domain waktu dengan satuan konsisten.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk keluaran pada R di resonansi, $H(\omega_0) = R/R = 1$ (penguatan 0 dB). Latihan: Tulis $H(\omega)$ untuk keluaran tegangan kapasitor.</p>
   <h4>Batas Cakupan</h4>
@@ -884,7 +884,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Nilai RMS menyatakan tegangan DC setara yang menghasilkan panas sama pada resistor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung nilai efektif $I_{\text{rms}}$ dan $V_{\text{rms}}$ dari amplitudo puncak terkait nilai rms dan puncak. 2) Terapkan relasi utama $V_{\text{rms}} = \frac{V_m}{\sqrt{2}}$. 3) Tentukan faktor daya $\cos\varphi$ dari sudut fasa impedansi $Z(j\omega)$. 4) Hitung daya nyata $P$, reaktif $Q$, semu $S$, lalu cek segitiga daya $S^2=P^2+Q^2$.</p>
+  <p>1) Hitung nilai efektif $I_{\text{rms}}$ dan $V_{\text{rms}}$ dari amplitudo puncak. 2) Terapkan relasi utama $V_{\text{rms}} = \frac{V_m}{\sqrt{2}}$. 3) Tentukan faktor daya $\cos\varphi$ dari sudut fasa impedansi $Z(j\omega)$. 4) Hitung daya nyata $P$, reaktif $Q$, semu $S$, lalu cek segitiga daya $S^2=P^2+Q^2$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $V_m = 10$ V puncak, $V_{\text{rms}} \approx 7,07$ V sehingga $P = 7,07^2 / 100 = 0,50$ W. Latihan: Cari $V_m$ dari listrik PLN 220 V RMS.</p>
   <h4>Batas Cakupan</h4>
@@ -906,7 +906,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Daya semu $S$ menentukan kapasitas kabel/trafo, sedangkan $P$ adalah kerja berguna.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung nilai efektif $I_{\text{rms}}$ dan $V_{\text{rms}}$ dari amplitudo puncak terkait segitiga daya (p, q, s). 2) Terapkan relasi utama $S = \sqrt{P^2 + Q^2}, \qquad \cos\theta = \frac{P}{S}$. 3) Tentukan faktor daya $\cos\varphi$ dari sudut fasa impedansi $Z(j\omega)$. 4) Hitung daya nyata $P$, reaktif $Q$, semu $S$, lalu cek segitiga daya $S^2=P^2+Q^2$.</p>
+  <p>1) Hitung nilai efektif $I_{\text{rms}}$ dan $V_{\text{rms}}$ dari amplitudo puncak. 2) Terapkan relasi utama $S = \sqrt{P^2 + Q^2}, \qquad \cos\theta = \frac{P}{S}$. 3) Tentukan faktor daya $\cos\varphi$ dari sudut fasa impedansi $Z(j\omega)$. 4) Hitung daya nyata $P$, reaktif $Q$, semu $S$, lalu cek segitiga daya $S^2=P^2+Q^2$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika beban menyerap $P=400$ W dan $Q=300$ VAR, maka $S=500$ VA dan faktor daya $\cos\theta=0,80$. Latihan: Hitung arus pada tegangan 220 V RMS.</p>
   <h4>Batas Cakupan</h4>
@@ -928,7 +928,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kapasitor paralel memasok daya reaktif lokal sehingga arus saluran turun tanpa mengubah daya aktif $P$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung nilai efektif $I_{\text{rms}}$ dan $V_{\text{rms}}$ dari amplitudo puncak terkait koreksi faktor daya dengan kapasitor. 2) Terapkan relasi utama $Q_C = P(\tan\theta_1 - \tan\theta_2), \qquad C = \frac{Q_C}{\omega V_{\text{rms}}^2}$. 3) Tentukan faktor daya $\cos\varphi$ dari sudut fasa impedansi $Z(j\omega)$. 4) Hitung daya nyata $P$, reaktif $Q$, semu $S$, lalu cek segitiga daya $S^2=P^2+Q^2$.</p>
+  <p>1) Hitung nilai efektif $I_{\text{rms}}$ dan $V_{\text{rms}}$ dari amplitudo puncak. 2) Terapkan relasi utama $Q_C = P(\tan\theta_1 - \tan\theta_2), \qquad C = \frac{Q_C}{\omega V_{\text{rms}}^2}$. 3) Tentukan faktor daya $\cos\varphi$ dari sudut fasa impedansi $Z(j\omega)$. 4) Hitung daya nyata $P$, reaktif $Q$, semu $S$, lalu cek segitiga daya $S^2=P^2+Q^2$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Menaikkan $P=400$ W dari pf 0,80 ($\tan=0,75$) ke pf 1,00 butuh $Q_C=300$ VAR. Di $f=50$ Hz dan 220 V RMS, $C \approx 19,7\,\mu$F. Latihan: Hitung $C$ bila target pf 0,95.</p>
   <h4>Batas Cakupan</h4>
@@ -950,7 +950,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Beban konjugat menghilangkan reaktansi sumber sehingga resonansi tercapai tepat pada frekuensi kerja.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung nilai efektif $I_{\text{rms}}$ dan $V_{\text{rms}}$ dari amplitudo puncak terkait transfer daya maksimum ac. 2) Terapkan relasi utama $Z_L = Z_{\text{th}}^* = R_{\text{th}} - j X_{\text{th}}$. 3) Tentukan faktor daya $\cos\varphi$ dari sudut fasa impedansi $Z(j\omega)$. 4) Hitung daya nyata $P$, reaktif $Q$, semu $S$, lalu cek segitiga daya $S^2=P^2+Q^2$.</p>
+  <p>1) Tentukan impedansi Thevenin sumber $Z_{\text{th}} = R_{\text{th}} + jX_{\text{th}}$. 2) Tetapkan impedansi beban konjugat kompleks $Z_L = Z_{\text{th}}^* = R_{\text{th}} - jX_{\text{th}}$ agar reaktansi saling meniadakan. 3) Hitung arus maksimum $I = V_{\text{th}}/(2R_{\text{th}})$. 4) Evaluasi daya beban maksimum $P_{\max} = |V_{\text{th}}|^2/(8R_{\text{th}})$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika sumber memiliki $Z_{th} = 50 + j30\,\Omega$, beban idealnya $Z_L = 50 - j30\,\Omega$. Latihan: Hitung daya maksimum bila $|V_{th}|=20$ V puncak.</p>
   <h4>Batas Cakupan</h4>
@@ -972,7 +972,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rugi saluran berbanding terbalik dengan kuadrat faktor daya ($\propto 1/\cos^2\theta$).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung nilai efektif $I_{\text{rms}}$ dan $V_{\text{rms}}$ dari amplitudo puncak terkait efisiensi dan rugi saluran. 2) Terapkan relasi utama $\frac{P_{\text{rugi,2}}}{P_{\text{rugi,1}}} = \left(\frac{\cos\theta_1}{\cos\theta_2}\right)^2$. 3) Tentukan faktor daya $\cos\varphi$ dari sudut fasa impedansi $Z(j\omega)$. 4) Hitung daya nyata $P$, reaktif $Q$, semu $S$, lalu cek segitiga daya $S^2=P^2+Q^2$.</p>
+  <p>1) Hitung daya nyata yang diterima beban $P_L = I_{\text{rms}}^2 R_L$ dan rugi saluran $P_{\text{rugi}} = I_{\text{rms}}^2 R_{\text{sal}}$. 2) Tentukan total daya keluaran sumber $P_s = P_L + P_{\text{rugi}}$. 3) Evaluasi efisiensi transmisi $\eta = P_L / P_s = R_L / (R_L + R_{\text{sal}})$. 4) Periksa peningkatan arus dan rugi akibat faktor daya rendah.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Menaikkan pf dari 0,80 ke 1,00 menurunkan rugi saluran menjadi $0,8^2 = 0,64$ (hemat 36% rugi panas!). Latihan: Hitung persen penurunan bila pf naik dari 0,70 ke 0,95.</p>
   <h4>Batas Cakupan</h4>
@@ -1000,7 +1000,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Frekuensi alami $\omega_0$ sama seperti seri, tetapi redaman paralel $\alpha_p = 1/(2RC)$ berbanding terbalik dengan $R$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$ terkait penurunan pd rlc paralel. 2) Terapkan relasi utama $\alpha_p = \frac{1}{2RC}, \qquad \omega_0 = \frac{1}{\sqrt{LC}}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
+  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$. 2) Terapkan relasi utama $\alpha_p = \frac{1}{2RC}, \qquad \omega_0 = \frac{1}{\sqrt{LC}}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F paralel: $\alpha_p = 1/(2\cdot 100\cdot 50\times 10^{-6}) = 100$ rad/s dan $\omega_0=200$ rad/s. Latihan: Apa rezim redaman jika $R$ naik menjadi $500\,\Omega$?</p>
   <h4>Batas Cakupan</h4>
@@ -1022,7 +1022,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada resonansi paralel, arus induktor dan kapasitor saling meniadakan sehingga hanya arus kecil ke $R$ yang ditarik dari sumber.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$ terkait resonansi paralel (tank circuit). 2) Terapkan relasi utama $|Z(\omega_0)| = R \text{ (maksimum)}, \qquad |Y(\omega_0)| = \frac{1}{R} \text{ (minimum)}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
+  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$. 2) Terapkan relasi utama $|Z(\omega_0)| = R \text{ (maksimum)}, \qquad |Y(\omega_0)| = \frac{1}{R} \text{ (minimum)}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada RLC paralel dengan $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F, impedansi puncak di $\omega_0=200$ rad/s tepat $100\,\Omega$. Latihan: Hitung arus sumber bila $I_s=0,1$ A.</p>
   <h4>Batas Cakupan</h4>
@@ -1044,7 +1044,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada paralel, resistansi $R$ yang lebih <em>besar</em> justru mempersempit pita dan menaikkan $Q_p$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$ terkait faktor kualitas paralel $q_p$. 2) Terapkan relasi utama $Q_p = \frac{R}{\omega_0 L} = \omega_0 RC, \qquad BW = \frac{1}{RC}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
+  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$. 2) Terapkan relasi utama $Q_p = \frac{R}{\omega_0 L} = \omega_0 RC, \qquad BW = \frac{1}{RC}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $R=100\,\Omega, \omega_0=200, L=0,5$, $Q_p = 100/100 = 1,0$; jika $R=1000\,\Omega$, $Q_p$ naik menjadi $10$ dan $BW$ menyempit ke $20$ rad/s. Latihan: Cari $R$ untuk $Q_p=20$.</p>
   <h4>Batas Cakupan</h4>
@@ -1066,7 +1066,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dualitas menukar $R \leftrightarrow G$, $L \leftrightarrow C$, $v \leftrightarrow i$, dan $Z \leftrightarrow Y$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$ terkait tabel dualitas seri vs paralel. 2) Terapkan relasi utama $\alpha_s = \frac{R}{2L} \leftrightarrow \alpha_p = \frac{1}{2RC}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
+  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$. 2) Terapkan relasi utama $\alpha_s = \frac{R}{2L} \leftrightarrow \alpha_p = \frac{1}{2RC}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus $R=100\,\Omega, L=0,5, C=50\,\mu$F, nilai $\alpha$ kebetulan sama-sama 100 rad/s; begitu $R$ diubah ke $50\,\Omega$, seri menjadi $\alpha_s=50$ sedangkan paralel menjadi $\alpha_p=200$! Latihan: Hitung kedua $Q$ di $R=50\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -1088,7 +1088,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Resistansi kawat kumparan membatasi nilai $Q$ maksimum yang mungkin dicapai di dunia nyata.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$ terkait efek resistansi kawat induktor nyata. 2) Terapkan relasi utama $R_p = R_w(1 + Q_L^2), \qquad Q_L = \frac{\omega_0 L}{R_w}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
+  <p>1) Tuliskan persamaan KCL pada simpul utama dalam tegangan simpul $v(t)$. 2) Terapkan relasi utama $R_p = R_w(1 + Q_L^2), \qquad Q_L = \frac{\omega_0 L}{R_w}$. 3) Hitung $\alpha_p = 1/(2RC)$ dan $\omega_0 = 1/\sqrt{LC}$ untuk topologi paralel. 4) Bandingkan hasil dengan dual seri RLC untuk memeriksa konsistensi rezim redaman.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika induktor memiliki $Q_L=10$ dan $R_w=10\,\Omega$, resistansi paralel ekuivalennya adalah $R_p = 10(1+100)=1.010\,\Omega$. Latihan: Hitung $R_p$ jika $Q_L=20$.</p>
   <h4>Batas Cakupan</h4>
@@ -1116,7 +1116,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada resonansi, impedansi murni resistif $Z=R$, arus maksimum, dan sudut fasa nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$ terkait syarat resonansi seri. 2) Terapkan relasi utama $\omega_0 = \frac{1}{\sqrt{LC}}, \qquad f_0 = \frac{1}{2\pi\sqrt{LC}}$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
+  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$. 2) Terapkan relasi utama $\omega_0 = \frac{1}{\sqrt{LC}}, \qquad f_0 = \frac{1}{2\pi\sqrt{LC}}$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $L=0,5$ H dan $C=50\,\mu$F, $\omega_0=200$ rad/s atau $f_0=31,83$ Hz. Latihan: Hitung $C$ agar $f_0=1$ kHz dengan $L=10$ mH.</p>
   <h4>Batas Cakupan</h4>
@@ -1138,7 +1138,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Faktor kualitas mengukur ketajaman puncak resonansi dan besarnya amplifikasi tegangan internal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$ terkait faktor kualitas $q$ dan penguatan tegangan. 2) Terapkan relasi utama $Q = \frac{\omega_0 L}{R} = \frac{1}{\omega_0 CR}, \qquad |V_L(\omega_0)| = |V_C(\omega_0)| = Q V_s$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
+  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$. 2) Terapkan relasi utama $Q = \frac{\omega_0 L}{R} = \frac{1}{\omega_0 CR}, \qquad |V_L(\omega_0)| = |V_C(\omega_0)| = Q V_s$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk kasus utama ($R=100\,\Omega$), $Q=1,0$. Bila $R$ diturunkan menjadi $10\,\Omega$, $Q$ melonjak ke $10,0$ sehingga tegangan kapasitor mencapai 100 V dari sumber 10 V! Latihan: Hitung $Q$ saat $R=50\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -1160,7 +1160,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $\omega_1$ dan $\omega_2$, arus turun menjadi $I_{\max}/\sqrt{2}$ (titik $-3$ dB).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$ terkait frekuensi setengah daya $\omega_1, \omega_2$. 2) Terapkan relasi utama $\omega_{1,2} = \mp\frac{R}{2L} + \sqrt{\left(\frac{R}{2L}\right)^2 + \frac{1}{LC}}, \qquad \omega_0 = \sqrt{\omega_1 \omega_2}$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
+  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$. 2) Terapkan relasi utama $\omega_{1,2} = \mp\frac{R}{2L} + \sqrt{\left(\frac{R}{2L}\right)^2 + \frac{1}{LC}}, \qquad \omega_0 = \sqrt{\omega_1 \omega_2}$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama: $\omega_1=123,61$ rad/s dan $\omega_2=323,61$ rad/s. Cek: $\sqrt{\omega_1\omega_2}=200,0$ rad/s! Latihan: Hitung daya serap di $\omega_1$ (0,25 W).</p>
   <h4>Batas Cakupan</h4>
@@ -1182,7 +1182,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Makin besar $Q$, makin sempit lebar pita dan makin selektif rangkaian memilih satu frekuensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$ terkait lebar pita (bandwidth) $bw$. 2) Terapkan relasi utama $BW = \omega_2 - \omega_1 = \frac{R}{L} = \frac{\omega_0}{Q}$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
+  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$. 2) Terapkan relasi utama $BW = \omega_2 - \omega_1 = \frac{R}{L} = \frac{\omega_0}{Q}$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $R=100\,\Omega$: $BW=200$ rad/s ($Q=1$). Pada $R=10\,\Omega$: $BW=20$ rad/s ($Q=10$). Latihan: Hitung $BW$ dalam Hz untuk keduanya.</p>
   <h4>Batas Cakupan</h4>
@@ -1204,7 +1204,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bila $Q \ge 10$, kurva resonansi hampir simetris di sekitar $\omega_0$ sehingga $\omega_{1,2} \approx \omega_0 \pm BW/2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$ terkait aproksimasi simetris untuk $q \ge 10$. 2) Terapkan relasi utama $\omega_{1,2} \approx \omega_0 \mp \frac{BW}{2} \quad (Q \ge 10)$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
+  <p>1) Tentukan frekuensi resonansi $\omega_0 = 1/\sqrt{LC}$ dan cek $X_L = X_C$. 2) Terapkan relasi utama $\omega_{1,2} \approx \omega_0 \mp \frac{BW}{2} \quad (Q \ge 10)$. 3) Hitung impedansi minimum/maksimum dan arus resonansi pada kondisi tunak. 4) Evaluasi amplifikasi tegangan/arus cabang menggunakan faktor kualitas $Q$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $Q=10$ ($\omega_0=200, BW=20$), aproksimasi memberi $190$ dan $210$ rad/s (sangat dekat dengan nilai eksak $190,25$ dan $210,25$ rad/s). Latihan: Bandingkan galat aproksimasi tersebut pada $Q=1$.</p>
   <h4>Batas Cakupan</h4>
@@ -1232,7 +1232,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Titik setengah daya $|H|=1/\sqrt{2} \approx 0,707$ tepat bernilai $-3$ dB.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$ terkait skala desibel (db). 2) Terapkan relasi utama $|H|_{\text{dB}} = 20 \log_{10} |H(\omega)|$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
+  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$. 2) Terapkan relasi utama $|H|_{\text{dB}} = 20 \log_{10} |H(\omega)|$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Penguatan 10 bernilai $+20$ dB, penguatan 1 bernilai $0$ dB, dan pelemahan $0,1$ bernilai $-20$ dB. Latihan: Hitung nilai dB untuk $|H|=0,5$.</p>
   <h4>Batas Cakupan</h4>
@@ -1254,7 +1254,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Di atas $\omega_c$, filter <em>low-pass</em> orde satu melemahkan sinyal sebesar 20 dB tiap kenaikan frekuensi 10 kali lipat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$ terkait frekuensi sudut (corner frequency). 2) Terapkan relasi utama $\omega_c = \frac{1}{RC} \text{ (RC)}, \qquad |H(\omega_c)| = \frac{1}{\sqrt{2}}$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
+  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$. 2) Terapkan relasi utama $\omega_c = \frac{1}{RC} \text{ (RC)}, \qquad |H(\omega_c)| = \frac{1}{\sqrt{2}}$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $R=10$ k$\Omega$ dan $C=100\,\mu$F, $\omega_c = 1$ rad/s ($f_c \approx 0,159$ Hz). Di $\omega=10$ rad/s penguatan turun ke $\approx -20$ dB. Latihan: Hitung penguatan di $\omega=100$ rad/s.</p>
   <h4>Batas Cakupan</h4>
@@ -1276,7 +1276,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Fasa bergeser satu dekade sebelum $\omega_c$ dan tuntas satu dekade sesudahnya.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$ terkait asimtot fasa orde satu dan dua. 2) Terapkan relasi utama $\phi(\omega) = -\arctan(\omega / \omega_c)$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
+  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$. 2) Terapkan relasi utama $\phi(\omega) = -\arctan(\omega / \omega_c)$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Di $\omega=\omega_c$, $\phi=-45^\circ$; di $0,1\omega_c$, $\phi \approx -5,7^\circ$; di $10\omega_c$, $\phi \approx -84,3^\circ$. Latihan: Hitung $\phi$ di $\omega=2\omega_c$.</p>
   <h4>Batas Cakupan</h4>
@@ -1298,7 +1298,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rangkaian dengan $Q \gt 1/\sqrt{2}$ memunculkan puncak resonansi di atas 0 dB.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$ terkait puncak resonansi pada bode rlc. 2) Terapkan relasi utama $|H_C(\omega_0)|_{\text{dB}} = 20 \log_{10}(Q)$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
+  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$. 2) Terapkan relasi utama $|H_C(\omega_0)|_{\text{dB}} = 20 \log_{10}(Q)$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Saat $Q=10$, tegangan kapasitor naik $+20$ dB (10× sumber) tepat di $\omega_0=200$ rad/s. Latihan: Hitung kenaikan dB bila $Q=2$.</p>
   <h4>Batas Cakupan</h4>
@@ -1320,7 +1320,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Grafik Bode menyatukan informasi frekuensi rendah hingga tinggi dalam satu sumbu logaritmik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$ terkait cara membaca grafik bode praktis. 2) Terapkan relasi utama $\text{Dekade: } \omega_2 / \omega_1 = 10$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
+  <p>1) Bentuk fungsi alih $H(j\omega) = V_{\text{out}}(j\omega)/V_{\text{in}}(j\omega)$. 2) Terapkan relasi utama $\text{Dekade: } \omega_2 / \omega_1 = 10$. 3) Hitung penguatan desibel $20\log_{10}|H(j\omega)|$ dan sudut fasa $\angle H(j\omega)$. 4) Periksa titik potong $-3$ dB serta kemiringan asimtotik per dekade.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Penurunan dari $-3$ dB ke $-43$ dB dalam 1 dekade menandakan sistem berorde dua ($-40$ dB/dekade). Latihan: Berapa orde filter jika turun 60 dB per dekade?</p>
   <h4>Batas Cakupan</h4>
@@ -1344,11 +1344,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan secara energi bahwa energi rangkaian pasif bebas selalu turun ($dE/dt \le 0$).</p>
   <h4>Poin bahasan</h4>
-  <p>Semua elemen R, L, C positif menjamin $\operatorname{Re}(s) \lt 0$. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7, [S3] Ch. 3.6.</p>
+  <p>Semua elemen R, L, C positif menjamin $\operatorname{Re}(s) \lt 0$. Rujukan: [S2] Ch. 3.7 (pasivitas energi).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Karena $dE/dt = -i^2 R \le 0$, energi tidak mungkin tumbuh tanpa batas pada rangkaian pasif tanpa sumber.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa letak akar karakteristik pada bidang-$s$ untuk memastikan bagian riil negatif terkait pasivitas dan stabilitas mutlak. 2) Terapkan relasi utama $\frac{d}{dt}\left(\frac{1}{2}Li^2 + \frac{1}{2}Cv^2\right) = -i^2 R \le 0$. 3) Evaluasi sensitivitas dan margin kestabilan terhadap variasi komponen $R, L, C$. 4) Uji respons puncak atau batas aman tegangan/arus terhadap skenario kasus terburuk.</p>
+  <p>1) Definisikan energi total tersimpan $E(t) = \frac{1}{2}Li^2 + \frac{1}{2}Cv_C^2$. 2) Turunkan $E(t)$ terhadap waktu dan substitusi persamaan KVL/KCL rangkaian tanpa sumber. 3) Tunjukkan bahwa $dE/dt = -Ri^2 \le 0$ untuk seluruh $R > 0$. 4) Simpulkan pasivitas energi menjamin respons bebas tidak pernah divergen.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $R=100\,\Omega$ dan $i=0,1$ A, energi berkurang dengan laju $1,0$ W seketika. Latihan: Apa yang terjadi secara matematis jika $R=0$ ideal?</p>
   <h4>Batas Cakupan</h4>
@@ -1366,11 +1366,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menghitung selisih sudut fasa terhadap $-180^\circ$ saat penguatan tepat 0 dB.</p>
   <h4>Poin bahasan</h4>
-  <p>Mengenal batas aman terhadap osilasi tak diinginkan pada loop umpan balik. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7, [S3] Ch. 3.6.</p>
+  <p>Mengenal batas aman terhadap osilasi tak diinginkan pada loop umpan balik. Rujukan: [S1] Ch. 14.3 (stabilitas &amp; margin fasa).</p>
   <h4>Definisi &amp; notasi</h4>
   <p><em>Margin</em> fasa positif besar menjaga respons tetap teredam saat nilai komponen bergeser.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa letak akar karakteristik pada bidang-$s$ untuk memastikan bagian riil negatif terkait konsep margin fasa sederhana. 2) Terapkan relasi utama $PM = 180^\circ + \angle H(\omega_{gc})$. 3) Evaluasi sensitivitas dan margin kestabilan terhadap variasi komponen $R, L, C$. 4) Uji respons puncak atau batas aman tegangan/arus terhadap skenario kasus terburuk.</p>
+  <p>1) Periksa letak akar karakteristik pada bidang-$s$ untuk memastikan bagian riil negatif. 2) Terapkan relasi utama $PM = 180^\circ + \angle H(\omega_{gc})$. 3) Evaluasi sensitivitas dan margin kestabilan terhadap variasi komponen $R, L, C$. 4) Uji respons puncak atau batas aman tegangan/arus terhadap skenario kasus terburuk.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika pada frekuensi crossover 0 dB fasanya $-125^\circ$, maka margin fasanya $PM = 55^\circ$ (sehat dan stabil). Latihan: Nilai apakah stabil jika fasanya $-190^\circ$?</p>
   <h4>Batas Cakupan</h4>
@@ -1388,11 +1388,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memahami syarat <em>negative effective resistance</em> agar kutub berada di sumbu imajiner.</p>
   <h4>Poin bahasan</h4>
-  <p>Pengenalan singkat kompensasi rugi $i^2 R$ oleh penguat (op-amp). Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7, [S3] Ch. 3.6.</p>
+  <p>Pengenalan singkat kompensasi rugi $i^2 R$ oleh penguat (op-amp). Rujukan: [S1] Ch. 14.5 &amp; [S3] Ch. 3.6 (puncak).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Osilator stabil memanfaatkan elemen aktif untuk tepat menggantikan energi panas yang hilang di resistor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa letak akar karakteristik pada bidang-$s$ untuk memastikan bagian riil negatif terkait mengapa osilator membutuhkan energi aktif. 2) Terapkan relasi utama $R_{\text{eff}} = R - R_{\text{aktif}} = 0 \implies \alpha = 0$. 3) Evaluasi sensitivitas dan margin kestabilan terhadap variasi komponen $R, L, C$. 4) Uji respons puncak atau batas aman tegangan/arus terhadap skenario kasus terburuk.</p>
+  <p>1) Periksa letak akar karakteristik pada bidang-$s$ untuk memastikan bagian riil negatif. 2) Terapkan relasi utama $R_{\text{eff}} = R - R_{\text{aktif}} = 0 \implies \alpha = 0$. 3) Evaluasi sensitivitas dan margin kestabilan terhadap variasi komponen $R, L, C$. 4) Uji respons puncak atau batas aman tegangan/arus terhadap skenario kasus terburuk.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk mempertahankan osilasi 200 rad/s pada $R=100\,\Omega$, rangkaian aktif harus mengkompensasi rugi daya sebesar $100\,i^2$ secara tepat. Latihan: Apa yang terjadi jika kompensasi lebih besar dari 100 $\Omega$?</p>
   <h4>Batas Cakupan</h4>
@@ -1410,11 +1410,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu propagasi ketidakpastian $\Delta\omega_0/\omega_0 \approx -\frac{1}{2}(\Delta L/L + \Delta C/C)$.</p>
   <h4>Poin bahasan</h4>
-  <p>Menghitung pergeseran $\omega_0$ dan $Q$ akibat toleransi pabrik L dan C. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7, [S3] Ch. 3.6.</p>
+  <p>Menghitung pergeseran $\omega_0$ dan $Q$ akibat toleransi pabrik L dan C. Rujukan: [S1] Ch. 14.6 (toleransi komponen).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Toleransi komponen membuat frekuensi resonansi aktual bergeser beberapa persen dari nilai nominal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa letak akar karakteristik pada bidang-$s$ untuk memastikan bagian riil negatif terkait efek toleransi komponen 5–10%. 2) Terapkan relasi utama $\left|\frac{\Delta \omega_0}{\omega_0}\right| \le \frac{1}{2}\left(\left|\frac{\Delta L}{L}\right| + \left|\frac{\Delta C}{C}\right|\right)$. 3) Evaluasi sensitivitas dan margin kestabilan terhadap variasi komponen $R, L, C$. 4) Uji respons puncak atau batas aman tegangan/arus terhadap skenario kasus terburuk.</p>
+  <p>1) Tentukan toleransi nominal pabrik untuk $L$ dan $C$ (misalnya $\pm 5\%$ atau $\pm 10\%$). 2) Gunakan pendekatan linier $\Delta\omega_0/\omega_0 \approx -\frac{1}{2}(\Delta L/L + \Delta C/C)$ untuk batas terburuk. 3) Hitung rentang frekuensi resonansi minimum dan maksimum. 4) Periksa pergeseran $Q$ dan pastikan pita lolos masih memenuhi spesifikasi sistem.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika $L$ dan $C$ masing-masing bertoleransi $\pm 5\%$, pergeseran maksimum $\omega_0$ mencapai $\pm 5\%$ (untuk 200 rad/s: 190–210 rad/s). Latihan: Hitung pergeseran jika $C$ bertoleransi $\pm 10\%$ dan $L$ $\pm 2\%$.</p>
   <h4>Batas Cakupan</h4>
@@ -1432,11 +1432,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memetakan letak kutub bidang-$s$: paruh kiri = stabil, sumbu imajiner = marginal, paruh kanan = tak stabil.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyatukan peta letak kutub bidang-$s$ terhadap perilaku fisik. Rujukan bab: [S1] Ch. 14, [S2] Ch. 3.7, [S3] Ch. 3.6.</p>
+  <p>Menyatukan peta letak kutub bidang-$s$ terhadap perilaku fisik. Rujukan: [S2] Ch. 3.7 &amp; [S3] Ch. 3.6 (ringkasan stabilitas).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Posisi kutub terhadap sumbu imajiner sepenuhnya menentukan karakter kestabilan sistem linier.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Periksa letak akar karakteristik pada bidang-$s$ untuk memastikan bagian riil negatif terkait rangkuman stabilitas rlc. 2) Terapkan relasi utama $\operatorname{Re}(s) \lt 0 \;(\text{stabil}), \; =0 \;(\text{marginal}), \; \gt 0 \;(\text{tak stabil})$. 3) Evaluasi sensitivitas dan margin kestabilan terhadap variasi komponen $R, L, C$. 4) Uji respons puncak atau batas aman tegangan/arus terhadap skenario kasus terburuk.</p>
+  <p>1) Periksa letak akar karakteristik pada bidang-$s$ untuk memastikan bagian riil negatif. 2) Terapkan relasi utama $\operatorname{Re}(s) \lt 0 \;(\text{stabil}), \; =0 \;(\text{marginal}), \; \gt 0 \;(\text{tak stabil})$. 3) Evaluasi sensitivitas dan margin kestabilan terhadap variasi komponen $R, L, C$. 4) Uji respons puncak atau batas aman tegangan/arus terhadap skenario kasus terburuk.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Rangkaian RLC dengan $R \gt 0$ selalu berada di $\operatorname{Re}(s) \lt 0$, termasuk kasus $R=1\,\Omega$ ($\alpha=1$). Latihan: Di mana letak kutub jika $R=100\,\Omega, L=0,5$ H, $C=50\,\mu$F?</p>
   <h4>Batas Cakupan</h4>
@@ -1464,7 +1464,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada filter <em>low-pass</em>, keluaran diambil dari kapasitor yang bersifat <em>short</em> di frekuensi tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan terkait filter low-pass rc dan rlc. 2) Terapkan relasi utama $H_{LP}(\omega) = \frac{1}{1 + j(\omega/\omega_c)}$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
+  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan. 2) Terapkan relasi utama $H_{LP}(\omega) = \frac{1}{1 + j(\omega/\omega_c)}$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk memotong derau di atas $f_c=100$ Hz dengan $C=1\,\mu$F, dibutuhkan $R = 1/(2\pi\cdot 100\cdot 10^{-6}) \approx 1,59$ k$\Omega$. Latihan: Hitung $f_c$ bila $C$ diganti $0,47\,\mu$F.</p>
   <h4>Batas Cakupan</h4>
@@ -1486,7 +1486,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kapasitor bersifat <em>open circuit</em> di DC sehingga memblokir komponen frekuensi nol.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan terkait filter high-pass rc. 2) Terapkan relasi utama $H_{HP}(\omega) = \frac{j(\omega/\omega_c)}{1 + j(\omega/\omega_c)}$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
+  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan. 2) Terapkan relasi utama $H_{HP}(\omega) = \frac{j(\omega/\omega_c)}{1 + j(\omega/\omega_c)}$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $R=1,59$ k$\Omega$ dan $C=1\,\mu$F, sinyal DC (0 Hz) diblokir 100% sementara sinyal 1 kHz lolos hampir penuh ($|H| \approx 0,995$). Latihan: Hitung $|H|$ pada $f=100$ Hz.</p>
   <h4>Batas Cakupan</h4>
@@ -1508,7 +1508,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $\omega_0$, tegangan $V_L$ dan $V_C$ saling menghapus sehingga seluruh sumber muncul di resistor.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan terkait filter band-pass rlc seri. 2) Terapkan relasi utama $H_{BP}(\omega) = \frac{R}{R + j(\omega L - 1/(\omega C))}$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
+  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan. 2) Terapkan relasi utama $H_{BP}(\omega) = \frac{R}{R + j(\omega L - 1/(\omega C))}$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $f_0=31,83$ Hz ($\omega_0=200$) dan $BW=20$ rad/s dengan $L=0,5$ H, pilih $R = L\cdot BW = 10\,\Omega$ dan $C=50\,\mu$F. Latihan: Cari $R$ agar $BW=50$ rad/s.</p>
   <h4>Batas Cakupan</h4>
@@ -1530,7 +1530,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada resonansi seri, impedansi cabang $L+C$ menjadi nol sehingga frekuensi $\omega_0$ teredam penuh.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan terkait filter band-stop (notch). 2) Terapkan relasi utama $H_{BS}(\omega) = \frac{j(\omega L - 1/(\omega C))}{R + j(\omega L - 1/(\omega C))}$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
+  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan. 2) Terapkan relasi utama $H_{BS}(\omega) = \frac{j(\omega L - 1/(\omega C))}{R + j(\omega L - 1/(\omega C))}$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $L=0,5$ H, memilih $C = 1/((2\pi\cdot 50)^2 \cdot 0,5) \approx 20,3\,\mu$F membentuk penolak tepat di 50 Hz! Latihan: Hitung $R$ untuk lebar pita penolakan 10 Hz.</p>
   <h4>Batas Cakupan</h4>
@@ -1552,7 +1552,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Memilih titik ukur keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sepenuhnya menentukan jenis filter RLC.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan terkait ringkasan aturan desain cepat. 2) Terapkan relasi utama $V_R \to BP; \quad V_{L+C} \to BS; \quad V_C \to LP; \quad V_L \to HP$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
+  <p>1) Tetapkan frekuensi sudut target dan lebar pita sesuai spesifikasi penyaringan. 2) Terapkan relasi utama $V_R \to BP; \quad V_{L+C} \to BS; \quad V_C \to LP; \quad V_L \to HP$. 3) Pilih titik keluaran ($V_R$, $V_C$, $V_L$, atau $V_{L+C}$) sesuai jenis filter. 4) Tentukan nilai $R, L, C$ praktis dan verifikasi redaman pada pita henti.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada satu rangkaian seri $R=10\,\Omega, L=0,5$ H, $C=50\,\mu$F yang sama, memindah probe osiloskop dari $R$ ke $L+C$ langsung mengubah fungsi dari <em>band-pass</em> ke <em>notch</em>! Latihan: Verifikasi nilai $|H(\omega_0)|$ di $V_R$ dan $V_{L+C}$.</p>
   <h4>Batas Cakupan</h4>
@@ -1580,7 +1580,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Karena komponen R, L, C linier, total arus adalah jumlah aljabar respons terhadap setiap sumber frekuensi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal terkait prinsip superposisi pada rlc linier. 2) Terapkan relasi utama $i(t) = i_{\text{DC}} + i_{\omega_1}(t) + i_{\omega_2}(t)$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
+  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal. 2) Terapkan relasi utama $i(t) = i_{\text{DC}} + i_{\omega_1}(t) + i_{\omega_2}(t)$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk sumber $v_s(t) = 5 + 10\cos(200t)$ V pada RLC seri kasus utama, komponen DC memberi $i_{\text{DC}}=0$ (diblokir C) dan komponen AC memberi $i_{\text{AC}}=0,1\cos(200t)$ A. Latihan: Cari $v_C(t)$ total.</p>
   <h4>Batas Cakupan</h4>
@@ -1602,7 +1602,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Filter RLC <em>band-pass</em> yang ditala pada frekuensi dasar $\omega_0$ mengubah gelombang kotak menjadi sinus murni.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal terkait respons terhadap sinyal kotak periodik. 2) Terapkan relasi utama $v_s(t) = \frac{4V_m}{\pi}\left(\sin\omega_0 t + \frac{1}{3}\sin 3\omega_0 t + \dots\right)$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
+  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal. 2) Terapkan relasi utama $v_s(t) = \frac{4V_m}{\pi}\left(\sin\omega_0 t + \frac{1}{3}\sin 3\omega_0 t + \dots\right)$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $R=10\,\Omega$ ($Q=10$), harmonik pertama di $\omega_0=200$ lolos penuh ($|H|=1$), sedangkan harmonik ke-3 di $600$ rad/s ($X \approx 267\,\Omega$) teredam ke $|H| \approx 0,0375$! Latihan: Hitung redaman harmonik ke-5.</p>
   <h4>Batas Cakupan</h4>
@@ -1624,7 +1624,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Sumber tegangan nol diganti kawat (<em>short</em>), sumber arus nol diganti celah terbuka (<em>open</em>).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal terkait mengaktifkan satu sumber tiap kali. 2) Terapkan relasi utama $V_s = 0 \to \text{short}; \qquad I_s = 0 \to \text{open}$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
+  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal. 2) Terapkan relasi utama $V_s = 0 \to \text{short}; \qquad I_s = 0 \to \text{open}$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada rangkaian dua sumber (10 V DC dan 1 A AC), hitung $v_C$ dari 10 V saja (1 A dibuka), lalu dari 1 A saja (10 V di-short), kemudian jumlahkan. Latihan: Tulis sketsa langkahnya.</p>
   <h4>Batas Cakupan</h4>
@@ -1646,7 +1646,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Komponen berbeda frekuensi saling ortogonal sehingga daya rata-rata totalnya adalah jumlah daya masing-masing.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal terkait daya total dari sinyal multi-frekuensi. 2) Terapkan relasi utama $P_{\text{tot}} = I_{\text{DC}}^2 R + I_{1,\text{rms}}^2 R + I_{2,\text{rms}}^2 R$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
+  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal. 2) Terapkan relasi utama $P_{\text{tot}} = I_{\text{DC}}^2 R + I_{1,\text{rms}}^2 R + I_{2,\text{rms}}^2 R$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $i(t) = 0,2 + 0,1\cos(200t)$ A pada $R=100\,\Omega$: $P_{\text{tot}} = 100(0,04 + 0,005) = 4,5$ W. Latihan: Hitung $P_{\text{tot}}$ jika amplitudo AC naik jadi $0,2$ A.</p>
   <h4>Batas Cakupan</h4>
@@ -1668,7 +1668,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kehadiran dioda, transistor jenuh, atau inti induktor jenuh membatalkan prinsip superposisi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal terkait ringkasan batas linearitas. 2) Terapkan relasi utama $T(a x_1 + b x_2) \neq a T(x_1) + b T(x_2) \implies \text{superposisi gagal}$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
+  <p>1) Pisahkan sumber majemuk atau uraikan sinyal periodik menjadi komponen frekuensi tunggal. 2) Terapkan relasi utama $T(a x_1 + b x_2) \neq a T(x_1) + b T(x_2) \implies \text{superposisi gagal}$. 3) Hitung respons mantap tiap komponen frekuensi secara terpisah dengan $H(j\omega_k)$. 4) Jumlahkan kontribusi domain waktu berdasarkan prinsip superposisi linier.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Penyearah dioda yang diberi $5 + 10\cos(\omega t)$ tidak bisa dipecah terpisah karena ambang nyala 0,7 V bergantung pada jumlah tegangan total sesaat. Latihan: Sebutkan satu komponen non-linier lain di laboratorium.</p>
   <h4>Batas Cakupan</h4>
@@ -1696,7 +1696,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Solver numerik standar selalu menerima sistem orde satu $x' = f(t, x)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$ terkait mengubah pd orde dua ke sistem orde satu. 2) Terapkan relasi utama $\frac{dv_C}{dt} = \frac{i}{C}, \qquad \frac{di}{dt} = \frac{v_s(t) - Ri - v_C}{L}$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
+  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$. 2) Terapkan relasi utama $\frac{dv_C}{dt} = \frac{i}{C}, \qquad \frac{di}{dt} = \frac{v_s(t) - Ri - v_C}{L}$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama dengan $v_s=10$ V dan awal $(v_C, i) = (0, 0)$, turunan awal adalah $(0, 20)$. Latihan: Evaluasi turunan pada langkah kedua bila $v_C=0,1$ V dan $i=0,2$ A.</p>
   <h4>Batas Cakupan</h4>
@@ -1718,7 +1718,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Langkah Euler terlalu besar membuat solusi berosilasi liar dan meledak meski rangkaian pasif stabil.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$ terkait langkah waktu $\delta t$ pada metode euler. 2) Terapkan relasi utama $\Delta t \ll \frac{1}{\omega_0} \; (\text{disarankan } \Delta t \le 0,05\,\tau)$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
+  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$. 2) Terapkan relasi utama $\Delta t \ll \frac{1}{\omega_0} \; (\text{disarankan } \Delta t \le 0,05\,\tau)$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk kasus utama ($\omega_0=200$ rad/s, $T_0=31,4$ ms), langkah aman adalah $\Delta t \le 0,5$ ms. Dengan $\Delta t=0,5$ ms, satu langkah Euler dari nol memberi $i_1 = 0 + 0,0005(20) = 0,01$ A. Latihan: Apa yang terjadi bila $\Delta t = 20$ ms?</p>
   <h4>Batas Cakupan</h4>
@@ -1740,7 +1740,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>RK4 mengevaluasi empat kemiringan berbobot tiap langkah sehingga sangat akurat untuk simulasi osilasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$ terkait keunggulan runge-kutta orde 4 (rk4). 2) Terapkan relasi utama $x_{n+1} = x_n + \frac{\Delta t}{6}(k_1 + 2k_2 + 2k_3 + k_4)$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
+  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$. 2) Terapkan relasi utama $x_{n+1} = x_n + \frac{\Delta t}{6}(k_1 + 2k_2 + 2k_3 + k_4)$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $\Delta t = 0,5$ ms, galat amplitudo RK4 lebih kecil dari $10^{-5}$, jauh lebih tajam dibanding Euler yang meleset beberapa persen. Latihan: Bandingkan jumlah evaluasi fungsi per langkah RK4 vs Euler.</p>
   <h4>Batas Cakupan</h4>
@@ -1762,7 +1762,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada RLC <em>overdamped</em> ekstrem ($R$ sangat besar), akar lambat menentukan waktu simulasi sedangkan akar cepat membatasi $\Delta t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$ terkait deteksi sistem kaku (stiff) pada rlc. 2) Terapkan relasi utama $\text{Rasio kaku} = \frac{|s_2|}{|s_1|}$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
+  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$. 2) Terapkan relasi utama $\text{Rasio kaku} = \frac{|s_2|}{|s_1|}$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bila $s_1=-1$ dan $s_2=-1000$, rasio kekakuan mencapai 1.000 sehingga Euler butuh ribuan langkah hanya demi melacak peluruhan lambat. Latihan: Hitung rasio kekakuan kasus overdamped $R=250\,\Omega$ ($s_1=-100, s_2=-400$).</p>
   <h4>Batas Cakupan</h4>
@@ -1784,7 +1784,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Selalu uji simulator menggunakan satu kasus analitik yang sudah diketahui jawabannya sebelum dipakai ke sinyal rumit.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Ubah PD orde dua menjadi sistem dua PD orde satu untuk $(q,i)$ atau $(v_C,i_L)$ terkait validasi kode terhadap solusi analitik. 2) Terapkan relasi utama $\epsilon_{\max} = \max_k |v_{C,\text{num}}(t_k) - v_{C,\text{eksak}}(t_k)|$. 3) Pilih langkah waktu $\Delta t$ jauh lebih kecil daripada konstanta waktu terkecil sistem. 4) Perbarui variabel secara iteratif dan pantau stabilitas numerik serta neraca energi.</p>
+  <p>1) Bangkitkan solusi analitik eksak $x_{\text{eksak}}(t_k)$ pada titik waktu diskret yang sama dengan keluaran numerik. 2) Hitung galat mutlak titik-demi-titik $|x_{\text{num}}(t_k) - x_{\text{eksak}}(t_k)|$. 3) Ambil nilai maksimum $\epsilon_{\max}$ sepanjang rentang simulasi. 4) Perkecil langkah waktu $\Delta t$ hingga separuhnya untuk mengonfirmasi orde konvergensi metode.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus <em>underdamped</em> $V_s=10$ V, bandingkan puncak <em>overshoot</em> numerik terhadap nilai teoritis $11,63$ V; selisih di bawah $0,01$ V menandakan kode sah. Latihan: Tuliskan 3 kasus uji wajib (over/crit/under).</p>
   <h4>Batas Cakupan</h4>
@@ -1812,7 +1812,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kenaikan $L$ atau $C$ sebesar 1% selalu menurunkan frekuensi resonansi sebesar 0,5%.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung turunan sensitivitas atau laju perubahan parameter terhadap target desain terkait sensitivitas $\omega_0$ terhadap l dan c. 2) Terapkan relasi utama $S_L^{\omega_0} = \frac{\partial \omega_0}{\partial L}\frac{L}{\omega_0} = -\frac{1}{2}$. 3) Evaluasi toleransi gabungan menggunakan pendekatan linier atau batas ekstrem. 4) Periksa kepatuhan terhadap rating tegangan kapasitor dan rating daya resistor.</p>
+  <p>1) Hitung turunan sensitivitas atau laju perubahan parameter terhadap target desain. 2) Terapkan relasi utama $S_L^{\omega_0} = \frac{\partial \omega_0}{\partial L}\frac{L}{\omega_0} = -\frac{1}{2}$. 3) Evaluasi toleransi gabungan menggunakan pendekatan linier atau batas ekstrem. 4) Periksa kepatuhan terhadap rating tegangan kapasitor dan rating daya resistor.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bila $C$ naik 4% (karena suhu), $\omega_0=200$ rad/s turun sekitar 2% menjadi $196$ rad/s. Latihan: Hitung sensitivitas $BW$ terhadap $R$ dan $L$.</p>
   <h4>Batas Cakupan</h4>
@@ -1834,7 +1834,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada RLC seri, faktor kualitas paling sensitif terhadap perubahan resistansi $R$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung turunan sensitivitas atau laju perubahan parameter terhadap target desain terkait sensitivitas $q$ terhadap r, l, dan c. 2) Terapkan relasi utama $S_R^Q = -1, \quad S_L^Q = +\frac{1}{2}, \quad S_C^Q = -\frac{1}{2}$. 3) Evaluasi toleransi gabungan menggunakan pendekatan linier atau batas ekstrem. 4) Periksa kepatuhan terhadap rating tegangan kapasitor dan rating daya resistor.</p>
+  <p>1) Hitung turunan sensitivitas atau laju perubahan parameter terhadap target desain. 2) Terapkan relasi utama $S_R^Q = -1, \quad S_L^Q = +\frac{1}{2}, \quad S_C^Q = -\frac{1}{2}$. 3) Evaluasi toleransi gabungan menggunakan pendekatan linier atau batas ekstrem. 4) Periksa kepatuhan terhadap rating tegangan kapasitor dan rating daya resistor.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika $R$ naik 5% akibat panas, $Q$ turun tepat sekitar 5% (dari 10 ke 9,5). Latihan: Hitung perubahan $Q$ bila $L$ naik 2% dan $R$ tetap.</p>
   <h4>Batas Cakupan</h4>
@@ -1856,7 +1856,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Karena pilihan kapasitor standar jauh lebih terbatas, desain praktis selalu dimulai dari memilih nilai $C$ komersial.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung turunan sensitivitas atau laju perubahan parameter terhadap target desain terkait desain cepat dari spesifikasi $(f_0, bw)$. 2) Terapkan relasi utama $L = \frac{1}{(2\pi f_0)^2 C}, \qquad R = L \cdot BW$. 3) Evaluasi toleransi gabungan menggunakan pendekatan linier atau batas ekstrem. 4) Periksa kepatuhan terhadap rating tegangan kapasitor dan rating daya resistor.</p>
+  <p>1) Pilih nilai kapasitor standar praktis $C$ sesuai target pita frekuensi. 2) Hitung induktansi dari $L = 1/(\omega_0^2 C)$ memakai frekuensi resonansi target $\omega_0 = 2\pi f_0$. 3) Hitung hambatan seri dari $R = L \cdot BW$ sesuai lebar pita yang diinginkan. 4) Periksa apakah nilai $L$ dan $R$ tersedia secara komersial dan memenuhi batas $Q$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Target $f_0=1$ kHz dan $BW=200\pi$ rad/s (100 Hz) dengan $C=10$ nF memberi $L \approx 2,53$ H dan $R \approx 1,59$ k$\Omega$. Latihan: Ulangi jika dipilih $C=100$ nF.</p>
   <h4>Batas Cakupan</h4>
@@ -1878,7 +1878,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada resonansi seri, seluruh daya jatuh pada resistor sehingga rating watt wajib dicek.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung turunan sensitivitas atau laju perubahan parameter terhadap target desain terkait batas daya dan panas pada resistor. 2) Terapkan relasi utama $P_{\text{rating}} \ge 2 \cdot \frac{V_m^2}{2R} = \frac{V_m^2}{R}$. 3) Evaluasi toleransi gabungan menggunakan pendekatan linier atau batas ekstrem. 4) Periksa kepatuhan terhadap rating tegangan kapasitor dan rating daya resistor.</p>
+  <p>1) Hitung arus efektif maksimum pada kondisi resonansi seri $I_{\text{rms,res}} = V_{\text{rms}}/R$. 2) Evaluasi disipasi daya maksimum resistor $P_R = I_{\text{rms,res}}^2 R = V_{\text{rms}}^2 / R$. 3) Bandingkan $P_R$ dengan rating daya komponen lalu terapkan faktor aman minimal $2\times$. 4) Pilih jenis resistor daya yang memadai bila $P_R$ melebihi $0{,}25\text{ W}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $V_m=10$ V dan $R=10\,\Omega$, daya rata-rata resonansi mencapai $5$ W sehingga diperlukan resistor minimal 10 W! Latihan: Hitung rating aman bila $R=100\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -1900,7 +1900,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Daftar periksa lima poin ini mencegah kegagalan perangkat saat uji pertama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Hitung turunan sensitivitas atau laju perubahan parameter terhadap target desain terkait daftar periksa validasi desain. 2) Terapkan relasi utama $\text{Desain sah} \iff \text{target } (f_0, Q) \land \text{aman } (V_C, P_R)$. 3) Evaluasi toleransi gabungan menggunakan pendekatan linier atau batas ekstrem. 4) Periksa kepatuhan terhadap rating tegangan kapasitor dan rating daya resistor.</p>
+  <p>1) Verifikasi rezim redaman $\zeta$ dan persentase overshoot sesuai spesifikasi beban. 2) Periksa tegangan puncak kapasitor $V_C = Q V_s$ terhadap rating tegangan maksimum. 3) Pastikan daya resistor $P_R$ berada di bawah setengah rating termal komponen. 4) Uji batas toleransi $L$ dan $C$ agar frekuensi kerja tetap di dalam pita yang diizinkan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $Q=10, V_s=10$ V, pastikan kapasitor berating minimal 150 V (di atas puncak 100 V AC) dan resistor minimal 10 W. Latihan: Terapkan daftar periksa pada desain $R=100\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -1928,7 +1928,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pengukuran langsung kurva langkah di osiloskop mengonfirmasi model orde satu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium terkait mengukur $\tau$ dari layar osiloskop. 2) Terapkan relasi utama $\tau_{\text{ukur}} = t_{63,2\%} - t_0$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
+  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium. 2) Terapkan relasi utama $\tau_{\text{ukur}} = t_{63,2\%} - t_0$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Jika gelombang naik dari 0 ke 6,32 V (dari puncak 10 V) dalam 1,05 s dibanding teori 1,00 s, galatnya hanya +5% (dalam toleransi kapasitor). Latihan: Hitung galat persen jika terbaca 0,92 s.</p>
   <h4>Batas Cakupan</h4>
@@ -1950,7 +1950,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Laju penyusutan dua puncak osilasi berurutan mengungkap resistansi total nyata termasuk resistansi kawat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium terkait mengukur $\alpha$ dan $\omega_d$ dari ringing. 2) Terapkan relasi utama $\delta = \ln\left(\frac{y_1}{y_2}\right) = \alpha T_d \implies \alpha = \frac{\delta}{T_d}$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
+  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium. 2) Terapkan relasi utama $\delta = \ln\left(\frac{y_1}{y_2}\right) = \alpha T_d \implies \alpha = \frac{\delta}{T_d}$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bila dua puncak terukur $y_1=2,0$ V dan $y_2=0,736$ V berjarak $T_d=36,3$ ms, maka $\delta=1,0$ sehingga $\alpha \approx 27,5$ rad/s. Latihan: Cari resistansi total bila $L=0,5$ H ($R_{\text{tot}}=2\alpha L$).</p>
   <h4>Batas Cakupan</h4>
@@ -1972,7 +1972,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika impedansi murni resistif di resonansi, beda fasa nol membuat tampilan $X$-$Y$ osiloskop tepat berupa garis lurus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium terkait menemukan $f_0$ dengan metode lissajous. 2) Terapkan relasi utama $\theta(f_0) = 0^\circ \iff \text{garis lurus di mode X-Y}$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
+  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium. 2) Terapkan relasi utama $\theta(f_0) = 0^\circ \iff \text{garis lurus di mode X-Y}$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama, garis lurus tercapai tepat di sekitar $31,8$ Hz (bukan 20 Hz maupun 50 Hz). Latihan: Jelaskan bentuk kurva saat frekuensi jauh di atas $f_0$.</p>
   <h4>Batas Cakupan</h4>
@@ -1994,7 +1994,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Banyak perbedaan antara teori dan lab hilang begitu resistansi internal generator sinyal 50 $\Omega$ ditambahkan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium terkait mengidentifikasi sumber galat eksperimen. 2) Terapkan relasi utama $R_{\text{total}} = R + R_{\text{gen}} + R_L$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
+  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium. 2) Terapkan relasi utama $R_{\text{total}} = R + R_{\text{gen}} + R_L$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada desain $R=10\,\Omega$, tambahan $R_{\text{gen}}=50\,\Omega$ membuat total menjadi $60\,\Omega$ dan langsung menjatuhkan $Q$ dari 10 menjadi hanya 1,67! Latihan: Solusi apa untuk mencegah pembebanan tersebut?</p>
   <h4>Batas Cakupan</h4>
@@ -2016,7 +2016,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pelaporan sistematis memudahkan penelusuran sumber deviasi pada setiap percobaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium terkait ringkasan laporan praktikum rlc. 2) Terapkan relasi utama $\text{Galat}(\%) = \frac{|X_{\text{ukur}} - X_{\text{teori}}|}{X_{\text{teori}}} \times 100\%$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
+  <p>1) Identifikasi data uji transien atau respons frekuensi yang tersedia di laboratorium. 2) Terapkan relasi utama $\text{Galat}(\%) = \frac{|X_{\text{ukur}} - X_{\text{teori}}|}{X_{\text{teori}}} \times 100\%$. 3) Ukur parameter puncak, waktu naik, atau frekuensi $-3$ dB dari kurva pengamatan. 4) Bandingkan nilai prediksi model dengan hasil ukur lalu catat residu penyimpangan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Bila teori $f_0=31,83$ Hz dan ukur $31,2$ Hz, galatnya $2,0\%$ — sangat baik untuk toleransi komponen 5%. Latihan: Susun baris tabel yang sama untuk $Q$ dan $BW$.</p>
   <h4>Batas Cakupan</h4>
@@ -2044,7 +2044,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kasus terpadu menguji seluruh rumus Bab 1–17 pada satu sirkuit tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi terkait spesifikasi dan parameter kasus. 2) Terapkan relasi utama $R=100\,\Omega, \quad L=0,5\text{ H}, \quad C=50\,\mu\text{F}, \quad V_s=10\text{ V}$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
+  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi. 2) Terapkan relasi utama $R=100\,\Omega, \quad L=0,5\text{ H}, \quad C=50\,\mu\text{F}, \quad V_s=10\text{ V}$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Hasil terhitung dasar: $\alpha=100$ rad/s, $\omega_0=200$ rad/s, $f_0=31,83$ Hz, dan $\zeta=0,50$. Latihan: Verifikasi nilai $R_{\text{kritis}}=200\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -2066,7 +2066,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Hanya dengan mengubah resistor $R$, perilaku gelombang berubah drastis tanpa menyentuh $L$ maupun $C$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi terkait perbandingan tiga rezim ($r=100, 200, 250\,\omega$). 2) Terapkan relasi utama $R=100: \zeta=0,5; \quad R=200: \zeta=1,0; \quad R=250: \zeta=1,25$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
+  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi. 2) Terapkan relasi utama $R=100: \zeta=0,5; \quad R=200: \zeta=1,0; \quad R=250: \zeta=1,25$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Akar: $R=100 \to -100 \pm j173,2$; $R=200 \to -200$ (kembar); $R=250 \to -100, -400$. Latihan: Tentukan mana yang tercepat mencapai tunak tanpa <em>overshoot</em>.</p>
   <h4>Batas Cakupan</h4>
@@ -2088,7 +2088,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Penurunan $R$ sebesar 10 kali langsung menaikkan $Q$ 10 kali dan menyempitkan $BW$ 10 kali.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi terkait respons resonansi dan pita setengah daya. 2) Terapkan relasi utama $Q=1: BW=200\text{ rad/s}; \qquad Q=10: BW=20\text{ rad/s}$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
+  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi. 2) Terapkan relasi utama $Q=1: BW=200\text{ rad/s}; \qquad Q=10: BW=20\text{ rad/s}$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $R=100\,\Omega$: $\omega_1=123,61$, $\omega_0=200$, $\omega_2=323,61$ rad/s ($BW=200$ rad/s). Latihan: Cek ulang $\sqrt{\omega_1\omega_2}=200$ rad/s.</p>
   <h4>Batas Cakupan</h4>
@@ -2110,7 +2110,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Kenaikan $Q$ meningkatkan selektivitas sekaligus menuntut komponen berating tegangan dan daya lebih tinggi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi terkait evaluasi daya dan rating komponen. 2) Terapkan relasi utama $P(\omega_0) = \frac{V_m^2}{2R}, \qquad V_{C,\text{maks}} = Q V_m$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
+  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi. 2) Terapkan relasi utama $P(\omega_0) = \frac{V_m^2}{2R}, \qquad V_{C,\text{maks}} = Q V_m$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $R=100\,\Omega$: $P=0,50$ W, $V_C=10$ V. Pada $R=10\,\Omega$: $P=5,00$ W, $V_C=100$ V! Latihan: Tentukan rating watt resistor aman untuk kedua kasus.</p>
   <h4>Batas Cakupan</h4>
@@ -2132,7 +2132,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Pada sambungan paralel, $R$ kecil justru memperlebar pita dan memperbesar redaman.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi terkait adaptasi ke rlc paralel. 2) Terapkan relasi utama $\alpha_p = \frac{1}{2RC}, \qquad BW_p = \frac{1}{RC}$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
+  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi. 2) Terapkan relasi utama $\alpha_p = \frac{1}{2RC}, \qquad BW_p = \frac{1}{RC}$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Dengan $R=100\,\Omega$, $Q_p=1,0$ dan $BW_p=200$ rad/s; saat $R$ diturunkan ke $10\,\Omega$, $Q_p$ anjlok ke $0,1$ (sangat teredam!). Latihan: Nilai $R$ berapa yang memberi $Q_p=10$ paralel?</p>
   <h4>Batas Cakupan</h4>
@@ -2154,9 +2154,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Daftar periksa akhir memastikan setiap solusi rangkaian listrik RLC bebas salah tanda, salah satuan, maupun salah asumsi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Rangkum parameter inti rangkaian ($R, L, C, \alpha, \omega_0, Q, BW$) dalam tabel verifikasi terkait ringkasan dan daftar periksa akhir. 2) Terapkan relasi utama $\text{Buku 39 tuntas} \implies \text{lanjut ke Buku 40 (Termal &amp; Reaksi Kimia)}.$. 3) Silangkan hasil domain waktu, fasor, dan fungsi alih pada titik kerja yang sama. 4) Tutup dengan kesimpulan kelayakan teknis, batas model ideal, dan catatan keselamatan.</p>
+  <p>1) Cek keseimbangan dimensi seluruh persamaan: $[\alpha] = [\omega_0] = [BW] = \text{rad/s}$ dan $[Q] = 1$. 2) Verifikasi identitas geometri $\omega_1\omega_2 = \omega_0^2$ serta $\omega_2 - \omega_1 = \omega_0/Q$. 3) Silangkan neraca energi $W_L + W_C + W_R = W_{\text{sumber}}$ pada titik operasi acuan. 4) Konfirmasi keselarasan seluruh angka desain antara model waktu, fasor, dan numerik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Seluruh contoh utama diverifikasi otomatis Python: $\omega_0=200$ rad/s, $f_0=31,83$ Hz, $R_{\text{kritis}}=200\,\Omega$, $BW=200$ rad/s ($Q=1$), dan $P_{\text{res}}=0,50$ W. Latihan: Simpan lembar rumus dualitas seri-paralel untuk referensi cepat.</p>
+  <p>Seluruh contoh utama diverifikasi otomatis Python: $\omega_0=200$ rad/s, $f_0=31,83$ Hz, $R_{\text{kritis}}=200\,\Omega$, $BW=200$ rad/s ($Q=1$), dan $P_{\text{res}}=0,50$ W. Latihan: Latihan sintesis: Untuk RLC seri $R=20\,\Omega$, $L=0{,}4\text{ H}$, $C=10\,\mu\text{F}$, hitung $\omega_0$, $\alpha$, $Q$, $BW$, serta frekuensi setengah daya $\omega_1$ dan $\omega_2$ lalu cek $\omega_1\omega_2 = \omega_0^2$.</p>
   <h4>Batas Cakupan</h4>
   <p>Penutup tuntas seluruh kajian sirkuit listrik orde satu dan dua.</p>
   <h4>Keterkaitan</h4>
