@@ -487,7 +487,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Untuk matriks non-normal A, nilai eigen dari bagian simetris S = (A + Aᵀ)/2 menentukan apakah ||x(t)|| menyusut monoton (S definit negatif) atau dapat membesar sementara (S indefinit).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bentuk S = (A + Aᵀ)/2. Hitung tr(S) = tr(A) = 2α dan det(S). Jika det(S) &lt; 0, ada sektor sudut tempat lintasan spiral stabil menjauh sesaat dari titik asal!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada M4 = [[−1, −4], [1, −1]], S = [[−1, −1,5], [−1,5, −1]] memiliki det(S) = 1 − 2,25 = −1,25 &lt; 0, jadi pada titik [−1, 1]ᵀ diperoleh xᵀSx = −1 − 1 + 3 = +1 &gt; 0 (jarak sesaat membesar walau sistem spiral stabil!). Latihan: periksa apakah ||x(t)|| selalu turun monoton untuk M1 dan M16.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada M4 = [[−1, −4], [1, −1]], S = [[−1, −1,5], [−1,5, −1]] memiliki det(S) = 1 − 2,25 = −1,25 &lt; 0, jadi pada titik [−1, 1]ᵀ diperoleh xᵀSx = −1 + 1,5 + 1,5 − 1 = +1 &gt; 0 (jarak sesaat membesar walau sistem spiral stabil!). Latihan: periksa apakah ||x(t)|| selalu turun monoton untuk M1 dan M16.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan mendalam mengenai pseudospektra dan pertumbuhan transien matriks berdimensi besar tidak masuk cakupan buku ini.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan anomali visual yang sering membingungkan pembaca saat menggambar spiral miring di Bab 9. Sumber: Strogatz (2018, §5.2).</p>
   <h4>Kesalahan umum</h4><p>Menarik kesimpulan sistem tak stabil hanya karena melihat satu potongan lintasan yang menjauhi lingkaran satuan pada kuadran tertentu.</p>
@@ -670,7 +670,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Matriks transpos Aᵀ memiliki τ, Δ, dan D identik dengan A, tetapi menukar b ↔ c sehingga arah putaran terbalik.</li>
-    <li>Matriks invers A⁻¹ memiliki nilai eigen 1/λ = (α ∓ iβ)/(α² + β²), sehingga mempertahankan tanda α (stabilitas) tetapi membalik arah putaran?</li>
+    <li>Matriks invers A⁻¹ memiliki nilai eigen 1/λ = (α ∓ iβ)/(α² + β²), sehingga mempertahankan tanda α (stabilitas) tetapi membalik arah putaran.</li>
     <li>Verifikasi tepat tanda A₂₁ pada A⁻¹ = (1/Δ)[[d, −b], [−c, a]]: karena Δ &gt; 0 untuk D &lt; 0, tanda entri kiri bawah adalah −c (arah putaran terbalik!).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Jika A memiliki D &lt; 0 (sehingga Δ &gt; 0), maka baik Aᵀ maupun A⁻¹ tetap memiliki jenis stabilitas yang sama dengan A (stabil tetap stabil, pusat tetap pusat) tetapi keduanya memiliki arah putaran yang berlawanan dengan A.</p>
@@ -733,7 +733,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Karena elips didefinisikan oleh μ₁u² + μ₂v² = K, panjang setengah sumbu adalah √(K/μ₁) (mayor, milik eigen terkecil) dan √(K/μ₂) (minor, milik eigen terbesar).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun M_Q = [[c, −a], [−a, −b]] (dengan c &gt; 0). Selesaikan μ² − (c − b)μ + Δ = 0. Hitung sudut kemiringan sumbu mayor memakai tan(2φ) = −2a / (c + b).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada M5 (a = 2, b = −5, c = 1), M_Q = [[1, −2], [−2, 5]]. Karakteristiknya μ² − 6μ + 1 = 0 memberi μ = 3 ± 2√2 (μ₁ ≈ 0,1716 dan μ₂ ≈ 5,8284). Rasio sumbu mayor:minor adalah √(μ₂/μ₁) = √2 + 1 / (√2 − 1) = 3 + 2√2 ≈ 5,8284! Sumbu mayor sangat lonjong dengan sudut tan(2φ) = −4/(1 − 5) = +1 → φ = 22,5°. Latihan: cari sudut dan rasio sumbu untuk M12.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada M5 (a = 2, b = −5, c = 1), M_Q = [[1, −2], [−2, 5]]. Karakteristiknya μ² − 6μ + 1 = 0 memberi μ = 3 ± 2√2 (μ₁ ≈ 0,1716 dan μ₂ ≈ 5,8284). Rasio sumbu mayor:minor adalah √(μ₂/μ₁) = (√2 + 1) / (√2 − 1) = 3 + 2√2 ≈ 5,8284! Sumbu mayor sangat lonjong dengan sudut tan(2φ) = −4/(1 − 5) = +1 → φ = 22,5°. Latihan: cari sudut dan rasio sumbu untuk M12.</p>
   <h4>Batas Cakupan</h4><p>Hanya membahas sumbu utama elips 2D; elipsoid berdimensi tinggi tidak masuk lingkup.</p>
   <h4>Keterkaitan</h4><p>Menjawab kebingungan umum dari Bab 3.A tentang beda antara vektor (p, q) dan sumbu utama elips. Sumber: Hirsch, Smale, &amp; Devaney (2013, §3.4).</p>
   <h4>Kesalahan umum</h4><p>Menganggap sumbu mayor sejajar dengan nilai eigen terbesar μ₂, padahal di persamaan μ₁u² + μ₂v² = K justru μ₁ terkecil yang memberi sumbu terpanjang.</p>
@@ -1120,7 +1120,7 @@
   </details>
   <details>
   <summary><h3>C. Contoh pengisian tabel lengkap 10 matriks rujukan</h3></summary>
-  <p><strong>Catatan:</strong> Menampilkan satu tabel utuh berisi seluruh spektrum contoh dari M1 hingga M14 agar pembaca dapat melakukan perbandingan langsung.</p>
+  <p><strong>Catatan:</strong> Menampilkan tabel perbandingan terstruktur untuk 10 matriks rujukan (4 baris contoh terisi lengkap dan 6 baris latihan mandiri) dari spektrum M1 hingga M14 agar pembaca dapat melakukan perbandingan langsung.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu memeriksa dan mereplikasi perhitungan tabel klasifikasi lengkap lintas semua kategori.</p>
   <h4>Poin bahasan</h4>
