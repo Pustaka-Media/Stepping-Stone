@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kapan asumsi binomial (independen, dua hasil, banyak percobaan tetap) mulai dilanggar dan memilih perluasan yang tepat.</p>
   <h4>Poin bahasan</h4><p>Pelanggaran independensi (tanpa pengembalian → hipergeometrik); pelanggaran dua kategori (k ≥ 3 kategori → multinomial); pelanggaran n tetap (menunggu r sukses → binomial negatif).</p>
-  <h4>Definisi &amp; notasi</h4><p>Sebaran diskrit lanjutan memperluas ruang Bernoulli $(n, p)$ ketika populasi terbatas tanpa pengembalian, kategori $k \ge 3$, atau jumlah percobaan $T$ acak (Blitzstein &amp; Hwang, 2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebaran diskrit lanjutan memperluas ruang Bernoulli $(n, p)$ ketika populasi terbatas tanpa pengembalian, kategori $k \ge 3$, atau jumlah percobaan $T$ acak (Blitzstein &amp; Hwang, 2019; Grinstead &amp; Snell, 2012).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek 3 asumsi: (1) Apakah ada pengembalian? (2) Berapa jumlah kategori hasil $k$? (3) Apakah $n$ tetap atau berhenti pada sukses ke-$r$?</p>
   <h4>Contoh &amp; latihan</h4><p>Kotak 20 resistor (6 rusak), ambil 4 tanpa pengembalian → hipergeometrik; pilah komponen ke kategori baik/ringan/berat → multinomial; uji hingga 3 resistor baik → binomial negatif. Latihan: klasifikasikan 3 skenario gudang sesuai asumsi yang dilanggar.</p>
   <h4>Batas Cakupan</h4><p>Hanya memetakan konsep tiga keluarga; rumus PMF lengkap dibahas di Bab 2, 5, dan 7.</p>
@@ -31,7 +31,7 @@
   <h4>Poin bahasan</h4><p>Lot berisi 50 unit (8 cacat, 12 grade B, 30 grade A); bandingkan pertanyaan tanpa pengembalian, banyak kategori, dan penghentian saat target tercapai.</p>
   <h4>Definisi &amp; notasi</h4><p>Suatu populasi terbatas berukuran $N$ dengan proporsi kategori $p_j = K_j/N$ menghasilkan perilaku bergantung saat diambil tanpa pengembalian (Ross, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk 1 lot $N=50$: pertanyaan (a) jumlah cacat pada $n=6$ tanpa pengembalian → $H(50,8,6)$; (b) cacah $(A,B,\text{cacat})$ dengan pengembalian → $\mathrm{Mult}(n; p_A, p_B, p_C)$; (c) nomor unit saat cacat ke-3 ditemukan → $\mathrm{NB}(r=3, p)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $N=50, K=8, n=6$, peluang tanpa cacat adalah $H(50,8,6;0) = \binom{8}{0}\binom{42}{6}/\binom{50}{6} \approx 0{,}3301$, bukan $(42/50)^6 \approx 0{,}3040$. Latihan: identifikasi model untuk 3 pertanyaan tambahan pada lot buku cetak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $N=50, K=8, n=6$, peluang tanpa cacat adalah $H(50,8,6;0) = \binom{8}{0}\binom{42}{6}/\binom{50}{6} \approx 0{,}3301$, bukan $(42/50)^6 \approx 0{,}3513$. Latihan: identifikasi model untuk 3 pertanyaan tambahan pada lot buku cetak.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada identifikasi model, bukan penurunan ekspektasi atau varian.</p>
   <h4>Keterkaitan</h4><p>Mengacu pada Bab 1.A dan menjadi jembatan ke kajian kasus Bab 15 dan 18.</p>
   <h4>Kesalahan umum</h4><p>Mengira satu lot data hanya bisa dimodelkan oleh satu keluarga sebaran tunggal.</p>
@@ -185,7 +185,7 @@
   <h4>Poin bahasan</h4><p>Definisi indikator $I_j = 1$ jika tarikan ke-$j$ sukses; kesamaan peluang marginal $P(I_j=1)=K/N$; linearitas harapan tanpa independensi.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika $X = \sum_{j=1}^n I_j$ dengan $I_j \sim \mathrm{Bern}(K/N)$ meskipun saling bergantung, maka $E[X] = n\frac{K}{N}$ (Blitzstein &amp; Hwang, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Set $p = K/N$; hitung $E[X] = np = n(K/N)$; pastikan sama dengan $\sum k\,p(k)$ pada tabel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $H(20,6,4)$: $p = 6/20 = 0{,}30$, maka $E[X] = 4 \times 0{,}30 = 1{,}20$. Cek tabel Bab 2.A: $0(0{,}2066)+1(0{,}4508)+2(0{,}2817)+3(0{,}0578)+4(0{,}0031) = 1{,}2001 \approx 1{,}20$. Latihan: hitung $E[X]$ untuk $H(50,8,6)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $H(20,6,4)$: $p = 6/20 = 0{,}30$, maka $E[X] = 4 \times 0{,}30 = 1{,}20$. Cek tabel Bab 2.A: $0(0{,}2066)+1(0{,}4508)+2(0{,}2817)+3(0{,}0578)+4(0{,}0031) = 1{,}2000 \approx 1{,}20$. Latihan: hitung $E[X]$ untuk $H(50,8,6)$.</p>
   <h4>Batas Cakupan</h4><p>Hanya menggunakan linearitas harapan dan kovariansi indikator; tanpa pembuktian hipergeometrik tingkat lanjut.</p>
   <h4>Keterkaitan</h4><p>Memakai sifat indikator dari Buku 07 dan kovariansi dasar Buku 08.</p>
   <h4>Kesalahan umum</h4><p>Mengira $E[X] = nK/N$ hanya berlaku jika pengambilan dilakukan dengan pengembalian.</p>
@@ -234,7 +234,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih keluarga lanjutan: uji momen</h3></summary>
+  <summary><h3>E. Uji momen</h3></summary>
   <p><strong>Catatan:</strong> Membedakan hipergeometrik dan binomial dari pasangan $(E, \mathrm{Var})$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendiagnosis apakah pasangan rata-rata dan varian berasal dari sampel terbatas atau bebas.</p>
@@ -311,7 +311,7 @@
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih keluarga lanjutan: eksak vs hampiran</h3></summary>
+  <summary><h3>E. Eksak vs hampiran</h3></summary>
   <p><strong>Catatan:</strong> Melatih keputusan cepat antara eksak hipergeometrik dan hampiran binomial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih metode hitung paling tepat sesuai ukuran populasi dan toleransi galat.</p>
@@ -481,7 +481,7 @@ e j$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih keluarga lanjutan: varian selisih dua kategori</h3></summary>
+  <summary><h3>E. Varian selisih dua kategori</h3></summary>
   <p><strong>Catatan:</strong> Menghitung $\mathrm{Var}(X_i - X_j)$ dengan memasukkan suku $-2\mathrm{Cov}(X_i,X_j)$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa selisih dua kategori memiliki varian lebih besar daripada jumlah varian masing-masing.</p>
@@ -558,7 +558,7 @@ e j$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih keluarga lanjutan: NB vs binomial</h3></summary>
+  <summary><h3>E. NB vs binomial</h3></summary>
   <p><strong>Catatan:</strong> Membedakan eksperimen berbatas $n$ tetap vs target $r$ tetap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih binomial atau binomial negatif secara tepat pada soal berbunyi mirip.</p>
@@ -727,7 +727,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih keluarga lanjutan: waktu tunggu bertahap</h3></summary>
+  <summary><h3>E. Waktu tunggu bertahap</h3></summary>
   <p><strong>Catatan:</strong> Menerapkan dekomposisi geometrik pada proses dua tahap yang saling bebas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan sistem berurutan dengan peluang sukses berbeda vs sama.</p>
@@ -804,7 +804,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih keluarga lanjutan: soal ambigu</h3></summary>
+  <summary><h3>E. Soal ambigu</h3></summary>
   <p><strong>Catatan:</strong> Menangani soal cerita yang belum menyebutkan apakah ada pengembalian atau ukuran populasi $N$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan pertanyaan klarifikasi yang tepat sebelum menghitung.</p>
@@ -845,8 +845,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menentukan daftar baris tabel utama beserta simbol peubah acak masing-masing.</p>
   <h4>Poin bahasan</h4><p>Lima baris: $H(N,K,n)$, $\mathrm{Bin}(n,p)$, $\mathrm{Mult}(n;p_1,\dots,p_k)$, $\mathrm{NB}_T(r,p)$ (serta $\mathrm{NB}_Y$), dan $\mathrm{Geom}_T(p)$.</p>
   <h4>Definisi &amp; notasi</h4><p>Tabel referensi distribusi diskrit menyatukan notasi baku, dukungan, PMF, nilai harapan, dan varian untuk mempercepat verifikasi perhitungan (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Buat satu baris per keluarga dengan kolom seragam: Nama/Notasi, Parameter, Dukungan, PMF, $E[X]$, $\\mathrm{Var}(X)$, dan Syarat Utama.</p>
-  <h4>Contoh &amp; latihan</h4><p>Baris $H(N,K,n)$: dukungan $\\max(0,n-N+K)\\le k\\le\\min(n,K)$; baris $\\mathrm{NB}_T(r,p)$: dukungan $t\\ge r$; baris $\\mathrm{Geom}_T(p)$: kasus $r=1$. Latihan: tambahkan baris $\\mathrm{NB}_Y(r,p)$ lengkap dengan dukungannya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat satu baris per keluarga dengan kolom seragam: Nama/Notasi, Parameter, Dukungan, PMF, $E[X]$, $\mathrm{Var}(X)$, dan Syarat Utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris $H(N,K,n)$: dukungan $\max(0,n-N+K)\le k\le\min(n,K)$; baris $\mathrm{NB}_T(r,p)$: dukungan $t\ge r$; baris $\mathrm{Geom}_T(p)$: kasus $r=1$. Latihan: tambahkan baris $\mathrm{NB}_Y(r,p)$ lengkap dengan dukungannya.</p>
   <h4>Batas Cakupan</h4><p>Terbatas pada 5 keluarga diskrit utama; Poisson sudah berada di Buku 10.</p>
   <h4>Keterkaitan</h4><p>Mengumpulkan hasil Bab 2, 3, 5, 6, 7, 8, dan 9.</p>
   <h4>Kesalahan umum</h4><p>Mencampurkan notasi $T$ dan $Y$ dalam satu baris tanpa label pembeda.</p>
@@ -860,7 +860,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Poin bahasan</h4><p>$H$: $0\le K\le N, 0\le n\le N$ bulat; $\mathrm{Mult}$: $p_j\ge 0, \sum p_j=1$; $\mathrm{NB}$: $r\ge 1$ bulat, $0\lt p\le 1$.</p>
   <h4>Definisi &amp; notasi</h4><p>Syarat domain parameter adalah prasyarat formal agar rumus PMF mendefinisikan ukuran peluang yang sah (Ross, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk setiap baris, tuliskan tipe bilangan (bulat/real), batas bawah, batas atas, dan kendala jumlah jika ada.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh sel $\\mathrm{Mult}(n;p_1,\\dots,p_k)$: '$n\\in\\mathbb{Z}_{\\ge 0}$; $p_j\\in[0,1]$; $\\sum_{j=1}^k p_j=1$'. Latihan: isi syarat sah untuk $\\mathrm{Bin}(n,p)$ dan $\\mathrm{Geom}_T(p)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh sel $\mathrm{Mult}(n;p_1,\dots,p_k)$: '$n\in\mathbb{Z}_{\ge 0}$; $p_j\in[0,1]$; $\sum_{j=1}^k p_j=1$'. Latihan: isi syarat sah untuk $\mathrm{Bin}(n,p)$ dan $\mathrm{Geom}_T(p)$.</p>
   <h4>Batas Cakupan</h4><p>Parameter diskrit klasik; tidak membahas $r$ real positif.</p>
   <h4>Keterkaitan</h4><p>Merujuk kembali ke validasi Bab 1.F.</p>
   <h4>Kesalahan umum</h4><p>Menulis syarat $p\ge 0$ untuk binomial negatif padahal $p=0$ membuat $E[T]$ tak terhingga.</p>
@@ -873,8 +873,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Mengisi satu baris referensi lengkap termasuk kasus khusus dan catatan koreksi.</p>
   <h4>Poin bahasan</h4><p>Bandingkan baris $H(20,6,4)$ ($E=1{,}20; \mathrm{Var}=0{,}7074$) dan $\mathrm{NB}_T(3;0{,}4)$ ($E=7{,}50; \mathrm{Var}=11{,}25$).</p>
   <h4>Definisi &amp; notasi</h4><p>Menyertakan contoh numerik terhitung pada tabel referensi membantu menguji ketepatan substitusi rumus (Bertsekas &amp; Tsitsiklis, 2008).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tambahkan satu kolom 'Contoh Cepat' yang memuat 1 nilai PMF, 1 nilai $E$, dan 1 nilai $\\mathrm{Var}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sel Contoh Cepat $H(20,6,4)$: $P(X=1)\\approx 0{,}4508$, $E=1{,}20$, $\\mathrm{FPC}=16/19\\approx 0{,}8421$, $\\mathrm{Var}\\approx 0{,}7074$. Latihan: isi kolom Contoh Cepat untuk $\\mathrm{Mult}(6;0{,}5;0{,}3;0{,}2)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan satu kolom 'Contoh Cepat' yang memuat 1 nilai PMF, 1 nilai $E$, dan 1 nilai $\mathrm{Var}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sel Contoh Cepat $H(20,6,4)$: $P(X=1)\approx 0{,}4508$, $E=1{,}20$, $\mathrm{FPC}=16/19\approx 0{,}8421$, $\mathrm{Var}\approx 0{,}7074$. Latihan: isi kolom Contoh Cepat untuk $\mathrm{Mult}(6;0{,}5;0{,}3;0{,}2)$.</p>
   <h4>Batas Cakupan</h4><p>Contoh mini 1 baris per keluarga.</p>
   <h4>Keterkaitan</h4><p>Dipakai ulang sebagai lembar bantu Bab 13–14.</p>
   <h4>Kesalahan umum</h4><p>Menulis rumus varian tanpa menuliskan catatan $\mathrm{FPC}$ atau kovariansi silang.</p>
@@ -888,7 +888,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Poin bahasan</h4><p>Uji (1) $\mathrm{FPC}\to 1$ ubah $H$ ke $\mathrm{Bin}$; uji (2) $k=2$ ubah $\mathrm{Mult}$ ke $\mathrm{Bin}$; uji (3) $r=1$ ubah $\mathrm{NB}$ ke $\mathrm{Geom}$.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemeriksaan kasus batas menjamin tidak ada salah ketik pada eksponen atau koefisien faktorial tabel (Feller, 1968).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan tiga nilai batas ke tabel dan pastikan hasil aljabar tepat cocok dengan baris pasangannya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $\\mathrm{Mult}$ dengan $k=2, p_1=p, p_2=1-p$: $\\mathrm{Cov}(X_1,X_2)=-np(1-p)$, $\\rho=-1$, dan $P(x, n-x)=\\frac{n!}{x!(n-x)!}p^x(1-p)^{n-x}$ — identik dengan $\\mathrm{Bin}(n,p)$. Latihan: uji reduksi $r=1$ pada $\\mathrm{NB}_Y$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $\mathrm{Mult}$ dengan $k=2, p_1=p, p_2=1-p$: $\mathrm{Cov}(X_1,X_2)=-np(1-p)$, $\rho=-1$, dan $P(x, n-x)=\frac{n!}{x!(n-x)!}p^x(1-p)^{n-x}$ — identik dengan $\mathrm{Bin}(n,p)$. Latihan: uji reduksi $r=1$ pada $\mathrm{NB}_Y$.</p>
   <h4>Batas Cakupan</h4><p>Hanya uji konsistensi aljabar internal.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 4 dan Bab 9 ke tabel utama.</p>
   <h4>Kesalahan umum</h4><p>Menyalin tabel tanpa memeriksa apakah eksponen $(t-r)$ dan $(1-p)^y$ benar.</p>
@@ -902,7 +902,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Poin bahasan</h4><p>Pemetaan istilah: 'isi lot'=$N$, 'cacat dalam lot'=$K$, 'ukuran uji petik'=$n$, 'target sukses'=$r$.</p>
   <h4>Definisi &amp; notasi</h4><p>Kesalahan paling umum dalam memakai tabel rumus bukan aljabar, melainkan salah memasangkan simbol parameter ke angka soal (Ross, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Buat daftar kamus mini sebelum masuk ke perhitungan soal cerita Bab 15 dan 18.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada soal 'dari 40 paket berisi 6 rusak, periksa 5 paket': catat $N=40, K=6, n=5$ (bukan $N=40, n=6, K=5$). Latihan: petakan istilah 'mencapai 5 pembeli loyal dengan tingkat konversi 25%' ke simbol $\\mathrm{NB}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada soal 'dari 40 paket berisi 6 rusak, periksa 5 paket': catat $N=40, K=6, n=5$ (bukan $N=40, n=6, K=5$). Latihan: petakan istilah 'mencapai 5 pembeli loyal dengan tingkat konversi 25%' ke simbol $\mathrm{NB}$.</p>
   <h4>Batas Cakupan</h4><p>Panduan pemetaan istilah Bahasa Indonesia baku.</p>
   <h4>Keterkaitan</h4><p>Menjadi persiapan langsung menuju Bab 12–15.</p>
   <h4>Kesalahan umum</h4><p>Menukar $K$ (banyak sukses di populasi) dengan $n$ (ukuran sampel).</p>
@@ -921,9 +921,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan keluaran salah (binomial) dan keluaran benar (hipergeometrik) secara kuantitatif.</p>
   <h4>Poin bahasan</h4><p>Pada $H(20,6,4)$: $\mathrm{Var}_B = 0{,}8400$ vs $\mathrm{Var}_H = 0{,}7074$ (kelebihan $+18{,}7\%$); pada $k=4$, $\mathrm{Bin}$ lebih dari $2{,}6\times$ nilai eksak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Mengabaikan ketergantungan pada sampling tanpa pengembalian menyebabkan melebihkan varian sebesar faktor $\\frac{N-1}{N-n}$ (Ross, 2019).</p>
+  <h4>Definisi &amp; notasi</h4><p>Mengabaikan ketergantungan pada sampling tanpa pengembalian menyebabkan melebihkan varian sebesar faktor $\frac{N-1}{N-n}$ (Ross, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek rasio $f=n/N$ dan selalu tanya: 'Apakah unit yang diuji dikembalikan ke lot sebelum tarikan berikutnya?'</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji kartu: peluang 4 kartu hati dari 4 tarikan tanpa kembali adalah $\\frac{\\binom{13}{4}}{\\binom{52}{4}} = \\frac{715}{270725} \\approx 0{,}00264$, bukan $(1/4)^4 \\approx 0{,}00391$ (galat relatif $+48\\%$). Latihan: hitung galat serupa untuk 5 kartu as (0 mungkin di hipergeometrik vs positif di binomial!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji kartu: peluang 4 kartu hati dari 4 tarikan tanpa kembali adalah $\frac{\binom{13}{4}}{\binom{52}{4}} = \frac{715}{270725} \approx 0{,}00264$, bukan $(1/4)^4 \approx 0{,}00391$ (galat relatif $+48\%$). Latihan: hitung galat serupa untuk 5 kartu as (0 mungkin di hipergeometrik vs positif di binomial!).</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kesalahan hipergeometrik vs binomial.</p>
   <h4>Keterkaitan</h4><p>Memperdalam Bab 4 dengan contoh kegagalan konkret.</p>
   <h4>Kesalahan umum</h4><p>Menganggap $N=52$ selalu 'cukup besar' untuk semua perhitungan presisi.</p>
@@ -935,9 +935,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengoreksi dua cacat multinomial: $\sum p_j \ne 1$ dan mengabaikan koefisien $\frac{n!}{x_1!\cdots x_k!}$.</p>
   <h4>Poin bahasan</h4><p>Dua contoh cacat: lupa kategori 'lainnya' dan mengira $P(x_1,x_2,x_3) = P(X_1=x_1)P(X_2=x_2)P(X_3=x_3)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena komponen vektor multinomial terikat oleh $\\sum X_j = n$, peluang bersama tidak sama dengan hasil kali peluang marginal binomial (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Audit: (1) pastikan $\\sum p_j = 1$; (2) pastikan $\\sum x_j = n$; (3) pastikan memakai koefisien multinomial tunggal, bukan perkalian tiga koefisien binomial.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $\\mathrm{Mult}(6;0{,}5;0{,}3;0{,}2)$: nilai benar $P(3,2,1)=0{,}1350$. Jika salah mengalikan tiga binomial marginal: $0{,}3125\\times 0{,}3241\\times 0{,}3932 \\approx 0{,}0398$ (salah jauh!). Latihan: temukan kesalahan saat $p_1=0{,}4, p_2=0{,}3$ dihitung tanpa $p_3$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena komponen vektor multinomial terikat oleh $\sum X_j = n$, peluang bersama tidak sama dengan hasil kali peluang marginal binomial (Blitzstein &amp; Hwang, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Audit: (1) pastikan $\sum p_j = 1$; (2) pastikan $\sum x_j = n$; (3) pastikan memakai koefisien multinomial tunggal, bukan perkalian tiga koefisien binomial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $\mathrm{Mult}(6;0{,}5;0{,}3;0{,}2)$: nilai benar $P(3,2,1)=0{,}1350$. Jika salah mengalikan tiga binomial marginal: $0{,}3125\times 0{,}3241\times 0{,}3932 \approx 0{,}0398$ (salah jauh!). Latihan: temukan kesalahan saat $p_1=0{,}4, p_2=0{,}3$ dihitung tanpa $p_3$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kesalahan PMF multinomial.</p>
   <h4>Keterkaitan</h4><p>Mencegah kesalahan yang diulas di Bab 5–6.</p>
   <h4>Kesalahan umum</h4><p>Mengalikan tiga koefisien $\binom{n}{x_1}\binom{n}{x_2}\binom{n}{x_3}$ sekaligus (menghitung ganda).</p>
@@ -949,9 +949,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperbaiki tertukarnya rumus $\binom{t}{r}$ dan $\binom{t-1}{r-1}$.</p>
   <h4>Poin bahasan</h4><p>Rasio tepat antara keduanya selalu $P(\mathrm{NB}_T=t) = \frac{r}{t} P(\mathrm{Bin}(t,p)=r)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Identitas penghubung $P(\\mathrm{NB}_T(r,p)=t) = \\frac{r}{t} P(\\mathrm{Bin}(t,p)=r)$ menegaskan bahwa percobaan terakhir wajib terkunci sebagai sukses (Feller, 1968).</p>
+  <h4>Definisi &amp; notasi</h4><p>Identitas penghubung $P(\mathrm{NB}_T(r,p)=t) = \frac{r}{t} P(\mathrm{Bin}(t,p)=r)$ menegaskan bahwa percobaan terakhir wajib terkunci sebagai sukses (Feller, 1968).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah urutan posisi sukses terakhir bebas (binomial) atau wajib sukses (binomial negatif).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $p=0{,}4, r=3, t=10$: $\\mathrm{Bin}(10;0{,}4;3) \\approx 0{,}2150$; $\\mathrm{NB}_T(3;0{,}4;10) = \\frac{3}{10}(0{,}2150) \\approx 0{,}0645$. Latihan: cek rasio $r/t$ pada $r=2, t=5, p=0{,}5$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $p=0{,}4, r=3, t=10$: $\mathrm{Bin}(10;0{,}4;3) \approx 0{,}2150$; $\mathrm{NB}_T(3;0{,}4;10) = \frac{3}{10}(0{,}2150) \approx 0{,}0645$. Latihan: cek rasio $r/t$ pada $r=2, t=5, p=0{,}5$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada pemisahan $\mathrm{NB}_T$ vs $\mathrm{Bin}$.</p>
   <h4>Keterkaitan</h4><p>Memperkuat Bab 7.E.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan konvensi $T$ dan $Y$ saat memakai identitas $r/t$.</p>
@@ -964,8 +964,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menjalankan audit cepat atas spesifikasi model, dukungan, koefisien, normalisasi, dan momen.</p>
   <h4>Poin bahasan</h4><p>Lima langkah: (1) cek pengembalian; (2) cek jumlah kategori; (3) cek aturan henti; (4) cek konvensi $T/Y$; (5) cek kewajaran $(E, \mathrm{Var})$.</p>
   <h4>Definisi &amp; notasi</h4><p>Prosedur perbaikan terstruktur memperkecil peluang galat berantai pada soal multi-tahap (Bertsekas &amp; Tsitsiklis, 2008).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika sebuah peluang $\\gt 1$, negatif, atau $\\sum p \\ne 1$, hentikan dan telusuri langkah 1–5 dari awal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Diberikan jawaban $P(\\mathrm{NB}_T(3;0{,}4)=2)=0{,}1$: langkah (4) langsung menangkap $t=2 \\lt r=3$ sehingga peluang wajib $0$. Latihan: audit 2 penyelesaian cacat menggunakan daftar 5 langkah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika sebuah peluang $\gt 1$, negatif, atau $\sum p \ne 1$, hentikan dan telusuri langkah 1–5 dari awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberikan jawaban $P(\mathrm{NB}_T(3;0{,}4)=2)=0{,}1$: langkah (4) langsung menangkap $t=2 \lt r=3$ sehingga peluang wajib $0$. Latihan: audit 2 penyelesaian cacat menggunakan daftar 5 langkah.</p>
   <h4>Batas Cakupan</h4><p>Daftar periksa diagnostik umum.</p>
   <h4>Keterkaitan</h4><p>Dipakai ulang pada pembahasan latihan Bab 13–14.</p>
   <h4>Kesalahan umum</h4><p>Langsung mengulang aritmetika kalkulator tanpa memeriksa apakah model dasarnya salah.</p>
@@ -978,8 +978,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Mencatat pola kesalahan, akar masalah, dan contoh tandingan dalam satu baris ringkas.</p>
   <h4>Poin bahasan</h4><p>Format log 4 kolom: Kode subbab, Kesalahan, Koreksi eksak, Contoh pemicu.</p>
   <h4>Definisi &amp; notasi</h4><p>Dokumentasi koreksi berbasis contoh tandingan memperkuat retensi konseptual dalam pemodelan peluang (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis minimal 1 baris log setiap kali menemukan selisih $\\gt 0{,}01$ antara taksiran awal dan hasil eksak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh entri: 'Bab 12.C | Memakai $\\binom{10}{3}$ untuk sukses ke-3 di ke-10 | Ganti ke $\\binom{9}{2}$ | Kalimat \"tepat pada percobaan ke-10\"'. Latihan: buat 2 entri log dari kesalahan sendiri.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis minimal 1 baris log setiap kali menemukan selisih $\gt 0{,}01$ antara taksiran awal dan hasil eksak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh entri: 'Bab 12.C | Memakai $\binom{10}{3}$ untuk sukses ke-3 di ke-10 | Ganti ke $\binom{9}{2}$ | Kalimat \"tepat pada percobaan ke-10\"'. Latihan: buat 2 entri log dari kesalahan sendiri.</p>
   <h4>Batas Cakupan</h4><p>Format catatan kerja.</p>
   <h4>Keterkaitan</h4><p>Menjadi penutup bagian diagnosis sebelum latihan terarah Bab 13–14.</p>
   <h4>Kesalahan umum</h4><p>Hanya menulis 'kurang teliti' tanpa mencatat akar salah model.</p>
@@ -999,8 +999,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menghitung $P(X=0), P(X=1), P(X=2)$ dan $P(X\ge 1)$ untuk jumlah kartu As.</p>
   <h4>Poin bahasan</h4><p>$N=52, K=4, n=5$; evaluasi peluang tepat dan komplemen.</p>
   <h4>Definisi &amp; notasi</h4><p>Masalah penarikan kartu tanpa pengembalian merupakan contoh kanonik hipergeometrik dengan $N=52$ (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\\binom{52}{5}=2.598.960$; lalu $\\binom{4}{k}\\binom{48}{5-k}/2.598.960$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil eksak: $P(X=0)\\approx 0{,}65884$; $P(X=1)\\approx 0{,}29947$; $P(X=2)\\approx 0{,}03993$; sehingga $P(X\\ge 1) = 1 - 0{,}65884 = 0{,}34116$. Latihan: hitung $P(X=3)$ dan $P(X=4)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\binom{52}{5}=2.598.960$; lalu $\binom{4}{k}\binom{48}{5-k}/2.598.960$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil eksak: $P(X=0)\approx 0{,}65884$; $P(X=1)\approx 0{,}29947$; $P(X=2)\approx 0{,}03993$; sehingga $P(X\ge 1) = 1 - 0{,}65884 = 0{,}34116$. Latihan: hitung $P(X=3)$ dan $P(X=4)$.</p>
   <h4>Batas Cakupan</h4><p>Hanya satu kelas target (As vs bukan As); bukan poker multi-kombinasi.</p>
   <h4>Keterkaitan</h4><p>Memakai rumus Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Mengalikan faktor $5!$ karena mengira urutan pengambilan memengaruhi peluang.</p>
@@ -1013,8 +1013,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menghitung seluruh PMF untuk $k=0,1,2,3,4,5$ dan menemukan modus.</p>
   <h4>Poin bahasan</h4><p>Kotak berisi 6 merah dan 9 biru ($N=15, K=6$), ambil 5 bola tanpa pengembalian.</p>
   <h4>Definisi &amp; notasi</h4><p>Penjumlahan penuh atas seluruh dukungan memungkinkan verifikasi normalisasi dan identifikasi modus secara langsung (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\\binom{15}{5}=3003$ dan masing-masing pembilang $\\binom{6}{k}\\binom{9}{5-k}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>PMF: $P(0)\\approx 0{,}0420$, $P(1)\\approx 0{,}2517$, $P(2)\\approx 0{,}4196$ (modus), $P(3)\\approx 0{,}2398$, $P(4)\\approx 0{,}0450$, $P(5)\\approx 0{,}0020$. Jumlah $=1{,}0001$ (pembulatan). Latihan: hitung $E[X]$ dan $\\mathrm{Var}(X)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\binom{15}{5}=3003$ dan masing-masing pembilang $\binom{6}{k}\binom{9}{5-k}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>PMF: $P(0)\approx 0{,}0420$, $P(1)\approx 0{,}2517$, $P(2)\approx 0{,}4196$ (modus), $P(3)\approx 0{,}2398$, $P(4)\approx 0{,}0450$, $P(5)\approx 0{,}0020$. Jumlah $=1{,}0001$ (pembulatan). Latihan: hitung $E[X]$ dan $\mathrm{Var}(X)$.</p>
   <h4>Batas Cakupan</h4><p>Satu kotak dua warna.</p>
   <h4>Keterkaitan</h4><p>Menerapkan tabel kerja Bab 2.D.</p>
   <h4>Kesalahan umum</h4><p>Menganggap modus selalu sama dengan $E[X]=2{,}0$ tanpa memeriksa peluang tiap titik (kebetulan di sini memang $k=2$).</p>
@@ -1027,8 +1027,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menyelesaikan soal lot $N=30, K=9, n=4$ dalam satu alur terpadu.</p>
   <h4>Poin bahasan</h4><p>Hitung $P(X\ge 1)$, $E[X]$, $\mathrm{FPC}$, $\mathrm{Var}(X)$, dan $\mathrm{SD}(X)$.</p>
   <h4>Definisi &amp; notasi</h4><p>Penggabungan perhitungan ekor komplemen dan dua momen pertama menguji penguasaan utuh model hipergeometrik (Bertsekas &amp; Tsitsiklis, 2008).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan $P(X\\ge 1)=1-P(X=0)$ dan $\\mathrm{Var}(X)=npq\\frac{N-n}{N-1}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>$P(X=0)=\\binom{21}{4}/\\binom{30}{4}=5985/27405\\approx 0{,}2184 \\implies P(X\\ge 1)\\approx 0{,}7816$. $E[X]=4(9/30)=1{,}20$; $\\mathrm{FPC}=26/29\\approx 0{,}8966$; $\\mathrm{Var}(X)\\approx 0{,}7531$; $\\mathrm{SD}(X)\\approx 0{,}8678$. Latihan: ulangi bila $K=6$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan $P(X\ge 1)=1-P(X=0)$ dan $\mathrm{Var}(X)=npq\frac{N-n}{N-1}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>$P(X=0)=\binom{21}{4}/\binom{30}{4}=5985/27405\approx 0{,}2184 \implies P(X\ge 1)\approx 0{,}7816$. $E[X]=4(9/30)=1{,}20$; $\mathrm{FPC}=26/29\approx 0{,}8966$; $\mathrm{Var}(X)\approx 0{,}7531$; $\mathrm{SD}(X)\approx 0{,}8678$. Latihan: ulangi bila $K=6$.</p>
   <h4>Batas Cakupan</h4><p>Soal satu tahap tanpa seleksi bersyarat lanjutan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 2 dan Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengalikan $\mathrm{FPC}=26/29$ saat menghitung varian.</p>
@@ -1042,21 +1042,21 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Poin bahasan</h4><p>Cek hasil A–C dengan identitas Vandermonde dan batas $0\le \mathrm{Var}(H) \lt \mathrm{Var}(\mathrm{Bin})$.</p>
   <h4>Definisi &amp; notasi</h4><p>Audit numerik dua jalur (definisi langsung dan rumus tertutup) meminimalkan kesalahan hitung aritmetika (Feller, 1968).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap jawaban akhir mencantumkan 4 angka desimal dan pecahan eksaknya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cek subbab C: $\\mathrm{Var}_{\\mathrm{Bin}}=4(0{,}3)(0{,}7)=0{,}8400$; rasio $0{,}7531/0{,}8400 \\approx 0{,}8965 = 26/29 = \\mathrm{FPC}$. Tepat cocok! Latihan: lakukan cek silang yang sama pada subbab B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek subbab C: $\mathrm{Var}_{\mathrm{Bin}}=4(0{,}3)(0{,}7)=0{,}8400$; rasio $0{,}7531/0{,}8400 \approx 0{,}8965 = 26/29 = \mathrm{FPC}$. Tepat cocok! Latihan: lakukan cek silang yang sama pada subbab B.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada verifikasi aritmetika soal A–C.</p>
   <h4>Keterkaitan</h4><p>Melatih kebiasaan audit Bab 12.D.</p>
   <h4>Kesalahan umum</h4><p>Menulis desimal akhir tanpa menyimpan pecahan pembilang/penyebut.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih keluarga lanjutan: batas hipergeometrik</h3></summary>
+  <summary><h3>E. Batas hipergeometrik</h3></summary>
   <p><strong>Catatan:</strong> Menguji kepekaan kapan soal berubah menjadi binomial atau multinomial.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi perubahan kecil dalam redaksi soal yang mengubah model.</p>
   <h4>Poin bahasan</h4><p>Ubah kata 'tanpa kembali' → 'dengan kembali' (binomial); ubah 2 warna bola → 3 warna (hipergeometrik multivariat/multinomial bila kembali).</p>
   <h4>Definisi &amp; notasi</h4><p>Perubahan kecil pada klausul pengembalian atau cacah warna mengubah distribusi dan rumus varian secara drastis (Blitzstein &amp; Hwang, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai kata kunci merah/biru/hijau serta kata 'dikembalikan'/'sekaligus'.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila dari kotak 15 bola diambil 5 bola <em>dengan</em> pengembalian dan 3 warna, maka model menjadi $\\mathrm{Mult}(5; p_1, p_2, p_3)$. Latihan: ubah soal A agar menjadi geometrik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila dari kotak 15 bola diambil 5 bola <em>dengan</em> pengembalian dan 3 warna, maka model menjadi $\mathrm{Mult}(5; p_1, p_2, p_3)$. Latihan: ubah soal A agar menjadi geometrik.</p>
   <h4>Batas Cakupan</h4><p>Identifikasi perubahan model tanpa perhitungan panjang multivariat.</p>
   <h4>Keterkaitan</h4><p>Menjaga batas cakupan terhadap hipergeometrik multivariat.</p>
   <h4>Kesalahan umum</h4><p>Tetap memakai rumus hipergeometrik dua kelas untuk soal tiga warna.</p>
@@ -1068,9 +1068,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung batas bawah dukungan $\max(0, n-(N-K))$ pada soal padat.</p>
   <h4>Poin bahasan</h4><p>Jika $N=10, K=7, n=6$, maka $N-K=3$, sehingga minimal harus ada $6-3=3$ sukses.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ketika ukuran sampel $n$ melebihi jumlah gagal $N-K$, peluang $P(X=k)=0$ secara otomatis untuk seluruh $k \\lt n-(N-K)$ (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung selalu $k_{\\min}=\\max(0,n-(N-K))$ dan $k_{\\max}=\\min(n,K)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $H(10,7,6)$: dukungan hanya $\\{3,4,5,6\\}$ (4 titik). $P(X=2)=0$ secara pasti karena hanya ada $3$ item gagal di seluruh populasi! Latihan: cari dukungan $H(12,8,7)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketika ukuran sampel $n$ melebihi jumlah gagal $N-K$, peluang $P(X=k)=0$ secara otomatis untuk seluruh $k \lt n-(N-K)$ (Ross, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selalu $k_{\min}=\max(0,n-(N-K))$ dan $k_{\max}=\min(n,K)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $H(10,7,6)$: dukungan hanya $\{3,4,5,6\}$ (4 titik). $P(X=2)=0$ secara pasti karena hanya ada $3$ item gagal di seluruh populasi! Latihan: cari dukungan $H(12,8,7)$.</p>
   <h4>Batas Cakupan</h4><p>Dukungan populasi terbatas.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 1.C.</p>
   <h4>Kesalahan umum</h4><p>Menulis dukungan dimulai dari $0$ padahal $N-K \lt n$.</p>
@@ -1090,8 +1090,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menghitung $P(4,2,2)$, $E$, $\mathrm{Var}$, dan $\mathrm{Cov}(X_1,X_2)$.</p>
   <h4>Poin bahasan</h4><p>Sampel $n=8$ item independen diklasifikasi ke 3 kelas dengan proporsi $(0{,}50; 0{,}25; 0{,}25)$.</p>
   <h4>Definisi &amp; notasi</h4><p>Soal tiga kategori menuntut ketelitian pada koefisien multinomial dan tanda negatif kovariansi (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\\frac{8!}{4!2!2!}=420$, lalu kalikan $(0{,}5)^4(0{,}25)^2(0{,}25)^2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>$P(4,2,2)=420\\times 0{,}0625\\times 0{,}0625\\times 0{,}0625 \\approx 0{,}1025$. $E=(4;2;2)$; $\\mathrm{Var}=(2; 1{,}5; 1{,}5)$; $\\mathrm{Cov}(X_1,X_2)=-8(0{,}5)(0{,}25)=-1{,}0$. Latihan: hitung $\\mathrm{Cov}(X_2,X_3)$ dan $\\rho(X_2,X_3)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\frac{8!}{4!2!2!}=420$, lalu kalikan $(0{,}5)^4(0{,}25)^2(0{,}25)^2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>$P(4,2,2)=420\times 0{,}0625\times 0{,}0625\times 0{,}0625 \approx 0{,}1025$. $E=(4;2;2)$; $\mathrm{Var}=(2; 1{,}5; 1{,}5)$; $\mathrm{Cov}(X_1,X_2)=-8(0{,}5)(0{,}25)=-1{,}0$. Latihan: hitung $\mathrm{Cov}(X_2,X_3)$ dan $\rho(X_2,X_3)$.</p>
   <h4>Batas Cakupan</h4><p>Tiga kategori independen; tidak membahas uji chi-kuadrat.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 5–6.</p>
   <h4>Kesalahan umum</h4><p>Lupa memeriksa jumlah baris matriks kovariansi sama dengan $0$ ($2-1-1=0$).</p>
@@ -1103,9 +1103,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung $P(T=3), P(T=5), P(T=8)$, $E[T]$, dan $\mathrm{Var}(T)$.</p>
   <h4>Poin bahasan</h4><p>Peluang sukses tiap percobaan $p=0{,}30$, target $r=3$ sukses (konvensi percobaan $T$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada binomial negatif, setiap peningkatan $t$ menambah faktor $(1-p)$ sekaligus memperbesar koefisien kombinasi $\\binom{t-1}{r-1}$ (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan $P(T=t)=\\binom{t-1}{2}(0{,}3)^3(0{,}7)^{t-3}$, $E[T]=r/p$, dan $\\mathrm{Var}(T)=r(1-p)/p^2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>$P(T=3)=0{,}0270$; $P(T=5)=6(0{,}027)(0{,}49)\\approx 0{,}0794$; $P(T=8)=21(0{,}027)(0{,}16807)\\approx 0{,}0953$. $E[T]=10{,}0$; $\\mathrm{Var}(T)=3(0{,}7)/0{,}09\\approx 23{,}3333$; $\\mathrm{SD}(T)\\approx 4{,}8305$. Latihan: konversi $E[T]$ ke $E[Y]$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada binomial negatif, setiap peningkatan $t$ menambah faktor $(1-p)$ sekaligus memperbesar koefisien kombinasi $\binom{t-1}{r-1}$ (Ross, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan $P(T=t)=\binom{t-1}{2}(0{,}3)^3(0{,}7)^{t-3}$, $E[T]=r/p$, dan $\mathrm{Var}(T)=r(1-p)/p^2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>$P(T=3)=0{,}0270$; $P(T=5)=6(0{,}027)(0{,}49)\approx 0{,}0794$; $P(T=8)=21(0{,}027)(0{,}16807)\approx 0{,}0953$. $E[T]=10{,}0$; $\mathrm{Var}(T)=3(0{,}7)/0{,}09\approx 23{,}3333$; $\mathrm{SD}(T)\approx 4{,}8305$. Latihan: konversi $E[T]$ ke $E[Y]$.</p>
   <h4>Batas Cakupan</h4><p>Konvensi total percobaan $T$; sebutkan konversi $Y$ bila diminta.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 7–8.</p>
   <h4>Kesalahan umum</h4><p>Mengira $P(T=3)$ adalah nilai terbesar hanya karena $t=3$ adalah titik awal.</p>
@@ -1119,7 +1119,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Poin bahasan</h4><p>Dari pabrik sama ($p_A=0{,}5, p_B=0{,}3, p_C=0{,}2$): (i) 6 unit acak mendapat $(3,2,1)$ → Mult; (ii) unit ke-berapakah produk C ke-2 muncul → $\mathrm{NB}_T(2;0{,}2)$.</p>
   <h4>Definisi &amp; notasi</h4><p>Satu proses penghasil data yang sama dapat melahirkan distribusi multinomial maupun binomial negatif bergantung pada aturan penghentian pengamatan (Bertsekas &amp; Tsitsiklis, 2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Baca klausa pertanyaan terakhir untuk menentukan apakah peubahnya vektor cacah atau waktu tunggu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bagian (i): $P(3,2,1)=0{,}1350$. Bagian (ii): $E[T]=2/0{,}2=10$ unit dan $P(T=5)=\\binom{4}{1}(0{,}2)^2(0{,}8)^3 \\approx 0{,}0819$. Latihan: hitung $P(T=2)$ dan $P(T=3)$ untuk bagian (ii).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bagian (i): $P(3,2,1)=0{,}1350$. Bagian (ii): $E[T]=2/0{,}2=10$ unit dan $P(T=5)=\binom{4}{1}(0{,}2)^2(0{,}8)^3 \approx 0{,}0819$. Latihan: hitung $P(T=2)$ dan $P(T=3)$ untuk bagian (ii).</p>
   <h4>Batas Cakupan</h4><p>Kombinasi dua model dari satu sumber data.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan pohon keputusan Bab 10 ke latihan terpadu.</p>
   <h4>Kesalahan umum</h4><p>Memakai rumus binomial dengan $p=0{,}2$ untuk bagian (i) yang menanyakan seluruh 3 kategori sekaligus.</p>
@@ -1131,9 +1131,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan bebas kesalahan faktorial pada latihan A–C.</p>
   <h4>Poin bahasan</h4><p>Uji matriks kovariansi A dan cek $P(T\le 5)$ pada B menggunakan $\mathrm{Bin}(5; 0{,}30)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cek silang dualitas $\\mathrm{NB}_T$ dan $\\mathrm{Bin}$ memberikan bukti independen terhadap kebenaran seluruh suku awal PMF (Feller, 1968).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah $\\sum_{t=r}^5 P(T=t)$ dengan $\\sum_{k=r}^5 \\mathrm{Bin}(5,p;k)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Cek soal A baris 1: $2 + (-1) + (-1) = 0$. Cek soal B: $P(T=4)=3(0{,}027)(0{,}7)=0{,}0567$; maka $P(T\\le 5)=0{,}0270+0{,}0567+0{,}0794=0{,}1631$. Cek $\\mathrm{Bin}(5;0{,}3;\\ge 3)=10(0{,}027)(0{,}49)+5(0{,}0081)(0{,}7)+0{,}00243=0{,}1323+0{,}02835+0{,}00243=0{,}16308\\approx 0{,}1631$. Eksak! Latihan: verifikasi $P(T\\le 4)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek silang dualitas $\mathrm{NB}_T$ dan $\mathrm{Bin}$ memberikan bukti independen terhadap kebenaran seluruh suku awal PMF (Feller, 1968).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jumlah $\sum_{t=r}^5 P(T=t)$ dengan $\sum_{k=r}^5 \mathrm{Bin}(5,p;k)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cek soal A baris 1: $2 + (-1) + (-1) = 0$. Cek soal B: $P(T=4)=3(0{,}027)(0{,}7)=0{,}0567$; maka $P(T\le 5)=0{,}0270+0{,}0567+0{,}0794=0{,}1631$. Cek $\mathrm{Bin}(5;0{,}3;\ge 3)=10(0{,}027)(0{,}49)+5(0{,}0081)(0{,}7)+0{,}00243=0{,}1323+0{,}02835+0{,}00243=0{,}16308\approx 0{,}1631$. Eksak! Latihan: verifikasi $P(T\le 4)$.</p>
   <h4>Batas Cakupan</h4><p>Verifikasi numerik latihan bab ini.</p>
   <h4>Keterkaitan</h4><p>Memperkuat Bab 7.C dan 12.D.</p>
   <h4>Kesalahan umum</h4><p>Melewatkan cek silang ketika merasa angka desimal 'tampak wajar'.</p>
@@ -1147,7 +1147,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Poin bahasan</h4><p>Simpan minimal 6 desimal di langkah antara; bulatkan 4 desimal hanya pada jawaban akhir.</p>
   <h4>Definisi &amp; notasi</h4><p>Pembulatan dini pada pangkat desimal kecil seperti $(0{,}7)^5$ dapat menggeser hasil akhir lebih dari $1\%$ (Ross, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung seluruh pangkat terlebih dulu, kalikan dengan koefisien bulat, baru bulatkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $\\mathrm{NB}_T(3;0{,}3)$ untuk $t=8$: $(0{,}7)^5=0{,}16807$; jika dibulatkan dini menjadi $0{,}17$, hasil berubah dari $0{,}0953$ menjadi $0{,}0964$ (+1,2% bias). Latihan: uji dampak pembulatan dini pada $P(4,2,2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $\mathrm{NB}_T(3;0{,}3)$ untuk $t=8$: $(0{,}7)^5=0{,}16807$; jika dibulatkan dini menjadi $0{,}17$, hasil berubah dari $0{,}0953$ menjadi $0{,}0964$ (+1,2% bias). Latihan: uji dampak pembulatan dini pada $P(4,2,2)$.</p>
   <h4>Batas Cakupan</h4><p>Disiplin numerik kalkulator/skrip.</p>
   <h4>Keterkaitan</h4><p>Mencegah galat pembulatan pada laporan kasus Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Membulatkan $(0{,}25)^2=0{,}0625$ menjadi $0{,}06$ sebelum dikalikan koefisien $420$.</p>
@@ -1167,8 +1167,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menyaring angka relevan dan mengabaikan informasi pengganggu dalam soal cerita.</p>
   <h4>Poin bahasan</h4><p>Narasi: lot berisi 40 kotak keramik, diduga 6 kotak retak ($15\%$), tim mutu memeriksa 5 kotak acak tanpa pengembalian.</p>
   <h4>Definisi &amp; notasi</h4><p>Langkah pertama pemodelan terapan adalah memetakan fakta operasional ke notasi matematika formal secara bebas tafsir ganda (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Catat $N=40$, $K=6$, $n=5$, serta aturan keputusan: lot diterima jika maksimal 1 kotak retak ($X\\le 1$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Fraksi sampling $f = 5/40 = 12{,}5\\% \\gt 10\\%$ → tidak boleh memakai hampiran binomial! Wajib hipergeometrik eksak $H(40,6,5)$. Latihan: hitung fraksi sampling bila $n=2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat $N=40$, $K=6$, $n=5$, serta aturan keputusan: lot diterima jika maksimal 1 kotak retak ($X\le 1$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Fraksi sampling $f = 5/40 = 12{,}5\% \gt 10\%$ → tidak boleh memakai hampiran binomial! Wajib hipergeometrik eksak $H(40,6,5)$. Latihan: hitung fraksi sampling bila $n=2$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada ekstraksi parameter; belum menghitung PMF.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 1.F dan 4.B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap angka $15\%$ berarti $p$ konstan independen dan langsung melupakan $N=40$.</p>
@@ -1181,7 +1181,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menuliskan alasan mengapa hipergeometrik dipilih dan bukan binomial atau multinomial.</p>
   <h4>Poin bahasan</h4><p>Tiga alasan: tanpa pengembalian, $n/N=12{,}5\% \gt 5\%$, dan dua kategori hasil (retak vs utuh).</p>
   <h4>Definisi &amp; notasi</h4><p>Pemilihan model yang terdokumentasi menjelaskan secara transparan konsekuensi statistik atas varian dan peluang terima lot (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis spesifikasi lengkap: $X\\sim H(40,6,5)$, $X$ = jumlah kotak retak pada sampel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis spesifikasi lengkap: $X\sim H(40,6,5)$, $X$ = jumlah kotak retak pada sampel.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika nanti gudang memilah menjadi 3 kategori (utuh/retak ringan/pecah) pada sampel acak lot raksasa, model berubah menjadi multinomial. Latihan: tuliskan syarat agar model lot gudang boleh diganti binomial.</p>
   <h4>Batas Cakupan</h4><p>Justifikasi model tunggal.</p>
   <h4>Keterkaitan</h4><p>Mengikuti format Bab 1.D dan Bab 10.</p>
@@ -1194,9 +1194,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan seluruh angka eksak uji petik lot gudang.</p>
   <h4>Poin bahasan</h4><p>$H(40,6,5)$: evaluasi $\binom{40}{5}=658.008$ dan suku $k=0,1,2$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Peluang penerimaan lot $P(X \\le c)$ merupakan indikator inti dalam rencana uji petik penerimaan (acceptance sampling) berbasis hipergeometrik (Feller, 1968).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $P(X=0)+P(X=1)$ untuk peluang terima, serta $E=nK/N$ dan $\\mathrm{Var}=npq\\frac{N-n}{N-1}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>$P(X=0)\\approx 0{,}4229$; $P(X=1)\\approx 0{,}4229$; $P(X=2)\\approx 0{,}1364$. Maka peluang lot diterima $P(X\\le 1)\\approx 0{,}8458$ ($84{,}58\\%$). Momen: $E[X]=0{,}75$, $\\mathrm{FPC}=35/39\\approx 0{,}8974$, $\\mathrm{Var}(X)\\approx 0{,}5721$, $\\mathrm{SD}(X)\\approx 0{,}7564$. Latihan: hitung peluang tolak $P(X\\ge 2)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Peluang penerimaan lot $P(X \le c)$ merupakan indikator inti dalam rencana uji petik penerimaan (acceptance sampling) berbasis hipergeometrik (Feller, 1968).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $P(X=0)+P(X=1)$ untuk peluang terima, serta $E=nK/N$ dan $\mathrm{Var}=npq\frac{N-n}{N-1}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>$P(X=0)\approx 0{,}4229$; $P(X=1)\approx 0{,}4229$; $P(X=2)\approx 0{,}1364$. Maka peluang lot diterima $P(X\le 1)\approx 0{,}8458$ ($84{,}58\%$). Momen: $E[X]=0{,}75$, $\mathrm{FPC}=35/39\approx 0{,}8974$, $\mathrm{Var}(X)\approx 0{,}5721$, $\mathrm{SD}(X)\approx 0{,}7564$. Latihan: hitung peluang tolak $P(X\ge 2)$.</p>
   <h4>Batas Cakupan</h4><p>Satu aturan terima ($c=1$); kurva OC multi-nilai $K$ ada di literatur kontrol kualitas.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan data bagi keputusan Bab 15.D.</p>
   <h4>Kesalahan umum</h4><p>Menghitung peluang terima sebagai $P(X=1)$ saja tanpa menambahkan $P(X=0)$.</p>
@@ -1209,8 +1209,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa batas $n=5, c=1$ terlalu longgar jika $15\%$ retak dianggap buruk.</p>
   <h4>Poin bahasan</h4><p>Peluang menolak lot buruk hanya $1 - 0{,}8458 = 15{,}42\%$; rekomendasi menambah $n$ atau memperketat $c=0$.</p>
   <h4>Definisi &amp; notasi</h4><p>Interpretasi risiko konsumen (peluang meloloskan lot bermutu buruk) harus selalu disampaikan bersama angka peluang eksak (Bertsekas &amp; Tsitsiklis, 2008).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan peluang tolak pada $c=1$ ($15{,}42\\%$) vs $c=0$ ($1-0{,}4229=57{,}71\\%$).</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika syarat terima diperketat menjadi 'tidak boleh ada satu pun kotak retak' ($c=0$), peluang lolos lot buruk langsung turun dari $84{,}58\\%$ ke $42{,}29\\%$. Latihan: tafsirkan implikasi biaya pemeriksaan ulang bila $c=0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan peluang tolak pada $c=1$ ($15{,}42\%$) vs $c=0$ ($1-0{,}4229=57{,}71\%$).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika syarat terima diperketat menjadi 'tidak boleh ada satu pun kotak retak' ($c=0$), peluang lolos lot buruk langsung turun dari $84{,}58\%$ ke $42{,}29\%$. Latihan: tafsirkan implikasi biaya pemeriksaan ulang bila $c=0$.</p>
   <h4>Batas Cakupan</h4><p>Evaluasi kebijakan uji petik sederhana.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan hitungan peluang ke kajian kasus Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menyatakan lot pasti aman karena $E[X]=0{,}75 \lt 1$ padahal $15{,}42\%$ peluang muncul $\ge 2$ retak.</p>
@@ -1224,7 +1224,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Poin bahasan</h4><p>Lima baris: Model, Parameter, Peluang Terima/Tolak, Momen $(E,\mathrm{SD})$, Rekomendasi.</p>
   <h4>Definisi &amp; notasi</h4><p>Pencatatan terstandar menjamin keterlacakan antara angka peluang dan kebijakan inspeksi operasional (Ross, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan tanggal, ukuran lot, dan aturan terima tercatat eksplisit di atas angka.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ringkasan: '$H(40,6,5)$; terima jika $X\\le 1$; $P(\\text{terima})=84{,}58\\%$; $E=0{,}75, \\mathrm{SD}=0{,}76$; saran: naikkan $n$ atau gunakan $c=0$.' Latihan: buat catatan serupa untuk $n=8$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ringkasan: '$H(40,6,5)$; terima jika $X\le 1$; $P(\text{terima})=84{,}58\%$; $E=0{,}75, \mathrm{SD}=0{,}76$; saran: naikkan $n$ atau gunakan $c=0$.' Latihan: buat catatan serupa untuk $n=8$.</p>
   <h4>Batas Cakupan</h4><p>Template dokumentasi operasional.</p>
   <h4>Keterkaitan</h4><p>Menjadi format dasar laporan Bab 18.D.</p>
   <h4>Kesalahan umum</h4><p>Mencatat persentase tanpa menuliskan ukuran sampel $n$ dan ukuran lot $N$.</p>
@@ -1243,9 +1243,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung $\hat{p}_j$ dan $\mathrm{SE}(\hat{p}_j) = \sqrt{\hat{p}_j(1-\hat{p}_j)/n}$.</p>
   <h4>Poin bahasan</h4><p>Cacah sampel $n=200$: kategori A $=90$, B $=70$, C $=40$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Estimator frekuensi relatif $\\hat{p}_j = X_j/n$ merupakan estimator tak bias untuk parameter peluang multinomial dengan $\\mathrm{Var}(\\hat{p}_j)=p_j(1-p_j)/n$ (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bagi tiap $x_j$ dengan $n$; cek $\\sum \\hat{p}_j = 1$; hitung $\\mathrm{SE}(\\hat{p}_j)=\\sqrt{\\hat{p}_j(1-\\hat{p}_j)/n}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>$\\hat{p}=(0{,}45; 0{,}35; 0{,}20)$ (jumlah $=1{,}00$). Galat baku: $\\mathrm{SE}(\\hat{p}_1)=\\sqrt{0{,}45\\cdot 0{,}55/200}\\approx 0{,}0352$; $\\mathrm{SE}(\\hat{p}_2)\\approx 0{,}0337$; $\\mathrm{SE}(\\hat{p}_3)\\approx 0{,}0283$. Latihan: hitung galat baku bila $n$ dinaikkan menjadi $800$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimator frekuensi relatif $\hat{p}_j = X_j/n$ merupakan estimator tak bias untuk parameter peluang multinomial dengan $\mathrm{Var}(\hat{p}_j)=p_j(1-p_j)/n$ (Blitzstein &amp; Hwang, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi tiap $x_j$ dengan $n$; cek $\sum \hat{p}_j = 1$; hitung $\mathrm{SE}(\hat{p}_j)=\sqrt{\hat{p}_j(1-\hat{p}_j)/n}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>$\hat{p}=(0{,}45; 0{,}35; 0{,}20)$ (jumlah $=1{,}00$). Galat baku: $\mathrm{SE}(\hat{p}_1)=\sqrt{0{,}45\cdot 0{,}55/200}\approx 0{,}0352$; $\mathrm{SE}(\hat{p}_2)\approx 0{,}0337$; $\mathrm{SE}(\hat{p}_3)\approx 0{,}0283$. Latihan: hitung galat baku bila $n$ dinaikkan menjadi $800$.</p>
   <h4>Batas Cakupan</h4><p>Estimasi titik dan galat baku deskriptif; selang kepercayaan simultan berada di cabang Statistika.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan multinomial Bab 5–6 ke taksiran data.</p>
   <h4>Kesalahan umum</h4><p>Membagi dengan $x_j$ alih-alih $n$ atau lupa mengambil akar kuadrat pada rumus SE.</p>
@@ -1257,9 +1257,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai apakah selisih antar-dua proporsi kategori lebih besar dari variasi acak.</p>
   <h4>Poin bahasan</h4><p>Saat $n=20$, satu pengamatan menggeser $\hat{p}_j$ sebesar $5$ poin persen; saat $n=200$, hanya $0{,}5$ poin persen.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena $\\mathrm{SE}(\\hat{p}_j)$ turun sebanding dengan $1/\\sqrt{n}$, memperkecil galat baku menjadi setengahnya membutuhkan sampel $4$ kali lipat (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih $|\\hat{p}_1 - \\hat{p}_2|$ dengan $\\mathrm{SE}(\\hat{p}_1)$ dan $\\mathrm{SE}(\\hat{p}_2)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $n=200$: $\\hat{p}_1-\\hat{p}_2=0{,}10$ (sekitar $2{,}8\\times \\mathrm{SE}_1$). Bila $n$ hanya $20$ dengan rasio sama $(9,7,4)$, $\\mathrm{SE}_1\\approx 0{,}1112$ — selisih $0{,}10$ masih tertutup derau sampel! Latihan: hitung $\\mathrm{SE}$ pada $n=50$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena $\mathrm{SE}(\hat{p}_j)$ turun sebanding dengan $1/\sqrt{n}$, memperkecil galat baku menjadi setengahnya membutuhkan sampel $4$ kali lipat (Ross, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih $|\hat{p}_1 - \hat{p}_2|$ dengan $\mathrm{SE}(\hat{p}_1)$ dan $\mathrm{SE}(\hat{p}_2)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $n=200$: $\hat{p}_1-\hat{p}_2=0{,}10$ (sekitar $2{,}8\times \mathrm{SE}_1$). Bila $n$ hanya $20$ dengan rasio sama $(9,7,4)$, $\mathrm{SE}_1\approx 0{,}1112$ — selisih $0{,}10$ masih tertutup derau sampel! Latihan: hitung $\mathrm{SE}$ pada $n=50$.</p>
   <h4>Batas Cakupan</h4><p>Evaluasi kewajaran praktis tanpa uji hipotesis formal.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan ketergantungan presisi terhadap $n$.</p>
   <h4>Kesalahan umum</h4><p>Memperlakukan $\hat{p}=0{,}45$ dari $n=20$ sama tepercayanya dengan $\hat{p}=0{,}45$ dari $n=200$.</p>
@@ -1271,9 +1271,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung galat baku relatif $\mathrm{SE}(\hat{p}_j)/\hat{p}_j$ untuk kategori kecil vs besar.</p>
   <h4>Poin bahasan</h4><p>Walaupun $\mathrm{SE}$ absolut terkecil ada di $\hat{p}_3=0{,}20$, galat relatifnya paling besar.</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat baku relatif $\\frac{\\mathrm{SE}(\\hat{p}_j)}{\\hat{p}_j} = \\sqrt{\\frac{1-p_j}{np_j}}$ membesar tajam saat $p_j$ kecil (Bertsekas &amp; Tsitsiklis, 2008).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bagi $\\mathrm{SE}(\\hat{p}_j)$ dengan $\\hat{p}_j$ untuk menilai presisi relatif kategori.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $n=200$: kategori A ($0{,}45$) punya galat relatif $0{,}0352/0{,}45\\approx 7{,}8\\%$; kategori C ($0{,}20$) punya galat relatif $0{,}0283/0{,}20\\approx 14{,}2\\%$ (hampir dua kali lipat lebih labil!). Latihan: hitung untuk kategori langka $p=0{,}05$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat baku relatif $\frac{\mathrm{SE}(\hat{p}_j)}{\hat{p}_j} = \sqrt{\frac{1-p_j}{np_j}}$ membesar tajam saat $p_j$ kecil (Bertsekas &amp; Tsitsiklis, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi $\mathrm{SE}(\hat{p}_j)$ dengan $\hat{p}_j$ untuk menilai presisi relatif kategori.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $n=200$: kategori A ($0{,}45$) punya galat relatif $0{,}0352/0{,}45\approx 7{,}8\%$; kategori C ($0{,}20$) punya galat relatif $0{,}0283/0{,}20\approx 14{,}2\%$ (hampir dua kali lipat lebih labil!). Latihan: hitung untuk kategori langka $p=0{,}05$.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan presisi deskriptif.</p>
   <h4>Keterkaitan</h4><p>Membantu perencanaan sampel Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Melihat $\mathrm{SE}$ absolut kategori langka lebih kecil lalu menyimpulkan taksirannya paling akurat.</p>
@@ -1285,23 +1285,23 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghasilkan ringkasan multinomial empiris yang siap dikutip.</p>
   <h4>Poin bahasan</h4><p>Format 5 kolom teraudit dengan baris total ($n$, $1{,}0000$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pelaporan cacah mentah $x_j$ berdampingan dengan proporsi $\\hat{p}_j$ wajib agar pembaca dapat menghitung ulang galat baku (Feller, 1968).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Isi: Kategori | $x_j$ | $\\hat{p}_j$ | SE | SE relatif.</p>
-  <h4>Contoh &amp; latihan</h4><p>Total baris pada contoh A: $x_1+x_2+x_3 = 90+70+40 = 200$; $\\sum \\hat{p}_j = 1{,}0000$. Latihan: lengkapi tabel untuk survei 4 kategori dengan $n=100$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelaporan cacah mentah $x_j$ berdampingan dengan proporsi $\hat{p}_j$ wajib agar pembaca dapat menghitung ulang galat baku (Feller, 1968).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Isi: Kategori | $x_j$ | $\hat{p}_j$ | SE | SE relatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Total baris pada contoh A: $x_1+x_2+x_3 = 90+70+40 = 200$; $\sum \hat{p}_j = 1{,}0000$. Latihan: lengkapi tabel untuk survei 4 kategori dengan $n=100$.</p>
   <h4>Batas Cakupan</h4><p>Tabel ringkasan deskriptif.</p>
   <h4>Keterkaitan</h4><p>Menjadi bahan pelaporan Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Hanya menampilkan persentase tanpa mencantumkan jumlah responden $n$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memilih keluarga lanjutan: saat kategori nol</h3></summary>
+  <summary><h3>E. Saat kategori nol</h3></summary>
   <p><strong>Catatan:</strong> Menangani kasus satu kategori memiliki $x_j=0$ dalam sampel kecil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa $\hat{p}_j=0$ tidak selalu berarti peluang sejati $p_j=0$.</p>
   <h4>Poin bahasan</h4><p>Aturan batas sederhana: tidak ada pengamatan bukan bukti kemustahilan; cek $(1-p)^n$.</p>
   <h4>Definisi &amp; notasi</h4><p>Ketiadaan cacah ($X_j=0$) pada sampel berukuran $n$ tetap konsisten dengan peluang positif kecil $p_j$ karena $P(X_j=0)=(1-p_j)^n$ (Ross, 2019).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji peluang terlewat $(1-p_0)^n$ untuk kandidat nilai kecil $p_0$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $n=20$, bila suatu kategori sejatinya berpeluang $p=0{,}05$, peluang tidak muncul sama sekali adalah $(0{,}95)^{20}\\approx 0{,}3585$ ($35{,}9\\%$!). Latihan: hitung untuk $n=60, p=0{,}05$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $n=20$, bila suatu kategori sejatinya berpeluang $p=0{,}05$, peluang tidak muncul sama sekali adalah $(0{,}95)^{20}\approx 0{,}3585$ ($35{,}9\%$!). Latihan: hitung untuk $n=60, p=0{,}05$.</p>
   <h4>Batas Cakupan</h4><p>Peringatan konseptual; tidak membahas estimator Laplace/Jeffreys secara mendalam.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan kehati-hatian pada estimasi Bab 19.</p>
   <h4>Kesalahan umum</h4><p>Menetapkan $p_j=0$ permanen dalam model multinomial hanya karena $x_j=0$ di sampel kecil.</p>
@@ -1313,9 +1313,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan efek trade-off ketika satu kategori naik maka kategori lain cenderung turun.</p>
   <h4>Poin bahasan</h4><p>Pembagian $\mathrm{Cov}(X_i,X_j)=-np_ip_j$ dengan $n^2$ menghasilkan $-p_ip_j/n$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proporsi sampel multinomial berkorelasi negatif tepat sebesar $\\mathrm{Cov}(\\hat{p}_i,\\hat{p}_j)=-\\frac{p_ip_j}{n}$ karena jumlahnya terkunci di $1$ (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Substitusikan $\\hat{p}_i, \\hat{p}_j, n$ ke $-\\hat{p}_i\\hat{p}_j/n$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $n=200, \\hat{p}_1=0{,}45, \\hat{p}_2=0{,}35$: $\\widehat{\\mathrm{Cov}}(\\hat{p}_1,\\hat{p}_2) = -0{,}45\\times 0{,}35/200 \\approx -0{,}0007875$. Latihan: cek jumlah baris 1 matriks kovariansi $\\hat{\\mathbf{p}}$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Proporsi sampel multinomial berkorelasi negatif tepat sebesar $\mathrm{Cov}(\hat{p}_i,\hat{p}_j)=-\frac{p_ip_j}{n}$ karena jumlahnya terkunci di $1$ (Blitzstein &amp; Hwang, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan $\hat{p}_i, \hat{p}_j, n$ ke $-\hat{p}_i\hat{p}_j/n$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $n=200, \hat{p}_1=0{,}45, \hat{p}_2=0{,}35$: $\widehat{\mathrm{Cov}}(\hat{p}_1,\hat{p}_2) = -0{,}45\times 0{,}35/200 \approx -0{,}0007875$. Latihan: cek jumlah baris 1 matriks kovariansi $\hat{\mathbf{p}}$.</p>
   <h4>Batas Cakupan</h4><p>Hanya kovariansi proporsi sampel.</p>
   <h4>Keterkaitan</h4><p>Menurunkan langsung Bab 6.B ke skala proporsi.</p>
   <h4>Kesalahan umum</h4><p>Lupa membagi dengan $n^2$ (masih mengalikan dengan $n$ seperti pada cacah $X_j$).</p>
@@ -1334,9 +1334,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan target anggaran panggilan memakai $E[T]$ dan $E[T]+2\,\mathrm{SD}(T)$.</p>
   <h4>Poin bahasan</h4><p>$T \sim \mathrm{NB}_T(5; 0{,}25)$; hitung rata-rata, varian, SD, dan cadangan praktis.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dalam perencanaan berbasis waktu tunggu acak, hanya menganggarkan tepat $E[T]$ memberi risiko meleset sekitar separuh waktu; cadangan $\\approx 2\\,\\mathrm{SD}(T)$ meredam fluktuasi normal (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $E[T]=r/p$, $\\mathrm{SD}(T)=\\sqrt{r(1-p)/p^2}$, lalu batas atas praktis $E[T]+2\\,\\mathrm{SD}(T)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $r=5, p=0{,}25$: $E[T]=20$ panggilan; $\\mathrm{Var}(T)=5(0{,}75)/0{,}0625=60$; $\\mathrm{SD}(T)\\approx 7{,}746$; sehingga $E+2\\,\\mathrm{SD}\\approx 35{,}49$ (bulatkan ke $36$ panggilan). Latihan: hitung untuk $r=4, p=0{,}25$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam perencanaan berbasis waktu tunggu acak, hanya menganggarkan tepat $E[T]$ memberi risiko meleset sekitar separuh waktu; cadangan $\approx 2\,\mathrm{SD}(T)$ meredam fluktuasi normal (Ross, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $E[T]=r/p$, $\mathrm{SD}(T)=\sqrt{r(1-p)/p^2}$, lalu batas atas praktis $E[T]+2\,\mathrm{SD}(T)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $r=5, p=0{,}25$: $E[T]=20$ panggilan; $\mathrm{Var}(T)=5(0{,}75)/0{,}0625=60$; $\mathrm{SD}(T)\approx 7{,}746$; sehingga $E+2\,\mathrm{SD}\approx 35{,}49$ (bulatkan ke $36$ panggilan). Latihan: hitung untuk $r=4, p=0{,}25$.</p>
   <h4>Batas Cakupan</h4><p>Aturan cadangan praktis dua simpangan baku; kuantil eksak dihitung dengan perangkat lunak.</p>
   <h4>Keterkaitan</h4><p>Memakai momen Bab 8.</p>
   <h4>Kesalahan umum</h4><p>Menyiapkan persis 20 panggilan untuk target 5 penjualan lalu terkejut saat target meleset.</p>
@@ -1348,9 +1348,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan $E[T]$ dan $\mathrm{SD}(T)$ pada $p=0{,}25$ vs $p=0{,}20$.</p>
   <h4>Poin bahasan</h4><p>Penurunan kecil $p$ sebesar $5$ poin persen memperbesar $E[T]$ secara tak linier ($1/p$).</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena $E[T]=r/p$ dan $\\mathrm{SD}(T)\\propto 1/p$, perencanaan waktu tunggu sangat sensitif terhadap penurunan peluang sukses ketika $p$ kecil (Bertsekas &amp; Tsitsiklis, 2008).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena $E[T]=r/p$ dan $\mathrm{SD}(T)\propto 1/p$, perencanaan waktu tunggu sangat sensitif terhadap penurunan peluang sukses ketika $p$ kecil (Bertsekas &amp; Tsitsiklis, 2008).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan skenario dasar $p_0$ dengan skenario pesimis $p_0 - 0{,}05$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $r=5$: saat $p=0{,}25$, $E=20, \\mathrm{SD}\\approx 7{,}75$; saat $p=0{,}20$, $E=25$ (+25%) dan $\\mathrm{SD}=\\sqrt{5(0{,}8)/0{,}04}=10$ (+29%). Cadangan $E+2\\,\\mathrm{SD}$ melonjak dari $36$ ke $45$ panggilan! Latihan: hitung skenario optimis $p=0{,}30$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $r=5$: saat $p=0{,}25$, $E=20, \mathrm{SD}\approx 7{,}75$; saat $p=0{,}20$, $E=25$ (+25%) dan $\mathrm{SD}=\sqrt{5(0{,}8)/0{,}04}=10$ (+29%). Cadangan $E+2\,\mathrm{SD}$ melonjak dari $36$ ke $45$ panggilan! Latihan: hitung skenario optimis $p=0{,}30$.</p>
   <h4>Batas Cakupan</h4><p>Analisis sensitivitas dua skenario.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan ketidakpastian parameter Bab 16 ke perencanaan.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan bahwa penurunan $p$ sebesar $20\%$ hanya menaikkan kebutuhan panggilan sebesar $20\%$ (padahal naik $25\%$).</p>
@@ -1363,8 +1363,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menghitung peluang mendeteksi minimal 1 cacat pada lot $N=40, K=6$ saat $n$ dinaikkan.</p>
   <h4>Poin bahasan</h4><p>Bandingkan $P(X\ge 1)$ saat $n=5$ ($57{,}71\%$) vs $n=10$ vs $n=15$.</p>
   <h4>Definisi &amp; notasi</h4><p>Pada pengambilan tanpa pengembalian, kenaikan ukuran sampel $n$ memberikan jaminan deteksi meningkat cepat karena ukuran lot sisa ikut menyusut (Feller, 1968).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan $P(\\text{deteksi})=1 - \\binom{N-K}{n}/\\binom{N}{n}$ untuk beberapa kandidat $n$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $N=40, K=6$: $n=5 \\implies 1 - \\frac{\\binom{34}{5}}{\\binom{40}{5}} \\approx 0{,}5771$; $n=10 \\implies 1 - \\frac{\\binom{30}{10}}{\\binom{40}{10}} \\approx 0{,}8226$ (loncatan besar!). Latihan: cari $n=12$ dan periksa apakah sudah melampaui $90\\%$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan $P(\text{deteksi})=1 - \binom{N-K}{n}/\binom{N}{n}$ untuk beberapa kandidat $n$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $N=40, K=6$: $n=5 \implies 1 - \frac{\binom{34}{5}}{\binom{40}{5}} \approx 0{,}5771$; $n=10 \implies 1 - \frac{\binom{34}{10}}{\binom{40}{10}} \approx 0{,}8453$ (loncatan besar!). Latihan: cari $n=12$ dan periksa apakah sudah melampaui $90\%$.</p>
   <h4>Batas Cakupan</h4><p>Deteksi minimal satu cacat ($c=0$).</p>
   <h4>Keterkaitan</h4><p>Melanjutkan soal gudang Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Memakai rumus $1-(1-0{,}15)^n$ yang mengabaikan ukuran lot terbatas $N=40$.</p>
@@ -1411,9 +1411,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi kelengkapan data sebelum perhitungan dimulai.</p>
   <h4>Poin bahasan</h4><p>Lot kiriman $N=80$ unit; skenario mutu buruk memiliki $K=10$ unit cacat ($12{,}5\%$); uji petik $n=8$ tanpa pengembalian; batas terima $X\le 1$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kajian kasus penerimaan lot menggunakan model hipergeometrik eksak karena pengambilan bersifat merusak atau tanpa pengembalian dengan $n/N = 10\\%$ (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek rasio $f=n/N=8/80=0{,}10$ dan hitung $\\mathrm{FPC}=72/79\\approx 0{,}9114$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Karena $\\mathrm{FPC}\\approx 0{,}9114$ (varian turun hampir $9\\%$ dibanding binomial), pemakaian model eksak $H(80,10,8)$ sangat disarankan. Latihan: tuliskan dukungan penuh $X$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kajian kasus penerimaan lot menggunakan model hipergeometrik eksak karena pengambilan bersifat merusak atau tanpa pengembalian dengan $n/N = 10\%$ (Ross, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek rasio $f=n/N=8/80=0{,}10$ dan hitung $\mathrm{FPC}=72/79\approx 0{,}9114$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena $\mathrm{FPC}\approx 0{,}9114$ (varian turun hampir $9\%$ dibanding binomial), pemakaian model eksak $H(80,10,8)$ sangat disarankan. Latihan: tuliskan dukungan penuh $X$.</p>
   <h4>Batas Cakupan</h4><p>Satu skenario $K=10$ sebagai studi utama.</p>
   <h4>Keterkaitan</h4><p>Menerapkan seluruh prosedur Bab 1–4 dan 15.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan binomial hanya karena $n/N$ pas di ambang $10\%$.</p>
@@ -1425,9 +1425,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperoleh angka presisi 4 desimal untuk laporan inspeksi.</p>
   <h4>Poin bahasan</h4><p>Evaluasi $H(80,10,8)$: $\binom{80}{8}$ serta suku $k=0,1,2$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Perhitungan eksak memisahkan risiko terima lot cacat $P(X\\le 1)$ dan daya deteksi penolakan $P(X\\ge 2) = 1 - P(X\\le 1)$ (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $P(X=0)$, $P(X=1)$, lalu $P(\\text{tolak}) = 1 - P(X=0) - P(X=1)$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hasil eksak: $P(X=0)\\approx 0{,}3257$; $P(X=1)\\approx 0{,}4135$; $P(X=2)\\approx 0{,}2035$. Peluang terima $P(X\\le 1)\\approx 0{,}7392$; peluang tolak $P(X\\ge 2)\\approx 0{,}2608$. Momen: $E[X]=1{,}00$; $\\mathrm{Var}(X)=8(0{,}125)(0{,}875)(72/79)\\approx 0{,}7975$; $\\mathrm{SD}(X)\\approx 0{,}8930$. Latihan: bandingkan dengan $\\mathrm{Bin}(8;0{,}125)$ pada $k=0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perhitungan eksak memisahkan risiko terima lot cacat $P(X\le 1)$ dan daya deteksi penolakan $P(X\ge 2) = 1 - P(X\le 1)$ (Blitzstein &amp; Hwang, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $P(X=0)$, $P(X=1)$, lalu $P(\text{tolak}) = 1 - P(X=0) - P(X=1)$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil eksak: $P(X=0)\approx 0{,}3257$; $P(X=1)\approx 0{,}4135$; $P(X=2)\approx 0{,}2035$. Peluang terima $P(X\le 1)\approx 0{,}7392$; peluang tolak $P(X\ge 2)\approx 0{,}2608$. Momen: $E[X]=1{,}00$; $\mathrm{Var}(X)=8(0{,}125)(0{,}875)(72/79)\approx 0{,}7975$; $\mathrm{SD}(X)\approx 0{,}8930$. Latihan: bandingkan dengan $\mathrm{Bin}(8;0{,}125)$ pada $k=0$.</p>
   <h4>Batas Cakupan</h4><p>Skenario tunggal $K=10$.</p>
   <h4>Keterkaitan</h4><p>Menjadi basis kesimpulan Bab 18.C.</p>
   <h4>Kesalahan umum</h4><p>Lupa memisahkan $P(X=2)$ (tepat 2) dari $P(X\ge 2)$ (minimal 2).</p>
@@ -1439,8 +1439,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menarik kesimpulan objektif mengenai kekuatan rencana uji petik $(N=80, n=8, c=1)$.</p>
   <h4>Poin bahasan</h4><p>Dengan peluang lolos $73{,}92\%$, rencana ini masih lemah untuk lot bercacat $12{,}5\%$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya penolakan $26{,}08\\%$ menunjukkan bahwa hampir tiga dari empat lot bermutu buruk ($K=10$) masih lolos jika batas terima dibiarkan $c=1$ (Bertsekas &amp; Tsitsiklis, 2008).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan dengan aturan ketat $c=0$: peluang tolak naik dari $26{,}08\\%$ menjadi $1 - 0{,}3257 = 67{,}43\\%$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya penolakan $26{,}08\%$ menunjukkan bahwa hampir tiga dari empat lot bermutu buruk ($K=10$) masih lolos jika batas terima dibiarkan $c=1$ (Bertsekas &amp; Tsitsiklis, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan dengan aturan ketat $c=0$: peluang tolak naik dari $26{,}08\%$ menjadi $1 - 0{,}3257 = 67{,}43\%$.</p>
   <h4>Contoh &amp; latihan</h4><p>Rekomendasi awal: turunkan batas terima menjadi $c=0$ atau naikkan sampel $n$ bila biaya inspeksi memungkinkan. Latihan: jelaskan trade-off jika lot sebenarnya sangat baik ($K=1$).</p>
   <h4>Batas Cakupan</h4><p>Interpretasi keputusan operasional.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan hasil eksak dengan rekomendasi praktis.</p>
@@ -1455,7 +1455,7 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Poin bahasan</h4><p>Gunakan angka eksak dari B, perbandingan $c=1$ vs $c=0$, dan catatan FPC.</p>
   <h4>Definisi &amp; notasi</h4><p>Laporan pemodelan probabilistik yang baik memisahkan fakta data, hasil perhitungan matematis, dan pertimbangan risiko operasional (Feller, 1968).</p>
   <h4>Rumus &amp; prosedur</h4><p>Sertakan satu tabel ringkasan dan satu kalimat kesimpulan eksekutif di awal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kesimpulan eksekutif: 'Rencana uji petik $n=8$ dari lot $80$ dengan batas $c=1$ hanya menolak $26{,}08\\%$ lot bercacat $12{,}5\\%$; menurunkan batas ke $c=0$ menaikkan daya deteksi menjadi $67{,}43\\%$.' Latihan: tambahkan paragraf keterbatasan asumsi pengacakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesimpulan eksekutif: 'Rencana uji petik $n=8$ dari lot $80$ dengan batas $c=1$ hanya menolak $26{,}08\%$ lot bercacat $12{,}5\%$; menurunkan batas ke $c=0$ menaikkan daya deteksi menjadi $67{,}43\%$.' Latihan: tambahkan paragraf keterbatasan asumsi pengacakan.</p>
   <h4>Batas Cakupan</h4><p>Format laporan singkat non-grafik.</p>
   <h4>Keterkaitan</h4><p>Menerapkan disiplin dokumentasi Bab 15.E.</p>
   <h4>Kesalahan umum</h4><p>Menyajikan daftar rumus panjang tanpa kalimat keputusan.</p>
@@ -1489,8 +1489,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menjelaskan prinsip dasar metode momen secara ringkas dan intuitif.</p>
   <h4>Poin bahasan</h4><p>Samakan $\bar{x}$ dengan $E[X]$ (1 parameter) atau $(\bar{x}, s^2)$ dengan $(E[X], \mathrm{Var}(X))$ (2 parameter).</p>
   <h4>Definisi &amp; notasi</h4><p>Metode momen (method of moments) menaksir parameter dengan menyamakan momen populasi teoretis terhadap momen sampel yang teramati (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $\\bar{x}$ dan $s^2$ sampel; (2) tulis rumus $E$ dan $\\mathrm{Var}$ model; (3) selesaikan untuk parameter tak diketahui.</p>
-  <h4>Contoh &amp; latihan</h4><p>Hipergeometrik ($N,n$ diketahui): $\\bar{x} = nK/N \\implies \\hat{K} = N\\bar{x}/n$. Binomial negatif ($Y$): $p = \\mu_Y/\\sigma^2$ dan $r = \\mu_Y^2/(\\sigma^2-\\mu_Y)$. Latihan: tulis rumus MoM untuk $p$ pada $\\mathrm{Geom}_T(p)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) hitung $\bar{x}$ dan $s^2$ sampel; (2) tulis rumus $E$ dan $\mathrm{Var}$ model; (3) selesaikan untuk parameter tak diketahui.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hipergeometrik ($N,n$ diketahui): $\bar{x} = nK/N \implies \hat{K} = N\bar{x}/n$. Binomial negatif ($Y$): $p = \mu_Y/\sigma^2$ dan $r = \mu_Y^2/(\sigma^2-\mu_Y)$. Latihan: tulis rumus MoM untuk $p$ pada $\mathrm{Geom}_T(p)$.</p>
   <h4>Batas Cakupan</h4><p>Hanya metode momen pengantar; estimasi kemungkinan maksimum (MLE) formal berada di cabang Statistika.</p>
   <h4>Keterkaitan</h4><p>Memakai rumus momen Bab 3 dan Bab 8.E.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan rumus momen konvensi $T$ dengan rata-rata data konvensi $Y$.</p>
@@ -1502,9 +1502,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung $\hat{K}$ dan membulatkannya ke bilangan bulat terdekat yang valid.</p>
   <h4>Poin bahasan</h4><p>Dari beberapa uji petik berulang (atau satu sampel $x=3{,}2$ rata-rata) pada $N=100, n=20$: $\hat{K} = N\bar{x}/n$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada pemodelan populasi terbatas, estimator $\\hat{K} = N(\\bar{X}/n)$ tak bias untuk jumlah sukses sejati $K$ (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $\\hat{K}=N\\bar{x}/n$, lalu periksa batas $0\\le \\hat{K}\\le N$ dan bulatkan ke bilangan bulat terdekat.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan $N=100, n=20$, dan rata-rata teramati $\\bar{x}=3{,}2$ unit cacat per sampel: $\\hat{K} = 100 \\times (3{,}2/20) = 16$ unit cacat di populasi. Latihan: taksir $\\hat{K}$ bila $\\bar{x}=2{,}7$ dan bulatkan secara wajar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada pemodelan populasi terbatas, estimator $\hat{K} = N(\bar{X}/n)$ tak bias untuk jumlah sukses sejati $K$ (Ross, 2019).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $\hat{K}=N\bar{x}/n$, lalu periksa batas $0\le \hat{K}\le N$ dan bulatkan ke bilangan bulat terdekat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $N=100, n=20$, dan rata-rata teramati $\bar{x}=3{,}2$ unit cacat per sampel: $\hat{K} = 100 \times (3{,}2/20) = 16$ unit cacat di populasi. Latihan: taksir $\hat{K}$ bila $\bar{x}=2{,}7$ dan bulatkan secara wajar.</p>
   <h4>Batas Cakupan</h4><p>Estimasi titik tunggal; selang kepercayaan hipergeometrik di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 3.A ke aplikasi estimasi ukuran populasi.</p>
   <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah $\hat{K}$ melebihi $N$ akibat kesalahan ketik $\bar{x} \gt n$.</p>
@@ -1516,9 +1516,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung $(\hat{p}, \hat{r})$ dari $(\bar{y}, s^2)$ dan memeriksa syarat $s^2 \gt \bar{y}$.</p>
   <h4>Poin bahasan</h4><p>Data kegagalan: rata-rata $\bar{y}=6{,}0$, varian sampel $s^2=15{,}0$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Estimator momen binomial negatif hanya menghasilkan parameter sah ($0 \\lt \\hat{p} \\lt 1$ dan $\\hat{r} \\gt 0$) apabila sampel menunjukkan overdispersi $s^2 \\gt \\bar{y}$ (Bertsekas &amp; Tsitsiklis, 2008).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek $s^2 \\gt \\bar{y}$; hitung $\\hat{p}=\\bar{y}/s^2$ dan $\\hat{r}=\\bar{y}^2/(s^2-\\bar{y})$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Karena $15{,}0 \\gt 6{,}0$: $\\hat{p}=6{,}0/15{,}0=0{,}40$ dan $\\hat{r}=36/9=4{,}0$. Cek balik: $E[Y]=4(0{,}6)/0{,}4=6{,}0$ dan $\\mathrm{Var}(Y)=4(0{,}6)/0{,}16=15{,}0$. Eksak cocok! Latihan: hitung untuk $\\bar{y}=4{,}0, s^2=10{,}0$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Estimator momen binomial negatif hanya menghasilkan parameter sah ($0 \lt \hat{p} \lt 1$ dan $\hat{r} \gt 0$) apabila sampel menunjukkan overdispersi $s^2 \gt \bar{y}$ (Bertsekas &amp; Tsitsiklis, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek $s^2 \gt \bar{y}$; hitung $\hat{p}=\bar{y}/s^2$ dan $\hat{r}=\bar{y}^2/(s^2-\bar{y})$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena $15{,}0 \gt 6{,}0$: $\hat{p}=6{,}0/15{,}0=0{,}40$ dan $\hat{r}=36/9=4{,}0$. Cek balik: $E[Y]=4(0{,}6)/0{,}4=6{,}0$ dan $\mathrm{Var}(Y)=4(0{,}6)/0{,}16=15{,}0$. Eksak cocok! Latihan: hitung untuk $\bar{y}=4{,}0, s^2=10{,}0$.</p>
   <h4>Batas Cakupan</h4><p>Hanya kasus $s^2 \gt \bar{y}$; saat $s^2 \le \bar{y}$ sarankan kembali ke Poisson atau binomial.</p>
   <h4>Keterkaitan</h4><p>Menerapkan sistem persamaan Bab 8.E.</p>
   <h4>Kesalahan umum</h4><p>Meneruskan perhitungan $\hat{r}$ saat $s^2 \lt \bar{y}$ sehingga memperoleh angka negatif tak bermakna.</p>
@@ -1530,9 +1530,9 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memutuskan pembulatan $\hat{r}$ atau penyesuaian $\hat{p}$ bila dibutuhkan $r$ bulat.</p>
   <h4>Poin bahasan</h4><p>Bila $\hat{r}$ pecahan (misal $3{,}7$), bandingkan $r=3$ dan $r=4$ dengan menyesuaikan $\hat{p}=r/(r+\bar{y})$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena model binomial negatif waktu tunggu klasik mensyaratkan $r$ bulat positif, pembulatan $\\hat{r}$ perlu disertai pembaruan $\\hat{p}$ agar rata-rata sampel tetap tepat terjaga (Feller, 1968).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung $p(r) = r/(r+\\bar{y})$ untuk kandidat bulat di sekitar $\\hat{r}$, lalu bandingkan variannya terhadap $s^2$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika $\\bar{y}=6{,}0$ dan $\\hat{r}=3{,}7$: kandidat $r=4$ memberi $p=4/10=0{,}40$ dan $\\mathrm{Var}=15{,}0$; kandidat $r=3$ memberi $p=3/9\\approx 0{,}333$ dan $\\mathrm{Var}=18{,}0$. Jika $s^2=15{,}6$, $r=4$ jelas lebih dekat. Latihan: uji untuk $\\bar{y}=6{,}0, s^2=17{,}5$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena model binomial negatif waktu tunggu klasik mensyaratkan $r$ bulat positif, pembulatan $\hat{r}$ perlu disertai pembaruan $\hat{p}$ agar rata-rata sampel tetap tepat terjaga (Feller, 1968).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $p(r) = r/(r+\bar{y})$ untuk kandidat bulat di sekitar $\hat{r}$, lalu bandingkan variannya terhadap $s^2$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $\bar{y}=6{,}0$ dan $\hat{r}=3{,}7$: kandidat $r=4$ memberi $p=4/10=0{,}40$ dan $\mathrm{Var}=15{,}0$; kandidat $r=3$ memberi $p=3/9\approx 0{,}333$ dan $\mathrm{Var}=18{,}0$. Jika $s^2=15{,}6$, $r=4$ jelas lebih dekat. Latihan: uji untuk $\bar{y}=6{,}0, s^2=17{,}5$.</p>
   <h4>Batas Cakupan</h4><p>Pendekatan praktis pemodelan awal.</p>
   <h4>Keterkaitan</h4><p>Menutup keterkaitan antara momen teoretis dan model empiris.</p>
   <h4>Kesalahan umum</h4><p>Membulatkan $\hat{r}$ tanpa menyesuaikan $\hat{p}$ sehingga rata-rata model bergeser dari data.</p>
@@ -1545,8 +1545,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Menyusun ringkasan parameter taksiran agar tidak disalahartikan sebagai nilai sejati.</p>
   <h4>Poin bahasan</h4><p>Cantumkan label 'taksiran awal (MoM)', ukuran sampel, momen asal, dan catatan asumsi.</p>
   <h4>Definisi &amp; notasi</h4><p>Menandai taksiran titik sebagai hasil sampel mencegah pengguna mengabaikan ketidakpastian estimasi saat mengambil keputusan lanjutan (Ross, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis: Keluarga, $\\hat{\\theta}$, sumber $(\\bar{x}, s^2)$, $n$, dan tanggal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh kartu: '$\\mathrm{NB}_Y(\\hat{r}=4, \\hat{p}=0{,}40)$ — taksiran MoM dari $\\bar{y}=6{,}0, s^2=15{,}0$. Catatan: evaluasi ulang jika data bertambah.' Latihan: tulis kartu taksiran untuk contoh hipergeometrik subbab B.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis: Keluarga, $\hat{\theta}$, sumber $(\bar{x}, s^2)$, $n$, dan tanggal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh kartu: '$\mathrm{NB}_Y(\hat{r}=4, \hat{p}=0{,}40)$ — taksiran MoM dari $\bar{y}=6{,}0, s^2=15{,}0$. Catatan: evaluasi ulang jika data bertambah.' Latihan: tulis kartu taksiran untuk contoh hipergeometrik subbab B.</p>
   <h4>Batas Cakupan</h4><p>Dokumentasi ringkas.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan akhir Cabang 02 ke pengantar Inferensi Statistik di buku lanjutan.</p>
   <h4>Kesalahan umum</h4><p>Menulis $\hat{p}=0{,}40$ tanpa keterangan bahwa angka itu berasal dari sampel.</p>
@@ -1559,8 +1559,8 @@ e p_2$ tidak lagi berdistribusi NB.</p>
   <h4>Tujuan</h4><p>Memastikan kesiapan konsep diskrit lanjutan sebelum beralih ke variabel acak kontinu.</p>
   <h4>Poin bahasan</h4><p>Cek 3 keluarga (hipergeometrik, multinomial, binomial negatif), batas dukungan, dan transisi ke Buku 12 (variabel acak kontinu).</p>
   <h4>Definisi &amp; notasi</h4><p>Validasi parameter akhir menutup rangkaian sebaran diskrit lanjutan dan menyiapkan transisi konseptual dari massa peluang diskrit $p(x)$ menuju kerapatan kontinu $f(x)$ (Blitzstein &amp; Hwang, 2019).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa: apakah Anda dapat menjelaskan perbedaan $H$, $\\mathrm{Mult}$, dan $\\mathrm{NB}$ masing-masing dalam satu kalimat tanpa melihat tabel?</p>
-  <h4>Contoh &amp; latihan</h4><p>Ringkasan akhir: $H(N,K,n)$ untuk tanpa pengembalian; $\\mathrm{Mult}(n;\\mathbf{p})$ untuk $k\\ge 3$ kategori independen; $\\mathrm{NB}(r,p)$ untuk menunggu $r$ sukses independen. Latihan: tuliskan satu pertanyaan dunia nyata baru yang tidak bisa dijawab oleh distribusi diskrit (misal waktu tunggu kontinu dalam detik).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa: apakah Anda dapat menjelaskan perbedaan $H$, $\mathrm{Mult}$, dan $\mathrm{NB}$ masing-masing dalam satu kalimat tanpa melihat tabel?</p>
+  <h4>Contoh &amp; latihan</h4><p>Ringkasan akhir: $H(N,K,n)$ untuk tanpa pengembalian; $\mathrm{Mult}(n;\mathbf{p})$ untuk $k\ge 3$ kategori independen; $\mathrm{NB}(r,p)$ untuk menunggu $r$ sukses independen. Latihan: tuliskan satu pertanyaan dunia nyata baru yang tidak bisa dijawab oleh distribusi diskrit (misal waktu tunggu kontinu dalam detik).</p>
   <h4>Batas Cakupan</h4><p>Penutup buku; tidak membahas integral PDF kontinu.</p>
   <h4>Keterkaitan</h4><p>Menjembatani Buku 11 (akhir Cabang 02) ke Buku 12 (awal Cabang 03: Variabel Acak Kontinu dan Bersama).</p>
   <h4>Kesalahan umum</h4><p>Menganggap rumus $\sum p(x)=1$ dan $P(X=x)$ tetap sama persis pada variabel kontinu.</p>
