@@ -104,7 +104,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rata-rata baris ȳ_i· dengan merata-rata hasil lintas seluruh taraf faktor B dan seluruh ulangan.</p>
   <h4>Poin bahasan</h4><p>Menghitung rata-rata baris ȳ_i· dengan merata-rata hasil lintas seluruh taraf faktor B dan seluruh ulangan. Bagian ini memadukan untuk faktor a bertaraf 2, efek utama penuh didefinisikan sebagai efek_a = ȳ₂· − ȳ₁·, sedangkan parameter efek model ialah α₂ = −α₁ = ½ efek_a dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk faktor A bertaraf 2, efek utama penuh didefinisikan sebagai Efek_A = ȳ₂· − ȳ₁·, sedangkan parameter efek model ialah α₂ = −α₁ = ½ Efek_A.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk faktor A bertaraf 2, efek utama penuh didefinisikan sebagai Efek_A = ȳ₂· − ȳ₁·, sedangkan parameter efek model ialah α₂ = −α₁ = ½ Efek_A (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung ȳ_i· = (1/(bn)) Σ_j Σ_k Y_ijk, lalu evaluasi selisih antar rata-rata marjinal taraf A.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada uji Suhu × Waktu (ds1), ȳ₁· = 76.0 dan ȳ₂· = 86.0 sehingga Efek_A = +10.0 (α₁ = −5, α₂ = +5). Latihan: Pada uji Katalis × Tekanan dengan rata-rata baris ȳ₁· = 46 dan ȳ₂· = 61, hitung Efek_A dan nilai α₁, α₂.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada perbandingan dua taraf atau selisih marjinal seimbang tanpa bobot taksama.</p>
@@ -118,7 +118,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rata-rata kolom ȳ_·j lintas seluruh taraf faktor A beserta interpretasinya pada rancangan seimbang.</p>
   <h4>Poin bahasan</h4><p>Menghitung rata-rata kolom ȳ_·j lintas seluruh taraf faktor A beserta interpretasinya pada rancangan seimbang. Bagian ini memadukan efek_b = ȳ_·₂ − ȳ_·₁ pada rancangan dua taraf; parameter β_j = ȳ_·j − ȳ_·· memenuhi syarat β₁ + β₂ = 0 dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Efek_B = ȳ_·₂ − ȳ_·₁ pada rancangan dua taraf; parameter β_j = ȳ_·j − ȳ_·· memenuhi syarat β₁ + β₂ = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek_B = ȳ_·₂ − ȳ_·₁ pada rancangan dua taraf; parameter β_j = ȳ_·j − ȳ_·· memenuhi syarat β₁ + β₂ = 0 (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan seluruh a·n pengamatan pada kolom ke-j lalu bagi dengan a·n untuk memperoleh ȳ_·j.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada uji Katalis × Tekanan (ds2, a = 2, n = 2), ȳ_·₁ = 47.0 dan ȳ_·₂ = 61.0 sehingga Efek_B = +14.0. Latihan: Jika ȳ_·₁ = 68 dan ȳ_·₂ = 76 pada studi Belajar × Durasi, tentukan Efek_B serta grand mean ȳ_··.</p>
   <h4>Batas Cakupan</h4><p>Tidak memperhitungkan perbandingan berganda bila faktor B memiliki lebih dari dua taraf.</p>
@@ -132,7 +132,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa ketika interaksi nol, efek utama A bernilai persis sama di setiap taraf faktor B.</p>
   <h4>Poin bahasan</h4><p>Menunjukkan bahwa ketika interaksi nol, efek utama A bernilai persis sama di setiap taraf faktor B. Bagian ini memadukan jika seluruh (αβ)_ij = 0, maka ȳ_₂j − ȳ_₁j = ȳ₂· − ȳ₁· = konstan untuk setiap j = 1,…,b dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika seluruh (αβ)_ij = 0, maka ȳ_₂j − ȳ_₁j = ȳ₂· − ȳ₁· = konstan untuk setiap j = 1,…,b.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika seluruh (αβ)_ij = 0, maka ȳ_₂j − ȳ_₁j = ȳ₂· − ȳ₁· = konstan untuk setiap j = 1,…,b (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa kesamaan selisih sederhana di tiap kolom B; bila semua selisih identik, satu angka efek utama cukup merangkum dampak faktor A.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Bila rata-rata sel (1,1)=40, (1,2)=50, (2,1)=52, (2,2)=62, kenaikan akibat A selalu +12 di kedua taraf B (efek murni aditif). Latihan: Tentukan apakah sel [20, 30, 25, 35] bersifat aditif murni dan hitung Efek_A serta Efek_B.</p>
   <h4>Batas Cakupan</h4><p>Kondisi aditif eksak jarang muncul persis pada data sampel akibat galat acak; pengujian formal dilakukan lewat uji F pada Bab 7.</p>
@@ -146,7 +146,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan lewat contoh silang (crossover) bahwa rata-rata marjinal dapat bernilai nol padahal faktor sebenarnya berdampak kuat.</p>
   <h4>Poin bahasan</h4><p>Membuktikan lewat contoh silang (crossover) bahwa rata-rata marjinal dapat bernilai nol padahal faktor sebenarnya berdampak kuat. Bagian ini memadukan efek utama marjinal rata-rata bisa saling meniadakan ketika dampak positif pada taraf b₁ berbalik menjadi negatif pada taraf b₂ dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Efek utama marjinal rata-rata bisa saling meniadakan ketika dampak positif pada taraf B₁ berbalik menjadi negatif pada taraf B₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek utama marjinal rata-rata bisa saling meniadakan ketika dampak positif pada taraf B₁ berbalik menjadi negatif pada taraf B₂ (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu sandingkan nilai Efek_A dengan selisih sederhana (ȳ₂₁ − ȳ₁₁) dan (ȳ₂₂ − ȳ₁₂) sebelum meringkas hanya dengan efek utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada uji Belajar × Durasi (ds3), rata-rata marjinal A₁ = 69.0 dan A₂ = 76.0 (Efek_A = +7), namun di durasi lama Metode 2 justru turun −2 poin (72 vs 74). Latihan: Berikan satu matriks 2×2 yang menghasilkan Efek_A = 0 tetapi memiliki selisih sederhana +10 dan −10.</p>
   <h4>Batas Cakupan</h4><p>Ditekankan pada kesadaran interpretatif sebelum masuk ke teori interaksi formal di Bab 3.</p>
@@ -180,7 +180,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan kondisi saat gabungan dua perlakuan menghasilkan lonjakan respons melebihi jumlah efek masing-masing.</p>
   <h4>Poin bahasan</h4><p>Menjelaskan kondisi saat gabungan dua perlakuan menghasilkan lonjakan respons melebihi jumlah efek masing-masing. Bagian ini memadukan interaksi sinergis terjadi bila (ȳ₂₂ − ȳ₁₂) lebih besar daripada (ȳ₂₁ − ȳ₁₁) sehingga dua faktor saling memperkuat dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Interaksi sinergis terjadi bila (ȳ₂₂ − ȳ₁₂) lebih besar daripada (ȳ₂₁ − ȳ₁₁) sehingga dua faktor saling memperkuat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interaksi sinergis terjadi bila (ȳ₂₂ − ȳ₁₂) lebih besar daripada (ȳ₂₁ − ȳ₁₁) sehingga dua faktor saling memperkuat (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung selisih sederhana di kedua taraf B, lalu evaluasi Efek_AB = ½[(ȳ₂₂ − ȳ₂₁) − (ȳ₁₂ − ȳ₁₁)].</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada uji Katalis × Tekanan (ds2), tekanan tinggi menaikkan hasil +8 pada katalis 1 (50−42) tetapi +20 pada katalis 2 (72−52); Efek_AB = +6.0. Latihan: Hitung Efek_AB untuk sel [10, 14, 15, 29] dan tafsirkan arah sinerginya.</p>
   <h4>Batas Cakupan</h4><p>Berbatas pada interaksi dua faktor; interaksi tiga faktor (ABC) tidak tercakup.</p>
@@ -194,7 +194,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan kasus di mana efek faktor satu berbalik arah atau saling melemahkan pada taraf faktor lainnya.</p>
   <h4>Poin bahasan</h4><p>Menguraikan kasus di mana efek faktor satu berbalik arah atau saling melemahkan pada taraf faktor lainnya. Bagian ini memadukan interaksi antagonis muncul saat nilai efek_ab negatif, yang pada kasus ekstrem membalik urutan kombinasi terbaik dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Interaksi antagonis muncul saat nilai Efek_AB negatif, yang pada kasus ekstrem membalik urutan kombinasi terbaik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interaksi antagonis muncul saat nilai Efek_AB negatif, yang pada kasus ekstrem membalik urutan kombinasi terbaik (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa tanda selisih sederhana (ȳ₂₁ − ȳ₁₁) dan (ȳ₂₂ − ȳ₁₂); tanda berlawanan menandakan pembalikan arah.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada uji Belajar × Durasi (ds3), Metode 2 unggul +16 di durasi singkat (80−64) namun kalah −2 di durasi lama (72−74); Efek_AB = -9.0. Latihan: Tentukan jenis interaksi dari matriks sel [30, 50, 45, 40] beserta pemenang di tiap kolom.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas penyebab biokimia/psikologis spesifik di balik antagonisme domain terapan.</p>
@@ -222,7 +222,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji secara konseptual perbedaan prediksi sel antara model tanpa interaksi dan model penuh.</p>
   <h4>Poin bahasan</h4><p>Menguji secara konseptual perbedaan prediksi sel antara model tanpa interaksi dan model penuh. Bagian ini memadukan model aditif memprediksi ŷ_ij = ȳ_i· + ȳ_·j − ȳ_··; selisih y_ijk atau ȳ_ij terhadap prediksi aditif adalah komponen interaksi dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Model aditif memprediksi ŷ_ij = ȳ_i· + ȳ_·j − ȳ_··; selisih Y_ijk atau ȳ_ij terhadap prediksi aditif adalah komponen interaksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model aditif memprediksi ŷ_ij = ȳ_i· + ȳ_·j − ȳ_··; selisih Y_ijk atau ȳ_ij terhadap prediksi aditif adalah komponen interaksi (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung tabel prediksi aditif untuk setiap sel, lalu kurangkan terhadap rata-rata sel aktual.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds2 (grand mean 54, ȳ₂· = 62, ȳ_·₂ = 62), prediksi aditif sel (2,2) = 62 + 62 − 54 = 70, sedangkan aktual 72 (sisa +2). Latihan: Hitung selisih non-aditif sel (1,1) pada ds2 bila ȳ₁· = 46, ȳ_·₁ = 47, dan aktual ȳ₁₁ = 42.</p>
   <h4>Batas Cakupan</h4><p>Pengecekan titik sel bersifat deskriptif; signifikansi tetap diuji lewat statistik F di Bab 7.</p>
@@ -236,7 +236,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menekankan hubungan antara besarnya varians galat σ² dan daya uji (power) dalam mendeteksi interaksi AB.</p>
   <h4>Poin bahasan</h4><p>Menekankan hubungan antara besarnya varians galat σ² dan daya uji (power) dalam mendeteksi interaksi AB. Bagian ini memadukan pada rancangan 2×2 seimbang, rasio sinyal terhadap derau interaksi dikendalikan oleh perbandingan msab = n·ς(αβ)^² terhadap mse dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada rancangan 2×2 seimbang, rasio sinyal terhadap derau interaksi dikendalikan oleh perbandingan MSAB = n·Σ(αβ)^² terhadap MSE.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada rancangan 2×2 seimbang, rasio sinyal terhadap derau interaksi dikendalikan oleh perbandingan MSAB = n·Σ(αβ)^² terhadap MSE (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Makin besar ulangan n per sel, makin kecil galat baku efek sehingga interaksi moderat dapat terdeteksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Dengan n = 2 pada ds2 (MSE = 8, MSAB = 36), F_AB = 9,00 (SSAB=72, MSE=8) signifikan tipis di atas F_kritis(0,05; 1, 4) = 7,71; menaikkan n makin memperkuat bukti interaksi. Latihan: Jika MSE tetap 8 dan SSAB berlipat dua saat n naik dari 2 ke 4, berapa nilai F_AB baru?</p>
   <h4>Batas Cakupan</h4><p>Pembahasan daya uji penuh menggunakan distribusi F tak-sentral berada di luar lingkup pengantar.</p>
@@ -256,7 +256,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan penempatan taraf faktor, sumbu respons, legenda garis, serta skala vertikal proporsional.</p>
   <h4>Poin bahasan</h4><p>Menentukan penempatan taraf faktor, sumbu respons, legenda garis, serta skala vertikal proporsional. Bagian ini memadukan sumbu mendatar memuat taraf satu faktor (biasanya faktor berurutan seperti waktu/dosis), sumbu tegak memuat rata-rata sel ȳ_ij dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sumbu mendatar memuat taraf satu faktor (biasanya faktor berurutan seperti waktu/dosis), sumbu tegak memuat rata-rata sel ȳ_ij.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sumbu mendatar memuat taraf satu faktor (biasanya faktor berurutan seperti waktu/dosis), sumbu tegak memuat rata-rata sel ȳ_ij (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Plot titik (taraf B, ȳ_ij) untuk tiap taraf A lalu hubungkan dengan segmen garis lurus terpisah per taraf A.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, hubungkan titik (Singkat, 72) ke (Lama, 80) untuk Suhu Rendah dan (Singkat, 76) ke (Lama, 96) untuk Suhu Tinggi. Latihan: Tentukan pasangan koordinat kedua garis untuk dataset ds2 (Katalis × Tekanan).</p>
   <h4>Batas Cakupan</h4><p>Berfokus pada grafik dua faktor; plot permukaan tiga dimensi tidak dibahas.</p>
@@ -270,7 +270,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kemiringan segmen yang identik sebagai ciri ketiadaan interaksi dalam sampel.</p>
   <h4>Poin bahasan</h4><p>Mengidentifikasi kemiringan segmen yang identik sebagai ciri ketiadaan interaksi dalam sampel. Bagian ini memadukan dua garis sejajar berarti (ȳ₂₁ − ȳ₁₁) = (ȳ₂₂ − ȳ₁₂) sehingga jarak vertikal konstan dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua garis sejajar berarti (ȳ₂₁ − ȳ₁₁) = (ȳ₂₂ − ȳ₁₂) sehingga jarak vertikal konstan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua garis sejajar berarti (ȳ₂₁ − ȳ₁₁) = (ȳ₂₂ − ȳ₁₂) sehingga jarak vertikal konstan (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung gradien/selisih kedua garis dari kiri ke kanan; bila sama, kedua garis sejajar dan model bersifat aditif.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Garis 1 menghubungkan (10, 40)→(20, 50) (naik +10) dan Garis 2 menghubungkan (10, 55)→(20, 65) (naik +10); keduanya sejajar sempurna. Latihan: Tentukan apakah pasangan titik Garis A [20, 28] dan Garis B [35, 43] menunjukkan interaksi.</p>
   <h4>Batas Cakupan</h4><p>Menyaring secara visual; keputusan akhir tetap bergantung pada uji F interaksi.</p>
@@ -284,7 +284,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membaca jarak vertikal dua garis yang melebar ketika taraf faktor mendatar meningkat.</p>
   <h4>Poin bahasan</h4><p>Membaca jarak vertikal dua garis yang melebar ketika taraf faktor mendatar meningkat. Bagian ini memadukan pola divergen (fan-shaped) adalah bentuk interaksi ordinal: satu taraf tetap unggul namun keunggulannya makin besar dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pola divergen (fan-shaped) adalah bentuk interaksi ordinal: satu taraf tetap unggul namun keunggulannya makin besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pola divergen (fan-shaped) adalah bentuk interaksi ordinal: satu taraf tetap unggul namun keunggulannya makin besar (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan panjang celah vertikal di kiri dan kanan grafik untuk mengukur perbesaran sinergi.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, celah vertikal Suhu Tinggi − Suhu Rendah melebar dari 4 satuan (76−72) pada waktu singkat menjadi 16 satuan (96−80) pada waktu lama. Latihan: Hitung celah vertikal kiri dan kanan pada ds2 (sel 42, 50, 52, 72).</p>
   <h4>Batas Cakupan</h4><p>Hanya menafsirkan bentuk rata-rata; ketidakpastian pita galat dibahas di Bab 16.</p>
@@ -298,7 +298,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis titik perpotongan dua garis profil yang menandakan pembalikan faktor pemenang.</p>
   <h4>Poin bahasan</h4><p>Menganalisis titik perpotongan dua garis profil yang menandakan pembalikan faktor pemenang. Bagian ini memadukan interaksi disordinal (crossover) terjadi ketika tanda selisih vertikal berubah dari positif ke negatif lintas taraf b dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Interaksi disordinal (crossover) terjadi ketika tanda selisih vertikal berubah dari positif ke negatif lintas taraf B.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interaksi disordinal (crossover) terjadi ketika tanda selisih vertikal berubah dari positif ke negatif lintas taraf B (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa apakah tanda (ȳ₂j − ȳ₁j) berubah; jika ya, rekomendasikan kombinasi spesifik untuk masing-masing taraf B.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds3 (Belajar × Durasi), garis Metode 2 berada +16 di atas Metode 1 pada durasi singkat (80 vs 64) lalu menyilang ke −2 di bawah pada durasi lama (72 vs 74). Latihan: Sebutkan metode mana yang harus dipilih pada durasi singkat dan pada durasi lama dari grafik ds3.</p>
   <h4>Batas Cakupan</h4><p>Tidak menginterpolasi titik potong numerik presisi bila taraf B berupa kategori diskret.</p>
@@ -312,7 +312,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghindari penafsiran berlebihan pada kemiringan sedikit berbeda akibat ukuran sampel kecil.</p>
   <h4>Poin bahasan</h4><p>Menghindari penafsiran berlebihan pada kemiringan sedikit berbeda akibat ukuran sampel kecil. Bagian ini memadukan batang galat (error bar) tiap sel ±se membantu memvisualisasikan apakah penyimpangan melebihi derau acak dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Batang galat (error bar) tiap sel ±SE membantu memvisualisasikan apakah penyimpangan melebihi derau acak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Batang galat (error bar) tiap sel ±SE membantu memvisualisasikan apakah penyimpangan melebihi derau acak (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan besarnya perubahan celah vertikal terhadap lebar batang galat antar sel sebelum menyimpulkan interaksi.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds2 (MSE = 8, n = 2), galat baku rata-rata sel ialah √(8/2) = 2,0; celah kiri 8 dan kanan 20 berbeda 12 unit (6×SE_sel) sehingga cukup kuat meski df_E kecil. Latihan: Bila selisih celah hanya 0,5 unit sementara galat baku sel 2,0, apakah grafik cukup bukti adanya interaksi?</p>
   <h4>Batas Cakupan</h4><p>Visualisasi error bar bersifat diagnostik, bukan pengganti nilai p uji F.</p>
@@ -326,7 +326,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan kedua kemungkinan tampilan (A pada sumbu x vs B pada sumbu x) menyampaikan pesan interaksi serupa.</p>
   <h4>Poin bahasan</h4><p>Memastikan kedua kemungkinan tampilan (A pada sumbu x vs B pada sumbu x) menyampaikan pesan interaksi serupa. Bagian ini memadukan simetri interaksi: jika garis a tidak sejajar sepanjang b, maka garis b juga tidak sejajar sepanjang a dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simetri interaksi: jika garis A tidak sejajar sepanjang B, maka garis B juga tidak sejajar sepanjang A.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simetri interaksi: jika garis A tidak sejajar sepanjang B, maka garis B juga tidak sejajar sepanjang A (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Sketsa ulang dengan memindah faktor A ke sumbu mendatar dan periksa kesamaan pola ordinal/disordinal.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Menukar sumbu ds1 menghasilkan Waktu Lama unggul +8 (80−72) pada Suhu Rendah dan +20 (96−76) pada Suhu Tinggi — tetap divergen. Latihan: Verifikasi apakah pola bersilang pada ds3 tetap terlihat saat Faktor Metode diletakkan di sumbu mendatar.</p>
   <h4>Batas Cakupan</h4><p>Pemilihan sumbu akhir didasarkan pada kemudahan komunikasi kepada pembaca laporan.</p>
@@ -346,7 +346,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatakan pemecahan total variasi pengamatan ke dalam empat sumber variasi yang saling ortogonal.</p>
   <h4>Poin bahasan</h4><p>Menyatakan pemecahan total variasi pengamatan ke dalam empat sumber variasi yang saling ortogonal. Bagian ini memadukan identitas: sst = ssa + ssb + ssab + sse, dengan sst = σ_i σ_j σ_k (y_ijk − ȳ_··)² dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Identitas: SST = SSA + SSB + SSAB + SSE, dengan SST = Σ_i Σ_j Σ_k (Y_ijk − ȳ_··)².</p>
+  <h4>Definisi &amp; notasi</h4><p>Identitas: SST = SSA + SSB + SSAB + SSE, dengan SST = Σ_i Σ_j Σ_k (Y_ijk − ȳ_··)² (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung masing-masing suku secara terpisah lalu jumlahkan guna memastikan tepat sama dengan SST dari data mentah.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1 (Suhu × Waktu), SSA=300, SSB=588, SSAB=108, SSE=32, total=1028. Latihan: Verifikasi identitas dekomposisi untuk ds2 (SSA=512, SSB=392, SSAB=72, SSE=32, SST=1.008).</p>
   <h4>Batas Cakupan</h4><p>Identitas penjumlahan eksak berlaku hanya bagi rancangan seimbang tanpa data hilang.</p>
@@ -360,7 +360,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan rumus jumlah kuadrat faktor utama dengan bobot jumlah pengamatan tiap taraf.</p>
   <h4>Poin bahasan</h4><p>Menerapkan rumus jumlah kuadrat faktor utama dengan bobot jumlah pengamatan tiap taraf. Bagian ini memadukan rumus: ssa = b·n·ς_i (ȳ_i· − ȳ_··)² dan ssb = a·n·ς_j (ȳ_·j − ȳ_··)² dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: SSA = b·n·Σ_i (ȳ_i· − ȳ_··)² dan SSB = a·n·Σ_j (ȳ_·j − ȳ_··)².</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: SSA = b·n·Σ_i (ȳ_i· − ȳ_··)² dan SSB = a·n·Σ_j (ȳ_·j − ȳ_··)² (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kurangkan grand mean dari tiap rata-rata baris, kuadratkan, jumlahkan, lalu kalikan b·n (bukan n saja).</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds2 (a=2, b=2, n=2), SSA = 4[(46−54)²+(62−54)²] = 512 dan SSB = 4[(47−54)²+(61−54)²] = 392. Latihan: Hitung SSA untuk rancangan 2×3 (n=4) bila ȳ₁· = 20, ȳ₂· = 26, dan ȳ_·· = 23.</p>
   <h4>Batas Cakupan</h4><p>Asumsi bobot sama b·n dan a·n untuk semua taraf.</p>
@@ -374,7 +374,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung jumlah kuadrat interaksi dari komponen (αβ)^_ij yang dikuadratkan dan dikalikan replikasi sel n.</p>
   <h4>Poin bahasan</h4><p>Menghitung jumlah kuadrat interaksi dari komponen (αβ)^_ij yang dikuadratkan dan dikalikan replikasi sel n. Bagian ini memadukan rumus: ssab = n·ς_i σ_j (ȳ_ij − ȳ_i· − ȳ_·j + ȳ_··)² = ss_perlakuan − ssa − ssb dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: SSAB = n·Σ_i Σ_j (ȳ_ij − ȳ_i· − ȳ_·j + ȳ_··)² = SS_Perlakuan − SSA − SSB.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: SSAB = n·Σ_i Σ_j (ȳ_ij − ȳ_i· − ȳ_·j + ȳ_··)² = SS_Perlakuan − SSA − SSB (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan komponen sel (αβ)^_ij, kuadratkan tiap sel, jumlahkan, lalu kalikan n; atau kurangkan SSA+SSB dari SS_Sel.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1 (n=3), keempat sel memiliki (αβ)^_ij = ±3,0 sehingga SSAB = 3 × (9+9+9+9) = 108. Latihan: Hitung SSAB pada ds3 jika SS_Sel = 393, SSA = 147, dan SSB = 3.</p>
   <h4>Batas Cakupan</h4><p>Membutuhkan paling sedikit dua taraf pada masing-masing faktor (a ≥ 2, b ≥ 2).</p>
@@ -388,7 +388,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur variasi murni antar ulangan yang menerima kombinasi perlakuan identik.</p>
   <h4>Poin bahasan</h4><p>Mengukur variasi murni antar ulangan yang menerima kombinasi perlakuan identik. Bagian ini memadukan rumus: sse = σ_i σ_j σ_k (y_ijk − ȳ_ij)² = σ_i σ_j (n − 1) s²_ij dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: SSE = Σ_i Σ_j Σ_k (Y_ijk − ȳ_ij)² = Σ_i Σ_j (n − 1) s²_ij.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: SSE = Σ_i Σ_j Σ_k (Y_ijk − ȳ_ij)² = Σ_i Σ_j (n − 1) s²_ij (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung jumlah kuadrat simpangan terhadap rata-rata sel masing-masing lalu jumlahkan seluruh a·b sel.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds2 (n=2), sel [40,44] menyumbang (40−42)²+(44−42)² = 8; empat sel seragam menghasilkan SSE = 32. Latihan: Bila tiga sel masing-masing memiliki s²_ij = 6 dan satu sel memiliki s²_ij = 10 dengan n = 4, hitung SSE.</p>
   <h4>Batas Cakupan</h4><p>Hanya sah bila seluruh ulangan benar-benar independen satu sama lain.</p>
@@ -402,7 +402,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memakai perhitungan langsung SST sebagai jaring pengaman terhadap salah hitung aljabar di SSA–SSE.</p>
   <h4>Poin bahasan</h4><p>Memakai perhitungan langsung SST sebagai jaring pengaman terhadap salah hitung aljabar di SSA–SSE. Bagian ini memadukan sst = σ_i σ_j σ_k (y_ijk − ȳ_··)² atau σ y²_ijk − (σ y_ijk)² / n dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>SST = Σ_i Σ_j Σ_k (Y_ijk − ȳ_··)² atau Σ Y²_ijk − (Σ Y_ijk)² / N.</p>
+  <h4>Definisi &amp; notasi</h4><p>SST = Σ_i Σ_j Σ_k (Y_ijk − ȳ_··)² atau Σ Y²_ijk − (Σ Y_ijk)² / N (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor koreksi CF = G²/N (G = total seluruh data) lalu periksa kesamaan SST dengan jumlah empat komponen.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds2 (N=8, G=432, CF=23.328), Σ Y² = 24.336 sehingga SST = 24.336 − 23.328 = 1008 tepat sama dengan 512+392+72+32. Latihan: Hitung CF dan SST bila N = 10, Σ Y = 200, dan Σ Y² = 4.350.</p>
   <h4>Batas Cakupan</h4><p>Hindari pembulatan terlalu dini pada CF agar selisih pembulatan tetap nol.</p>
@@ -422,7 +422,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan jumlah parameter bebas bagi masing-masing faktor dari banyaknya taraf.</p>
   <h4>Poin bahasan</h4><p>Menentukan jumlah parameter bebas bagi masing-masing faktor dari banyaknya taraf. Bagian ini memadukan df_a = a − 1 dan df_b = b − 1 (akibat kendala jumlah efek nol pada tiap faktor) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>df_A = a − 1 dan df_B = b − 1 (akibat kendala jumlah efek nol pada tiap faktor).</p>
+  <h4>Definisi &amp; notasi</h4><p>df_A = a − 1 dan df_B = b − 1 (akibat kendala jumlah efek nol pada tiap faktor) (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kurangkan 1 dari jumlah taraf tiap faktor sebelum menyusun kuadrat tengah MSA dan MSB.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada rancangan 2×3 diperoleh df_A = 1 dan df_B = 2; pada 4×3 diperoleh df_A = 3 dan df_B = 2. Latihan: Tentukan df_A dan df_B untuk rancangan 3×5.</p>
   <h4>Batas Cakupan</h4><p>Berlaku pada rancangan faktor tetap lengkap seimbang.</p>
@@ -436,7 +436,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa df_AB merupakan hasil kali dari df_A dan df_B.</p>
   <h4>Poin bahasan</h4><p>Menjelaskan mengapa df_AB merupakan hasil kali dari df_A dan df_B. Bagian ini memadukan rumus: df_ab = (a − 1)(b − 1) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: df_AB = (a − 1)(b − 1). Total df perlakuan adalah ab − 1 = df_A + df_B + df_AB.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: df_AB = (a − 1)(b − 1). Total df perlakuan adalah ab − 1 = df_A + df_B + df_AB (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kalikan (a − 1) dengan (b − 1) lalu cek bahwa df_A + df_B + df_AB sama dengan jumlah sel dikurangi 1.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Untuk 2×2 diperoleh df_AB = 1; untuk 2×3 diperoleh df_AB = 2; untuk 3×3 diperoleh df_AB = 4. Latihan: Berapa df_AB pada percobaan 4×3 dan berapa total df perlakuan?</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk interaksi dua faktor lengkap tanpa sel kosong.</p>
@@ -450,7 +450,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung banyak informasi bebas yang tersedia untuk mengestimasi varians galat σ².</p>
   <h4>Poin bahasan</h4><p>Menghitung banyak informasi bebas yang tersedia untuk mengestimasi varians galat σ². Bagian ini memadukan rumus: df_e = a·b·(n − 1) = n − a·b dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: df_E = a·b·(n − 1) = N − a·b.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: df_E = a·b·(n − 1) = N − a·b (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kurangkan jumlah total sel (a·b) dari total pengamatan N.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1 (2×2, n=3, N=12), df_E = 12 − 4 = 8; pada ds2 (2×2, n=2, N=8), df_E = 8 − 4 = 4. Latihan: Hitung df_E untuk rancangan 3×4 dengan n = 3 ulangan per sel.</p>
   <h4>Batas Cakupan</h4><p>Asumsi semua sel memiliki n pengamatan independen.</p>
@@ -464,7 +464,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan jumlah seluruh df sumber variasi tepat sama dengan df_T = N − 1.</p>
   <h4>Poin bahasan</h4><p>Memastikan jumlah seluruh df sumber variasi tepat sama dengan df_T = N − 1. Bagian ini memadukan identitas: (a − 1) + (b − 1) + (a − 1)(b − 1) + ab(n − 1) = abn − 1 = n − 1 dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Identitas: (a − 1) + (b − 1) + (a − 1)(b − 1) + ab(n − 1) = abn − 1 = N − 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Identitas: (a − 1) + (b − 1) + (a − 1)(b − 1) + ab(n − 1) = abn − 1 = N − 1 (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan seluruh kolom df dari atas ke bawah sebelum membagi SS dengan df untuk memperoleh MS.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Rancangan 2×3 (n=4, N=24) memiliki df [1, 2, 2, 18] yang berjumlah tepat 23 = 24 − 1. Latihan: Periksa apakah baris df [2, 3, 6, 24] valid untuk percobaan 3×4 dengan N = 36.</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan ini wajib untuk mendeteksi kesalahan pengkodean rancangan.</p>
@@ -478,7 +478,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan hilangnya kemampuan uji F ketika n = 1 karena pembagian MSE = SSE / 0 tak terdefinisi.</p>
   <h4>Poin bahasan</h4><p>Menunjukkan hilangnya kemampuan uji F ketika n = 1 karena pembagian MSE = SSE / 0 tak terdefinisi. Bagian ini memadukan pada n = 1 berlaku df_t = ab − 1 = df_a + df_b + df_ab sehingga tidak tersisa df untuk galat dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada n = 1 berlaku df_T = ab − 1 = df_A + df_B + df_AB sehingga tidak tersisa df untuk galat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada n = 1 berlaku df_T = ab − 1 = df_A + df_B + df_AB sehingga tidak tersisa df untuk galat (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu rencanakan minimal n = 2 sebelum percobaan dijalankan agar df_E ≥ ab.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada 2×2 tanpa replikasi (N = 4), seluruh 3 df terserap oleh A (1), B (1), dan AB (1) sehingga df_E = 0. Latihan: Berapa tambahan minimum pengamatan agar rancangan 2×3 memiliki df_E = 6?</p>
   <h4>Batas Cakupan</h4><p>Pembahasan plot setengah-normal untuk 2^k tanpa replikasi berada di luar cakupan buku.</p>
@@ -498,7 +498,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menormalisasi setiap jumlah kuadrat terhadap derajat kebebasannya agar dapat dibandingkan adil.</p>
   <h4>Poin bahasan</h4><p>Menormalisasi setiap jumlah kuadrat terhadap derajat kebebasannya agar dapat dibandingkan adil. Bagian ini memadukan rumus: msa = ssa/df_a, msb = ssb/df_b, msab = ssab/df_ab, dan mse = sse/df_e dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: MSA = SSA/df_A, MSB = SSB/df_B, MSAB = SSAB/df_AB, dan MSE = SSE/df_E.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: MSA = SSA/df_A, MSB = SSB/df_B, MSAB = SSAB/df_AB, dan MSE = SSE/df_E (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bagi tiap SS dengan df pada baris sama; MSE adalah estimator takbias bagi σ².</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds2 (df = [1,1,1,4]), MSA=512, MSB=392, MSAB=72, MSE=8. Latihan: Hitung MSA, MSB, dan MSE bila SSA=90 (df=2), SSB=60 (df=1), SSE=40 (df=8).</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk model efek tetap dengan galat homogen.</p>
@@ -512,7 +512,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi bukti statistik mengenai apakah dampak satu faktor bergantung pada taraf faktor lain.</p>
   <h4>Poin bahasan</h4><p>Mengevaluasi bukti statistik mengenai apakah dampak satu faktor bergantung pada taraf faktor lain. Bagian ini memadukan statistik uji: f_ab = msab / mse ~ f(df_ab, df_e) di bawah h₀ab benar dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Statistik uji: F_AB = MSAB / MSE ~ F(df_AB, df_E) di bawah H₀AB benar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Statistik uji: F_AB = MSAB / MSE ~ F(df_AB, df_E) di bawah H₀AB benar (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan F_AB terhadap F_kritis(α; df_AB, df_E); tolak H₀AB bila F_AB melampaui F_kritis.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, F_AB = 108/4 = 27.00 lebih dari F_kritis(0,05; 1, 8) = 5,32 sehingga tolak H₀AB. Latihan: Pada ds2, F_AB = 9.00; bandingkan dengan F_kritis(0,05; 1, 4) = 7,71 dan simpulkan.</p>
   <h4>Batas Cakupan</h4><p>Mengasumsikan uji satu arah sisi kanan pada distribusi F.</p>
@@ -526,7 +526,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung rasio F bagi kedua efek utama memakai pembagi bersama MSE pada model efek tetap.</p>
   <h4>Poin bahasan</h4><p>Menghitung rasio F bagi kedua efek utama memakai pembagi bersama MSE pada model efek tetap. Bagian ini memadukan f_a = msa / mse dan f_b = msb / mse, dibandingkan terhadap f_kritis(α; df_a, df_e) dan f_kritis(α; df_b, df_e) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>F_A = MSA / MSE dan F_B = MSB / MSE, dibandingkan terhadap F_kritis(α; df_A, df_E) dan F_kritis(α; df_B, df_E).</p>
+  <h4>Definisi &amp; notasi</h4><p>F_A = MSA / MSE dan F_B = MSB / MSE, dibandingkan terhadap F_kritis(α; df_A, df_E) dan F_kritis(α; df_B, df_E) (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Laporkan F_A dan F_B secara langsung bila H₀AB tidak ditolak; jika H₀AB ditolak, tafsirkan hati-hati bersama efek sederhana.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, F_A = 75.00 dan F_B = 147.00 pada df = (1, 8). Latihan: Pada ds2 (MSE = 8, df_E = 4), hitung F_A = 512/8 dan F_B = 392/8 lalu uji pada F_kritis = 7,71.</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku bila salah satu faktor acak (model campuran memiliki penyebut MSAB).</p>
@@ -540,7 +540,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan ambang penolakan H₀ sesuai pasangan derajat kebebasan (df₁, df₂) dan taraf nyata α.</p>
   <h4>Poin bahasan</h4><p>Menetapkan ambang penolakan H₀ sesuai pasangan derajat kebebasan (df₁, df₂) dan taraf nyata α. Bagian ini memadukan f_kritis = f_{α; df₁, df₂}; urutan df₁ (pembilang) dan df₂ (penyebut) tidak boleh tertukar dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>F_kritis = F_{α; df₁, df₂}; urutan df₁ (pembilang) dan df₂ (penyebut) tidak boleh tertukar.</p>
+  <h4>Definisi &amp; notasi</h4><p>F_kritis = F_{α; df₁, df₂}; urutan df₁ (pembilang) dan df₂ (penyebut) tidak boleh tertukar (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Temukan kolom df₁ di atas tabel dan baris df₂ di sisi kiri tabel untuk α = 0,05.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: F(0,05; 1, 8) = 5,32, sedangkan F(0,05; 8, 1) ≈ 238,9 — sangat berbeda bila terbalik. Latihan: Tentukan pasangan (df₁, df₂) yang dicari di tabel untuk menguji faktor B pada rancangan 2×3 dengan n = 4 ulangan.</p>
   <h4>Batas Cakupan</h4><p>Untuk nilai p presisi di luar tabel cetak, gunakan fungsi perangkat lunak statistik.</p>
@@ -554,7 +554,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memvalidasi syarat agar distribusi statistik F yang dipakai benar-benar tepat.</p>
   <h4>Poin bahasan</h4><p>Memvalidasi syarat agar distribusi statistik F yang dipakai benar-benar tepat. Bagian ini memadukan sisaan e_ijk = y_ijk − ȳ_ij diasumsikan independen, normal, serta memiliki varians σ² sama antar sel dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sisaan e_ijk = Y_ijk − ȳ_ij diasumsikan independen, normal, serta memiliki varians σ² sama antar sel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sisaan e_ijk = Y_ijk − ȳ_ij diasumsikan independen, normal, serta memiliki varians σ² sama antar sel (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Plot sisaan terhadap nilai prediksi sel (cek pola corong) dan plot kuantil normal sisaan.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, sisaan tiap sel persis [−2, 0, +2] dengan varians sel konstan s² = 4,0 sehingga asumsi homogenitas terpenuhi. Latihan: Sebutkan bahaya utama bila satu sel memiliki simpangan baku 10 kali lebih besar dari tiga sel lainnya.</p>
   <h4>Batas Cakupan</h4><p>Uji formal Levene atau Shapiro–Wilk hanya dijelaskan ringkas di sini.</p>
@@ -588,7 +588,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menata kolom Sumber Variasi, SS, df, MS, F, dan p-value secara konsisten.</p>
   <h4>Poin bahasan</h4><p>Menata kolom Sumber Variasi, SS, df, MS, F, dan p-value secara konsisten. Bagian ini memadukan urutan baris: faktor a, faktor b, interaksi ab, galat (error), dan total dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Urutan baris: Faktor A, Faktor B, Interaksi AB, Galat (Error), dan Total.</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan baris: Faktor A, Faktor B, Interaksi AB, Galat (Error), dan Total (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Buat lima baris utama dan pastikan sel MS, F, p-value dikosongkan pada baris Total (F dan p juga kosong di Galat).</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Tabel ANOVA 2×2 menampilkan 3 baris sumber uji (A, B, AB), 1 baris galat pembanding, dan 1 baris total penyeimbang. Latihan: Rancang kerangka kosong tabel ANOVA 2×3 dengan kolom lengkap tanpa angka.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada format ANOVA seimbang dua faktor.</p>
@@ -602,7 +602,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan satu tabel ANOVA terhitung utuh dari data mentah sampai rasio F.</p>
   <h4>Poin bahasan</h4><p>Menyajikan satu tabel ANOVA terhitung utuh dari data mentah sampai rasio F. Bagian ini memadukan seluruh nilai berasal dari verifikasi python terhadap data ds1 (n = 12, n = 3) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Seluruh nilai berasal dari verifikasi Python terhadap data ds1 (N = 12, n = 3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh nilai berasal dari verifikasi Python terhadap data ds1 (N = 12, n = 3) (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bagi SS tiap sumber dengan df-nya lalu bagi MS sumber dengan MSE = 4,0.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: A (SS=300, df=1, MS=300, F=75.00); B (SS=588, df=1, MS=588, F=147.00); AB (SS=108, df=1, MS=108, F=27.00); Galat (SS=32, df=8, MS=4); Total (SS=1028, df=11). Latihan: Lengkapi baris yang sama untuk kasus ds2 (Katalis × Tekanan).</p>
   <h4>Batas Cakupan</h4><p>Tidak memasukkan baris tambahan koefisien R² atau uji normalitas dalam tabel inti.</p>
@@ -616,7 +616,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan cek integritas aritmetika dua kolom kunci pada tabel ANOVA.</p>
   <h4>Poin bahasan</h4><p>Menerapkan cek integritas aritmetika dua kolom kunci pada tabel ANOVA. Bagian ini memadukan cek wajib: σ ss = sst dan σ df = n − 1 dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cek wajib: Σ SS = SST dan Σ df = N − 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cek wajib: Σ SS = SST dan Σ df = N − 1 (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan kolom SS dan df terpisah; selisih nol menandakan bebas kesalahan salin.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, SS: 300+588+108+32 = 1.028; df: 1+1+1+8 = 11 (N−1). Latihan: Temukan angka yang salah ketik dalam tabel: SS = [120, 80, 40, 60; Total 290] dan df = [1, 1, 1, 12; Total 15].</p>
   <h4>Batas Cakupan</h4><p>Pemeriksaan aritmetika tidak mendeteksi salah pemilihan model atau asumsi.</p>
@@ -630,7 +630,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengaitkan besaran F hitung terhadap peluang ekstrem p-value dan aturan tolak H₀.</p>
   <h4>Poin bahasan</h4><p>Mengaitkan besaran F hitung terhadap peluang ekstrem p-value dan aturan tolak H₀. Bagian ini memadukan tolak h₀ apabila p-value kurang dari taraf nyata α = 0,05 dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tolak H₀ apabila p-value kurang dari taraf nyata α = 0,05.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tolak H₀ apabila p-value kurang dari taraf nyata α = 0,05 (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai F_A, F_B, dan F_AB secara akurat terhadap F_kritis(0,05; 1, 8) = 5,32.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, nilai F_A = 75,00, F_B = 147,00, dan F_AB = 27,00 seluruhnya melampaui F_kritis = 5,32 sehingga p-value masing-masing kurang dari 0,001 (ketiganya signifikan). Latihan: Jika uji lain memberi F_AB = 4,10 dengan F_kritis = 5,32, bagaimana keputusan terhadap H₀AB pada α = 0,05?</p>
   <h4>Batas Cakupan</h4><p>Tidak mengklaim p-value sebagai peluang bahwa H₀ benar.</p>
@@ -644,7 +644,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan hasil uji ANOVA ringkas dalam paragraf teks mengikuti konvensi statistik modern.</p>
   <h4>Poin bahasan</h4><p>Menyajikan hasil uji ANOVA ringkas dalam paragraf teks mengikuti konvensi statistik modern. Bagian ini memadukan format baku: f(df₁, df₂) = nilai, p kurang dari batas; sertakan rata-rata sel pendukung dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Format baku: F(df₁, df₂) = nilai, p kurang dari batas; sertakan rata-rata sel pendukung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Format baku: F(df₁, df₂) = nilai, p kurang dari batas; sertakan rata-rata sel pendukung (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cantumkan uji interaksi terlebih dahulu sebelum merinci efek sederhana atau efek utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: &quot;Terdapat interaksi signifikan antara suhu dan waktu, F(1, 8) = 27,00, p kurang dari 0,001; waktu lama menaikkan rendemen jauh lebih besar pada suhu tinggi.&quot; Latihan: Tulis satu kalimat pelaporan baku bagi hasil uji interaksi ds2 (F_AB = 9,00, df = 1, 4, p = 0,040).</p>
   <h4>Batas Cakupan</h4><p>Format tabel dapat disesuaikan sedikit menurut gaya selingkung jurnal tujuan.</p>
@@ -664,7 +664,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan bahwa interaksi signifikan membatalkan tafsir tunggal efek utama.</p>
   <h4>Poin bahasan</h4><p>Menegaskan bahwa interaksi signifikan membatalkan tafsir tunggal efek utama. Bagian ini memadukan efek faktor a menjadi fungsi dari taraf faktor b: δ_a(j) = ȳ₂j − ȳ₁j dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Efek faktor A menjadi fungsi dari taraf faktor B: Δ_A(j) = ȳ₂j − ȳ₁j.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek faktor A menjadi fungsi dari taraf faktor B: Δ_A(j) = ȳ₂j − ȳ₁j (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Sajikan tabel efek sederhana per kolom B alih-alih satu rata-rata gabungan.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, jangan hanya menulis &quot;suhu tinggi +10&quot;; laporkan &quot;+4 pada waktu singkat dan +16 pada waktu lama&quot;. Latihan: Mengapa klaim &quot;Metode 2 lebih baik +7 poin&quot; menyesatkan pada ds3 (sel 64, 74, 80, 72)?</p>
   <h4>Batas Cakupan</h4><p>Prinsip ini berlaku untuk model tetap maupun laporan eksperimen terapan.</p>
@@ -678,7 +678,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan bukti penolakan H₀ dari besarnya manfaat nyata di lapangan.</p>
   <h4>Poin bahasan</h4><p>Membedakan bukti penolakan H₀ dari besarnya manfaat nyata di lapangan. Bagian ini memadukan pada sampel sangat besar, interaksi mungil 0,2 unit dapat menghasilkan p sangat kecil meski tak berarti ekonomis dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada sampel sangat besar, interaksi mungil 0,2 unit dapat menghasilkan p sangat kecil meski tak berarti ekonomis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sampel sangat besar, interaksi mungil 0,2 unit dapat menghasilkan p sangat kecil meski tak berarti ekonomis (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan selisih interaksi terhadap ambang manfaat minimum praktis di bidang terkait.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Bila tambahan panen akibat interaksi hanya 0,05 ton/ha sementara biaya kombinasi naik dua kali lipat, interaksi tak layak dieksploitasi. Latihan: Jika efek interaksi 6,0 poin pada rendemen (nilai jual Rp10.000/poin) dan biaya naik Rp200.000, apakah menguntungkan secara praktis?</p>
   <h4>Batas Cakupan</h4><p>Membutuhkan pertimbangan biaya dan konteks domain di luar angka p-value.</p>
@@ -692,7 +692,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memaknai kasus di mana arah keunggulan tetap sama tetapi besarannya berubah tajam.</p>
   <h4>Poin bahasan</h4><p>Memaknai kasus di mana arah keunggulan tetap sama tetapi besarannya berubah tajam. Bagian ini memadukan kedua selisih sederhana bertanda sama (+ dan + atau − dan −) namun besarnya jauh berbeda dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kedua selisih sederhana bertanda sama (+ dan + atau − dan −) namun besarnya jauh berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kedua selisih sederhana bertanda sama (+ dan + atau − dan −) namun besarnya jauh berbeda (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Simpulkan pemenang umum tetap berlaku, tetapi soroti titik kombinasi yang memberi lonjakan terbesar.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, Suhu Tinggi selalu unggul di kedua waktu, namun selisihnya melebar empat kali lipat di Waktu Lama (16 vs 4). Latihan: Klasifikasikan sel [40, 48, 44, 64] sebagai ordinal atau disordinal dan jelaskan artinya.</p>
   <h4>Batas Cakupan</h4><p>Terhubung langsung dengan pola divergen pada grafik profil Bab 4.C.</p>
@@ -706,7 +706,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memaknai kondisi saat pilihan terbaik berganti total bergantung pada taraf faktor pasangan.</p>
   <h4>Poin bahasan</h4><p>Memaknai kondisi saat pilihan terbaik berganti total bergantung pada taraf faktor pasangan. Bagian ini memadukan tanda selisih sederhana berubah antar taraf b sehingga tak ada satu taraf a yang selalu unggul dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tanda selisih sederhana berubah antar taraf B sehingga tak ada satu taraf A yang selalu unggul.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tanda selisih sederhana berubah antar taraf B sehingga tak ada satu taraf A yang selalu unggul (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Buat panduan rekomendasi bersyarat: gunakan taraf A₁ saat kondisi B₂ dan A₂ saat kondisi B₁.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds3, gunakan Metode 2 bila durasi belajar singkat (80 vs 64), tetapi Metode 1 jika durasi lama (74 vs 72). Latihan: Susun rekomendasi bersyarat bagi matriks sel [12, 22, 20, 14].</p>
   <h4>Batas Cakupan</h4><p>Relevan untuk keputusan segmentasi lahan, pasien, atau pengguna.</p>
@@ -720,7 +720,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyampaikan hasil faktorial tanpa jargon teknis melalui grafik dan tabel sel sederhana.</p>
   <h4>Poin bahasan</h4><p>Menyampaikan hasil faktorial tanpa jargon teknis melalui grafik dan tabel sel sederhana. Bagian ini memadukan tampilkan tiga elemen: rata-rata sel, selisih sederhana, dan grafik garis profil dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Tampilkan tiga elemen: rata-rata sel, selisih sederhana, dan grafik garis profil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tampilkan tiga elemen: rata-rata sel, selisih sederhana, dan grafik garis profil (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hindari istilah &quot;kuadrat tengah&quot; atau &quot;df&quot; di ringkasan manajerial; fokuskan pada selisih hasil terukur.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Kalimat manajerial ds1: &quot;Kombinasi suhu tinggi dan waktu lama memberi rendemen 96%, unggul 16 poin dari suhu rendah berdurasi sama.&quot; Latihan: Ringkas temuan ds3 menjadi satu kalimat mudah dipahami bagi kepala sekolah.</p>
   <h4>Batas Cakupan</h4><p>Tabel ANOVA lengkap tetap dilampirkan di bagian teknis atau lampiran laporan.</p>
@@ -740,7 +740,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji perbedaan taraf faktor A secara terpisah di dalam setiap taraf faktor B.</p>
   <h4>Poin bahasan</h4><p>Menguji perbedaan taraf faktor A secara terpisah di dalam setiap taraf faktor B. Bagian ini memadukan ss_{a pada b=j} = (n/2)(ȳ₂j − ȳ₁j)² pada dua taraf a dengan df = 1, dibandingkan terhadap mse dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>SS_{A pada B=j} = (n/2)(ȳ₂j − ȳ₁j)² pada dua taraf A dengan df = 1, dibandingkan terhadap MSE.</p>
+  <h4>Definisi &amp; notasi</h4><p>SS_{A pada B=j} = (n/2)(ȳ₂j − ȳ₁j)² pada dua taraf A dengan df = 1, dibandingkan terhadap MSE (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung F_sederhana = SS_{A pada B=j} / MSE untuk tiap j.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1 (n=3, MSE=4), di Waktu Singkat: SS = 1,5(76−72)² = 24 (F = 6,0); di Waktu Lama: SS = 1,5(96−80)² = 384 (F = 96,0). Latihan: Hitung SS efek sederhana Waktu di Suhu Rendah (72 vs 80) dan di Suhu Tinggi (76 vs 96).</p>
   <h4>Batas Cakupan</h4><p>Memakai MSE gabungan dari model penuh sebagai pembanding ragam.</p>
@@ -754,7 +754,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur keunggulan kombinasi optimum terhadap alternatif kedua tertinggi.</p>
   <h4>Poin bahasan</h4><p>Mengukur keunggulan kombinasi optimum terhadap alternatif kedua tertinggi. Bagian ini memadukan selisih titik ȳ_maks − ȳ_kedua dinilai terhadap batas beda nyata minimum dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih titik ȳ_maks − ȳ_kedua dinilai terhadap batas beda nyata minimum.</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih titik ȳ_maks − ȳ_kedua dinilai terhadap batas beda nyata minimum (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutkan seluruh rata-rata sel dari tertinggi ke terendah dan hitung selisih berpasangan penting.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, urutan sel ialah 96, 80, 76, 72; sel terbaik unggul +16 poin dari posisi kedua (80). Latihan: Pada ds3, urutkan keempat sel dan hitung selisih dua sel teratas.</p>
   <h4>Batas Cakupan</h4><p>Selisih sampel terbaik perlu diuji agar tidak sekadar fluktuasi acak.</p>
@@ -768,7 +768,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah pembengkakan peluang salah tolak (Type I error) saat menguji seluruh pasangan sel.</p>
   <h4>Poin bahasan</h4><p>Mencegah pembengkakan peluang salah tolak (Type I error) saat menguji seluruh pasangan sel. Bagian ini memadukan beda nyata tukey: hsd = q_{α; ab, df_e} · √(mse / n) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Beda nyata Tukey: HSD = q_{α; ab, df_E} · √(MSE / n).</p>
+  <h4>Definisi &amp; notasi</h4><p>Beda nyata Tukey: HSD = q_{α; ab, df_E} · √(MSE / n) (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tolak kesamaan sepasang sel jika |ȳ_ij − ȳ_kl| melampaui nilai HSD.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Untuk ds1 (ab=4, df_E=8, MSE=4, n=3, q₀.₀₅ ≈ 4,53), HSD = 4,53 × √(4/3) ≈ 5,23; selisih 96−80 = 16 lebih dari 5,23 (berbeda nyata). Latihan: Apakah selisih 76−72 = 4 pada ds1 signifikan menurut HSD = 5,23?</p>
   <h4>Batas Cakupan</h4><p>Asumsi ukuran ulangan tiap sel sama besar (rancangan seimbang).</p>
@@ -782,7 +782,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengalihkan fokus ke uji efek utama A dan B ketika H₀AB gagal ditolak.</p>
   <h4>Poin bahasan</h4><p>Mengalihkan fokus ke uji efek utama A dan B ketika H₀AB gagal ditolak. Bagian ini memadukan jika interaksi nol, perbedaan antar taraf a dapat diuji memakai rata-rata marjinal ȳ_i· dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika interaksi nol, perbedaan antar taraf A dapat diuji memakai rata-rata marjinal ȳ_i·.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika interaksi nol, perbedaan antar taraf A dapat diuji memakai rata-rata marjinal ȳ_i· (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa p_A dan p_B langsung; bila faktor memiliki ≥ 3 taraf, lanjutkan uji Tukey pada taraf marjinal.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Jika suatu percobaan menghasilkan F_AB = 1,80 (p = 0,25), interaksi tidak signifikan pada α = 0,05 sehingga efek utama A dan B dapat ditafsirkan langsung. Latihan: Jelaskan perbedaan langkah tindak lanjut bila p_AB = 0,42 vs p_AB = 0,002.</p>
   <h4>Batas Cakupan</h4><p>Pertimbangkan daya uji sebelum mengabaikan interaksi pada n sangat kecil.</p>
@@ -796,7 +796,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengulas aturan hati-hati sebelum menyederhanakan model penuh ke model aditif.</p>
   <h4>Poin bahasan</h4><p>Mengulas aturan hati-hati sebelum menyederhanakan model penuh ke model aditif. Bagian ini memadukan pooling hanya disarankan jika p_ab sangat besar (mis dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pooling hanya disarankan jika p_AB sangat besar (mis. lebih dari 0,25) dan alasan fisis mendukung ketiadaan interaksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pooling hanya disarankan jika p_AB sangat besar (mis. lebih dari 0,25) dan alasan fisis mendukung ketiadaan interaksi (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan SSAB + SSE dan df_AB + df_E untuk memperoleh MSE gabungan ber-df lebih besar.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Bila eksperimen kecil menghasilkan SSAB = 2 (df = 1) dan SSE = 40 (df = 8), p_AB ≈ 0,54 memungkinkan pooling menjadi SSE_baru = 42 (df = 9, MSE = 4,67). Latihan: Mengapa pooling berbahaya jika p_AB = 0,08?</p>
   <h4>Batas Cakupan</h4><p>Banyak praktisi memilih tetap mempertahankan model penuh demi kehati-hatian statistik.</p>
@@ -810,7 +810,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memadukan signifikansi statistik, ukuran selisih, dan kendala sumber daya untuk keputusan akhir.</p>
   <h4>Poin bahasan</h4><p>Memadukan signifikansi statistik, ukuran selisih, dan kendala sumber daya untuk keputusan akhir. Bagian ini memadukan setelan optimum adalah sel yang memaksimalkan nilai bersih (manfaat hasil dikurangi biaya) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setelan optimum adalah sel yang memaksimalkan nilai bersih (manfaat hasil dikurangi biaya).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setelan optimum adalah sel yang memaksimalkan nilai bersih (manfaat hasil dikurangi biaya) (Montgomery, 2020, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tinjau seluruh sel yang tidak berbeda nyata dari sel tertinggi menurut Tukey HSD, lalu pilih yang paling hemat biaya.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, sel (Tinggi, Lama) jelas unggul 96 vs 80 (beda lebih dari HSD 5,23); pilih setelan ini bila biaya tambahan energi masih di bawah nilai 16 poin rendemen. Latihan: Jika sel (1,2) = 80 dan sel (2,2) = 82 tidak berbeda nyata (HSD = 5,23), mana yang dipilih bila (2,2) jauh lebih mahal?</p>
   <h4>Batas Cakupan</h4><p>Keputusan bisnis penuh mengintegrasikan analisis biaya pada Bab 17.</p>
@@ -830,7 +830,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membentuk tabel kombinasi perlakuan standar Yates untuk faktor A, B, dan interaksi AB.</p>
   <h4>Poin bahasan</h4><p>Membentuk tabel kombinasi perlakuan standar Yates untuk faktor A, B, dan interaksi AB. Bagian ini memadukan empat baris: (1) = (−,−,+), a = (+,−,−), b = (−,+,−), ab = (+,+,+); kolom ab = a × b dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Empat baris: (1) = (−,−,+), a = (+,−,−), b = (−,+,−), ab = (+,+,+); kolom AB = A × B.</p>
+  <h4>Definisi &amp; notasi</h4><p>Empat baris: (1) = (−,−,+), a = (+,−,−), b = (−,+,−), ab = (+,+,+); kolom AB = A × B (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Isi kolom A dan B bergantian, lalu kalikan tanda tiap baris untuk membentuk kolom interaksi AB.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Baris sel (2,1) memiliki A = +1 dan B = −1 sehingga AB = (+1)(−1) = −1. Latihan: Tuliskan baris lengkap tabel tanda untuk sel suhu tinggi dan waktu lama (2,2).</p>
   <h4>Batas Cakupan</h4><p>Berlaku spesifik bagi rancangan dua taraf (2² atau 2^k).</p>
@@ -844,7 +844,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan kontras total sel untuk memperoleh Efek_A, Efek_B, dan Efek_AB.</p>
   <h4>Poin bahasan</h4><p>Menerapkan kontras total sel untuk memperoleh Efek_A, Efek_B, dan Efek_AB. Bagian ini memadukan rumus: efek = kontras / (2n), dengan kontras = σ (tanda_ij × total_ij) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: Efek = Kontras / (2n), dengan Kontras = Σ (tanda_ij × Total_ij).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: Efek = Kontras / (2n), dengan Kontras = Σ (tanda_ij × Total_ij) (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kalikan tiap rata-rata sel dengan tanda kolom, jumlahkan, lalu bagi 2 (atau bagi 2n bila memakai total sel).</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1 [72, 76, 80, 96]: Efek_A = (−72+76−80+96)/2 = 10.0; Efek_B = (−72−76+80+96)/2 = 14.0; Efek_AB = (+72−76−80+96)/2 = 6.0. Latihan: Hitung Efek_AB memakai tabel tanda untuk rata-rata sel ds2 [42, 52, 50, 72].</p>
   <h4>Batas Cakupan</h4><p>Hanya tepat untuk rancangan seimbang bertaraf dua.</p>
@@ -858,7 +858,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelaraskan notasi teknik industri (efek penuh Montgomery) dan notasi statistika (koefisien regresi β).</p>
   <h4>Poin bahasan</h4><p>Menyelaraskan notasi teknik industri (efek penuh Montgomery) dan notasi statistika (koefisien regresi β). Bagian ini memadukan koefisien model regresi berkode x₁, x₂ ∈ {−1, +1} bernilai tepat setengah dari efek penuh: β_i = ½ efek_i dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Koefisien model regresi berkode x₁, x₂ ∈ {−1, +1} bernilai tepat setengah dari efek penuh: β_i = ½ Efek_i.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koefisien model regresi berkode x₁, x₂ ∈ {−1, +1} bernilai tepat setengah dari efek penuh: β_i = ½ Efek_i (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Saat menulis persamaan prediksi ŷ = β₀ + β₁ x₁ + β₂ x₂ + β₁₂ x₁x₂, bagi setiap efek penuh dengan 2.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, ŷ = 81 + 5x₁ + 7x₂ + 3x₁x₂; uji sel (2,2) dengan x₁=+1, x₂=+1 memberi 81+5+7+3 = 96. Latihan: Tulis persamaan prediksi berkode untuk ds2 (grand mean 54, Efek_A=16, Efek_B=14, Efek_AB=6).</p>
   <h4>Batas Cakupan</h4><p>Tidak memperluas ke model polinomial kuadratik (butuh taraf ketiga).</p>
@@ -872,7 +872,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung SSA, SSB, dan SSAB seketika dari nilai efek penuh rancangan 2².</p>
   <h4>Poin bahasan</h4><p>Menghitung SSA, SSB, dan SSAB seketika dari nilai efek penuh rancangan 2². Bagian ini memadukan rumus: ss = n · (efek)² = (kontras)² / (4n) = (kontras)² / n dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: SS = n · (Efek)² = (Kontras)² / (4n) = (Kontras)² / N.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: SS = n · (Efek)² = (Kontras)² / (4n) = (Kontras)² / N (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kuadratkan masing-masing nilai efek lalu kalikan dengan banyaknya ulangan per sel n.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1 (n=3), SSA = 3(10)² = 300, SSB = 3(14)² = 588, dan SSAB = 3(6)² = 108. Latihan: Verifikasi SSA, SSB, dan SSAB untuk ds2 (n=2, Efek_A=16, Efek_B=14, Efek_AB=6).</p>
   <h4>Batas Cakupan</h4><p>Khusus untuk rancangan 2² seimbang dengan 1 df per kontras.</p>
@@ -886,7 +886,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan estimasi tiap efek bebas satu sama lain lewat hasil kali dalam nol.</p>
   <h4>Poin bahasan</h4><p>Memastikan estimasi tiap efek bebas satu sama lain lewat hasil kali dalam nol. Bagian ini memadukan dua kolom ortogonal memenuhi σ c_{1i} c_{2i} = 0 dan tiap kolom berjumlah nol dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua kolom ortogonal memenuhi Σ c_{1i} c_{2i} = 0 dan tiap kolom berjumlah nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua kolom ortogonal memenuhi Σ c_{1i} c_{2i} = 0 dan tiap kolom berjumlah nol (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa jumlah setiap kolom (harus 0) serta jumlah hasil kali pasangan (A·B, A·AB, B·AB).</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Perkalian kolom A=[−1,+1,−1,+1] dan AB=[+1,−1,−1,+1] menghasilkan [−1,−1,+1,+1] berjumlah 0. Latihan: Buktikan kolom B dan kolom AB juga ortogonal.</p>
   <h4>Batas Cakupan</h4><p>Ortogonalitas akan rusak jika terdapat sel yang jumlah ulangannya berkurang.</p>
@@ -906,7 +906,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahaya merangkum efek rata-rata ketika perbedaan sederhana berubah tajam antar taraf.</p>
   <h4>Poin bahasan</h4><p>Menunjukkan bahaya merangkum efek rata-rata ketika perbedaan sederhana berubah tajam antar taraf. Bagian ini memadukan klaim efek utama tanpa syarat hanya valid jika h₀ab tidak ditolak dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Klaim efek utama tanpa syarat hanya valid jika H₀AB tidak ditolak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Klaim efek utama tanpa syarat hanya valid jika H₀AB tidak ditolak (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa baris AB lebih dulu; bila p_AB kurang dari 0,05, ganti laporan menjadi tabel efek sederhana.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds3, menyebut &quot;Metode 2 unggul +6&quot; menyesatkan karena pada durasi lama ia justru kalah −2. Latihan: Koreksi kesimpulan &quot;Pupuk P2 selalu meningkatkan panen +1 ton/ha&quot; jika di V1 naik +0,2 dan di V2 naik +1,8.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada validitas kesimpulan riset terapan.</p>
@@ -920,7 +920,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis konsekuensi hilangnya derajat kebebasan galat pada n = 1.</p>
   <h4>Poin bahasan</h4><p>Menganalisis konsekuensi hilangnya derajat kebebasan galat pada n = 1. Bagian ini memadukan df_e = ab(n − 1) = 0 sehingga mse tak terdefinisi dan uji f tidak dapat dijalankan dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>df_E = ab(n − 1) = 0 sehingga MSE tak terdefinisi dan uji F tidak dapat dijalankan.</p>
+  <h4>Definisi &amp; notasi</h4><p>df_E = ab(n − 1) = 0 sehingga MSE tak terdefinisi dan uji F tidak dapat dijalankan (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan paling sedikit n = 2 ulangan independen per sel sebelum pengumpulan data.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada 2×2 dengan 4 nilai tunggal, tak ada cara memisahkan sinyal interaksi dari derau acak. Latihan: Berapa biaya minimum pengamatan tambahan bila 1 ulangan berbiaya Rp50.000 untuk mengubah 2×2 dari n=1 ke n=2?</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas rancangan pecahan atau center points lanjutan.</p>
@@ -934,7 +934,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan rusaknya sifat ortogonal dekomposisi jumlah kuadrat bila n_ij berbeda.</p>
   <h4>Poin bahasan</h4><p>Menjelaskan rusaknya sifat ortogonal dekomposisi jumlah kuadrat bila n_ij berbeda. Bagian ini memadukan saat n_ij tidak sama, ssa + ssb + ssab + sse ≠ sst bila memakai rumus seimbang dasar dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Saat n_ij tidak sama, SSA + SSB + SSAB + SSE ≠ SST bila memakai rumus seimbang dasar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Saat n_ij tidak sama, SSA + SSB + SSAB + SSE ≠ SST bila memakai rumus seimbang dasar (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan pendekatan model linear regresi dengan SS Tipe III pada perangkat lunak saat data takseimbang.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Jika satu pengamatan hilang di sel (2,2), jumlah ulangan menjadi [3, 3, 3, 2] sehingga rata-rata marjinal menjadi bias. Latihan: Mengapa membuang acak ulangan sel lain demi memaksa seimbang juga mengurangi daya uji?</p>
   <h4>Batas Cakupan</h4><p>Perhitungan matriks penuh SS Tipe III dibahas di buku pemodelan linear lanjut.</p>
@@ -948,7 +948,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan risiko rasio F yang menyesatkan bila varians satu sel jauh melampaui sel lainnya.</p>
   <h4>Poin bahasan</h4><p>Menunjukkan risiko rasio F yang menyesatkan bila varians satu sel jauh melampaui sel lainnya. Bagian ini memadukan asumsi homoskedastisitas menuntut σ²₁₁ = σ²₁₂ = … = σ²_ab dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Asumsi homoskedastisitas menuntut σ²₁₁ = σ²₁₂ = … = σ²_ab.</p>
+  <h4>Definisi &amp; notasi</h4><p>Asumsi homoskedastisitas menuntut σ²₁₁ = σ²₁₂ = … = σ²_ab (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan simpangan baku terbesar terhadap terkecil antar sel; bila rasio lebih dari 2, periksa transformasi data.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Bila empat sel memiliki s = [1, 2, 2, 9], rasio 9/1 = 9 mengisyaratkan heteroskedastisitas kuat. Latihan: Transformasi matematis apa (mis. logaritma atau akar) yang lazim dicoba jika simpangan baku tumbuh sebanding rata-rata sel?</p>
   <h4>Batas Cakupan</h4><p>Fokus pada deteksi praktis sebelum melangkah ke perbaikan transformasi Box–Cox.</p>
@@ -962,7 +962,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghindari klaim &quot;pasti tidak ada interaksi&quot; saat daya uji eksperimen rendah.</p>
   <h4>Poin bahasan</h4><p>Menghindari klaim &quot;pasti tidak ada interaksi&quot; saat daya uji eksperimen rendah. Bagian ini memadukan gagal menolak h₀ab hanya berarti bukti sampel belum cukup kuat menolak model aditif dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gagal menolak H₀AB hanya berarti bukti sampel belum cukup kuat menolak model aditif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gagal menolak H₀AB hanya berarti bukti sampel belum cukup kuat menolak model aditif (Kutner et al., 2005, Bab 19).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa lebar selang kepercayaan efek AB untuk melihat apakah interaksi penting masih berada di dalamnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Jika selang 95% efek AB adalah [−1,0; +12,0], data tidak membuktikan interaksi nol melainkan masih terlalu bising. Latihan: Apa dua cara utama untuk mempersempit selang kepercayaan interaksi?</p>
   <h4>Batas Cakupan</h4><p>Konsep dasar inferensi yang berpasangan dengan selang kepercayaan Bab 16.</p>
@@ -982,7 +982,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih perhitungan rata-rata sel, baris, kolom, dan grand mean secara akurat.</p>
   <h4>Poin bahasan</h4><p>Melatih perhitungan rata-rata sel, baris, kolom, dan grand mean secara akurat. Bagian ini memadukan gunakan rumus ȳ_ij, ȳ_i·, ȳ_·j, dan ȳ_·· pada dataset rancangan seimbang dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gunakan rumus ȳ_ij, ȳ_i·, ȳ_·j, dan ȳ_·· pada dataset rancangan seimbang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan rumus ȳ_ij, ȳ_i·, ȳ_·j, dan ȳ_·· pada dataset rancangan seimbang (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun data ke dalam grid 2×2 lalu jumlahkan tiap baris dan kolom secara berurutan.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada data uji kekuatan rekat (lem A1/A2 × curing B1/B2, n=2): sel [20,24], [26,30], [22,26], [36,40] memiliki ȳ = [22, 28, 24, 38] dan grand mean 28,0. Latihan: Hitung ȳ₁·, ȳ₂·, ȳ_·₁, dan ȳ_·₂ dari empat rata-rata sel tersebut.</p>
   <h4>Batas Cakupan</h4><p>Memakai dataset kekuatan rekat baru agar berbeda dari kasus Bab 8.</p>
@@ -996,7 +996,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan tabel tanda (+/−) pada dataset kekuatan rekat untuk menemukan Efek_A, Efek_B, dan Efek_AB.</p>
   <h4>Poin bahasan</h4><p>Menerapkan tabel tanda (+/−) pada dataset kekuatan rekat untuk menemukan Efek_A, Efek_B, dan Efek_AB. Bagian ini memadukan efek = kontras rata-rata sel dibagi 2 untuk rancangan bertaraf dua dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Efek = Kontras rata-rata sel dibagi 2 untuk rancangan bertaraf dua.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek = Kontras rata-rata sel dibagi 2 untuk rancangan bertaraf dua (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis kolom A, B, dan AB, lalu jumlahkan hasil kali tanda terhadap [22, 28, 24, 38].</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Efek_A = (−22−28+24+38)/2 = +6; Efek_B = (−22+28−24+38)/2 = +10; Efek_AB = (+22−28−24+38)/2 = +4. Latihan: Hitung ketiga efek bila sel (2,2) meningkat dari 38 menjadi 42.</p>
   <h4>Batas Cakupan</h4><p>Menggunakan definisi efek penuh sesuai Montgomery (2020, Bab 6).</p>
@@ -1010,7 +1010,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun seluruh jumlah kuadrat dan derajat kebebasan kekuatan rekat.</p>
   <h4>Poin bahasan</h4><p>Menyusun seluruh jumlah kuadrat dan derajat kebebasan kekuatan rekat. Bagian ini memadukan ss = n·efek²; sse = σ(n−1)s²_ij; ms = ss/df dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>SS = n·Efek²; SSE = Σ(n−1)s²_ij; MS = SS/df.</p>
+  <h4>Definisi &amp; notasi</h4><p>SS = n·Efek²; SSE = Σ(n−1)s²_ij; MS = SS/df (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung SSA, SSB, SSAB, SSE, lalu cek jumlahnya terhadap SST.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Dengan n=2 dan selisih dalam sel ±2 (SSE=32): SSA = 2(36) = 72, SSB = 2(100) = 200, SSAB = 2(16) = 32, SST = 336; df = [1,1,1,4], MSE = 8. Latihan: Hitung MSA, MSB, dan MSAB.</p>
   <h4>Batas Cakupan</h4><p>Dikhususkan bagi rancangan 2² seimbang tanpa data hilang.</p>
@@ -1024,7 +1024,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji signifikansi efek kekuatan rekat terhadap F_kritis(0,05; 1, 4) = 7,71.</p>
   <h4>Poin bahasan</h4><p>Menguji signifikansi efek kekuatan rekat terhadap F_kritis(0,05; 1, 4) = 7,71. Bagian ini memadukan f = ms_sumber / mse pada derajat kebebasan (1, 4) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>F = MS_sumber / MSE pada derajat kebebasan (1, 4).</p>
+  <h4>Definisi &amp; notasi</h4><p>F = MS_sumber / MSE pada derajat kebebasan (1, 4) (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan F_A, F_B, dan F_AB terhadap 7,71 dan nyatakan tolak atau gagal tolak H₀.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: F_A = 72/8 = 9,00 (signifikan), F_B = 200/8 = 25,00 (signifikan), F_AB = 32/8 = 4,00 (gagal tolak H₀AB). Latihan: Sebutkan mengapa kita kini boleh langsung melaporkan efek utama A dan B.</p>
   <h4>Batas Cakupan</h4><p>Menggunakan α = 0,05 sebagai ambang baku latihan.</p>
@@ -1038,7 +1038,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerjemahkan hasil numerik kekuatan rekat menjadi sketsa grafik dua garis profil.</p>
   <h4>Poin bahasan</h4><p>Menerjemahkan hasil numerik kekuatan rekat menjadi sketsa grafik dua garis profil. Bagian ini memadukan jarak vertikal antara garis lem a2 dan a1 pada b1 = 2, pada b2 = 10 dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak vertikal antara garis lem A2 dan A1 pada B1 = 2, pada B2 = 10.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak vertikal antara garis lem A2 dan A1 pada B1 = 2, pada B2 = 10 (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Plot keempat titik pada bidang (B, rata-rata) dan hubungkan garis per lem.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Garis lem A2 sedikit memisah dari A1 di curing B2, namun uji F_AB = 4,00 belum cukup kuat menolak sejajar. Latihan: Tentukan apakah pola tersebut tergolong ordinal atau disordinal.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada keterkaitan visual dan putusan uji statistik.</p>
@@ -1052,7 +1052,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan daftar periksa ketelitian perhitungan dan mutu interpretasi.</p>
   <h4>Poin bahasan</h4><p>Menyediakan daftar periksa ketelitian perhitungan dan mutu interpretasi. Bagian ini memadukan kriteria: identitas ss/df seimbang, tanda efek tepat, f_kritis benar, dan simpulan konsisten dengan p_ab dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kriteria: identitas SS/df seimbang, tanda efek tepat, F_kritis benar, dan simpulan konsisten dengan p_AB.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria: identitas SS/df seimbang, tanda efek tepat, F_kritis benar, dan simpulan konsisten dengan p_AB (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek ulang keempat butir sebelum berpindah ke latihan rancangan 2×3.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada latihan kekuatan rekat, jumlah 72+200+32+32 = 336 dan 1+1+1+4 = 7 tepat sesuai N − 1 = 7. Latihan: Periksa pekerjaan Anda pada soal Latihan D dengan keempat kriteria rubrik ini.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup penilaian skrip komputasi.</p>
@@ -1072,7 +1072,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung derajat kebebasan lengkap ketika salah satu faktor memiliki tiga taraf.</p>
   <h4>Poin bahasan</h4><p>Menghitung derajat kebebasan lengkap ketika salah satu faktor memiliki tiga taraf. Bagian ini memadukan a=2, b=3, n=4 memberi n=24; df_a=1, df_b=2, df_ab=2, df_e=18, df_t=23 dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>a=2, b=3, n=4 memberi N=24; df_A=1, df_B=2, df_AB=2, df_E=18, df_T=23.</p>
+  <h4>Definisi &amp; notasi</h4><p>a=2, b=3, n=4 memberi N=24; df_A=1, df_B=2, df_AB=2, df_E=18, df_T=23 (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa bahwa 1 + 2 + 2 + 18 = 23 tepat sama dengan 24 − 1.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pengaruh faktor B berderajat 2 menguji apakah rata-rata tiga taraf B identik secara bersamaan. Latihan: Hitung seluruh baris df untuk rancangan 2×3 dengan n = 5 ulangan per sel.</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk rancangan seimbang dua taraf kali tiga taraf.</p>
@@ -1086,7 +1086,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menekankan perbedaan pembagi bagi baris (b·n) dan kolom (a·n) pada rancangan asimetris a ≠ b.</p>
   <h4>Poin bahasan</h4><p>Menekankan perbedaan pembagi bagi baris (b·n) dan kolom (a·n) pada rancangan asimetris a ≠ b. Bagian ini memadukan ȳ_i· dibagi b·n = 12 pengamatan, sedangkan ȳ_·j dibagi a·n = 8 pengamatan dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>ȳ_i· dibagi b·n = 12 pengamatan, sedangkan ȳ_·j dibagi a·n = 8 pengamatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>ȳ_i· dibagi b·n = 12 pengamatan, sedangkan ȳ_·j dibagi a·n = 8 pengamatan (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu kalikan jumlah ulangan n dengan banyaknya taraf faktor pasangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Jika total baris 1 ialah 600 pada 2×3 (n=4), maka ȳ₁· = 600/12 = 50; jika total kolom 1 ialah 360, maka ȳ_·₁ = 360/8 = 45. Latihan: Hitung SSA bila ȳ₁· = 50, ȳ₂· = 54, dan ȳ_·· = 52 (N = 24).</p>
   <h4>Batas Cakupan</h4><p>Pada rancangan seimbang seluruh sel tetap bernilai n.</p>
@@ -1100,7 +1100,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan pembandingan dua taraf A secara terpisah di tiap titik B₁, B₂, dan B₃.</p>
   <h4>Poin bahasan</h4><p>Menerapkan pembandingan dua taraf A secara terpisah di tiap titik B₁, B₂, dan B₃. Bagian ini memadukan ss_{a di b=j} = (n/2)(ȳ₂j − ȳ₁j)² dengan df = 1 di masing-masing kolom j = 1, 2, 3 dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>SS_{A di B=j} = (n/2)(ȳ₂j − ȳ₁j)² dengan df = 1 di masing-masing kolom j = 1, 2, 3.</p>
+  <h4>Definisi &amp; notasi</h4><p>SS_{A di B=j} = (n/2)(ȳ₂j − ȳ₁j)² dengan df = 1 di masing-masing kolom j = 1, 2, 3 (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung tiga nilai F sederhana memakai MSE gabungan ber-df 18.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Bila n=4, MSE=9, dan selisih A pada tiga taraf B ialah [+2, +6, +12], maka F_B1 = 0,89, F_B2 = 8,00, dan F_B3 = 32,00. Latihan: Tentukan taraf B mana saja yang menunjukkan perbedaan signifikan terhadap F_kritis(0,05; 1, 18) = 4,41.</p>
   <h4>Batas Cakupan</h4><p>Jika menguji banyak kontras simultan, pertimbangkan penyesuaian taraf nyata.</p>
@@ -1114,7 +1114,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pola interaksi campuran (sejajar pada sebagian rentang lalu menyilang di titik ujung).</p>
   <h4>Poin bahasan</h4><p>Mengenali pola interaksi campuran (sejajar pada sebagian rentang lalu menyilang di titik ujung). Bagian ini memadukan dengan 2 df interaksi, dua garis bisa paralel di b₁–b₂ namun berpotongan di antara b₂–b₃ dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dengan 2 df interaksi, dua garis bisa paralel di B₁–B₂ namun berpotongan di antara B₂–B₃.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan 2 df interaksi, dua garis bisa paralel di B₁–B₂ namun berpotongan di antara B₂–B₃ (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa perubahan celah vertikal antar segmen berurutan (B₁→B₂ dan B₂→B₃).</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Jika garis A₁ melalui [30, 40, 55] dan A₂ melalui [35, 45, 42], maka keduanya paralel di segmen pertama (jarak +5) tetapi menyilang di segmen kedua (turun ke −13). Latihan: Gambarkan rekomendasi pilihan A di masing-masing taraf B₁, B₂, dan B₃.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengasumsikan hubungan garis lurus antar taraf kategori.</p>
@@ -1128,7 +1128,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyediakan cek cepat kesahihan perhitungan dan tafsiran bagi rancangan asimetris.</p>
   <h4>Poin bahasan</h4><p>Menyediakan cek cepat kesahihan perhitungan dan tafsiran bagi rancangan asimetris. Bagian ini memadukan validasi: pembagi baris=b·n, pembagi kolom=a·n, df_ab=2, dan f_kritis sesuai df₁/df₂ dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Validasi: pembagi baris=b·n, pembagi kolom=a·n, df_AB=2, dan F_kritis sesuai df₁/df₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>Validasi: pembagi baris=b·n, pembagi kolom=a·n, df_AB=2, dan F_kritis sesuai df₁/df₂ (Walpole et al., 2012, Bab 14).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan jumlah SS seluruh sumber + SSE terhadap SST mentah.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada rancangan 2×3 (n=4), cek bahwa faktor B (df=2) memakai F_kritis(0,05; 2, 18) = 3,55 sedangkan faktor A (df=1) memakai 4,41. Latihan: Mengapa memakai satu nilai F_kritis 4,41 untuk menguji A dan B sekaligus keliru?</p>
   <h4>Batas Cakupan</h4><p>Menutup bagian latihan teknis sebelum beralih ke soal cerita terapan.</p>
@@ -1148,7 +1148,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi taraf Pupuk (P₁, P₂), Varietas (V₁, V₂), dan rata-rata hasil panen.</p>
   <h4>Poin bahasan</h4><p>Mengidentifikasi taraf Pupuk (P₁, P₂), Varietas (V₁, V₂), dan rata-rata hasil panen. Bagian ini memadukan rata-rata sel: (p₁,v₁)=4,0; (p₁,v₂)=5,0; (p₂,v₁)=4,2; (p₂,v₂)=6,8 ton/ha dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rata-rata sel: (P₁,V₁)=4,0; (P₁,V₂)=5,0; (P₂,V₁)=4,2; (P₂,V₂)=6,8 ton/ha.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rata-rata sel: (P₁,V₁)=4,0; (P₁,V₂)=5,0; (P₂,V₁)=4,2; (P₂,V₂)=6,8 ton/ha (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tetapkan Pupuk sebagai Faktor A (baris) dan Varietas sebagai Faktor B (kolom) lalu hitung grand mean 5,0 ton/ha.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Rata-rata marjinal Pupuk ialah P₁ = 4,5 dan P₂ = 5,5; marjinal Varietas ialah V₁ = 4,1 dan V₂ = 5,9 ton/ha. Latihan: Hitung selisih kenaikan hasil akibat V₂ dibandingkan V₁ secara rata-rata.</p>
   <h4>Batas Cakupan</h4><p>Ilustrasi agronomi ini memakai angka buatan penulis untuk latihan terhitung.</p>
@@ -1162,7 +1162,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi selisih rata-rata marjinal masing-masing perlakuan budidaya.</p>
   <h4>Poin bahasan</h4><p>Mengevaluasi selisih rata-rata marjinal masing-masing perlakuan budidaya. Bagian ini memadukan efek_p = 5,5 − 4,5 = +1,0 ton/ha; efek_v = 5,9 − 4,1 = +1,8 ton/ha dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Efek_P = 5,5 − 4,5 = +1,0 ton/ha; Efek_V = 5,9 − 4,1 = +1,8 ton/ha.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek_P = 5,5 − 4,5 = +1,0 ton/ha; Efek_V = 5,9 − 4,1 = +1,8 ton/ha (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus kontras tabel tanda Bab 11.B pada empat rata-rata sel.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Secara marjinal, penggantian varietas (+1,8) tampak memberi dampak lebih besar dari penggantian pupuk (+1,0). Latihan: Verifikasi nilai Efek_P dan Efek_V memakai kolom tanda (+/−).</p>
   <h4>Batas Cakupan</h4><p>Belum memperhitungkan variasi tanah antar petak ulangan.</p>
@@ -1176,7 +1176,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur besarnya sinergi respons tiap varietas terhadap pupuk P₂.</p>
   <h4>Poin bahasan</h4><p>Mengukur besarnya sinergi respons tiap varietas terhadap pupuk P₂. Bagian ini memadukan efek_pv = [(6,8 − 4,2) − (5,0 − 4,0)] / 2 = (2,6 − 1,0) / 2 = +0,8 ton/ha dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Efek_PV = [(6,8 − 4,2) − (5,0 − 4,0)] / 2 = (2,6 − 1,0) / 2 = +0,8 ton/ha.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek_PV = [(6,8 − 4,2) − (5,0 − 4,0)] / 2 = (2,6 − 1,0) / 2 = +0,8 ton/ha (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan keempat sel ke rumus komponen interaksi untuk memeriksa apakah non-aditif.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Komponen sel (P₂,V₂) ialah 6,8 − 5,5 − 5,9 + 5,0 = +0,4 ton/ha sehingga panen melampaui prediksi aditif 6,4. Latihan: Hitung prediksi aditif dan komponen interaksi untuk sel (P₁,V₂).</p>
   <h4>Batas Cakupan</h4><p>Uji signifikansi formal memerlukan nilai SSE dari replikasi petak.</p>
@@ -1190,7 +1190,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung tambahan hasil pupuk P₂ secara terpisah bagi lahan V₁ dan lahan V₂.</p>
   <h4>Poin bahasan</h4><p>Menghitung tambahan hasil pupuk P₂ secara terpisah bagi lahan V₁ dan lahan V₂. Bagian ini memadukan δ_p(v₁) = 4,2 − 4,0 = +0,2 ton/ha; δ_p(v₂) = 6,8 − 5,0 = +1,8 ton/ha dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Δ_P(V₁) = 4,2 − 4,0 = +0,2 ton/ha; Δ_P(V₂) = 6,8 − 5,0 = +1,8 ton/ha.</p>
+  <h4>Definisi &amp; notasi</h4><p>Δ_P(V₁) = 4,2 − 4,0 = +0,2 ton/ha; Δ_P(V₂) = 6,8 − 5,0 = +1,8 ton/ha (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan masing-masing tambahan tonase terhadap selisih biaya pupuk per hektare.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pupuk P₂ memberi lonjakan sembilan kali lebih tinggi pada V₂ (+1,8) dibanding pada V₁ (+0,2). Latihan: Jika harga gabah Rp5 juta/ton, hitung tambahan pendapatan kotor penggunaan P₂ pada masing-masing varietas.</p>
   <h4>Batas Cakupan</h4><p>Pendapatan bersih masih perlu dikurangi biaya tenaga kerja dan irigasi.</p>
@@ -1204,7 +1204,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan panduan praktis pemilihan pasangan pupuk-varietas bagi petani.</p>
   <h4>Poin bahasan</h4><p>Merumuskan panduan praktis pemilihan pasangan pupuk-varietas bagi petani. Bagian ini memadukan gunakan aturan keputusan bersyarat: pasangkan p₂ khusus untuk v₂ dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gunakan aturan keputusan bersyarat: pasangkan P₂ khusus untuk V₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan aturan keputusan bersyarat: pasangkan P₂ khusus untuk V₂ (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai tambah hasil terhadap selisih biaya pupuk di tiap varietas.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Jika selisih biaya P₂ ialah Rp2,5 juta/ha, P₂ merugikan di V₁ (hasil +Rp1 juta) tetapi sangat menguntungkan di V₂ (hasil +Rp9 juta). Latihan: Pada harga gabah Rp5 juta/ton, berapa batas maksimum biaya tambahan P₂ agar tetap untung di V₂?</p>
   <h4>Batas Cakupan</h4><p>Pembahasan risiko iklim musiman berada di luar cakupan model 2×2 sederhana.</p>
@@ -1224,7 +1224,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan rumus presisi estimasi efek dari varians galat MSE dan total pengamatan N.</p>
   <h4>Poin bahasan</h4><p>Menurunkan rumus presisi estimasi efek dari varians galat MSE dan total pengamatan N. Bagian ini memadukan rumus: se(efek) = √(4 · mse / n) = √(mse / n) pada rancangan 2² seimbang dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: SE(Efek) = √(4 · MSE / N) = √(MSE / n) pada rancangan 2² seimbang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: SE(Efek) = √(4 · MSE / N) = √(MSE / n) pada rancangan 2² seimbang (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ambil akar kuadrat dari rasio MSE terhadap banyaknya ulangan per sel n.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1 (MSE = 4, N = 12, n = 3), SE = √(16/12) = √(4/3) ≈ 1,155. Latihan: Hitung SE(Efek) untuk ds2 (MSE = 8, N = 8, n = 2).</p>
   <h4>Batas Cakupan</h4><p>Berlaku sama bagi SE(Efek_A), SE(Efek_B), dan SE(Efek_AB) pada rancangan 2².</p>
@@ -1238,7 +1238,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membangun rentang estimasi parameter interaksi menggunakan distribusi t berderajat kebebasan df_E.</p>
   <h4>Poin bahasan</h4><p>Membangun rentang estimasi parameter interaksi menggunakan distribusi t berderajat kebebasan df_E. Bagian ini memadukan rumus: efek_ab ± t_{α/2; df_e} · se(efek) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus: Efek_AB ± t_{α/2; df_E} · SE(Efek).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus: Efek_AB ± t_{α/2; df_E} · SE(Efek) (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cari t kritis dua arah pada α = 0,05 dengan df = df_E, kalikan SE, lalu kurangkan dan tambahkan ke estimasi titik.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1 (Efek_AB = 6,0; SE ≈ 1,155; t_{0,025; 8} = 2,306), margin = 2,66 sehingga SK 95% ialah [3,34; 8,66]. Latihan: Hitung SK 95% Efek_AB pada ds2 (Efek_AB = 6,0; SE = 2,0; t_{0,025; 4} = 2,776).</p>
   <h4>Batas Cakupan</h4><p>Asumsi kenormalan sisaan di tiap sel tetap diperlukan.</p>
@@ -1252,7 +1252,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan keputusan uji F interaksi dengan letak angka nol di dalam selang kepercayaan 95%.</p>
   <h4>Poin bahasan</h4><p>Menghubungkan keputusan uji F interaksi dengan letak angka nol di dalam selang kepercayaan 95%. Bagian ini memadukan jika sk 95% tidak memuat nol, maka f_ab signifikan pada α = 0,05 dua arah dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika SK 95% tidak memuat nol, maka F_AB signifikan pada α = 0,05 dua arah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika SK 95% tidak memuat nol, maka F_AB signifikan pada α = 0,05 dua arah (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa tanda batas bawah dan atas; bila keduanya positif, sinergi positif terkonfirmasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Selang [3,34; 8,66] pada ds1 seluruhnya positif (selaras F_AB = 27,0 lebih dari 5,32), serta SK 95% ds2 = 6,0 ± (2,776 × 2,0) = [0,45; 11,55] yang konsisten dengan F_AB = 72/8 = 9,00 lebih dari F_kritis = 7,71.</p>
   <h4>Batas Cakupan</h4><p>Selang kepercayaan memberi informasi besaran efek sekaligus signifikansi.</p>
@@ -1266,7 +1266,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung jumlah ulangan per sel yang diperlukan guna mencapai margin galat target E.</p>
   <h4>Poin bahasan</h4><p>Menghitung jumlah ulangan per sel yang diperlukan guna mencapai margin galat target E. Bagian ini memadukan rumus aproksimasi: n ≈ (t · σ̂ / e)² dengan σ̂ = √mse dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rumus aproksimasi: n ≈ (t · σ̂ / E)² dengan σ̂ = √MSE.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rumus aproksimasi: n ≈ (t · σ̂ / E)² dengan σ̂ = √MSE (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan margin galat maksimum yang masih dapat diterima, lalu bulatkan n ke bilangan bulat atas.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Memotong SE menjadi setengah (dari 1,155 ke 0,577) menuntut penambahan ulangan 4 kali lipat, yaitu dari n = 3 menjadi n = 12 per sel. Latihan: Bila σ̂ = 2 dan peneliti ingin margin 1,0 dengan z ≈ 2, berapa taksiran ulangan n per sel?</p>
   <h4>Batas Cakupan</h4><p>Perhitungan presisi tepat memakai iterasi nilai t yang bergantung pada df_E.</p>
@@ -1280,7 +1280,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan besarnya Efek_AB terhadap simpangan baku galat dalam sel σ̂ = √MSE.</p>
   <h4>Poin bahasan</h4><p>Membandingkan besarnya Efek_AB terhadap simpangan baku galat dalam sel σ̂ = √MSE. Bagian ini memadukan rasio standar d = |efek_ab| / σ̂ membantu menilai apakah efek tergolong kecil, sedang, atau sangat besar dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rasio standar d = |Efek_AB| / σ̂ membantu menilai apakah efek tergolong kecil, sedang, atau sangat besar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio standar d = |Efek_AB| / σ̂ membantu menilai apakah efek tergolong kecil, sedang, atau sangat besar (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bagi estimasi efek dengan √MSE untuk mendapatkan ukuran efek takberdimensi.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds1, rasio efek interaksi terhadap σ̂ ialah 6,0 / 2,0 = 3,0 (tiga simpangan baku galat — sangat besar). Latihan: Hitung rasio efek interaksi terhadap σ̂ untuk kekuatan rekat Bab 13 (Efek_AB = 4,0; MSE = 8).</p>
   <h4>Batas Cakupan</h4><p>Tidak menggantikan pertimbangan nilai ekonomis pada Bab 17.</p>
@@ -1294,7 +1294,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun pelaporan estimasi efek lengkap dalam satu kalimat standar siap dikutip.</p>
   <h4>Poin bahasan</h4><p>Menyusun pelaporan estimasi efek lengkap dalam satu kalimat standar siap dikutip. Bagian ini memadukan sertakan nama efek, nilai titik, satuan asli, tingkat kepercayaan, serta batas bawah-atas dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sertakan nama efek, nilai titik, satuan asli, tingkat kepercayaan, serta batas bawah-atas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sertakan nama efek, nilai titik, satuan asli, tingkat kepercayaan, serta batas bawah-atas (Montgomery, 2020, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tuliskan juga df_E dan nilai MSE pendukung di catatan tabel.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: &quot;Interaksi Suhu × Waktu sebesar +6,0 poin rendemen (SK 95% [3,34; 8,66], df_E = 8, MSE = 4,0).&quot; Latihan: Susun kalimat pelaporan baku serupa bagi efek interaksi ds2 (Efek_AB = +6,0, df_E = 4, MSE = 8,0).</p>
   <h4>Batas Cakupan</h4><p>Format siap disesuaikan dengan panduan penulisan laporan internal atau jurnal.</p>
@@ -1314,7 +1314,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan kombinasi perlakuan terbaik secara statistik juga layak secara finansial.</p>
   <h4>Poin bahasan</h4><p>Memastikan kombinasi perlakuan terbaik secara statistik juga layak secara finansial. Bagian ini memadukan selisih bersih = (nilai tambah hasil sel − biaya tambahan perlakuan sel) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Selisih bersih = (Nilai tambah hasil sel − Biaya tambahan perlakuan sel).</p>
+  <h4>Definisi &amp; notasi</h4><p>Selisih bersih = (Nilai tambah hasil sel − Biaya tambahan perlakuan sel) (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung keuntungan bersih untuk keempat sel, lalu pilih sel dengan nilai bersih tertinggi.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Kenaikan +1,8 ton/ha dari P₂ pada V₂ (nilai Rp9 juta) melampaui tambahan biaya pupuk Rp2,5 juta sehingga untung bersih Rp6,5 juta/ha. Latihan: Tentukan pilihan optimal bila biaya tambahan suhu tinggi &amp; waktu lama melebihi nilai 16 poin rendemen.</p>
   <h4>Batas Cakupan</h4><p>Model finansial sederhana mengasumsikan harga jual dan biaya stabil.</p>
@@ -1328,7 +1328,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan tabel rata-rata sel untuk mencegah pemakaian pasangan faktor yang saling merugikan.</p>
   <h4>Poin bahasan</h4><p>Menggunakan tabel rata-rata sel untuk mencegah pemakaian pasangan faktor yang saling merugikan. Bagian ini memadukan pasangan antagonis menghasilkan kinerja lebih buruk daripada prediksi penjumlahan efek masing-masing dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pasangan antagonis menghasilkan kinerja lebih buruk daripada prediksi penjumlahan efek masing-masing.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasangan antagonis menghasilkan kinerja lebih buruk daripada prediksi penjumlahan efek masing-masing (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai seluruh sel yang berada jauh di bawah ekspektasi aditif sebagai kombinasi terlarang.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Pada ds3, memasangkan Metode 2 dengan durasi panjang menurunkan skor di bawah Metode 1 meski Metode 2 unggul di durasi singkat. Latihan: Sebutkan kombinasi mana yang sebaiknya dihindari dari matriks sel [18, 26, 28, 20].</p>
   <h4>Batas Cakupan</h4><p>Tetap periksa apakah penurunan tersebut signifikan melampaui batas galat.</p>
@@ -1342,7 +1342,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menulis aturan rekomendasi bersyarat yang mudah diterapkan pekerja lapangan.</p>
   <h4>Poin bahasan</h4><p>Menulis aturan rekomendasi bersyarat yang mudah diterapkan pekerja lapangan. Bagian ini memadukan gunakan format matriks keputusan if–then berdasarkan taraf faktor lingkungan dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Gunakan format matriks keputusan IF–THEN berdasarkan taraf faktor lingkungan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan format matriks keputusan IF–THEN berdasarkan taraf faktor lingkungan (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk tiap kondisi tetap (mis. jenis tanah atau waktu tersedia), tetapkan satu perlakuan terbaik.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: &quot;Gunakan P₂ hanya bila menanam V₂; pertahankan P₁ bila menanam V₁.&quot; Latihan: Susun dua kalimat aturan IF–THEN untuk rekomendasi Belajar × Durasi pada ds3.</p>
   <h4>Batas Cakupan</h4><p>Dibatasi pada dua faktor terkendali tanpa interaksi musiman eksternal.</p>
@@ -1356,7 +1356,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menimbang simpangan baku tiap sel sebagai indikator konsistensi mutu hasil.</p>
   <h4>Poin bahasan</h4><p>Menimbang simpangan baku tiap sel sebagai indikator konsistensi mutu hasil. Bagian ini memadukan dua sel ber-rata-rata sama tidak setara bila salah satunya berfluktuasi jauh lebih lebar dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dua sel ber-rata-rata sama tidak setara bila salah satunya berfluktuasi jauh lebih lebar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua sel ber-rata-rata sama tidak setara bila salah satunya berfluktuasi jauh lebih lebar (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Sandingkan rata-rata ȳ_ij dengan simpangan baku s_ij tiap sel pada keputusan mutu.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Jika sel (2,1) memberi rata-rata 76 (s = 2) sedangkan sel lain memberi 78 (s = 12), sel 76 lebih disukai untuk produk berstandar ketat. Latihan: Pilih antara rata-rata 90 (s = 10) dan rata-rata 88 (s = 1,5) untuk komponen presisi tinggi.</p>
   <h4>Batas Cakupan</h4><p>Pemodelan varians sebagai respons khusus (Taguchi) dibahas di buku lanjutan.</p>
@@ -1370,7 +1370,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merencanakan pengembangan di luar rancangan 2² bila ditemukan efek sinergi sangat kuat.</p>
   <h4>Poin bahasan</h4><p>Merencanakan pengembangan di luar rancangan 2² bila ditemukan efek sinergi sangat kuat. Bagian ini memadukan rancangan 2² hanya menilai kelengkungan linier; titik puncak butuh taraf tambahan di tengah dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Rancangan 2² hanya menilai kelengkungan linier; titik puncak butuh taraf tambahan di tengah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rancangan 2² hanya menilai kelengkungan linier; titik puncak butuh taraf tambahan di tengah (Moore et al., 2021, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tambahkan titik pusat (center points) untuk menguji kelengkungan sebelum beralih ke permukaan respons.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Setelah mengetahui Suhu Tinggi &amp; Waktu Lama unggul 96 pada ds1, lakukan uji lanjutan di suhu 85°C dan 95°C guna memastikan puncak rendemen. Latihan: Mengapa rancangan 2² murni tidak dapat mendeteksi lengkungan kuadratik maksimum di antara dua taraf?</p>
   <h4>Batas Cakupan</h4><p>Metodologi permukaan respons penuh berada di luar cakupan Buku 26.</p>
@@ -1390,7 +1390,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan rancangan suhu × waktu (n = 3 ulangan/sel, N = 12) dalam urutan pengamatan teracak.</p>
   <h4>Poin bahasan</h4><p>Menyajikan rancangan suhu × waktu (n = 3 ulangan/sel, N = 12) dalam urutan pengamatan teracak. Bagian ini memadukan suhu rendah: waktu singkat [70, 72, 74], waktu lama [78, 80, 82] dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suhu Rendah: Waktu Singkat [70, 72, 74], Waktu Lama [78, 80, 82]. Suhu Tinggi: Waktu Singkat [74, 76, 78], Waktu Lama [94, 96, 98].</p>
+  <h4>Definisi &amp; notasi</h4><p>Suhu Rendah: Waktu Singkat [70, 72, 74], Waktu Lama [78, 80, 82]. Suhu Tinggi: Waktu Singkat [74, 76, 78], Waktu Lama [94, 96, 98] (Box et al., 2005, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung keempat rata-rata sel [72, 80, 76, 96], rata-rata baris [76, 86], rata-rata kolom [74, 88], dan grand mean 81.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Total seluruh pengamatan G = 972 sehingga ȳ_·· = 972/12 = 81,0% rendemen. Latihan: Hitung jumlah total masing-masing baris Suhu dan masing-masing kolom Waktu.</p>
   <h4>Batas Cakupan</h4><p>Ilustrasi numerik buku ini dirancang agar seluruh perhitungan mudah diaudit tangan.</p>
@@ -1404,7 +1404,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menampilkan dekomposisi SS, df, MS, dan uji F lengkap dari data Subbab A.</p>
   <h4>Poin bahasan</h4><p>Menampilkan dekomposisi SS, df, MS, dan uji F lengkap dari data Subbab A. Bagian ini memadukan ssa=300, ssb=588, ssab=108, sse=32, sst=1 dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>SSA=300, SSB=588, SSAB=108, SSE=32, SST=1.028; df=[1,1,1,8,11]; MSE=4,0.</p>
+  <h4>Definisi &amp; notasi</h4><p>SSA=300, SSB=588, SSAB=108, SSE=32, SST=1.028; df=[1,1,1,8,11]; MSE=4,0 (Box et al., 2005, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bagi SS dengan df lalu bagi MS dengan MSE = 4,0 untuk memperoleh F_A, F_B, dan F_AB.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: F_A = 75,00, F_B = 147,00, dan F_AB = 27,00 seluruhnya melampaui F_kritis(0,05; 1, 8) = 5,32 (p kurang dari 0,001). Latihan: Verifikasi nilai SK 95% Efek_AB = 6,0 ± 2,66 = [3,34; 8,66].</p>
   <h4>Batas Cakupan</h4><p>Pengujian memakai taraf nyata baku α = 0,05.</p>
@@ -1418,7 +1418,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa kelayakan asumsi normalitas homogen serta bentuk sinergi pada diagram interaksi.</p>
   <h4>Poin bahasan</h4><p>Memeriksa kelayakan asumsi normalitas homogen serta bentuk sinergi pada diagram interaksi. Bagian ini memadukan sisaan dalam keempat sel seragam [−2, 0, +2] dengan s²_ij = 4,0 identik dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sisaan dalam keempat sel seragam [−2, 0, +2] dengan s²_ij = 4,0 identik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sisaan dalam keempat sel seragam [−2, 0, +2] dengan s²_ij = 4,0 identik (Box et al., 2005, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Plot garis profil dan pastikan tidak ada pola corong maupun pencilan ekstrem.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Jarak vertikal garis Suhu Tinggi di atas Suhu Rendah melebar dari 4 poin (76−72) ke 16 poin (96−80), selaras dengan F_AB = 27,00. Latihan: Mengapa keseragaman ragam antar keempat sel memperkuat keandalan nilai p uji F?</p>
   <h4>Batas Cakupan</h4><p>Diagnostik grafis disajikan secara analitik ringkas.</p>
@@ -1432,7 +1432,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur besarnya dampak waktu di masing-masing suhu serta menguji selisih antar sel.</p>
   <h4>Poin bahasan</h4><p>Mengukur besarnya dampak waktu di masing-masing suhu serta menguji selisih antar sel. Bagian ini memadukan di suhu rendah: +8 poin (80−72); di suhu tinggi: +20 poin (96−76); hsd = 5,23 poin dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Di Suhu Rendah: +8 poin (80−72); di Suhu Tinggi: +20 poin (96−76); HSD = 5,23 poin.</p>
+  <h4>Definisi &amp; notasi</h4><p>Di Suhu Rendah: +8 poin (80−72); di Suhu Tinggi: +20 poin (96−76); HSD = 5,23 poin (Box et al., 2005, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan seluruh selisih berpasangan terhadap batas Tukey HSD = 5,23.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Sel (Tinggi, Lama) = 96 unggul signifikan atas (Rendah, Lama) = 80 (beda 16 lebih dari 5,23) dan atas (Tinggi, Singkat) = 76 (beda 20 lebih dari 5,23). Latihan: Apakah perbedaan antara (Rendah, Lama) = 80 dan (Tinggi, Singkat) = 76 signifikan menurut HSD = 5,23?</p>
   <h4>Batas Cakupan</h4><p>Menggunakan nilai kritis Studentized range q_{0,05; 4, 8} ≈ 4,53.</p>
@@ -1446,7 +1446,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum rekomendasi setelan proses terbaik sekaligus membuka wawasan ke rancangan lanjutan.</p>
   <h4>Poin bahasan</h4><p>Merangkum rekomendasi setelan proses terbaik sekaligus membuka wawasan ke rancangan lanjutan. Bagian ini memadukan setelan optimum sementara ialah suhu tinggi dan waktu lama dengan rendemen rata-rata 96% (sk 95% efek interaksi [3,34; 8,66]) dengan langkah praktik agar siap diujikan pada soal latihan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setelan optimum sementara ialah Suhu Tinggi dan Waktu Lama dengan rendemen rata-rata 96% (SK 95% efek interaksi [3,34; 8,66]).</p>
+  <h4>Definisi &amp; notasi</h4><p>Setelan optimum sementara ialah Suhu Tinggi dan Waktu Lama dengan rendemen rata-rata 96% (SK 95% efek interaksi [3,34; 8,66]) (Box et al., 2005, Bab 5).</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi kelayakan biaya energi ekstra dan rencanakan uji lanjutan ber-titik pusat untuk memetakan puncak sesungguhnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Ilustrasi: Karena F_AB = 27,00 signifikan dan efek sederhana melonjak +20 di suhu tinggi, pabrik direkomendasikan menjalankan suhu tinggi–waktu lama sepanjang nilai tambah 16 poin melebihi biaya energi tambahan. Latihan: Sebutkan dua pertanyaan baru yang layak diuji pada percobaan lanjutan tiga faktor (suhu × waktu × tekanan).</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulas rancangan faktorial 3 faktor maupun permukaan respons secara rinci.</p>
