@@ -2,277 +2,203 @@
 
 <h2>Daftar Bab Buku 19</h2>
 
-<p><strong>Batas Cakupan:</strong> hukum bilangan besar lemah dan kuat beserta konsekuensinya. Mode konvergensi menjadi milik Buku 18, teorema batas pusat menjadi milik Buku 20, penerapan pendugaan simulasi menjadi milik cabang Statistika Buku 36.</p>
+<p><strong>Batas Cakupan:</strong> Hukum Bilangan Besar Lemah (WLLN) dan Kuat (SLLN), bukti Chebyshev serta momen keempat/Borel-Cantelli, syarat varian berhingga dan WLLN Khinchin, kegagalan pada distribusi Cauchy, laju ketelitian 1/√n, batas bias sistematis, latihan ukuran sampel, soal cerita penaksiran panen, simulasi Monte Carlo, dan kajian kasus pengukuran berulang alat; mode konvergensi umum menjadi milik Buku 18, dan Teorema Batas Pusat serta hampiran Normal menjadi milik Buku 20.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan hukum bilangan besar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui rata-rata menuju harapan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan hukum bilangan besar sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 1 (<em>Gagasan hukum bilangan besar</em>) berfokus pada membangun intuisi Hukum Bilangan Besar, asumsi i.i.d., dan pengenceran deviasi awal dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Rata-rata menuju harapan</h3></summary>
+  <summary><h3>A. Dari Frekuensi Empiris ke Rata-rata Teoretis</h3></summary>
 
+  <p><strong>Catatan:</strong> Bab pembuka menghubungkan intuisi sehari-hari 'semakin banyak diulang semakin dekat ke rata-rata' dengan pernyataan matematis formal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rata-rata menuju harapan secara tepat dalam rangkaian gagasan hukum bilangan besar. Pada akhir subbab, pembaca sanggup membedakan rata-rata menuju harapan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan hukum bilangan besar.</p>
+  <p>Menjelaskan inti Hukum Bilangan Besar (LLN) sebagai pembenaran ilmiah bagi stabilitas rata-rata jangka panjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rata-rata menuju harapan dalam gagasan hukum bilangan besar</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Barisan i.i.d. X₁, X₂, ...; rata-rata sampel X̄_n = (X₁ + ... + X_n)/n; pemusatan menuju E[X] = μ.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rata-rata menuju harapan, dibaca persis dalam pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Pembaca dikenalkan pada kosakata pokoknya — rata-rata menuju harapan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan hukum bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>X̄_n = (1/n) Σ_{i=1}^n X_i → μ saat n → ∞.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rata-rata menuju harapan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rata-rata menuju harapan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan nilai X̄_n pada n = 10, 100, dan 10.000; amati bagaimana penyimpangan relatif |X̄_n − μ| mengecil secara bertahap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan hukum bilangan besar yang memuat rata-rata menuju harapan: diketahui dan ditanyakan ditulis lebih dulu, pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 diterapkan pada rata-rata menuju harapan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rata-rata menuju harapan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rata-rata menuju harapan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: saat melempar koin adil (μ = 0,50), proporsi Angka dalam 10 lemparan mudah meleset menjadi 0,30 atau 0,70; namun dalam 1.000 lemparan hampir selalu berada di kisaran 0,47 hingga 0,53. Latihan: taksir rata-rata sampel lemparan dadu adil pada n = 60 dan n = 6.000 (μ = 3,5).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan hukum bilangan besar. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar konseptual; pembedaan formal Lemah vs. Kuat dimulai di Bab 2–4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rata-rata menuju harapan meletakkan bekal bagi seluruh rangkaian gagasan hukum bilangan besar. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan langsung Buku 18 (Mode Konvergensi) di rumpun 04 Probabilitas. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rata-rata menuju harapan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira LLN menjamin selisih absolut |S_n − nμ| mengecil ke 0 (padahal justru yang mengecil adalah selisih rata-rata |S_n/n − μ|!).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Mengapa Asumsi Identik dan Saling Bebas (i.i.d.) Penting?</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan dua pilar standar LLN: setiap pengamatan berasal dari distribusi sama (identically distributed) dan tidak saling memengaruhi (independent).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan hukum bilangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali situasi lapangan yang memenuhi i.i.d. dan yang melanggarnya (misal tren musiman atau autokorelasi).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan hukum bilangan besar</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; kerangka kerja terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pengertian independent and identically distributed (i.i.d.); contoh kegagalan bila rata-rata berubah atau semua salinan identik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan hukum bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>i.i.d.: X₁, ..., X_n saling bebas dan memiliki F_{X_i} = F sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tanyakan dua hal pada tiap masalah: 'Apakah peluang tiap percobaan sama?' dan 'Apakah hasil hari ini memengaruhi besok?'</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan hukum bilangan besar yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: jika X₁ ~ N(0, 1) dan seluruh X_2 = X_3 = ... = X_1 (tidak bebas!), maka X̄_n = X₁ selamanya dan sama sekali tidak menuju 0! Latihan: periksa apakah suhu harian selama 30 hari berurutan memenuhi asumsi i.i.d.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan hukum bilangan besar. Ruang subbab sebelumnya ("Rata-rata menuju harapan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Varian non-i.i.d. (seperti Markov chain ergodic) berada di rumpun 05–06.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rata-rata menuju harapan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan hukum bilangan besar. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan hukum bilangan besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan hukum bilangan besar</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan hukum bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan hukum bilangan besar yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan hukum bilangan besar. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi syarat baku bagi Bab 2, 3, dan 5. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Durrett (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menerapkan LLN mentah-mentah pada sampel yang sangat bias atau berkorelasi kuat seolah n besar otomatis menyelamatkan segalanya.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Hukum Rata-rata yang Benar vs. Kesalahan Penjudi</h3></summary>
 
+  <p><strong>Catatan:</strong> Membongkar salah tafsir paling terkenal: mengira koin 'berutang' Angka setelah keluar 5 Gambar berturut-turut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan hukum bilangan besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan bahwa LLN bekerja melalui pengenceran (dilution), bukan melalui pembalasan (compensation).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan hukum bilangan besar</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; kerangka kerja terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Mekanisme pengenceran: deviasi awal +5 dibagi n menjadi +5/n → 0 tanpa perlu ada kompensasi negatif.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan hukum bilangan besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>S_n/n = (S_5 + S_{n−5}) / n = S_5/n + ((n−5)/n)·(S_{n−5}/(n−5)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung kontribusi 5 lemparan awal yang buruk saat n bertambah menjadi 100 dan 1.000.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: setelah 5 Angka berturut-turut (kelebihan +5), jika 995 lemparan berikutnya tepat seimbang (rata-rata 0,5), proporsi totalnya adalah (5 + 497,5)/1000 = 0,5025 — sangat dekat 0,50 tanpa harus 'membalas' dengan 5 Gambar ekstra! Latihan: hitung proporsi total bila 500 lemparan berikutnya tepat 250 Angka.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan hukum bilangan besar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peringatan literasi probabilitas lintas buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa rata-rata contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memeriksa rata-rata contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa rata-rata contoh secara tepat dalam rangkaian gagasan hukum bilangan besar. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa rata-rata contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan hukum bilangan besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa rata-rata contoh dalam gagasan hukum bilangan besar</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa rata-rata contoh sebagaimana dirumuskan pakem cabang Probabilitas: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Istilah penyusunnya — latihan memeriksa rata-rata contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan hukum bilangan besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa rata-rata contoh diringkas oleh pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa rata-rata contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa rata-rata contoh dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada latihan memeriksa rata-rata contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa rata-rata contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa rata-rata contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan hukum bilangan besar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa rata-rata contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa rata-rata contoh sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Buku 06 (Paradoks) dan Bab 12 (kesalahan umum LLN). Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan memeriksa rata-rata contoh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan hukum bilangan besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira lemparan ke-6 memiliki peluang Gambar lebih dari 50% setelah 5 Angka berturut-turut.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa banyak ulangan</h3></summary>
+  <summary><h3>D. Peran LLN pada Asuransi dan Kasino</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperlihatkan bagaimana perusahaan asuransi mengubah risiko individu yang liar menjadi arus kas agregat yang sangat dapat diprediksi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian gagasan hukum bilangan besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa banyak ulangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung bagaimana rata-rata klaim per polis menyempit saat jumlah nasabah N membesar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam gagasan hukum bilangan besar</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Pengumpulan risiko independen (risk pooling); SD rata-rata klaim = σ / √N.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak ulangan sebagaimana dirumuskan pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Unsur istilah yang menyusunnya (memeriksa banyak ulangan) diurai lebih dulu, sebab kekeliruan pada gagasan hukum bilangan besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SD(X̄_N) = σ / √N → 0 saat N → ∞.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak ulangan diringkas oleh pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak ulangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan ketidakpastian rata-rata klaim untuk N = 10, N = 1.000, dan N = 100.000 polis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak ulangan dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian pada memeriksa banyak ulangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak ulangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak ulangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: jika tiap polis memiliki rata-rata klaim Rp1 juta dan SD Rp5 juta, pada N = 100 polis SD rata-ratanya masih Rp500 ribu; namun pada N = 10.000 polis, SD rata-ratanya menyusut menjadi Rp50 ribu saja! Latihan: hitung SD rata-rata klaim untuk N = 250.000 polis independen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan hukum bilangan besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mensyaratkan risiko antar polis relatif independen (bukan bencana massal serentak).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa rata-rata contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan hukum bilangan besar untuk dipakai pada bab berikutnya, "Hukum lemah". Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak ulangan sebagai bahan mentahnya.</p>
+  <p>Melanjutkan tema manajemen risiko Buku 07 Bab 16 dan Buku 08 Bab 15. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira asuransi kebal terhadap risiko sistemik (seperti gempa besar) yang melanggar independensi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peta Jalan Buku 19 dan Batas Cakupan</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan alur 18 bab dari definisi Lemah &amp; Kuat, syarat momen, hingga simulasi dan kajian kasus pengukuran berulang.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami perbedaan peran Buku 19 (LLN: menuju titik μ) dibanding Buku 20 (CLT: bentuk kurva Normal di sekitar μ).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga blok: teori &amp; bukti (Bab 1–7), kekonvergenan &amp; ketelitian (Bab 8–12), latihan, simulasi &amp; kajian kasus (Bab 13–18).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>WLLN: X̄_n →^P μ; SLLN: X̄_n →^{a.s.} μ.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan Bab 2–5 untuk memahami bukti, Bab 6–7 untuk syarat batas varian, dan Bab 13–18 untuk aplikasi nyata.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada kajian kasus pengukuran berulang alat (Bab 18), pembaca akan menghitung berapa banyak ulangan ukur yang diperlukan agar rata-rata bacaan terjamin berada dalam toleransi alat. Latihan: sebutkan dua teorema konvergensi dari Buku 18 yang langsung digunakan di Buku 19.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas Teorema Batas Pusat penuh (milik Buku 20) maupun hukum logaritma berulang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dan menautkan Buku 19 di antara Buku 18 dan Buku 20. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira LLN memberi tahu bentuk distribusi galat (padahal itu tugas CLT di Buku 20).</p>
+
+  </details>
+
+
+  <details>
+  <summary><h3>F. Catatan Sejarah: Bernoulli, Chebyshev, dan Kolmogorov</h3></summary>
+
+  <p><strong>Catatan:</strong> Memberikan konteks sejarah tiga tonggak utama yang membentuk wajah modern Hukum Bilangan Besar.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan perkembangan bertahap LLN dari Teorema Bernoulli (1713) hingga SLLN Kolmogorov (1933).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga tonggak: Jacob Bernoulli (Ars Conjectandi, 1713) untuk koin biner; Pafnuty Chebyshev (1867) untuk bukti ringkas bervarian berhingga; Andrey Kolmogorov (1933) untuk SLLN umum.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evolusi syarat: Bernoulli (p tetap) → Chebyshev (σ² &lt; ∞) → Khinchin/Kolmogorov (E[|X|] &lt; ∞).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Amati bagaimana setiap generasi matematikawan memangkas asumsi berlebih sambil memperkuat jenis konvergensinya (dari WLLN ke SLLN).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bernoulli membuktikan proporsi koin adil meleset &gt; 0,02 dengan peluang ≤ 0,001 membutuhkan n &gt; 25.000 lemparan; lebih dari 150 tahun kemudian Chebyshev memperpendek buktinya menjadi hanya 3 baris. Latihan: sebutkan syarat tunggal pada teorema Kolmogorov 1933.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tinjauan sejarah ringkas tanpa membahas bukti asli Bernoulli yang sangat panjang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dengan konteks historis sebelum memasuki perumusan formal WLLN (Bab 2) dan SLLN (Bab 3). Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Durrett (2019, Bab 2).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh versi LLN ditemukan sekaligus oleh satu tokoh saja.</p>
 
   </details>
 
@@ -281,223 +207,165 @@
 <details>
 <summary><h2>Bab 2: Hukum lemah</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui pernyataan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hukum lemah sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 2 (<em>Hukum lemah</em>) berfokus pada merumuskan Hukum Bilangan Besar Lemah (WLLN), Teorema Bernoulli, dan makna sampel besar dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Pernyataan</h3></summary>
+  <summary><h3>A. Pernyataan Formal Hukum Bilangan Besar Lemah (WLLN)</h3></summary>
 
+  <p><strong>Catatan:</strong> Merumuskan versi paling mudah dipahami dari LLN menggunakan konvergensi dalam peluang dari Buku 18.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pernyataan secara tepat dalam rangkaian hukum lemah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pernyataan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menuliskan pernyataan resmi WLLN beserta seluruh asumsi dan arti kuantornya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pernyataan dalam hukum lemah</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Asumsi X₁, X₂, ... i.i.d. dengan E[X_i] = μ (dan Var(X_i) = σ² < ∞ pada versi Chebyshev, atau E[|X_i|] < ∞ pada versi Khinchin).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pernyataan, dibaca persis dalam pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Unsur istilah yang menyusunnya (pernyataan) diurai lebih dulu, sebab kekeliruan pada hukum lemah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>∀ε > 0, lim_{n→∞} P(|X̄_n − μ| > ε) = 0 (ditulis X̄_n →^P μ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pernyataan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pernyataan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi asumsi i.i.d. dan eksistensi μ; pilih toleransi ε > 0; nyatakan bahwa peluang meleset lebih dari ε menuju 0 saat n membesar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum lemah yang memuat pernyataan: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian diterapkan pada pernyataan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pernyataan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pernyataan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk dadu adil (μ = 3,5), WLLN menyatakan P(|X̄_n − 3,5| > 0,1) → 0 saat n → ∞. Artinya pada n sangat besar, kemungkinan rata-rata meleset lebih dari 0,1 hampir nol. Latihan: tuliskan pernyataan WLLN untuk proporsi sukses Bernoulli(0,3).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hukum lemah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Versi klasik Chebyshev (varian berhingga); versi Khinchin (cukup mean berhingga) dicatat di Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pernyataan meletakkan bekal bagi seluruh rangkaian hukum lemah. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian hukum lemah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam hukum lemah</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Probabilitas — permutasi urutan berarti lawan kombinasi tanpa pengembalian. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum lemah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum lemah diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum lemah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pernyataan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pernyataan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan hukum lemah dengan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hukum lemah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hukum lemah</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum lemah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum lemah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hukum lemah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam hukum lemah</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; kerangka kerja terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada hukum lemah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum lemah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa banyak ulangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian hukum lemah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa banyak ulangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam hukum lemah</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak ulangan sebagaimana dirumuskan pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Unsur istilah yang menyusunnya (memeriksa banyak ulangan) diurai lebih dulu, sebab kekeliruan pada hukum lemah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak ulangan diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak ulangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak ulangan dari awal sampai akhir: rumusan soal, penerapan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi pada memeriksa banyak ulangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak ulangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak ulangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum lemah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum lemah untuk dipakai pada bab berikutnya, "Hukum kuat". Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak ulangan sebagai bahan mentahnya.</p>
+  <p>Menerapkan langsung definisi →^P Buku 18 Bab 3A. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa banyak ulangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hukum lemah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menulis 'P(lim X̄_n = μ) = 1' saat sebenarnya sedang merumuskan Hukum Lemah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Teorema Bernoulli untuk Proporsi Sukses</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan kasus sejarah tertua LLN (Jacob Bernoulli, 1713): frekuensi relatif sukses S_n/n mendekati peluang p.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan WLLN khusus untuk variabel Bernoulli(p) guna menghitung batas ukuran sampel survei.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>X_i ~ Bernoulli(p); μ = p; σ² = p(1 − p) ≤ 0,25.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk setiap ε > 0: P(|S_n/n − p| > ε) ≤ p(1 − p) / (n ε²) ≤ 1 / (4 n ε²).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bila p belum diketahui, gunakan batas terburuk p(1 − p) ≤ 0,25 untuk menentukan ukuran sampel aman.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk memastikan proporsi koin adil meleset > 0,05 dengan peluang ≤ 0,05, batas Chebyshev memberi n ≥ 0,25/(0,05×0,0025) = 2.000 lemparan. Latihan: hitung n minimum bila toleransi diperketat ke ε = 0,02 (hasil 12.500).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Batas sangat aman/konservatif (pada CLT Buku 20 hanya butuh ~384 untuk ε = 0,05, α = 0,05!).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Buku 17 (Chebyshev) dengan survei opini. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan p = 0,5 hanya karena 'tampak tengah' tanpa menyadari itu memang titik maksimum p(1 − p) = 0,25.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Makna Praktis Konvergensi dalam Peluang pada Satu Sampel Besar</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan arti WLLN dari sudut pandang peneliti yang hanya mengambil satu sampel berukuran n besar.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menafsirkan P(|X̄_n − μ| ≤ ε) ≥ 1 − δ dengan tepat tanpa menjanjikan kepastian mutlak 100%.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tingkat kepercayaan (1 − δ) dan margin galat ε; perbandingan satu waktu n vs. seluruh lintasan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>WLLN menjamin untuk tiap n cukup besar, hampir seluruh sampel berukuran n jatuh di [μ − ε, μ + ε].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu pasangkan margin galat ε dengan probabilitas kegagalan kecil δ (misal 5% atau 1%).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada survei n = 2.000 responden (p tak diketahui), Chebyshev menjamin minimal 95% survei serupa menghasilkan selisih |p̂ − p| ≤ 0,05. Latihan: jelaskan mengapa masih ada peluang kecil (≤ 5%) satu survei tertentu meleset lebih dari 0,05.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar intuitif menuju konsep selang kepercayaan di Statistika.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 2A dengan Bab 10 (tafsiran hukum besar). Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira WLLN memastikan setiap sampel berukuran 2.000 pasti meleset ≤ 0,05 tanpa pernah meleset sedikit pun.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. WLLN untuk Rata-rata Berpasangan Tidak Bebas (Korelasi Terbatas)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperlihatkan bahwa asumsi independen bahkan dapat dilonggarkan menjadi 'tidak berkorelasi' (Cov(X_i, X_j) = 0 untuk i ≠ j).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan WLLN tetap berlaku untuk barisan tak berkorelasi bervarian terbatas seragam.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Bukti memakai Var(Σ X_i) = Σ Var(X_i) = nσ²; syarat cukup lebih ringan dari independen.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika Cov(X_i, X_j) = 0 (i ≠ j) dan Var(X_i) ≤ M, maka X̄_n →^P μ.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah seluruh kovariansi silang bernilai 0 (atau meluruh cepat ke 0 saat |i − j| besar).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada barisan gerak acak berlangkah tak berkorelasi bervarian ≤ 9, tetap diperoleh Var(X̄_n) ≤ 9/n → 0 sehingga X̄_n →^P μ. Latihan: periksa apakah Cov(X_i, X_{i+1}) = 0,5 dan Cov(X_i, X_j) = 0 untuk |i−j| ≥ 2 masih membuat Var(X̄_n) → 0 (ya, suku silang ≈ n/n² → 0!).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perluasan ringan tanpa teori proses stasioner penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Buku 08 Bab 10C dengan WLLN. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira WLLN mutlak hancur begitu ada korelasi kecil antar dua pengamatan bertetangga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh Numerik Penurunan Peluang Meleset</h3></summary>
+
+  <p><strong>Catatan:</strong> Melacak angka konkret P(|X̄_n − μ| > ε) saat n naik dari 10 ke 100 ke 1.000.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan batas atas Chebyshev σ²/(nε²) pada beberapa ukuran sampel berbeda.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Hukum penurunan 1/n pada batas Chebyshev.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk σ = 2, ε = 0,5: batas = 16/n.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi 16/n untuk n = 100, 400, 1.600, 6.400 dan catat rasio penurunannya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: n = 100 → ≤ 0,16; n = 400 → ≤ 0,04; n = 1.600 → ≤ 0,01; n = 6.400 → ≤ 0,0025. Setiap kali n dikali 4, batas atas peluang salah turun menjadi seperempat! Latihan: hitung batas untuk n = 1.000 dan ε = 1,0.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ilustrasi numerik sederhana.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 2 sebelum masuk ke Hukum Kuat (Bab 3). Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan batas Chebyshev turun secara eksponensial seperti e^{−n}.</p>
 
   </details>
 
@@ -506,223 +374,165 @@
 <details>
 <summary><h2>Bab 3: Hukum kuat</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui pernyataan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hukum kuat sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 3 (<em>Hukum kuat</em>) berfokus pada menyajikan Hukum Bilangan Besar Kuat (SLLN), bukti momen keempat, dan kaitan Monte Carlo dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Pernyataan</h3></summary>
+  <summary><h3>A. Pernyataan Formal Hukum Bilangan Besar Kuat (SLLN)</h3></summary>
 
+  <p><strong>Catatan:</strong> Merumuskan versi paling kuat dan dalam dari LLN menggunakan konvergensi hampir pasti.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pernyataan secara tepat dalam rangkaian hukum kuat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pernyataan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menuliskan pernyataan resmi SLLN Kolmogorov (1933) dan syarat tunggalnya E[|X₁|] < ∞.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pernyataan dalam hukum kuat</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Barisan i.i.d.; syarat integrabilitas mutlak E[|X₁|] < ∞ (tidak wajib punya varian berhingga!).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pernyataan, dibaca persis dalam pakem cabang Probabilitas: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Pembaca dikenalkan pada kosakata pokoknya — pernyataan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum kuat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(lim_{n→∞} X̄_n = μ) = 1 (ditulis X̄_n →^{a.s.} μ).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pernyataan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pernyataan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan X_i i.i.d. dan E[|X₁|] < ∞; simpulkan bahwa dengan peluang 1, seluruh barisan lintasan rata-rata sampel menetap di μ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum kuat yang memuat pernyataan: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian diterapkan pada pernyataan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pernyataan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pernyataan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada lempar dadu adil, SLLN menjamin hampir setiap orang yang melempar dadu tanpa henti akan melihat rata-rata pribadinya benar-benar menuju tepat 3,5 dan tidak pernah meninggalkan pita [3,49; 3,51] selamanya! Latihan: jelaskan mengapa E[|X₁|] < ∞ terpenuhi otomatis pada semua variabel terbatas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hukum kuat dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Syarat Kolmogorov bersifat perlu dan cukup (bila E[|X₁|] = ∞, rata-rata sampel gagal konvergen a.s. ke konstanta mana pun).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pernyataan meletakkan bekal bagi seluruh rangkaian hukum kuat. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian hukum kuat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam hukum kuat</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; kerangka kerja terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum kuat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum kuat yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum kuat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pernyataan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pernyataan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hukum kuat. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum kuat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hukum kuat</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum kuat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum kuat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menerapkan langsung definisi →^{a.s.} Buku 18 Bab 4A. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hukum kuat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira SLLN wajib membutuhkan varian berhingga σ² < ∞ (itu hanya syarat untuk bukti cepat momen ke-4!).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>B. Sketsa Bukti SLLN dengan Momen Keempat dan Borel-Cantelli</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyajikan bukti lengkap paling ramah mahasiswa S1 memakai E[(X_i − μ)^4] < ∞.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hukum kuat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengikuti ekspansi E[(S_n − nμ)^4] = O(n²) dan menutup bukti dengan Lemma Borel-Cantelli.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam hukum kuat</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Hilangnya suku ganjil akibat mean 0 dan independensi; hanya suku i⁴ (n buah) dan i²j² (3n(n−1) buah) yang bertahan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada hukum kuat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E[(X̄_n − μ)^4] ≤ C / n² ⇒ Σ P(|X̄_n − μ| > ε) ≤ Σ C/(n² ε⁴) < ∞ ⇒ X̄_n →^{a.s.} μ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Asumsikan tanpa kehilangan keumuman μ = 0; jabarkan (Σ X_i)^4; hitung banyak suku tak nol; bagi n^4; terapkan Markov dan Borel-Cantelli.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk koin simetris X_i ∈ {−1, +1} (E[X_i²] = 1, E[X_i^4] = 1), diperoleh E[S_n^4] = n + 3n(n − 1) = 3n² − 2n ≤ 3n², sehingga E[X̄_n^4] ≤ 3/n²! Latihan: gunakan hasil ini untuk menghitung batas atas P(|X̄_{100}| > 0,5) (≤ 3/(10000×0,0625) = 0,0048).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum kuat. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti elegan dan utuh tanpa perlu teknik pemotongan (truncation) Kolmogorov yang panjang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Buku 18 Bab 4C langsung ke bukti SLLN. Sumber: Ross (2019, Bab 8); Durrett (2019, Bab 2).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa faktor 3 pada pasangan indeks (i, i, j, j) (ada C(4,2)/2 = 3 cara memasangkan dua indeks sama).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>C. Hukum Kuat untuk Simulasi Monte Carlo</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan mengapa SLLN adalah fondasi teori yang menjamin estimasi integral atau peluang lewat simulasi komputer akan menuju nilai sejati.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian hukum kuat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menafsirkan bagaimana satu lintasan simulasi panjang komputer memberikan hampiran makin akurat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam hukum kuat</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Estimator Monte Carlo Î_n = (1/n) Σ g(U_i) →^{a.s.} ∫_0^1 g(u) du.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — PMF jumlah satu, harapan E(X) = jumlah x p(x). Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada hukum kuat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika ∫_0^1 |g(u)| du < ∞, maka SLLN menjamin konvergensi hampir pasti ke nilai integral.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ubah integral [a, b] menjadi harapan E[(b−a)g(U)] dengan U ~ Uniform(a, b); jalankan rata-rata n titik acak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum kuat diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk menaksir nilai π menggunakan kuadran lingkaran (peluang titik acak jatuh di x² + y² ≤ 1 adalah π/4), SLLN menjamin 4 × (proporsi titik di dalam) →^{a.s.} π! Latihan: tuliskan batas aman estimator Monte Carlo untuk ∫_0^1 e^{−u²} du.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum kuat. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar teoretis menuju Bab 17 (hukum besar dan simulasi).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum kuat untuk dipakai pada bab berikutnya, "Perbedaan lemah dan kuat". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan hukum kuat dengan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Bab 3A dengan aplikasi komputasi modern. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Monte Carlo menjamin galat menurun cepat seperti 1/n (padahal laju tipikalnya hanya 1/√n).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Peran Teorema Borel Normal Numbers (Contoh Ikonik)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menampilkan hasil matematika murni paling memukau dari SLLN: hampir setiap bilangan real di [0, 1] memuat angka desimal 0–9 dengan proporsi tepat 1/10!</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melihat bahwa digit biner 0 dan 1 pada U ~ Uniform(0, 1) merupakan barisan i.i.d. Bernoulli(0,5).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Representasi biner U = Σ D_n / 2^n; SLLN pada D_n memberi proporsi digit 1 →^{a.s.} 0,5.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hampir semua bilangan di [0, 1] bersifat 'normal' dalam basis 2 (dan basis 10).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tafsirkan U sebagai pelemparan koin tak hingga kali; terapkan SLLN langsung pada barisan digitnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: himpunan bilangan rasional seperti 0,333... atau 0,1010... memiliki proporsi digit tak seimbang, tetapi total peluang mengambilnya dari [0, 1] tepat 0! Latihan: sebutkan mengapa 0,1111... tidak bertentangan dengan SLLN.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Satu contoh pengayaan yang memperjelas arti 'hampir pasti' (berpeluang 1).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam apresiasi terhadap kekuatan SLLN dibanding WLLN. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka SLLN salah karena bilangan seperti 1/3 tidak memiliki proporsi digit 0,1 yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Syarat dan Implikasi SLLN</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup Bab 3 dengan penegasan bahwa SLLN otomatis mengandung WLLN.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menuliskan rantai implikasi SLLN ⇒ WLLN dan syarat batas E[|X₁|] < ∞.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kondisi i.i.d. + E[|X₁|] < ∞ ⇒ X̄_n →^{a.s.} μ ⇒ X̄_n →^P μ.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam buku S1, SLLN sering menjadi teorema puncak kekonvergenan rata-rata.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan SLLN saat bicara tentang satu lintasan panjang; gunakan WLLN saat bicara tentang peluang meleset di ukuran sampel n tertentu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila seorang peneliti memeriksa satu urutan panjang hasil mesin dari waktu ke waktu dan ingin memastikan rata-ratanya menetap, gunakan SLLN. Latihan: sebutkan apakah X̄_n untuk X_i ~ Eksponensial(2) memenuhi SLLN (ya, E[|X|] = 0,5 < ∞).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 3 sebelum perbandingan tajam di Bab 4.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan perbandingan langsung di Bab 4 dan Bab 11. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Durrett (2019, Bab 2).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira SLLN gagal untuk distribusi menceng seperti Eksponensial atau Pareto dengan α = 1,5 (selama E[|X|] < ∞, SLLN tetap berlaku!).</p>
 
   </details>
 
@@ -731,272 +541,165 @@
 <details>
 <summary><h2>Bab 4: Perbedaan lemah dan kuat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh pembanding; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbedaan lemah dan kuat sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 4 (<em>Perbedaan lemah dan kuat</em>) berfokus pada membedakan secara tajam posisi kuantor, lintasan, dan syarat antara WLLN dan SLLN dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Beda Posisi Kuantor 'lim' dan 'P'</h3></summary>
 
+  <p><strong>Catatan:</strong> Menempatkan kedua pernyataan secara berdampingan untuk menyoroti perbedaan logis yang menentukan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian perbedaan lemah dan kuat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan lim_{n→∞} P(|X̄_n − μ| > ε) = 0 (WLLN) vs. P(lim_{n→∞} X̄_n = μ) = 1 (SLLN).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam perbedaan lemah dan kuat</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dimensi hitung terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Satu nilai n besar (WLLN) vs. serentak semua n ≥ N(ω) (SLLN).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Probabilitas — Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbedaan lemah dan kuat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>SLLN melarang penyimpangan besar terjadi berulang tak hingga kali; WLLN hanya mengecilkan peluangnya di tiap n tertentu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan dua kalimat bahasa Indonesia: 'peluang gagal pada hari ke-n menuju 0' (Lemah) vs. 'pasti berhenti gagal selamanya setelah suatu hari' (Kuat).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbedaan lemah dan kuat diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: bayangkan uji lampu harian; WLLN mengizinkan lampu mati sesekali selamanya asal makin jarang; SLLN menjamin hampir pasti ada hari N ketika lampu menyala di dalam toleransi selamanya! Latihan: identifikasi apakah kalimat '99% survei 1.000 orang akurat ±3%' merujuk ke WLLN atau SLLN.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbedaan lemah dan kuat. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan konseptual yang membedah inti Bab 2–3.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian perbedaan lemah dan kuat. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan perbedaan lemah dan kuat dengan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan kembali perbedaan →^P dan →^{a.s.} dari Buku 18 Bab 3D &amp; 4D. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Durrett (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira WLLN hanya berlaku untuk n kecil sedangkan SLLN untuk n besar.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Analogi Satu Lintasan Panjang vs. Banyak Percobaan Terpisah</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyediakan ilustrasi visual dua dimensi: baris (percobaan ke-ω) dan kolom (ukuran sampel ke-n).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian perbedaan lemah dan kuat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membaca perbedaan WLLN (persentase per kolom n) vs. SLLN (kelulusan per baris ω).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam perbedaan lemah dan kuat</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); kerangka kerja terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Kolom n = irisan peluang pada n tetap; baris ω = lintasan waktu satu eksperimen panjang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Probabilitas — Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbedaan lemah dan kuat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>WLLN: proporsi baris 'baik' di kolom n menuju 100%; SLLN: 100% baris akhirnya 'baik' untuk seluruh kolom kanan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gambar kisi 5 baris × 5 kolom dan tunjukkan arah pemeriksaan kedua hukum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbedaan lemah dan kuat diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: jika di tiap kolom n hanya 1 dari n baris yang gagal (baris gagal berpindah-pindah terus), maka proporsi gagal per kolom adalah 1/n → 0 (WLLN lulus!), tetapi setiap baris bisa saja gagal tak hingga kali (SLLN gagal!). Latihan: jelaskan mengapa dalam praktik satu sampel tunggal, ilmuwan sering lebih nyaman menalar dengan WLLN.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini perbedaan lemah dan kuat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Visualisasi klasik untuk kelas sarjana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan perbedaan lemah dan kuat dengan pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian perbedaan lemah dan kuat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam perbedaan lemah dan kuat</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dimensi hitung terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbedaan lemah dan kuat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbedaan lemah dan kuat yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbedaan lemah dan kuat. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkuat Bab 4A sebelum perbandingan di Bab 11. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira 'banyak baris lulus' di n = 1.000 otomatis berarti baris-baris itu tidak akan gagal lagi di n = 2.000.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Mengapa dalam Praktik Statistik Perbedaan Keduanya Halus?</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan secara jujur bahwa untuk data i.i.d. ber-mean hingga, KEDUA hukum sama-sama berlaku.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian perbedaan lemah dan kuat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami mengapa di statistika dasar orang cukup menyebut 'Hukum Bilangan Besar' saja, sedangkan di teori lanjut perbedaannya krusial.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam perbedaan lemah dan kuat</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; kerangka kerja terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Untuk i.i.d. dengan E[|X|] < ∞: SLLN dan WLLN sama-sama berlaku; perbedaan besar muncul pada barisan dependen/tak identik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Probabilitas: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbedaan lemah dan kuat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada kasus i.i.d. dengan mean ada, tidak ada celah antara keduanya kecuali pada bukti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ketahui kapan cukup menyebut LLN umum dan kapan harus tegas memilih SLLN (misal konvergensi MCMC atau algoritma stokastik).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: dalam algoritma optimasi stokastik yang hanya dijalankan sekali, kita butuh jaminan SLLN agar lintasan parameter benar-benar menetap di titik optimum. Latihan: sebutkan satu kasus praktis ketika WLLN sudah memadai (survei pemilu sekali jalan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbedaan lemah dan kuat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perspektif praktis seimbang antara teori murni dan aplikasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa rata-rata contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memeriksa rata-rata contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa rata-rata contoh secara tepat dalam rangkaian perbedaan lemah dan kuat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa rata-rata contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa rata-rata contoh dalam perbedaan lemah dan kuat</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dimensi hitung terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa rata-rata contoh, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Unsur istilah yang menyusunnya (latihan memeriksa rata-rata contoh) diurai lebih dulu, sebab kekeliruan pada perbedaan lemah dan kuat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa rata-rata contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa rata-rata contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbedaan lemah dan kuat yang memuat latihan memeriksa rata-rata contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil diterapkan pada latihan memeriksa rata-rata contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa rata-rata contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa rata-rata contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbedaan lemah dan kuat. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa rata-rata contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan teori Buku 18–19 ke penggunaan nyata. Sumber: Durrett (2019, Bab 2); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memeriksa rata-rata contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyimpulkan WLLN tidak berguna sama sekali hanya karena SLLN lebih kuat.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa banyak ulangan</h3></summary>
+  <summary><h3>D. Perbedaan Syarat: WLLN Khinchin vs. SLLN Kolmogorov</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyajikan fakta unik yang jarang diketahui pemula: untuk kasus i.i.d., WLLN sebenarnya bisa berlaku tanpa E[|X|] < ∞!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian perbedaan lemah dan kuat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa banyak ulangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali syarat ekor tipis t·P(|X| > t) → 0 sebagai syarat cukup WLLN tanpa E[|X|] < ∞.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam perbedaan lemah dan kuat</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; kerangka kerja terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Contoh klasik 'permainan St. Petersburg versi WLLN' (X̄_n / log₂ n →^P 1) dan batas Feller.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak ulangan, dibaca persis dalam pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Unsur istilah yang menyusunnya (memeriksa banyak ulangan) diurai lebih dulu, sebab kekeliruan pada perbedaan lemah dan kuat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SLLN mewajibkan E[|X|] < ∞ (mutlak perlu &amp; cukup); WLLN memiliki sedikit ruang lebih longgar jika t·P(|X| > t) → 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak ulangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak ulangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Amati perbedaan kecil ini sebagai batas teoretis kedua hukum pada distribusi berekor sangat berat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbedaan lemah dan kuat yang memuat memeriksa banyak ulangan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian diterapkan pada memeriksa banyak ulangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak ulangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak ulangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: jika distribusi simetris memiliki P(|X| > t) = c / (t ln t), maka E[|X|] = ∞ sehingga SLLN gagal total, namun t·P(|X| > t) = c/ln t → 0 sehingga WLLN tetap berlaku menuju 0! Latihan: cek apakah distribusi Cauchy memenuhi syarat t·P(|X| > t) → 0 (tidak, nilainya menuju 2/π ≠ 0!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbedaan lemah dan kuat. Ruang subbab sebelumnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Catatan teoretis ringkas sebagai jembatan ke Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa rata-rata contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbedaan lemah dan kuat untuk dipakai pada bab berikutnya, "Bukti hukum lemah lewat Chebyshev". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan pembahasan khusus Bab 7. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 'WLLN dan SLLN selalu punya syarat E[|X|] < ∞ yang persis sama'.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Cepat Tiga Perbedaan Kunci</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup Bab 4 dengan tiga baris kontras paling mudah diingat.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan notasi, kekuatan implikasi, dan bukti utama antara WLLN dan SLLN.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga dimensi: (1) mode konvergensi (P vs. a.s.), (2) alat bukti (Chebyshev vs. momen ke-4/Kolmogorov), (3) arti lintasan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>SLLN ⇒ WLLN selalu berlaku.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan ketiga baris ini sebelum melangkah ke pembuktian Chebyshev di Bab 5.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika seorang pengajar meminta bukti cepat bahwa proporsi dadu genap menuju 0,5, bukti Chebyshev (WLLN) cukup 3 baris; jika meminta bukti hampir pasti, naikkan ke momen ke-4 (SLLN). Latihan: sebutkan mengapa kedua hukum akan diuji bersama pada tabel Bab 11.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 4 sebelum fokus ke bukti Chebyshev di Bab 5.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menautkan langsung ke Bab 5 dan Bab 11. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bukti SLLN lebih pendek daripada bukti Chebyshev WLLN.</p>
 
   </details>
 
@@ -1005,226 +708,165 @@
 <details>
 <summary><h2>Bab 5: Bukti hukum lemah lewat Chebyshev</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bukti hukum lemah lewat Chebyshev sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 5 (<em>Bukti hukum lemah lewat Chebyshev</em>) berfokus pada membuktikan WLLN dalam tiga baris lewat ketidaksamaan Chebyshev dan rumus ukuran sampel dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Mengingat Kembali Ketidaksamaan Chebyshev</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyegarkan kembali senjata pembuktian utama dari Buku 17 sebelum menerapkannya pada X̄_n.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bukti hukum lemah lewat Chebyshev. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menuliskan ketidaksamaan Chebyshev untuk sembarang peubah acak Y ber-mean μ_Y dan varian σ_Y².</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bukti hukum lemah lewat Chebyshev</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dimensi hitung terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>P(|Y − μ_Y| ≥ a) ≤ Var(Y) / a² untuk setiap a > 0; bukti singkat dari Markov.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti hukum lemah lewat Chebyshev. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(|Y − μ_Y| > ε) ≤ Var(Y) / ε².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Identifikasi Y = X̄_n, μ_Y = μ, dan a = ε; substitusikan langsung ke ketidaksamaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti hukum lemah lewat Chebyshev yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: bila Y memiliki mean 10 dan varian 4, peluang |Y − 10| > 4 paling besar 4/16 = 0,25 (25%). Latihan: hitung batas atas peluang |Y − 10| > 6 (≤ 4/36 ≈ 11,1%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti hukum lemah lewat Chebyshev. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mengasumsikan varian berhingga σ² < ∞.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian bukti hukum lemah lewat Chebyshev. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bukti hukum lemah lewat Chebyshev. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti hukum lemah lewat Chebyshev.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bukti hukum lemah lewat Chebyshev</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; kerangka kerja terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti hukum lemah lewat Chebyshev. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti hukum lemah lewat Chebyshev yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti hukum lemah lewat Chebyshev. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bukti hukum lemah lewat Chebyshev. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti hukum lemah lewat Chebyshev.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bukti hukum lemah lewat Chebyshev</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dimensi hitung terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti hukum lemah lewat Chebyshev, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti hukum lemah lewat Chebyshev yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti hukum lemah lewat Chebyshev. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Buku 17 langsung ke bukti Bab 5B. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MGF turunan di nol memberi momen; jumlah bebas = produk MGF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan simpangan baku σ di pembilang alih-alih varian σ².</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>B. Menghitung Mean dan Varian Rata-rata Sampel X̄_n</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan dua langkah aljabar bersih: E[X̄_n] = μ dan Var(X̄_n) = σ² / n.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian bukti hukum lemah lewat Chebyshev. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan kedua rumus memakai kelinieran harapan dan sifat varian jumlah peubah bebas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam bukti hukum lemah lewat Chebyshev</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; kerangka kerja terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>E[(1/n) Σ X_i] = (1/n)(nμ) = μ; Var((1/n) Σ X_i) = (1/n²)(nσ²) = σ²/n.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti hukum lemah lewat Chebyshev, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E[X̄_n] = μ dan Var(X̄_n) = σ² / n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Keluarkan konstanta 1/n sebagai 1/n pada E[·] dan sebagai 1/n² pada Var(·); kalikan n untuk suku yang identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti hukum lemah lewat Chebyshev diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk lemparan dadu adil (μ = 3,5, σ² = 35/12 ≈ 2,917), pada n = 100 diperoleh E[X̄_{100}] = 3,5 dan Var(X̄_{100}) = 0,02917 (SD ≈ 0,171). Latihan: hitung Var(X̄_n) dan SD(X̄_n) untuk n = 1.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti hukum lemah lewat Chebyshev. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat dasar yang juga menjadi inti Buku 20.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan bukti hukum lemah lewat Chebyshev dengan pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan langsung Buku 07 Bab 8–9 dan Buku 08 Bab 10C. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis Var(X̄_n) = σ² / √n karena tertukar dengan SD(X̄_n) = σ / √n.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa banyak ulangan</h3></summary>
+  <summary><h3>C. Tiga Baris Lengkap Bukti WLLN</h3></summary>
 
+  <p><strong>Catatan:</strong> Merangkai subbab A dan B menjadi bukti paling ikonik dan ringkas dalam seluruh teori probabilitas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian bukti hukum lemah lewat Chebyshev. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa banyak ulangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menulis bukti formal WLLN (versi Chebyshev) tanpa satu langkah pun yang terlewat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam bukti hukum lemah lewat Chebyshev</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Langkah 1: E[X̄_n] = μ; Langkah 2: Var(X̄_n) = σ²/n; Langkah 3: P(|X̄_n − μ| > ε) ≤ σ²/(nε²) → 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak ulangan sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Unsur istilah yang menyusunnya (memeriksa banyak ulangan) diurai lebih dulu, sebab kekeliruan pada bukti hukum lemah lewat Chebyshev umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>lim_{n→∞} σ² / (n ε²) = 0 untuk setiap ε > 0 tetap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak ulangan diringkas oleh pakem cabang berikut: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak ulangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ambil sembarang ε > 0; terapkan Chebyshev pada X̄_n; ambil limit n → ∞ dan gunakan teorema apit (0 ≤ P ≤ σ²/(nε²) → 0).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak ulangan dari awal sampai akhir: rumusan soal, penerapan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang pada memeriksa banyak ulangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak ulangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak ulangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada dadu adil (σ² = 35/12), P(|X̄_n − 3,5| > 0,2) ≤ (35/12)/(0,04n) ≈ 72,92/n. Pada n = 1.000 nilainya ≤ 0,0729; pada n = 10.000 nilainya ≤ 0,0073! Latihan: tulis ulang 3 baris bukti tersebut untuk proporsi koin adil (p = 0,5, σ² = 0,25).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti hukum lemah lewat Chebyshev. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya membutuhkan tiga baris aljabar bersih.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti hukum lemah lewat Chebyshev untuk dipakai pada bab berikutnya, "Syarat varian berhingga". Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak ulangan sebagai bahan mentahnya.</p>
+  <p>Menjadi bukti utama WLLN di seluruh buku teks S1. Sumber: Ross (2019, Bab 8); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan batas bawah 0 ≤ P(...) saat menyimpulkan limitnya sama dengan 0 (teorema apit).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menghitung Ukuran Sampel Konservatif dari Bukti Chebyshev</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengubah bukti teoritis menjadi rumus perencanaan lapangan n ≥ σ²/(α ε²).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung n minimum untuk menjamin akurasi ±ε pada tingkat keyakinan minimal (1 − α).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pembalikan σ²/(nε²) ≤ α menjadi n ≥ σ²/(α ε²).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n_min = ⌈ σ² / (α ε²) ⌉.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Substitusikan σ², margin galat ε, dan risiko gagal α; bulatkan ke bilangan bulat di atasnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada taksiran panen dengan σ = 4 ton/ha, ε = 0,5 ton/ha, dan α = 0,05, diperoleh n ≥ 16/(0,05×0,25) = 1.280 petak! Latihan: hitung n minimum bila kita cukup yakin pada tingkat 90% (α = 0,10).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Batas sangat aman karena berlaku untuk SEMUA distribusi bervarian σ² (tidak harus Normal).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Digunakan langsung pada Bab 15 (panen) dan Bab 16 (banyak ulangan). Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan α = 0,95 alih-alih α = 0,05 untuk tingkat kepercayaan 95%.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kelebihan dan Kekurangan Bukti Chebyshev</h3></summary>
+
+  <p><strong>Catatan:</strong> Menilai secara objektif mengapa bukti Chebyshev indah namun batas numeriknya terlalu longgar.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan efisiensi ukuran sampel Chebyshev (1.280) vs. hampiran Normal CLT (≈ 246).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Berlaku universal (bebas bentuk distribusi) namun longgar karena tidak memanfaatkan kelicinan ekor Normal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk ε = 0,5, σ = 4, α = 0,05: Chebyshev butuh 1.280 sampel; CLT butuh ≈ 246 sampel.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan Chebyshev sebagai jaminan terburuk tanpa asumsi bentuk distribusi; gunakan CLT saat n cukup besar untuk efisiensi biaya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dalam survei mahal, memotong sampel dari 2.000 (Chebyshev) menjadi 384 (CLT) menghemat lebih dari 80% biaya wawancara! Latihan: hitung rasio efisiensi n_Chebyshev / n_CLT untuk α = 0,05 (≈ 5,2×).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menyiapkan perbandingan tajam dengan Buku 20.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 5 sebelum membahas syarat varian berhingga di Bab 6. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira angka n = 1.280 dari Chebyshev adalah ukuran sampel minimum mutlak yang tidak bisa diperkecil lagi.</p>
 
   </details>
 
@@ -1233,226 +875,165 @@
 <details>
 <summary><h2>Bab 6: Syarat varian berhingga</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan syarat varian berhingga sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 6 (<em>Syarat varian berhingga</em>) berfokus pada membahas syarat varian berhingga, distribusi ekor berat, dan gagasan pemotongan dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Mengapa Bukti Chebyshev Memerlukan σ² < ∞?</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan titik pasti tempat bukti 3 baris Bab 5 runtuh bila varian bernilai tak hingga.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian syarat varian berhingga. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam syarat varian berhingga.</p>
+  <p>Memahami perbedaan antara 'bukti Chebyshev butuh σ² < ∞' dan 'WLLN sendiri tetap berlaku tanpa σ² < ∞'.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam syarat varian berhingga</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dimensi hitung terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Runtuhnya batas σ²/(nε²) = ∞/n = ∞; analogi jembatan sementara vs. fondasi sejati.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada syarat varian berhingga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bila Var(X_i) = ∞, maka ketaksamaan Chebyshev tidak memberi informasi apa pun (P ≤ ∞).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu bedakan syarat cukup milik suatu bukti (σ² < ∞) dari syarat perlu milik teoremanya (E[|X|] < ∞).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: sebuah distribusi Pareto dengan α = 1,5 memiliki mean berhingga (μ = 3) namun varian tak berhingga (σ² = ∞). Bukti Chebyshev gagal total, tetapi LLN sendiri tetap berlaku karena E[|X|] < ∞! Latihan: cek eksistensi mean dan varian untuk distribusi t-Student dengan df = 2 (mean ada, varian ∞!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam syarat varian berhingga. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengamatan penting bagi pemodelan data berekor berat (keuangan, bencana).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian syarat varian berhingga. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Bab 5 dengan Bab 7 (LLN tanpa varian). Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam syarat varian berhingga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyimpulkan LLN tidak berlaku pada distribusi t_2 hanya karena variannya tak berhingga.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memeriksa Keberadaan Varian pada Distribusi Kontinu Ekor Berat</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih cek cepat konvergensi integral ∫ x² f(x) dx untuk distribusi Pareto dan t-Student.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian syarat varian berhingga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan batas parameter α pada distribusi Pareto agar mean dan varian berhingga.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam syarat varian berhingga</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; kerangka kerja terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>f(x) = α / x^{α+1} untuk x ≥ 1; syarat mean α > 1; syarat varian α > 2.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di syarat varian berhingga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>E[X] = α/(α − 1) (α > 1); Var(X) < ∞ ⇔ α > 2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Amati pangkat penyebut pada integral ekor ∫_1^∞ x^k / x^{α+1} dx = ∫_1^∞ x^{k−α−1} dx: konvergen jika dan hanya jika α > k.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang syarat varian berhingga yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada Pareto α = 1,5, integral mean konvergen (α > 1, μ = 3), tetapi integral varian divergen (α ≤ 2, σ² = ∞). Pada α = 3, keduanya berhingga (μ = 1,5, σ² = 0,75). Latihan: uji keberadaan mean dan varian untuk Pareto α = 2,5 dan α = 0,8.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam syarat varian berhingga. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar analisis ekor berat yang sangat relevan di ilmu data dan ekonomi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian syarat varian berhingga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam syarat varian berhingga</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dimensi hitung terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Probabilitas — aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di syarat varian berhingga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi syarat varian berhingga diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini syarat varian berhingga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan syarat varian berhingga dengan pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan panggung langsung bagi Bab 7. Sumber: Blitzstein &amp; Hwang (2019, Bab 4 &amp; 10); Durrett (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira distribusi dengan nilai maksimum tak terbatas pasti memiliki varian tak berhingga (padahal Eksponensial dan Normal bervarian berhingga!).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Dampak Varian Besar (walau Berhingga) pada Kecepatan Konvergensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa sekalipun σ² < ∞, jika σ sangat besar maka n yang dibutuhkan untuk konvergensi tetap raksasa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian syarat varian berhingga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membandingkan kecepatan menyempitnya rata-rata pada σ = 1 vs. σ = 100.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam syarat varian berhingga</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); kerangka kerja terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Proporsionalitas langsung Var(X̄_n) = σ² / n; kebutuhan n naik 10.000× bila σ naik 100×.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada syarat varian berhingga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk menjaga SE = σ/√n tetap sama, jika σ digandakan maka n harus dinaikkan 4×.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung n yang diperlukan agar SD(X̄_n) ≤ 0,1 untuk beberapa nilai σ berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi syarat varian berhingga diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk σ = 1, cukup n = 100 agar SE = 0,1; untuk σ = 10, butuh n = 10.000; untuk σ = 100, butuh n = 1.000.000! Latihan: hitung n agar SE ≤ 0,5 untuk σ = 5 vs. σ = 20.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini syarat varian berhingga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Insight operasional penting bagi praktisi simulasi dan survei.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa rata-rata contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan syarat varian berhingga dengan pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengaitkan kembali Bab 5D dengan realitas anggaran penelitian. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka ukuran sampel n = 100 selalu akurat pada data ber-simpangan baku raksasa.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa rata-rata contoh</h3></summary>
+  <summary><h3>D. Ide Pemotongan (Truncation) Sebagai Pengantar Bukti Umum</h3></summary>
 
+  <p><strong>Catatan:</strong> Memberi gambaran intuitif bagaimana matematikawan membuktikan LLN ketika varian tak ada: potong sementara nilai ekstrem di atas ambang M!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa rata-rata contoh secara tepat dalam rangkaian syarat varian berhingga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa rata-rata contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami gagasan memisahkan X_i menjadi bagian terbatas X_i · I(|X_i| ≤ M) dan ekor langka.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa rata-rata contoh dalam syarat varian berhingga</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dimensi hitung terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Peubah terpotong Y_i selalu terbatas sehingga variannya selalu berhingga; kontrol peluang ekor saat M → ∞.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa rata-rata contoh dipahami mengikuti pakem cabang Probabilitas — LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Istilah penyusunnya — latihan memeriksa rata-rata contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam syarat varian berhingga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>X_i = X_i I(|X_i| ≤ M) + X_i I(|X_i| > M).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa rata-rata contoh bertumpu pada pakem cabang ini: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa rata-rata contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Amati bahwa bagian pertama dapat dibuktikan memakai Chebyshev/momen ke-4, sedangkan bagian kedua berpeluang sangat kecil bila E[|X_i|] < ∞.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi syarat varian berhingga diambil kasus yang memuat latihan memeriksa rata-rata contoh, lalu latihan memeriksa rata-rata contoh dikerjakan mengikuti pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa rata-rata contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa rata-rata contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada data klaim asuransi, memotong klaim di atas M = Rp1 miliar memungkinkan kita menganalisis rata-rata 'bagian normal' dengan varian terbatas sambil memantau frekuensi klaim di atas M secara terpisah. Latihan: sebutkan mengapa teknik ini gagal bila ekor terlalu tebal sehingga mean tak ada (Cauchy).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam syarat varian berhingga. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Intuisi tingkat tinggi tanpa pembuktian teknis penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa rata-rata contoh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal syarat varian berhingga untuk dipakai pada bab berikutnya, "Hukum besar tanpa varian berhingga". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan syarat varian berhingga dengan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 6 dan langsung mengantar ke Bab 7 (LLN tanpa varian). Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira membuang nilai ekstrem di atas M tidak pernah mengubah nilai rata-rata batas (perlu M membesar menuju ∞!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Status Tiga Rezim Ekor Distribusi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyimpulkan perilaku LLN di tiga kategori ekor: σ² < ∞, (μ < ∞ tetapi σ² = ∞), dan E[|X|] = ∞.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengklasifikasikan cepat apakah LLN berlaku, bagaimana buktinya, dan seberapa stabil rata-ratanya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rezim 1: Normal, Binomial, Exp (WLLN Chebyshev + SLLN + CLT!). Rezim 2: t_2, Pareto(1,5) (WLLN + SLLN berlaku, CLT standar gagal!). Rezim 3: Cauchy (SLLN gagal total!).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga kategori ekor memisahkan berlaku tidaknya Chebyshev, LLN, dan CLT.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu periksa keberadaan E[|X|] dan Var(X) pada distribusi baru sebelum menerapkan teorema limit.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada distribusi Pareto(1,5), rata-rata sampel memang konvergen ke 3 (LLN berlaku), namun lonjakan besar sesekali masih merusak bentuk lonceng Normal. Latihan: klasifikasikan distribusi t_1, t_2, dan t_5 ke dalam ketiga rezim tersebut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 6 sebelum studi khusus Bab 7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan panggung bagi Bab 7 dan Buku 20. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan setiap distribusi yang lulus LLN otomatis lulus CLT standar.</p>
 
   </details>
 
@@ -1461,263 +1042,165 @@
 <details>
 <summary><h2>Bab 7: Hukum besar tanpa varian berhingga</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hukum besar tanpa varian berhingga sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 7 (<em>Hukum besar tanpa varian berhingga</em>) berfokus pada menguraikan WLLN Khinchin tanpa varian serta kegagalan dramatis pada distribusi Cauchy dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. WLLN Khinchin: Cukup Mean Berhingga E[|X|] < ∞</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperkenalkan teorema kuat Khinchin (1929) yang menghapus syarat varian berhingga pada WLLN i.i.d.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian hukum besar tanpa varian berhingga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyatakan WLLN Khinchin dan menjelaskannya melalui fungsi karakteristik (tanpa Chebyshev).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam hukum besar tanpa varian berhingga</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Asumsi i.i.d. dengan E[|X₁|] < ∞; bukti elegan memakai ekspansi φ_X(t) = 1 + iμt + o(t).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum besar tanpa varian berhingga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>φ_{X̄_n}(t) = [φ_X(t/n)]^n = [1 + iμt/n + o(1/n)]^n → e^{iμt} ⇒ X̄_n →^d μ ⇒ X̄_n →^P μ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan Teorema Kontinuitas Lévy (Buku 18 Bab 8B) pada φ_{X̄_n}(t) untuk melihat munculnya CF konstanta μ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum besar tanpa varian berhingga yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk X_i ~ t-Student(df = 2) yang variannya ∞ namun mean-nya ada (μ = 0), WLLN Khinchin langsung menjamin X̄_n →^P 0! Latihan: tulis ekspansi φ_X(t/n) untuk sebarang distribusi ber-mean μ = 5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum besar tanpa varian berhingga. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti sangat indah yang hanya memanfaatkan eksistensi turunan pertama φ_X'(0) = iμ.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian hukum besar tanpa varian berhingga. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan secara langsung Buku 18 Bab 8B dengan LLN. Sumber: Grimmett &amp; Stirzaker (2020, Bab 5 &amp; 7); Durrett (2019, Bab 2).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira fungsi karakteristik membutuhkan varian berhingga agar terdiferensialkan sekali (cukup mean berhingga!).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Kegagalan Dramatis pada Distribusi Cauchy</h3></summary>
 
+  <p><strong>Catatan:</strong> Menampilkan contoh paling terkenal ketika LLN benar-benar hancur total: rata-rata 1.000.000 variabel Cauchy sama liarnya dengan 1 variabel Cauchy!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hukum besar tanpa varian berhingga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan X̄_n ~ Cauchy(0, 1) untuk semua n menggunakan fungsi karakteristik e^{−|t|}.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hukum besar tanpa varian berhingga</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; kerangka kerja terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Ketiadaan E[|X|] (integral divergen logaritmik); stabilitas mutlak φ_{X̄_n}(t) = e^{−|t|}.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum besar tanpa varian berhingga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika X₁, ..., X_n i.i.d. Cauchy(0, 1), maka X̄_n ~ Cauchy(0, 1) untuk setiap n ≥ 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung [φ_X(t/n)]^n = [e^{−|t|/n}]^n = e^{−|t|}; simpulkan rata-rata sampel tidak pernah menyempit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum besar tanpa varian berhingga yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: peluang |X̄_{1.000.000}| > 10 pada sampel satu juta angka Cauchy tetap tepat sama dengan peluang |X₁| > 10, yaitu sekitar 6,35% — tak ada perbaikan sedikit pun! Latihan: jelaskan mengapa median sampel justru tetap konvergen ke 0 pada distribusi Cauchy.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hukum besar tanpa varian berhingga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh klasik wajib dalam setiap mata kuliah probabilitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Buku 18 Bab 8B ke kegagalan LLN. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Durrett (2019, Bab 2).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengestimasi pusat distribusi Cauchy dengan merata-ratakan makin banyak data (seharusnya pakai median!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mengapa Lonjakan Tunggal Menggagalkan Rata-rata?</h3></summary>
 
+  <p><strong>Catatan:</strong> Memberi intuisi visual: pada ekor sangat berat, satu nilai terbesar max(X₁, ..., X_n) dapat mendominasi seluruh jumlah S_n!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hukum besar tanpa varian berhingga. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum besar tanpa varian berhingga.</p>
+  <p>Membandingkan kontribusi satu nilai maksimum terhadap total jumlah pada Normal vs. Cauchy.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam hukum besar tanpa varian berhingga</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dimensi hitung terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Dominasi outlier tunggal pada ekor power-law α ≤ 1; ketidakstabilan grafik jalanan X̄_n terhadap n.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum besar tanpa varian berhingga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada Cauchy, E[|X|] = ∞ memicu lompatan vertikal mendadak pada grafik X̄_n bahkan pada n = 100.000.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan grafik X̄_n koin/Normal (mulus mendatar) dengan grafik X̄_n Cauchy (melompat liar tanpa henti).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: bila dalam 10.000 angka Cauchy muncul satu angka sebesar −50.000, rata-rata sampel seketika jatuh sebesar −5 poin sekaligus! Latihan: hitung dampak satu outlier bernilai 100.000 terhadap rata-rata 1.000 pengamatan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum besar tanpa varian berhingga. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan intuitif tentang kerapuhan rata-rata sampel terhadap outlier ekstrem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menyiapkan apresiasi terhadap statistik robust (median) di bidang Statistika. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira lompatan besar pada simulasi Cauchy hanyalah bug komputer atau kesalahan kode acak.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Alternatif Tangguh: Median Sampel Tetap Konvergen!</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan jalan keluar cerah ketika rata-rata gagal: median sampel X̃_n hanya memedulikan urutan, bukan besarnya outlier!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian hukum besar tanpa varian berhingga. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum besar tanpa varian berhingga.</p>
+  <p>Menjelaskan secara intuitif mengapa median sampel dari distribusi Cauchy(0, 1) tetap konvergen ke pusat 0.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam hukum besar tanpa varian berhingga</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; kerangka kerja terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Ketahanan (robustness) median; kegunaan median pada data kekayaan atau waktu respons berekor berat.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Probabilitas: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum besar tanpa varian berhingga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk Cauchy(0, 1): rata-rata X̄_n gagal konvergen, tetapi median sampel X̃_n →^{a.s.} 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Urutkan sampel dan ambil titik tengahnya; satu angka raksasa di ujung sama sekali tidak menggeser nilai tengah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada sampel 5 angka Cauchy {−1, 0, 0,5, 2, 50.000}, rata-ratanya meledak ke 10.000,3 sementara mediannya tetap tenang di 0,5! Latihan: sebutkan satu data dunia nyata (misal pendapatan tahunan) di mana median jauh lebih informatif daripada rata-rata.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hukum besar tanpa varian berhingga dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar konseptual statistik robust.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa rata-rata contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Buku 14 (Statistik Urutan) dengan LLN. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tetap memakai rata-rata sampel saat memodelkan fenomena berekor berat tanpa memeriksa eksistensi E[|X|].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa rata-rata contoh</h3></summary>
+  <summary><h3>E. Ringkasan Batas Berlakunya Hukum Bilangan Besar</h3></summary>
 
+  <p><strong>Catatan:</strong> Menutup Bab 7 dengan satu aturan emas sederhana untuk seluruh kasus i.i.d.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa rata-rata contoh secara tepat dalam rangkaian hukum besar tanpa varian berhingga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa rata-rata contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyimpulkan syarat wajib dan cukup E[|X₁|] < ∞ untuk SLLN beserta contoh perbatasan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa rata-rata contoh dalam hukum besar tanpa varian berhingga</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dimensi hitung terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pengecekan E[|X|] < ∞ sebelum memakai LLN.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa rata-rata contoh sebagaimana dirumuskan pakem cabang Probabilitas: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Unsur istilah yang menyusunnya (latihan memeriksa rata-rata contoh) diurai lebih dulu, sebab kekeliruan pada hukum besar tanpa varian berhingga umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SLLN Kolmogorov berlaku ⇔ E[|X₁|] < ∞.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa rata-rata contoh diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa rata-rata contoh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa selalu apakah E[|X₁|] berhingga; bila tak berhingga, jangan mengharapkan X̄_n stabil di suatu titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa rata-rata contoh dari awal sampai akhir: rumusan soal, penerapan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF pada latihan memeriksa rata-rata contoh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa rata-rata contoh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa rata-rata contoh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada distribusi Pareto α = 1,2, mean ada (μ = 6) sehingga SLLN tetap berlaku; pada α = 1,0, mean tak ada sehingga SLLN gagal. Latihan: tentukan nasib SLLN pada X ~ 1/U dengan U ~ Uniform(0, 1) (gagal karena ∫_0^1 u⁻¹ du = ∞!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum besar tanpa varian berhingga. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup blok teori &amp; bukti (Bab 1–7) dan membuka blok kekonvergenan &amp; ketelitian (Bab 8–12).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa rata-rata contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa rata-rata contoh sebagai bahan mentahnya.</p>
+  <p>Menyiapkan dasar teori bagi Bab 8 (kekonvergenan rata-rata contoh). Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa banyak ulangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian hukum besar tanpa varian berhingga. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa banyak ulangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam hukum besar tanpa varian berhingga</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; kerangka kerja terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa banyak ulangan dipahami mengikuti pakem cabang Probabilitas — permutasi urutan berarti lawan kombinasi tanpa pengembalian. Istilah penyusunnya — memeriksa banyak ulangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum besar tanpa varian berhingga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa banyak ulangan bertumpu pada pakem cabang ini: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa banyak ulangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum besar tanpa varian berhingga diambil kasus yang memuat memeriksa banyak ulangan, lalu memeriksa banyak ulangan dikerjakan mengikuti pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa banyak ulangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa banyak ulangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum besar tanpa varian berhingga. Ruang subbab sebelumnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa rata-rata contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum besar tanpa varian berhingga untuk dipakai pada bab berikutnya, "Kekonvergenan rata-rata contoh". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan hukum besar tanpa varian berhingga dengan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira E[|X|] < ∞ otomatis terpenuhi untuk semua distribusi simetris di sekitar 0 (Cauchy simetris di 0 namun E[|X|] = ∞!).</p>
 
   </details>
 
@@ -1726,226 +1209,165 @@
 <details>
 <summary><h2>Bab 8: Kekonvergenan rata-rata contoh</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kekonvergenan rata-rata contoh sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 8 (<em>Kekonvergenan rata-rata contoh</em>) berfokus pada menelaah sifat tak bias, konvergensi varian sampel, CDF empiris, dan galat baku SE dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Sifat Tak Bias (Unbiasedness) dari X̄_n</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan sifat harapan Buku 07 ke konsep statistika utama: rata-rata sampel tepat menargetkan rata-rata populasi μ untuk setiap n.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kekonvergenan rata-rata contoh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan E[X̄_n] = μ dan membedakannya dari sifat asimptotik konsistensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kekonvergenan rata-rata contoh</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Tak bias = tepat di sasaran secara rata-rata untuk n = 1, 2, ...; konsisten = menyempit ke sasaran saat n → ∞.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Probabilitas — distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kekonvergenan rata-rata contoh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E[X̄_n] = μ untuk semua n ≥ 1 (selama μ ada).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu bedakan pertanyaan 'apakah rata-rata estimatornya tepat μ?' (tak bias) dari 'apakah peluang melesetnya menuju 0?' (konsisten).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kekonvergenan rata-rata contoh diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: satu pengamatan tunggal X₁ juga tak bias (E[X₁] = μ), tetapi sama sekali tidak konsisten karena variannya σ² tetap besar! Sebaliknya X̄_n tak bias sekaligus konsisten. Latihan: cek apakah estimator Y_n = X̄_n + 1/n tak bias atau hanya konsisten (bias 1/n → 0, konsisten!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kekonvergenan rata-rata contoh. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jembatan langsung menuju cabang Statistika (Pendugaan Parameter).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian kekonvergenan rata-rata contoh. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan kekonvergenan rata-rata contoh dengan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kekonvergenan rata-rata contoh. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kekonvergenan rata-rata contoh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kekonvergenan rata-rata contoh</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; kerangka kerja terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada kekonvergenan rata-rata contoh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kekonvergenan rata-rata contoh yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kekonvergenan rata-rata contoh. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 5B dengan sifat L² Buku 18 Bab 5B. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MGF turunan di nol memberi momen; jumlah bebas = produk MGF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyamakan sifat tak bias dengan konsistensi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Konvergensi Momen Sampel: Varian Sampel s_n² →^{a.s.} σ²</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperlihatkan bahwa LLN tidak hanya berlaku untuk rata-rata X̄_n, melainkan juga untuk rata-rata kuadrat (1/n)Σ X_i² dan varian sampel!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kekonvergenan rata-rata contoh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan s_n² →^{a.s.} σ² menggunakan SLLN pada X_i dan X_i² sekaligus CMT.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kekonvergenan rata-rata contoh</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Dekomposisi s_n² = [n/(n−1)]·[(1/n)Σ X_i² − X̄_n²]; syarat E[X²] < ∞.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kekonvergenan rata-rata contoh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika E[X₁²] < ∞, maka s_n² →^{a.s.} σ² dan s_n →^{a.s.} σ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terapkan SLLN ke rata-rata X_i² (→ E[X²]) dan ke X̄_n (→ μ); gabungkan dengan CMT x² dan √x.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: bila data memiliki σ = 2 (σ² = 4), seiring n membesar s_n² pasti mendekati 4 dan s_n mendekati 2 — inilah alasan kita sah mengganti σ tak diketahui dengan s_n di dalam CLT/t-Student! Latihan: tunjukkan bahwa momen sampel ke-3 (1/n)Σ X_i³ juga konvergen a.s. ke E[X³] bila E[|X|³] < ∞.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kekonvergenan rata-rata contoh. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan teoretis mengapa statistik t bekerja (Slutsky + LLN).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kekonvergenan rata-rata contoh. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kekonvergenan rata-rata contoh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kekonvergenan rata-rata contoh</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; kerangka kerja terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kekonvergenan rata-rata contoh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kekonvergenan rata-rata contoh yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kekonvergenan rata-rata contoh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengintegrasikan Buku 18 Bab 9 dengan Buku 19. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira faktor n/(n−1) mengubah limit asimptotik (n/(n−1) → 1 saat n → ∞).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa banyak ulangan</h3></summary>
+  <summary><h3>C. Konvergensi Frekuensi Empiris (Pratinjau Glivenko-Cantelli)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperkenalkan perluasan menawan dari satu titik p = P(X ≤ x) ke seluruh kurva CDF empiris F̂_n(x)!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian kekonvergenan rata-rata contoh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa banyak ulangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung CDF empiris F̂_n(x) dan memahami bahwa sup_x |F̂_n(x) − F(x)| →^{a.s.} 0.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam kekonvergenan rata-rata contoh</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>F̂_n(x) = (1/n) Σ I(X_i ≤ x); teorema fundamental statistika Glivenko-Cantelli.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak ulangan, dibaca persis dalam pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak ulangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kekonvergenan rata-rata contoh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk tiap x tetap, SLLN memberi F̂_n(x) →^{a.s.} F(x); Glivenko-Cantelli memperkuatnya menjadi seragam di seluruh ℝ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak ulangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak ulangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung proporsi data sampel yang ≤ x untuk membentuk kurva tangga empiris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kekonvergenan rata-rata contoh yang memuat memeriksa banyak ulangan: diketahui dan ditanyakan ditulis lebih dulu, pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat diterapkan pada memeriksa banyak ulangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak ulangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak ulangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: dari sampel 5 data {2, 4, 4, 7, 9}, F̂_5(4) = 3/5 = 0,60; saat n naik ke 10.000, seluruh kurva tangga F̂_n hampir berimpit sempurna dengan CDF populasi sejati F. Latihan: hitung F̂_5(1), F̂_5(6), dan F̂_5(10) untuk sampel tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kekonvergenan rata-rata contoh. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Satu subbab pengayaan yang memperjelas fondasi statistika nonparametrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kekonvergenan rata-rata contoh untuk dipakai pada bab berikutnya, "Pengaruh banyak pengamatan pada ketelitian". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan jarak Kolmogorov Buku 18 Bab 16A dengan SLLN. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira konvergensi titik per titik di tiap x otomatis berarti konvergensi seragam tanpa teorema tambahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menaksir Galat Rata-rata Sampel Melalui Galat Baku (SE)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan ukuran praktis penyimpangan khas X̄_n dari μ berupa SD(X̄_n) = σ / √n.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung estimasi SE = s_n / √n dan menggunakannya untuk menilai kestabilan rata-rata sampel.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>SE = σ / √n; perkiraan praktis SE ≈ s_n / √n.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk σ = 10: n = 25 ⇒ SE = 2; n = 100 ⇒ SE = 1; n = 400 ⇒ SE = 0,5.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan s_n dari sampel; bagi dengan √n untuk membaca ukuran fluktuasi khas rata-rata sampel.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika rata-rata sampel tinggi badan dari n = 100 siswa adalah 168 cm dengan s = 6 cm, maka SE = 6/10 = 0,6 cm (rata-rata sampel cukup stabil di sekitar 168 ± 1,2 cm). Latihan: hitung SE jika sampel ditambah menjadi n = 900 siswa (0,2 cm).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menghubungkan teori varian ke pelaporan ilmiah standar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembahasan Bab 9 (pengaruh banyak pengamatan). Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan simpangan baku data s (6 cm, lebar sebaran siswa) dengan galat baku rata-rata SE (0,6 cm).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Sifat Baik Rata-rata Sampel</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup Bab 8 dengan daftar sifat unggulan X̄_n yang menjadikannya estimator paling populer.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum sifat tak bias, konsisten (WLLN &amp; SLLN), L²-konvergen, dan SE = σ/√n.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Empat sifat inti: E[X̄_n] = μ; Var(X̄_n) = σ²/n; X̄_n →^{a.s./P/L²} μ.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Semua sifat ini hanya mensyaratkan i.i.d. dan varian berhingga.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan empat sifat tersebut untuk mengecek apakah suatu statistik baru (misal rata-rata terpotong atau median) juga layak dipakai.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: meski X̄_n sangat efisien untuk Normal, pada data Cauchy ia kehilangan sifat tak bias maupun konsistensinya. Latihan: sebutkan syarat minimum agar X̄_n konsisten dalam peluang.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 8 sebelum fokus ke hukum akar kuadrat n di Bab 9.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menautkan langsung ke Bab 9 (pengaruh banyak pengamatan). Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semakin banyak data pasti menghilangkan bias sistematis alat ukur (bias alat tak pernah hilang oleh LLN!).</p>
 
   </details>
 
@@ -1954,223 +1376,165 @@
 <details>
 <summary><h2>Bab 9: Pengaruh banyak pengamatan pada ketelitian</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pengaruh banyak pengamatan pada ketelitian sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 9 (<em>Pengaruh banyak pengamatan pada ketelitian</em>) berfokus pada menjelaskan hukum pengurangan galat 1/√n, imbal hasil menurun, dan batas bias sistematis dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Hukum Pengurangan Galat 1/√n (Aturan 4× Lipat)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menanamkan intuisi kuantitatif terpenting dalam desain survei dan eksperimen: memangkas galat separuh menuntut 4× lipat data!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pengaruh banyak pengamatan pada ketelitian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung rasio ukuran sampel yang dibutuhkan untuk memperkecil margin galat ε sebesar faktor k.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pengaruh banyak pengamatan pada ketelitian</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>SE ∝ 1/√n ⇒ n ∝ 1/ε².</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Probabilitas — Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada pengaruh banyak pengamatan pada ketelitian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk memperkecil galat menjadi ε/k, jumlah pengamatan n harus dikalikan k².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kuadratkan faktor peningkatan ketelitian yang diinginkan untuk memperoleh pengali ukuran sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh banyak pengamatan pada ketelitian diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: jika survei 400 orang memberi margin galat ±5%, maka untuk memperoleh margin galat ±2,5% dibutuhkan 4 × 400 = 1.600 orang; untuk ±1% (5× lebih tajam) dibutuhkan 25 × 400 = 10.000 orang! Latihan: hitung ukuran sampel bila margin galat ingin diperkecil dari ±4% menjadi ±2%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh banyak pengamatan pada ketelitian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hukum skala fundamental di seluruh sains eksperimental.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian pengaruh banyak pengamatan pada ketelitian. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan pengaruh banyak pengamatan pada ketelitian dengan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pengaruh banyak pengamatan pada ketelitian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pengaruh banyak pengamatan pada ketelitian</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Probabilitas — PMF jumlah satu, harapan E(X) = jumlah x p(x). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh banyak pengamatan pada ketelitian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pengaruh banyak pengamatan pada ketelitian diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengaruh banyak pengamatan pada ketelitian. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan pengaruh banyak pengamatan pada ketelitian dengan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pengaruh banyak pengamatan pada ketelitian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pengaruh banyak pengamatan pada ketelitian</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh banyak pengamatan pada ketelitian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh banyak pengamatan pada ketelitian yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengaruh banyak pengamatan pada ketelitian. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan Bab 8D dan menjadi dasar Bab 16. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyangka menggandakan jumlah responden akan memotong margin galat tepat separuh.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>B. Imbal Hasil yang Menurun (Diminishing Returns) pada n Besar</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan mengapa menambah 100 sampel pertama jauh lebih berharga daripada menambah 100 sampel dari 10.000 ke 10.100.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pengaruh banyak pengamatan pada ketelitian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan penurunan SE saat n naik dari 10→110 vs. dari 10.000→10.100.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam pengaruh banyak pengamatan pada ketelitian</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Bentuk kurva cembung 1/√n yang sangat curam di awal lalu sangat landai di kanan.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh banyak pengamatan pada ketelitian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ΔSE ≈ −σ / (2 n^{3/2}) · Δn.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung persentase penurunan SE dari dua kenaikan ukuran sampel Δn yang sama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh banyak pengamatan pada ketelitian yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: dengan σ = 10, naik dari n = 25 (SE = 2,00) ke n = 100 (SE = 1,00) memangkas galat sebesar 1,00 unit hanya dengan +75 sampel! Namun naik dari n = 10.000 (SE = 0,10) ke n = 10.075 (SE = 0,0996) hanya memangkas 0,0004 unit! Latihan: bandingkan penurunan SE dari n = 100 ke n = 200 vs. n = 400 ke n = 500.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini pengaruh banyak pengamatan pada ketelitian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dasar ekonomika ukuran sampel optimal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa rata-rata contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan teori probabilitas dengan efisiensi biaya penelitian. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Terus memboroskan anggaran memperbesar sampel tanpa mempertimbangkan apakah tambahan ketelitian 0,01% masih bermakna secara praktis.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa rata-rata contoh</h3></summary>
+  <summary><h3>C. Ketelitian Proporsi pada Berbagai Nilai p</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperlihatkan mengapa margin galat paling lebar terjadi tepat di p = 0,5 dan menyempit di dekat p = 0 atau p = 1.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa rata-rata contoh secara tepat dalam rangkaian pengaruh banyak pengamatan pada ketelitian. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa rata-rata contoh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pengaruh banyak pengamatan pada ketelitian.</p>
+  <p>Menghitung SE(p̂) = √[p(1 − p)/n] untuk p = 0,5, p = 0,2, dan p = 0,05.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa rata-rata contoh dalam pengaruh banyak pengamatan pada ketelitian</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Fungsi p(1 − p) mencapai puncak 0,25 di p = 0,5.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa rata-rata contoh, dibaca persis dalam pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Istilah penyusunnya — latihan memeriksa rata-rata contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pengaruh banyak pengamatan pada ketelitian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>SE_maks = 0,5 / √n (terjadi saat p = 0,5).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa rata-rata contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa rata-rata contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan p = 0,5 saat p belum diketahui sebagai patokan aman ukuran sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pengaruh banyak pengamatan pada ketelitian yang memuat latihan memeriksa rata-rata contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF diterapkan pada latihan memeriksa rata-rata contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa rata-rata contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa rata-rata contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada n = 1.000, jika p = 0,50 maka SE = 0,0158; jika p = 0,10 maka SE = 0,0095; jika p = 0,01 maka SE = 0,0031. Latihan: hitung rasio SE saat p = 0,50 vs. p = 0,20 pada ukuran sampel n sama (1,25×).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pengaruh banyak pengamatan pada ketelitian. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Mencakup proporsi Bernoulli i.i.d.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa rata-rata contoh kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pengaruh banyak pengamatan pada ketelitian untuk dipakai pada bab berikutnya, "Tafsiran hukum besar". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 2B dengan desain survei nyata. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan margin galat maksimum p = 0,50 tanpa sadar bahwa kejadian sangat langka memiliki SE mutlak jauh lebih kecil (meski SE relatifnya besar!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Galat Acak vs. Galat Sistematis (Bias Pengukuran)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperingatkan batas paling keras dari LLN: memperbanyak pengamatan hanya membunuh galat acak, TIDAK PERNAH membunuh bias!</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan X̄_n → μ + b (b = bias alat/survei) dari X̄_n → μ.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Misal timbangan meleset +20 gram atau survei hanya mewawancarai responden yang antusias.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>MSE(X̄_n) = b² + σ²/n → b² (tidak menuju 0 bila b ≠ 0!).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi sumber bias terlebih dahulu (kalibrasi alat, sampling acak) sebelum memperbesar n.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila sebuah timbangan selalu membaca 0,5 kg terlalu berat (b = +0,5), menimbang benda yang sama 1.000.000 kali hanya membuat rata-ratanya sangat presisi di angka yang SALAH (m + 0,5 kg)! Latihan: hitung MSE bila b = 0,5, σ = 1, dan n = 100 vs. n = 10.000 (keduanya didominasi b² = 0,25!).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pelajaran etika dan kualitas data terpenting dalam riset kuantitatif.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar analisis Bab 18 (pengukuran berulang alat). Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meyakini 'big data' otomatis bebas bias karena jumlah barisnya jutaan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Perhitungan Cepat Ukuran Sampel</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup Bab 9 dengan perbandingan ringkas jumlah n pada beberapa nilai target SE dan margin galat.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membaca cepat berapa n yang dibutuhkan dari target ketelitian praktis.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tabel n untuk SE = 0,5; 0,2; 0,1; 0,05 pada σ = 1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n = (σ / SE)².</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi σ dengan target SE lalu kuadratkan untuk mendapatkan ukuran sampel langsung.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila σ = 1, target SE = 0,1 → n = 100; target SE = 0,05 → n = 400; target SE = 0,02 → n = 2.500. Latihan: hitung n untuk target SE = 0,25 ketika σ = 3 (hasil 144).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 9 sebelum tafsiran filosofis/praktis Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menautkan langsung ke Bab 16 (menaksir banyak ulangan yang perlu). Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengkuadratkan (σ / SE) sehingga ukuran sampel terlalu kecil.</p>
 
   </details>
 
@@ -2179,269 +1543,165 @@
 <details>
 <summary><h2>Bab 10: Tafsiran hukum besar</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran hukum besar sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 10 (<em>Tafsiran hukum besar</em>) berfokus pada menafsirkan LLN bagi definisi peluang frekuentis, bisnis asuransi, dan hal di luar jangkauannya dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Tafsiran Frekuentis Peluang Melalui LLN</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan kembali definisi peluang sebagai frekuensi jangka panjang dengan bukti matematis SLLN.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian tafsiran hukum besar. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hukum besar.</p>
+  <p>Menjelaskan mengapa rasio kemunculan peristiwa A dalam n ulangan independen konvergen ke P(A).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam tafsiran hukum besar</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Indikator I_i = I(A terjadi di percobaan ke-i); penerapan SLLN pada I_i.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Probabilitas — Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hukum besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>N_n(A) / n = (1/n) Σ_{i=1}^n I_i →^{a.s.} E[I_1] = P(A).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Terjemahkan setiap peristiwa berpeluang p menjadi peubah indikator 0/1 lalu terapkan SLLN.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran hukum besar diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: peluang jumlah dua dadu sama dengan 7 adalah 6/36 = 1/6 ≈ 0,1667; SLLN membuktikan secara tegas bahwa proporsi keluarnya jumlah 7 dalam jutaan lemparan akan benar-benar menetap di 1/6. Latihan: tuliskan tafsiran frekuentis untuk peluang tepat 2 Angka dalam 3 lempar koin adil (3/8).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hukum besar. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menghubungkan definisi aksiomatik Kolmogorov dengan pengamatan laboratorium nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian tafsiran hukum besar. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan tafsiran hukum besar dengan pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyatukan Buku 01 (aksioma peluang) dengan Buku 19. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira frekuensi relatif 50% pada n = 10 membuktikan peluang sejati tepat 0,50.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Menjelaskan Stabilitas Pendapatan Bisnis dan Asuransi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerjemahkan rumus LLN menjadi alasan ekonomis mengapa portofolio besar lebih aman daripada taruhan tunggal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tafsiran hukum besar. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hukum besar.</p>
+  <p>Menghitung bagaimana koefisien variasi rata-rata CV(X̄_n) = CV(X) / √n menyusut saat bisnis diperluas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tafsiran hukum besar</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; kerangka kerja terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Risiko relatif menyusut sebesar 1/√n ketika unit independen digabung.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tafsiran hukum besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>CV(X̄_n) = (σ / √n) / μ = CV(X) / √n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan CV satu proyek tunggal dengan CV rata-rata 100 proyek independen sejenis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hukum besar yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: satu gerai ritel memiliki laba rata-rata Rp50 juta/bulan dengan SD Rp25 juta (CV = 50% — sangat berisiko). Jaringan 25 gerai independen memiliki rata-rata laba per gerai Rp50 juta dengan SD Rp5 juta (CV hanya 10%!). Latihan: hitung berapa gerai independen agar CV turun menjadi 5% (100 gerai).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hukum besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Asumsi independensi antar unit (mengabaikan resesi ekonomi serentak).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian tafsiran hukum besar. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hukum besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam tafsiran hukum besar</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran hukum besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hukum besar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PMF jumlah satu, harapan E(X) = jumlah x p(x); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tafsiran hukum besar. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hukum besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tafsiran hukum besar</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; kerangka kerja terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran hukum besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hukum besar yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hukum besar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa rata-rata contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memeriksa rata-rata contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa rata-rata contoh secara tepat dalam rangkaian tafsiran hukum besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa rata-rata contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa rata-rata contoh dalam tafsiran hukum besar</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa rata-rata contoh, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa rata-rata contoh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hukum besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa rata-rata contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa rata-rata contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hukum besar yang memuat latihan memeriksa rata-rata contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF diterapkan pada latihan memeriksa rata-rata contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa rata-rata contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa rata-rata contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hukum besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa rata-rata contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa banyak ulangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian tafsiran hukum besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa banyak ulangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam tafsiran hukum besar</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak ulangan, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak ulangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hukum besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak ulangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak ulangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hukum besar yang memuat memeriksa banyak ulangan: diketahui dan ditanyakan ditulis lebih dulu, pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi diterapkan pada memeriksa banyak ulangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak ulangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak ulangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hukum besar. Ruang subbab sebelumnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa rata-rata contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran hukum besar untuk dipakai pada bab berikutnya, "Tabel perbandingan dua hukum". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Buku 07 Bab 16 dan Buku 08 Bab 15 dengan tafsiran LLN. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa banyak ulangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan korelasi sistemik antar gerai/polis saat memproyeksikan penurunan risiko.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Keterkaitan LLN dengan Taksiran Rata-rata Hidup dan Aktuaria</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan mengapa tabel harapan hidup sangat akurat untuk populasi jutaan orang namun tidak bisa meramal umur satu individu.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan prediksi agregat populasi (stabil oleh LLN) dari prediksi satu individu (tetap acak penuh).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Variabilitas individual σ tetap sama besar meski n membesar.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>LLN hanya meredam fluktuasi rata-rata X̄_n, tidak meredam fluktuasi satu orang X_i.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu jelaskan apakah angka ramalan ditujukan untuk rata-rata kelompok besar atau satu kasus perorangan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: mengetahui harapan hidup rata-rata kelompok tertentu adalah 74 tahun memungkinkan dana pensiun menghitung anggaran jutaan peserta dengan presisi sangat tinggi, tetapi tidak berarti satu peserta tertentu pasti hidup tepat 74 tahun. Latihan: jelaskan fenomena serupa pada klaim garansi produk elektronik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Literasi risiko untuk pengambil kebijakan dan masyarakat umum.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperjelas kembali makna E[X] Buku 07 Bab 5B. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menilai ramalan aktuaria 'gagal' hanya karena satu individu menyimpang jauh dari rata-rata.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Apa yang Tidak Dijanjikan oleh Hukum Bilangan Besar?</h3></summary>
+
+  <p><strong>Catatan:</strong> Membatasi ekspektasi berlebihan dengan mendaftar tiga hal yang berada di luar jangkauan LLN.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan apa yang dijamin LLN (rata-rata → μ) dari yang tidak dijamin (jumlah absolut, bentuk distribusi, penghapusan bias).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>1. |S_n − nμ| tidak menuju 0 (justru membesar ~√n!); 2. tidak menyebut bentuk kurva galat (tugas CLT); 3. tidak menghapus bias sistematis.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>SD(S_n − nμ) = √n · σ → ∞ saat n → ∞.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa selalu apakah sebuah klaim sedang membicarakan rata-rata (S_n/n) atau jumlah total absolut (S_n).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dalam 100 lemparan koin, SD jumlah Angka adalah 5; dalam 10.000 lemparan, SD jumlah Angka justru membesar 10× menjadi 50 — sementara proporsinya menyusut dari 0,05 menjadi 0,005! Latihan: hitung SD jumlah dan SD proporsi untuk n = 1.000.000 lemparan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pencegahan salah tafsir paling umum terhadap LLN.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan daftar kesalahan umum Bab 12 dan transisi CLT Buku 20. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semakin banyak melempar koin maka selisih absolut |Angka − Gambar| pasti makin dekat ke nol.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Bahasa Sederhana Hukum Bilangan Besar</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup Bab 10 dengan satu kalimat tafsiran yang jernih dan bebas ambiguitas matematis.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyampaikan makna LLN kepada pembaca non-teknis tanpa kehilangan ketepatan ilmiah.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kalimat baku: 'Pada percobaan independen berulang yang memiliki rata-rata sejati, proporsi dan rata-rata sampel cenderung menempel makin rapat pada nilai sejatinya seiring bertambahnya pengamatan.'</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ciri wajib kalimat: sebut 'independen', 'rata-rata/proporsi', dan 'cenderung makin dekat' (bukan 'pasti tepat').</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji setiap kalimat penjelasan populer terhadap tiga ciri wajib di atas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kalimat 'jika saya sudah kalah 10 kali, pasti sebentar lagi menang' salah besar; kalimat yang benar adalah 'pengaruh 10 kekalahan awal itu akan makin terencerkan jika ribuan percobaan independen berikutnya berlangsung normal'. Latihan: koreksi dua kalimat populer yang keliru tentang hukum rata-rata.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penutup Bab 10 sebelum tabel perbandingan Bab 11.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menautkan langsung ke Bab 11–12. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan LLN menjadi 'semua kejadian pasti kembali seimbang dalam waktu dekat'.</p>
 
   </details>
 
@@ -2450,227 +1710,165 @@
 <details>
 <summary><h2>Bab 11: Tabel perbandingan dua hukum</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui kolom hukum; Kolom syarat dan kesimpulan; Contoh pengisian; Memeriksa kekuatan kesimpulan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel perbandingan dua hukum sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 11 (<em>Tabel perbandingan dua hukum</em>) berfokus pada merangkum perbandingan WLLN vs. SLLN, syarat momen, penghematan sampel, dan daftar periksa dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Kolom hukum</h3></summary>
+  <summary><h3>A. Tabel Perbandingan Komprehensif WLLN vs. SLLN</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyandingkan seluruh atribut penting Hukum Lemah dan Hukum Kuat dalam satu tabel acuan bersih.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom hukum secara tepat dalam rangkaian tabel perbandingan dua hukum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom hukum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan simbol, kuantor, syarat cukup, syarat perlu, bukti standar, dan implikasi antara WLLN dan SLLN.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom hukum dalam tabel perbandingan dua hukum</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Kolom: Aspek, Hukum Lemah (WLLN), Hukum Kuat (SLLN).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom hukum sebagaimana dirumuskan pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Pembaca dikenalkan pada kosakata pokoknya — kolom hukum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan dua hukum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>WLLN: lim P(|X̄_n − μ|>ε)=0; SLLN: P(lim X̄_n=μ)=1; SLLN ⇒ WLLN.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom hukum diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom hukum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan tabel ini untuk menjawab cepat soal perbandingan teoretis maupun konseptual.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom hukum dari awal sampai akhir: rumusan soal, penerapan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang pada kolom hukum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom hukum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom hukum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk alat bukti S1, WLLN cukup memakai Chebyshev (3 baris, butuh σ² < ∞), sedangkan SLLN memakai momen keempat + Borel-Cantelli (butuh E[X⁴] < ∞) atau pemotongan Kolmogorov (cukup E[|X|] < ∞). Latihan: sebutkan satu kondisi i.i.d. di mana WLLN berlaku namun SLLN gagal (Bab 4D).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel perbandingan dua hukum. Ruang subbab berikutnya ("Kolom syarat dan kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rangkuman referensi dari Bab 2–7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom hukum meletakkan bekal bagi seluruh rangkaian tabel perbandingan dua hukum. Ke depan, hasilnya diteruskan ke "Kolom syarat dan kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom hukum sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom syarat dan kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom syarat dan kesimpulan secara tepat dalam rangkaian tabel perbandingan dua hukum. Pada akhir subbab, pembaca sanggup membedakan kolom syarat dari kesimpulan dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel perbandingan dua hukum.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom syarat dalam tabel perbandingan dua hukum</li>
-    <li>Pokok kesimpulan pada subbab ini</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom syarat dan kesimpulan dipahami mengikuti pakem cabang Probabilitas — PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Pembaca dikenalkan pada kosakata pokoknya — kolom syarat; kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan dua hukum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom syarat dan kesimpulan bertumpu pada pakem cabang ini: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom syarat dan kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan dua hukum diambil kasus yang memuat kolom syarat, lalu kolom syarat dan kesimpulan dikerjakan mengikuti pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom syarat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom syarat dan kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel perbandingan dua hukum. Ruang subbab sebelumnya ("Kolom hukum") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom hukum" sebagai bekal masuk; tanpa bekal itu, kolom syarat dan kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan tabel perbandingan dua hukum dengan pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi rujukan saku utama seluruh Buku 19. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada kolom syarat dan kesimpulan, kekeliruan khas pembaca adalah tertukar antara kolom syarat dan kesimpulan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tertukar posisi kuantor 'lim' dan 'P' di antara kedua baris tabel.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>B. Tabel Perbandingan Syarat Momen dan Alat Bukti</h3></summary>
 
+  <p><strong>Catatan:</strong> Merangkum empat kombinasi syarat momen (E[|X|], σ², E[X⁴], tanpa E[|X|]) beserta metode buktinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel perbandingan dua hukum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menentukan metode pembuktian paling sederhana yang cocok untuk distribusi tertentu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel perbandingan dua hukum</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>E[X⁴] < ∞ (momen ke-4 + Borel-Cantelli); σ² < ∞ (Chebyshev); E[|X|] < ∞ (Khinchin CF / Kolmogorov); E[|X|] = ∞ (gagal SLLN).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Probabilitas: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan dua hukum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Semakin tinggi momen yang tersedia, semakin sederhana bukti yang dapat dipakai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa momen tertinggi yang mudah dihitung dari distribusi di soal sebelum memilih jalur pembuktian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk distribusi terbatas seperti Bernoulli atau Uniform(0, 1), semua momen ada sehingga baik Chebyshev maupun momen ke-4 bekerja mulus. Untuk t-Student(df = 2), hanya E[|X|] < ∞ yang ada sehingga wajib memakai Khinchin/Kolmogorov. Latihan: pilih alat bukti terpendek untuk membuktikan WLLN pada Eksponensial(λ).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan dua hukum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom syarat dan kesimpulan") dan subbab berikutnya ("Memeriksa kekuatan kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan pemilihan metode bukti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom syarat dan kesimpulan" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kekuatan kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa kekuatan kesimpulan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kekuatan kesimpulan secara tepat dalam rangkaian tabel perbandingan dua hukum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kekuatan kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kekuatan kesimpulan dalam tabel perbandingan dua hukum</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; kerangka kerja terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kekuatan kesimpulan dipahami mengikuti pakem cabang Probabilitas — paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kekuatan kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel perbandingan dua hukum, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kekuatan kesimpulan bertumpu pada pakem cabang ini: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kekuatan kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel perbandingan dua hukum diambil kasus yang memuat memeriksa kekuatan kesimpulan, lalu memeriksa kekuatan kesimpulan dikerjakan mengikuti pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kekuatan kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kekuatan kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel perbandingan dua hukum. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa kekuatan kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan tabel perbandingan dua hukum dengan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa banyak ulangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian tabel perbandingan dua hukum. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa banyak ulangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam tabel perbandingan dua hukum</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak ulangan, dibaca persis dalam pakem cabang Probabilitas: Bayes: posterior sebanding likelihood kali prior; prior rendah menang. Istilah penyusunnya — memeriksa banyak ulangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel perbandingan dua hukum. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak ulangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak ulangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel perbandingan dua hukum yang memuat memeriksa banyak ulangan: diketahui dan ditanyakan ditulis lebih dulu, pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil diterapkan pada memeriksa banyak ulangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak ulangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak ulangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel perbandingan dua hukum dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kekuatan kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kekuatan kesimpulan" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel perbandingan dua hukum untuk dipakai pada bab berikutnya, "Kesalahan umum hukum besar". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 5–7. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa banyak ulangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba memakai bukti momen keempat pada distribusi t_3 yang momen keempatnya tidak berhingga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Tabel Perbandingan Laju Penurunan Ukuran Sampel</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghimpun angka batas Chebyshev vs. Normal (CLT) untuk berbagai kombinasi ε dan α.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan secara langsung biaya ukuran sampel n_Chebyshev vs. n_CLT.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kolom: α (10%, 5%, 1%), pengali Chebyshev (1/α), pengali CLT (z_{α/2}²).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rasio penghematan n_Cheb / n_CLT: pada α = 10% (10 vs. 2,71 ≈ 3,7×); α = 5% (20 vs. 3,84 ≈ 5,2×); α = 1% (100 vs. 6,63 ≈ 15,1×).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan faktor pengali tersebut untuk memperkirakan seberapa besar penghematan sampel bila distribusi cukup dekat dengan Normal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada α = 1%, batas Chebyshev menuntut 15× lebih banyak data dibanding CLT karena ekor Normal meluruh sangat cepat e^{−z²/2}! Latihan: hitung rasio penghematan n_Cheb / n_CLT untuk α = 0,05 ketika σ = 2 dan ε = 0,4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jembatan perbandingan langsung menuju Buku 20 (CLT).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan Bab 5E dan Bab 16. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira batas Chebyshev dan CLT memiliki rasio pengali tetap 5× untuk semua nilai α.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Tabel Kasus Khusus Distribusi Populer</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan status LLN dan rumus batas Chebyshev untuk lima distribusi paling sering dipakai (Bernoulli, Poisson, Exp, Uniform, Cauchy).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengakses μ, σ², dan status WLLN/SLLN kelima distribusi dalam satu pandangan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Bernoulli(p), Poisson(λ), Eksponensial(λ), Uniform(a, b), dan Cauchy(0, 1).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Empat distribusi pertama lulus WLLN &amp; SLLN penuh; Cauchy gagal total pada keduanya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek keberadaan μ dan σ² dari baris distribusi sebelum menghitung batas ukuran sampel.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk Poisson(λ), μ = λ dan σ² = λ, sehingga batas Chebyshev menjadi P(|X̄_n − λ| > ε) ≤ λ/(nε²). Latihan: tuliskan batas Chebyshev khusus untuk Uniform(0, 10) (σ² = 100/12 ≈ 8,33).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Referensi cepat untuk latihan Bab 13–14.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Buku 07–13 dengan Buku 19. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus σ² = 1/λ alih-alih 1/λ² pada Eksponensial(λ) (terbalik dengan mean!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar Periksa Penerapan LLN di Soal Nyata</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyediakan 4 cek cepat sebelum menyimpulkan rata-rata sampel akan mendekati μ.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi asumsi i.i.d., eksistensi E[|X|], ketiadaan bias alat, dan apakah target adalah rata-rata bukan jumlah.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Empat cek: (1) bebas &amp; identik; (2) E[|X|] < ∞; (3) bebas bias sistematis; (4) target = X̄_n (bukan S_n).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kegagalan satu saja dari keempat cek dapat membuat kesimpulan LLN meleset jauh.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Baca ulang keempat cek pada setiap soal cerita di Bab 15 dan Bab 18.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada data pengamatan hujan harian berurutan, cek (1) perlu dicermati karena musim dan hari berurutan tidak sepenuhnya bebas. Latihan: gunakan 4 cek untuk mengevaluasi rencana pengambilan sampel 500 ulasan bintang di situs belanja daring.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 11 tepat sebelum daftar kesalahan umum Bab 12.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pengaman sebelum Bab 12–16. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyimpulkan 'pasti berlaku LLN karena n = 1.000' tanpa memeriksa bias dan ketergantungan.</p>
 
   </details>
 
@@ -2679,232 +1877,165 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum hukum besar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui menganggap menjamin hasil pasti; Salah memakai untuk peubah bergantung kuat; Lupa syarat; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum hukum besar sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 12 (<em>Kesalahan umum hukum besar</em>) berfokus pada mencegah kesalahan klasik seperti kesalahan penjudi, bias data besar, dan Cauchy dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Menganggap menjamin hasil pasti</h3></summary>
+  <summary><h3>A. Jebakan Kesalahan Penjudi (Gambler's Fallacy)</h3></summary>
 
+  <p><strong>Catatan:</strong> Meluruskan keyakinan salah bahwa koin atau dadu punya 'memori' untuk membalas rentetan hasil sebelumnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganggap menjamin hasil pasti secara tepat dalam rangkaian kesalahan umum hukum besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menganggap menjamin hasil pasti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membantah klaim 'sudah 7 kali merah, berikutnya pasti hitam' memakai sifat independensi dan pengenceran LLN.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganggap menjamin hasil pasti dalam kesalahan umum hukum besar</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dimensi hitung terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Distingsi tegas antara independensi satu percobaan ke percobaan berikutnya vs. rasio jangka panjang.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganggap menjamin hasil pasti, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — menganggap menjamin hasil pasti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum hukum besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(A_{n+1} | A_1, ..., A_n) = P(A_{n+1}) tetap sama persis pada percobaan i.i.d.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganggap menjamin hasil pasti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganggap menjamin hasil pasti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jelaskan selalu bagaimana penyimpangan awal +7 dinetralkan oleh pembagian n yang makin besar, bukan oleh pembalikan peluang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum hukum besar yang memuat menganggap menjamin hasil pasti: diketahui dan ditanyakan ditulis lebih dulu, pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 diterapkan pada menganggap menjamin hasil pasti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganggap menjamin hasil pasti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganggap menjamin hasil pasti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada rolet Eropa adil (merah 18/37), setelah 10 kali merah berturut-turut, peluang hitam pada putaran ke-11 tetap tepat 18/37 ≈ 48,65% — sama sekali tidak naik! Latihan: hitung rasio total merah jika setelah 10 merah awal terjadi 1.000 putaran normal (~486 merah → 496/1010 ≈ 49,1%).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum hukum besar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah memakai untuk peubah bergantung kuat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peringatan utama literasi probabilitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menganggap menjamin hasil pasti meletakkan bekal bagi seluruh rangkaian kesalahan umum hukum besar. Ke depan, hasilnya diteruskan ke "Salah memakai untuk peubah bergantung kuat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengacu kembali ke Bab 1C dan Buku 06. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira LLN memaksa hasil jangka pendek segera berbalik arah menyeimbangkan diri.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Salah memakai untuk peubah bergantung kuat</h3></summary>
+  <summary><h3>B. Mengira Selisih Absolut |S_n − nμ| Mengecil ke Nol</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengoreksi kebingungan paling umum antara jumlah total S_n dan rata-rata sampel S_n/n.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memakai untuk peubah bergantung kuat secara tepat dalam rangkaian kesalahan umum hukum besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah memakai untuk peubah bergantung kuat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membandingkan laju pertumbuhan SD(S_n − nμ) = σ√n (tumbuh!) vs. SD(S_n/n − μ) = σ/√n (menyusut!).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah memakai untuk peubah bergantung kuat dalam kesalahan umum hukum besar</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; kerangka kerja terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>S_n/n → μ sementara S_n − nμ justru berfluktuasi makin lebar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah memakai untuk peubah bergantung kuat, dibaca persis dalam pakem cabang Probabilitas: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Unsur istilah yang menyusunnya (salah memakai untuk peubah bergantung kuat) diurai lebih dulu, sebab kekeliruan pada kesalahan umum hukum besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Var(S_n − nμ) = n σ² → ∞, sedangkan Var(S_n/n − μ) = σ² / n → 0.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PMF jumlah satu, harapan E(X) = jumlah x p(x). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah memakai untuk peubah bergantung kuat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah memakai untuk peubah bergantung kuat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Setiap kali membaca soal tentang penyimpangan, periksa apakah yang ditanya selisih rata-rata (dibagi n) atau selisih jumlah total.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum hukum besar yang memuat salah memakai untuk peubah bergantung kuat: diketahui dan ditanyakan ditulis lebih dulu, pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas diterapkan pada salah memakai untuk peubah bergantung kuat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah memakai untuk peubah bergantung kuat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah memakai untuk peubah bergantung kuat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada lempar koin adil, selisih |Angka − Gambar| biasanya sekitar √n: untuk n = 100 sekitar 10, untuk n = 10.000 sekitar 100! Jadi selisih absolut justru makin BESAR sementara persentasenya (10/100 = 10% vs. 100/10.000 = 1%) makin KECIL. Latihan: hitung SD selisih |Angka − n/2| untuk n = 400 vs. n = 40.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum hukum besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganggap menjamin hasil pasti") dan subbab berikutnya ("Lupa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Titik pembeda paling penting antara LLN dan gerak acak (random walk).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganggap menjamin hasil pasti" sebagai bekal masuk; tanpa bekal itu, salah memakai untuk peubah bergantung kuat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengacu kembali ke Bab 10D. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah memakai untuk peubah bergantung kuat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PMF jumlah satu, harapan E(X) = jumlah x p(x)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira dalam 10.000 lemparan koin selisih jumlah Angka dan Gambar hampir pasti ≤ 2.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Lupa syarat</h3></summary>
+  <summary><h3>C. Menganggap LLN Menghapus Bias Pengukuran atau Sampel</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperingatkan bahaya 'presisi tinggi pada angka yang salah' akibat sampel tak representatif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa syarat secara tepat dalam rangkaian kesalahan umum hukum besar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa syarat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung MSE akhir = b² + σ²/n dan menunjukkan suku bias b² tak pernah turun saat n membesar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa syarat dalam kesalahan umum hukum besar</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dimensi hitung terkait: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Contoh timbangan tak terkalibrasi dan survei online sukarela.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa syarat, dibaca persis dalam pakem cabang Probabilitas: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Pembaca dikenalkan pada kosakata pokoknya — lupa syarat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum hukum besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Saat n → ∞, X̄_n → μ + b (bukan μ!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa syarat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa syarat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu perbaiki sumber bias desain pengumpulan data sebelum menambah anggaran ukuran sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum hukum besar yang memuat lupa syarat: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian diterapkan pada lupa syarat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa syarat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa syarat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada survei pemilu terkenal tahun 1936 (Literary Digest), sampel 2,4 juta orang tetap gagal total karena bias daftar responden! Menambah ukuran sampel hanya memperkokoh kesalahan. Latihan: hitung MSE bila b = 2, σ = 4, dan n = 100 vs. n = 10.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum hukum besar. Ruang subbab sebelumnya ("Salah memakai untuk peubah bergantung kuat") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peringatan fundamental statistika dan ilmu data.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memakai untuk peubah bergantung kuat" sebagai bekal masuk; tanpa bekal itu, lupa syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengacu kembali ke Bab 9D. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lupa syarat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MGF turunan di nol memberi momen; jumlah bebas = produk MGF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira 'n = 1 juta pasti benar' meskipun data diambil dari populasi yang salah.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Menerapkan LLN pada Distribusi Tanpa Mean (Cauchy)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengingatkan bahwa asumsi E[|X|] < ∞ tidak boleh dilewati pada data berekor sangat berat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum hukum besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenali ciri kegagalan LLN ketika rata-rata terus melompat tak menentu saat simulasi diperpanjang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum hukum besar</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; kerangka kerja terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Uji visual grafik X̄_n vs. n; rujukan ulang stabilitas Cauchy.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum hukum besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tanpa E[|X|] < ∞, tidak ada konstanta c sehingga X̄_n →^{a.s.} c.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan median atau rata-rata terpotong (trimmed mean) jika data menunjukkan outlier ekstrem tak terkendali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum hukum besar yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: jika seorang analis mencoba menghitung rata-rata sampel dari 10.000 rasio Z₁/Z₂ (dua Normal baku bebas → Cauchy!), hasilnya tidak akan pernah stabil di 0. Latihan: jelaskan mengapa rasio dua Normal baku independen gagal memenuhi LLN.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum hukum besar. Ruang subbab sebelumnya ("Lupa syarat") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menegaskan ulang Bab 7B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa syarat" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengacu kembali ke Bab 6–7. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada cara memperbaiki ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Terus memperbesar simulasi Cauchy sambil mengira 'mungkin baru stabil di n = 100 juta'.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Salah Memakai Hukum Bilangan Besar untuk Sampel Kecil</h3></summary>
 
+  <p><strong>Catatan:</strong> Menegaskan bahwa LLN adalah teorema asimptotik (n → ∞), bukan jaminan bahwa n = 15 sudah cukup stabil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum hukum besar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung SE = σ/√n pada sampel kecil untuk menunjukkan betapa lebarnya fluktuasi aktual.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum hukum besar</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; dimensi hitung terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Kesalahan 'law of small numbers' (Tversky &amp; Kahneman); fluktuasi besar di klinik/sekolah kecil.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kesalahan umum hukum besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada n kecil, SE = σ/√n masih sangat besar dibanding σ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu hitung SE = σ/√n sebelum menarik kesimpulan dari sampel n < 30.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum hukum besar yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sebuah desa kecil dengan 50 penduduk jauh lebih mudah mencatat persentase kelahiran bayi laki-laki 64% dibanding kota besar 500.000 penduduk (di mana SE ≈ 0,07% saja!). Latihan: bandingkan SE proporsi 0,5 pada desa n = 50 vs. kota n = 50.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum hukum besar. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 12 tepat sebelum latihan Bab 13–14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum hukum besar untuk dipakai pada bab berikutnya, "Latihan rata-rata contoh". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Buku 06 (Paradoks) dengan LLN. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira sampel n = 10 dari sebuah mesin sudah pasti mencerminkan rata-rata sejati jangka panjangnya.</p>
 
   </details>
 
@@ -2913,272 +2044,165 @@
 <details>
 <summary><h2>Bab 13: Latihan rata-rata contoh</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui soal koin; Soal pengukuran; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan rata-rata contoh sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 13 (<em>Latihan rata-rata contoh</em>) berfokus pada melatih perhitungan SE, batas Chebyshev, korelasi seragam, dan konvergensi momen sampel dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Soal koin</h3></summary>
+  <summary><h3>A. Latihan Menghitung E[X̄_n], Var(X̄_n), dan SD(X̄_n)</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih otomatisasi ketiga rumus dasar rata-rata sampel untuk berbagai distribusi (Diskrit dan Kontinu).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal koin secara tepat dalam rangkaian latihan rata-rata contoh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal koin — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung pusat dan lebar sebaran X̄_n untuk n = 16, 100, dan 400.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal koin dalam latihan rata-rata contoh</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dimensi hitung terkait: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>E[X̄_n] = μ; Var(X̄_n) = σ²/n; SD(X̄_n) = σ/√n.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal koin, dibaca persis dalam pakem cabang Probabilitas: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Unsur istilah yang menyusunnya (soal koin) diurai lebih dulu, sebab kekeliruan pada latihan rata-rata contoh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gunakan σ² asli satu pengamatan lalu bagi dengan n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal koin.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal koin, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung μ dan σ² dari satu peubah terlebih dahulu; kemudian skalakan ke ukuran sampel n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan rata-rata contoh yang memuat soal koin: diketahui dan ditanyakan ditulis lebih dulu, pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF diterapkan pada soal koin baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal koin diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal koin, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh terbimbing: untuk X_i ~ Eksponensial(0,5) (μ = 2, σ² = 4, σ = 2): pada n = 16, E = 2, Var = 0,25, SD = 0,5; pada n = 100, E = 2, Var = 0,04, SD = 0,2; pada n = 400, SD = 0,1. Latihan mandiri: ulangi untuk X_i ~ Poisson(9) pada n = 9 dan n = 81.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan rata-rata contoh dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal pengukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dasar perhitungan seluruh soal LLN dan CLT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal koin meletakkan bekal bagi seluruh rangkaian latihan rata-rata contoh. Ke depan, hasilnya diteruskan ke "Soal pengukuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan Bab 5B dan Bab 8D. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal koin ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membagi simpangan baku σ dengan n alih-alih √n.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal pengukuran</h3></summary>
+  <summary><h3>B. Latihan Batas Peluang Chebyshev untuk X̄_n</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengasah penerapan P(|X̄_n − μ| > ε) ≤ σ²/(nε²) pada beberapa variasi nilai ε.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pengukuran secara tepat dalam rangkaian latihan rata-rata contoh. Pada akhir subbab, pembaca sanggup membedakan soal pengukuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan rata-rata contoh.</p>
+  <p>Menghitung batas atas peluang meleset dan batas bawah peluang akurat P(|X̄_n − μ| ≤ ε).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal pengukuran dalam latihan rata-rata contoh</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; kerangka kerja terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Batas bawah: P(|X̄_n − μ| ≤ ε) ≥ 1 − σ²/(nε²).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal pengukuran dipahami mengikuti pakem cabang Probabilitas — LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Pembaca dikenalkan pada kosakata pokoknya — soal pengukuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan rata-rata contoh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Selalu periksa bahwa 0 ≤ batas ≤ 1 (bila σ²/(nε²) > 1, batas menjadi tidak informatif).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal pengukuran bertumpu pada pakem cabang ini: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal pengukuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Substitusikan σ², n, dan ε²; hitung pecahan; kurangkan dari 1 bila soal menanyakan peluang berada di dalam pita.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan rata-rata contoh diambil kasus yang memuat soal pengukuran, lalu soal pengukuran dikerjakan mengikuti pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal pengukuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal pengukuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh terbimbing: untuk X_i ber-mean 50 dan SD 10 (σ² = 100) dengan n = 250, peluang P(48 ≤ X̄_{250} ≤ 52) (ε = 2) memenuhi ≥ 1 − 100/(250×4) = 1 − 0,10 = 0,90 (minimal 90%!). Latihan mandiri: hitung batas bawah untuk pita [49; 51] bila n = 1.000.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan rata-rata contoh. Ruang subbab sebelumnya ("Soal koin") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan standar WLLN kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal koin" sebagai bekal masuk; tanpa bekal itu, soal pengukuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan latihan rata-rata contoh dengan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan rata-rata contoh. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan rata-rata contoh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan rata-rata contoh</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dimensi hitung terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan rata-rata contoh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan rata-rata contoh. Ruang subbab sebelumnya ("Soal pengukuran") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pengukuran" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Menerapkan Bab 5C. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan rata-rata contoh. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa mengurangkan dari 1 saat soal menanyakan 'minimal peluang berada DI DALAM selang'.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>C. Latihan Pembuktian Konsistensi Rata-rata Tak Homogen</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih perluasan WLLN ketika tiap pengamatan memiliki varian berbeda σ_i².</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan rata-rata contoh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan X̄_n →^P μ memakai Chebyshev saat Var(X_i) = σ_i² ≤ M.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan rata-rata contoh</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; kerangka kerja terkait: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Var(X̄_n) = (1/n²) Σ_{i=1}^n σ_i² ≤ M/n → 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan rata-rata contoh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Cukup tunjukkan (1/n²) Σ σ_i² → 0 (bahkan boleh σ_i² tumbuh lambat seperti √i!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jumlahkan seluruh varian σ_i²; bagi dengan n²; uji limit n → ∞.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh terbimbing: bila X_i bebas ber-mean μ dan Var(X_i) = i, maka Var(X̄_n) = [n(n+1)/2] / n² ≈ 1/2 (TIDAK menuju 0 ⇒ WLLN Chebyshev gagal!). Namun bila Var(X_i) = √i, maka Var(X̄_n) ~ n^{3/2}/n² = n^{−1/2} → 0 (WLLN tetap berlaku!). Latihan mandiri: uji kasus Var(X_i) = i^{0,8}.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan rata-rata contoh. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Melatih pemahaman inti syarat penyusutan varian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa rata-rata contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memeriksa rata-rata contoh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa rata-rata contoh secara tepat dalam rangkaian latihan rata-rata contoh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa rata-rata contoh tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa rata-rata contoh dalam latihan rata-rata contoh</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; dimensi hitung terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa rata-rata contoh, dibaca persis dalam pakem cabang Probabilitas: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Istilah penyusunnya — latihan memeriksa rata-rata contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan rata-rata contoh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa rata-rata contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa rata-rata contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan rata-rata contoh yang memuat latihan memeriksa rata-rata contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 diterapkan pada latihan memeriksa rata-rata contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa rata-rata contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa rata-rata contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan rata-rata contoh. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa rata-rata contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguji kembali Bab 2D dan Bab 5B. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memeriksa rata-rata contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MGF turunan di nol memberi momen; jumlah bebas = produk MGF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira setiap barisan bebas ber-mean sama otomatis memenuhi WLLN meskipun variannya tumbuh sebesar n².</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa banyak ulangan</h3></summary>
+  <summary><h3>D. Latihan Rata-rata dengan Korelasi Seragam</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan dengan angka mengapa korelasi konstan ρ > 0 di antara semua pasangan membuat LLN gagal!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian latihan rata-rata contoh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa banyak ulangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung Var(X̄_n) saat Cov(X_i, X_j) = ρ σ² untuk semua i ≠ j.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam latihan rata-rata contoh</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); kerangka kerja terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Var(X̄_n) = (σ²/n) + ((n−1)/n) ρ σ² → ρ σ² > 0.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak ulangan, dibaca persis dalam pakem cabang Probabilitas: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak ulangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan rata-rata contoh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Saat ρ > 0 tetap, rata-rata sampel tidak pernah menyempit menjadi satu titik!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak ulangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak ulangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Masukkan n suku varian dan n(n−1) suku kovariansi; bagi dengan n²; ambil limit n → ∞.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan rata-rata contoh yang memuat memeriksa banyak ulangan: diketahui dan ditanyakan ditulis lebih dulu, pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian diterapkan pada memeriksa banyak ulangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak ulangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak ulangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh terbimbing: bila σ² = 4 dan setiap pasangan memiliki korelasi ρ = 0,25, maka Var(X̄_n) → 0,25 × 4 = 1,0 (bukan 0!) sebesar apa pun ukuran sampel n! Latihan mandiri: hitung limit SD(X̄_n) bila σ = 10 dan ρ = 0,04 (SD → 2,0 selamanya!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan rata-rata contoh. Ruang subbab sebelumnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sangat penting bagi analisis risiko sistemik dan keuangan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa rata-rata contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan rata-rata contoh untuk dipakai pada bab berikutnya, "Latihan banyak ulangan". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Buku 08 Bab 11D dengan kegagalan LLN. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira korelasi kecil ρ = 0,04 akan menghilang saat n = 10.000 (justru mendominasi penuh!).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan Konvergensi Varian dan Momen Sampel</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengasah aplikasi SLLN pada rata-rata fungsi g(X_i) seperti X_i² dan e^{−X_i}.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan limit hampir pasti dari (1/n) Σ g(X_i) untuk X_i i.i.d. dari distribusi dikenal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Jika E[|g(X_1)|] < ∞, maka (1/n) Σ g(X_i) →^{a.s.} E[g(X_1)].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi langsung E[g(X_1)] sebagai limit hampir pasti.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa integrabilitas E[|g(X_1)|] < ∞ lalu hitung nilai harapan g(X_1) memakai rumus distribusi yang diberikan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh terbimbing: untuk X_i ~ Uniform(0, 1) i.i.d., (1/n) Σ X_i³ →^{a.s.} ∫_0^1 x³ dx = 1/4 = 0,25. Latihan mandiri: tentukan limit hampir pasti (1/n) Σ e^{−X_i} untuk X_i ~ Eksponensial(1) (hasil ∫_0^∞ e^{−2x} dx = 0,5).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 13 dan membuka latihan banyak ulangan Bab 14.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan Bab 3C dan Bab 8B. Sumber: Durrett (2019, Bab 2); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memverifikasi E[|g(X_1)|] < ∞ sebelum menulis limit hampir pasti.</p>
 
   </details>
 
@@ -3187,220 +2211,165 @@
 <details>
 <summary><h2>Bab 14: Latihan banyak ulangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui soal ketelitian; Soal pembanding; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan banyak ulangan sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 14 (<em>Latihan banyak ulangan</em>) berfokus pada mengasah penentuan jumlah ulangan n untuk proporsi, penghematan p kecil, dan momen ke-4 dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Soal ketelitian</h3></summary>
+  <summary><h3>A. Latihan Menentukan n Lempar Koin (Chebyshev)</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih perhitungan ukuran sampel n pada kasus proporsi Bernoulli paling klasik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal ketelitian secara tepat dalam rangkaian latihan banyak ulangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal ketelitian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung n minimum untuk P(|p̂_n − p| ≤ ε) ≥ 1 − α tanpa mengetahui nilai p.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal ketelitian dalam latihan banyak ulangan</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; dimensi hitung terkait: permutasi urutan berarti lawan kombinasi tanpa pengembalian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Rumus aman: n ≥ 1 / (4 α ε²).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal ketelitian sebagaimana dirumuskan pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Unsur istilah yang menyusunnya (soal ketelitian) diurai lebih dulu, sebab kekeliruan pada latihan banyak ulangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk ε = 0,04 dan α = 0,05: n ≥ 1 / (4 × 0,05 × 0,0016) = 3.125.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal ketelitian diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal ketelitian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Masukkan batas terburuk σ² = p(1−p) ≤ 0,25; hitung dan bulatkan ke atas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal ketelitian dari awal sampai akhir: rumusan soal, penerapan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi pada soal ketelitian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal ketelitian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal ketelitian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh terbimbing: bila diinginkan |p̂_n − p| ≤ 0,05 dengan keyakinan ≥ 90% (α = 0,10), cukup n ≥ 1/(4×0,10×0,0025) = 1.000 lemparan. Latihan mandiri: hitung ulang bila diinginkan keyakinan ≥ 99% (α = 0,01 → 10.000 lemparan).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan banyak ulangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal pembanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan aman bebas asumsi Normal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal ketelitian meletakkan bekal bagi seluruh rangkaian latihan banyak ulangan. Ke depan, hasilnya diteruskan ke "Soal pembanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal ketelitian sebagai bahan mentahnya.</p>
+  <p>Menerapkan Bab 2B dan Bab 5D. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan 0,5 sebagai p(1−p) alih-alih 0,25.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal pembanding</h3></summary>
+  <summary><h3>B. Latihan Menghitung Penghematan Jika p Diketahui Dekat 0</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa jika kita yakin p ≤ 0,1, ukuran sampel Chebyshev dapat dipangkas lebih dari separuh!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pembanding secara tepat dalam rangkaian latihan banyak ulangan. Pada akhir subbab, pembaca sanggup membedakan soal pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan banyak ulangan.</p>
+  <p>Membandingkan n minimum untuk batas p(1−p) ≤ 0,25 vs. p(1−p) ≤ 0,09.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal pembanding dalam latihan banyak ulangan</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; kerangka kerja terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>0,09 / 0,25 = 0,36 (hemat 64% sampel!).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal pembanding, dibaca persis dalam pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Istilah penyusunnya — soal pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan banyak ulangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk ε = 0,02, α = 0,05, p ≤ 0,1: n ≥ 0,09 / (0,05 × 0,0004) = 4.500 (vs. 12.500 tanpa info p!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan informasi batas atas p untuk memperkecil σ² = p(1−p) secara sah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan banyak ulangan yang memuat soal pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian diterapkan pada soal pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh terbimbing: pada audit tingkat cacat yang diketahui tidak melebihi 10%, kita memangkas kebutuhan sampel dari 12.500 menjadi 4.500 saja! Latihan mandiri: hitung penghematan jika p diketahui tidak melebihi 5% (p(1−p) ≤ 0,0475).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan banyak ulangan. Ruang subbab sebelumnya ("Soal ketelitian") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis efisiensi desain survei.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal ketelitian" sebagai bekal masuk; tanpa bekal itu, soal pembanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 9C dengan Bab 14A. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira p ≤ 0,1 berarti σ² = 0,1 (lupa mengalikan dengan 1 − p = 0,9).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Latihan Memperbanyak Ulangan untuk Memangkas SE</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih refleks aturan kuadrat: target SE turun menjadi SE/k membutuhkan k²·n pengamatan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan banyak ulangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menentukan tambahan sampel Δn = (k² − 1)n yang harus diambil untuk meningkatkan ketelitian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan banyak ulangan</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dimensi hitung terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Perbedaan 'total n baru' vs. 'tambahan Δn yang masih harus dikumpulkan'.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Probabilitas: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan banyak ulangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Δn = n_baru − n_lama = (k² − 1) n_lama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung n_baru = k² · n_lama; jangan lupa kurangkan n_lama bila soal menanyakan tambahan pengamatan!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh terbimbing: tim sudah mengukur n = 50 kali dan ingin memangkas SE menjadi sepertiganya (k = 3). Total yang dibutuhkan adalah 9 × 50 = 450, sehingga TAMBAHAN ulangan yang perlu dilakukan adalah 450 − 50 = 400 kali! Latihan mandiri: hitung tambahan ulangan bila tim ingin memangkas SE separuh dari n = 120.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan banyak ulangan. Ruang subbab sebelumnya ("Soal pembanding") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menghindari jebakan kalimat soal cerita.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pembanding" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Menerapkan Bab 9A. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjawab 450 sebagai tambahan ulangan padahal 50 sampel pertama sudah selesai dikumpulkan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan Ulangan dengan Pengukuran Ganda Tidak Sempurna</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa bila galat acak ber-SD σ, merata-ratakan k bacaan menurunkan SD menjadi σ/√k.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan banyak ulangan. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan banyak ulangan.</p>
+  <p>Menghitung peluang bacaan rata-rata meleset > δ pada k = 4, 16, dan 64 pengukuran ulang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan banyak ulangan</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; kerangka kerja terkait: inklusi-eksklusi tanda selang-seling pada gabungan kejadian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Chebyshev: P(|X̄_k − μ| > δ) ≤ σ² / (k δ²).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Probabilitas — aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan banyak ulangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Contoh: σ = 0,8, δ = 0,4 ⇒ batas = 4 / k.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Evaluasi 4/k untuk k = 16 (≤ 0,25) dan k = 64 (≤ 0,0625).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan banyak ulangan diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh terbimbing: jika alat ukur memiliki σ = 0,8 mm, 1 kali ukur bisa sering meleset > 0,4 mm; namun merata-ratakan 64 kali ukur menekan batas atas peluang meleset > 0,4 mm menjadi paling besar 6,25%! Latihan mandiri: berapa k minimum agar batas tersebut ≤ 0,05 (k = 80)?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan banyak ulangan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Persiapan langsung untuk kajian kasus alat ukur Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan latihan banyak ulangan dengan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan Bab 5D dengan aplikasi metrologi. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira merata-ratakan 64 kali ukur menghilangkan galat kalibrasi tetap pada alat.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa banyak ulangan</h3></summary>
+  <summary><h3>E. Latihan Perbandingan Batas Chebyshev vs. Momen Keempat</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperlihatkan betapa jauh lebih ketatnya batas momen keempat dibanding Chebyshev pada ekor yang ringan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian latihan banyak ulangan. Pada akhir subbab, pembaca sanggup membedakan memeriksa banyak ulangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan banyak ulangan.</p>
+  <p>Membandingkan σ²/(nε²) terhadap E[(X̄_n − μ)^4]/ε⁴ untuk koin simetris ±1.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam latihan banyak ulangan</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dimensi hitung terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Untuk koin ±1: Chebyshev = 1/(nε²); momen ke-4 ≤ 3/(n² ε⁴).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak ulangan sebagaimana dirumuskan pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Unsur istilah yang menyusunnya (memeriksa banyak ulangan) diurai lebih dulu, sebab kekeliruan pada latihan banyak ulangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Momen ke-4 menang begitu n > 3 / ε².</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak ulangan diringkas oleh pakem cabang berikut: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak ulangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung kedua batas untuk n = 100 dan ε = 0,3 lalu bandingkan angkanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak ulangan dari awal sampai akhir: rumusan soal, penerapan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil pada memeriksa banyak ulangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak ulangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak ulangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh terbimbing: pada n = 100, ε = 0,3: Chebyshev memberi 1/(100×0,09) ≈ 0,1111 (11,1%), sedangkan momen ke-4 memberi 3/(10.000×0,0081) ≈ 0,0370 (3,7% — 3× lebih tajam!). Latihan mandiri: hitung kedua batas untuk n = 400 dan ε = 0,2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan banyak ulangan. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 14 sebelum soal cerita penaksiran panen Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan banyak ulangan untuk dipakai pada bab berikutnya, "Soal cerita penaksiran panen". Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak ulangan sebagai bahan mentahnya.</p>
+  <p>Mengaitkan Bab 3B dan Bab 5C. Sumber: Durrett (2019, Bab 2); Grimmett &amp; Stirzaker (2020, Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira batas momen keempat selalu lebih ketat bahkan untuk n sangat kecil seperti n = 2.</p>
 
   </details>
 
@@ -3409,229 +2378,165 @@
 <details>
 <summary><h2>Bab 15: Soal cerita penaksiran panen</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui membaca data; Menerapkan hukum; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita penaksiran panen sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 15 (<em>Soal cerita penaksiran panen</em>) berfokus pada menerapkan batas Chebyshev dan peringatan korelasi kluster pada survei penaksiran panen dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Merumuskan Masalah Penaksiran Rata-rata Panen per Hektare</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerjemahkan data survei pertanian menjadi model rata-rata sampel X̄_n dengan batas Chebyshev.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita penaksiran panen. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penaksiran panen.</p>
+  <p>Mengidentifikasi μ (rata-rata sejati tak diketahui), σ (taksiran variabilitas antar-petak), ε (toleransi), dan α (risiko gagal).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita penaksiran panen</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dimensi hitung terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Variabilitas antar petak σ = 4 ton/ha; toleransi ε = 0,5 ton/ha; target keyakinan 95% (α = 0,05).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Probabilitas: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penaksiran panen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(|X̄_n − μ| ≤ 0,5) ≥ 0,95.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ekstrak ketiga parameter lapangan (σ, ε, α); pilih apakah memakai batas aman Chebyshev atau pendekatan sampel besar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penaksiran panen yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3 diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: koperasi tani ingin menaksir rata-rata panen padi di 500 desa tanpa memanen seluruh lahan lebih dulu; dengan sampel petak acak yang memenuhi i.i.d., LLN menjamin rata-rata sampel makin dekat dengan rata-rata sejati. Latihan: identifikasi potensi bias bila koperasi hanya mengambil sampel dari petak di pinggir jalan raya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita penaksiran panen. Ruang subbab berikutnya ("Menerapkan hukum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Studi kasus sintetis edukasional bidang pertanian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita penaksiran panen. Ke depan, hasilnya diteruskan ke "Menerapkan hukum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menerapkan langsung Bab 1B, Bab 5D, dan Bab 9D. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membaca data ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan bias lokasi sampel pinggir jalan saat merumuskan model i.i.d.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menerapkan hukum</h3></summary>
+  <summary><h3>B. Menghitung Ukuran Sampel Aman dengan Chebyshev</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan batas bebas distribusi Chebyshev untuk menjamin ketelitian panen tanpa mengasumsikan bentuk sebaran Normal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menerapkan hukum secara tepat dalam rangkaian soal cerita penaksiran panen. Pada akhir subbab, pembaca sanggup membedakan menerapkan hukum dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penaksiran panen.</p>
+  <p>Menghitung n_min = 1.280 petak dan mengecek pengaruh perubahan ε menjadi 1,0 ton/ha.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menerapkan hukum dalam soal cerita penaksiran panen</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; kerangka kerja terkait: Bayes: posterior sebanding likelihood kali prior; prior rendah menang</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>n_min = σ² / (α ε²).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menerapkan hukum sebagaimana dirumuskan pakem cabang Probabilitas: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Pembaca dikenalkan pada kosakata pokoknya — menerapkan hukum — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita penaksiran panen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ε = 0,5 ⇒ n ≥ 16/(0,05×0,25) = 1.280; ε = 1,0 ⇒ n ≥ 16/(0,05×1) = 320.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menerapkan hukum diringkas oleh pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menerapkan hukum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Substitusikan data lapangan ke rumus; bandingkan biaya survei untuk dua tingkat toleransi berbeda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menerapkan hukum dari awal sampai akhir: rumusan soal, penerapan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi pada menerapkan hukum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menerapkan hukum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menerapkan hukum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: melonggarkan toleransi dari ±0,5 ton/ha ke ±1,0 ton/ha langsung memangkas jumlah petak yang harus disurvei dari 1.280 menjadi 320 petak (hemat 75% biaya survei!). Latihan: hitung n_min jika toleransi ±0,5 ton/ha tetapi tingkat keyakinan diturunkan menjadi 90% (α = 0,10 → 640 petak).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penaksiran panen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan langsung Bab 5D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menerapkan hukum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menerapkan hukum sebagai bahan mentahnya.</p>
+  <p>Menghubungkan teori ketaksamaan dengan penghematan anggaran lapangan. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menerapkan hukum rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita penaksiran panen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengharapkan biaya turun hanya 50% ketika toleransi digandakan (nyatanya turun 75% karena faktor ε²!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Mengevaluasi Risiko Jika Hanya Mampu Mengambil 200 Petak</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjawab pertanyaan balik dari manajer proyek: 'anggaran kami hanya cukup untuk n = 200 petak; seberapa besar jaminannya?'</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita penaksiran panen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung batas keyakinan Chebyshev dan margin galat ε pada n = 200.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita penaksiran panen</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>P(|X̄_{200} − μ| ≤ 0,5) ≥ 1 − 16/(200×0,25) = 1 − 0,32 = 68%.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penaksiran panen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk keyakinan 95% pada n = 200: ε = σ / √(n α) = 4 / √10 ≈ 1,26 ton/ha.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selesaikan batas Chebyshev untuk ε (atau untuk α) ketika n dikunci oleh anggaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada n = 200 petak, kita hanya dapat menjamin (via Chebyshev) keyakinan 68% untuk margin ±0,5 ton/ha, atau keyakinan 95% untuk margin lebih lebar ±1,26 ton/ha. Latihan: hitung margin galat ε pada keyakinan 95% jika anggaran dinaikkan ke n = 500 petak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita penaksiran panen. Ruang subbab sebelumnya ("Menerapkan hukum") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis kendala anggaran nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menerapkan hukum" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita penaksiran panen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita penaksiran panen</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; kerangka kerja terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Probabilitas: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita penaksiran panen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penaksiran panen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita penaksiran panen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita penaksiran panen</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; dimensi hitung terkait: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — permutasi urutan berarti lawan kombinasi tanpa pengembalian. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penaksiran panen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita penaksiran panen diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penaksiran panen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita penaksiran panen untuk dipakai pada bab berikutnya, "Menaksir banyak ulangan yang perlu". Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan soal cerita penaksiran panen dengan pakem paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyandingkan Bab 5D dengan kebutuhan pelaporan praktis. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tetap mengklaim margin ±0,5 ton/ha dengan keyakinan 95% padahal sampel dipangkas dari 1.280 menjadi 200.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Waspada Terhadap Korelasi Cuaca Antar-Petak</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjelaskan dampak nyata bila seluruh petak sampel diambil dari satu desa saja yang terkena curah hujan identik.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bahwa sampel terkluster memiliki korelasi ρ > 0 sehingga menurunkan ukuran sampel efektif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus ukuran sampel efektif n_eff = n / [1 + (n − 1)ρ] untuk korelasi intra-kluster.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika ρ = 0,05 dan n = 200: n_eff = 200 / (1 + 9,95) ≈ 18,3 petak independen!</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sebar petak sampel secara acak merata lintas desa dan kecamatan agar korelasi cuaca tetap mendekati 0.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: mengambil 200 petak dari satu hamparan ber-korelasi 0,05 hanya memberi ketelitian setara ~18 petak acak independen! Inilah sebabnya pengambilan sampel acak terstratifikasi sangat vital. Latihan: hitung n_eff untuk n = 100 dan ρ = 0,01 (≈ 50 petak).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Peringatan langsung terhadap pelanggaran i.i.d.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan Bab 13D (korelasi seragam) dengan praktik lapangan. Sumber: Grimmett &amp; Stirzaker (2020, Bab 7); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 200 petak dari satu ladang sama baiknya dengan 200 petak acak dari seluruh provinsi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Rekomendasi Survei Panen</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup Bab 15 dengan satu ringkasan tindakan berbasis LLN untuk koperasi tani.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun laporan ringkas 3 angka: target n, toleransi ε, dan strategi sampling acak bebas bias.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Template laporan lapangan sederhana.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil akhir = n sampel + ε toleransi + (1 − α) keyakinan + jaminan acak.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan format ini untuk setiap soal cerita penaksiran rata-rata.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 'Ambil 320 petak acak lintas desa (bukan satu kluster) untuk menjamin rata-rata sampel berada dalam ±1,0 ton/ha dari rata-rata sejati pada keyakinan ≥ 95% (batas Chebyshev).' Latihan: ubah rekomendasi tersebut untuk target ±0,8 ton/ha.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 15 sebelum penaksiran umum jumlah ulangan Bab 16.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 15 ke Bab 16–18. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mencantumkan syarat pengambilan acak saat melaporkan ukuran sampel.</p>
 
   </details>
 
@@ -3640,269 +2545,165 @@
 <details>
 <summary><h2>Bab 16: Menaksir banyak ulangan yang perlu</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak ulangan yang perlu sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 16 (<em>Menaksir banyak ulangan yang perlu</em>) berfokus pada menyusun prosedur penentuan ukuran sampel melalui studi pilot, Popoviciu, dan analisis biaya dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Formula Umum Ukuran Sampel (Chebyshev vs. Pendekatan Normal)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyandingkan dua rumus perencanaan paling penting: n_Cheb = σ²/(α ε²) dan n_CLT = (z_{α/2} σ / ε)².</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir banyak ulangan yang perlu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih rumus yang tepat berdasarkan apakah bentuk distribusi diketahui dan apakah n cukup besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir banyak ulangan yang perlu</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Perbandingan n_Cheb (bebas asumsi) vs. n_CLT (lebih hemat 4×–15×).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak ulangan yang perlu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>n_Cheb = ⌈σ² / (α ε²)⌉; n_CLT = ⌈(z_{α/2} σ / ε)²⌉.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan n_Cheb untuk jaminan mutlak bebas distribusi; gunakan n_CLT bila data tidak terlalu menceng (dibahas tuntas di Buku 20).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak ulangan yang perlu yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk σ = 10, ε = 2, α = 0,05 (z = 1,96): n_Cheb = 100/(0,05×4) = 500; n_CLT = (1,96×10/2)² = 96,04 → 97 sampel! Latihan: hitung keduanya untuk σ = 10, ε = 1, α = 0,05 (Cheb = 2.000, CLT = 385).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak ulangan yang perlu. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyiapkan jembatan kuantitatif menuju Buku 20 (CLT).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir banyak ulangan yang perlu. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir banyak ulangan yang perlu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kewajaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir banyak ulangan yang perlu</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; kerangka kerja terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Probabilitas — LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir banyak ulangan yang perlu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak ulangan yang perlu diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak ulangan yang perlu. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan menaksir banyak ulangan yang perlu dengan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan Bab 5E dan Bab 11C. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kewajaran, kekeliruan khas pembaca adalah tertukar antara memeriksa kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan n_CLT = 97 untuk distribusi sangat menceng atau berekor sangat berat tanpa kehati-hatian.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Penentuan n Ketika Varian σ² Belum Diketahui (Sampel Pilot)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memecahkan masalah lingkaran setan praktis: bagaimana menghitung n jika kita belum tahu σ?</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir banyak ulangan yang perlu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan studi pilot kecil (n₀ = 20–30) untuk menaksir s₀ dan menyisakan faktor aman sebelum menghitung n total.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir banyak ulangan yang perlu</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: PMF jumlah satu, harapan E(X) = jumlah x p(x)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Tahap 1: sampel pilot → hitung s₀; Tahap 2: substitusi s₀ (sering dikali 1,1–1,2 untuk aman) ke rumus n.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir banyak ulangan yang perlu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>n_total ≈ ⌈ (s₀² / (α ε²)) ⌉ (atau dengan z_{α/2} pada CLT).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Selalu kurangi n₀ sampel pilot yang sudah diambil untuk mengetahui sisa pengamatan baru.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak ulangan yang perlu yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sampel pilot 25 unit memberi simpangan baku awal s₀ = 3,2. Memakai faktor aman ×1,1 (σ_rencana ≈ 3,52), target ε = 0,5 dan α = 0,05 memberi n_Cheb ≈ 992 unit. Latihan: hitung ulang bila kita memakai batas terburuk historis σ_maks = 4,0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak ulangan yang perlu. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prosedur lapangan paling standar dalam desain penelitian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi Bab 15 dan Bab 18. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MGF turunan di nol memberi momen; jumlah bebas = produk MGF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menaksir σ = 0 hanya dari 3 data pertama yang kebetulan sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Menggunakan Batas Popoviciu Jika Rentang [a, b] Diketahui</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyediakan trik jenius ketika kita hanya tahu nilai minimum a dan maksimum b tanpa tahu σ sama sekali!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir banyak ulangan yang perlu. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir banyak ulangan yang perlu.</p>
+  <p>Menggunakan batas atas universal σ ≤ (b − a) / 2 untuk memperoleh ukuran sampel terjamin aman.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir banyak ulangan yang perlu</li>
-    <li>Kerangka: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Ketaksamaan Popoviciu: Var(X) ≤ (b − a)² / 4 untuk semua distribusi pada [a, b].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak ulangan yang perlu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>n_aman = ⌈ (b − a)² / (4 α ε²) ⌉.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tentukan rentang terluas yang mungkin [a, b]; masukkan (b − a)/2 sebagai pengganti σ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak ulangan yang perlu yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: skor kepuasan pelanggan berada di rentang [0, 10] (jadi b − a = 10 ⇒ σ ≤ 5). Untuk target ε = 0,5 dan α = 0,05 (Chebyshev), cukup n ≤ 25/(0,05×0,25) = 2.000 responden tanpa perlu survei pilot! Latihan: hitung batas aman untuk nilai ujian pada rentang [0, 100] dengan ε = 5 dan α = 0,05.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak ulangan yang perlu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jaminan paling konservatif dan serbaguna dari batas rentang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa rata-rata contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkaya aplikasi ketaksamaan Buku 17 ke desain sampel. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan (b − a)/4 sebagai σ tanpa sadar itu hanya hampiran Normal (untuk batas mutlak Popoviciu, pembaginya 2!).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa rata-rata contoh</h3></summary>
+  <summary><h3>D. Analisis Sensitivitas Biaya terhadap Toleransi ε</h3></summary>
 
+  <p><strong>Catatan:</strong> Membantu pengambil keputusan memilih nilai toleransi ε terbaik dengan memetakan kurva biaya ∝ 1/ε².</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa rata-rata contoh secara tepat dalam rangkaian menaksir banyak ulangan yang perlu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa rata-rata contoh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuat tabel biaya untuk tiga pilihan toleransi (longgar, sedang, ketat) guna menghindari pengeluaran tak masuk akal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa rata-rata contoh dalam menaksir banyak ulangan yang perlu</li>
-    <li>Kerangka: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dimensi hitung terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Biaya total = Biaya Tetap + c · n(ε).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa rata-rata contoh dipahami mengikuti pakem cabang Probabilitas — PMF jumlah satu, harapan E(X) = jumlah x p(x). Unsur istilah yang menyusunnya (latihan memeriksa rata-rata contoh) diurai lebih dulu, sebab kekeliruan pada menaksir banyak ulangan yang perlu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Memperkecil ε dari 2% menjadi 1% menaikkan biaya variabel tepat 4× lipat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa rata-rata contoh bertumpu pada pakem cabang ini: inklusi-eksklusi tanda selang-seling pada gabungan kejadian. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa rata-rata contoh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Sajikan minimal tiga skenario ε agar pimpinan dapat menimbang manfaat ketelitian ekstra terhadap lonjakan biaya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak ulangan yang perlu diambil kasus yang memuat latihan memeriksa rata-rata contoh, lalu latihan memeriksa rata-rata contoh dikerjakan mengikuti pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa rata-rata contoh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa rata-rata contoh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: dengan biaya Rp100 ribu per wawancara (σ = 10, α = 0,05, Chebyshev): ε = 2 → 500 orang (Rp50 juta); ε = 1 → 2.000 orang (Rp200 juta); ε = 0,5 → 8.000 orang (Rp800 juta!). Latihan: hitung biaya tambahan untuk menaikkan ketelitian dari ε = 2 ke ε = 1.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak ulangan yang perlu. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis ekonomi dasar desain sampel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa rata-rata contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan menaksir banyak ulangan yang perlu dengan pakem rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan teori matematis dengan pengambilan keputusan nyata. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan target toleransi ε = 0,1% secara sembarang sebelum menghitung biaya sampelnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa banyak ulangan</h3></summary>
+  <summary><h3>E. Ringkasan Protokol Perencanaan Ukuran Sampel</h3></summary>
 
+  <p><strong>Catatan:</strong> Menutup Bab 16 dengan alur 4 langkah baku yang dapat langsung dipakai di penelitian maupun industri.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian menaksir banyak ulangan yang perlu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa banyak ulangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun rencana pengambilan sampel lengkap dari penentuan ε dan α hingga cek independensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam menaksir banyak ulangan yang perlu</li>
-    <li>Kerangka: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi; kerangka kerja terkait: distribusi bersama-marjinal, kovariansi, dan harapan bersyarat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Langkah: (1) tetapkan ε dan α; (2) peroleh σ (data lama, pilot, atau Popoviciu); (3) hitung n_Cheb / n_CLT; (4) pastikan acak &amp; bebas bias.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak ulangan, dibaca persis dalam pakem cabang Probabilitas: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Unsur istilah yang menyusunnya (memeriksa banyak ulangan) diurai lebih dulu, sebab kekeliruan pada menaksir banyak ulangan yang perlu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keempat langkah menjamin ukuran sampel dapat dipertanggungjawabkan secara ilmiah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak ulangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak ulangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Jalankan keempat langkah tersebut pada kajian kasus Bab 18.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak ulangan yang perlu yang memuat memeriksa banyak ulangan: diketahui dan ditanyakan ditulis lebih dulu, pakem PMF jumlah satu, harapan E(X) = jumlah x p(x) diterapkan pada memeriksa banyak ulangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak ulangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak ulangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: protokol 4 langkah ini siap dipakai ulang pada survei mutu produk, pengujian alat ukur, maupun simulasi komputer. Latihan: susun rencana 4 langkah untuk menaksir rata-rata waktu tunggu antrean dengan toleransi ±1 menit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir banyak ulangan yang perlu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa rata-rata contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menutup Bab 16 sebelum pembahasan simulasi Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa rata-rata contoh" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir banyak ulangan yang perlu untuk dipakai pada bab berikutnya, "Hukum besar dan simulasi". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menautkan langsung ke Bab 17–18. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan langkah (4) memastikan sampel benar-benar acak setelah menghitung angka n dengan tepat.</p>
 
   </details>
 
@@ -3911,229 +2712,165 @@
 <details>
 <summary><h2>Bab 17: Hukum besar dan simulasi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hukum besar dan simulasi sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 17 (<em>Hukum besar dan simulasi</em>) berfokus pada memanfaatkan simulasi Monte Carlo untuk mengamati konvergensi SLLN dan mendeteksi ekor berat dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Mendesain Eksperimen Simulasi Konvergensi Rata-rata</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan cara mengamati LLN secara langsung di layar komputer dengan memplot rata-rata berjalan X̄_n terhadap n.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian hukum besar dan simulasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merancang simulasi satu lintasan panjang dan banyak lintasan sejajar untuk melihat perbedaan SLLN dan WLLN.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam hukum besar dan simulasi</li>
-    <li>Kerangka: MGF turunan di nol memberi momen; jumlah bebas = produk MGF; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Plot konvergensi (running mean plot); pita mendatar μ ± ε; perbandingan 5–10 lintasan paralel.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Probabilitas: permutasi urutan berarti lawan kombinasi tanpa pengembalian. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum besar dan simulasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada lintasan SLLN, seluruh kurva akhirnya masuk dan menetap di dalam pita μ ± ε.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bangkitkan n = 1.000 atau 10.000 angka acak i.i.d.; hitung rata-rata kumulatif S_k/k untuk setiap k = 1..n; amati penyempitannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum besar dan simulasi yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: simulasi lempar koin adil menunjukkan X̄_k berayun liar antara 0,2 dan 0,8 pada k < 20, lalu mulai tenang di [0,45; 0,55] saat k > 200, dan menempel rapat di 0,50 saat k = 10.000. Latihan: rancang eksperimen serupa untuk membandingkan lintasan Normal(0, 1) vs. Cauchy(0, 1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum besar dan simulasi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar konseptual simulasi tanpa bergantung pada satu bahasa pemrograman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian hukum besar dan simulasi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hukum besar dan simulasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hukum besar dan simulasi</li>
-    <li>Kerangka: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; kerangka kerja terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Probabilitas — Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum besar dan simulasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum besar dan simulasi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem permutasi urutan berarti lawan kombinasi tanpa pengembalian sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum besar dan simulasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan hukum besar dan simulasi dengan pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengoperasionalkan secara visual Bab 3C dan Bab 4B. Sumber: Ross (2019, Bab 10); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menarik kesimpulan dari satu simulasi pendek (n = 50) seolah perilaku asimptotiknya sudah terlihat penuh.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Estimasi Integral dan Nilai π dengan Monte Carlo</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperlihatkan salah satu penerapan komputasi paling populer dari SLLN dalam sains dan rekayasa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hukum besar dan simulasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung galat baku estimator Monte Carlo dan menaksir berapa titik acak yang diperlukan untuk 2 atau 3 angka desimal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam hukum besar dan simulasi</li>
-    <li>Kerangka: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dimensi hitung terkait: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Estimasi π ≈ 4 · (proporsi titik di x² + y² ≤ 1); varian Bernoulli p = π/4 ⇒ p(1−p) ≈ 0,1685.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada hukum besar dan simulasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SE(π̂_n) = 4 √[p(1−p)/n] ≈ 1,642 / √n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan rumus SE = 1,642/√n untuk melihat berapa banyak titik acak yang diperlukan untuk setiap tambahan 1 digit presisi (100× lebih banyak!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada n = 100 titik, SE(π̂) ≈ 0,164 (masih kasar!); pada n = 10.000 titik, SE(π̂) ≈ 0,0164 (baru akurat ~2 digit); untuk 3 digit akurat (SE ≈ 0,0016), dibutuhkan ~1.000.000 titik acak! Latihan: hitung SE(π̂) pada n = 40.000 titik (≈ 0,0082).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum besar dan simulasi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menjelaskan secara tajam keterbatasan laju 1/√n Monte Carlo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Bab 3C dengan Bab 9A. Sumber: Ross (2019, Bab 10); Grimmett &amp; Stirzaker (2020, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam hukum besar dan simulasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira menambah 10× lebih banyak iterasi Monte Carlo akan memberi tambahan 1 digit desimal penuh (butuh 100×!).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Mengamati Kegagalan Simulasi pada Ekor Berat (Cauchy)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjadikan simulasi bukti mata yang tak terlupakan: grafik running mean Cauchy tidak pernah mendatar bahkan pada n = 100.000!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian hukum besar dan simulasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan visual grafik Normal (rata &amp; tenang) dari grafik Cauchy (terjadi tebing loncatan mendadak).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam hukum besar dan simulasi</li>
-    <li>Kerangka: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil; kerangka kerja terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Visualisasi outlier ekstrem; pemeriksaan apakah rata-rata simulasi stabil ketika n digandakan 10×.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — permutasi urutan berarti lawan kombinasi tanpa pengembalian. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum besar dan simulasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Cek kestabilan simulasi: bandingkan hasil pada n dan 10n; bila masih berubah tajam, curigai ekor berat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Jalankan dua lintasan Cauchy independen dan perhatikan bahwa keduanya tidak pernah bertemu di satu angka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum besar dan simulasi diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada satu simulasi Cauchy, rata-rata mungkin terlihat tenang di angka 0,4 sampai iterasi ke-5.000, lalu mendadak jatuh ke −3,2 akibat satu angka −18.000 di iterasi ke-5.001! Latihan: sebutkan mengapa metode median jauh lebih cepat konvergen pada simulasi Cauchy.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hukum besar dan simulasi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa banyak ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menguatkan kembali pelajaran Bab 7B–7C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan hukum besar dan simulasi dengan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan simulasi dengan deteksi risiko ekor. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Durrett (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghentikan simulasi distribusi berekor berat terlalu cepat karena mengira bagian datar sementara menandakan konvergensi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa banyak ulangan</h3></summary>
+  <summary><h3>D. Menaksir Galat Baku Simulasi dan Kriteria Berhenti</h3></summary>
 
+  <p><strong>Catatan:</strong> Memberi aturan praktis kapan sebuah simulasi komputer boleh dihentikan dengan yakin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak ulangan secara tepat dalam rangkaian hukum besar dan simulasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa banyak ulangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan SE_sim = s_sim / √n sebagai kriteria berhenti (stopping rule) otomatis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak ulangan dalam hukum besar dan simulasi</li>
-    <li>Kerangka: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Berhenti simulasi begitu SE_sim ≤ toleransi target (misal 0,001).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak ulangan, dibaca persis dalam pakem cabang Probabilitas: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak ulangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum besar dan simulasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>SE_sim = s_n / √n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak ulangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak ulangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pantau s_n dan SE_sim setiap kelipatan 1.000 iterasi; hentikan begitu toleransi terpenuhi secara konsisten.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum besar dan simulasi yang memuat memeriksa banyak ulangan: diketahui dan ditanyakan ditulis lebih dulu, pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak diterapkan pada memeriksa banyak ulangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak ulangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak ulangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: bila simulasi biaya proyek memberi rata-rata Rp520 juta dan SD Rp80 juta, pada n = 10.000 iterasi SE_sim = 80/100 = Rp0,8 juta (sangat stabil, aman dihentikan!). Latihan: hitung berapa iterasi yang masih diperlukan bila target SE_sim adalah Rp0,4 juta (40.000 iterasi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum besar dan simulasi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Prinsip komputasi praktis untuk analisis risiko.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak ulangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum besar dan simulasi untuk dipakai pada bab berikutnya, "Kajian kasus pengukuran berulang alat". Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 8D dan Bab 16B ke simulasi komputer. Sumber: Ross (2019, Bab 10); Blitzstein &amp; Hwang (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih angka tetap '1.000 iterasi' untuk semua masalah tanpa pernah memeriksa besar SE_sim.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan Simulasi Sebagai Laboratorium Probabilitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Menutup Bab 17 dengan pesan seimbang: simulasi menguji intuisi dan memvalidasi rumus, bukan menggantikan pembuktian.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyintesis peran simulasi dalam memeriksa WLLN, SLLN, dan kegagalan ekor berat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pasangan kuat: teori matematis (bukti) + simulasi (intuisi visual).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teori memberi kepastian umum; simulasi memberi kepekaan laju konvergensi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan simulasi setiap kali mempelajari teorema limit baru di Buku 19 dan Buku 20.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebelum melangkah ke CLT (Buku 20), cobalah bayangkan histogram dari 5.000 kali nilai X̄_{30} untuk distribusi Eksponensial — di sana kurva lonceng Normal langsung tampak nyata! Latihan: sebutkan perbedaan antara histogram data mentah X_i dan histogram rata-rata sampel X̄_n.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 17 tepat sebelum kajian kasus penutup Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan transisi visual ke Buku 20 (CLT). Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim simulasi 10.000 kali sudah menjadi 'bukti matematis mutlak' suatu teorema.</p>
 
   </details>
 
@@ -4142,236 +2879,174 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus pengukuran berulang alat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Bilangan Besar: Lemah dan Kuat" (Bidang Matematika, cabang Probabilitas, kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pengukuran berulang alat sebagai benang merah bahasannya.</p>
+<p><em>Konteks bab:</em> Bab 18 (<em>Kajian kasus pengukuran berulang alat</em>) berfokus pada mengintegrasikan seluruh konsep pada kajian kasus pengukuran berulang alat mikrometer dalam buku <em>Hukum Bilangan Besar: Lemah dan Kuat</em>.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Deskripsi Masalah Kalibrasi Alat Ukur Mikrometer</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuka studi kasus penutup komprehensif: mengukur panjang komponen presisi L = 50,00 mm menggunakan sensor berderau acak σ = 0,20 mm.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus pengukuran berulang alat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan model X_i = L + b + ε_i dengan galat acak ε_i i.i.d. ber-mean 0 dan SD 0,20 mm.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus pengukuran berulang alat</li>
-    <li>Kerangka: permutasi urutan berarti lawan kombinasi tanpa pengembalian; dimensi hitung terkait: PDF integral satu, P(X = a) = 0 kontinu, dan Jacobian transformasi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pemisahan galat acak (ε_i, diredam LLN) dan galat bias sistematis (b, tidak diredam LLN); target toleransi ε = 0,05 mm.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Probabilitas: PMF jumlah satu, harapan E(X) = jumlah x p(x). Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus pengukuran berulang alat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>E[X̄_n] = L + b; Var(X̄_n) = σ² / n = 0,04 / n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Asumsikan tahap pertama alat sudah terkalibrasi (b = 0) lalu analisis pengurangan galat acak lewat pengukuran berulang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: satu kali ukur (n = 1) memiliki SD = 0,20 mm, sehingga peluang meleset lebih dari 0,05 mm sangat besar. Dengan merata-ratakan banyak bacaan independen, SLLN menjamin X̄_n →^{a.s.} L = 50,00 mm. Latihan: hitung SD(X̄_n) untuk n = 4, n = 16, dan n = 64 bacaan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran berulang alat. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Studi kasus sintetis edukasional metrologi industri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus pengukuran berulang alat. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Probabilitas ditopang oleh pakem LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
+  <p>Menyatukan seluruh materi Bab 1–17 dalam satu aplikasi rekayasa presisi. Sumber: Ross (2019, Bab 8); Blitzstein &amp; Hwang (2019, Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pengukuran berulang alat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem MGF turunan di nol memberi momen; jumlah bebas = produk MGF, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Langsung mengambil 100 kali bacaan tanpa lebih dulu mengkalibrasi titik nol alat (b ≠ 0).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menganalisis</h3></summary>
+  <summary><h3>B. Menghitung Jumlah Bacaan Minimum (Chebyshev vs. CLT)</h3></summary>
 
+  <p><strong>Catatan:</strong> Membandingkan secara langsung rekomendasi jumlah pengukuran berulang dari batas Chebyshev dan hampiran Normal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus pengukuran berulang alat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menganalisis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung n_Cheb = 320 bacaan dan n_CLT = 62 bacaan untuk target |X̄_n − 50,00| ≤ 0,05 mm pada keyakinan 95%.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus pengukuran berulang alat</li>
-    <li>Kerangka: inklusi-eksklusi tanda selang-seling pada gabungan kejadian; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>n_Cheb = 0,04 / (0,05 × 0,0025) = 320; n_CLT = (1,96 × 0,20 / 0,05)² ≈ 61,47 → 62.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganalisis, dibaca persis dalam pakem cabang Probabilitas: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Istilah penyusunnya — menganalisis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pengukuran berulang alat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Penghematan 5,2× waktu pengukuran bila galat sensor diketahui berdistribusi Normal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: MGF turunan di nol memberi momen; jumlah bebas = produk MGF. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganalisis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganalisis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung kedua batas secara berdampingan lalu jelaskan asumsi yang dibutuhkan masing-masing.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pengukuran berulang alat yang memuat menganalisis: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian diterapkan pada menganalisis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganalisis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganalisis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: bila satu kali pengukuran sensor memakan waktu 1 detik, jaminan mutlak Chebyshev butuh 320 detik (>5 menit/komponen), sedangkan jika galat sensor Normal cukup 62 detik (~1 menit/komponen)! Latihan: hitung n_Cheb dan n_CLT bila toleransi diperketat ke 0,025 mm (4× lebih banyak!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran berulang alat. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan langsung Bab 5D dan Bab 16A.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem Bernoulli, binomial, Poisson, geometrik, hipergeometrik tanpa pengembalian dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan manfaat ekonomis nyata memahami batas teori vs. CLT. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menganalisis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (MGF turunan di nol memberi momen; jumlah bebas = produk MGF); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa membulatkan 61,47 ke atas menjadi 62.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Menguji Dampak Jika Alat Memiliki Bias Tetap b = +0,04 mm</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendemonstrasikan secara numerik bahaya terbesar dalam metrologi: bias kecil yang mendekati batas toleransi!</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus pengukuran berulang alat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung MSE(X̄_n) = b² + σ²/n dan menunjukkan mengapa sebanyak apa pun ulangan tidak pernah menyelamatkan alat bias.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus pengukuran berulang alat</li>
-    <li>Kerangka: Bayes: posterior sebanding likelihood kali prior; prior rendah menang; dimensi hitung terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>b = +0,04 mm ⇒ b² = 0,0016 mm²; sisa ruang toleransi tinggal 0,05 − 0,04 = 0,01 mm!</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Probabilitas — LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengukuran berulang alat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>MSE(X̄_{320}) = 0,0016 + 0,04/320 = 0,001725 (92,8% galat berasal dari bias b², bukan galat acak!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: PMF jumlah satu, harapan E(X) = jumlah x p(x). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bandingkan porsi b² terhadap total MSE untuk melihat kapan harus berhenti menambah n dan mulai mengkalibrasi ulang alat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pengukuran berulang alat diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada n = 320 bacaan, akar MSE hanya turun dari 0,0415 mm ke 0,0400 mm meski n ditambah menjadi 1.000.000! Mengkalibrasi alat jauh lebih efektif daripada mengulang pengukuran ribuan kali. Latihan: hitung porsi bias² pada total MSE saat n = 16 vs. n = 320.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran berulang alat. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan langsung Bab 9D dan Bab 12C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan kajian kasus pengukuran berulang alat dengan pakem Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengingatkan batas fundamental LLN pada rekayasa nyata. Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Terus menambah jumlah ulangan pengukuran ketika hampir seluruh galat berasal dari bias sistematis.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Validasi dengan Simulasi Pengukuran dan Pemeriksaan SD Sampel</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan cara memeriksa di tempat apakah asumsi σ = 0,20 mm dan kebebasan antar bacaan benar-benar terpenuhi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus pengukuran berulang alat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan SLLN varian (s_n →^{a.s.} σ) untuk memantau kinerja sensor dari waktu ke waktu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus pengukuran berulang alat</li>
-    <li>Kerangka: paradoks ulang tahun 23 orang 50 persen dan Monty Hall tukar 2/3; kerangka kerja terkait: MGF turunan di nol memberi momen; jumlah bebas = produk MGF</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pengamatan s_n dari 62 bacaan; alarm bila s_n melompat jauh di atas 0,20 mm.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Probabilitas: rantai Markov pi = pi P, gambler ruin, dan martingal permainan adil. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pengukuran berulang alat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bila s_n = 0,35 mm, maka SE sebenarnya adalah 0,35/√62 ≈ 0,044 mm (jauh lebih buruk dari target!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung s_n bersama X̄_n pada tiap batch pengukuran; perbarui jumlah ulangan n bila s_n meningkat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pengukuran berulang alat yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem inklusi-eksklusi tanda selang-seling pada gabungan kejadian diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: saat suhu ruang naik, derau elektronik sensor meningkat sehingga s_n naik ke 0,30 mm; tim mutu segera mengetahui dari SLLN bahwa jumlah ulangan perlu dinaikkan dari 62 menjadi (1,96×0,30/0,05)² ≈ 139 bacaan. Latihan: hitung berapa ulangan tambahan yang diperlukan jika n = 62 sudah dilakukan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran berulang alat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Integrasi Bab 8B (konvergensi varian sampel) ke kendali mutu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Probabilitas, pokok ini bertumpu pada pakem aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan teori LLN dengan praktik laboratorium nyata. Sumber: Durrett (2019, Bab 2); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (LLN lemah-kuat, CLT, limit Poisson, dan Bertrand ukuran acak); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya mencatat rata-rata X̄_n tanpa pernah memantau simpangan baku s_n bacaan ulangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Ringkasan Pelajaran Kasus dan Transisi ke Buku 20 (CLT)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menutup Buku 19 dengan menyintesis seluruh kekuatan serta batas LLN dan membuka pintu ke Teorema Batas Pusat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus pengukuran berulang alat. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pengukuran berulang alat.</p>
+  <p>Merangkum mengapa LLN menjawab 'ke mana rata-rata menuju' dan Buku 20 menjawab 'bagaimana bentuk kurva sebarannya'.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus pengukuran berulang alat</li>
-    <li>Kerangka: PMF jumlah satu, harapan E(X) = jumlah x p(x); dimensi hitung terkait: Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Alur lengkap Buku 19: WLLN → SLLN → Syarat E[|X|] < ∞ → Hukum 1/√n → Waspada Bias → Perencanaan n.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Probabilitas — Markov, Chebyshev, konvergen hampir pasti ke peluang ke distribusi. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengukuran berulang alat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Estafet ke Buku 20 (CLT): √n (X̄_n − μ) / σ →^d N(0, 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: aksioma Kolmogorov: taknegatif, P(S) = 1, aditif saling lepas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan Buku 19 sebagai pijakan saat memasuki hampiran Normal dan De Moivre-Laplace di Buku 20.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pengukuran berulang alat diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem distribusi bersama-marjinal, kovariansi, dan harapan bersyarat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: di kasus alat ukur tadi, mengapa kita bisa memangkas 320 bacaan (Chebyshev) menjadi 62 bacaan saja? Jawabannya adalah Teorema Batas Pusat di Buku 20! Latihan: sebutkan perbedaan antara informasi yang diberikan oleh X̄_n →^{a.s.} 50,00 dan √n(X̄_n − 50,00)/0,20 →^d N(0, 1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran berulang alat. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penutup buku; tidak membahas detail koreksi kesinambungan atau tabel Z (milik Buku 20).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik. Dalam susunan cabang Probabilitas, subbab ini menempati simpul yang menghubungkan kajian kasus pengukuran berulang alat dengan pakem Bayes: posterior sebanding likelihood kali prior; prior rendah menang; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Buku 19 dan menyerahkan estafet langsung ke Buku 20 (Teorema Batas Pusat). Sumber: Blitzstein &amp; Hwang (2019, Bab 10); Ross (2019, Bab 8).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira LLN dan CLT adalah dua metode bersaing; keduanya justru saling melengkapi.</p>
 
   </details>
 
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Blitzstein, J. K., &amp; Hwang, J. (2019). <em>Introduction to Probability</em> (Edisi ke-2). Boca Raton, FL: CRC Press.</li>
+  <li>Durrett, R. (2019). <em>Probability: Theory and Examples</em> (Edisi ke-5). Cambridge: Cambridge University Press.</li>
+  <li>Grimmett, G. R., &amp; Stirzaker, D. R. (2020). <em>Probability and Random Processes</em> (Edisi ke-4). Oxford: Oxford University Press.</li>
+  <li>Ross, S. M. (2019). <em>A First Course in Probability</em> (Edisi ke-10, Global Edition). Hoboken, NJ: Pearson.</li>
+</ul>
