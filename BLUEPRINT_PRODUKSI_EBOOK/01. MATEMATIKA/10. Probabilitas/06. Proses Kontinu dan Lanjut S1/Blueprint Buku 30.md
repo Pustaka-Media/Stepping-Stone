@@ -417,7 +417,7 @@
   <h4>Poin bahasan</h4><ul><li>Definisi p(t) = p(0) P(t)</li><li>Penurunan p'(t) = p(0) P'(t) = p(0) P(t) Q = p(t) Q</li><li>Bentuk komponen p'_j(t) = jumlah_{k!=j} p_k(t) q_{kj} - p_j(t) q_j</li><li>Peralihan alami ke kondisi stasioner p'(t) = 0 =&gt; pi Q = 0</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Vektor baris sebaran keadaan p(t) memenuhi persamaan diferensial maju p'(t) = p(t) Q dengan syarat awal p(0).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah penerapan: (1) tetapkan kondisi awal p(0); (2) tulis persamaan neraca fluks untuk tiap keadaan j (masuk dikurangi keluar); (3) manfaatkan p_0(t)+p_1(t)+...=1 untuk mereduksi satu persamaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada mesin dua keadaan (lam=0,04, mu=0,20), ketersediaan A(t) = p_1(t) memenuhi dengan penetapan keadaan 1 = beroperasi (laju gagal lam = 0,04/jam) dan keadaan 0 = rusak (laju pulih mu = 0,20/jam), berlaku A'(t) = 0,20(1 - A(t)) - 0,04 A(t) = 0,20 - 0,24 A(t). Pada kondisi stasioner A'(t) = 0 diperoleh A = 0,20/0,24 = 0,833333. Latihan: Tulis sistem p'(t) = p(t) Q untuk model pelanggan tiga keadaan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Pada mesin dua keadaan dengan penetapan keadaan 1 = beroperasi (laju gagal lam = 0,04/jam) dan keadaan 0 = rusak (laju pulih mu = 0,20/jam), ketersediaan A(t) = p_1(t) memenuhi A'(t) = 0,20(1 - A(t)) - 0,04 A(t) = 0,20 - 0,24 A(t). Pada kondisi stasioner A'(t) = 0 diperoleh A = 0,20/0,24 = 0,833333. Latihan: Tulis sistem p'(t) = p(t) Q untuk model pelanggan tiga keadaan.</p>
   <h4>Batas Cakupan</h4><p>Uji kekomunikasian dan ketunggalan distribusi stasioner dibahas mendalam pada Bab 11.</p>
   <h4>Keterkaitan</h4><p>Merupakan alat yang paling sering dipakai dalam aplikasi praktis (Bab 10, Bab 11, dan Bab 17). Sumber: Norris (1997) §2.8; Ross (2023) §6.4; Durrett (2016) §4.2.</p>
   <h4>Kesalahan umum</h4><p>Menghitung p'(t) dengan Q p(t) (vektor kolom) alih-alih p(t) Q (vektor baris) tanpa mengambil transpos Q^T terlebih dahulu.</p>
@@ -1104,7 +1104,7 @@
   <p><strong>Catatan:</strong> Melatih evaluasi fungsi kosinus teredam pada sistem siklik non-reversibel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menghitung P_cyc(t) pada beragam t dan menentukan kapan osilasi hampir sepenuhnya teredam.</p>
-  <h4>Poin bahasan</h4><ul><li>Evaluasi P_cyc(t) untuk laju r = 1 dan r = 2</li><li>Identifikasi pergeseran fasa 2pi/3 antar kolom</li><li>Menghitung selang waktu osilasi 2pi / (sqrt(3) r)</li><li>Uji jumlah baris dan uji jejak</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Evaluasi P_cyc(t) untuk laju r = 1 dan r = 2</li><li>Identifikasi pergeseran fasa 2pi/3 antar kolom</li><li>Menghitung periode osilasi semu 4pi / (sqrt(3) r)</li><li>Uji jumlah baris dan uji jejak</li></ul>
   <h4>Definisi &amp; notasi</h4><p>Periode osilasi semu pada siklus simetris laju r adalah T_osc = 4pi / (sqrt(3) r), sedangkan amplop redamannya meluruh sebagai e^{-3rt/2}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusi sudut theta = sqrt(3)rt/2 ke rumus Bab 9.B dan jumlahkan cos(theta) + cos(theta-2pi/3) + cos(theta+2pi/3) = 0 untuk memeriksa jumlah baris = 1.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: Untuk r = 1, T_osc = 4pi/sqrt(3) ~ 7,255 jam. Dalam satu periode penuh, amplop e^{-1,5 x 7,255} ~ 0,000019 sehingga osilasi nyaris tak terlihat setelah satu putaran. Pada t = 1: p_{00}(1) = 0,429705, p_{01}(1) = 0,383281, p_{02}(1) = 0,187015. Latihan: Hitung baris 0 dari P_cyc(0,5).</p>
