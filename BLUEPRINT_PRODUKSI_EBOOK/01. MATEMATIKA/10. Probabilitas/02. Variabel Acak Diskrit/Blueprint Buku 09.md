@@ -511,7 +511,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur verifikasi arah 2: (1) tetapkan X, Y independen adil (masing-masing 0,50); (2) definisikan Z = X + Y; (3) hitung P(Y=1 | X=1, Z=1) = 0 ≠ P(Y=1 | Z=1) = 0,50; (4) simpulkan X ⊥̸ Y | Z.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua alarm independen X dan Y menyala masing-masing dengan peluang 0,20. Diketahui Z = max(X,Y) = 1 (setidaknya satu alarm berbunyi). P(Z=1) = 1 − 0,80² = 0,36. Maka P(X=1 | Z=1) = 0,20/0,36 ≈ 0,556, tetapi P(X=1 | Y=1, Z=1) = 1, sedangkan P(X=1 | Y=0, Z=1) = 0,16/0,16? Cek teliti: P(X=1, Y=0, Z=1) = 0,20×0,80 = 0,16 dan P(Y=0, Z=1) = 0,16, sehingga P(X=1 | Y=0, Z=1) = 1,00! Itu bukti explaining away yang tajam. Latihan: hitung ulang bila Z = X + Y.</p>
+  <p>Dua alarm independen X dan Y menyala masing-masing dengan peluang 0,20. Diketahui Z = max(X,Y) = 1 (setidaknya satu alarm berbunyi). P(Z=1) = 1 − 0,80² = 0,36. Maka P(X=1 | Z=1) = 0,20/0,36 ≈ 0,556, sedangkan P(X=1 | Y=1, Z=1) = P(X=1 | Y=1) = P(X=1) = 0,20 dan P(X=1 | Y=0, Z=1) = 0,16/0,16 = 1,00 (efek explaining away yang tajam). Latihan: hitung ulang bila Z = X + Y.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas inferensi kausal formal (do-calculus Pearl); fokus pada identitas peluang diskrit murni.</p>
   <h4>Keterkaitan</h4>
@@ -1508,7 +1508,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah identifikasi: (1) periksa apakah setiap baris PMF bersyarat hanya memuat satu angka 1 (→ W=0); (2) periksa apakah seluruh nilai g(x) identik (→ B=0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika Y = X² untuk X ∈ {−1, 0, 1} adil, maka diberikan X, Y pasti sehingga W = 0 dan seluruh Var(Y) = 0,25 berasal dari B = Var(X²) = 0,25. Sebaliknya, pada contoh Bab 10E (lini produksi), B = 0 sehingga seluruh Var(Y) berasal dari W. Latihan: berikan contoh peubah biner dengan B = W tepat setengah-setengah.</p>
+  <p>Jika Y = X² untuk X ∈ {−1, 0, 1} adil, maka diberikan X, Y pasti sehingga W = 0 dan seluruh Var(Y) = 2/9 ≈ 0,222 berasal dari B = Var(X²) = 2/9 ≈ 0,222. Sebaliknya, pada contoh Bab 10E (lini produksi), B = 0 sehingga seluruh Var(Y) berasal dari W. Latihan: berikan contoh peubah biner dengan B = W tepat setengah-setengah.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas karakterisasi ruang Hilbert proyeksi ortogonal dimensi tak hingga.</p>
   <h4>Keterkaitan</h4>
@@ -1861,7 +1861,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur pemeriksaan: ajukan pertanyaan 'jika saya tahu total ada N = n item, apakah sebaran nilai item pertama berubah?'. Jika ya, asumsi independensi gagal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan seorang melempar dadu: N adalah hasil dadu pertama (X₁), lalu ia menjumlahkan X₁ + … + X_N. Maka pada N=6, diketahui X₁=6 bukan lagi rata-rata 3,5! Jadi E[S | N=6] = 6 + 5(3,5) = 23,5 ≠ 6(3,5) = 21. Latihan: hitung E[S] eksak untuk contoh ketergantungan ini (hasil: 1 + E[N²]? Tidak, hitung per n=1..6!).</p>
+  <p>Misalkan seorang melempar dadu: N adalah hasil dadu pertama (X₁), lalu ia menjumlahkan X₁ + … + X_N. Maka pada N=6, diketahui X₁=6 bukan lagi rata-rata 3,5! Jadi E[S | N=6] = 6 + 5(3,5) = 23,5 ≠ 6(3,5) = 21. Latihan: hitung E[S] eksak untuk contoh ketergantungan ini (petunjuk: hitung per n = 1, …, 6 memakai E[S | N = n] = n + (n − 1)·3,5; hasil: E[S] = 12,25).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teorema Wald untuk barisan bergantung (martingale umum).</p>
   <h4>Keterkaitan</h4>
@@ -1996,7 +1996,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) kunci X = x; (2) minimalkan R(a|x) = E[(Y − μ(x) + μ(x) − a)² | X=x] = Var(Y|X=x) + (μ(x) − a)² terhadap skalar a; (3) peroleh a* = μ(x) = E[Y|X=x].</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Peubah Y ∈ {0, 2, 5} given X=1 memiliki PMF (0,20; 0,50; 0,30) → μ(1)=2,50 dan Var(Y|1)=2,65. Jika seorang memprediksi a=2, MSE bersyaratnya = 2,65 + (2,50−2)² = 2,90. Jika memakai a=3, MSE bersyaratnya = 2,65 + 0,25 = 2,90. Minimum tepat di a*=2,50 dengan MSE = 2,65. Latihan: verifikasi angka 2,65 dengan menghitung langsung Σ (y − 2,50)² p(y|1).</p>
+  <p>Peubah Y ∈ {0, 2, 5} given X=1 memiliki PMF (0,20; 0,50; 0,30) → μ(1)=2,50 dan Var(Y|1)=3,25. Jika seorang memprediksi a=2, MSE bersyaratnya = 3,25 + (2,50−2)² = 3,50. Jika memakai a=3, MSE bersyaratnya = 3,25 + 0,25 = 3,50. Minimum tepat di a*=2,50 dengan MSE = 3,25. Latihan: verifikasi angka 3,25 dengan menghitung langsung Σ (y − 2,50)² p(y|1).</p>
   <h4>Batas Cakupan</h4>
   <p>Optimisasi empiris berbasis sampel (minimisasi RSS dari data latih) berada pada cabang Statistika/Pembelajaran Mesin.</p>
   <h4>Keterkaitan</h4>
@@ -2479,7 +2479,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah cek cepat: (1) cek apakah setiap sinyal y menghasilkan a*(y) = a₀*; (2) jika semua sama, langsung simpulkan EVSI = 0 tanpa perlu menghitung pembobotan akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Misalkan pada contoh Bab 18C, sinyal cuaca sangat lemah: p_{Y|Θ}(C|θ₁)=0,55 dan p_{Y|Θ}(H|θ₂)=0,55. Titik impas padi vs jagung dari Bab 18A adalah p(θ₁) = 35/45 ≈ 0,778? Cek: 100p + 20(1−p) = 65p + 55(1−p) ⇒ 80p+20 = 10p+55 ⇒ 70p=35 ⇒ p=0,50! Cek saat Y=H: p_{Θ|Y}(θ₁|H) = 0,6(0,45)/(0,6×0,45 + 0,4×0,55) = 0,27/0,49 ≈ 0,551 > 0,50. Karena posterior masih di atas 0,50, petani tetap memilih padi bahkan saat sinyal bilang hujan! Akibatnya EVSI = 0. Latihan: cari akurasi sinyal minimum q agar EVSI > 0.</p>
+  <p>Misalkan pada contoh Bab 18C, sinyal cuaca sangat lemah: p_{Y|Θ}(C|θ₁)=0,55 dan p_{Y|Θ}(H|θ₂)=0,55. Titik impas padi vs jagung dari Bab 18A diperoleh dari 100p + 20(1−p) = 65p + 55(1−p) ⇒ 80p + 20 = 10p + 55 ⇒ 70p = 35 ⇒ p(θ₁) = 0,50. Saat Y = H: p_{Θ|Y}(θ₁|H) = 0,6(0,45)/(0,6×0,45 + 0,4×0,55) = 0,27/0,49 ≈ 0,551 > 0,50. Karena posterior masih di atas 0,50, petani tetap memilih padi bahkan saat sinyal bilang hujan! Akibatnya EVSI = 0. Latihan: cari akurasi sinyal minimum q agar EVSI > 0.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas konsep entropi/informasi bersama Shannon (bidang Ilmu Komputer/Teori Informasi).</p>
   <h4>Keterkaitan</h4>
@@ -2812,10 +2812,11 @@
 </details>
 
 <h2>Daftar Pustaka</h2>
+<ul><h2>Daftar Pustaka</h2>
 <ul>
-  <li>Bertsekas, D. P., &amp; Tsitsiklis, J. N. (2008). <em>Introduction to Probability</em> (2nd ed.). Athena Scientific. ISBN 978-1-886529-23-6. Tautan: <a href="http://www.athenasc.com/probbook.html">athenasc.com/probbook.html</a>. (Rujukan utama Bab 1, 5, 15).</li>
-  <li>Blitzstein, J. K., &amp; Hwang, J. (2019). <em>Introduction to Probability</em> (2nd ed.). Chapman and Hall/CRC. ISBN 978-1-138-36991-7. (Rujukan utama Bab 1, 4, 5, 6, 7, 8, 9, 11, 14).</li>
+  <li>Bertsekas, D. P., &amp; Tsitsiklis, J. N. (2008). <em>Introduction to Probability</em> (2nd ed.). Athena Scientific. ISBN 978-1-886529-23-6. Tautan: <a href="http://www.athenasc.com/probbook.html">athenasc.com/probbook.html</a>. (Rujukan utama Bab 1, 3, 5, 15, 16, 18).</li>
+  <li>Blitzstein, J. K., &amp; Hwang, J. (2019). <em>Introduction to Probability</em> (2nd ed.). Chapman and Hall/CRC. ISBN 978-1-138-36991-7. (Rujukan utama Bab 1, 4, 5, 6, 7, 8, 9, 11, 14, 17, 19).</li>
   <li>Durrett, R. (2019). <em>Probability: Theory and Examples</em> (5th ed.). Cambridge University Press. ISBN 978-1-108-47368-2. (Rujukan batas teori ukur dan σ-aljabar pada Bab 1, 6, 7, 14).</li>
   <li>Grinstead, C. M., &amp; Snell, J. L. (2003). <em>Introduction to Probability</em> (2nd ed.). American Mathematical Society. Tautan: <a href="https://math.dartmouth.edu/~prob/prob/prob.pdf">math.dartmouth.edu/~prob/prob/prob.pdf</a>. (Rujukan fungsi pembangkit dan simulasi pada Bab 13, 14).</li>
-  <li>Ross, S. M. (2020). <em>A First Course in Probability</em> (10th ed., Global Edition). Pearson Education. ISBN 978-1-292-26920-7. (Rujukan utama Bab 1, 2, 4, 5, 6, 8, 11, 13, 14, 15).</li>
+  <li>Ross, S. M. (2020). <em>A First Course in Probability</em> (10th ed., Global Edition). Pearson Education. ISBN 978-1-292-26920-7. (Rujukan utama Bab 1, 2, 4, 5, 6, 8, 10, 11, 12, 13, 14, 15, 20).</li>
 </ul>
