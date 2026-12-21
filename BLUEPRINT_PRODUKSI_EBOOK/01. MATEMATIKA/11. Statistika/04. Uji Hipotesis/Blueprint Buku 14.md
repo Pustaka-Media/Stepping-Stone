@@ -29,13 +29,13 @@
   <p>Langkah konseptual: (1) tetapkan dugaan awal $H_0$; (2) rumuskan model peluang $P_0$ ketika $H_0$ benar; (3) ukur penyimpangan realisasi $\mathbf{x}$; (4) simpulkan apakah $\mathbf{x}$ tergolong sangat langka di bawah $P_0$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menimbang 36 kantong kopi berlabel 250 g. Jika rata-rata sampel 247,5 g dengan galat baku 1,0 g, penyimpangan $-2,5$ simpangan baku tergolong janggal bila isi sebenarnya tetap 250 g. Latihan: tuliskan analogi serupa untuk uji daya tahan lampu LED berlabel 10.000 jam.</p>
+  <p>Contoh: menguji kekuatan tarik 25 sampel tali baja berlabel rata-rata 1.200 N. Jika rata-rata sampel 1.182 N dengan galat baku 7,5 N, penyimpangan $-2,40$ kali galat baku tergolong janggal apabila kekuatan sebenarnya tetap 1.200 N. Latihan: tuliskan penalaran kontradiksi serupa untuk uji umur pakai lampu LED berlabel 10.000 jam.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas logika dasar inferensi uji. Perhitungan formal galat tipe I dan daya uji dibahas pada Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pintu masuk menuju perumusan formal hipotesis nol pada Bab 2 dan seluruh buku ini. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Neyman &amp; Pearson (1933); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menjadi pintu masuk menuju perumusan formal hipotesis nol pada Bab 2 dan seluruh buku ini. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933), hlm. 291–293 (prinsip bukti kontradiksi uji); Casella &amp; Berger (2002), Seksi 8.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira satu sampel langka membuktikan secara mutlak bahwa klaim awal pasti salah; padahal peluang kecil hanya mengindikasikan ketidakcocokan data terhadap asumsi.</p>
@@ -67,7 +67,7 @@
   <p>Analogi hukum berhenti pada intuisi beban pembuktian dan tidak mencakup fungsi kerugian finansial atau teori keputusan Bayesian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkuat Subbab 1A dan menjadi jembatan psikologis menuju penulisan formal $H_0$ di Bab 2. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Neyman &amp; Pearson (1933); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Memperkuat Subbab 1A dan menjadi jembatan psikologis menuju penulisan formal $H_0$ di Bab 2. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 8.1 (kerangka keputusan awal); Neyman &amp; Pearson (1933), hlm. 297.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan putusan 'tidak cukup bukti menolak' dengan bukti positif bahwa klaim produsen benar sepenuhnya.</p>
@@ -99,7 +99,7 @@
   <p>Tidak membahas teknik pendugaan titik maupun selang kepercayaan yang telah dituntaskan pada rumpun 03.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menggunakan fondasi statistik deskriptif dan pendugaan sebagai pijakan langsung ke Bab 2 dan Bab 3. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Neyman &amp; Pearson (1933); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menggunakan fondasi statistik deskriptif dan pendugaan sebagai pijakan langsung ke Bab 2 dan Bab 3. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.1 (parameter vs statistik); Montgomery &amp; Runger (2018), Seksi 9-1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis hipotesis nol menggunakan $\bar{x}$ atau $\hat{p}$ karena bingung membedakan besaran terhitung dan parameter sasaran.</p>
@@ -131,7 +131,7 @@
   <p>Tidak mengulang rumus konstruksi selang kepercayaan dari rumpun 03 maupun pembahasan mendalam ukuran efek di Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perspektif inferensi dari Buku 10–13 sebelum mengunci aturan uji formal pada Bab 6–8. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Neyman &amp; Pearson (1933); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Melengkapi perspektif inferensi dari Buku 10–13 sebelum mengunci aturan uji formal pada Bab 6–8. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8–9 (dualitas uji &amp; selang kepercayaan); Montgomery &amp; Runger (2018), Seksi 9-2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap selang kepercayaan tidak berhubungan dengan uji hipotesis, padahal keduanya saling berkorespondensi pada taraf nyata yang sama.</p>
@@ -163,7 +163,7 @@
   <p>Pengujian formal diagnostik normalitas dan metode nonparametrik diserahkan ke rumpun 07.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengawal mutu bagi seluruh perhitungan statistik uji pada Bab 4, Bab 5, dan Bab 8. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Neyman &amp; Pearson (1933); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menjadi pengawal mutu bagi seluruh perhitungan statistik uji pada Bab 4, Bab 5, dan Bab 8. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1 (asumsi model); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung memakai rumus distribusi Normal pada data yang diambil secara berkerumun atau sarat pencilan ekstrem tanpa pemeriksaan awal.</p>
@@ -195,7 +195,7 @@
   <p>Subbab orientasi peta seri; tidak membahas rincian teknis tiap buku tetangga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup orientasi Bab 1 dan mencegah tumpang tindih ekspektasi pembaca di seluruh kelompok 04. Uji Hipotesis. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Neyman &amp; Pearson (1933); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menutup orientasi Bab 1 dan mencegah tumpang tindih ekspektasi pembaca di seluruh kelompok 04. Uji Hipotesis. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10 (peta alur uji hipotesis); Montgomery &amp; Runger (2018), Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melompat langsung ke buku katalog uji khusus tanpa menguasai penempatan tanda kesetaraan dan aturan wilayah kritis di Buku 14.</p>
@@ -234,7 +234,7 @@
   <p>Tidak mencakup pemilihan taraf nyata atau konstruksi wilayah kritis yang diuraikan pada Bab 6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti Bab 1 dengan memformalkan sisi pertama pasangan hipotesis sebelum Bab 3. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8; Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Menindaklanjuti Bab 1 dengan memformalkan sisi pertama pasangan hipotesis sebelum Bab 3. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 8.1 (definisi ruang parameter nol); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis ketaksamaan ketat ($<$ atau $>$) pada $H_0$ sehingga sebaran rujukan pada titik batas menjadi tidak terdefinisi.</p>
@@ -248,10 +248,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengklasifikasikan pernyataan nol ke dalam kategori sederhana (*simple*) dan majemuk (*composite*) berdasarkan jumlah titik parameter.</p>
+  <p>Mengklasifikasikan pernyataan nol ke dalam kategori sederhana (<em>simple</em>) dan majemuk (<em>composite</em>) berdasarkan jumlah titik parameter.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Definisi nol sederhana: satu nilai parameter tunggal yang sepenuhnya menentukan distribusi.</li><li>Definisi nol majemuk: himpunan lebih dari satu nilai parameter (misalnya interval setengah garis).</li><li>Cara menetapkan distribusi terburuk (*least favorable*) pada batas $\theta_0$ saat menguji nol majemuk.</li></ul>
+  <ul><li>Definisi nol sederhana: satu nilai parameter tunggal yang sepenuhnya menentukan distribusi.</li><li>Definisi nol majemuk: himpunan lebih dari satu nilai parameter (misalnya interval setengah garis).</li><li>Cara menetapkan distribusi terburuk (<em>least favorable</em>) pada batas $\theta_0$ saat menguji nol majemuk.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $\Theta_0 = \{\theta_0\}$ tunggal, $H_0$ disebut <em>sederhana</em>. Jika $|\Theta_0| > 1$ (misalnya $\Theta_0 = (-\infty, \theta_0]$), $H_0$ disebut <em>majemuk</em> (Hogg, McKean & Craig, 2019).</p>
@@ -266,7 +266,7 @@
   <p>Bukti teoretis Lemma Neyman-Pearson untuk uji optimal sederhana berada di luar cakupan Buku 14 (dibahas lanjut di inferensi matematis).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan pemahaman tentang penetapan sebaran rujukan nol di Bab 5. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8; Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Mempersiapkan pemahaman tentang penetapan sebaran rujukan nol di Bab 5. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Seksi 4.5 &amp; 8.1 (hipotesis sederhana vs majemuk); Neyman &amp; Pearson (1933), hlm. 293.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap $H_0: \mu = 10$ otomatis sederhana padahal parameter ragam $\sigma^2$ masih belum ditentukan.</p>
@@ -298,7 +298,7 @@
   <p>Katalog prosedur hitung uji rata-rata/varians menjadi milik Buku 16 dan uji proporsi milik Buku 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memberi notasi seragam yang dipakai ulang pada latihan Bab 13 dan studi kasus Bab 15 serta Bab 18. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8; Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Memberi notasi seragam yang dipakai ulang pada latihan Bab 13 dan studi kasus Bab 15 serta Bab 18. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-2 s.d. 9-5 (parameter tunggal); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.2–10.8.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis $p = 2\%$ sebagai $p = 2$ dalam rumus uji alih-alih desimal $0,02$, atau mencampur $\sigma$ dengan $\sigma^2$.</p>
@@ -330,7 +330,7 @@
   <p>Analisis biaya kerugian moneter akibat salah tolak atau gagal tolak diulas rinci di Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan logika hukum Subbab 1B dengan pemilihan arah uji di Bab 10. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8; Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Mengaitkan logika hukum Subbab 1B dengan pemilihan arah uji di Bab 10. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933), hlm. 297 (beban pembuktian status quo); Montgomery &amp; Runger (2018), Seksi 9-1.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menempatkan klaim yang ingin 'dipromosikan' ke dalam $H_0$ lalu memperlakukan ketiadaan bukti penolakan sebagai pengesahan.</p>
@@ -362,7 +362,7 @@
   <p>Tidak membahas desain kuesioner maupun teknik pengukuran psikometrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 2 dengan jaminan mutu sebelum menyandingkan $H_0$ dengan $H_1$ pada Bab 3. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8; Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Menutup Bab 2 dengan jaminan mutu sebelum menyandingkan $H_0$ dengan $H_1$ pada Bab 3. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 8.1 (partisi ruang parameter); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuat pernyataan nol yang selalu benar untuk semua data sehingga tidak pernah mungkin ditolak oleh bukti apa pun.</p>
@@ -401,7 +401,7 @@
   <p>Tidak membahas perhitungan besar efek minimum atau daya statistik di Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 2 untuk melengkapi pasangan hipotesis formal. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Melanjutkan Bab 2 untuk melengkapi pasangan hipotesis formal. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 8.1 (komplemen hipotesis alternatif); Montgomery &amp; Runger (2018), Seksi 9-1.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tanda sama dengan pada $H_1$, padahal $H_1$ dirancang untuk memuat pernyataan perubahan atau ketidaksetaraan.</p>
@@ -433,7 +433,7 @@
   <p>Pencarian uji seragam paling kuasa (UMP) untuk alternatif majemuk tidak diuraikan pada Buku 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar pemisahan uji satu sisi dan dua sisi pada Bab 9. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menjadi dasar pemisahan uji satu sisi dan dua sisi pada Bab 9. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Seksi 8.1 (alternatif titik vs arah); Neyman &amp; Pearson (1933), hlm. 297–298.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis alternatif titik sembarang $\mu = 105$ tanpa alasan teoretis padahal maksudnya hanya menguji $\mu > 100$.</p>
@@ -462,10 +462,10 @@
   <p>Contoh cacat: $H_0: \mu = 50$ dan $H_1: \mu > 50$ meninggalkan daerah $\mu < 50$ tanpa cakupan; revisi menjadi $H_0: \mu \le 50$ lawan $H_1: \mu > 50$ (atau nyatakan eksplisit domain $\mu \ge 50$). Latihan: perbaiki tiga pasangan hipotesis tumpang tindih.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Uji kesetaraan (*equivalence testing*) dengan interval nol $\theta \in [\theta_L, \theta_U]$ hanya disebut sebagai catatan lanjut.</p>
+  <p>Uji kesetaraan (<em>equivalence testing</em>) dengan interval nol $\theta \in [\theta_L, \theta_U]$ hanya disebut sebagai catatan lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga keutuhan logika sebelum melangkah ke Bab 4 dan Bab 12. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menjaga keutuhan logika sebelum melangkah ke Bab 4 dan Bab 12. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 8.1 (partisi saling asing); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan pasangan $H_0: \mu \ge 20$ dan $H_1: \mu \le 20$ yang membuat titik $\mu = 20$ masuk ke kedua hipotesis sekaligus.</p>
@@ -497,7 +497,7 @@
   <p>Hanya berlaku untuk klaim satu parameter tunggal; tidak mencakup hipotesis interaksi multivariat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi latihan langsung bagi Bab 10 dan Bab 13. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menjadi latihan langsung bagi Bab 10 dan Bab 13. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.2 (perumusan soal cerita); Montgomery &amp; Runger (2018), Seksi 9-1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengaitkan kata 'lebih baik' secara mekanis dengan tanda '$>$' tanpa memperhatikan apakah nilai rendah justru lebih baik (mis. waktu tunggu atau cacat produk).</p>
@@ -529,7 +529,7 @@
   <p>Tidak mencakup kuantifikasi utilitas finansial maupun uji non-inferioritas klinis rinci.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan Bab 3 dengan aplikasi dunia nyata di Bab 17 dan Bab 18. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 8; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Mengaitkan Bab 3 dengan aplikasi dunia nyata di Bab 17 dan Bab 18. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1.1 (tujuan keputusan praktis); Wasserstein &amp; Lazar (2016), Prinsip 3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai uji dua arah karena kebiasaan perangkat lunak padahal masalah keputusan praktis bersifat sepihak tegas.</p>
@@ -553,7 +553,7 @@
   <p>Memperkenalkan konsep statistik uji sebagai fungsi terukur dari sampel acak tanpa bergantung pada parameter yang tidak diketahui.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep reduksi dimensi dari $(X_1, \dots, X_n)$ menjadi skalar $T$.</li><li>Sifat informasi relevan: statistik yang baik menangkap selisih estimasi terhadap nilai nol relatif terhadap galat baku.</li><li>Pengantar ide statistik cukup (*sufficient statistic*) secara intuitif.</li></ul>
+  <ul><li>Konsep reduksi dimensi dari $(X_1, \dots, X_n)$ menjadi skalar $T$.</li><li>Sifat informasi relevan: statistik yang baik menangkap selisih estimasi terhadap nilai nol relatif terhadap galat baku.</li><li>Pengantar ide statistik cukup (<em>sufficient statistic</em>) secara intuitif.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Statistik uji</em> adalah fungsi $T = T(X_1, \dots, X_n)$ yang dapat dihitung sepenuhnya dari data sampel dan konstanta yang ditetapkan di $H_0$.</p>
@@ -568,7 +568,7 @@
   <p>Penurunan aljabar teorema faktorisasi Neyman-Fisher untuk statistik cukup berada di luar cakupan Buku 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan data mentah dengan pemetaan sebaran rujukan pada Bab 5. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 6 &amp; 8; NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Menghubungkan data mentah dengan pemetaan sebaran rujukan pada Bab 5. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 6.2 (statistik cukup) &amp; 8.1; Hogg, McKean &amp; Craig (2019), Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasukkan parameter populasi tak diketahui (seperti $\sigma$ asli) ke dalam rumus akhir yang seharusnya dihitung dari data.</p>
@@ -582,7 +582,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menguraikan sifat besaran pivot (*pivotal quantity*) yang memungkinkan penggunaan tabel distribusi baku universal.</p>
+  <p>Menguraikan sifat besaran pivot (<em>pivotal quantity</em>) yang memungkinkan penggunaan tabel distribusi baku universal.</p>
 
   <h4>Poin bahasan</h4>
   <ul><li>Definisi konseptual pivot: sebaran probabilitas yang tetap sama meski skala satuan data berubah.</li><li>Contoh normalisasi $\bar{X}$ menjadi $Z$ atau $t$ sehingga tidak bergantung pada $\mu_0$ maupun $\sigma$.</li><li>Alasan efisiensi tabel dan perbandingan lintas studi.</li></ul>
@@ -600,7 +600,7 @@
   <p>Tidak mencakup konstruksi pivot asimtotik kompleks seperti uji skor Rao atau uji rasio likelihood umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 4A dan mempermudah pembacaan titik kritis di Bab 6. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 6 &amp; 8; NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Melengkapi Subbab 4A dan mempermudah pembacaan titik kritis di Bab 6. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 9.2 (besaran pivot); Hogg, McKean &amp; Craig (2019), Seksi 4.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membandingkan selisih mentah $\bar{x} - \mu_0$ tanpa menstandarkannya dengan galat baku sehingga skala variabilitas diabaikan.</p>
@@ -632,7 +632,7 @@
   <p>Rumus lengkap dan varian dua sampel dibahas tuntas pada Buku 16 dan Buku 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi panduan awal yang kelak disintesiskan ulang dalam peta pemilihan uji di Buku 18. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 6 &amp; 8; NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Menjadi panduan awal yang kelak disintesiskan ulang dalam peta pemilihan uji di Buku 18. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10 (pemilihan jenis uji); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerapkan statistik uji rata-rata kontinu pada data kategori ordinal tanpa mempertimbangkan asumsi interval.</p>
@@ -664,7 +664,7 @@
   <p>Asal-usul penurunan matematis sebaran $Z$, $t$, dan $\chi^2$ menjadi milik Buku 09.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar penggunaan contoh terhitung di Bab 8, Bab 14, dan Bab 15. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 6 &amp; 8; NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Menjadi dasar penggunaan contoh terhitung di Bab 8, Bab 14, dan Bab 15. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-2, 9-3, &amp; 9-4 (statistik Z, t, khi-kuadrat); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tabel $Z$ untuk sampel kecil ($n = 12$) saat $\sigma$ diganti dengan simpangan baku sampel $s$.</p>
@@ -696,7 +696,7 @@
   <p>Alternatif nonparametrik bila syarat gagal terpenuhi diserahkan pada rumpun 07.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 4 dan menjadi bekal sebelum mempelajari distribusi statistik uji di Bab 5. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Bab 6 &amp; 8; NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Menutup Bab 4 dan menjadi bekal sebelum mempelajari distribusi statistik uji di Bab 5. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (cek pra-syarat); Montgomery &amp; Runger (2018), Seksi 9-5 (uji proporsi).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung menekan tombol hitung pada perangkat lunak tanpa memeriksa apakah syarat ukuran sampel atau normalitas terpenuhi.</p>
@@ -735,7 +735,7 @@
   <p>Tidak membuktikan teorema limit pusat secara matematis (milik cabang Probabilitas).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan definisi statistik uji di Bab 4 dengan penentuan batas wilayah kritis di Bab 6. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8.</p>
+  <p>Menghubungkan definisi statistik uji di Bab 4 dengan penentuan batas wilayah kritis di Bab 6. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Seksi 4.5 (sebaran rujukan nol); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira distribusi nol adalah distribusi data mentah $X_i$ alih-alih distribusi statistik uji $T$ yang diringkas dari sampel.</p>
@@ -752,10 +752,10 @@
   <p>Menekankan sifat bahwa hipotesis majemuk dievaluasi pada titik batas $\theta = \theta_0$ yang paling dekat dengan $H_1$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kurva skala asli ($\bar{X}$) berpusat di $\mu_0$ sedangkan kurva baku ($Z, t$) berpusat di 0.</li><li>Prinsip titik batas konservatif (*least favorable*) untuk $H_0: \mu \le \mu_0$.</li><li>Mengapa menggeser $\mu_0$ mengubah batas tolak asli tanpa mengubah titik kritis baku.</li></ul>
+  <ul><li>Kurva skala asli ($\bar{X}$) berpusat di $\mu_0$ sedangkan kurva baku ($Z, t$) berpusat di 0.</li><li>Prinsip titik batas konservatif (<em>least favorable</em>) untuk $H_0: \mu \le \mu_0$.</li><li>Mengapa menggeser $\mu_0$ mengubah batas tolak asli tanpa mengubah titik kritis baku.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $H_0: \mu \le \mu_0$, probabilitas menolak $H_0$ mencapai maksimum pada titik batas $\mu = \mu_0$ (Devore / Walpole et al., 2012, Bab 10).</p>
+  <p>Untuk $H_0: \mu \le \mu_0$, probabilitas menolak $H_0$ mencapai maksimum pada titik batas $\mu = \mu_0$ (Walpole et al., 2012, Bab 10).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) tetapkan titik batas $\theta_0$ dari pernyataan $H_0$; (2) susun kurva $f_0$ pada titik batas tersebut; (3) perhatikan bahwa nilai di dalam interior $H_0$ menghasilkan ekor penolakan lebih kecil.</p>
@@ -767,7 +767,7 @@
   <p>Pembuktian formal fungsi kuasa monoton pada keluarga eksponensial menjadi milik Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari konsep batas kritis dalam satuan asli pada Subbab 6E. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8.</p>
+  <p>Mendasari konsep batas kritis dalam satuan asli pada Subbab 6E. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10 (evaluasi titik batas nol); Casella &amp; Berger (2002), Seksi 8.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira untuk $H_0: \mu \le 100$ nilai rata-rata sampel harus diuji terhadap angka yang lebih kecil dari 100 tanpa alasan.</p>
@@ -796,10 +796,10 @@
   <p>Contoh: pada data waktu tunggu layanan yang sangat miring ke kanan, $n = 8$ tidak cukup untuk hampiran Normal baku; diperlukan sampel lebih besar atau metode lain. Latihan: beri contoh dua fenomena nyata yang tepat memakai sebaran eksak dan dua yang memakai hampiran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Metode *bootstrap* dan uji permutasi modern dibahas pada rumpun 07 dan 08.</p>
+  <p>Metode <em>bootstrap</em> dan uji permutasi modern dibahas pada rumpun 07 dan 08.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pertimbangan langsung saat memilih tabel kritis $Z$ atau $t$ pada Bab 14. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8.</p>
+  <p>Menjadi pertimbangan langsung saat memilih tabel kritis $Z$ atau $t$ pada Bab 14. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Bab 5 (teori sampel besar); Montgomery &amp; Runger (2018), Seksi 9-2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengutip aturan mutlak '$n \ge 30$ selalu normal' tanpa peduli tingkat kemiringan atau adanya pencilan berat pada data.</p>
@@ -831,7 +831,7 @@
   <p>Penurunan fungsi kepekatan peluang Gamma bagi sebaran $t$ dan $\chi^2$ menjadi milik Buku 09.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan latihan penentuan titik kritis di Subbab 14B dan 14C. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8.</p>
+  <p>Menyiapkan latihan penentuan titik kritis di Subbab 14B dan 14C. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-3 &amp; 9-4 (pengaruh derajat bebas); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menukar $df = n - 1$ dengan $n$ saat membaca tabel kritis $t$ atau $\chi^2$.</p>
@@ -863,7 +863,7 @@
   <p>Pemodelan korelasi deret waktu menjadi milik rumpun 08.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5 sebelum masuk ke pemotongan wilayah kritis di Bab 6. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; Hogg, McKean &amp; Craig (2019), Bab 4 &amp; 8.</p>
+  <p>Menutup Bab 5 sebelum masuk ke pemotongan wilayah kritis di Bab 6. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 5.2 (kovarians sampel tak bebas); Wasserstein &amp; Lazar (2016), Prinsip 1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap semakin banyak pencatatan berulang dari sumber yang sama selalu memberi bukti sekuat sampel acak independen.</p>
@@ -902,7 +902,7 @@
   <p>Optimalisasi bentuk wilayah kritis menggunakan rasio kemungkinan bukan fokus buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani distribusi nol Bab 5 dengan aturan keputusan Bab 7. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 &amp; 7.2.2.</p>
+  <p>Menjembatani distribusi nol Bab 5 dengan aturan keputusan Bab 7. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933), hlm. 297 (definisi wilayah kritis); Casella &amp; Berger (2002), Seksi 8.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menempatkan wilayah kritis di arah berlawanan dengan ketaksamaan yang tertera pada $H_1$.</p>
@@ -934,7 +934,7 @@
   <p>Prosedur evaluasi alasan pemilihan nilai $\alpha$ (mis. 0,01 vs 0,05) dibahas lebih dalam di Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendasari tabel ringkas titik kritis Bab 11 dan latihan Bab 14. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 &amp; 7.2.2.</p>
+  <p>Mendasari tabel ringkas titik kritis Bab 11 dan latihan Bab 14. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (kuantil kritis); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan nilai $z_{\alpha}$ untuk uji dua arah tanpa membagi $\alpha$ menjadi dua ekor $\alpha/2$.</p>
@@ -966,7 +966,7 @@
   <p>Pembahasan alasan pemilihan arah uji berdasarkan pertanyaan disimpan khusus untuk Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi rujukan visual langsung untuk Bab 9. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 &amp; 7.2.2.</p>
+  <p>Menjadi rujukan visual langsung untuk Bab 9. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2 (geometri satu/dua ekor); Montgomery &amp; Runger (2018), Seksi 9-1.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menaruh tanda negatif pada titik kritis kiri sebaran $\chi^2$ seolah-olah sebaran tersebut simetris di nol.</p>
@@ -998,7 +998,7 @@
   <p>Efek mengecilnya $\alpha$ terhadap kenaikan kesalahan tipe II ($\beta$) dan turunnya daya diulas lengkap di Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan intuisi kekuatan bukti awal pada Bab 16. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 &amp; 7.2.2.</p>
+  <p>Mempersiapkan intuisi kekuatan bukti awal pada Bab 16. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933), hlm. 297 (hubungan ukuran uji dan wilayah kritis); Casella &amp; Berger (2002), Seksi 8.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyangka $\alpha$ yang lebih kecil membuat pengujian 'lebih sensitif' menangkap perbedaan kecil, padahal justru memperketat syarat penolakan.</p>
@@ -1030,7 +1030,7 @@
   <p>Interval batas prediksi atau toleransi proses pengendalian kualitas dibahas di rumpun 06.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan latihan Bab 14D dan aplikasi penimbangan BDKT di Bab 15. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 &amp; 7.2.2.</p>
+  <p>Menyiapkan latihan Bab 14D dan aplikasi penimbangan BDKT di Bab 15. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-2 (konversi ke batas satuan asli); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa membagi $\sigma$ dengan $\sqrt{n}$ sehingga titik kritis satuan asli menjadi terlalu lebar dan tidak realistis.</p>
@@ -1056,13 +1056,13 @@
   <p>Langkah cek: (1) kenali domain statistik uji; (2) periksa simetri kurva nol terhadap 0; (3) jika tak simetris, baca dua kuantil terpisah ($\alpha/2$ dan $1 - \alpha/2$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $t_{10}$ dua arah $\alpha=0,05$, batas adalah $-2,228$ dan $+2,228$ (simetris di nol). Pada $\chi^2_{10}$ dua arah $\alpha=0,05$, batas adalah $3,247$ dan $20,483$ (tidak simetris terhadap $df=10$). Latihan: bandingkan lebar sisi kiri vs kanan terhadap rata-rata pada $\chi^2_{10}$.</p>
+  <p>Contoh: pada $t_{10}$ dua arah $\alpha=0,05$, batas adalah $-2,228$ dan $+2,228$ (simetris di nol). Pada $\chi^2_{8}$ dua arah $\alpha=0,05$, batas adalah $2,180$ dan $17,535$ (tidak simetris terhadap $df=8$). Latihan: bandingkan lebar sisi kiri ($8-2,180=5,820$) terhadap sisi kanan ($17,535-8=9,535$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada geometri batas; komputasi statistik uji varians penuh dibahas pada Buku 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperdalam Subbab 6C dan menyiapkan latihan Bab 14C. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 &amp; 7.2.2.</p>
+  <p>Memperdalam Subbab 6C dan menyiapkan latihan Bab 14C. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.10 (batas asimetris khi-kuadrat); Montgomery &amp; Runger (2018), Seksi 9-4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghitung batas kiri $\chi^2$ sebagai $df - (\chi^2_{\alpha/2} - df)$ seolah-olah kurvanya simetris.</p>
@@ -1101,7 +1101,7 @@
   <p>Tidak mencakup modifikasi aturan keputusan untuk uji sekuensial atau pengujian ganda di Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan geometri Bab 6 menuju langkah ke-5 dan ke-6 pada prosedur Bab 8. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Wasserstein &amp; Lazar (2016).</p>
+  <p>Melanjutkan geometri Bab 6 menuju langkah ke-5 dan ke-6 pada prosedur Bab 8. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (aturan penolakan); Montgomery &amp; Runger (2018), Seksi 9-1.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan nilai mutlak $|T|$ pada uji satu arah sehingga penolakan ikut terpicu di arah yang berlawanan dengan $H_1$.</p>
@@ -1133,7 +1133,7 @@
   <p>Berlaku pada transformasi linier statistik lokasi; tidak selalu sesederhana ini untuk uji varians rasio non-linier.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Subbab 6E ke tabel dokumentasi Bab 11. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Wasserstein &amp; Lazar (2016).</p>
+  <p>Menghubungkan Subbab 6E ke tabel dokumentasi Bab 11. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-2 (selang penerimaan skala asli); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan pembulatan terlalu dini pada $SE$ sehingga sampel dekat batas kritis memberi keputusan berlawanan antara $Z$ dan $\bar{x}$.</p>
@@ -1162,10 +1162,10 @@
   <p>Contoh: pada uji obat dengan sampel kecil ($n=10$), gagal menolak $H_0$ hanya berarti sampel belum cukup kuat mendeteksi manfaat, bukan membuktikan obat tak berguna. Latihan: perbaiki tiga kalimat kesimpulan laporan praktikum yang terlalu tegas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pendalaman inferensi terhadap klaim kesetaraan dibahas lanjut pada uji *equivalence* di literatur terapan dan Buku 18.</p>
+  <p>Pendalaman inferensi terhadap klaim kesetaraan dibahas lanjut pada uji <em>equivalence</em> di literatur terapan dan Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi benteng utama terhadap kesalahan penafsiran pada Bab 12 dan Bab 17. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Wasserstein &amp; Lazar (2016).</p>
+  <p>Menjadi benteng utama terhadap kesalahan penafsiran pada Bab 12 dan Bab 17. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 2 &amp; 6 (tafsir gagal tolak); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis 'jadi rata-rata populasi terbukti tepat sama dengan 50' hanya karena hasil uji jatuh di luar daerah penolakan.</p>
@@ -1182,7 +1182,7 @@
   <p>Menjelaskan bahaya menggeser batas kritis atau memilih arah uji setelah mengintip hasil pengumpulan data.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep pra-spesifikasi aturan putusan (*a priori rule*).</li><li>Mengapa mengintip data (*data peeking*) merusak taraf nyata nominal $\alpha$.</li><li>Dokumentasi protokol uji sebagai bukti integritas analisis.</li></ul>
+  <ul><li>Konsep pra-spesifikasi aturan putusan (<em>a priori rule</em>).</li><li>Mengapa mengintip data (<em>data peeking</em>) merusak taraf nyata nominal $\alpha$.</li><li>Dokumentasi protokol uji sebagai bukti integritas analisis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Taraf nyata $P(T \in R \mid H_0) = \alpha$ hanya berlaku apabila himpunan $R$ ditetapkan secara bebas dari realisasi sampel $\mathbf{x}$ (NIST/SEMATECH, Seksi 7.1.3.1).</p>
@@ -1194,10 +1194,10 @@
   <p>Contoh: bila peneliti awalnya menetapkan uji dua arah ($|z| \ge 1,96$) namun mendapat $z = 1,75$, mengubah aturan menjadi satu arah kanan ($z \ge 1,645$) demi menolak $H_0$ membuat tingkat kesalahan sejati melampaui 5%. Latihan: jelaskan pelanggaran protokol pada satu skenario evaluasi produk.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Isu *p-hacking* dan koreksi pengujian ganda dibahas komprehensif di Buku 18.</p>
+  <p>Isu <em>p-hacking</em> dan koreksi pengujian ganda dibahas komprehensif di Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan Bab 10 dan kode etik pelaporan di Bab 17. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Wasserstein &amp; Lazar (2016).</p>
+  <p>Mempersiapkan Bab 10 dan kode etik pelaporan di Bab 17. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (penetapan apriori); Wasserstein &amp; Lazar (2016), Prinsip 4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyesuaikan nilai $\alpha$ dari 0,05 menjadi 0,10 setelah mengetahui nilai uji gagal menembus batas.</p>
@@ -1229,7 +1229,7 @@
   <p>Tidak mencakup rekomendasi kebijakan finansial penuh yang diuraikan di Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi tahap ketujuh pada Bab 8 dan penulisan laporan Bab 18. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Wasserstein &amp; Lazar (2016).</p>
+  <p>Melengkapi tahap ketujuh pada Bab 8 dan penulisan laporan Bab 18. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 3 (komunikasi kesimpulan kontekstual); Montgomery &amp; Runger (2018), Seksi 9-1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengakhiri analisis hanya dengan kata 'Tolak $H_0$' tanpa menerangkan maknanya terhadap objek yang diuji.</p>
@@ -1268,7 +1268,7 @@
   <p>Hanya menangani pengujian parameter tunggal sebagai standar pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi awal rangkaian prosedural menuju Subbab 8B–8E. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menjadi awal rangkaian prosedural menuju Subbab 8B–8E. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1.6 (langkah 1–2 prosedur uji); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melompat langsung ke rumus statistik uji tanpa menuliskan definisi simbol parameter terlebih dahulu.</p>
@@ -1300,7 +1300,7 @@
   <p>Optimasi numerik $\alpha$ terhadap $\beta$ dan biaya risiko menjadi milik Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 8A dan memandu pemilihan statistik uji di Subbab 8C. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Melanjutkan Subbab 8A dan memandu pemilihan statistik uji di Subbab 8C. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1.6 (langkah 3 penetapan alfa); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan nilai $\alpha$ tersirat tanpa ditulis sehingga aturan penolakan tidak dapat diaudit.</p>
@@ -1332,7 +1332,7 @@
   <p>Tidak menurunkan kembali asal rumus dari distribusi penarikan sampel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambungkan Subbab 8B ke penetapan wilayah kritis di Subbab 8D. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menyambungkan Subbab 8B ke penetapan wilayah kritis di Subbab 8D. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1.6 (langkah 4 statistik uji); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung menulis deretan angka tanpa menyertakan rumus simbolik sehingga kesalahan substitusi sulit dilacak.</p>
@@ -1364,7 +1364,7 @@
   <p>Konversi ke skala asli opsional ditambahkan sebagai informasi pendamping.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 6–7 ke eksekusi numerik pada Subbab 8E. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menghubungkan Bab 6–7 ke eksekusi numerik pada Subbab 8E. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1.6 (langkah 5 wilayah kritis); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membulatkan titik kritis terlalu kasar (mis. $1,96 \to 2,0$) saat nilai uji berada tepat di dekat ambang.</p>
@@ -1396,7 +1396,7 @@
   <p>Tidak memperhitungkan ukuran efek praktis maupun selang kepercayaan pasca-uji (dibahas di Buku 18).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merupakan puncak sintesis paruh pertama buku sebelum mendalami variasi arah uji di Bab 9–10. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Merupakan puncak sintesis paruh pertama buku sebelum mendalami variasi arah uji di Bab 9–10. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1.6 (langkah 6–7 perhitungan &amp; kesimpulan); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan tanda negatif saat menghitung statistik uji satu arah atau menyimpulkan '$H_0$ salah total' tanpa menyebut taraf nyata.</p>
@@ -1428,7 +1428,7 @@
   <p>Hanya ilustrasi penerapan tujuh langkah; uji beda dua proporsi dan variasi lanjut menjadi milik Buku 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi contoh kasus rata-rata Subbab 8E dan menyiapkan latihan proporsi Bab 13B. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Melengkapi contoh kasus rata-rata Subbab 8E dan menyiapkan latihan proporsi Bab 13B. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-5 (ilustrasi uji proporsi satu sampel); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.8.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan $\hat{p}$ alih-alih $p_0$ dalam menghitung galat baku uji proporsi satu sampel.</p>
@@ -1467,7 +1467,7 @@
   <p>Asimetri dua ekor pada sebaran $\chi^2$ disinggung di Bab 6C dan dilatihkan pada Bab 14C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pembanding langsung terhadap uji sepihak di Subbab 9B dan 9C. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2; Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menjadi pembanding langsung terhadap uji sepihak di Subbab 9B dan 9C. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2 (uji dua sisi); Montgomery &amp; Runger (2018), Seksi 9-1.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melihat nilai statistik uji bertanda positif lalu lupa bahwa uji dua sisi tetap wajib memakai batas $\alpha/2$.</p>
@@ -1499,7 +1499,7 @@
   <p>Tidak menghitung kenaikan daya uji kanan secara formal (diserahkan ke Buku 15).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi spektrum variasi arah bersama Subbab 9A dan 9C. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2; Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Melengkapi spektrum variasi arah bersama Subbab 9A dan 9C. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2 (uji satu sisi kanan); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menolak $H_0$ pada uji kanan hanya karena $|Z_{\text{hitung}}|$ besar padahal nilainya negatif.</p>
@@ -1531,7 +1531,7 @@
   <p>Catatan khusus: untuk distribusi $\chi^2$, batas kiri tetap positif ($\chi^2_{1-\alpha, df}$), bukan negatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi fondasi langsung bagi studi BDKT Bab 15 dan klaim iklan Bab 18. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2; Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menjadi fondasi langsung bagi studi BDKT Bab 15 dan klaim iklan Bab 18. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2 (uji satu sisi kiri); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis '$T \le 1,645$' (lupa tanda minus) sehingga hampir seluruh distribusi jatuh ke dalam wilayah penolakan.</p>
@@ -1563,7 +1563,7 @@
   <p>Pengukuran formal rasio daya kedua uji menjadi pokok bahasan Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguatkan alasan kehati-hatian pada Subbab 10D mengenai larangan mengubah arah uji. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2; Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menguatkan alasan kehati-hatian pada Subbab 10D mengenai larangan mengubah arah uji. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 8.3 (perbandingan ambang kritis); Montgomery &amp; Runger (2018), Seksi 9-1.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memanfaatkan kelonggaran zona abu-abu secara oportunistik setelah melihat arah selisih sampel.</p>
@@ -1595,7 +1595,7 @@
   <p>Tidak mencakup pemetaan rumus khusus rata-rata dua sampel maupun proporsi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dan mengantar pemilihan arah berbasis konteks di Bab 10. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2; Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menutup Bab 9 dan mengantar pemilihan arah berbasis konteks di Bab 10. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2 (ringkasan tiga arah uji); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghafal angka $1,96$ untuk segala macam pengujian tanpa memeriksa arah alternatif pada soal.</p>
@@ -1627,7 +1627,7 @@
   <p>Tidak mencakup audit replikasi penuh skala jurnal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi penutup reflektif Bab 9 yang mengantar ke Bab 10. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2; Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menjadi penutup reflektif Bab 9 yang mengantar ke Bab 10. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 4 (evaluasi pilihan arah uji di literatur); Montgomery &amp; Runger (2018), Seksi 9-1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerima label 'signifikan pada uji satu sisi' tanpa memeriksa apakah arah sebaliknya mungkin dan penting secara praktis.</p>
@@ -1666,7 +1666,7 @@
   <p>Tidak membahas penerjemahan model regresi atau interaksi faktorial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengoperasionalkan teori arah uji Bab 9 menjadi keterampilan membaca soal. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016).</p>
+  <p>Mengoperasionalkan teori arah uji Bab 9 menjadi keterampilan membaca soal. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.2 (kata kunci arah hipotesis); Montgomery &amp; Runger (2018), Seksi 9-1.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan kata 'berbeda' dan memaksakan tanda '$>$' hanya karena peneliti secara pribadi berharap terjadi kenaikan.</p>
@@ -1698,7 +1698,7 @@
   <p>Detail aturan sampling penerimaan Lot AQL/LTPD dibahas pada rumpun 06 (Pengendalian Kualitas).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan konseptual langsung menuju studi BDKT pada Bab 15. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016).</p>
+  <p>Menjadi jembatan konseptual langsung menuju studi BDKT pada Bab 15. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-2 (batas spesifikasi sepihak); Kementerian Perdagangan RI (2011), Pasal 6.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menguji pelanggaran kadar racun memakai uji dua arah sehingga perhatian dan peluang ekor terbagi ke arah yang aman.</p>
@@ -1730,7 +1730,7 @@
   <p>Interval toleransi dua arah bagi tiap unit individual dibahas pada rumpun 06, bukan di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 10B agar pembaca menguasai spektrum penuh masalah lapangan. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016).</p>
+  <p>Melengkapi Subbab 10B agar pembaca menguasai spektrum penuh masalah lapangan. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.2.2 (pemantauan penyimpangan target); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan uji satu sisi pada kalibrasi alat ukur padahal simpangan negatif dan positif sama-sama menandakan kerusakan.</p>
@@ -1759,10 +1759,10 @@
   <p>Contoh: seorang analis menguji $H_1: \mu \neq 100$ pada $\alpha=0,05$, memperoleh $Z=1,78$ (gagal tolak karena $<1,96$), lalu mengubah $H_1$ menjadi $\mu > 100$ agar lolos $1,645$. Secara praktis, prosedur itu memiliki tingkat salah tolak sejati 10%, bukan 5%. Latihan: jelaskan cacat metodologis pada skenario serupa di bidang pendidikan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan lanjutan HARKing dan *p-hacking* merupakan cakupan Buku 18.</p>
+  <p>Pembahasan lanjutan HARKing dan <em>p-hacking</em> merupakan cakupan Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkuat Subbab 7D dan daftar kesalahan Bab 12. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016).</p>
+  <p>Memperkuat Subbab 7D dan daftar kesalahan Bab 12. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 4 (larangan penentuan arah pasca-data); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengklaim 'pengujian tetap bertaraf 5%' padahal arah hipotesis baru ditentukan sesudah ringkasan sampel dicetak.</p>
@@ -1782,7 +1782,7 @@
   <ul><li>Isi justifikasi: sumber klaim, konsekuensi praktis, serta rujukan standar/teori.</li><li>Membedakan alasan yang bertumpu pada desain fisik dari sekadar harapan subjektif.</li><li>Keterlacakan bagi peninjau sejawat atau auditor mutu.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Komponen catatan protokol: `Arah Uji`, `Dasar Pemilihan` (teori/regulasi/risiko), dan `Tanggal Kunci Protokol`.</p>
+  <p>Komponen catatan protokol: <code>Arah Uji</code>, <code>Dasar Pemilihan</code> (teori/regulasi/risiko), dan <code>Tanggal Kunci Protokol</code>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: sebelum menarik sampel, tulis satu kalimat 'Uji satu sisi kiri dipilih karena regulasi hanya membatasi kekurangan isi di bawah kuantitas nominal.'</p>
@@ -1794,7 +1794,7 @@
   <p>Tidak mencakup templat praregistrasi riset klinis internasional seperti CONSORT.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 dan disiapkan langsung ke kolom dokumentasi Bab 11. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016).</p>
+  <p>Menutup Bab 10 dan disiapkan langsung ke kolom dokumentasi Bab 11. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 4 (dokumentasi transparansi protokol); Montgomery &amp; Runger (2018), Seksi 9-1.6.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Meninggalkan keputusan satu sisi tanpa catatan alasan sehingga peninjau meragukan integritas analisis.</p>
@@ -1833,7 +1833,7 @@
   <p>Bukan perangkat lunak otomatis; format tabel dirancang sebagai lembar kerja audit manual maupun digital.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Meringkas seluruh Bab 8 ke format operasional siap pakai pada Bab 15 dan Bab 18. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Meringkas seluruh Bab 8 ke format operasional siap pakai pada Bab 15 dan Bab 18. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1.6 (matriks langkah standar); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengisi baris 6 terlebih dahulu lalu menyesuaikan baris 2 dan 5 agar sesuai dengan hasil hitungan.</p>
@@ -1865,7 +1865,7 @@
   <p>Katalog penuh dua sampel (uji $t$ Welch, berpasangan, beda proporsi, dan uji $F$) menjadi milik Buku 16–17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyambungkan materi Bab 4 dengan latihan perumusan Bab 13. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Menyambungkan materi Bab 4 dengan latihan perumusan Bab 13. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10 (pemetaan parameter ke statistik); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyalin rumus dari tabel pemetaan tanpa memeriksa kolom syarat utama.</p>
@@ -1897,7 +1897,7 @@
   <p>Tidak memuat lampiran tabel distribusi lengkap ratusan baris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan latihan numerik Bab 14. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Mempersiapkan latihan numerik Bab 14. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (nilai kritis baku); Hogg, McKean &amp; Craig (2019), Lampiran Tabel.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai nilai $Z$ dari tabel ringkas untuk sampel kecil ($n = 9$) ketika $\sigma$ tidak diketahui.</p>
@@ -1917,7 +1917,7 @@
   <ul><li>Identitas populasi sasaran dan kerangka sampling.</li><li>Catatan ukuran sampel ($n$), metode acak, dan penanganan data hilang atau pencilan.</li><li>Alat bantu hitung atau versi perangkat lunak yang dipakai.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Komponen metadata: `Sumber Data`, `n`, `Metode Sampling`, `Status Pencilan`, `Status Normalitas`, `Perangkat Hitung`.</p>
+  <p>Komponen metadata: <code>Sumber Data</code>, <code>n</code>, <code>Metode Sampling</code>, <code>Status Pencilan</code>, <code>Status Normalitas</code>, <code>Perangkat Hitung</code>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: isi metadata bersamaan dengan baris 3 matriks utama; simpan tautan berkas data mentah bila tersedia.</p>
@@ -1929,7 +1929,7 @@
   <p>Standar pengarsipan data penelitian berskala institusi tidak diuraikan mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menunjang standar pelaporan profesional Bab 17 dan Bab 18. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Menunjang standar pelaporan profesional Bab 17 dan Bab 18. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 4 (pelaporan metadata desain); Montgomery &amp; Runger (2018), Seksi 9-1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melaporkan nilai $T_{\text{hitung}}$ tanpa menyertakan ukuran sampel $n$ maupun cara pengambilan datanya.</p>
@@ -1961,7 +1961,7 @@
   <p>Audit statistik lanjutan terkait daya uji dan pengujian berganda menjadi porsi Buku 15 dan 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan evaluatif langsung menuju daftar kesalahan Bab 12. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10; NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Menjadi jembatan evaluatif langsung menuju daftar kesalahan Bab 12. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4 (audit keterlacakan); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyerahkan laporan segera setelah kalkulasi selesai tanpa memverifikasi kesesuaian tanda dan satuan.</p>
@@ -2000,7 +2000,7 @@
   <p>Hanya menyoroti kesalahan notasi hipotesis satu parameter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkuat disiplin notasi dari Subbab 1C dan 2C. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Memperkuat disiplin notasi dari Subbab 1C dan 2C. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.1 (kesalahan simbol parameter); Casella &amp; Berger (2002), Seksi 8.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis '$H_0: \mu = \bar{x}$' yang menyamakan parameter populasi dengan angka sampel sendiri.</p>
@@ -2032,7 +2032,7 @@
   <p>Tidak mencakup model Bayesian yang memberi peluang prior kontinu tanpa mengunci titik batas khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjaga konsistensi aturan Bab 2A dan Bab 3C. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Menjaga konsistensi aturan Bab 2A dan Bab 3C. <em>Sumber rujukan:</em> Casella &amp; Berger (2002), Seksi 8.1 (penempatan tanda kesetaraan); Neyman &amp; Pearson (1933), hlm. 297.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memaksakan klaim produsen bertanda '$=$' ke dalam $H_1$ hanya karena itu kalimat pertama pada soal.</p>
@@ -2064,7 +2064,7 @@
   <p>Terkait langsung dengan bahasan integritas protokol Subbab 10D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi penegas etis sebelum masuk ke latihan Bab 13 dan studi kasus Bab 18. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Menjadi penegas etis sebelum masuk ke latihan Bab 13 dan studi kasus Bab 18. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 4 (bias arah pasca-observasi); Montgomery &amp; Runger (2018), Seksi 9-1.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap arah $H_1$ salah jika ternyata tanda statistik uji berlawanan dengan prediksi awal.</p>
@@ -2096,7 +2096,7 @@
   <p>Pembahasan teknis transformasi data dan uji nonparametrik diserahkan pada rumpun 07.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup lingkaran dari Bab 1E dan Bab 4E. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Menutup lingkaran dari Bab 1E dan Bab 4E. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1 (dampak pelanggaran asumsi); Hogg, McKean &amp; Craig (2019), Seksi 4.5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Meyakini komputer yang mengeluarkan nilai uji presisi enam desimal otomatis menjamin validitas statistik.</p>
@@ -2128,7 +2128,7 @@
   <p>Kuantifikasi peluang gagal menolak saat $H_0$ salah (kesalahan tipe II/$\beta$) menjadi fokus Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyempurnakan Bab 7C dan menyiapkan penalaran kritis Bab 16–17. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Casella &amp; Berger (2002), Bab 8.</p>
+  <p>Menyempurnakan Bab 7C dan menyiapkan penalaran kritis Bab 16–17. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 6 (bahaya klaim kebenaran nol); Casella &amp; Berger (2002), Seksi 8.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan istilah 'menerima $H_0$' sebagai sinonim kepastian ilmiah mutlak.</p>
@@ -2167,7 +2167,7 @@
   <p>Tidak menghitung nilai uji $Z$ atau $t$ pada bab ini (difokuskan ke perumusan).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 2, Bab 3, dan Bab 10. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menguji penguasaan Bab 2, Bab 3, dan Bab 10. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Latihan Seksi 9-2 (klaim rata-rata produksi); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis '$H_0: \mu = 5.000$' untuk pertanyaan kepatuhan sepihak padahal seluruh rentang $\mu \ge 5.000$ memenuhi syarat.</p>
@@ -2199,7 +2199,7 @@
   <p>Uji statistik dua proporsi dan proporsi gabung menjadi milik Buku 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi variasi parameter di Subbab 13A. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Melengkapi variasi parameter di Subbab 13A. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.8 (klaim proporsi populasi); Montgomery &amp; Runger (2018), Seksi 9-5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menuliskan angka persen mentah ($p = 2,5$) alih-alih nilai peluang desimal ($p = 0,025$).</p>
@@ -2231,7 +2231,7 @@
   <p>Pembahasan distribusi $\chi^2$ dan tabel kritisnya diletakkan di Bab 14C dan Buku 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas kemampuan perumusan di luar parameter pusat. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Memperluas kemampuan perumusan di luar parameter pusat. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-4 (klaim varians &amp; kestabilan); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.10.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa mengkuadratkan nilai $\sigma_0$ ketika menuliskan hipotesis dalam simbol $\sigma^2$.</p>
@@ -2251,7 +2251,7 @@
   <ul><li>Sudut pandang produsen ingin membuktikan produk lebih awet ($H_1: \mu > \mu_0$).</li><li>Sudut pandang lembaga konsumen menguji dugaan kekurangan kinerja ($H_1: \mu < \mu_0$).</li><li>Sudut pandang auditor teknis memantau deviasi netral ($H_1: \mu \neq \mu_0$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengaitan eksplisit: `Aktor` $\rightarrow$ `Risiko Utama` $\rightarrow$ `Arah H_1`.</p>
+  <p>Pengaitan eksplisit: <code>Aktor</code> $\rightarrow$ <code>Risiko Utama</code> $\rightarrow$ <code>Arah H_1</code>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: baca ulang siapa yang melakukan pengujian dan klaim mana yang memerlukan bukti kuat sebelum dipercaya.</p>
@@ -2263,7 +2263,7 @@
   <p>Tidak menghitung kerugian finansial kuantitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2D dan Bab 10 ke analisis kasus nyata Bab 17–18. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menghubungkan Bab 2D dan Bab 10 ke analisis kasus nyata Bab 17–18. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933), hlm. 297 (posisi beban pembuktian aktor); Casella &amp; Berger (2002), Seksi 8.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghasilkan pasangan hipotesis yang menguntungkan klaim pribadi tanpa meletakkan beban pembuktian di $H_1$.</p>
@@ -2283,7 +2283,7 @@
   <ul><li>Diagnosis pasangan dengan statistik sampel ($\bar{x}$ atau $\hat{p}$).</li><li>Diagnosis pasangan tumpang tindih ($\ge$ dan $\le$).</li><li>Diagnosis pasangan dengan celah nilai kosong atau '=' di $H_1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap koreksi memuat 3 komponen: `Jenis Cacat`, `Alasan Singkat`, dan `Rumusan Perbaikan`.</p>
+  <p>Setiap koreksi memuat 3 komponen: <code>Jenis Cacat</code>, <code>Alasan Singkat</code>, dan <code>Rumusan Perbaikan</code>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur: periksa (1) simbol parameter, (2) posisi tanda '=', (3) saling asing $\Theta_0 \cap \Theta_1 = \emptyset$, (4) kesesuaian satuan dan arah.</p>
@@ -2295,7 +2295,7 @@
   <p>Berfokus pada tahap perumusan hipotesis semata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 13 dan siap beralih ke latihan penentuan wilayah kritis Bab 14. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Walpole, Myers, Myers &amp; Ye (2012), Bab 10.</p>
+  <p>Menutup Bab 13 dan siap beralih ke latihan penentuan wilayah kritis Bab 14. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.1–10.2 (audit rumusan hipotesis); Casella &amp; Berger (2002), Seksi 8.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya memperbaiki satu cacat (mis. mengganti $\bar{x}$ menjadi $\mu$) namun membiarkan tanda '=' tertinggal di $H_1$.</p>
@@ -2334,7 +2334,7 @@
   <p>Hanya memakai sebaran $N(0,1)$ sebagai latihan titik kritis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan Bab 6B dan Bab 11C secara praktis. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Hogg, McKean &amp; Craig (2019).</p>
+  <p>Menerapkan Bab 6B dan Bab 11C secara praktis. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (kuantil baku Z); Montgomery &amp; Runger (2018), Seksi 9-2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menukar $z_{0,05}$ ($1,645$) dengan $z_{0,025}$ ($1,960$) pada soal yang sudah tegas menyebutkan uji sepihak.</p>
@@ -2366,7 +2366,7 @@
   <p>Uji dua sampel dengan rumus derajat bebas Welch dibahas di Buku 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi Subbab 14A dan dipakai langsung pada studi kasus iklan Bab 18. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Hogg, McKean &amp; Craig (2019).</p>
+  <p>Melengkapi Subbab 14A dan dipakai langsung pada studi kasus iklan Bab 18. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-3 (kuantil t dan derajat bebas); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan baris $df = n$ alih-alih $df = n - 1$, atau lupa bahwa sebaran $t$ untuk $n=10$ lebih lebar dari $Z$.</p>
@@ -2386,19 +2386,19 @@
   <ul><li>Batas atas tunggal $\chi^2_{\alpha, df}$ untuk $H_1: \sigma^2 > \sigma_0^2$.</li><li>Batas bawah tunggal $\chi^2_{1-\alpha, df}$ untuk $H_1: \sigma^2 < \sigma_0^2$.</li><li>Pasangan batas dua ekor $(\chi^2_{1-\alpha/2, df};\, \chi^2_{\alpha/2, df})$ yang selalu positif.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p> domain $\chi^2 \ge 0$; konvensi luas kanan: $P(\chi^2_{df} \ge \chi^2_{p, df}) = p$.</p>
+  <p>Domain $\chi^2 \ge 0$; konvensi luas kanan: $P(\chi^2_{df} \ge \chi^2_{p, df}) = p$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) hitung $df = n - 1$; (2) tentukan luas kanan untuk masing-masing batas (kiri maupun kanan); (3) baca kedua batas positif dari tabel $\chi^2$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk $df = 10$ dan $\alpha = 0,05$ dua arah, batas kiri (luas kanan $0,975$) adalah $3,247$ dan batas kanan (luas kanan $0,025$) adalah $20,483$. Jadi $R = \{\chi^2 : \chi^2 \le 3,247 \text{ atau } \chi^2 \ge 20,483\}$. Latihan: tentukan $R$ untuk uji satu arah kiri $df=12, \alpha=0,05$.</p>
+  <p>Contoh: untuk $df = 14$ dan $\alpha = 0,05$ dua arah, batas kiri (luas kanan $0,975$) adalah $5,629$ dan batas kanan (luas kanan $0,025$) adalah $26,119$. Jadi $R = \{\chi^2 : \chi^2 \le 5,629 \text{ atau } \chi^2 \ge 26,119\}$. Latihan: tentukan $R$ untuk uji satu arah kiri $df=12, \alpha=0,05$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Uji kebaikan suai dan tabel kontingensi $\chi^2$ dibahas pada rumpun 07.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup ragam tiga sebaran inti bersama Subbab 14A dan 14B. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Hogg, McKean &amp; Craig (2019).</p>
+  <p>Menutup ragam tiga sebaran inti bersama Subbab 14A dan 14B. <em>Sumber rujukan:</em> Hogg, McKean &amp; Craig (2019), Bab 3 &amp; 8 (batas asimetris khi-kuadrat); Montgomery &amp; Runger (2018), Seksi 9-4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis '$\chi^2 \le -20,483$' untuk batas ekor kiri karena menyamakan sifatnya dengan sebaran $Z$.</p>
@@ -2424,13 +2424,13 @@
   <p>Langkah: (1) hitung $SE$; (2) tentukan $c$ bertanda; (3) hitung $\bar{x}_c$; (4) tuliskan aturan penolakan langsung dalam satuan asli.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\mu_0 = 500$ g, $\sigma = 15$ g, $n = 25$, $\alpha = 0,01$ satu ekor kanan memberi $SE = 3,00$ g, $z_{0,01} = 2,326$, sehingga $\bar{x}_c = 500 + 2,326(3,00) = 506,978$ g. Latihan: hitung kedua batas satuan asli untuk kasus dua arah $\alpha = 0,05$ dengan parameter sama.</p>
+  <p>Contoh: volume pengisian oli $\mu_0 = 1.000$ mL, $\sigma = 20$ mL, $n = 16$, $\alpha = 0,05$ satu ekor kiri memberi $SE = 20/\sqrt{16} = 5,00$ mL dan $z_{0,05} = -1,645$, sehingga $\bar{x}_c = 1.000 - 1,645(5,00) = 991,775$ mL. Latihan: hitung kedua batas satuan asli untuk kasus dua arah $\alpha = 0,05$ dengan parameter oli yang sama ($z_{0,025} = 1,960$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada transformasi linier statistik rata-rata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori Subbab 6E ke eksekusi BDKT Bab 15. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Hogg, McKean &amp; Craig (2019).</p>
+  <p>Menghubungkan teori Subbab 6E ke eksekusi BDKT Bab 15. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-2 (konversi titik kritis skala asli); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melupakan faktor pembagi $\sqrt{n}$ pada perhitungan $SE$ sehingga batas $\bar{x}_c$ melenceng jauh.</p>
@@ -2462,7 +2462,7 @@
   <p>Tidak mencakup pengambilan keputusan bila hanya diberikan nilai-$p$ (cakupan Buku 18).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup latihan teknis Bab 14 sebelum studi terapan Bab 15. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Hogg, McKean &amp; Craig (2019).</p>
+  <p>Menutup latihan teknis Bab 14 sebelum studi terapan Bab 15. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (verifikasi keanggotaan wilayah kritis); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Salah membaca bahwa $-2,50 > -1,645$ karena hanya membandingkan besarnya angka tanpa memperhatikan tanda minus.</p>
@@ -2494,7 +2494,7 @@
   <p>Tidak melibatkan uji dua sampel $F$ atau $t$ Welch (milik Buku 16).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian latihan teknis Bab 14 sebelum studi terapan Bab 15. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1; Hogg, McKean &amp; Craig (2019).</p>
+  <p>Menutup rangkaian latihan teknis Bab 14 sebelum studi terapan Bab 15. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10 (latihan pemilihan distribusi); Montgomery &amp; Runger (2018), Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung membuka tabel $Z$ karena terbiasa, padahal soal menanyakan varians atau rata-rata sampel kecil tanpa $\sigma$.</p>
@@ -2533,7 +2533,7 @@
   <p>Tidak menggantikan prosedur audit hukum resmi maupun tabel lengkap BKD Permendag untuk semua rentang berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan seluruh kerangka Bab 1–14 ke konteks regulasi nyata. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2011), Permendag 31/M-DAG/PER/10/2011; Kementerian Perdagangan RI (2025), Permendag 30/2025.</p>
+  <p>Mengaplikasikan seluruh kerangka Bab 1–14 ke konteks regulasi nyata. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2011), Pasal 3–6 &amp; Lampiran III BDKT; Kementerian Perdagangan RI (2025), Pasal 2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap selisih satu bungkus kecil di bawah 250 g sudah membuktikan seluruh lot gagal tanpa evaluasi sampel.</p>
@@ -2565,7 +2565,7 @@
   <p>Tidak menguji kesesuaian klaim maksimum kadar bahan kimia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 15A ke penetapan statistik uji pada Subbab 15C. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2011), Permendag 31/M-DAG/PER/10/2011; Kementerian Perdagangan RI (2025), Permendag 30/2025.</p>
+  <p>Melanjutkan Subbab 15A ke penetapan statistik uji pada Subbab 15C. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2011), Pasal 6 (kebenaran kuantitas BDKT); Montgomery &amp; Runger (2018), Seksi 9-1.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membalik posisi sehingga dugaan kurang isi menjadi $H_0$, yang tidak mencerminkan asas pembuktian inspeksi.</p>
@@ -2597,7 +2597,7 @@
   <p>Kasus $\sigma$ tidak diketahui (uji $t$) diulas pada kajian iklan Bab 18 agar kedua jenis soal terwakili.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan perhitungan lengkap di Subbab 15D. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2011), Permendag 31/M-DAG/PER/10/2011; Kementerian Perdagangan RI (2025), Permendag 30/2025.</p>
+  <p>Menyiapkan perhitungan lengkap di Subbab 15D. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2025), Pasal 10 (pengawasan BDKT); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan batas dua ekor $\pm 1,96$ padahal inspeksi hanya mencari bukti kekurangan isi.</p>
@@ -2629,7 +2629,7 @@
   <p>Angka contoh merupakan ilustrasi pembelajaran statistik, bukan catatan kasus pabrik nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi bukti komputasi bagi perumusan tindak lanjut di Subbab 15E. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2011), Permendag 31/M-DAG/PER/10/2011; Kementerian Perdagangan RI (2025), Permendag 30/2025.</p>
+  <p>Menjadi bukti komputasi bagi perumusan tindak lanjut di Subbab 15E. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-2 (perhitungan uji Z rata-rata); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.4.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan tanda minus pada $-2,500$ lalu keliru menyimpulkan gagal menolak $H_0$.</p>
@@ -2661,7 +2661,7 @@
   <p>Analisis biaya penarikan produk dan desain peta kendali $\bar{X}-R$ diserahkan pada rumpun 06.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 15 dan menjadi pijakan diskusi kekuatan bukti di Bab 16. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2011), Permendag 31/M-DAG/PER/10/2011; Kementerian Perdagangan RI (2025), Permendag 30/2025.</p>
+  <p>Menutup Bab 15 dan menjadi pijakan diskusi kekuatan bukti di Bab 16. <em>Sumber rujukan:</em> Kementerian Perdagangan RI (2025), Pasal 28 (pelaporan hasil pengawasan); Wasserstein &amp; Lazar (2016), Prinsip 3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menuduh adanya kesengajaan kecurangan produsen murni dari satu angka statistik $Z = -2,500$.</p>
@@ -2700,7 +2700,7 @@
   <p>Tidak menghitung ukuran efek terstandar (seperti Cohen's $d$) yang menjadi bahasan Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperhalus pembacaan aturan biner Bab 7. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Memperhalus pembacaan aturan biner Bab 7. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (jarak statistik uji dari nol); Casella &amp; Berger (2002), Seksi 8.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memperlakukan $Z = 1,95$ dan $Z = 1,97$ seolah-olah dua dunia yang benar-benar bertolak belakang.</p>
@@ -2717,7 +2717,7 @@
   <p>Melatih kehati-hatian ekstra ketika nilai uji berada tipis di tepi wilayah kritis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pengertian zona perbatasan (*borderline result*) di sekitar titik kritis $c$.</li><li>Mengapa hasil di tepi batas menuntut pemeriksaan ulang asumsi dan replikasi sampel.</li><li>Kestabilan kesimpulan saat titik berada jauh di dalam daerah tolak atau gagal tolak.</li></ul>
+  <ul><li>Pengertian zona perbatasan (<em>borderline result</em>) di sekitar titik kritis $c$.</li><li>Mengapa hasil di tepi batas menuntut pemeriksaan ulang asumsi dan replikasi sampel.</li><li>Kestabilan kesimpulan saat titik berada jauh di dalam daerah tolak atau gagal tolak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Selisih tipis $|T - c| \approx 0$ menandakan keputusan peka terhadap sedikit gangguan asumsi distribusi maupun kesalahan pembulatan.</p>
@@ -2732,7 +2732,7 @@
   <p>Analisis sensitivitas formal di luar cakupan pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mendukung pembahasan keputusan nyata di Bab 17. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Mendukung pembahasan keputusan nyata di Bab 17. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 3 (kehati-hatian hasil dekat ambang); Montgomery &amp; Runger (2018), Seksi 9-1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil tipis batas sebagai temuan 'sangat kokoh' hanya karena statusnya tertulis Tolak $H_0$.</p>
@@ -2764,7 +2764,7 @@
   <p>Pembahasan filosofis mendalam, salah kaprah luas, signifikansi praktis, serta jebakan pengujian ganda disimpan khusus untuk Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan mulus menuju seluruh kajian interpretasi nilai-$p$ di Buku 18. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Menjadi jembatan mulus menuju seluruh kajian interpretasi nilai-$p$ di Buku 18. <em>Sumber rujukan:</em> NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1 (definisi nilai-p); Wasserstein &amp; Lazar (2016), Prinsip 1–2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan nilai-$p = 0,04$ sebagai 'peluang hipotesis nol benar hanya 4%'.</p>
@@ -2796,7 +2796,7 @@
   <p>Rumus formal perhitungan ukuran sampel target daya uji $1 - \beta$ menjadi milik Buku 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan intuisi bukti awal dengan perbedaan signifikansi statistik vs praktis (Buku 18). <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Menghubungkan intuisi bukti awal dengan perbedaan signifikansi statistik vs praktis (Buku 18). <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 5 (dampak ukuran sampel); Montgomery &amp; Runger (2018), Seksi 9-2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan suatu efek 'sangat besar dan penting' semata karena nilai statistik uji sangat tinggi akibat $n$ ribuan.</p>
@@ -2828,7 +2828,7 @@
   <p>Tidak mencakup metode alternatif seperti faktor Bayes maupun estimasi posterior.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 sebagai pengantar matang menuju keputusan dunia nyata di Bab 17. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
+  <p>Menutup Bab 16 sebagai pengantar matang menuju keputusan dunia nyata di Bab 17. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 3 &amp; 6 (menghindari dikotomi kaku); Casella &amp; Berger (2002), Seksi 8.3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap perbedaan angka kecil di sekitar ambang $\alpha = 0,05$ membuktikan dua penelitian saling bertentangan total.</p>
@@ -2867,7 +2867,7 @@
   <p>Pemodelan teori keputusan berbasis matriks kerugian kuantitatif berada di luar cakupan Buku 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaktualisasikan tujuan akhir Bab 3E dan Bab 7E. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Mengaktualisasikan tujuan akhir Bab 3E dan Bab 7E. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 3 (bukti statistik vs keputusan bisnis); Montgomery &amp; Runger (2018), Seksi 9-1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengambil keputusan mahal secara otomatis hanya berdasarkan satu sinyal 'tolak $H_0$' tanpa menilai dampak praktisnya.</p>
@@ -2899,7 +2899,7 @@
   <p>Tidak mengulas teknik meta-analisis penggabungan banyak studi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi perspektif kekuatan bukti Bab 16. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Melengkapi perspektif kekuatan bukti Bab 16. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 6 (replikasi dan bukti eksternal); Casella &amp; Berger (2002), Seksi 8.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memperlakukan satu hasil uji eksploratif sebagai kebenaran mutlak yang tidak boleh diuji ulang.</p>
@@ -2931,7 +2931,7 @@
   <p>Rancangan eksperimen acak penuh dan pemblokiran merupakan bahasan rumpun 06.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengingatkan kembali peran asumsi dari Bab 1E dan Bab 5E. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Mengingatkan kembali peran asumsi dari Bab 1E dan Bab 5E. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 1 (mutu desain &amp; konteks data); Montgomery &amp; Runger (2018), Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Terlalu terpaku memeriksa angka desimal titik kritis sambil mengabaikan fakta bahwa sampel tidak acak.</p>
@@ -2951,7 +2951,7 @@
   <ul><li>Struktur rekomendasi berjenjang sesuai derajat ketidakpastian.</li><li>Menyertakan rencana verifikasi pasca-tindakan (re-testing).</li><li>Menghindari klaim absolut yang tak didukung data.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tingkatan rekomendasi: `Gagal tolak dengan sampel kecil` $\rightarrow$ tambah sampel/evaluasi; `Tolak tipis batas` $\rightarrow$ tinjau ulang/audit; `Tolak tegas &amp; selisih besar` $\rightarrow$ tindakan korektif.</p>
+  <p>Tingkatan rekomendasi: <code>Gagal tolak dengan sampel kecil</code> $\rightarrow$ tambah sampel/evaluasi; <code>Tolak tipis batas</code> $\rightarrow$ tinjau ulang/audit; <code>Tolak tegas &amp; selisih besar</code> $\rightarrow$ tindakan korektif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah: (1) rangkum status uji &amp; besar selisih; (2) cocokkan dengan tingkatan tindakan; (3) cantumkan langkah tindak lanjut dan keterbatasannya.</p>
@@ -2963,7 +2963,7 @@
   <p>Bukan panduan manajemen risiko korporasi menyeluruh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi model penulisan rekomendasi pada studi kasus akhir Bab 18. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menjadi model penulisan rekomendasi pada studi kasus akhir Bab 18. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1 (rekomendasi proporsional); Wasserstein &amp; Lazar (2016), Prinsip 3.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyarankan penutupan proses produksi total hanya karena hasil satu uji berada sedikit di luar batas kritis.</p>
@@ -2980,7 +2980,7 @@
   <p>Menyegarkan kembali prinsip pelaporan utuh tanpa menyembunyikan hasil tidak sesuai harapan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Larangan memilih hanya hasil signifikan untuk dipublikasikan (*selective reporting*).</li><li>Kewajiban melaporkan jumlah uji yang dilakukan, nilai $\alpha$ awal, dan data yang dibuang beserta alasannya.</li><li>Keterbukaan mengenai batasan metode dan ketidakpastian hasil.</li></ul>
+  <ul><li>Larangan memilih hanya hasil signifikan untuk dipublikasikan (<em>selective reporting</em>).</li><li>Kewajiban melaporkan jumlah uji yang dilakukan, nilai $\alpha$ awal, dan data yang dibuang beserta alasannya.</li><li>Keterbukaan mengenai batasan metode dan ketidakpastian hasil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Standar transparansi (Wasserstein &amp; Lazar, 2016): laporkan seluruh hipotesis yang diuji, keputusan pembersihan data, dan alasan pemilihan metode sebelum melihat data.</p>
@@ -2995,7 +2995,7 @@
   <p>Diskusi mendalam pelanggaran riset dan koreksi pengujian ganda dibahas lengkap pada Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 17 sebelum proyek sintesis komprehensif Bab 18. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016); Montgomery &amp; Runger (2018), Bab 9.</p>
+  <p>Menutup Bab 17 sebelum proyek sintesis komprehensif Bab 18. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 4 (pelaporan transparan utuh); NIST/SEMATECH (2012/ongoing), Seksi 7.1.3.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghapus satu atau dua data sah dari sampel agar rata-rata sedikit bergeser melewati titik kritis.</p>
@@ -3034,7 +3034,7 @@
   <p>Tidak membahas aspek hukum periklanan atau sanksi perdata secara yuridis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan keterampilan definisi Bab 1C dan Bab 2E ke kasus nyata. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Mengintegrasikan keterampilan definisi Bab 1C dan Bab 2E ke kasus nyata. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-1 (perumusan klaim operasional); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menguji klaim 'tahan hingga 12 jam' secara mentah sebagai klaim rata-rata tanpa menjelaskan definisi operasionalnya.</p>
@@ -3066,7 +3066,7 @@
   <p>Tidak memasukkan uji proporsi unit rusak di bawah 10 jam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan Subbab 18A ke penetapan desain uji di Subbab 18C. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Melanjutkan Subbab 18A ke penetapan desain uji di Subbab 18C. <em>Sumber rujukan:</em> Neyman &amp; Pearson (1933), hlm. 297 (beban pembuktian konsumen); Casella &amp; Berger (2002), Seksi 8.1.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan tanda '$=$' di $H_1$ atau mengubah arah ke dua sisi setelah melihat hasil uji awal.</p>
@@ -3098,7 +3098,7 @@
   <p>Berbeda dengan Bab 15 yang menggunakan $Z$ karena $\sigma$ diketahui, Bab 18 sengaja memakai $t$ untuk melengkapi pengalaman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan eksekusi perhitungan di Subbab 18D. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Menyiapkan eksekusi perhitungan di Subbab 18D. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-3 (uji t satu sampel); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai titik kritis $Z$ ($-1,645$) meskipun $\sigma$ digantikan oleh simpangan baku sampel $s$ pada $n=25$.</p>
@@ -3130,7 +3130,7 @@
   <p>Simulasi data hanya untuk kepentingan latihan konstruksi blueprint.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi inti bukti kuantitatif untuk laporan akhir di Subbab 18E. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Menjadi inti bukti kuantitatif untuk laporan akhir di Subbab 18E. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Seksi 9-3 (substitusi dan batas skala asli); Walpole, Myers, Myers &amp; Ye (2012), Seksi 10.5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Salah menghitung $\sqrt{25}$ atau menukar posisi $11,4$ dan $12,0$ sehingga memperoleh nilai $+2,500$.</p>
@@ -3162,7 +3162,7 @@
   <p>Menutup cakupan Buku 14 dan menyerahkan pendalaman galat tipe II/daya ke Buku 15, katalog uji rata-rata/varians ke Buku 16, uji proporsi ke Buku 17, serta interpretasi nilai-$p$ ke Buku 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merupakan puncak sintesis seluruh Buku 14 dan batu loncatan langsung ke Buku 15 dalam kelompok 04. Uji Hipotesis. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Merupakan puncak sintesis seluruh Buku 14 dan batu loncatan langsung ke Buku 15 dalam kelompok 04. Uji Hipotesis. <em>Sumber rujukan:</em> Wasserstein &amp; Lazar (2016), Prinsip 3–4 (pelaporan formal &amp; batas bukti); Montgomery &amp; Runger (2018), Seksi 9-1.6.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengakhiri laporan tanpa mencantumkan keterbatasan kondisi uji laboratorium atau menggunakan klaim mutlak di luar dukungan data.</p>
@@ -3194,7 +3194,7 @@
   <p>Hanya berfungsi sebagai penutup seri dan pemetaan lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan seluruh Buku 14 dengan Buku 15, 16, 17, dan 18 dalam kelompok 04. Uji Hipotesis. <em>Sumber rujukan:</em> Montgomery &amp; Runger (2018), Bab 9; Wasserstein &amp; Lazar (2016); NIST/SEMATECH (2012/ongoing), Seksi 7.2.2.</p>
+  <p>Menghubungkan seluruh Buku 14 dengan Buku 15, 16, 17, dan 18 dalam kelompok 04. Uji Hipotesis. <em>Sumber rujukan:</em> Walpole, Myers, Myers &amp; Ye (2012), Bab 10 (jembatan ke inferensi lanjut); Wasserstein &amp; Lazar (2016), Prinsip 5.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira penguasaan Buku 14 sudah cukup untuk menyelesaikan perhitungan daya uji, uji dua sampel, dan pengujian ganda tanpa buku lanjut.</p>
