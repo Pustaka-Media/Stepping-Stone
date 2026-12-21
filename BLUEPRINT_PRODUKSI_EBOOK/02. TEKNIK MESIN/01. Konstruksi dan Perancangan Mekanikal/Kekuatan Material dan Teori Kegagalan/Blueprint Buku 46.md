@@ -35,7 +35,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>gamma_s (J/m^2): energi permukaan spesifik; E (Pa): modulus elastisitas; G (J/m^2): laju pelepasan energi regangan.</p>
   <h4>Rumus &amp; prosedur</h4><p>sigma_f = sqrt( 2 * E * gamma_s / (pi * a) ) untuk tegangan bidang (plane stress).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kaca silika memiliki E = 70 GPa (7,0e10 Pa) dan gamma_s = 0,5 J/m^2. Bila ada retak permukaan a = 0,05 mm (5e-5 m), tegangan patah Griffith adalah sigma_f = sqrt(2*7e10*0,5 / (pi*5e-5)) = 21,1 MPa! Latihan: hitung sigma_f bila panjang retak menjadi 4 kali lipat (a = 0,20 mm) (kunci: separuhnya, 33,4 MPa).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kaca silika memiliki E = 70 GPa (7,0e10 Pa) dan gamma_s = 0,5 J/m^2. Bila ada retak permukaan a = 0,05 mm (5e-5 m), tegangan patah Griffith adalah sigma_f = sqrt(2*7e10*0,5 / (pi*5e-5)) = 21,1 MPa! Latihan: hitung sigma_f bila panjang retak menjadi 4 kali lipat (a = 0,20 mm) (kunci: separuhnya, 10,6 MPa).</p>
   <h4>Batas Cakupan</h4><p>Untuk logam ulet, tambahkan kerja plastis gamma_p jauh di atas gamma_s (modifikasi Orowan-Irwin).</p>
   <h4>Keterkaitan</h4><p>Menjadi landasan fisis konsep G dan hubungannya dengan K di Subbab 1C. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 8 & 11, Pearson.</p>
   </details>
@@ -752,7 +752,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>N_p (siklus): jumlah siklus propagasi dari ukuran awal a_i ke ukuran akhir a_f.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk m != 2: N_p = [ a_f^(1 - m/2) - a_i^(1 - m/2) ] / [ C * (1 - m/2) * (Y * Delta_sigma * sqrt(pi))^m ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (C = 6,9e-12 m/siklus, m = 3,0) memikul Delta_sigma = 100 MPa pada retak tepi (Y = 1,12) dari a_i = 2 mm (0,002 m) hingga a_f = 18 mm (0,018 m). Nilai 1-m/2 = -0,5. Pembilang = (0,018^-0,5 - 0,002^-0,5) = -14,907. Faktor (Y*Delta_sigma*sqrt(pi))^3 = 7.823.100. Penyebut = 6,9e-12*(-0,5)*7,826e6 = -2.6990e-05. Hasil N_p = 552.326 siklus! Latihan: berapa siklus jika a_i diperkecil ke 1 mm? (kunci: sekitar 900.200 siklus).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (C = 6,9e-12 m/siklus, m = 3,0) memikul Delta_sigma = 100 MPa pada retak tepi (Y = 1,12) dari a_i = 2 mm (0,002 m) hingga a_f = 18 mm (0,018 m). Nilai 1-m/2 = -0,5. Pembilang = (0,018^-0,5 - 0,002^-0,5) = -14,907. Faktor (Y*Delta_sigma*sqrt(pi))^3 = 7.823.100. Penyebut = 6,9e-12*(-0,5)*7.823.100 = -2.6990e-05. Hasil N_p = 552.326 siklus! Latihan: berapa siklus jika a_i diperkecil ke 1 mm? (kunci: sekitar 900.200 siklus).</p>
   <h4>Batas Cakupan</h4><p>Sangat peka terhadap ukuran retak awal a_i (mengurangi a_i separuh memberi umur jauh lebih panjang!).</p>
   <h4>Keterkaitan</h4><p>Mengambil input lengkap dari Bab 6 dan Bab 8. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 8 & 11, Pearson.</p>
   </details>
@@ -1057,7 +1057,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Keputusan rekayasa berbasis bukti kuantitatif.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cantumkan selalu asumsi konservatif (nilai C, m, Y, dan R) agar laporan mudah diaudit.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada Kasus 2 (poros 1.200 rpm), putusan tertulis jelas: 'STOP OPERASI, sisa umur prediksi ~48 hari pada a = 2 mm; ganti poros sebelum retak mencapai 12 mm'. Latihan: mengapa satuan waktu kalender wajib dicantumkan di samping jumlah siklus? (kunci: pengambil keputusan pabrik merencanakan jadwal berdasarkan hari/bulan, bukan siklus).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada Kasus 2 (poros 1.200 rpm), putusan tertulis jelas: 'STOP OPERASI, sisa umur prediksi ~14,8 jam (~0,6 hari) pada a = 2 mm; ganti poros sebelum retak mencapai 12 mm'. Latihan: mengapa satuan waktu kalender wajib dicantumkan di samping jumlah siklus? (kunci: pengambil keputusan pabrik merencanakan jadwal berdasarkan hari/bulan, bukan siklus).</p>
   <h4>Batas Cakupan</h4><p>Menyiapkan jembatan menuju Bab 13 dan Bab 15.</p>
   <h4>Keterkaitan</h4><p>Memperkuat komunikasi rekayasa praktis. <strong>Sumber:</strong> Barsom & Rolfe (1999), Fracture and Fatigue Control in Structures, ed. ke-3, Bab 2-4, 9 & 11, ASTM.</p>
   </details>
@@ -1073,7 +1073,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Tiga pemeriksaan anti-error LEFM.</p>
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi ulang ketiganya sebelum mengeluarkan izin operasi peralatan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: satu kesalahan konversi mm/siklus ke m/siklus pada Kasus 2 akan menggeser prediksi dari ~1.150 jam menjadi ~1,15 jam (salah 1.000x!). Latihan: cek tiga parameter wajib sebelum menyetujui angka N_p! (kunci: satuan a, satuan C, dan nilai K_max awal < K_Ic).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: satu kesalahan konversi mm/siklus ke m/siklus pada Kasus 2 akan menggeser prediksi dari ~14,8 jam menjadi ~0,015 jam (~53 detik) (salah 1.000x!). Latihan: cek tiga parameter wajib sebelum menyetujui angka N_p! (kunci: satuan a, satuan C, dan nilai K_max awal < K_Ic).</p>
   <h4>Batas Cakupan</h4><p>Menutup kelompok studi kasus inti.</p>
   <h4>Keterkaitan</h4><p>Membuka latihan khusus ukuran retak kritis Bab 13. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 8 & 11, Pearson.</p>
   </details>
@@ -1142,7 +1142,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Derating tekanan: p_baru / p_lama = sigma_izin / sigma_lama.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan membiarkan komponen beroperasi pada sigma >= sigma_c/FS_K walau hanya sementara.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bejana tekan (K_Ic = 70 MPa.m^(1/2), Y = 1,12) ditemukan memiliki retak tepi sedalam 8 mm (0,008 m). Maka sigma_c = 70 / (1,12*sqrt(pi*0,008)) = 394,2 MPa. Dengan target FS_K = 1,5, tegangan kerja maksimum = 262,8 MPa. Latihan: jika tekanan operasi awal menghasilkan sigma = 280 MPa, berapa % tekanan harus diturunkan? (kunci: sekitar 15,7%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bejana tekan (K_Ic = 70 MPa.m^(1/2), Y = 1,12) ditemukan memiliki retak tepi sedalam 8 mm (0,008 m). Maka sigma_c = 70 / (1,12*sqrt(pi*0,008)) = 394,2 MPa. Dengan target FS_K = 1,5, tegangan kerja maksimum = 262,8 MPa. Latihan: jika tekanan operasi awal menghasilkan sigma = 280 MPa, berapa % tekanan harus diturunkan? (kunci: sekitar 6,1%).</p>
   <h4>Batas Cakupan</h4><p>Pastikan retak tidak tumbuh lebih lanjut selama periode derating.</p>
   <h4>Keterkaitan</h4><p>Langsung terkait dengan manajemen operasi mesin tua Bab 21. <strong>Sumber:</strong> Barsom & Rolfe (1999), Fracture and Fatigue Control in Structures, ed. ke-3, Bab 2-4, 9 & 11, ASTM.</p>
   </details>
@@ -1424,7 +1424,7 @@
 <p><strong>Catatan:</strong> Ringkasan operasional dua metode NDT paling populer di bengkel untuk menemukan retak permukaan a_i.</p>
   <details>
   <summary><h3>A. Prinsip Kerja Dye Penetrant Inspection (DPI/PT) untuk Semua Logam</h3></summary>
-  <p><strong>Catatan:</strong> Cara cairan penetrasi masuk ke celah retak permukaan via efek kapiler.</p>
+  <p><strong>Catatan:</strong> Cara cairan penetrasi masuk ke celah retak permukaan via efek kapiler. Standar uji: ASME BPVC Section V Article 6.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menentukan kapan DPI wajib dipilih (material non-feromagnetik).</p>
   <h4>Poin bahasan</h4><ul>
@@ -1440,7 +1440,7 @@
   </details>
   <details>
   <summary><h3>B. Prinsip Kerja Magnetic Particle Inspection (MPI/MT) untuk Baja Feromagnetik</h3></summary>
-  <p><strong>Catatan:</strong> Penggunaan medan magnet dan kebocoran fluks (flux leakage) untuk menangkap retak permukaan & dekat permukaan.</p>
+  <p><strong>Catatan:</strong> Penggunaan medan magnet dan kebocoran fluks (flux leakage) untuk menangkap retak permukaan & dekat permukaan. Standar uji: ASME BPVC Section V Article 7.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan keunggulan MPI dibanding DPI pada poros dan rangka baja.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1509,7 +1509,7 @@
 <p><strong>Catatan:</strong> Menguraikan mengapa kode modern (API 579, BS 7910) memakai faktor keamanan terpisah untuk a, sigma, dan K_Ic.</p>
   <details>
   <summary><h3>A. Mengapa Satu Faktor Tunggal FS_K Tidak Selalu Cukup</h3></summary>
-  <p><strong>Catatan:</strong> Perbedaan dampak ketidakpastian tegangan, ukuran retak, dan ketangguhan material.</p>
+  <p><strong>Catatan:</strong> Perbedaan dampak ketidakpastian tegangan, ukuran retak, dan ketangguhan material. Standar acuan: API 579-1 / BS 7910.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan konsep faktor keamanan parsial gamma_a, gamma_sigma, dan gamma_K.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1626,7 +1626,7 @@
   </details>
   <details>
   <summary><h3>C. Perapuhan Hidrogen (Hydrogen Embrittlement) pada Baja Kuat Tinggi</h3></summary>
-  <p><strong>Catatan:</strong> Bahaya atom hidrogen mikro yang menurunkan K_Ic secara drastis pada baut dan pipa asam.</p>
+  <p><strong>Catatan:</strong> Bahaya atom hidrogen mikro yang menurunkan K_Ic secara drastis pada baut dan pipa asam. Standar acuan: NACE MR0175 / ISO 15156.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi sumber hidrogen dan tindakan pencegahannya.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1814,7 +1814,7 @@
   </details>
   <details>
   <summary><h3>D. Integrasi dengan Standar API 579-1 / BS 7910 untuk Cacat Kompleks</h3></summary>
-  <p><strong>Catatan:</strong> Ringkasan tiga level penilaian kelaikan (Level 1, 2, 3) pada standar industri.</p>
+  <p><strong>Catatan:</strong> Ringkasan tiga level penilaian kelaikan (Level 1, 2, 3) pada standar industri. Standar acuan: API 579-1 / ASME FFS-1 &amp; BS 7910.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu mengetahui kapan analisis rumus tangan (Buku 46) harus dinaikkan ke perangkat lunak FEA.</p>
   <h4>Poin bahasan</h4><ul>
