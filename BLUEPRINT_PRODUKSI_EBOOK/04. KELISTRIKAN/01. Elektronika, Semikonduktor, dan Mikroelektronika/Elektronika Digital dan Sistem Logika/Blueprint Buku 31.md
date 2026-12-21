@@ -19,10 +19,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Konsep sel memori satu bit dan pengalamatan larik pada Bab 1 (Arsitektur Dasar, Organisasi Larik, dan Parameter Memori Semikonduktor)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada konsep sel memori satu bit dan pengalamatan larik</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada konsep sel memori satu bit dan pengalamatan larik (acuan numerik: 15 pin, 8 pin, 8 bit, 262.144 bit, 32 KiB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait konsep sel memori satu bit dan pengalamatan larik</li>
+    <li>Hubungan jumlah alamat, banyak kata, dan lebar data menentukan organisasi kapasitas larik memori.</li>
+    <li>Pemetaan alamat biner mengaitkan setiap kode alamat dengan satu kata berisi sejumlah bit.</li>
+    <li>Konversi kapasitas bit ke byte perlu memperhatikan basis biner dan satuan penyimpanan.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -56,10 +55,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Dekoder baris, dekoder kolom, dan struktur matriks 2D pada Bab 1 (Arsitektur Dasar, Organisasi Larik, dan Parameter Memori Semikonduktor)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada dekoder baris, dekoder kolom, dan struktur matriks 2d</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada dekoder baris, dekoder kolom, dan struktur matriks 2d (acuan numerik: 10 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait dekoder baris, dekoder kolom, dan struktur matriks 2d</li>
+    <li>Pembagian bit alamat menjadi baris dan kolom membentuk struktur dekoder matriks dua dimensi.</li>
+    <li>Keseimbangan jumlah jalur baris-kolom memengaruhi rasio aspek serta kompleksitas pemilihan sel.</li>
+    <li>Panjang wordline dan kapasitansinya turut menentukan kelambatan akses pada larik besar.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -93,10 +91,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Klasifikasi volatil dan non-volatil serta sifat akses acak pada Bab 1 (Arsitektur Dasar, Organisasi Larik, dan Parameter Memori Semikonduktor) (melibatkan SRAM, DRAM, EPROM, EEPROM, NOR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada klasifikasi volatil dan non-volatil serta sifat akses acak</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada klasifikasi volatil dan non-volatil serta sifat akses acak (acuan numerik: 4 KB, 16 KB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait klasifikasi volatil dan non-volatil serta sifat akses acak</li>
+    <li>Retensi data saat daya terputus membedakan memori volatil dari keluarga non-volatil.</li>
+    <li>Sifat akses acak ditentukan oleh pemilihan alamat, bukan oleh kemampuan menyimpan data permanen.</li>
+    <li>Mode baca-tulis dan granularitas penghapusan membedakan ROM, EEPROM, Flash, SRAM, serta DRAM.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -130,10 +127,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Metrik waktu akses, waktu siklus, latensi, dan bandwidth pada Bab 1 (Arsitektur Dasar, Organisasi Larik, dan Parameter Memori Semikonduktor) (melibatkan SRAM, DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada metrik waktu akses, waktu siklus, latensi, dan bandwidth</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada metrik waktu akses, waktu siklus, latensi, dan bandwidth (acuan numerik: 55 ns, 36,36 MB/s, 45 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait metrik waktu akses, waktu siklus, latensi, dan bandwidth</li>
+    <li>t_AA, t_RC, dan latensi CAS menggambarkan interval berbeda dalam operasi baca memori.</li>
+    <li>Laju transfer dan lebar bus menjadi parameter utama untuk memperkirakan bandwidth puncak.</li>
+    <li>Penjadwalan akses harus memperhitungkan siklus minimum, bukan hanya waktu keluarnya data.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -167,10 +163,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Diagram pewaktuan baca-tulis dan margin setup/hold pada Bab 1 (Arsitektur Dasar, Organisasi Larik, dan Parameter Memori Semikonduktor)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada diagram pewaktuan baca-tulis dan margin setup/hold</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada diagram pewaktuan baca-tulis dan margin setup/hold (acuan numerik: 25 MHz, 40 ns, 12 ns, 5 ns, 23 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait diagram pewaktuan baca-tulis dan margin setup/hold</li>
+    <li>Diagram pewaktuan menunjukkan jendela stabil alamat dan data terhadap tepi kendali yang relevan.</li>
+    <li>t_SU dan t_H membatasi perubahan sinyal agar data tertangkap dengan andal pada operasi tulis.</li>
+    <li>Level aktif-rendah /CS, /OE, dan /WE perlu ditafsirkan bersama agar kendali tidak bertabrakan.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -211,10 +206,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Keluaran tri-state dan pencegahan bus contention pada Bab 2 (Antarmuka Kelistrikan, Bus Sistem, dan Ekspansi Kapasitas) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keluaran tri-state dan pencegahan bus contention</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada keluaran tri-state dan pencegahan bus contention (acuan numerik: 18 ns, 5 ns, 0 ns, 13 ns, 15 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keluaran tri-state dan pencegahan bus contention</li>
+    <li>Keluaran tri-state melepas bus ke impedansi tinggi ketika perangkat tidak dipilih untuk mengirim data.</li>
+    <li>Pengaturan /CS dan /OE mencegah dua keluaran aktif menggerakkan bus pada saat bersamaan.</li>
+    <li>Jeda pergantian pengemudi bus perlu diuji terhadap waktu Hi-Z dan waktu aktif keluaran.</li>
     <li>Sumber: Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017); Alliance Memory AS6C62256 Rev. 1.2 (2016)</li>
   </ul>
 
@@ -248,10 +242,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Ekspansi lebar kata (paralel bit-slicing) pada Bab 2 (Antarmuka Kelistrikan, Bus Sistem, dan Ekspansi Kapasitas) (melibatkan CY62256N)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ekspansi lebar kata (paralel bit-slicing)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada ekspansi lebar kata (paralel bit-slicing) (acuan numerik: 6 pF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ekspansi lebar kata (paralel bit-slicing)</li>
+    <li>Ekspansi bit-slicing menggabungkan beberapa chip untuk membentuk lebar kata data yang lebih besar.</li>
+    <li>Jalur alamat dan kendali bersama mempertahankan kedalaman ruang alamat pada seluruh chip paralel.</li>
+    <li>Pemetaan bit tiap chip harus berurutan agar kata gabungan terbaca tanpa pertukaran posisi data.</li>
     <li>Sumber: Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017); Alliance Memory AS6C62256 Rev. 1.2 (2016)</li>
   </ul>
 
@@ -285,10 +278,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Ekspansi kedalaman alamat (address banking) pada Bab 2 (Antarmuka Kelistrikan, Bus Sistem, dan Ekspansi Kapasitas) (melibatkan AS6C62256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ekspansi kedalaman alamat (address banking)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada ekspansi kedalaman alamat (address banking) (acuan numerik: 17 pin, 0x00000, 0x07FFF, 0x08000, 0x0FFFF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ekspansi kedalaman alamat (address banking)</li>
+    <li>Banking memperluas kapasitas alamat dengan memilih satu chip melalui dekoder bit alamat atas.</li>
+    <li>Rentang alamat tiap chip disusun berurutan agar pemetaan bank tidak tumpang tindih.</li>
+    <li>Level logika pada seluruh masukan alamat harus ditetapkan untuk menghindari pemilihan bank keliru.</li>
     <li>Sumber: Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017); Alliance Memory AS6C62256 Rev. 1.2 (2016)</li>
   </ul>
 
@@ -322,10 +314,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Kombinasi ekspansi lebar kata dan kedalaman alamat pada Bab 2 (Antarmuka Kelistrikan, Bus Sistem, dan Ekspansi Kapasitas) (melibatkan CY62256N)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kombinasi ekspansi lebar kata dan kedalaman alamat</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada kombinasi ekspansi lebar kata dan kedalaman alamat (acuan numerik: 6 pF, 8 pF, 24 pF, 16 pF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kombinasi ekspansi lebar kata dan kedalaman alamat</li>
+    <li>Matriks chip menggabungkan bank alamat dan irisan bit untuk mencapai kapasitas serta lebar kata sasaran.</li>
+    <li>Jumlah chip dihitung dari faktor ekspansi kedalaman dan faktor ekspansi lebar kata.</li>
+    <li>Beban keluaran bus data bergantung pada chip terpilih dalam satu bank, bukan seluruh susunan.</li>
     <li>Sumber: Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017); Alliance Memory AS6C62256 Rev. 1.2 (2016)</li>
   </ul>
 
@@ -359,10 +350,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Kapasitansi pin, margin tegangan CMOS/TTL, dan decoupling pada Bab 2 (Antarmuka Kelistrikan, Bus Sistem, dan Ekspansi Kapasitas) (melibatkan CMOS, TTL, CY62256N)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kapasitansi pin, margin tegangan cmos/ttl, dan decoupling</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada kapasitansi pin, margin tegangan cmos/ttl, dan decoupling (acuan numerik: 6 pF, 8 pF, 24 pF, 10 pF, 34 pF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kapasitansi pin, margin tegangan cmos/ttl, dan decoupling</li>
+    <li>Margin noise CMOS dan TTL ditentukan dari selisih batas tegangan keluaran dan masukan yang dijamin.</li>
+    <li>Kapasitansi pin dan jalur memengaruhi waktu naik sinyal serta beban yang dilihat penggerak.</li>
+    <li>Kapasitor keramik lokal memasok arus transien dan mengurangi gangguan pada rel catu IC.</li>
     <li>Sumber: Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017); Alliance Memory AS6C62256 Rev. 1.2 (2016)</li>
   </ul>
 
@@ -396,10 +386,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pemetaan alamat memori (memory map) dan perangkat I/O pada Bab 2 (Antarmuka Kelistrikan, Bus Sistem, dan Ekspansi Kapasitas) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pemetaan alamat memori (memory map) dan perangkat i/o</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pemetaan alamat memori (memory map) dan perangkat i/o (acuan numerik: 64 KiB, 0x0000, 0xFFFF, 32 KiB, 0x7FFF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pemetaan alamat memori (memory map) dan perangkat i/o</li>
+    <li>Memory map menetapkan rentang alamat terpisah bagi ROM boot, SRAM, dan register periferal.</li>
+    <li>Dekoder alamat mengarahkan transaksi bus ke perangkat yang sesuai tanpa konflik pemilihan.</li>
+    <li>Perhitungan alamat awal dan akhir perlu memasukkan seluruh byte agar batas segmen tepat.</li>
     <li>Sumber: Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017); Alliance Memory AS6C62256 Rev. 1.2 (2016)</li>
   </ul>
 
@@ -410,7 +399,7 @@
   <p>Batas atas segmen = Alamat_Awal + Ukuran_Segmen − 1 (dalam heksadesimal).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Mikrokontroler 16-bit (ruang 64 KiB: 0x0000–0xFFFF) mengalokasikan ROM 32 KiB di 0x0000–0x7FFF, SRAM 16 KiB di 0x8000–0xBFFF, I/O 4 KiB di 0xC000–0xCFFF, sisanya cadangan. Dekoder cukup memeriksa A15 (ROM = 0) dan A15·A14' (SRAM). Latihan: (1) Susun persamaan logika /CS untuk rentang 0xC000–0xCFFF. (2) Hitung ukuran ruang cadangan dalam byte.</p>
+  <p>Mikrokontroler 16-bit (ruang 64 KiB: 0x0000–0xFFFF) mengalokasikan ROM 32 KiB di 0x0000–0x7FFF, SRAM 16 KiB di 0x8000–0xBFFF, I/O 4 KiB di 0xC000–0xCFFF, sisanya cadangan. Dekoder aktif-rendah cukup memeriksa A15 (/CS_ROM = A15) dan /CS_SRAM = (A15·A14')' = A15' + A14. Latihan: (1) Susun persamaan logika /CS untuk rentang 0xC000–0xCFFF. (2) Hitung ukuran ruang cadangan dalam byte.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Belum menyentuh virtual memory atau paging MMU sistem operasi.</p>
@@ -440,10 +429,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Topologi sel 6T SRAM: sepasang inverter dan access transistor pada Bab 3 (Fisika dan Struktur Sel SRAM (6T CMOS)) (melibatkan SRAM, CMOS)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada topologi sel 6t sram: sepasang inverter dan access transistor</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada topologi sel 6t sram: sepasang inverter dan access transistor</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait topologi sel 6t sram: sepasang inverter dan access transistor</li>
+    <li>Empat transistor CMOS membentuk dua inverter silang yang mempertahankan keadaan logika Q dan /Q.</li>
+    <li>Transistor akses menghubungkan simpul penyimpan ke BL dan /BL saat wordline diaktifkan.</li>
+    <li>Rasio ukuran pull-down, pull-up, dan akses memengaruhi stabilitas sel serta kemampuan baca-tulis.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -477,10 +465,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Static Noise Margin (SNM): hold, read, dan write pada Bab 3 (Fisika dan Struktur Sel SRAM (6T CMOS)) (melibatkan AS6C62256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada static noise margin (snm): hold, read, dan write</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada static noise margin (snm): hold, read, dan write</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait static noise margin (snm): hold, read, dan write</li>
+    <li>Kurva kupu-kupu VTC inverter silang memperlihatkan margin derau sel pada kondisi hold, read, dan write.</li>
+    <li>Perubahan SNM saat wordline aktif menunjukkan dampak pembebanan bitline terhadap kestabilan simpul penyimpan.</li>
+    <li>Rasio kekuatan transistor akses dan PMOS pull-up menentukan kompromi antara kestabilan baca dan kemudahan tulis.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -514,10 +501,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Operasi baca diferensial dan precharge bitline pada Bab 3 (Fisika dan Struktur Sel SRAM (6T CMOS)) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada operasi baca diferensial dan precharge bitline</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada operasi baca diferensial dan precharge bitline (acuan numerik: 200 mV, 200 fF, 20 µA, 150 mV, 1,5 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait operasi baca diferensial dan precharge bitline</li>
+    <li>Precharge menyamakan BL dan /BL sebelum wordline membuka jalur dari sel ke bitline.</li>
+    <li>Selisih tegangan bitline yang kecil dibentuk oleh arus sel, kapasitansi bitline, dan durasi pelepasan muatan.</li>
+    <li>Sense amplifier mendeteksi perbedaan diferensial tanpa menunggu bitline berayun penuh hingga rel tegangan.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -551,10 +537,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Operasi tulis dan syarat penulisan ulang (writeability) pada Bab 3 (Fisika dan Struktur Sel SRAM (6T CMOS))</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada operasi tulis dan syarat penulisan ulang (writeability)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada operasi tulis dan syarat penulisan ulang (writeability) (acuan numerik: 12 kΩ, 4 kΩ, 14 kΩ)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait operasi tulis dan syarat penulisan ulang (writeability)</li>
+    <li>Driver tulis menetapkan level berlawanan pada BL dan /BL untuk memulai pembalikan keadaan latch.</li>
+    <li>Transistor akses harus menggeser simpul penyimpan melewati ambang inverter sebelum wordline dinonaktifkan.</li>
+    <li>Keberhasilan tulis bergantung pada persaingan arus driver bitline, akses, dan PMOS pull-up.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -588,10 +573,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Arus operasi, standby, dan mode retensi data AS6C62256 pada Bab 3 (Fisika dan Struktur Sel SRAM (6T CMOS)) (melibatkan AS6C62256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada arus operasi, standby, dan mode retensi data as6c62256</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada arus operasi, standby, dan mode retensi data as6c62256 (acuan numerik: 55 ns, 15 mA, 1 µA, 15 µA, 30 µA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait arus operasi, standby, dan mode retensi data as6c62256</li>
+    <li>Arus I_CC, I_SB1, dan I_DR menggambarkan kebutuhan daya saat aktif, standby, dan retensi data.</li>
+    <li>Perkiraan umur baterai memakai arus rata-rata sesuai proporsi waktu operasi pada tiap mode.</li>
+    <li>Batas arus maksimum datasheet, suhu, dan tegangan retensi perlu dipertimbangkan untuk desain yang terjamin.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -632,10 +616,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Siklus baca terkendali alamat vs terkendali /CS pada SRAM asinkron pada Bab 4 (Karakteristik Operasional dan Desain SRAM Asinkron &amp; Sinkron) (melibatkan SRAM, AS6C62256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada siklus baca terkendali alamat vs terkendali /cs pada sram asinkron</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada siklus baca terkendali alamat vs terkendali /cs pada sram asinkron (acuan numerik: 55 ns, 30 ns, 0 ns, 10 ns, 65 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait siklus baca terkendali alamat vs terkendali /cs pada sram asinkron</li>
+    <li>t_AA, t_ACS, dan t_OE mengukur jalur akses data dari perubahan alamat, /CS, dan /OE.</li>
+    <li>Waktu data valid ditentukan oleh jalur kendali atau alamat yang paling lambat memenuhi waktu akses.</li>
+    <li>Pemeriksaan timing memisahkan latensi keluaran aktif dari kemampuan merespons alamat baru.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -669,10 +652,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Siklus tulis terkendali /WE vs terkendali /CS pada Bab 4 (Karakteristik Operasional dan Desain SRAM Asinkron &amp; Sinkron)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada siklus tulis terkendali /we vs terkendali /cs</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada siklus tulis terkendali /we vs terkendali /cs (acuan numerik: 50 ns, 45 ns, 40 ns, 55 ns, 85 °C)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait siklus tulis terkendali /we vs terkendali /cs</li>
+    <li>Mode /WE-controlled memakai pulsa /WE sebagai jendela tulis, sedangkan /CS tetap aktif.</li>
+    <li>Pada mode /CS-controlled, pulsa /CS mengatur siklus tulis saat /WE dipertahankan rendah.</li>
+    <li>Verifikasi timing mencakup lebar pulsa, setup data, serta waktu tahan setelah sinyal pemicu berakhir.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -706,10 +688,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Arsitektur SRAM sinkron: flow-through vs pipelined pada Bab 4 (Karakteristik Operasional dan Desain SRAM Asinkron &amp; Sinkron) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada arsitektur sram sinkron: flow-through vs pipelined</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada arsitektur sram sinkron: flow-through vs pipelined (acuan numerik: 100 MHz, 10 ns, 200 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait arsitektur sram sinkron: flow-through vs pipelined</li>
+    <li>Flow-through meregister alamat dan kendali, sehingga data tersedia tanpa register keluaran tambahan.</li>
+    <li>Register keluaran pipelined menambah satu siklus latensi tetapi dapat memperpendek jalur timing kritis.</li>
+    <li>Perbandingan kinerja perlu menilai throughput dan frekuensi clock bersama jumlah siklus latensi.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -743,10 +724,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: SRAM multi-port dan antarmuka FIFO perangkat keras pada Bab 4 (Karakteristik Operasional dan Desain SRAM Asinkron &amp; Sinkron) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada sram multi-port dan antarmuka fifo perangkat keras</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada sram multi-port dan antarmuka fifo perangkat keras (acuan numerik: 10 MB/s, 5 µs, 6 MB/s, 20 MB/s, 15 MB/s)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait sram multi-port dan antarmuka fifo perangkat keras</li>
+    <li>Dual-port SRAM menyediakan jalur alamat, data, dan kendali terpisah untuk akses paralel.</li>
+    <li>Penulisan serentak ke alamat yang sama memerlukan kebijakan resolusi konflik yang ditetapkan sistem.</li>
+    <li>Antarmuka FIFO memakai laju tulis, laju baca, dan durasi burst untuk menentukan kebutuhan kedalaman.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -780,10 +760,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Konsumsi daya dinamis vs statis dan pemilihan SRAM industri pada Bab 4 (Karakteristik Operasional dan Desain SRAM Asinkron &amp; Sinkron) (melibatkan SRAM, AS6C62256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada konsumsi daya dinamis vs statis dan pemilihan sram industri</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada konsumsi daya dinamis vs statis dan pemilihan sram industri (acuan numerik: 20%, 15 mA, 80%, 15 µA, 2%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait konsumsi daya dinamis vs statis dan pemilihan sram industri</li>
+    <li>Daya rata-rata ditentukan oleh konsumsi aktif dan standby yang dibobot menurut duty cycle beban kerja.</li>
+    <li>Arus aktif bergantung pada tegangan dan frekuensi akses, sedangkan arus standby tetap menyumbang daya.</li>
+    <li>Evaluasi termal memasukkan variasi arus bocor terhadap suhu dan batas operasi SRAM industri.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2 (2016); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J (2017)</li>
   </ul>
 
@@ -824,10 +803,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Topologi sel 1T1C dan keunggulan kepadatan atas 6T SRAM pada Bab 5 (Fisika dan Struktur Sel DRAM (1T1C) serta Siklus Refresh) (melibatkan SRAM, DRAM, DDR5)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada topologi sel 1t1c dan keunggulan kepadatan atas 6t sram</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada topologi sel 1t1c dan keunggulan kepadatan atas 6t sram (acuan numerik: 1 bit, 30 fF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait topologi sel 1t1c dan keunggulan kepadatan atas 6t sram</li>
+    <li>Sel 1T1C menyimpan bit sebagai muatan kapasitor yang diakses oleh satu transistor NMOS.</li>
+    <li>Topologi DRAM mengurangi kebutuhan perangkat per bit dibanding sel 6T SRAM sehingga meningkatkan kepadatan.</li>
+    <li>Kapasitor kecil mengalami kehilangan muatan, sehingga tegangan simpannya tidak bertahan seperti sumber ideal.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -861,10 +839,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pembagi muatan (charge sharing) dan pembacaan destruktif pada Bab 5 (Fisika dan Struktur Sel DRAM (1T1C) serta Siklus Refresh)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pembagi muatan (charge sharing) dan pembacaan destruktif</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pembagi muatan (charge sharing) dan pembacaan destruktif (acuan numerik: 30 fF, 270 fF, 60 mV, 370 fF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pembagi muatan (charge sharing) dan pembacaan destruktif</li>
+    <li>Bitline yang diprecharge ke V_DD/2 berbagi muatan dengan kapasitor sel saat wordline diaktifkan.</li>
+    <li>Besar perubahan tegangan bitline dipengaruhi rasio kapasitansi sel terhadap kapasitansi bitline.</li>
+    <li>Pembacaan mengubah muatan sel, sehingga rangkaian perlu memulihkan data setelah pengindraan.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -898,10 +875,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mekanisme kebocoran arus dan kebutuhan refresh periodik pada Bab 5 (Fisika dan Struktur Sel DRAM (1T1C) serta Siklus Refresh) (melibatkan DDR4, JESD79-4)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mekanisme kebocoran arus dan kebutuhan refresh periodik</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mekanisme kebocoran arus dan kebutuhan refresh periodik (acuan numerik: 64 ms, 85 °C, 32 ms, 95 °C, 7,8125 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mekanisme kebocoran arus dan kebutuhan refresh periodik</li>
+    <li>Kebocoran melalui junction dan transistor akses mengurangi muatan kapasitor selama penyimpanan.</li>
+    <li>Jendela refresh dan jumlah baris menentukan interval rata-rata penyegaran tiap baris DRAM.</li>
+    <li>Suhu tinggi memperpendek waktu retensi sehingga pengaturan refresh harus mengikuti batas operasi memori.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -935,10 +911,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Overhead refresh terhadap ketersediaan bus memori pada Bab 5 (Fisika dan Struktur Sel DRAM (1T1C) serta Siklus Refresh) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada overhead refresh terhadap ketersediaan bus memori</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada overhead refresh terhadap ketersediaan bus memori (acuan numerik: 350 ns, 7,8 µs, 7.800 ns, 100%, 4,49%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait overhead refresh terhadap ketersediaan bus memori</li>
+    <li>Rasio t_RFC terhadap t_REFI digunakan untuk memperkirakan waktu bus yang tersita oleh refresh.</li>
+    <li>Bank yang menjalani refresh menolak perintah baru, sehingga kapasitas layanan memori berkurang sementara.</li>
+    <li>Evaluasi overhead refresh perlu memasukkan dampaknya pada bandwidth efektif dan latensi ekor CPU.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -972,10 +947,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mode refresh: auto-refresh, self-refresh, dan hidden refresh pada Bab 5 (Fisika dan Struktur Sel DRAM (1T1C) serta Siklus Refresh) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mode refresh: auto-refresh, self-refresh, dan hidden refresh</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mode refresh: auto-refresh, self-refresh, dan hidden refresh (acuan numerik: 30 mA, 4 mA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mode refresh: auto-refresh, self-refresh, dan hidden refresh</li>
+    <li>Auto-refresh memakai perintah memory controller, sedangkan self-refresh mengandalkan timer internal DRAM.</li>
+    <li>Self-refresh mempertahankan data saat sistem tidur dengan clock eksternal dinonaktifkan dan CKE rendah.</li>
+    <li>Pemilihan mode mempertimbangkan kendali refresh, kondisi clock, serta arus pada rel VDD dan VPP.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -1016,10 +990,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengalamatan ter-multiplex RAS/CAS pada DRAM pada Bab 6 (Evolusi DRAM: Asinkron, SDRAM, hingga Protokol DDR) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengalamatan ter-multiplex ras/cas pada dram</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengalamatan ter-multiplex ras/cas pada dram (acuan numerik: 30 bit, 15 bit, 15 pin, 50%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengalamatan ter-multiplex ras/cas pada dram</li>
+    <li>Alamat baris dan kolom dikirim bergantian melalui pin yang sama untuk mengurangi jumlah pin alamat DRAM.</li>
+    <li>Urutan ACTIVATE, READ atau WRITE, lalu PRECHARGE mengatur pembukaan dan penutupan baris.</li>
+    <li>Akses baris berbeda memerlukan pergantian baris, sehingga latensinya melampaui akses pada baris terbuka.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); JEDEC JESD79-5 (DDR5, 2020)</li>
   </ul>
 
@@ -1053,10 +1026,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Arsitektur bank paralel dan penyembunyian latensi pada Bab 6 (Evolusi DRAM: Asinkron, SDRAM, hingga Protokol DDR) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada arsitektur bank paralel dan penyembunyian latensi</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada arsitektur bank paralel dan penyembunyian latensi (acuan numerik: 50 ns, 10 ns, 20%, 80%, 48 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait arsitektur bank paralel dan penyembunyian latensi</li>
+    <li>Bank independen memungkinkan aktivasi atau precharge berlangsung saat bank lain mengirim burst data.</li>
+    <li>Interleaving mengisi jeda siklus memori dengan menjadwalkan permintaan ke bank yang berbeda.</li>
+    <li>Penyebaran alamat ke beberapa bank meningkatkan pemanfaatan bus dibandingkan pemusatan pada satu bank.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); JEDEC JESD79-5 (DDR5, 2020)</li>
   </ul>
 
@@ -1090,10 +1062,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Parameter pewaktuan utama: t_CL, t_RCD, t_RP, dan t_RAS pada Bab 6 (Evolusi DRAM: Asinkron, SDRAM, hingga Protokol DDR) (melibatkan DDR4, DDR5)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada parameter pewaktuan utama: t_cl, t_rcd, t_rp, dan t_ras</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada parameter pewaktuan utama: t_cl, t_rcd, t_rp, dan t_ras (acuan numerik: 10,0 ns, 16,67 ns, 10 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait parameter pewaktuan utama: t_cl, t_rcd, t_rp, dan t_ras</li>
+    <li>t_RCD, t_CL, t_RP, dan t_RAS membatasi transisi baris serta waktu keluarnya data DRAM.</li>
+    <li>Konversi rating siklus ke nanodetik memerlukan frekuensi clock, bukan sekadar angka CL tertera.</li>
+    <li>Perbandingan generasi memori harus memakai latensi waktu nyata agar perbedaan laju clock terhitung.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); JEDEC JESD79-5 (DDR5, 2020)</li>
   </ul>
 
@@ -1127,10 +1098,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Prinsip Double Data Rate (DDR) dan arsitektur prefetch pada Bab 6 (Evolusi DRAM: Asinkron, SDRAM, hingga Protokol DDR) (melibatkan DRAM, DDR3, DDR4, DDR5)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada prinsip double data rate (ddr) dan arsitektur prefetch</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada prinsip double data rate (ddr) dan arsitektur prefetch (acuan numerik: 2 bit, 1.600 MHz, 400 MHz)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait prinsip double data rate (ddr) dan arsitektur prefetch</li>
+    <li>DDR memindahkan data pada kedua tepi clock, sehingga laju transfer melampaui frekuensi clock I/O.</li>
+    <li>Prefetch mengumpulkan beberapa bit dari larik sebelum dikirim melalui antarmuka I/O yang lebih cepat.</li>
+    <li>Hubungan clock inti, clock I/O, dan MT/s menjelaskan mengapa laju transfer bukan frekuensi fisik.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); JEDEC JESD79-5 (DDR5, 2020)</li>
   </ul>
 
@@ -1164,10 +1134,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Row buffer hit, row miss, dan row conflict pada Bab 6 (Evolusi DRAM: Asinkron, SDRAM, hingga Protokol DDR) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada row buffer hit, row miss, dan row conflict</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada row buffer hit, row miss, dan row conflict (acuan numerik: 10 ns, 50%, 20%, 30%, 18 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait row buffer hit, row miss, dan row conflict</li>
+    <li>Row hit mengambil data dari baris terbuka, sedangkan row miss memerlukan aktivasi baris terlebih dahulu.</li>
+    <li>Row conflict menambah langkah precharge sebelum baris sasaran dapat diaktifkan dan dibaca.</li>
+    <li>Rata-rata latensi akses ditentukan oleh proporsi hit, miss, dan conflict dalam pola permintaan.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, 2012); JEDEC JESD79-5 (DDR5, 2020)</li>
   </ul>
 
@@ -1208,10 +1177,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Spesifikasi kelistrikan dan bandwidth DDR4 (JESD79-4) pada Bab 7 (Standar DDR4 (JESD79-4) dan DDR5 (JESD79-5) serta ECC) (melibatkan DDR4, JESD79-4, ECC)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada spesifikasi kelistrikan dan bandwidth ddr4 (jesd79-4)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada spesifikasi kelistrikan dan bandwidth ddr4 (jesd79-4) (acuan numerik: 25.600 MB/s, 25,6 GB/s, 51,2 GB/s)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait spesifikasi kelistrikan dan bandwidth ddr4 (jesd79-4)</li>
+    <li>Bandwidth kanal DDR4 diturunkan dari laju transfer dan lebar jalur data non-ECC sebesar 64 bit.</li>
+    <li>VDD dan VDDQ memasok rangkaian memori, sementara VPP mendukung penggerak wordline DDR4.</li>
+    <li>Spesifikasi tegangan dan laju transfer JEDEC membedakan DDR4 dari generasi memori sebelumnya.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, Sept 2012); JEDEC JESD79-5 (DDR5, July 2020)</li>
   </ul>
 
@@ -1245,10 +1213,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Arsitektur DDR5 (JESD79-5): sub-kanal ganda dan PMIC on-DIMM pada Bab 7 (Standar DDR4 (JESD79-4) dan DDR5 (JESD79-5) serta ECC) (melibatkan DDR5, JESD79-5, ECC, DDR4)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada arsitektur ddr5 (jesd79-5): sub-kanal ganda dan pmic on-dimm</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada arsitektur ddr5 (jesd79-5): sub-kanal ganda dan pmic on-dimm (acuan numerik: 51.200 MB/s, 51,2 GB/s)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait arsitektur ddr5 (jesd79-5): sub-kanal ganda dan pmic on-dimm</li>
+    <li>DIMM DDR5 menyediakan dua sub-kanal independen, masing-masing dengan jalur data 32-bit.</li>
+    <li>PMIC pada DIMM mengatur suplai daya lokal, mengurangi ketergantungan pada regulasi motherboard.</li>
+    <li>Bandwidth gabungan sub-kanal tidak setara dengan dua kanal penuh yang memakai dua DIMM terpisah.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, Sept 2012); JEDEC JESD79-5 (DDR5, July 2020)</li>
   </ul>
 
@@ -1282,10 +1249,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mekanisme On-Die ECC pada DDR5 vs Side-Band ECC sistem pada Bab 7 (Standar DDR4 (JESD79-4) dan DDR5 (JESD79-5) serta ECC) (melibatkan ECC, DDR5, DDR4)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mekanisme on-die ecc pada ddr5 vs side-band ecc sistem</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mekanisme on-die ecc pada ddr5 vs side-band ecc sistem (acuan numerik: 128 bit, 8 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mekanisme on-die ecc pada ddr5 vs side-band ecc sistem</li>
+    <li>On-Die ECC memperbaiki galat tertentu di dalam chip sebelum data diteruskan ke pengendali memori.</li>
+    <li>Side-band ECC membawa bit pemeriksa melalui jalur tambahan untuk mendeteksi galat pada lintasan sistem.</li>
+    <li>Koreksi internal DDR5 tidak menggantikan perlindungan ECC ujung-ke-ujung pada modul sistem.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, Sept 2012); JEDEC JESD79-5 (DDR5, July 2020)</li>
   </ul>
 
@@ -1319,10 +1285,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Manajemen daya dinamis, thermal throttling, dan rentang suhu pada Bab 7 (Standar DDR4 (JESD79-4) dan DDR5 (JESD79-5) serta ECC) (melibatkan DDR4, DDR5)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada manajemen daya dinamis, thermal throttling, dan rentang suhu</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada manajemen daya dinamis, thermal throttling, dan rentang suhu (acuan numerik: 16%, 48%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait manajemen daya dinamis, thermal throttling, dan rentang suhu</li>
+    <li>Daya switching dinamis berubah mengikuti kuadrat tegangan ketika kapasitansi dan frekuensi tetap.</li>
+    <li>Penurunan tegangan mengurangi konsumsi dinamis, tetapi kenaikan laju transfer dapat menambah beban daya.</li>
+    <li>Suhu operasi memengaruhi kebutuhan refresh, sedangkan batas termal dapat memicu penurunan kinerja.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, Sept 2012); JEDEC JESD79-5 (DDR5, July 2020)</li>
   </ul>
 
@@ -1356,10 +1321,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Ringkasan komparatif arsitektur SRAM vs DDR4 vs DDR5 pada Bab 7 (Standar DDR4 (JESD79-4) dan DDR5 (JESD79-5) serta ECC) (melibatkan SRAM, DDR4, DDR5, DRAM, AS6C62256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ringkasan komparatif arsitektur sram vs ddr4 vs ddr5</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada ringkasan komparatif arsitektur sram vs ddr4 vs ddr5 (acuan numerik: 80 MHz, 128 KB, 1 µA, 256 GB, 64 MB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ringkasan komparatif arsitektur sram vs ddr4 vs ddr5</li>
+    <li>Matriks pemilihan memori membandingkan latensi, kapasitas, bandwidth, daya siaga, serta kerumitan sistem.</li>
+    <li>SRAM unggul dalam latensi, sedangkan DDR4 dan DDR5 menawarkan kepadatan serta bandwidth lebih tinggi.</li>
+    <li>Biaya per byte dan bandwidth per watt membantu menilai kelayakan memori untuk tiap jenis sistem.</li>
     <li>Sumber: JEDEC JESD79-4 (DDR4, Sept 2012); JEDEC JESD79-5 (DDR5, July 2020)</li>
   </ul>
 
@@ -1400,10 +1364,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Struktur matriks dioda dan transistor pada Mask ROM pada Bab 8 (ROM Klasik: Mask ROM dan PROM (One-Time Programmable))</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada struktur matriks dioda dan transistor pada mask rom</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada struktur matriks dioda dan transistor pada mask rom (acuan numerik: 2.048 bit, 8 pin)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait struktur matriks dioda dan transistor pada mask rom</li>
+    <li>Pola koneksi pada persilangan wordline dan bitline mengodekan nilai setiap sel ROM.</li>
+    <li>Jumlah wordline dan kolom menentukan kapasitas larik serta kebutuhan alamat biner.</li>
+    <li>Pemilihan topeng fabrikasi menetapkan isi data secara permanen sejak pembuatan chip.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -1437,10 +1400,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mekanisme pemrograman OTP pada PROM (fusible-link dan antifuse) pada Bab 8 (ROM Klasik: Mask ROM dan PROM (One-Time Programmable)) (melibatkan OTP)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mekanisme pemrograman otp pada prom (fusible-link dan antifuse)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mekanisme pemrograman otp pada prom (fusible-link dan antifuse) (acuan numerik: 40 mA, 20 µs, 50 mA, 10 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mekanisme pemrograman otp pada prom (fusible-link dan antifuse)</li>
+    <li>Fuse menyimpan data melalui pemutusan penghantar oleh pulsa arus pemrograman.</li>
+    <li>Antifuse membentuk jalur konduktif dengan menembus lapisan dielektrik sel terpilih.</li>
+    <li>Energi pulsa, resistansi elemen, dan durasi menentukan keberhasilan perubahan struktur OTP.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -1474,10 +1436,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Implementasi fungsi logika kombinasional dengan ROM pada Bab 8 (ROM Klasik: Mask ROM dan PROM (One-Time Programmable))</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada implementasi fungsi logika kombinasional dengan rom</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada implementasi fungsi logika kombinasional dengan rom (acuan numerik: 2 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait implementasi fungsi logika kombinasional dengan rom</li>
+    <li>Setiap kombinasi masukan memilih satu baris ROM yang memuat nilai fungsi keluaran.</li>
+    <li>LUT berukuran 2^n baris dan k kolom merepresentasikan k fungsi dari n variabel.</li>
+    <li>Bandingkan ukuran ROM dengan jaringan gerbang untuk menghindari implementasi yang boros.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -1511,10 +1472,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Waktu akses, daya standby, dan keandalan OTP ROM pada Bab 8 (ROM Klasik: Mask ROM dan PROM (One-Time Programmable)) (melibatkan OTP, SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada waktu akses, daya standby, dan keandalan otp rom</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada waktu akses, daya standby, dan keandalan otp rom (acuan numerik: 256 Kb)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait waktu akses, daya standby, dan keandalan otp rom</li>
+    <li>Waktu akses ditentukan oleh penundaan dekoder alamat, larik sel, dan penyangga keluaran.</li>
+    <li>Tanpa refresh, daya standby terutama berasal dari arus bocor rangkaian dekoder.</li>
+    <li>Keandalan data bergantung pada kestabilan struktur fisik dan kondisi penyimpanan chip.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -1548,10 +1508,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Keterbatasan ROM klasik dan motivasi lahirnya UV-EPROM pada Bab 8 (ROM Klasik: Mask ROM dan PROM (One-Time Programmable)) (melibatkan EPROM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keterbatasan rom klasik dan motivasi lahirnya uv-eprom</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada keterbatasan rom klasik dan motivasi lahirnya uv-eprom</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keterbatasan rom klasik dan motivasi lahirnya uv-eprom</li>
+    <li>Revisi firmware pada Mask ROM dapat menuntut pembuatan topeng fabrikasi baru yang mahal.</li>
+    <li>PROM sekali program berisiko menjadi limbah perangkat keras ketika isi program keliru.</li>
+    <li>Uji firmware pada prototipe sebelum memilih produksi Mask ROM untuk volume besar.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Harris &amp; Harris (2007), Digital Design and Computer Architecture</li>
   </ul>
 
@@ -1592,10 +1551,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Struktur transistor Floating-Gate MOSFET (FAMOS) pada Bab 9 (EPROM: Sel Floating-Gate dan Penghapusan Sinar UV)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada struktur transistor floating-gate mosfet (famos)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada struktur transistor floating-gate mosfet (famos) (acuan numerik: 2 fF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait struktur transistor floating-gate mosfet (famos)</li>
+    <li>Lapisan SiO2 mengisolasi floating gate agar muatan tersimpan tanpa sambungan listrik langsung.</li>
+    <li>Muatan pada floating gate menggeser tegangan ambang transistor dan mengubah keadaan baca.</li>
+    <li>Kapasitansi kopling menghubungkan control gate dengan kanal untuk mengendalikan respons sel.</li>
     <li>Sumber: Microchip AT28C256 DS20006386 (latar evolusi non-volatil); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -1629,10 +1587,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Mekanisme pemrograman Channel Hot Electron (CHE) pada Bab 9 (EPROM: Sel Floating-Gate dan Penghapusan Sinar UV) (melibatkan EPROM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada mekanisme pemrograman channel hot electron (che)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada mekanisme pemrograman channel hot electron (che) (acuan numerik: 3,2 eV, 100 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait mekanisme pemrograman channel hot electron (che)</li>
+    <li>Medan lateral pada kanal memberi elektron energi tinggi untuk memasuki floating gate.</li>
+    <li>Tegangan drain dan control gate mengatur laju injeksi muatan selama pemrograman CHE.</li>
+    <li>Arus sel yang relatif besar membatasi pemrograman serentak pada kelompok kecil bit.</li>
     <li>Sumber: Microchip AT28C256 DS20006386 (latar evolusi non-volatil); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -1666,10 +1623,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Penghapusan massal dengan sinar Ultraviolet (UV-C) pada Bab 9 (EPROM: Sel Floating-Gate dan Penghapusan Sinar UV) (melibatkan EPROM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada penghapusan massal dengan sinar ultraviolet (uv-c)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada penghapusan massal dengan sinar ultraviolet (uv-c) (acuan numerik: 4,89 eV, 3,2 eV, 256 Kb, 0xFF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait penghapusan massal dengan sinar ultraviolet (uv-c)</li>
+    <li>Foton UV-C membangkitkan elektron terperangkap agar keluar dari floating gate melalui oksida.</li>
+    <li>Panjang gelombang menentukan energi foton dan efektivitas proses penghapusan muatan.</li>
+    <li>Paparan UV menghapus seluruh larik, sehingga jendela kuarsa perlu ditutup saat penyimpanan.</li>
     <li>Sumber: Microchip AT28C256 DS20006386 (latar evolusi non-volatil); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -1703,10 +1659,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Over-erase, margin verifikasi, dan keausan oksida pada Bab 9 (EPROM: Sel Floating-Gate dan Penghapusan Sinar UV) (melibatkan EPROM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada over-erase, margin verifikasi, dan keausan oksida</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada over-erase, margin verifikasi, dan keausan oksida</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait over-erase, margin verifikasi, dan keausan oksida</li>
+    <li>Paparan UV berlebih dapat menggeser tegangan ambang melewati rentang penghapusan yang aman.</li>
+    <li>Siklus program-hapus berulang menambah cacat oksida dan mempersempit margin pembacaan.</li>
+    <li>Verifikasi margin ambang membantu mendeteksi degradasi retensi sebelum data menjadi keliru.</li>
     <li>Sumber: Microchip AT28C256 DS20006386 (latar evolusi non-volatil); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -1740,10 +1695,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Keterbatasan paket jendela keramik dan biaya EPROM pada Bab 9 (EPROM: Sel Floating-Gate dan Penghapusan Sinar UV) (melibatkan EPROM, OTP, EEPROM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada keterbatasan paket jendela keramik dan biaya eprom</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada keterbatasan paket jendela keramik dan biaya eprom</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait keterbatasan paket jendela keramik dan biaya eprom</li>
+    <li>Paket CERDIP memakai jendela kuarsa agar die dapat dihapus dengan paparan sinar UV.</li>
+    <li>Paket plastik OTP menekan biaya produksi, tetapi tidak menyediakan akses UV ke die.</li>
+    <li>Pemilihan paket bergantung pada kebutuhan penghapusan ulang dan jumlah produksi perangkat.</li>
     <li>Sumber: Microchip AT28C256 DS20006386 (latar evolusi non-volatil); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -1777,10 +1731,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pembacaan data EPROM dan kompatibilitas pin keluarga 27C pada Bab 9 (EPROM: Sel Floating-Gate dan Penghapusan Sinar UV) (melibatkan EPROM, SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pembacaan data eprom dan kompatibilitas pin keluarga 27c</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pembacaan data eprom dan kompatibilitas pin keluarga 27c (acuan numerik: 150 ns, 12 MHz, 83,3 ns, 166,7 ns, 16,7 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pembacaan data eprom dan kompatibilitas pin keluarga 27c</li>
+    <li>Mode baca seri 27C memakai sinyal aktif rendah /CE dan /OE untuk memilih chip serta keluaran.</li>
+    <li>Pin V_PP harus berada pada tingkat baca yang ditentukan datasheet selama operasi normal.</li>
+    <li>Waktu akses dan susunan pin perlu dicocokkan dengan antarmuka sistem sebelum pemasangan.</li>
     <li>Sumber: Microchip AT28C256 DS20006386 (latar evolusi non-volatil); Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -1821,10 +1774,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Fowler-Nordheim (FN) Tunneling dan sel 2T EEPROM pada Bab 10 (EEPROM: Penghapusan Elektrik per Byte (Paralel &amp; Serial)) (melibatkan EEPROM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada fowler-nordheim (fn) tunneling dan sel 2t eeprom</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada fowler-nordheim (fn) tunneling dan sel 2t eeprom</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait fowler-nordheim (fn) tunneling dan sel 2t eeprom</li>
+    <li>Medan kuat pada oksida tipis memungkinkan perpindahan elektron melalui tunneling kuantum.</li>
+    <li>Struktur 2T memisahkan fungsi akses sel dari penyimpanan muatan pada transistor FLOTOX.</li>
+    <li>Tegangan pemrograman dan ketebalan oksida menentukan medan yang dialami sel terpilih.</li>
     <li>Sumber: Microchip AT28C256 DS20006386; Microchip 24LC256 Datasheet</li>
   </ul>
 
@@ -1858,10 +1810,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Spesifikasi dan mode tulis halaman (page write) AT28C256 pada Bab 10 (EEPROM: Penghapusan Elektrik per Byte (Paralel &amp; Serial)) (melibatkan AT28C256, EEPROM, CMOS)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada spesifikasi dan mode tulis halaman (page write) at28c256</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada spesifikasi dan mode tulis halaman (page write) at28c256 (acuan numerik: 250 ns, 10 ms, 3 ms, 40 mA, 200 µA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait spesifikasi dan mode tulis halaman (page write) at28c256</li>
+    <li>Perbandingan byte-write dan page-write menunjukkan dampak ukuran transfer terhadap total waktu pemrograman.</li>
+    <li>Parameter t_WC, ukuran halaman 64 byte, dan kapasitas menentukan estimasi waktu tulis AT28C256.</li>
+    <li>Penanganan batas halaman perlu menjaga alamat agar page wrap-around tidak menimpa data awal.</li>
     <li>Sumber: Microchip AT28C256 DS20006386; Microchip 24LC256 Datasheet</li>
   </ul>
 
@@ -1895,10 +1846,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Deteksi selesai tulis: DATA polling dan toggle bit pada Bab 10 (EEPROM: Penghapusan Elektrik per Byte (Paralel &amp; Serial)) (melibatkan AT28C256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada deteksi selesai tulis: data polling dan toggle bit</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada deteksi selesai tulis: data polling dan toggle bit (acuan numerik: 10 ms, 4 ms, 6 ms, 15 ms)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait deteksi selesai tulis: data polling dan toggle bit</li>
+    <li>DATA polling memeriksa komplemen D7 untuk mengetahui apakah siklus tulis internal masih berlangsung.</li>
+    <li>Toggle bit D6 berubah pada pembacaan berurutan selama EEPROM belum menyelesaikan pemrograman.</li>
+    <li>Polling menggantikan delay tetap, tetapi data hanya boleh digunakan setelah indikator selesai terdeteksi.</li>
     <li>Sumber: Microchip AT28C256 DS20006386; Microchip 24LC256 Datasheet</li>
   </ul>
 
@@ -1932,10 +1882,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: EEPROM serial I2C (24LC256): pengkabelan dan efisiensi pin pada Bab 10 (EEPROM: Penghapusan Elektrik per Byte (Paralel &amp; Serial)) (melibatkan EEPROM, I2C, 24LC256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada eeprom serial i2c (24lc256): pengkabelan dan efisiensi pin</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada eeprom serial i2c (24lc256): pengkabelan dan efisiensi pin (acuan numerik: 32 KB, 400 kHz, 5 ms, 603 bit, 1,51 ms)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait eeprom serial i2c (24lc256): pengkabelan dan efisiensi pin</li>
+    <li>Bus I2C menghubungkan 24LC256 melalui jalur SDA dan SCL sehingga kebutuhan pin mikrokontroler berkurang.</li>
+    <li>Transfer halaman 64 byte mencakup alamat perangkat, alamat memori, data, dan bit ACK setiap byte.</li>
+    <li>Perkiraan waktu pada 400 kHz perlu memisahkan durasi transfer bus dari siklus tulis internal 5 ms.</li>
     <li>Sumber: Microchip AT28C256 DS20006386; Microchip 24LC256 Datasheet</li>
   </ul>
 
@@ -1969,10 +1918,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Perhitungan daya tahan (endurance) dan wear-leveling sederhana pada Bab 10 (EEPROM: Penghapusan Elektrik per Byte (Paralel &amp; Serial)) (melibatkan AT28C256, 24LC256, EEPROM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perhitungan daya tahan (endurance) dan wear-leveling sederhana</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada perhitungan daya tahan (endurance) dan wear-leveling sederhana</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perhitungan daya tahan (endurance) dan wear-leveling sederhana</li>
+    <li>Estimasi umur EEPROM mengaitkan endurance, frekuensi pencatatan, dan jumlah slot yang diputar.</li>
+    <li>Wear-leveling sederhana merotasi alamat penyimpanan agar siklus tulis tersebar ke banyak sel.</li>
+    <li>Perhitungan harus memakai batas endurance komponen dan pola tulis aktual selama operasi harian.</li>
     <li>Sumber: Microchip AT28C256 DS20006386; Microchip 24LC256 Datasheet</li>
   </ul>
 
@@ -2013,10 +1961,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Topologi paralel sel NOR dan kemampuan akses acak cepat pada Bab 11 (Flash NOR: Arsitektur, Execute-in-Place, dan Antarmuka SPI) (melibatkan NOR, SRAM, NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada topologi paralel sel nor dan kemampuan akses acak cepat</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada topologi paralel sel nor dan kemampuan akses acak cepat (acuan numerik: 2 MB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait topologi paralel sel nor dan kemampuan akses acak cepat</li>
+    <li>Susunan sel NOR pada bitline mendukung pembacaan alamat secara acak dengan latensi rendah.</li>
+    <li>XiP memungkinkan CPU mengambil instruksi langsung dari NOR tanpa menyalin seluruh kode ke RAM.</li>
+    <li>Pemrograman mengubah bit 1 menjadi 0, sedangkan pengembalian ke 1 memerlukan penghapusan sektor.</li>
     <li>Sumber: Winbond W25Q128JV Rev. F (27 Maret 2018)</li>
   </ul>
 
@@ -2050,10 +1997,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Studi kasus Winbond W25Q128JV: organisasi 128-Mbit Serial NOR pada Bab 11 (Flash NOR: Arsitektur, Execute-in-Place, dan Antarmuka SPI) (melibatkan W25Q128JV, NOR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus winbond w25q128jv: organisasi 128-mbit serial nor</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus winbond w25q128jv: organisasi 128-mbit serial nor (acuan numerik: 16 MiB, 4 KB, 32 KB, 64 KB, 0x001234)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus winbond w25q128jv: organisasi 128-mbit serial nor</li>
+    <li>Kapasitas 16 MiB W25Q128JV diorganisasi menjadi halaman, sektor, dan blok dengan ukuran berbeda.</li>
+    <li>Alamat 24 bit mencakup rentang 0x000000 hingga 0xFFFFFF untuk mengakses seluruh kapasitas.</li>
+    <li>Perubahan data yang memerlukan transisi bit 0 ke 1 harus didahului Sector Erase pada area terkait.</li>
     <li>Sumber: Winbond W25Q128JV Rev. F (27 Maret 2018)</li>
   </ul>
 
@@ -2087,10 +2033,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Antarmuka Standard, Dual, dan Quad SPI hingga 133 MHz pada Bab 11 (Flash NOR: Arsitektur, Execute-in-Place, dan Antarmuka SPI) (melibatkan SPI, W25Q128JV)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada antarmuka standard, dual, dan quad spi hingga 133 mhz</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada antarmuka standard, dual, dan quad spi hingga 133 mhz (acuan numerik: 133 MHz, 16,625 MB/s, 33,25 MB/s, 66,5 MB/s, 4 MB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait antarmuka standard, dual, dan quad spi hingga 133 mhz</li>
+    <li>Standard, Dual, dan Quad SPI masing-masing memindahkan data melalui satu, dua, atau empat jalur.</li>
+    <li>Bandwidth teoretis meningkat sebanding jumlah jalur data dan frekuensi clock yang digunakan.</li>
+    <li>Pemilihan instruksi baca harus sesuai batas clock; Read Data standar tidak setara Fast Read.</li>
     <li>Sumber: Winbond W25Q128JV Rev. F (27 Maret 2018)</li>
   </ul>
 
@@ -2124,10 +2069,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Operasi Program (CHE/tunneling), Sector Erase, dan bit 1→0 pada Bab 11 (Flash NOR: Arsitektur, Execute-in-Place, dan Antarmuka SPI) (melibatkan NOR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada operasi program (che/tunneling), sector erase, dan bit 1→0</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada operasi program (che/tunneling), sector erase, dan bit 1→0 (acuan numerik: 0xFF, 0x000100, 0xF0, 0x3C, 0x30)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait operasi program (che/tunneling), sector erase, dan bit 1→0</li>
+    <li>Page Program pada NOR hanya dapat memprogram bit dari keadaan 1 menuju keadaan 0.</li>
+    <li>Data baru yang diprogram tanpa erase berpadu dengan isi lama melalui operasi logika AND.</li>
+    <li>Sector Erase mengembalikan bit dalam satu sektor ke keadaan 1, yang terbaca sebagai 0xFF.</li>
     <li>Sumber: Winbond W25Q128JV Rev. F (27 Maret 2018)</li>
   </ul>
 
@@ -2161,10 +2105,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pemanfaatan Dual-Flash dan caching pada sistem XiP pada Bab 11 (Flash NOR: Arsitektur, Execute-in-Place, dan Antarmuka SPI) (melibatkan SPI, SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pemanfaatan dual-flash dan caching pada sistem xip</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pemanfaatan dual-flash dan caching pada sistem xip (acuan numerik: 200 MHz, 100 MHz, 50 MB/s, 120 ns, 640 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pemanfaatan dual-flash dan caching pada sistem xip</li>
+    <li>Cache instruksi menampung baris kode dari Quad SPI NOR saat CPU mengalami cache miss.</li>
+    <li>Cache hit menghindari transaksi SPI, sedangkan miss rate dan penalti miss memengaruhi CPI efektif.</li>
+    <li>Eksekusi XiP yang intensif membutuhkan evaluasi pola akses dan aktivasi I-Cache.</li>
     <li>Sumber: Winbond W25Q128JV Rev. F (27 Maret 2018)</li>
   </ul>
 
@@ -2205,10 +2148,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Topologi seri string NAND vs paralel NOR pada Bab 12 (Flash NAND: Kepadatan Tinggi, Sel Multi-Level, dan Blok) (melibatkan NAND, NOR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada topologi seri string nand vs paralel nor</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada topologi seri string nand vs paralel nor (acuan numerik: 1 MB, 64 KB, 16 KB, 100 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait topologi seri string nand vs paralel nor</li>
+    <li>String NAND menyusun banyak sel secara seri, mengurangi kebutuhan kontak bitline dibandingkan topologi NOR.</li>
+    <li>Kepadatan NAND yang tinggi disertai latensi baca acak lebih besar akibat jalur sel seri.</li>
+    <li>Perbandingan media perlu mempertimbangkan ukuran blok, halaman, spare/OOB, serta pola akses sistem.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Winbond W25Q128JV Rev. F (sebagai pembanding NOR)</li>
   </ul>
 
@@ -2242,10 +2184,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Evolusi bit per sel: SLC, MLC, TLC, dan QLC pada Bab 12 (Flash NAND: Kepadatan Tinggi, Sel Multi-Level, dan Blok) (melibatkan ECC)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada evolusi bit per sel: slc, mlc, tlc, dan qlc</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada evolusi bit per sel: slc, mlc, tlc, dan qlc (acuan numerik: 1 bit, 2 bit, 3 bit, 4 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait evolusi bit per sel: slc, mlc, tlc, dan qlc</li>
+    <li>SLC, MLC, TLC, dan QLC menyimpan berturut-turut satu hingga empat bit pada tiap sel NAND.</li>
+    <li>Jumlah tingkat tegangan bertambah sebagai 2^k, sehingga jarak antartingkat menyempit saat k meningkat.</li>
+    <li>Margin derau yang lebih kecil berkaitan dengan tuntutan pembacaan dan ketahanan siklus yang lebih berat.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Winbond W25Q128JV Rev. F (sebagai pembanding NOR)</li>
   </ul>
 
@@ -2279,10 +2220,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Operasi baca-tulis berbasis page dan hapus berbasis block pada Bab 12 (Flash NAND: Kepadatan Tinggi, Sel Multi-Level, dan Blok) (melibatkan NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada operasi baca-tulis berbasis page dan hapus berbasis block</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada operasi baca-tulis berbasis page dan hapus berbasis block (acuan numerik: 16 KB, 4 KB, 512 KB, 508 KB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait operasi baca-tulis berbasis page dan hapus berbasis block</li>
+    <li>NAND membaca dan memprogram data per halaman, tetapi penghapusan berlangsung pada tingkat blok.</li>
+    <li>Perbedaan granularitas operasi dapat memicu penyalinan data dan meningkatkan write amplification.</li>
+    <li>Penghapusan berkas kecil umumnya diperbarui oleh pengendali, bukan langsung menghapus blok fisik.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Winbond W25Q128JV Rev. F (sebagai pembanding NOR)</li>
   </ul>
 
@@ -2316,10 +2256,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Area Out-of-Band (OOB/spare), bad block, dan bit-flip pada Bab 12 (Flash NAND: Kepadatan Tinggi, Sel Multi-Level, dan Blok) (melibatkan NAND, ECC)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada area out-of-band (oob/spare), bad block, dan bit-flip</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada area out-of-band (oob/spare), bad block, dan bit-flip (acuan numerik: 10%, 100%, 5,47%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait area out-of-band (oob/spare), bad block, dan bit-flip</li>
+    <li>Susunan byte OOB memisahkan paritas ECC dari penanda bad block pada setiap page NAND.</li>
+    <li>Perhitungan kapasitas spare mempertimbangkan jumlah page serta kebutuhan metadata koreksi galat.</li>
+    <li>Bit-flip ditangani melalui ECC, sedangkan penanda pabrik harus dipertahankan saat pengelolaan blok.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Winbond W25Q128JV Rev. F (sebagai pembanding NOR)</li>
   </ul>
 
@@ -2353,10 +2292,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Perbandingan teknis komprehensif: NOR Flash vs NAND Flash pada Bab 12 (Flash NAND: Kepadatan Tinggi, Sel Multi-Level, dan Blok) (melibatkan NOR, NAND, W25Q128JV, SPI)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perbandingan teknis komprehensif: nor flash vs nand flash</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada perbandingan teknis komprehensif: nor flash vs nand flash (acuan numerik: 16 MB, 128 GB, 1 MB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perbandingan teknis komprehensif: nor flash vs nand flash</li>
+    <li>Perbedaan antarmuka NOR dan NAND menentukan pola akses serta kecocokan untuk kode atau data.</li>
+    <li>Ukuran blok hapus, throughput tulis, dan baca acak membentuk dasar evaluasi kinerja kedua teknologi.</li>
+    <li>Kepadatan dan biaya per GB perlu ditimbang bersama ketahanan blok untuk memilih media penyimpanan.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Winbond W25Q128JV Rev. F (sebagai pembanding NOR)</li>
   </ul>
 
@@ -2397,10 +2335,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Batas penskalaan 2D planar dan prinsip tumpukan vertikal 3D NAND pada Bab 13 (3D NAND, Charge Trap Flash, dan Efek Degradasi Fisik) (melibatkan NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada batas penskalaan 2d planar dan prinsip tumpukan vertikal 3d nand</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada batas penskalaan 2d planar dan prinsip tumpukan vertikal 3d nand</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait batas penskalaan 2d planar dan prinsip tumpukan vertikal 3d nand</li>
+    <li>Kopling antarsel pada geometri planar membatasi pengecilan jarak dan kestabilan tegangan ambang.</li>
+    <li>Arsitektur 3D menaikkan kapasitas melalui penambahan lapisan, bukan semata-mata mengecilkan transistor.</li>
+    <li>Estimasi kepadatan perlu menggabungkan jumlah lapisan dengan banyaknya bit yang disimpan per sel.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; JEDEC JESD218 (Solid-State Drive Requirements and Endurance Test Method) &amp; JESD22-A117 (Electrically Erasable Programmable ROM Program/Erase Endurance and Data Retention)</li>
   </ul>
 
@@ -2434,10 +2371,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Charge Trap Flash (CTF) vs Floating-Gate konvensional pada Bab 13 (3D NAND, Charge Trap Flash, dan Efek Degradasi Fisik) (melibatkan NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada charge trap flash (ctf) vs floating-gate konvensional</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada charge trap flash (ctf) vs floating-gate konvensional</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait charge trap flash (ctf) vs floating-gate konvensional</li>
+    <li>Floating-gate menyimpan elektron dalam konduktor polysilicon yang terisolasi oleh lapisan oksida.</li>
+    <li>CTF menjebak muatan secara lokal dalam Si3N4 sehingga cacat setempat membatasi dampak kebocoran.</li>
+    <li>Perbandingan kedua struktur mencakup retensi muatan, kopling kapasitif, dan toleransi terhadap cacat.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; JEDEC JESD218 (Solid-State Drive Requirements and Endurance Test Method) &amp; JESD22-A117 (Electrically Erasable Programmable ROM Program/Erase Endurance and Data Retention)</li>
   </ul>
 
@@ -2471,10 +2407,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Fenomena read disturb dan program disturb pada Bab 13 (3D NAND, Charge Trap Flash, dan Efek Degradasi Fisik) (melibatkan NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada fenomena read disturb dan program disturb</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada fenomena read disturb dan program disturb</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait fenomena read disturb dan program disturb</li>
+    <li>Tegangan pass pada sel tak terpilih dapat menggeser tegangan ambang akibat pembacaan berulang.</li>
+    <li>Program disturb muncul saat pulsa pemrograman memengaruhi sel lain yang berbagi jalur dalam array.</li>
+    <li>Pemantauan frekuensi baca per blok membantu menentukan kebutuhan penyegaran dan koreksi data.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; JEDEC JESD218 (Solid-State Drive Requirements and Endurance Test Method) &amp; JESD22-A117 (Electrically Erasable Programmable ROM Program/Erase Endurance and Data Retention)</li>
   </ul>
 
@@ -2508,10 +2443,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Retensi data terhadap suhu (hukum Arrhenius) pada Bab 13 (3D NAND, Charge Trap Flash, dan Efek Degradasi Fisik)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada retensi data terhadap suhu (hukum arrhenius)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada retensi data terhadap suhu (hukum arrhenius) (acuan numerik: 1,1 eV, 25 °C, 85 °C, 40 °C, 70 °C)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait retensi data terhadap suhu (hukum arrhenius)</li>
+    <li>Model Arrhenius menghubungkan kenaikan suhu dengan percepatan pelepasan muatan dari sel Flash.</li>
+    <li>Faktor akselerasi ditentukan oleh energi aktivasi dan suhu pemakaian serta pengujian dalam Kelvin.</li>
+    <li>Uji retensi perlu menetapkan kondisi suhu dan lama penyimpanan agar proyeksi umur data bermakna.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; JEDEC JESD218 (Solid-State Drive Requirements and Endurance Test Method) &amp; JESD22-A117 (Electrically Erasable Programmable ROM Program/Erase Endurance and Data Retention)</li>
   </ul>
 
@@ -2545,10 +2479,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Deteksi galat dasar (Paritas &amp; Hamming) pada jalur memori pada Bab 13 (3D NAND, Charge Trap Flash, dan Efek Degradasi Fisik) (melibatkan ECC, DDR4, DDR5, NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada deteksi galat dasar (paritas &amp; hamming) pada jalur memori</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada deteksi galat dasar (paritas &amp; hamming) pada jalur memori (acuan numerik: 1 bit, 8 bit, 72 bit, 7 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait deteksi galat dasar (paritas &amp; hamming) pada jalur memori</li>
+    <li>Kode Hamming menempatkan bit paritas pada posisi tertentu untuk mengidentifikasi lokasi galat tunggal.</li>
+    <li>Pemilihan jumlah paritas SEC mengikuti banyaknya bit data dan jumlah posisi yang harus dibedakan.</li>
+    <li>SEC-DED menambahkan paritas keseluruhan untuk membedakan galat ganda dari galat tunggal.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; JEDEC JESD218 (Solid-State Drive Requirements and Endurance Test Method) &amp; JESD22-A117 (Electrically Erasable Programmable ROM Program/Erase Endurance and Data Retention)</li>
   </ul>
 
@@ -2589,10 +2522,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Kesenjangan kecepatan CPU–memori dan piramida hierarki pada Bab 14 (Hierarki Memori: Prinsip Lokalitas dan Struktur Cache) (melibatkan SRAM, DRAM, NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kesenjangan kecepatan cpu–memori dan piramida hierarki</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada kesenjangan kecepatan cpu–memori dan piramida hierarki (acuan numerik: 3 GHz, 60 ns, 1 ns, 95%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kesenjangan kecepatan cpu–memori dan piramida hierarki</li>
+    <li>Register, cache, DRAM, dan Flash membentuk jenjang dengan kapasitas serta waktu akses berbeda.</li>
+    <li>Kedekatan ke CPU umumnya memberi latensi rendah dengan biaya per bit dan kapasitas yang lebih terbatas.</li>
+    <li>Perancangan hierarki menyeimbangkan bandwidth, latensi, volatilitas, dan biaya di tiap tingkat memori.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2626,10 +2558,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Lokalitas temporal dan lokalitas spasial pada Bab 14 (Hierarki Memori: Prinsip Lokalitas dan Struktur Cache)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada lokalitas temporal dan lokalitas spasial</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada lokalitas temporal dan lokalitas spasial (acuan numerik: 93,75%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait lokalitas temporal dan lokalitas spasial</li>
+    <li>Pengulangan akses ke instruksi atau data yang sama mencerminkan lokalitas temporal program.</li>
+    <li>Akses berurutan ke alamat berdekatan menunjukkan lokalitas spasial yang dapat dimanfaatkan cache line.</li>
+    <li>Pola traversal array menentukan pemanfaatan cache dan dapat diuji melalui hit rate serta miss rate.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2663,10 +2594,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Average Memory Access Time (AMAT) satu level pada Bab 14 (Hierarki Memori: Prinsip Lokalitas dan Struktur Cache) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada average memory access time (amat) satu level</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada average memory access time (amat) satu level (acuan numerik: 1 ns, 5%, 60 ns, 4 ns, 2%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait average memory access time (amat) satu level</li>
+    <li>AMAT merangkum waktu akses hit dan biaya tambahan yang timbul ketika permintaan mengalami miss.</li>
+    <li>Evaluasi kinerja menghitung kontribusi miss rate bersama penalti untuk setiap akses yang gagal.</li>
+    <li>Analisis sensitivitas menunjukkan apakah pengurangan latensi hit atau penalti miss lebih berdampak.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2700,10 +2630,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: AMAT hierarki cache multi-level (L1, L2, L3) pada Bab 14 (Hierarki Memori: Prinsip Lokalitas dan Struktur Cache) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada amat hierarki cache multi-level (l1, l2, l3)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada amat hierarki cache multi-level (l1, l2, l3) (acuan numerik: 1 ns, 5%, 4 ns, 20%, 12 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait amat hierarki cache multi-level (l1, l2, l3)</li>
+    <li>Akses yang luput dari L1 diteruskan ke L2, lalu ke L3 sebelum mencapai DRAM.</li>
+    <li>Miss rate lokal tiap tingkat berlaku hanya pada permintaan yang diteruskan dari cache sebelumnya.</li>
+    <li>Perhitungan rekursif menjaga keterkaitan hit time dan penalti pada seluruh tingkat cache.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2737,10 +2666,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Jenis-jenis miss: Compulsory, Capacity, dan Conflict (3C) pada Bab 14 (Hierarki Memori: Prinsip Lokalitas dan Struktur Cache)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada jenis-jenis miss: compulsory, capacity, dan conflict (3c)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada jenis-jenis miss: compulsory, capacity, dan conflict (3c) (acuan numerik: 32 KB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait jenis-jenis miss: compulsory, capacity, dan conflict (3c)</li>
+    <li>Compulsory miss timbul saat blok pertama kali diminta dan dapat dikurangi lewat prefetching.</li>
+    <li>Capacity miss menandakan working set melampaui ruang cache yang tersedia untuk program aktif.</li>
+    <li>Conflict miss terjadi saat pemetaan set berbenturan dan dapat ditekan dengan associativity lebih tinggi.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2781,10 +2709,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Direct-mapped cache dan pemecahan alamat (Tag, Index, Offset) pada Bab 15 (Organisasi Cache: Pemetaan, Tag, dan Kebijakan Tulis)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada direct-mapped cache dan pemecahan alamat (tag, index, offset)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada direct-mapped cache dan pemecahan alamat (tag, index, offset) (acuan numerik: 32 KiB, 6 bit, 9 bit, 17 bit, 0x00401284)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait direct-mapped cache dan pemecahan alamat (tag, index, offset)</li>
+    <li>Pembagian alamat menjadi Offset, Index, dan Tag mengikuti ukuran blok serta jumlah baris cache.</li>
+    <li>Index memilih baris, Offset menentukan byte dalam blok, sedangkan Tag mengidentifikasi blok memori.</li>
+    <li>Perhitungan lebar medan alamat harus memakai jumlah blok cache, bukan kapasitas byte sebagai jumlah baris.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2818,10 +2745,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Set-associative dan fully-associative cache pada Bab 15 (Organisasi Cache: Pemetaan, Tag, dan Kebijakan Tulis)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada set-associative dan fully-associative cache</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada set-associative dan fully-associative cache (acuan numerik: 32 KiB, 6 bit, 7 bit, 19 bit, 2 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait set-associative dan fully-associative cache</li>
+    <li>Asosiasi N-way membagi cache menjadi set yang masing-masing menyediakan N slot untuk blok.</li>
+    <li>Kenaikan jumlah way mengurangi jumlah set dan bit Index, sementara medan Tag menjadi lebih lebar.</li>
+    <li>Pencarian set-associative membandingkan Tag secara paralel pada seluruh way dalam set terpilih.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2855,10 +2781,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Perhitungan ukuran total SRAM metadata (Valid, Dirty, Tag) pada Bab 15 (Organisasi Cache: Pemetaan, Tag, dan Kebijakan Tulis) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perhitungan ukuran total sram metadata (valid, dirty, tag)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada perhitungan ukuran total sram metadata (valid, dirty, tag) (acuan numerik: 1 bit, 32 KiB, 512 bit, 19 bit, 21 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perhitungan ukuran total sram metadata (valid, dirty, tag)</li>
+    <li>Kapasitas SRAM fisik mencakup penyimpanan data sekaligus Tag dan bit status pada setiap baris.</li>
+    <li>Valid menandai keberadaan data sah, sedangkan Dirty diperlukan untuk baris yang memakai write-back.</li>
+    <li>Estimasi kebutuhan bit harus menjumlahkan metadata sebelum dikonversi menjadi kapasitas fisik.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2892,10 +2817,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Kebijakan tulis: Write-Through vs Write-Back pada Bab 15 (Organisasi Cache: Pemetaan, Tag, dan Kebijakan Tulis) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kebijakan tulis: write-through vs write-back</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada kebijakan tulis: write-through vs write-back (acuan numerik: 99%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kebijakan tulis: write-through vs write-back</li>
+    <li>Write-through meneruskan setiap perubahan data ke memori utama dan meningkatkan lalu lintas bus.</li>
+    <li>Write-back menunda penulisan hingga penggusuran baris, dengan status perubahan dicatat oleh bit Dirty.</li>
+    <li>Koherensi DMA perlu dijaga agar perangkat tidak membaca data lama yang belum ditulis kembali.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2929,10 +2853,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Kebijakan penggantian blok: LRU, FIFO, dan Random pada Bab 15 (Organisasi Cache: Pemetaan, Tag, dan Kebijakan Tulis)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kebijakan penggantian blok: lru, fifo, dan random</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada kebijakan penggantian blok: lru, fifo, dan random</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kebijakan penggantian blok: lru, fifo, dan random</li>
+    <li>LRU memilih korban berdasarkan riwayat akses terbaru, sedangkan FIFO memakai urutan kedatangan blok.</li>
+    <li>Random menghindari pencatatan urutan yang rumit, tetapi hasil penggantian tidak deterministik.</li>
+    <li>Pelacakan LRU eksak memerlukan lebih banyak status saat jumlah way meningkat; Pseudo-LRU menyederhanakannya.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -2973,10 +2896,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Alur lengkap permintaan data CPU dari L1 hingga Storage pada Bab 16 (Hierarki Lengkap: Cache › RAM › Storage dan Memori Virtual) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada alur lengkap permintaan data cpu dari l1 hingga storage</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada alur lengkap permintaan data cpu dari l1 hingga storage (acuan numerik: 1 ns, 5 ns, 17 ns, 77 ns, 100 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait alur lengkap permintaan data cpu dari l1 hingga storage</li>
+    <li>Permintaan data bergerak dari L1 ke cache tingkat bawah, DRAM, lalu storage jika terjadi page fault.</li>
+    <li>Latensi total mencakup pemeriksaan setiap tingkat yang dilewati sebelum data berhasil ditemukan.</li>
+    <li>Page fault melibatkan penanganan sistem dan akses media, sehingga penalti waktunya jauh melampaui cache miss.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -3010,10 +2932,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Konsep dasar memori virtual, halaman (page), dan page table pada Bab 16 (Hierarki Lengkap: Cache › RAM › Storage dan Memori Virtual) (melibatkan DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada konsep dasar memori virtual, halaman (page), dan page table</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada konsep dasar memori virtual, halaman (page), dan page table (acuan numerik: 12 bit, 4 KiB, 4 MiB, 64 KiB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait konsep dasar memori virtual, halaman (page), dan page table</li>
+    <li>MMU memisahkan alamat virtual menjadi nomor halaman dan offset untuk mencari pemetaan ke memori fisik.</li>
+    <li>Pada halaman 4 KiB, offset mencakup 12 bit; bagian alamat lainnya menunjukkan nomor halaman virtual.</li>
+    <li>Ukuran page table satu tingkat bergantung pada lebar alamat virtual dan banyaknya entri per halaman.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -3047,10 +2968,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Translation Lookaside Buffer (TLB) dan dampaknya pada AMAT pada Bab 16 (Hierarki Lengkap: Cache › RAM › Storage dan Memori Virtual) (melibatkan SRAM, DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada translation lookaside buffer (tlb) dan dampaknya pada amat</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada translation lookaside buffer (tlb) dan dampaknya pada amat (acuan numerik: 0,5 ns, 1%, 60 ns, 1 ns, 3%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait translation lookaside buffer (tlb) dan dampaknya pada amat</li>
+    <li>TLB menyimpan translasi alamat virtual ke fisik agar akses page table di DRAM lebih jarang terjadi.</li>
+    <li>AMAT memperhitungkan waktu pencarian TLB, penalti miss translasi, serta hit dan miss pada cache.</li>
+    <li>Isi TLB berupa pemetaan VPN ke PPN, bukan salinan data yang tersimpan di halaman memori.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -3084,10 +3004,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengalamatan memori fisik dan ruang penyimpanan (storage) pada Bab 16 (Hierarki Lengkap: Cache › RAM › Storage dan Memori Virtual) (melibatkan SRAM, DRAM, NOR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengalamatan memori fisik dan ruang penyimpanan (storage)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengalamatan memori fisik dan ruang penyimpanan (storage) (acuan numerik: 4 KiB, 40 MB, 400 MB/s, 100 ms, 25,6 GB/s)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengalamatan memori fisik dan ruang penyimpanan (storage)</li>
+    <li>SRAM, DRAM, dan NOR Flash mendukung akses alamat byte, sedangkan NAND Flash diakses per blok.</li>
+    <li>Storage memindahkan sektor melalui buffer DRAM dan DMA, bukan lewat akses LOAD atau STORE per byte.</li>
+    <li>Selisih latensi akses acak menjadikan DRAM penting untuk menjembatani CPU dan storage berbasis blok.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -3121,10 +3040,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pengaruh daya dan biaya per bit lintas lapisan hierarki pada Bab 16 (Hierarki Lengkap: Cache › RAM › Storage dan Memori Virtual) (melibatkan SRAM, DRAM, DDR5)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pengaruh daya dan biaya per bit lintas lapisan hierarki</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pengaruh daya dan biaya per bit lintas lapisan hierarki (acuan numerik: 16 MiB, 16 GiB, 512 GiB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pengaruh daya dan biaya per bit lintas lapisan hierarki</li>
+    <li>Perbandingan lapisan memori mencakup kapasitas, biaya per bit, serta daya operasional masing-masing.</li>
+    <li>Anggaran biaya sistem dihitung dari kapasitas tiap lapisan dikalikan biaya unit memorinya.</li>
+    <li>RAM dan storage memiliki peran serta karakteristik akses berbeda meskipun kapasitas nominalnya sama.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -3158,10 +3076,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Sinkronisasi DMA dan koherensi cache pada sistem tertanam pada Bab 16 (Hierarki Lengkap: Cache › RAM › Storage dan Memori Virtual) (melibatkan DRAM, SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada sinkronisasi dma dan koherensi cache pada sistem tertanam</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada sinkronisasi dma dan koherensi cache pada sistem tertanam (acuan numerik: 1 ms)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait sinkronisasi dma dan koherensi cache pada sistem tertanam</li>
+    <li>DMA mengakses memori tanpa melewati cache CPU, sehingga salinan cache dapat berbeda dari isi RAM.</li>
+    <li>Lakukan clean sebelum DMA TX dan invalidate sebelum CPU membaca hasil transfer DMA RX.</li>
+    <li>Pengelolaan buffer DMA perlu memperhatikan alignment dan rentang baris cache agar data tetap koheren.</li>
     <li>Sumber: Harris &amp; Harris (2007), Digital Design and Computer Architecture; Mano &amp; Ciletti (2018), Digital Design, ed. 6</li>
   </ul>
 
@@ -3202,10 +3119,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: External Memory Controller (EMC/FSMC) pada mikrokontroler pada Bab 17 (Antarmuka Memori pada Mikrokontroler dan FPGA) (melibatkan SRAM, NOR, AS6C62256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada external memory controller (emc/fsmc) pada mikrokontroler</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada external memory controller (emc/fsmc) pada mikrokontroler (acuan numerik: 168 MHz, 5,95 ns, 55 ns, 5 ns, 60 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait external memory controller (emc/fsmc) pada mikrokontroler</li>
+    <li>EMC atau FSMC memetakan SRAM dan NOR Flash eksternal ke ruang alamat yang dapat diakses CPU.</li>
+    <li>Wait-state disetel berdasarkan waktu akses memori, frekuensi HCLK, dan margin propagasi jalur PCB.</li>
+    <li>Verifikasi konfigurasi waktu diperlukan agar siklus baca dan tulis memenuhi spesifikasi IC memori.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2; Microchip 24LC256; Winbond W25Q128JV Rev. F</li>
   </ul>
 
@@ -3239,10 +3155,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Desain antarmuka Quad SPI untuk W25Q128JV di PCB pada Bab 17 (Antarmuka Memori pada Mikrokontroler dan FPGA) (melibatkan SPI, W25Q128JV)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada desain antarmuka quad spi untuk w25q128jv di pcb</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada desain antarmuka quad spi untuk w25q128jv di pcb (acuan numerik: 133 MHz, 104 MHz, 9,6 ns, 32,5 ps, 0,4%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait desain antarmuka quad spi untuk w25q128jv di pcb</li>
+    <li>Penyelarasan panjang CLK dan jalur IO0–IO3 membatasi skew pada operasi QSPI berkecepatan tinggi.</li>
+    <li>Pengaturan resistansi seri membantu mengendalikan tepi sinyal dan mengurangi pantulan pada jalur.</li>
+    <li>Fungsi pin /WP dan /HOLD beralih menjadi IO2 dan IO3 ketika Quad Enable diaktifkan.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2; Microchip 24LC256; Winbond W25Q128JV Rev. F</li>
   </ul>
 
@@ -3276,10 +3191,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Integrasi I2C EEPROM 24LC256 dan kalkulasi resistor pull-up pada Bab 17 (Antarmuka Memori pada Mikrokontroler dan FPGA) (melibatkan I2C, EEPROM, 24LC256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada integrasi i2c eeprom 24lc256 dan kalkulasi resistor pull-up</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada integrasi i2c eeprom 24lc256 dan kalkulasi resistor pull-up (acuan numerik: 3 mA, 300 ns, 400 kHz, 100 pF, 2,2 kΩ)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait integrasi i2c eeprom 24lc256 dan kalkulasi resistor pull-up</li>
+    <li>Karakteristik open-drain SDA dan SCL mengharuskan bus I2C menggunakan resistor pull-up.</li>
+    <li>Batas arus sink menentukan nilai resistansi minimum agar level rendah tetap memenuhi spesifikasi.</li>
+    <li>Kapasitansi bus dan waktu naik maksimum menetapkan resistansi pull-up tertinggi yang dapat digunakan.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2; Microchip 24LC256; Winbond W25Q128JV Rev. F</li>
   </ul>
 
@@ -3313,10 +3227,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Block RAM (BRAM) vs Distributed LUT RAM pada FPGA pada Bab 17 (Antarmuka Memori pada Mikrokontroler dan FPGA) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada block ram (bram) vs distributed lut ram pada fpga</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada block ram (bram) vs distributed lut ram pada fpga (acuan numerik: 18 Kb, 36 Kb, 1 Kb, 8 bit, 128 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait block ram (bram) vs distributed lut ram pada fpga</li>
+    <li>BRAM menyediakan kapasitas SRAM sinkron tetap, sedangkan Distributed LUT RAM cocok untuk penyimpanan kecil.</li>
+    <li>Pemilihan sumber daya memori mempertimbangkan ukuran data, jumlah blok BRAM, dan pemakaian LUT.</li>
+    <li>Pola akses sinkron membantu alat sintesis memetakan inferensi memori ke blok BRAM secara tepat.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2; Microchip 24LC256; Winbond W25Q128JV Rev. F</li>
   </ul>
 
@@ -3350,10 +3263,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Antarmuka PSRAM (Pseudo-SRAM) untuk ekspansi murah RAM tertanam pada Bab 17 (Antarmuka Memori pada Mikrokontroler dan FPGA) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada antarmuka psram (pseudo-sram) untuk ekspansi murah ram tertanam</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada antarmuka psram (pseudo-sram) untuk ekspansi murah ram tertanam (acuan numerik: 8 MB, 2 MB, 6 pin)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait antarmuka psram (pseudo-sram) untuk ekspansi murah ram tertanam</li>
+    <li>PSRAM menggabungkan sel DRAM berkerapatan tinggi dengan pengendali refresh internal yang tersembunyi.</li>
+    <li>Antarmuka SRAM atau QSPI menyederhanakan ekspansi kapasitas RAM tanpa pengelolaan refresh oleh sistem.</li>
+    <li>Perbandingan PSRAM dan SRAM mencakup biaya per MB, latensi akses acak, serta arus siaga.</li>
     <li>Sumber: Alliance Memory AS6C62256 Rev. 1.2; Microchip 24LC256; Winbond W25Q128JV Rev. F</li>
   </ul>
 
@@ -3394,10 +3306,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Kapan jalur PCB harus diperlakukan sebagai saluran transmisi pada Bab 18 (Integritas Sinyal, Layout PCB, dan Catu Daya Memori)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada kapan jalur pcb harus diperlakukan sebagai saluran transmisi</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada kapan jalur pcb harus diperlakukan sebagai saluran transmisi (acuan numerik: 1,5 ns, 0,2 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait kapan jalur pcb harus diperlakukan sebagai saluran transmisi</li>
+    <li>Perbandingan waktu propagasi dengan waktu naik sinyal menentukan kapan jalur PCB berperilaku sebagai saluran transmisi.</li>
+    <li>Panjang kritis jalur diperkirakan dari kecepatan rambat pada FR-4 dan karakteristik tepi driver.</li>
+    <li>Frekuensi clock rendah tidak menjamin bebas refleksi jika transisi CMOS berlangsung sangat cepat.</li>
     <li>Sumber: JEDEC JESD79-4 (2012); JEDEC JESD79-5 (2020); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J</li>
   </ul>
 
@@ -3431,10 +3342,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pantulan sinyal (refleksi) dan skema terminasi seri/paralel pada Bab 18 (Integritas Sinyal, Layout PCB, dan Catu Daya Memori) (melibatkan SPI, W25Q128JV)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pantulan sinyal (refleksi) dan skema terminasi seri/paralel</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pantulan sinyal (refleksi) dan skema terminasi seri/paralel</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pantulan sinyal (refleksi) dan skema terminasi seri/paralel</li>
+    <li>Ketidakcocokan impedansi sumber, jalur, dan beban menghasilkan pantulan yang dapat mengganggu bentuk gelombang.</li>
+    <li>Koefisien refleksi menghubungkan impedansi beban dan impedansi karakteristik jalur untuk analisis sinyal.</li>
+    <li>Terminasi seri ditempatkan dekat pengirim dengan resistansi yang melengkapi impedansi keluaran driver.</li>
     <li>Sumber: JEDEC JESD79-4 (2012); JEDEC JESD79-5 (2020); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J</li>
   </ul>
 
@@ -3468,10 +3378,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Crosstalk (NEXT &amp; FEXT) dan aturan spasi jalur 3W pada Bab 18 (Integritas Sinyal, Layout PCB, dan Catu Daya Memori)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada crosstalk (next &amp; fext) dan aturan spasi jalur 3w</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada crosstalk (next &amp; fext) dan aturan spasi jalur 3w</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait crosstalk (next &amp; fext) dan aturan spasi jalur 3w</li>
+    <li>Kopling medan elektromagnetik antara jalur agresor dan korban menimbulkan NEXT maupun FEXT.</li>
+    <li>Aturan 3W menetapkan jarak pusat jalur berdasarkan lebar jalur untuk menekan crosstalk.</li>
+    <li>Pemisahan clock QSPI dan bidang referensi yang utuh mengurangi gangguan pada jalur data sejajar.</li>
     <li>Sumber: JEDEC JESD79-4 (2012); JEDEC JESD79-5 (2020); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J</li>
   </ul>
 
@@ -3505,10 +3414,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Jaringan distribusi daya (PDN), decoupling, dan ground bounce pada Bab 18 (Integritas Sinyal, Layout PCB, dan Catu Daya Memori)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada jaringan distribusi daya (pdn), decoupling, dan ground bounce</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada jaringan distribusi daya (pdn), decoupling, dan ground bounce (acuan numerik: 2 ns, 192 mV, 480 mV, 16 bit)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait jaringan distribusi daya (pdn), decoupling, dan ground bounce</li>
+    <li>Perubahan serentak keluaran memori menghasilkan pulsa arus yang memicu ground bounce melalui induktansi parasitik.</li>
+    <li>Jumlah bit yang beralih, arus per bit, induktansi efektif, dan waktu naik menentukan besar transien.</li>
+    <li>Bidang ground dan jalur balik berinduktansi rendah membantu menjaga kestabilan PDN saat terjadi SSO.</li>
     <li>Sumber: JEDEC JESD79-4 (2012); JEDEC JESD79-5 (2020); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J</li>
   </ul>
 
@@ -3542,10 +3450,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Urutan suplai daya (power sequencing) dan proteksi brown-out pada Bab 18 (Integritas Sinyal, Layout PCB, dan Catu Daya Memori) (melibatkan AT28C256, W25Q128JV, EEPROM, 24LC256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada urutan suplai daya (power sequencing) dan proteksi brown-out</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada urutan suplai daya (power sequencing) dan proteksi brown-out (acuan numerik: 5 ms, 3 mA, 9,375 µF, 47 µF, 40 mA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait urutan suplai daya (power sequencing) dan proteksi brown-out</li>
+    <li>Pemantauan brown-out mendeteksi penurunan VCC sebelum siklus tulis atau hapus merusak data memori.</li>
+    <li>BOD dapat mengaktifkan /RESET atau /WP agar operasi tulis dihentikan ketika suplai melewati ambang aman.</li>
+    <li>Kapasitansi penahan dipilih berdasarkan kebutuhan energi chip selama waktu tulis maksimum.</li>
     <li>Sumber: JEDEC JESD79-4 (2012); JEDEC JESD79-5 (2020); Infineon/Cypress CY62256N Doc. No. 001-06511 Rev. *J</li>
   </ul>
 
@@ -3586,10 +3493,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Model kesalahan memori: Stuck-At, Transition, dan Coupling Fault pada Bab 19 (Pengujian, Diagnostik, dan Pola Kegagalan Memori) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada model kesalahan memori: stuck-at, transition, dan coupling fault</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada model kesalahan memori: stuck-at, transition, dan coupling fault (acuan numerik: 0x00, 32 KB, 0x55)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait model kesalahan memori: stuck-at, transition, dan coupling fault</li>
+    <li>Stuck-At Fault membuat sel menetap pada satu nilai, sedangkan Transition Fault menghambat perubahan logika.</li>
+    <li>Coupling Fault muncul ketika operasi pada satu sel mengubah data sel lain yang berdekatan.</li>
+    <li>Pola uji linier mendeteksi kelas kesalahan utama tanpa menguji seluruh pasangan sel secara kuadratik.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Microchip AT28C256 DS20006386</li>
   </ul>
 
@@ -3623,10 +3529,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Algoritma March C− untuk pengujian cepat SRAM/DRAM pada Bab 19 (Pengujian, Diagnostik, dan Pola Kegagalan Memori) (melibatkan SRAM, DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada algoritma march c− untuk pengujian cepat sram/dram</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada algoritma march c− untuk pengujian cepat sram/dram (acuan numerik: 1 µs, 1 MiB, 100 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait algoritma march c− untuk pengujian cepat sram/dram</li>
+    <li>March C− menggabungkan operasi baca dan tulis dalam sapuan alamat naik, turun, dan dua arah.</li>
+    <li>Urutan elemen algoritma menentukan cakupan deteksi SAF, Transition Fault, Address Fault, dan Coupling Fault.</li>
+    <li>Kompleksitas O(10N) memungkinkan estimasi durasi uji berdasarkan jumlah lokasi memori dan laju akses.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Microchip AT28C256 DS20006386</li>
   </ul>
 
@@ -3660,10 +3565,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Verifikasi integritas Flash/ROM dengan checksum dan CRC-32 pada Bab 19 (Pengujian, Diagnostik, dan Pola Kegagalan Memori) (melibatkan W25Q128JV)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada verifikasi integritas flash/rom dengan checksum dan crc-32</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada verifikasi integritas flash/rom dengan checksum dan crc-32 (acuan numerik: 32 bit, 99,9999999%, 1 MiB, 256 KB)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait verifikasi integritas flash/rom dengan checksum dan crc-32</li>
+    <li>Checksum penjumlahan byte dapat melewatkan kesalahan yang saling meniadakan dalam citra firmware.</li>
+    <li>CRC-32 membagi data sebagai polinomial biner modulo-2 untuk mendeteksi pola kesalahan beruntun.</li>
+    <li>Evaluasi integritas Flash atau ROM membandingkan peluang tabrakan CRC dengan tingkat perlindungan yang dibutuhkan.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Microchip AT28C256 DS20006386</li>
   </ul>
 
@@ -3697,10 +3601,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Pola kegagalan umum di lapangan dan isolasi perangkat keras pada Bab 19 (Pengujian, Diagnostik, dan Pola Kegagalan Memori) (melibatkan SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada pola kegagalan umum di lapangan dan isolasi perangkat keras</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada pola kegagalan umum di lapangan dan isolasi perangkat keras (acuan numerik: 0xFF, 0x00, 0x0000, 0x0400, 0x0080)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait pola kegagalan umum di lapangan dan isolasi perangkat keras</li>
+    <li>Gunakan pola 0xFF, 0x00, atau pengulangan byte untuk menelusuri jalur data dan alamat.</li>
+    <li>Amati clock, timing, serta sinyal /CS, /OE, dan /WE sebelum mengisolasi komponen.</li>
+    <li>Periksa VCC, decoupling, kontinuitas pin, dan solderan secara berurutan sebelum mengganti IC.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Microchip AT28C256 DS20006386</li>
   </ul>
 
@@ -3734,10 +3637,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Strategi pemulihan memori non-volatil: Dual-Bank &amp; Journaling pada Bab 19 (Pengujian, Diagnostik, dan Pola Kegagalan Memori) (melibatkan W25Q128JV)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada strategi pemulihan memori non-volatil: dual-bank &amp; journaling</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada strategi pemulihan memori non-volatil: dual-bank &amp; journaling (acuan numerik: 16 MiB, 64 KiB, 4 MiB, 7,9 MiB, 73%)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait strategi pemulihan memori non-volatil: dual-bank &amp; journaling</li>
+    <li>Pisahkan citra aktif dan pembaruan pada dua bank agar kegagalan unduh tidak merusak firmware.</li>
+    <li>Validasi citra baru dengan CRC-32 sebelum mengalihkan flag boot secara atomik.</li>
+    <li>Sediakan metadata dan jalur rollback, lalu uji pemulihan saat daya terputus di tiap tahap.</li>
     <li>Sumber: Mano &amp; Ciletti (2018), Digital Design, ed. 6; Microchip AT28C256 DS20006386</li>
   </ul>
 
@@ -3778,10 +3680,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Ferroelectric RAM (FRAM): kepadatan tinggi, tulis instan pada Bab 20 (Teknologi Memori Generasi Baru (Sekilas Pembanding)) (melibatkan FRAM, EEPROM, 24LC256, NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ferroelectric ram (fram): kepadatan tinggi, tulis instan</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada ferroelectric ram (fram): kepadatan tinggi, tulis instan (acuan numerik: 10 ms)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ferroelectric ram (fram): kepadatan tinggi, tulis instan</li>
+    <li>Bahas polarisasi feroelektrik sebagai mekanisme penyimpanan bit non-volatil pada FRAM.</li>
+    <li>Bandingkan latensi tulis dan konsumsi daya FRAM dengan EEPROM serial serta Flash NOR.</li>
+    <li>Evaluasi endurance siklus dan retensi data tanpa menyamakan kecepatan tulis dengan volatilitas.</li>
     <li>Sumber: Infineon/Cypress FM24CL64B (64-Kbit Serial FRAM Datasheet); Everspin MR25H256 (256-Kb Serial MRAM Datasheet); JEDEC JESD218</li>
   </ul>
 
@@ -3815,10 +3716,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Magnetoresistive RAM (MRAM) dan STT-MRAM pada Bab 20 (Teknologi Memori Generasi Baru (Sekilas Pembanding)) (melibatkan MRAM, DRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada magnetoresistive ram (mram) dan stt-mram</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada magnetoresistive ram (mram) dan stt-mram</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait magnetoresistive ram (mram) dan stt-mram</li>
+    <li>Uraikan MTJ melalui perubahan resistansi akibat orientasi relatif lapisan feromagnetiknya.</li>
+    <li>Jelaskan pembacaan bit dari keadaan resistansi rendah dan tinggi pada sambungan magnetik.</li>
+    <li>Tinjau STT-MRAM, retensi, kecepatan, dan toleransi radiasi tanpa mengaitkannya dengan piringan mekanik.</li>
     <li>Sumber: Infineon/Cypress FM24CL64B (64-Kbit Serial FRAM Datasheet); Everspin MR25H256 (256-Kb Serial MRAM Datasheet); JEDEC JESD218</li>
   </ul>
 
@@ -3852,10 +3752,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Resistive RAM (ReRAM) dan Phase Change Memory (PCM) pada Bab 20 (Teknologi Memori Generasi Baru (Sekilas Pembanding)) (melibatkan DRAM, NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada resistive ram (reram) dan phase change memory (pcm)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada resistive ram (reram) dan phase change memory (pcm) (acuan numerik: 60 ns, 100 µs)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait resistive ram (reram) dan phase change memory (pcm)</li>
+    <li>Jelaskan pembentukan serta pemutusan filamen konduktif sebagai mekanisme ReRAM.</li>
+    <li>Bandingkan keadaan amorf dan kristalin PCM melalui perubahan resistansi akibat pemanasan Joule.</li>
+    <li>Nilai posisi ReRAM dan PCM sebagai SCM berdasarkan latensi serta sifat non-volatilnya.</li>
     <li>Sumber: Infineon/Cypress FM24CL64B (64-Kbit Serial FRAM Datasheet); Everspin MR25H256 (256-Kb Serial MRAM Datasheet); JEDEC JESD218</li>
   </ul>
 
@@ -3889,10 +3788,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Perbandingan kuantitatif SRAM, DRAM, EEPROM, Flash, FRAM, MRAM pada Bab 20 (Teknologi Memori Generasi Baru (Sekilas Pembanding)) (melibatkan SRAM, DRAM, EEPROM, FRAM, MRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada perbandingan kuantitatif sram, dram, eeprom, flash, fram, mram</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada perbandingan kuantitatif sram, dram, eeprom, flash, fram, mram</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait perbandingan kuantitatif sram, dram, eeprom, flash, fram, mram</li>
+    <li>Susun matriks SRAM, DRAM, EEPROM, Flash, FRAM, dan MRAM menurut enam kriteria desain.</li>
+    <li>Bandingkan volatilitas, latensi, endurance, granularitas hapus, kepadatan, dan biaya silikon.</li>
+    <li>Pilih teknologi berdasarkan beban kerja, sebab kompromi antarkriteria meniadakan opsi universal.</li>
     <li>Sumber: Infineon/Cypress FM24CL64B (64-Kbit Serial FRAM Datasheet); Everspin MR25H256 (256-Kb Serial MRAM Datasheet); JEDEC JESD218</li>
   </ul>
 
@@ -3926,10 +3824,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Menghindari mitos pemasaran dan membaca datasheet secara kritis pada Bab 20 (Teknologi Memori Generasi Baru (Sekilas Pembanding)) (melibatkan AS6C62256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada menghindari mitos pemasaran dan membaca datasheet secara kritis</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada menghindari mitos pemasaran dan membaca datasheet secara kritis (acuan numerik: 25 °C, 1 µA, 40 °C, 85 °C, 30 µA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait menghindari mitos pemasaran dan membaca datasheet secara kritis</li>
+    <li>Bedakan nilai tipikal dari batas minimum dan maksimum sebelum menetapkan parameter desain.</li>
+    <li>Periksa tegangan, suhu, beban kapasitif, serta pola burst yang mendasari setiap angka datasheet.</li>
+    <li>Gunakan kondisi terburuk terjamin, bukan angka promosi, untuk memvalidasi margin operasi produksi.</li>
     <li>Sumber: Infineon/Cypress FM24CL64B (64-Kbit Serial FRAM Datasheet); Everspin MR25H256 (256-Kb Serial MRAM Datasheet); JEDEC JESD218</li>
   </ul>
 
@@ -3970,10 +3867,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Studi Kasus 1: Datalogger lingkungan ultra-hemat daya pada Bab 21 (Studi Kasus Perancangan Subsistem Memori Terpadu) (melibatkan AS6C62256, 24LC256, W25Q128JV, SRAM, NOR)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus 1: datalogger lingkungan ultra-hemat daya</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus 1: datalogger lingkungan ultra-hemat daya (acuan numerik: 32 KB, 16 MiB, 0,05%, 50 µA)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus 1: datalogger lingkungan ultra-hemat daya</li>
+    <li>Petakan peran SRAM sebagai penyangga sampel, EEPROM untuk parameter, dan NOR Flash untuk arsip.</li>
+    <li>Hitung konsumsi rata-rata dari siklus aktif, arus siaga, dan durasi operasi tiap komponen.</li>
+    <li>Ukur dampak mode deep power-down Flash terhadap anggaran energi dan target masa pakai baterai.</li>
     <li>Sumber: Alliance Memory AS6C62256; Microchip AT28C256 &amp; 24LC256; Winbond W25Q128JV; JEDEC JESD79-4 &amp; JESD79-5</li>
   </ul>
 
@@ -4007,10 +3903,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Studi Kasus 2: Pengendali industri Execute-in-Place (XiP) pada Bab 21 (Studi Kasus Perancangan Subsistem Memori Terpadu) (melibatkan CY62256N, W25Q128JV, SRAM)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus 2: pengendali industri execute-in-place (xip)</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus 2: pengendali industri execute-in-place (xip) (acuan numerik: 2 MB, 64 KB, 80 MHz, 32 MB/s, 62,5 ms)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus 2: pengendali industri execute-in-place (xip)</li>
+    <li>Rinci kebutuhan bank firmware, tabel kalibrasi, dan SRAM kerja bagi pengendali real-time XiP.</li>
+    <li>Estimasi waktu boot dengan memasukkan inisialisasi bus, validasi CRC-32, dan penyalinan vektor.</li>
+    <li>Uji wait-state serta lokasi rutin kritis agar operasi hapus Flash tidak menghambat kendali PID.</li>
     <li>Sumber: Alliance Memory AS6C62256; Microchip AT28C256 &amp; 24LC256; Winbond W25Q128JV; JEDEC JESD79-4 &amp; JESD79-5</li>
   </ul>
 
@@ -4044,10 +3939,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Studi Kasus 3: Analisis bandwidth dan latensi server DDR4 vs DDR5 pada Bab 21 (Studi Kasus Perancangan Subsistem Memori Terpadu) (melibatkan DDR4, DDR5, ECC, JESD79-4, JESD79-5)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada studi kasus 3: analisis bandwidth dan latensi server ddr4 vs ddr5</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada studi kasus 3: analisis bandwidth dan latensi server ddr4 vs ddr5 (acuan numerik: 204,8 GB/s, 13,75 ns, 307,2 GB/s, 50%, 16,67 ns)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait studi kasus 3: analisis bandwidth dan latensi server ddr4 vs ddr5</li>
+    <li>Hitung bandwidth agregat DDR4 dan DDR5 dari jumlah kanal serta laju transfer tiap kanal.</li>
+    <li>Konversikan CL dan MT/s menjadi latensi CAS untuk membedakan throughput dari waktu akses.</li>
+    <li>Tinjau daya dan ECC bersama sub-kanal DDR5 tanpa mengasumsikan latensi acak selalu turun.</li>
     <li>Sumber: Alliance Memory AS6C62256; Microchip AT28C256 &amp; 24LC256; Winbond W25Q128JV; JEDEC JESD79-4 &amp; JESD79-5</li>
   </ul>
 
@@ -4081,10 +3975,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Daftar periksa verifikasi desain memori sebelum fabrikasi PCB pada Bab 21 (Studi Kasus Perancangan Subsistem Memori Terpadu) (melibatkan ECC, CY62256N, W25Q128JV, EEPROM, 24LC256)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada daftar periksa verifikasi desain memori sebelum fabrikasi pcb</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada daftar periksa verifikasi desain memori sebelum fabrikasi pcb (acuan numerik: 6 pF, 10 pF, 10 kΩ, 100 nF)</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait daftar periksa verifikasi desain memori sebelum fabrikasi pcb</li>
+    <li>Audit peta alamat, kompatibilitas pin, dan level logika sebelum rancangan PCB dibekukan.</li>
+    <li>Verifikasi t_SU, t_H, wait-state, decoupling, brown-out, serta margin pada suhu kerja maksimum.</li>
+    <li>Periksa integritas jalur, strategi ECC atau CRC, wear-leveling, dan fungsi alternatif pin QSPI.</li>
     <li>Sumber: Alliance Memory AS6C62256; Microchip AT28C256 &amp; 24LC256; Winbond W25Q128JV; JEDEC JESD79-4 &amp; JESD79-5</li>
   </ul>
 
@@ -4118,10 +4011,9 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok bahasan utama: Ringkasan lintas buku dan jembatan ke bidang Ilmu Komputer pada Bab 21 (Studi Kasus Perancangan Subsistem Memori Terpadu) (melibatkan SRAM, DRAM, NAND)</li>
-    <li>Cakupan konsep inti, notasi teknis, serta perumusan dan langkah kerja yang digunakan pada ringkasan lintas buku dan jembatan ke bidang ilmu komputer</li>
-    <li>Pembahasan contoh terhitung dan latihan mandiri pada ringkasan lintas buku dan jembatan ke bidang ilmu komputer</li>
-    <li>Penegasan batas cakupan praktis serta identifikasi kesalahan umum terkait ringkasan lintas buku dan jembatan ke bidang ilmu komputer</li>
+    <li>Hubungkan prinsip sel SRAM, DRAM, dan 3D NAND dengan kompromi kecepatan, retensi, serta kepadatan.</li>
+    <li>Rangkum cakupan perangkat keras hingga antarmuka sel, blok, ECC dasar, dan hierarki bus.</li>
+    <li>Bedakan pembahasan fisik memori dari implementasi FTL dan algoritma pengendali SSD.</li>
     <li>Sumber: Alliance Memory AS6C62256; Microchip AT28C256 &amp; 24LC256; Winbond W25Q128JV; JEDEC JESD79-4 &amp; JESD79-5</li>
   </ul>
 
