@@ -44,10 +44,10 @@
 <p><strong>Catatan:</strong> Menghitung peluang tepat k kejadian dalam selang t = 2 jam pada proses Poisson lambda = 3 kejadian/jam.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menghitung parameter rata-rata mu = lambda * t dan mengevaluasi rumus P(N(t) = k).</p>
-<h4>Poin bahasan</h4><p>P(N(t) = k) = e^{-lambda t} (lambda t)^k / k. untuk k = 0, 1, 2, ..</p>
+<h4>Poin bahasan</h4><p>P(N(t) = k) = e^{-lambda t} (lambda t)^k / k! untuk k = 0, 1, 2, ...</p>
 <h4>Definisi &amp; notasi</h4><p>Parameter tunggal mu = lambda * t adalah sekaligus rata-rata E[N(t)] dan varian Var(N(t)).</p>
-<h4>Rumus &amp; prosedur</h4><p>Hitung mu = 3 * 2 = 6, lalu substitusi k = 0, 1, 2 ke rumus e^{-6} 6^k / k.</p>
-<h4>Contoh &amp; latihan</h4><p>Dengan mu = 6 (e^{-6} ≈ 0,00248): P(N(2) = 0) = 0,00248; P(N(2) = 1) = 6(0,00248) = 0,01487; P(N(2) = 2) = 18(0,00248) = 0,04462. Latihan: Berapa peluang paling sedikit 1 kejadian muncul dalam 2 jam? Kunci: 1 - P(N(2) = 0) = 1 - 0,00248 = 0,9975 (99,75%.).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung mu = 3 * 2 = 6, lalu substitusi k = 0, 1, 2 ke rumus e^{-6} 6^k / k!</p>
+<h4>Contoh &amp; latihan</h4><p>Dengan mu = 6 (e^{-6} ≈ 0,00248): P(N(2) = 0) = 0,00248; P(N(2) = 1) = 6(0,00248) = 0,01487; P(N(2) = 2) = 18(0,00248) = 0,04462. Latihan: Berapa peluang paling sedikit 1 kejadian muncul dalam 2 jam? Kunci: 1 - P(N(2) = 0) = 1 - 0,00248 = 0,9975 (99,75%).</p>
 <h4>Batas Cakupan</h4><p>Perhitungan dasar P(N(t) = k) dengan mu = lambda t.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju pemeriksaan hasil di Subbab C. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Lupa mengalikan lambda dengan t (memakai lambda = 3 alih-alih mu = 6).</p>
@@ -60,10 +60,10 @@
 <h4>Poin bahasan</h4><p>P(k) = (mu / k) * P(k - 1).</p>
 <h4>Definisi &amp; notasi</h4><p>Peluang naik selama k &lt; mu dan turun selama k &gt; mu, memuncak tepat di floor(mu) (dan floor(mu) - 1 bila mu bulat).</p>
 <h4>Rumus &amp; prosedur</h4><p>Cek rasio P(2)/P(1) = 6/2 = 3 pada Subbab B.</p>
-<h4>Contoh &amp; latihan</h4><p>Dari Subbab B: P(2)/P(1) = 0,04462 / 0,01487 = 3,000 (cocok.). Nilai puncak (modus) untuk mu = 6 tercapai kembar di k = 5 dan k = 6. Latihan: Pada k berapa P(N(t) = k) mencapai puncak tunggal bila mu = 4,5? Kunci: k = floor(4,5) = 4.</p>
+<h4>Contoh &amp; latihan</h4><p>Dari Subbab B: P(2)/P(1) = 0,04462 / 0,01487 = 3,000 (cocok). Nilai puncak (modus) untuk mu = 6 tercapai kembar di k = 5 dan k = 6. Latihan: Pada k berapa P(N(t) = k) mencapai puncak tunggal bila mu = 4,5? Kunci: k = floor(4,5) = 4.</p>
 <h4>Batas Cakupan</h4><p>Rekursi cepat dan modus distribusi Poisson.</p>
 <h4>Keterkaitan</h4><p>Menuju kesimpulan di Subbab D. Sumber: Norris (1997), Ch. 2.4.</p>
-<h4>Kesalahan umum</h4><p>Mencoba menghitung faktorial k. besar secara terpisah alih-alih memakai rekursi mu/k.</p>
+<h4>Kesalahan umum</h4><p>Mencoba menghitung faktorial k! besar secara terpisah alih-alih memakai rekursi mu/k.</p>
 </details>
 <details>
 <summary><h3>D. Menyimpulkan</h3></summary>
@@ -86,7 +86,7 @@
 <h4>Poin bahasan</h4><p>t = 15/60 = 0,25 jam -&gt; mu = 8 * 0,25 = 2.</p>
 <h4>Definisi &amp; notasi</h4><p>Dengan mu = 2, e^{-2} ≈ 0,1353 menjadi faktor pengali utama.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P(0), P(1), P(2) lalu jumlahkan.</p>
-<h4>Contoh &amp; latihan</h4><p>P(0) = 0,1353; P(1) = 2(0,1353) = 0,2707; P(2) = (4/2)(0,1353) = 0,2707. Maka P(N &lt;= 2) = 0,1353 + 0,2707 + 0,2707 = 0,6767 (67,7%.). Latihan: Berapa P(N(15 menit) &gt;= 3)? Kunci: 1 - 0,6767 = 0,3233 (32,3%).</p>
+<h4>Contoh &amp; latihan</h4><p>P(0) = 0,1353; P(1) = 2(0,1353) = 0,2707; P(2) = (4/2)(0,1353) = 0,2707. Maka P(N &lt;= 2) = 0,1353 + 0,2707 + 0,2707 = 0,6767 (67,7%). Latihan: Berapa P(N(15 menit) &gt;= 3)? Kunci: 1 - 0,6767 = 0,3233 (32,3%).</p>
 <h4>Batas Cakupan</h4><p>Latihan konversi satuan waktu jam-menit.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan selang antar kejadian di Subbab F. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Mengalikan lambda = 8/jam dengan t = 15 menit tanpa membaginya dengan 60.</p>
@@ -99,7 +99,7 @@
 <h4>Poin bahasan</h4><p>P(T_1 &gt; t) = P(N(t) = 0) = e^{-lambda t}.</p>
 <h4>Definisi &amp; notasi</h4><p>Identitas sederhana ini merupakan jembatan langsung antara jumlah kedatangan (Poisson) dan waktu tunggu (Eksponensial).</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji untuk lambda = 8/jam, t = 0,25 jam.</p>
-<h4>Contoh &amp; latihan</h4><p>P(T_1 &gt; 15 menit) = P(N(15 menit) = 0) = e^{-2} = 0,1353 (13,5%.). Peluang ada minimal 1 pelanggan dalam 15 menit pertama adalah 1 - 0,1353 = 86,5%. Latihan: Berapa peluang pelanggan pertama tiba dalam &lt;= 7,5 menit (0,125 jam)? Kunci: 1 - e^{-8(0,125)} = 1 - e^{-1} = 1 - 0,3679 = 0,6321 (63,2%).</p>
+<h4>Contoh &amp; latihan</h4><p>P(T_1 &gt; 15 menit) = P(N(15 menit) = 0) = e^{-2} = 0,1353 (13,5%). Peluang ada minimal 1 pelanggan dalam 15 menit pertama adalah 1 - 0,1353 = 86,5%. Latihan: Berapa peluang pelanggan pertama tiba dalam &lt;= 7,5 menit (0,125 jam)? Kunci: 1 - e^{-8(0,125)} = 1 - e^{-1} = 1 - 0,3679 = 0,6321 (63,2%).</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 1 menuju sifat penambahan bebas di Bab 2.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 1 menuju sifat penambahan bebas dan stasioner di Bab 2. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Mengira waktu tunggu pertama menyebar seragam di [0, 1/lambda].</p>
@@ -117,7 +117,7 @@
 <h4>Poin bahasan</h4><p>P(N(3) = 5 | N(1) = 2) = P(N(3) - N(1) = 3) = P(N(2) = 3).</p>
 <h4>Definisi &amp; notasi</h4><p>Penambahan bebas menghapus syarat N(1) = 2, lalu sifat stasioner mengganti selang (1, 3] dengan selang (0, 2].</p>
 <h4>Rumus &amp; prosedur</h4><p>Kurangi kedua waktu (3 - 1 = 2) dan kedua hitungan (5 - 2 = 3), lalu hitung Poisson(mu = 2 * 2 = 4).</p>
-<h4>Contoh &amp; latihan</h4><p>mu = 2 * 2 = 4 (e^{-4} ≈ 0,01832). P(N(2) = 3) = e^{-4} * 4^3 / 6 = 0,01832 * 64 / 6 = 0,1954 (19,5%.). Latihan: Hitung P(N(5) = 6 | N(2) = 4) untuk lambda = 2/jam. Kunci: Selang 3 jam (mu = 6), butuh 2 kejadian -&gt; e^{-6} * 36/2 = 18 e^{-6} ≈ 0,0446.</p>
+<h4>Contoh &amp; latihan</h4><p>mu = 2 * 2 = 4 (e^{-4} ≈ 0,01832). P(N(2) = 3) = e^{-4} * 4^3 / 6 = 0,01832 * 64 / 6 = 0,1954 (19,5%). Latihan: Hitung P(N(5) = 6 | N(2) = 4) untuk lambda = 2/jam. Kunci: Selang 3 jam (mu = 6), butuh 2 kejadian -&gt; e^{-6} * 36/2 = 18 e^{-6} ≈ 0,0446.</p>
 <h4>Batas Cakupan</h4><p>Aplikasi langsung independent &amp; stationary increments.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 2 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Membagi langsung P(N(3)=5) dengan P(N(1)=2) alih-alih menguranginya.</p>
@@ -143,7 +143,7 @@
 <h4>Poin bahasan</h4><p>N(s) | (N(t) = n) ~ Binomial(n, p = s / t).</p>
 <h4>Definisi &amp; notasi</h4><p>Perhatikan parameter laju lambda lenyap sepenuhnya dari rumus peluang bersyarat ini.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bentuk rasio panjang selang p = s / t lalu terapkan Binomial(n, p).</p>
-<h4>Contoh &amp; latihan</h4><p>Diketahui ada 6 pelanggan tiba dalam 1 jam (N(60) = 6). Peluang tepat 2 pelanggan tiba dalam 20 menit pertama (p = 20/60 = 1/3): C(6, 2)(1/3)^2(2/3)^4 = 15 * 16 / 729 = 240/729 ≈ 0,3292 (32,9%.). Latihan: Berapa rata-rata jumlah pelanggan yang tiba di 20 menit pertama itu? Kunci: E = n * p = 6 * (1/3) = 2 pelanggan.</p>
+<h4>Contoh &amp; latihan</h4><p>Diketahui ada 6 pelanggan tiba dalam 1 jam (N(60) = 6). Peluang tepat 2 pelanggan tiba dalam 20 menit pertama (p = 20/60 = 1/3): C(6, 2)(1/3)^2(2/3)^4 = 15 * 16 / 729 = 240/729 ≈ 0,3292 (32,9%). Latihan: Berapa rata-rata jumlah pelanggan yang tiba di 20 menit pertama itu? Kunci: E = n * p = 6 * (1/3) = 2 pelanggan.</p>
 <h4>Batas Cakupan</h4><p>Distribusi bersyarat Binomial yang bebas lambda.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Tetap memasukkan lambda ke dalam rumus P(N(s) = k | N(t) = n).</p>
@@ -187,7 +187,7 @@
 <h4>Poin bahasan</h4><p>E = mu = lambda t; Var = mu; SD = sqrt(mu); CV = 1 / sqrt(mu).</p>
 <h4>Definisi &amp; notasi</h4><p>Sifat unik Poisson: rata-rata sama persis dengan varians (indeks dispersi Var/E = 1).</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung mu, sqrt(mu), dan 1 / sqrt(mu) untuk t = 1 dan t = 4.</p>
-<h4>Contoh &amp; latihan</h4><p>t = 1 jam: mu = 4, SD = 2, CV = 50%. t = 4 jam: mu = 16, SD = 4, CV = 25% (ketidakpastian relatif turun setengahnya.). Latihan: Berapa lama waktu t agar CV turun menjadi 10% pada lambda = 4/jam? Kunci: 1/sqrt(4t) = 0,1 -&gt; 4t = 100 -&gt; t = 25 jam.</p>
+<h4>Contoh &amp; latihan</h4><p>t = 1 jam: mu = 4, SD = 2, CV = 50%. t = 4 jam: mu = 16, SD = 4, CV = 25% (ketidakpastian relatif turun setengahnya). Latihan: Berapa lama waktu t agar CV turun menjadi 10% pada lambda = 4/jam? Kunci: 1/sqrt(4t) = 0,1 -&gt; 4t = 100 -&gt; t = 25 jam.</p>
 <h4>Batas Cakupan</h4><p>Sifat momen dan indeks dispersi Poisson.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 3 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Mengira SD(N(t)) = lambda t (sama dengan rata-rata) alih-alih sqrt(lambda t).</p>
@@ -200,7 +200,7 @@
 <h4>Poin bahasan</h4><p>Uji dispersi Poisson: Rasio D = s^2 / x_bar ≈ 1.</p>
 <h4>Definisi &amp; notasi</h4><p>Bila rasio jauh di atas 1, kedatangan cenderung bergerombol (bukan Poisson murni); bila jauh di bawah 1, kedatangan terlalu teratur.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan varians sampel s^2 dengan rata-rata sampel x_bar.</p>
-<h4>Contoh &amp; latihan</h4><p>Tiga hari mencatat jumlah keluhan: rata-rata 10/jam, varians 42/jam^2 -&gt; D = 4,2 (overdispersion kuat -&gt; curiga kedatangan berkelompok.). Data lain: rata-rata 10, varians 10,5 -&gt; D = 1,05 (cocok dengan Poisson.). Latihan: Jika kedatangan berupa bus terjadwal ketat tiap 15 menit (tepat 4 bus/jam), berapa rasio D-nya? Kunci: Varians 0 -&gt; D = 0 (underdispersion ekstrem).</p>
+<h4>Contoh &amp; latihan</h4><p>Tiga hari mencatat jumlah keluhan: rata-rata 10/jam, varians 42/jam^2 -&gt; D = 4,2 (overdispersion kuat -&gt; curiga kedatangan berkelompok). Data lain: rata-rata 10, varians 10,5 -&gt; D = 1,05 (cocok dengan Poisson). Latihan: Jika kedatangan berupa bus terjadwal ketat tiap 15 menit (tepat 4 bus/jam), berapa rasio D-nya? Kunci: Varians 0 -&gt; D = 0 (underdispersion ekstrem).</p>
 <h4>Batas Cakupan</h4><p>Uji cepat rasio dispersi s^2 / x_bar.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Langsung memakai rumus Poisson tanpa mengecek rasio varians terhadap rata-rata data.</p>
@@ -220,7 +220,7 @@
 </details>
 <details>
 <summary><h3>D. Mencatat hasil</h3></summary>
-<p><strong>Catatan:</strong> Mencatat ringkasan tabel peluang kumulatif Poisson untuk mu = 3 (P(N=k) dan F(k) untuk k = 0.5).</p>
+<p><strong>Catatan:</strong> Mencatat ringkasan tabel peluang kumulatif Poisson untuk mu = 3 (P(N=k) dan F(k) untuk k = 0, 1, ..., 5).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca memiliki tabel referensi mini untuk verifikasi soal.</p>
 <h4>Poin bahasan</h4><p>mu = 3 -&gt; e^{-3} ≈ 0,04979.</p>
@@ -229,7 +229,7 @@
 <h4>Contoh &amp; latihan</h4><p>k=0: 0,0498 (F=0,050). k=1: 0,1494 (F=0,199). k=2: 0,2240 (F=0,423). k=3: 0,2240 (F=0,647). k=4: 0,1680 (F=0,815). k=5: 0,1008 (F=0,916). Latihan: Berapa peluang N &gt; 5 pada mu = 3? Kunci: 1 - 0,916 = 0,084 (8,4%).</p>
 <h4>Batas Cakupan</h4><p>Tabel lengkap PMF dan CDF untuk mu = 3.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan latihan menghitung kedatangan di Subbab E. Sumber: Ross (2023), Ch. 5.3.</p>
-<h4>Kesalahan umum</h4><p>Mengira P(N=2) dan P(N=3) berbeda pada mu = 3 (padahal tepat sama 0,2240.).</p>
+<h4>Kesalahan umum</h4><p>Mengira P(N=2) dan P(N=3) berbeda pada mu = 3 (padahal tepat sama 0,2240).</p>
 </details>
 <details>
 <summary><h3>E. Latihan menghitung kedatangan</h3></summary>
@@ -239,7 +239,7 @@
 <h4>Poin bahasan</h4><p>Selisih fungsi kumulatif diskret: peluang N antara 2 hingga 4 sama dengan F(4) dikurangi F(1).</p>
 <h4>Definisi &amp; notasi</h4><p>Kesalahan paling sering pada distribusi diskret adalah menulis F(4) - F(2) sehingga kehilangan suku P(2).</p>
 <h4>Rumus &amp; prosedur</h4><p>Kurangkan F(1) = 0,199 dari F(4) = 0,815.</p>
-<h4>Contoh &amp; latihan</h4><p>0,815 - 0,199 = 0,616 (61,6%.). Cek langsung: 0,224 + 0,224 + 0,168 = 0,616 (eksak cocok.). Latihan: Berapa P(2 &lt; N &lt;= 4) (tanda &lt; tegas)? Kunci: F(4) - F(2) = 0,815 - 0,423 = 0,392.</p>
+<h4>Contoh &amp; latihan</h4><p>0,815 - 0,199 = 0,616 (61,6%). Cek langsung: 0,224 + 0,224 + 0,168 = 0,616 (eksak cocok). Latihan: Berapa P(2 &lt; N &lt;= 4) (tanda &lt; tegas)? Kunci: F(4) - F(2) = 0,815 - 0,423 = 0,392.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 3 menuju sebaran selang antar-kedatangan di Bab 4.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 3 menuju analisis sebaran Eksponensial antar-kedatangan di Bab 4. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Menghitung P(2 &lt;= N &lt;= 4) sebagai F(4) - F(2).</p>
@@ -248,7 +248,7 @@
 
 <details>
 <summary><h2>Bab 4: Sebaran selang antar kedatangan</h2></summary>
-<p><strong>Catatan:</strong> Bab 4 mengupas sifat waktu antar-kedatangan T_1, T_2, .. yang saling bebas dan menyebar Eksponensial(lambda), termasuk sifat tak bermemori dan minimum dua eksponensial.</p>
+<p><strong>Catatan:</strong> Bab 4 mengupas sifat waktu antar-kedatangan T_1, T_2, ... yang saling bebas dan menyebar Eksponensial(lambda), termasuk sifat tak bermemori dan minimum dua eksponensial.</p>
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
 <p><strong>Catatan:</strong> Menghitung peluang, rata-rata, median, dan simpangan baku selang antar-kedatangan untuk lambda = 0,5 kejadian/menit.</p>
@@ -257,10 +257,10 @@
 <h4>Poin bahasan</h4><p>f(t) = lambda e^{-lambda t}; F(t) = 1 - e^{-lambda t}; E[T] = SD[T] = 1/lambda; median = ln(2)/lambda.</p>
 <h4>Definisi &amp; notasi</h4><p>Karena miring ke kanan, median eksponensial (~0,693/lambda) selalu lebih kecil dari rata-ratanya (1/lambda).</p>
 <h4>Rumus &amp; prosedur</h4><p>Substitusikan lambda = 0,5/menit ke seluruh rumus di atas.</p>
-<h4>Contoh &amp; latihan</h4><p>E[T] = SD[T] = 2,0 menit. Median = 0,693 / 0,5 = 1,386 menit. Peluang jarak antar-kedatangan &gt; 4 menit: e^{-0,5 * 4} = e^{-2} ≈ 0,1353 (13,5%.). Latihan: Berapa peluang jarak antar-kedatangan di antara 1 dan 3 menit? Kunci: e^{-0,5} - e^{-1,5} = 0,6065 - 0,2231 = 0,3834 (38,3%).</p>
+<h4>Contoh &amp; latihan</h4><p>E[T] = SD[T] = 2,0 menit. Median = 0,693 / 0,5 = 1,386 menit. Peluang jarak antar-kedatangan &gt; 4 menit: e^{-0,5 * 4} = e^{-2} ≈ 0,1353 (13,5%). Latihan: Berapa peluang jarak antar-kedatangan di antara 1 dan 3 menit? Kunci: e^{-0,5} - e^{-1,5} = 0,6065 - 0,2231 = 0,3834 (38,3%).</p>
 <h4>Batas Cakupan</h4><p>Parameter inti sebaran Eksponensial(lambda).</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 4 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 5.2.</p>
-<h4>Kesalahan umum</h4><p>Mengira 50% kedatangan berjarak &lt;= 2 menit (padahal 1 - e^{-1} = 63,2%.).</p>
+<h4>Kesalahan umum</h4><p>Mengira 50% kedatangan berjarak &lt;= 2 menit (padahal 1 - e^{-1} = 63,2%).</p>
 </details>
 <details>
 <summary><h3>B. Memeriksa hasil</h3></summary>
@@ -283,7 +283,7 @@
 <h4>Poin bahasan</h4><p>min(T_A, T_B) ~ Exp(lambda_A + lambda_B); P(T_A &lt; T_B) = lambda_A / (lambda_A + lambda_B).</p>
 <h4>Definisi &amp; notasi</h4><p>Hasil ini adalah pondasi aljabar untuk rantai Markov waktu kontinu dan penggabungan proses Poisson.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jumlahkan kedua laju untuk T_min, dan bentuk rasio laju untuk peluang mendahului.</p>
-<h4>Contoh &amp; latihan</h4><p>Loket A melayani dengan laju 3/jam dan Loket B dengan laju 5/jam: waktu tunggu sampai salah satu selesai pertama menyebar Exp(8) (rata-rata 7,5 menit.), dan peluang A selesai duluan adalah 3/8 = 37,5%. Latihan: Berapa peluang B selesai duluan? Kunci: 5/8 = 62,5%.</p>
+<h4>Contoh &amp; latihan</h4><p>Loket A melayani dengan laju 3/jam dan Loket B dengan laju 5/jam: waktu tunggu sampai salah satu selesai pertama menyebar Exp(8) (rata-rata 7,5 menit), dan peluang A selesai duluan adalah 3/8 = 37,5%. Latihan: Berapa peluang B selesai duluan? Kunci: 5/8 = 62,5%.</p>
 <h4>Batas Cakupan</h4><p>Minimum dan kompetisi dua peubah Eksponensial.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 5.2.</p>
 <h4>Kesalahan umum</h4><p>Menjumlahkan rata-rata waktu tunggu (1/3 + 1/5) alih-alih menjumlahkan laju (3 + 5).</p>
@@ -331,7 +331,7 @@
 
 <details>
 <summary><h2>Bab 5: Waktu sampai kejadian ke-k</h2></summary>
-<p><strong>Catatan:</strong> Bab 5 membahas distribusi waktu tunggu sampai kejadian ke-k yaitu S_k = T_1 + .. + T_k yang mengikuti distribusi Erlang/Gamma(k, lambda).</p>
+<p><strong>Catatan:</strong> Bab 5 membahas distribusi waktu tunggu sampai kejadian ke-k yaitu S_k = T_1 + ... + T_k yang mengikuti distribusi Erlang/Gamma(k, lambda).</p>
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
 <p><strong>Catatan:</strong> Menghitung E[S_k], Var(S_k), dan peluang P(S_k &gt; t) menggunakan kesetaraan fundamental {S_k &gt; t} &lt;=&gt; {N(t) &lt; k}.</p>
@@ -340,10 +340,10 @@
 <h4>Poin bahasan</h4><p>E[S_k] = k / lambda; Var(S_k) = k / lambda^2; P(S_k &gt; t) = P(N(t) &lt;= k - 1).</p>
 <h4>Definisi &amp; notasi</h4><p>Kesetaraan kejadian {S_k &gt; t} &lt;=&gt; {N(t) &lt;= k - 1} merupakan trik tercepat menghitung peluang Erlang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Untuk lambda = 2/jam, k = 3, t = 2 jam: ubah P(S_3 &gt; 2) menjadi P(N(2) &lt;= 2) dengan mu = 4.</p>
-<h4>Contoh &amp; latihan</h4><p>mu = 2 * 2 = 4 (e^{-4} ≈ 0,01832). P(S_3 &gt; 2) = P(N(2) &lt;= 2) = e^{-4}(1 + 4 + 16/2) = 13 e^{-4} ≈ 0,2381 (23,8%.). E[S_3] = 3/2 = 1,5 jam; SD[S_3] = sqrt(3)/2 ≈ 0,866 jam. Latihan: Berapa peluang kejadian ke-3 tiba dalam &lt;= 2 jam? Kunci: 1 - 0,2381 = 0,7619 (76,2%).</p>
+<h4>Contoh &amp; latihan</h4><p>mu = 2 * 2 = 4 (e^{-4} ≈ 0,01832). P(S_3 &gt; 2) = P(N(2) &lt;= 2) = e^{-4}(1 + 4 + 16/2) = 13 e^{-4} ≈ 0,2381 (23,8%). E[S_3] = 3/2 = 1,5 jam; SD[S_3] = sqrt(3)/2 ≈ 0,866 jam. Latihan: Berapa peluang kejadian ke-3 tiba dalam &lt;= 2 jam? Kunci: 1 - 0,2381 = 0,7619 (76,2%).</p>
 <h4>Batas Cakupan</h4><p>Hubungan dualitas {S_k &gt; t} &lt;=&gt; {N(t) &lt;= k - 1}.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 5 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 5.3.</p>
-<h4>Kesalahan umum</h4><p>Menulis P(S_3 &gt; 2) = P(N(2) &lt;= 3) (off-by-one error.).</p>
+<h4>Kesalahan umum</h4><p>Menulis P(S_3 &gt; 2) = P(N(2) &lt;= 3) (off-by-one error).</p>
 </details>
 <details>
 <summary><h3>B. Memeriksa hasil</h3></summary>
@@ -351,12 +351,12 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mengonfirmasi konsistensi internal antar-bab.</p>
 <h4>Poin bahasan</h4><p>k = 1: E = 1/lambda, Var = 1/lambda^2, P(S_1 &gt; t) = P(N(t) = 0) = e^{-lambda t}.</p>
-<h4>Definisi &amp; notasi</h4><p>Fungsi padat Erlang f_{S_k}(t) = lambda e^{-lambda t} (lambda t)^{k-1} / (k - 1). di k = 1 tepat menjadi lambda e^{-lambda t}.</p>
+<h4>Definisi &amp; notasi</h4><p>Fungsi padat Erlang f_{S_k}(t) = lambda e^{-lambda t} (lambda t)^{k-1} / (k - 1)! di k = 1 tepat menjadi lambda e^{-lambda t}.</p>
 <h4>Rumus &amp; prosedur</h4><p>Substitusi k = 1 ke rumus PDF, CDF, rata-rata, dan varians.</p>
 <h4>Contoh &amp; latihan</h4><p>Semuanya cocok 100% dengan Bab 4A. Pada k = 2, f_{S_2}(t) = lambda^2 t e^{-lambda t} yang naik dari 0, memuncak di t = 1/lambda, lalu turun. Latihan: Di mana letak puncak (modus) distribusi Erlang(k, lambda) untuk k &gt;= 2? Kunci: t_modus = (k - 1) / lambda.</p>
 <h4>Batas Cakupan</h4><p>Uji kasus khusus k = 1 dan modus Erlang.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 5.2.</p>
-<h4>Kesalahan umum</h4><p>Mengira f_{S_2}(0) &gt; 0 seperti Eksponensial (padahal f_{S_2}(0) = 0.).</p>
+<h4>Kesalahan umum</h4><p>Mengira f_{S_2}(0) &gt; 0 seperti Eksponensial (padahal f_{S_2}(0) = 0).</p>
 </details>
 <details>
 <summary><h3>C. Menyimpulkan</h3></summary>
@@ -369,20 +369,20 @@
 <h4>Contoh &amp; latihan</h4><p>k=1: CV=100%; k=4: CV=50%; k=16: CV=25%; k=100: CV=10%. Latihan: Berapa nilai k minimum agar koefisien variasi waktu tunggu &lt;= 20%? Kunci: 1/sqrt(k) &lt;= 0,2 -&gt; k &gt;= 25 kejadian.</p>
 <h4>Batas Cakupan</h4><p>Penyempitan CV dan pendekatan Normal Erlang.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 5.2.</p>
-<h4>Kesalahan umum</h4><p>Mengira SD(S_k) tumbuh linier sebanding k (padahal sqrt(k).).</p>
+<h4>Kesalahan umum</h4><p>Mengira SD(S_k) tumbuh linier sebanding k (padahal sqrt(k)).</p>
 </details>
 <details>
 <summary><h3>D. Mencatat hasil</h3></summary>
 <p><strong>Catatan:</strong> Mencatat ringkasan rumus Erlang/Gamma(k, lambda) untuk pemakaian cepat di soal antrean maupun keandalan sistem (suku cadang).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca siap menerapkan Erlang pada sistem cadangan dingin (cold standby).</p>
-<h4>Poin bahasan</h4><p>E = k/lambda | SD = sqrt(k)/lambda | P(S_k &gt; t) = sum_{j=0}^{k-1} e^{-lambda t} (lambda t)^j / j.</p>
+<h4>Poin bahasan</h4><p>E = k/lambda | SD = sqrt(k)/lambda | P(S_k &gt; t) = sum_{j=0}^{k-1} e^{-lambda t} (lambda t)^j / j!</p>
 <h4>Definisi &amp; notasi</h4><p>Pada sistem dengan 1 unit aktif + (k - 1) cadangan dingin, total umur hidup sistem adalah tepat S_k ~ Erlang(k, lambda).</p>
 <h4>Rumus &amp; prosedur</h4><p>Tulis satu contoh aplikasi keandalan dengan 1 lampu aktif + 2 cadangan (k = 3).</p>
-<h4>Contoh &amp; latihan</h4><p>Bila tiap lampu punya laju rusak lambda = 0,01/jam (rata-rata 100 jam), sistem 3 lampu (1 aktif + 2 cadangan) punya umur rata-rata 300 jam dan peluang bertahan &gt; 200 jam adalah P(N(200) &lt;= 2) = e^{-2}(1 + 2 + 2) = 5 e^{-2} = 67,7%. Latihan: Bandingkan dengan 1 lampu saja pada t = 200 jam. Kunci: e^{-2} = 13,5% (cadangan meningkatkan ketahanan 5x lipat.).</p>
+<h4>Contoh &amp; latihan</h4><p>Bila tiap lampu punya laju rusak lambda = 0,01/jam (rata-rata 100 jam), sistem 3 lampu (1 aktif + 2 cadangan) punya umur rata-rata 300 jam dan peluang bertahan &gt; 200 jam adalah P(N(200) &lt;= 2) = e^{-2}(1 + 2 + 2) = 5 e^{-2} = 67,7%. Latihan: Bandingkan dengan 1 lampu saja pada t = 200 jam. Kunci: e^{-2} = 13,5% (cadangan meningkatkan ketahanan 5x lipat).</p>
 <h4>Batas Cakupan</h4><p>Aplikasi Erlang pada sistem cadangan dingin.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan selang antar kejadian di Subbab E. Sumber: Ross (2023), Ch. 5.2.</p>
-<h4>Kesalahan umum</h4><p>Menghitung peluang 3 lampu tahan &gt; 200 jam sebagai 1 - (1 - e^{-2})^3 (itu untuk sistem paralel aktif, bukan cadangan dingin.).</p>
+<h4>Kesalahan umum</h4><p>Menghitung peluang 3 lampu tahan &gt; 200 jam sebagai 1 - (1 - e^{-2})^3 (itu untuk sistem paralel aktif, bukan cadangan dingin).</p>
 </details>
 <details>
 <summary><h3>E. Memeriksa selang antar kejadian</h3></summary>
@@ -401,7 +401,7 @@
 
 <details>
 <summary><h2>Bab 6: Percampuran proses Poisson</h2></summary>
-<p><strong>Catatan:</strong> Bab 6 membuktikan sifat penjumlahan (superposition): gabungan k proses Poisson saling bebas berlaju lambda_1, .., lambda_k tetap merupakan proses Poisson berlaju lambda_tot = sum lambda_i.</p>
+<p><strong>Catatan:</strong> Bab 6 membuktikan sifat penjumlahan (superposition): gabungan k proses Poisson saling bebas berlaju lambda_1, ..., lambda_k tetap merupakan proses Poisson berlaju lambda_tot = sum lambda_i.</p>
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
 <p><strong>Catatan:</strong> Menggabungkan kedatangan pria (lambda_1 = 4/jam) dan wanita (lambda_2 = 6/jam) yang saling bebas ke satu pintu toko.</p>
@@ -423,7 +423,7 @@
 <h4>Poin bahasan</h4><p>N_1(t) | (N_1(t) + N_2(t) = n) ~ Binomial(n, p_1 = lambda_1 / (lambda_1 + lambda_2)).</p>
 <h4>Definisi &amp; notasi</h4><p>Hasil ini tidak bergantung pada panjang waktu t.</p>
 <h4>Rumus &amp; prosedur</h4><p>Substitusi p_1 = 0,4 dan n = 5 ke rumus Binomial.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika diketahui 5 pelanggan masuk, peluang tepat 2 pria dan 3 wanita adalah C(5, 2)(0,4)^2(0,6)^3 = 10(0,16)(0,216) = 0,3456 (34,6%.). Latihan: Berapa peluang tepat 2 pria mendahului 3 wanita (urutan PPWWW) diberikan total 5 pelanggan? Kunci: (0,4)^2 (0,6)^3 = 0,03456 (3,46%).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika diketahui 5 pelanggan masuk, peluang tepat 2 pria dan 3 wanita adalah C(5, 2)(0,4)^2(0,6)^3 = 10(0,16)(0,216) = 0,3456 (34,6%). Latihan: Berapa peluang tepat 2 pria mendahului 3 wanita (urutan PPWWW) diberikan total 5 pelanggan? Kunci: (0,4)^2 (0,6)^3 = 0,03456 (3,46%).</p>
 <h4>Batas Cakupan</h4><p>Distribusi bersyarat Binomial pada superposition.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Mengira N_1 dan N_2 bergantung pada panjang t setelah N_tot diketahui.</p>
@@ -452,7 +452,7 @@
 <h4>Contoh &amp; latihan</h4><p>lambda_tot = 40/jam -&gt; p_email = 30%, p_chat = 45%, p_telepon = 25% (total 100%). Rata-rata pesan per 15 menit = 40 * 0,25 = 10 pesan. Latihan: Berapa peluang pesan berikutnya berasal dari telepon? Kunci: 10/40 = 25%.</p>
 <h4>Batas Cakupan</h4><p>Format catatan superposition multi-sumber.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan latihan menghitung kedatangan di Subbab E. Sumber: Ross (2023), Ch. 5.3.</p>
-<h4>Kesalahan umum</h4><p>Lupa memeriksa asumsi kebebasan antar-sumber (misal email dan telepon dipicu oleh gangguan server yang sama.).</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa asumsi kebebasan antar-sumber (misal email dan telepon dipicu oleh gangguan server yang sama).</p>
 </details>
 <details>
 <summary><h3>E. Latihan menghitung kedatangan</h3></summary>
@@ -462,7 +462,7 @@
 <h4>Poin bahasan</h4><p>t = 0,2 jam; lambda_1 = 4, lambda_2 = 6, lambda_tot = 10.</p>
 <h4>Definisi &amp; notasi</h4><p>Hasil kali dua eksponensial independen identik dengan eksponensial laju total.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung kedua sisi dan cocokkan.</p>
-<h4>Contoh &amp; latihan</h4><p>Sisi gabungan: e^{-10 * 0,2} = e^{-2} ≈ 0,1353. Sisi terpisah: e^{-0,8} * e^{-1,2} = 0,4493 * 0,3012 = 0,1353 (exact match.). Latihan: Berapa peluang masuk tepat 2 pria DAN tepat 1 wanita dalam 30 menit (t = 0,5)? Kunci: [e^{-2} 2^2/2] * [e^{-3} 3^1/1] = 6 e^{-5} ≈ 0,0404.</p>
+<h4>Contoh &amp; latihan</h4><p>Sisi gabungan: e^{-10 * 0,2} = e^{-2} ≈ 0,1353. Sisi terpisah: e^{-0,8} * e^{-1,2} = 0,4493 * 0,3012 = 0,1353 (exact match). Latihan: Berapa peluang masuk tepat 2 pria DAN tepat 1 wanita dalam 30 menit (t = 0,5)? Kunci: [e^{-2} 2^2/2] * [e^{-3} 3^1/1] = 6 e^{-5} ≈ 0,0404.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 6 menuju penapisan (thinning) proses Poisson di Bab 7.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 6 menuju penapisan (thinning/splitting) proses Poisson di Bab 7. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Menjumlahkan peluang P(pria=0) + P(wanita=0) alih-alih mengalikannya.</p>
@@ -480,7 +480,7 @@
 <h4>Poin bahasan</h4><p>lambda_A = p * lambda; lambda_B = (1 - p) * lambda; N_A _|_ N_B.</p>
 <h4>Definisi &amp; notasi</h4><p>Fakta mengejutkan: meskipun N_A + N_B = N, dalam proses Poisson jumlah N_A(t) dan N_B(t) benar-benar SALING BEBAS.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kalikan laju total 20 dengan 0,15 (pembeli) dan 0,85 (melihat).</p>
-<h4>Contoh &amp; latihan</h4><p>Laju pembeli lambda_A = 0,15 * 20 = 3/menit; laju melihat lambda_B = 17/menit. Dalam 1 menit, peluang tidak ada pembeli sama sekali adalah e^{-3} ≈ 0,0498 (5%.). Latihan: Berapa peluang ada 2 pembeli dalam 1 menit DAN 15 pengunjung yang hanya melihat? Kunci: Karena saling bebas, cukup kalikan P(Poi(3)=2) * P(Poi(17)=15).</p>
+<h4>Contoh &amp; latihan</h4><p>Laju pembeli lambda_A = 0,15 * 20 = 3/menit; laju melihat lambda_B = 17/menit. Dalam 1 menit, peluang tidak ada pembeli sama sekali adalah e^{-3} ≈ 0,0498 (5%). Latihan: Berapa peluang ada 2 pembeli dalam 1 menit DAN 15 pengunjung yang hanya melihat? Kunci: Karena saling bebas, cukup kalikan P(Poi(3)=2) * P(Poi(17)=15).</p>
 <h4>Batas Cakupan</h4><p>Teorema penapisan (thinning) dan kebebasan N_A, N_B.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 7 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Mengira mengetahui jumlah pembeli N_A = 10 mengurangi rata-rata jumlah yang hanya melihat N_B.</p>
@@ -506,7 +506,7 @@
 <h4>Poin bahasan</h4><p>lambda_j = p_j * lambda dengan sum p_j = 1.</p>
 <h4>Definisi &amp; notasi</h4><p>Penerapan langsung meliputi penyaringan spam, inspeksi kualitas, dan routing panggilan layanan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kalikan lambda dengan masing-masing p_j dan periksa sum lambda_j = lambda.</p>
-<h4>Contoh &amp; latihan</h4><p>Produksi barang tiba untuk inspeksi dengan lambda = 100/jam: baik (92%), cacat ringan (6%), cacat berat (2%). Laju cacat berat adalah 2/jam -&gt; rata-rata jarak antar-temuan cacat berat adalah 30 menit. Latihan: Berapa peluang tidak ada cacat berat selama 1 shift 8 jam? Kunci: e^{-2*8} = e^{-16} ≈ 1,13 x 10^{-7} (sangat kecil.).</p>
+<h4>Contoh &amp; latihan</h4><p>Produksi barang tiba untuk inspeksi dengan lambda = 100/jam: baik (92%), cacat ringan (6%), cacat berat (2%). Laju cacat berat adalah 2/jam -&gt; rata-rata jarak antar-temuan cacat berat adalah 30 menit. Latihan: Berapa peluang tidak ada cacat berat selama 1 shift 8 jam? Kunci: e^{-2*8} = e^{-16} ≈ 1,13 x 10^{-7} (sangat kecil).</p>
 <h4>Batas Cakupan</h4><p>Penapisan multi-kategori (k tipe kejadian).</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Lupa memeriksa jumlah seluruh p_j = 1.</p>
@@ -519,7 +519,7 @@
 <h4>Poin bahasan</h4><p>Superposition: gabung laju (sum lambda_i). Thinning: pecah laju (p_j lambda).</p>
 <h4>Definisi &amp; notasi</h4><p>Kedua operasi ini tertutup di dalam kelas proses Poisson.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tampilkan rumus laju, sifat kebebasan, dan satu contoh aplikasi untuk masing-masing.</p>
-<h4>Contoh &amp; latihan</h4><p>Superposition: N_1 + N_2 -&gt; lambda_1 + lambda_2 (gabung 2 cabang). Thinning: N -&gt; (N_A, N_B) dengan (p lambda, (1-p) lambda) (pisah pembeli vs penjelajah). Latihan: Jika dua sumber digabung (4 + 6 = 10) lalu ditapis dengan p = 0,3, berapa laju keluaran A? Kunci: 0,3 * 10 = 3/jam (masih tetap Poisson.).</p>
+<h4>Contoh &amp; latihan</h4><p>Superposition: N_1 + N_2 -&gt; lambda_1 + lambda_2 (gabung 2 cabang). Thinning: N -&gt; (N_A, N_B) dengan (p lambda, (1-p) lambda) (pisah pembeli vs penjelajah). Latihan: Jika dua sumber digabung (4 + 6 = 10) lalu ditapis dengan p = 0,3, berapa laju keluaran A? Kunci: 0,3 * 10 = 3/jam (masih tetap Poisson).</p>
 <h4>Batas Cakupan</h4><p>Simetri tertutup superposition dan thinning.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan latihan menghitung kedatangan di Subbab E. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Menyangka penapisan acak merusak sifat Poisson menjadi non-Poisson.</p>
@@ -532,7 +532,7 @@
 <h4>Poin bahasan</h4><p>lambda_cacat = 0,04 * 100 = 4/jam -&gt; T_cacat ~ Exp(4/jam).</p>
 <h4>Definisi &amp; notasi</h4><p>Rata-rata waktu tunggu cacat pertama adalah 1/4 jam = 15 menit.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P(T_cacat &gt; 30 menit) = e^{-4 * 0,5}.</p>
-<h4>Contoh &amp; latihan</h4><p>P(tidak ada cacat selama 30 menit) = e^{-2} ≈ 0,1353 (13,5%.). Latihan: Berapa peluang ada tepat 1 cacat dalam 15 menit pertama? Kunci: mu = 4(0,25) = 1 -&gt; 1 * e^{-1} ≈ 0,3679 (36,8%).</p>
+<h4>Contoh &amp; latihan</h4><p>P(tidak ada cacat selama 30 menit) = e^{-2} ≈ 0,1353 (13,5%). Latihan: Berapa peluang ada tepat 1 cacat dalam 15 menit pertama? Kunci: mu = 4(0,25) = 1 -&gt; 1 * e^{-1} ≈ 0,3679 (36,8%).</p>
 <h4>Batas Cakupan</h4><p>Gabungan thinning dan waktu tunggu Eksponensial.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan selang antar kejadian di Subbab F. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Memakai lambda = 100/jam langsung di rumus e^{-lambda t}.</p>
@@ -542,10 +542,10 @@
 <p><strong>Catatan:</strong> Memeriksa bahwa selang antar-kejadian bertipe A saja tetap menyebar Eksponensial(p lambda) meskipun kejadian tipe B menyelip di antaranya.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca memahami alasan mengapa jumlah penjelajah yang gagal membeli antara dua pembelian menyebar Geometri(p).</p>
-<h4>Poin bahasan</h4><p>T_A = T_1 + T_2 + .. + T_G dengan G ~ Geometri(p).</p>
+<h4>Poin bahasan</h4><p>T_A = T_1 + T_2 + ... + T_G dengan G ~ Geometri(p).</p>
 <h4>Definisi &amp; notasi</h4><p>Penjumlahan Geometrik dari peubah Eksponensial(lambda) tepat menghasilkan peubah Eksponensial(p lambda).</p>
 <h4>Rumus &amp; prosedur</h4><p>Cek rata-ratanya: E[T_A] = E[G] * E[T_1] = (1/p) * (1/lambda) = 1 / (p lambda).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada contoh Bab 7A (lambda = 20/mnt, p = 0,15): rata-rata ada 1/0,15 = 6,67 pengunjung untuk setiap 1 pembeli, dan rata-rata waktu antar-pembeli adalah 6,67 * (1/20) = 1/3 menit = 20 detik. Latihan: Cek langsung 1 / lambda_A = 1 / 3 menit. Kunci: Tepat 20 detik (identik.).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada contoh Bab 7A (lambda = 20/mnt, p = 0,15): rata-rata ada 1/0,15 = 6,67 pengunjung untuk setiap 1 pembeli, dan rata-rata waktu antar-pembeli adalah 6,67 * (1/20) = 1/3 menit = 20 detik. Latihan: Cek langsung 1 / lambda_A = 1 / 3 menit. Kunci: Tepat 20 detik (identik).</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 7 menuju proses perpanjangan umum di Bab 8.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 7 menuju generalisasi proses perpanjangan di Bab 8. Sumber: Ross (2023), Ch. 7.1.</p>
 <h4>Kesalahan umum</h4><p>Mengira selang antar-kejadian tipe A tidak lagi eksponensial karena terselingi tipe B.</p>
@@ -554,16 +554,16 @@
 
 <details>
 <summary><h2>Bab 8: Gagasan proses perpanjangan</h2></summary>
-<p><strong>Catatan:</strong> Bab 8 memperluas proses Poisson menjadi proses perpanjangan (renewal process): selang antar-kejadian T_1, T_2, .. tetap i.i.d. namun boleh berdistribusi apa saja (bukan wajib eksponensial).</p>
+<p><strong>Catatan:</strong> Bab 8 memperluas proses Poisson menjadi proses perpanjangan (renewal process): selang antar-kejadian T_1, T_2, ... tetap i.i.d. namun boleh berdistribusi apa saja (bukan wajib eksponensial).</p>
 <details>
 <summary><h3>A. Selang antar kejadian saling bebas sebaran sama</h3></summary>
-<p><strong>Catatan:</strong> Memahami definisi formal proses perpanjangan N(t) = max{n &gt;= 0 : S_n &lt;= t} dengan S_n = T_1 + .. + T_n.</p>
+<p><strong>Catatan:</strong> Memahami definisi formal proses perpanjangan N(t) = max{n &gt;= 0 : S_n &lt;= t} dengan S_n = T_1 + ... + T_n.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu mengenali mengapa proses Poisson adalah kasus khusus proses perpanjangan dengan T_i ~ Eksponensial.</p>
-<h4>Poin bahasan</h4><p>T_1, T_2, .. i.i.d. non-negatif dengan rata-rata mu = E[T_1] &gt; 0; S_n = sum_{i=1}^n T_i.</p>
+<h4>Poin bahasan</h4><p>T_1, T_2, ... i.i.d. non-negatif dengan rata-rata mu = E[T_1] &gt; 0; S_n = sum_{i=1}^n T_i.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada proses perpanjangan umum, sifat penambahan bebas dan tak bermemori umumnya HILANG.</p>
 <h4>Rumus &amp; prosedur</h4><p>Identifikasi apakah selang antar-peristiwa i.i.d. dan periksa apakah distribusinya eksponensial atau bukan.</p>
-<h4>Contoh &amp; latihan</h4><p>Penggantian bola lampu segera setelah putus (umur lampu T_i i.i.d. berdistribusi Normal(1000, 100^2) atau Weibull): bukan proses Poisson (karena lampu makin tua makin mudah putus.), melainkan proses perpanjangan. Latihan: Apa yang menjadi peristiwa 'perpanjangan' pada contoh tersebut? Kunci: Saat lampu baru dipasang kembali menggantikan yang putus.</p>
+<h4>Contoh &amp; latihan</h4><p>Penggantian bola lampu segera setelah putus (umur lampu T_i i.i.d. berdistribusi Normal(1000, 100^2) atau Weibull): bukan proses Poisson (karena lampu makin tua makin mudah putus), melainkan proses perpanjangan. Latihan: Apa yang menjadi peristiwa 'perpanjangan' pada contoh tersebut? Kunci: Saat lampu baru dipasang kembali menggantikan yang putus.</p>
 <h4>Batas Cakupan</h4><p>Definisi proses perpanjangan dan contoh non-Poisson.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 8 menuju contoh kasus di Subbab B. Sumber: Ross (2023), Ch. 7.1.</p>
 <h4>Kesalahan umum</h4><p>Menganggap setiap proses perpanjangan tetap memiliki sifat tak bermemori.</p>
@@ -589,7 +589,7 @@
 <h4>Poin bahasan</h4><p>lim_{t-&gt;inf} N(t) / t = 1 / mu (hampir pasti).</p>
 <h4>Definisi &amp; notasi</h4><p>Bentuk distribusi T (Normal, Seragam, Weibull, Eksponensial) tidak mengubah laju jangka panjang 1 / mu.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung mu = E[T] lalu ambil kebalikannya 1 / mu.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika umur sebuah ban truk berdistribusi Seragam[40.000, 60.000] km, maka mu = 50.000 km -&gt; laju penggantian ban jangka panjang adalah 1 / 50.000 = 0,02 ban per 1.000 km (2 ban per 100.000 km.). Latihan: Bila dalam 500.000 km armada memakai 1 truk, kira-kira berapa kali ganti ban? Kunci: 500.000 / 50.000 = 10 kali.</p>
+<h4>Contoh &amp; latihan</h4><p>Jika umur sebuah ban truk berdistribusi Seragam[40.000, 60.000] km, maka mu = 50.000 km -&gt; laju penggantian ban jangka panjang adalah 1 / 50.000 = 0,02 ban per 1.000 km (2 ban per 100.000 km). Latihan: Bila dalam 500.000 km armada memakai 1 truk, kira-kira berapa kali ganti ban? Kunci: 500.000 / 50.000 = 10 kali.</p>
 <h4>Batas Cakupan</h4><p>Aplikasi langsung laju perpanjangan jangka panjang 1 / mu.</p>
 <h4>Keterkaitan</h4><p>Menuju kesimpulan di Subbab D. Sumber: Ross (2023), Ch. 7.2.</p>
 <h4>Kesalahan umum</h4><p>Memakai median atau nilai minimum alih-alih rata-rata mu dalam rumus 1 / mu.</p>
@@ -602,7 +602,7 @@
 <h4>Poin bahasan</h4><p>E[selang terpilih di waktu acak] = E[T^2] / E[T] = mu + Var(T) / mu.</p>
 <h4>Definisi &amp; notasi</h4><p>Hanya jika T deterministik (Var = 0), rata-rata selang yang kita alami tepat sama dengan mu.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan E[T^2] / E[T] untuk bus konstan (10 menit) vs bus Poisson (Exp, rata-rata 10 menit).</p>
-<h4>Contoh &amp; latihan</h4><p>Bus konstan (Var = 0): rata-rata tunggu 5 menit (total selang 10 menit). Bus Poisson (Var = 100): total selang terpilih 10 + 100/10 = 20 menit, sehingga rata-rata waktu tunggu 10 menit (2x lipat lebih lama.). Latihan: Mengapa selang yang panjang lebih sering 'tertabrak' saat kita datang acak? Kunci: Karena peluang jatuh di suatu selang sebanding dengan panjang selang itu (length-biased sampling).</p>
+<h4>Contoh &amp; latihan</h4><p>Bus konstan (Var = 0): rata-rata tunggu 5 menit (total selang 10 menit). Bus Poisson (Var = 100): total selang terpilih 10 + 100/10 = 20 menit, sehingga rata-rata waktu tunggu 10 menit (2x lipat lebih lama). Latihan: Mengapa selang yang panjang lebih sering 'tertabrak' saat kita datang acak? Kunci: Karena peluang jatuh di suatu selang sebanding dengan panjang selang itu (length-biased sampling).</p>
 <h4>Batas Cakupan</h4><p>Paradoks inspeksi dan length-biased sampling.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan selang antar kejadian di Subbab E. Sumber: Ross (2023), Ch. 7.7.</p>
 <h4>Kesalahan umum</h4><p>Mengira datang acak di antara bus rata-rata 10 menit selalu menghasilkan rata-rata tunggu 5 menit.</p>
@@ -615,7 +615,7 @@
 <h4>Poin bahasan</h4><p>S_{N(t)} / N(t) &lt;= t / N(t) &lt; S_{N(t)+1} / N(t).</p>
 <h4>Definisi &amp; notasi</h4><p>Karena kedua sisi luar sama-sama konvergen ke mu menurut Hukum Bilangan Besar, t / N(t) terjepit ke mu.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa ketidaksamaan pada t = 25 dengan T_i = [8, 12, 9].</p>
-<h4>Contoh &amp; latihan</h4><p>S_1 = 8, S_2 = 20, S_3 = 29 -&gt; N(25) = 2. Verifikasi: S_2 = 20 &lt;= 25 &lt; 29 = S_3 (eksak benar.). Latihan: Berapa nilai sisa umur (excess life) Y(t) = S_{N(t)+1} - t pada t = 25? Kunci: 29 - 25 = 4.</p>
+<h4>Contoh &amp; latihan</h4><p>S_1 = 8, S_2 = 20, S_3 = 29 -&gt; N(25) = 2. Verifikasi: S_2 = 20 &lt;= 25 &lt; 29 = S_3 (eksak benar). Latihan: Berapa nilai sisa umur (excess life) Y(t) = S_{N(t)+1} - t pada t = 25? Kunci: 29 - 25 = 4.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 8 menuju fungsi perpanjangan m(t) di Bab 9.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 8 menuju fungsi perpanjangan m(t) = E[N(t)] di Bab 9. Sumber: Ross (2023), Ch. 7.2.</p>
 <h4>Kesalahan umum</h4><p>Salah menulis S_{N(t)} &lt; t &lt;= S_{N(t)+1} pada kejadian tepat di t.</p>
@@ -659,7 +659,7 @@
 <h4>Poin bahasan</h4><p>lim_{t-&gt;inf} R(t) / t = E[Biaya satu siklus] / E[Panjang satu siklus].</p>
 <h4>Definisi &amp; notasi</h4><p>Setiap kali komponen diganti, sistem kembali seperti baru sehingga satu siklus lengkap mewakili rata-rata selamanya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung biaya rata-rata satu siklus penggantian lalu bagi dengan rata-rata umur siklus E[T].</p>
-<h4>Contoh &amp; latihan</h4><p>Suatu mesin berumur rata-rata 500 jam (biaya ganti terjadwal Rp1 juta di 400 jam vs biaya rusak mendadak Rp3 jt). Jika 80% bertahan sampai 400 jam (rata-rata siklus 380 jam), E[Biaya] = 0,8(1 jt) + 0,2(3 jt) = Rp1,4 juta -&gt; biaya/jam = Rp1,4 juta / 380 = Rp3.684/jam. Latihan: Bila biaya ganti tanpa pencegahan adalah Rp3 juta / 500 jam = Rp6.000/jam, mana yang lebih hemat? Kunci: Kebijakan pencegahan Rp3.684/jam jauh lebih hemat (hemat 39%.).</p>
+<h4>Contoh &amp; latihan</h4><p>Suatu mesin berumur rata-rata 500 jam (biaya ganti terjadwal Rp1 juta di 400 jam vs biaya rusak mendadak Rp3 jt). Jika 80% bertahan sampai 400 jam (rata-rata siklus 380 jam), E[Biaya] = 0,8(1 jt) + 0,2(3 jt) = Rp1,4 juta -&gt; biaya/jam = Rp1,4 juta / 380 = Rp3.684/jam. Latihan: Bila biaya ganti tanpa pencegahan adalah Rp3 juta / 500 jam = Rp6.000/jam, mana yang lebih hemat? Kunci: Kebijakan pencegahan Rp3.684/jam jauh lebih hemat (hemat 39%).</p>
 <h4>Batas Cakupan</h4><p>Aplikasi renewal reward pada biaya perawatan optimal.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 7.4.</p>
 <h4>Kesalahan umum</h4><p>Membagi biaya rata-rata dengan umur maksimum 500 jam alih-alih umur siklus aktual 380 jam.</p>
@@ -683,9 +683,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat melihat mengapa hanya suku pertama F_1(2) yang tak nol pada t = 2.</p>
 <h4>Poin bahasan</h4><p>T_1 &gt;= 1, T_2 &gt;= 1 -&gt; S_2 = T_1 + T_2 &gt;= 2 (peluang tepat 2 bernilai 0).</p>
-<h4>Definisi &amp; notasi</h4><p>Seluruh suku F_2(2), F_3(2), .. bernilai tepat nol karena S_2 hampir pasti &gt; 2.</p>
+<h4>Definisi &amp; notasi</h4><p>Seluruh suku F_2(2), F_3(2), ... bernilai tepat nol karena S_2 hampir pasti &gt; 2.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P(T_1 &lt;= 2) untuk Seragam[1, 3].</p>
-<h4>Contoh &amp; latihan</h4><p>m(2) = F_1(2) = (2 - 1) / (3 - 1) = 0,50. Bandingkan dengan t / mu = 2 / 2 = 1,00 (selisihnya besar di t kecil.). Latihan: Berapa nilai F_1(3) dan P(S_2 &lt;= 3)? Kunci: F_1(3) = 1; pada persegi [1,3]x[1,3] luas 4, daerah T_1+T_2 &lt;= 3 berupa segitiga luas 0,5 -&gt; F_2(3) = 0,5/4 = 0,125 -&gt; m(3) = 1,125.</p>
+<h4>Contoh &amp; latihan</h4><p>m(2) = F_1(2) = (2 - 1) / (3 - 1) = 0,50. Bandingkan dengan t / mu = 2 / 2 = 1,00 (selisihnya besar di t kecil). Latihan: Berapa nilai F_1(3) dan P(S_2 &lt;= 3)? Kunci: F_1(3) = 1; pada persegi [1,3]x[1,3] luas 4, daerah T_1+T_2 &lt;= 3 berupa segitiga luas 0,5 -&gt; F_2(3) = 0,5/4 = 0,125 -&gt; m(3) = 1,125.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 9 menuju perpanjangan dengan sebaran tertentu di Bab 10.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 9 menuju contoh proses perpanjangan dengan sebaran tertentu di Bab 10. Sumber: Ross (2023), Ch. 7.2.</p>
 <h4>Kesalahan umum</h4><p>Menaksir m(2) = 2/2 = 1 pada T ~ Seragam[1, 3].</p>
@@ -701,9 +701,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu mengenali bahwa perpanjangan Erlang-2 tepat berupa setiap kejadian genap dari proses Poisson(lambda).</p>
 <h4>Poin bahasan</h4><p>m(t) = (lambda t / 2) - (1 / 4) + (1 / 4) e^{-2 lambda t}.</p>
-<h4>Definisi &amp; notasi</h4><p>Untuk t besar, suku eksponensial lenyap sehingga m(t) ≈ t/mu - 1/4 (dengan mu = 2/lambda, sigma^2 = 2/lambda^2.).</p>
-<h4>Rumus &amp; prosedur</h4><p>Cek rumus koreksi Bab 9B pada Erlang-2: (sigma^2 - mu^2)/(2 mu^2) = (2 - 4)/(8) = -1/4 (EXACT MATCH.).</p>
-<h4>Contoh &amp; latihan</h4><p>Pada lambda = 2 (mu = 1): m(t) = t - 0,25 + 0,25 e^{-4 t}. Cek t = 0: 0 - 0,25 + 0,25 = 0 (eksak.). Di t = 1: 1 - 0,25 + 0,25(0,0183) = 0,7546. Latihan: Hitung m(2) untuk lambda = 2. Kunci: 2 - 0,25 + 0,25 e^{-8} ≈ 1,7501.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk t besar, suku eksponensial lenyap sehingga m(t) ≈ t/mu - 1/4 (dengan mu = 2/lambda, sigma^2 = 2/lambda^2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek rumus koreksi Bab 9B pada Erlang-2: (sigma^2 - mu^2)/(2 mu^2) = (2 - 4)/(8) = -1/4 (EXACT MATCH).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada lambda = 2 (mu = 1): m(t) = t - 0,25 + 0,25 e^{-4 t}. Cek t = 0: 0 - 0,25 + 0,25 = 0 (eksak). Di t = 1: 1 - 0,25 + 0,25(0,0183) = 0,7546. Latihan: Hitung m(2) untuk lambda = 2. Kunci: 2 - 0,25 + 0,25 e^{-8} ≈ 1,7501.</p>
 <h4>Batas Cakupan</h4><p>Rumus tertutup eksak m(t) untuk Erlang-2.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 10 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 7.2.</p>
 <h4>Kesalahan umum</h4><p>Mengira m(t) = t/mu = 1 pada t = 1 untuk Erlang-2.</p>
@@ -714,9 +714,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca memastikan tidak ada kesalahan tanda pada rumus eksak m(t).</p>
 <h4>Poin bahasan</h4><p>m'(t) = (lambda/2) (1 - e^{-2 lambda t}).</p>
-<h4>Definisi &amp; notasi</h4><p>Saat t -&gt; inf, m'(t) -&gt; lambda/2 = 1/mu (sesuai Teorema Perpanjangan Kunci.).</p>
+<h4>Definisi &amp; notasi</h4><p>Saat t -&gt; inf, m'(t) -&gt; lambda/2 = 1/mu (sesuai Teorema Perpanjangan Kunci).</p>
 <h4>Rumus &amp; prosedur</h4><p>Evaluasi m'(0) dan limit m'(t) saat t -&gt; inf.</p>
-<h4>Contoh &amp; latihan</h4><p>Di t = 0: m'(0) = (lambda/2)(1 - 1) = 0 (wajar: peluang dua kejadian eksponensial terjadi dalam selang sangat tipis sangat kecil.). Latihan: Bandingkan dengan proses Poisson m'(0) = lambda &gt; 0. Kunci: Poisson memiliki laju awal konstan lambda sejak t = 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Di t = 0: m'(0) = (lambda/2)(1 - 1) = 0 (wajar: peluang dua kejadian eksponensial terjadi dalam selang sangat tipis sangat kecil). Latihan: Bandingkan dengan proses Poisson m'(0) = lambda &gt; 0. Kunci: Poisson memiliki laju awal konstan lambda sejak t = 0.</p>
 <h4>Batas Cakupan</h4><p>Audit turunan awal dan asimtotik m'(t).</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 7.2.</p>
 <h4>Kesalahan umum</h4><p>Salah menurunkan (1/4) e^{-2 lambda t} tanpa faktor -2 lambda.</p>
@@ -732,7 +732,7 @@
 <h4>Contoh &amp; latihan</h4><p>Dengan p = 0,25 (mu = 4 langkah): dalam n = 20 langkah, E[N(20)] = 20(0,25) = 5 kejadian dan Var(N(20)) = 20(0,25)(0,75) = 3,75. Latihan: Berapa peluang tepat 0 kejadian dalam 8 langkah pertama? Kunci: (0,75)^8 ≈ 0,1001 (10,0%).</p>
 <h4>Batas Cakupan</h4><p>Analog diskret proses Poisson (Geometri-Binomial).</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 7.1.</p>
-<h4>Kesalahan umum</h4><p>Memakai rumus Varians Poisson (5) untuk proses diskret Geometri (padahal 3,75.).</p>
+<h4>Kesalahan umum</h4><p>Memakai rumus Varians Poisson (5) untuk proses diskret Geometri (padahal 3,75).</p>
 </details>
 <details>
 <summary><h3>D. Mencatat hasil</h3></summary>
@@ -755,7 +755,7 @@
 <h4>Poin bahasan</h4><p>mu = 2, koreksi = -11/24 ≈ -0,458.</p>
 <h4>Definisi &amp; notasi</h4><p>Hampiran sangat akurat pada t = 10 (= 5 kali rata-rata umur mu).</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung 10/2 - 0,458.</p>
-<h4>Contoh &amp; latihan</h4><p>m(10) ≈ 5,000 - 0,458 = 4,542 penggantian. Latihan: Bandingkan dengan hampiran naif t/mu = 5,0. Kunci: Hampiran naif terlalu tinggi sekitar 0,46 penggantian (lebih dari 10%.).</p>
+<h4>Contoh &amp; latihan</h4><p>m(10) ≈ 5,000 - 0,458 = 4,542 penggantian. Latihan: Bandingkan dengan hampiran naif t/mu = 5,0. Kunci: Hampiran naif terlalu tinggi sekitar 0,46 penggantian (lebih dari 10%).</p>
 <h4>Batas Cakupan</h4><p>Latihan kuantitatif hampiran orde dua.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan selang antar kejadian di Subbab F. Sumber: Ross (2023), Ch. 7.2.</p>
 <h4>Kesalahan umum</h4><p>Lupa memperhitungkan suku koreksi -0,458 untuk komponen yang sangat teratur.</p>
@@ -768,7 +768,7 @@
 <h4>Poin bahasan</h4><p>CV &lt; 1: lebih teratur. CV = 1: Poisson. CV &gt; 1: lebih acak/bergerombol.</p>
 <h4>Definisi &amp; notasi</h4><p>Nilai CV dari data selang waktu merupakan alat diagnostik pertama sebelum memilih model proses.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tentukan kategori untuk tiga contoh CV: 0,3; 1,0; dan 2,1.</p>
-<h4>Contoh &amp; latihan</h4><p>CV = 0,3 (lampu pabrik berkualitas -&gt; perpanjangan teratur). CV = 1,0 (kedatangan pelanggan -&gt; Poisson). CV = 2,1 (pesan media sosial viral -&gt; overdispersed). Latihan: Manakah dari ketiganya yang memiliki paradoks waktu inspeksi paling parah? Kunci: CV = 2,1 (selang terpilih = mu * (1 + CV^2) = 5,41 mu.).</p>
+<h4>Contoh &amp; latihan</h4><p>CV = 0,3 (lampu pabrik berkualitas -&gt; perpanjangan teratur). CV = 1,0 (kedatangan pelanggan -&gt; Poisson). CV = 2,1 (pesan media sosial viral -&gt; overdispersed). Latihan: Manakah dari ketiganya yang memiliki paradoks waktu inspeksi paling parah? Kunci: CV = 2,1 (selang terpilih = mu * (1 + CV^2) = 5,41 mu).</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 10 menuju perbandingan Poisson vs perpanjangan di Bab 11.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 10 menuju perbandingan komprehensif Poisson vs perpanjangan di Bab 11. Sumber: Ross (2023), Ch. 7.7.</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan nilai CV = s/x_bar saat menganalisis data selang kedatangan.</p>
@@ -786,7 +786,7 @@
 <h4>Poin bahasan</h4><p>Keduanya punya mu = 0,5 jam (laju 2/jam).</p>
 <h4>Definisi &amp; notasi</h4><p>Meski rata-rata jangka panjang identik (2/jam), perilaku jangka pendek keduanya sangat berbeda.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P(N(0,5) = 0) dan rata-rata waktu tunggu acak (inspeksi) untuk A dan B.</p>
-<h4>Contoh &amp; latihan</h4><p>A (Poisson): P(N(0,5)=0) = e^{-1} = 0,368; tunggu acak = 0,5/2 * (1+1) = 0,50 jam (30 menit.). B (Erlang-2, CV^2=0,5): P(S_1 &gt; 0,5) = P(Poi(2)&lt;=1) = 3 e^{-2} = 0,406; tunggu acak = 0,25*(1+0,5) = 0,375 jam (22,5 menit.). Latihan: Mana yang memiliki waktu tunggu rata-rata penumpang datang acak lebih singkat? Kunci: B (Erlang-2, hemat 7,5 menit.) karena jadwalnya lebih teratur.</p>
+<h4>Contoh &amp; latihan</h4><p>A (Poisson): P(N(0,5)=0) = e^{-1} = 0,368; tunggu acak = 0,5/2 * (1+1) = 0,50 jam (30 menit). B (Erlang-2, CV^2=0,5): P(S_1 &gt; 0,5) = P(Poi(2)&lt;=1) = 3 e^{-2} = 0,406; tunggu acak = 0,25*(1+0,5) = 0,375 jam (22,5 menit). Latihan: Mana yang memiliki waktu tunggu rata-rata penumpang datang acak lebih singkat? Kunci: B (Erlang-2, hemat 7,5 menit) karena jadwalnya lebih teratur.</p>
 <h4>Batas Cakupan</h4><p>Perbandingan kontras A (Poisson) vs B (Erlang-2).</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 11 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 7.7.</p>
 <h4>Kesalahan umum</h4><p>Mengira laju jangka panjang yang sama otomatis menghasilkan waktu tunggu yang sama.</p>
@@ -799,7 +799,7 @@
 <h4>Poin bahasan</h4><p>Bertahan: N(t)/t -&gt; 1/mu, renewal reward E[R]/E[T]. Hilang: penambahan bebas, superposition tetap Poisson, tak bermemori.</p>
 <h4>Definisi &amp; notasi</h4><p>Menjumlahkan dua proses perpanjangan Erlang-2 TIDAK menghasilkan Erlang-2 lagi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa empat operasi: laju limit, penambahan bebas, superposition, dan sifat tak bermemori.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika dua mesin dengan umur konstan 10 jam digabung, selang antar-kerusakan gabungan sama sekali bukan konstan maupun eksponensial. Latihan: Rumus mana yang tetap sah dipakai untuk kedua mesin gabungan bila biaya perbaikannya tetap? Kunci: Teorema renewal reward (laju biaya total = jumlah laju biaya tiap mesin.).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika dua mesin dengan umur konstan 10 jam digabung, selang antar-kerusakan gabungan sama sekali bukan konstan maupun eksponensial. Latihan: Rumus mana yang tetap sah dipakai untuk kedua mesin gabungan bila biaya perbaikannya tetap? Kunci: Teorema renewal reward (laju biaya total = jumlah laju biaya tiap mesin).</p>
 <h4>Batas Cakupan</h4><p>Audit daftar sifat yang bertahan vs hilang.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 7.2-7.4.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan superposition Poisson saat menggabungkan dua proses perpanjangan Erlang.</p>
@@ -869,7 +869,7 @@
 <h4>Poin bahasan</h4><p>mu = lambda * t harus tak berdimensi.</p>
 <h4>Definisi &amp; notasi</h4><p>Menulis e^{-lambda t} tanpa menyamakan satuan menghasilkan angka mustahil seperti e^{-60} ≈ 0.</p>
 <h4>Rumus &amp; prosedur</h4><p>Konversi t ke satuan penyebut lambda sebelum mengalikan.</p>
-<h4>Contoh &amp; latihan</h4><p>Jika lambda = 3/jam dan t = 20 menit: salah -&gt; mu = 3 * 20 = 60. Benar -&gt; t = 20/60 = 1/3 jam -&gt; mu = 3 * (1/3) = 1. Latihan: Hitung P(N(20 menit) = 0) dengan benar. Kunci: e^{-1} ≈ 0,3679 (bukan e^{-60} = 0.).</p>
+<h4>Contoh &amp; latihan</h4><p>Jika lambda = 3/jam dan t = 20 menit: salah -&gt; mu = 3 * 20 = 60. Benar -&gt; t = 20/60 = 1/3 jam -&gt; mu = 3 * (1/3) = 1. Latihan: Hitung P(N(20 menit) = 0) dengan benar. Kunci: e^{-1} ≈ 0,3679 (bukan e^{-60} = 0).</p>
 <h4>Batas Cakupan</h4><p>Audit pembatalan satuan pada mu = lambda * t.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju salah samakan perpanjangan di Subbab C. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Tidak menuliskan satuan jam atau menit pada baris hitung mu.</p>
@@ -879,10 +879,10 @@
 <p><strong>Catatan:</strong> Menjelaskan bahaya memakai rumus e^{-lambda t} pada komponen aus atau kedatangan terjadwal ketat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu mengenali bahwa komponen dengan usia terbatas (misal aki 2-3 tahun) tidak mematuhi sifat tak bermemori.</p>
-<h4>Poin bahasan</h4><p>T ~ Normal(24, 3^2) bulan -&gt; CV = 0,125 (BUKAN 1.).</p>
+<h4>Poin bahasan</h4><p>T ~ Normal(24, 3^2) bulan -&gt; CV = 0,125 (BUKAN 1).</p>
 <h4>Definisi &amp; notasi</h4><p>Memakai Poisson pada komponen aus menghasilkan taksiran peluang gagal dini yang sangat terlalu tinggi.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan P(rusak &lt; 12 bulan) untuk aki Normal(24, 3^2) vs Eksponensial(mu = 24).</p>
-<h4>Contoh &amp; latihan</h4><p>Normal(24, 3^2): Z = (12 - 24)/3 = -4 -&gt; peluang rusak &lt; 12 bulan ≈ 0,003%. Eksponensial(1/24): 1 - e^{-0,5} = 39,3% (MELESET lebih dari 10.000x lipat.). Latihan: Mengapa aki baru jauh lebih aman dalam 12 bulan pertama dibanding aki eksponensial? Kunci: Karena aki memiliki laju gagal meningkat seiring usia (wear-out), bukan konstan.</p>
+<h4>Contoh &amp; latihan</h4><p>Normal(24, 3^2): Z = (12 - 24)/3 = -4 -&gt; peluang rusak &lt; 12 bulan ≈ 0,003%. Eksponensial(1/24): 1 - e^{-0,5} = 39,3% (MELESET lebih dari 10.000x lipat). Latihan: Mengapa aki baru jauh lebih aman dalam 12 bulan pertama dibanding aki eksponensial? Kunci: Karena aki memiliki laju gagal meningkat seiring usia (wear-out), bukan konstan.</p>
 <h4>Batas Cakupan</h4><p>Bukti dramatis bahaya salah pakai Poisson pada komponen aus.</p>
 <h4>Keterkaitan</h4><p>Menuju SOP perbaikan di Subbab D. Sumber: Ross (2023), Ch. 7.1.</p>
 <h4>Kesalahan umum</h4><p>Menggunakan distribusi Eksponensial untuk masa pakai baterai/ban yang sudah jelas aus.</p>
@@ -926,7 +926,7 @@
 <h4>Poin bahasan</h4><p>lambda = 3 -&gt; mu = 3; lambda = 5 -&gt; mu = 5.</p>
 <h4>Definisi &amp; notasi</h4><p>Gunakan komplemen 1 - P(N &lt;= 2) untuk menghitung P(N &gt;= 3).</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P(0), P(1), P(2) lalu kurangi dari 1.</p>
-<h4>Contoh &amp; latihan</h4><p>Soal 1 (mu = 3, e^{-3} = 0,0498): P(0)=0,050; P(2)=0,224; P(&gt;=3) = 1 - (0,050+0,149+0,224) = 0,577 (57,7%.). Latihan: Hitung P(0), P(2), dan P(&gt;=3) untuk mu = 5 (e^{-5} = 0,00674). Kunci: P(0)=0,0067; P(2)=0,0842; P(&gt;=3) = 1 - (0,0067+0,0337+0,0842) = 0,8754 (87,5%).</p>
+<h4>Contoh &amp; latihan</h4><p>Soal 1 (mu = 3, e^{-3} = 0,0498): P(0)=0,050; P(2)=0,224; P(&gt;=3) = 1 - (0,050+0,149+0,224) = 0,577 (57,7%). Latihan: Hitung P(0), P(2), dan P(&gt;=3) untuk mu = 5 (e^{-5} = 0,00674). Kunci: P(0)=0,0067; P(2)=0,0842; P(&gt;=3) = 1 - (0,0067+0,0337+0,0842) = 0,8754 (87,5%).</p>
 <h4>Batas Cakupan</h4><p>Latihan dasar satu jam pada dua nilai lambda.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 13 menuju soal dua jam di Subbab B. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Lupa mengurangi P(0) dan P(1) saat mencari P(N &gt;= 3).</p>
@@ -952,7 +952,7 @@
 <h4>Poin bahasan</h4><p>lambda_tot = 4 + 6 = 10/jam -&gt; lambda_beli = 0,25 * 10 = 2,5/jam.</p>
 <h4>Definisi &amp; notasi</h4><p>Kedua operasi superposition lalu thinning tetap menghasilkan proses Poisson.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung mu_beli pada t = 0,5 jam lalu evaluasi 1 - e^{-mu_beli}.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada t = 0,5 jam: mu_beli = 2,5 * 0,5 = 1,25. Peluang &gt;= 1 pembeli = 1 - e^{-1,25} = 1 - 0,2865 = 0,7135 (71,4%.). Latihan: Berapa peluang ada tepat 3 pembeli dalam 2 jam? Kunci: mu = 5 -&gt; e^{-5} * 125 / 6 ≈ 0,1404 (14,0%).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada t = 0,5 jam: mu_beli = 2,5 * 0,5 = 1,25. Peluang &gt;= 1 pembeli = 1 - e^{-1,25} = 1 - 0,2865 = 0,7135 (71,4%). Latihan: Berapa peluang ada tepat 3 pembeli dalam 2 jam? Kunci: mu = 5 -&gt; e^{-5} * 125 / 6 ≈ 0,1404 (14,0%).</p>
 <h4>Batas Cakupan</h4><p>Gabungan operasi superposition dan thinning.</p>
 <h4>Keterkaitan</h4><p>Menuju pembahasan lengkap di Subbab D. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Mengalikan p = 0,25 hanya ke salah satu jenis pengunjung.</p>
@@ -965,7 +965,7 @@
 <h4>Poin bahasan</h4><p>Verifikasi: P(k)/P(k-1) = mu/k dan P(0) = e^{-mu}.</p>
 <h4>Definisi &amp; notasi</h4><p>Uji rasio cepat langsung mendeteksi salah hitung pangkat atau faktorial.</p>
 <h4>Rumus &amp; prosedur</h4><p>Periksa Soal 13C: P(N_beli(0,5) = 0) + P(N_beli(0,5) &gt;= 1) == 1.</p>
-<h4>Contoh &amp; latihan</h4><p>0,2865 + 0,7135 = 1,0000 (eksak.). Untuk mu = 5: P(3)/P(2) = 5/3; 0,1404/0,0842 = 1,667 (eksak.). Latihan: Hitung P(N_beli(0,5) = 1) dari P(0) = 0,2865. Kunci: 1,25 * 0,2865 = 0,3581.</p>
+<h4>Contoh &amp; latihan</h4><p>0,2865 + 0,7135 = 1,0000 (eksak). Untuk mu = 5: P(3)/P(2) = 5/3; 0,1404/0,0842 = 1,667 (eksak). Latihan: Hitung P(N_beli(0,5) = 1) dari P(0) = 0,2865. Kunci: 1,25 * 0,2865 = 0,3581.</p>
 <h4>Batas Cakupan</h4><p>Verifikasi rasio dan komplemen jawaban latihan.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan latihan menghitung kedatangan di Subbab E. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Lupa melakukan uji rasio pada P(3)/P(2).</p>
@@ -978,7 +978,7 @@
 <h4>Poin bahasan</h4><p>mu = 50; SD = sqrt(50) = 7,071.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada mu = 50, distribusi Poisson sangat simetris sehingga hampiran Normal sangat akurat.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung Z = (59,5 - 50) / 7,071 dengan koreksi kekontinuan.</p>
-<h4>Contoh &amp; latihan</h4><p>Z = 9,5 / 7,071 ≈ 1,34 -&gt; P(Z &gt;= 1,34) ≈ 0,0901 (9,0%.). Latihan: Hitung Z tanpa koreksi (60 - 50)/7,071. Kunci: Z = 1,41 -&gt; sekitar 7,9%.</p>
+<h4>Contoh &amp; latihan</h4><p>Z = 9,5 / 7,071 ≈ 1,34 -&gt; P(Z &gt;= 1,34) ≈ 0,0901 (9,0%). Latihan: Hitung Z tanpa koreksi (60 - 50)/7,071. Kunci: Z = 1,41 -&gt; sekitar 7,9%.</p>
 <h4>Batas Cakupan</h4><p>Latihan hampiran Normal pada mu besar.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan selang antar kejadian di Subbab F. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Membagi (60 - 50) dengan 50 alih-alih sqrt(50).</p>
@@ -989,9 +989,9 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mengonfirmasi dualitas antara hitungan (Poisson) dan waktu tunggu (Erlang-60).</p>
 <h4>Poin bahasan</h4><p>{N(10) &gt;= 60} &lt;=&gt; {S_60 &lt;= 10}.</p>
-<h4>Definisi &amp; notasi</h4><p>Rata-rata S_60 adalah 60/5 = 12 jam (di atas 10 jam.), sehingga wajar peluangnya kecil (~9%).</p>
+<h4>Definisi &amp; notasi</h4><p>Rata-rata S_60 adalah 60/5 = 12 jam (di atas 10 jam), sehingga wajar peluangnya kecil (~9%).</p>
 <h4>Rumus &amp; prosedur</h4><p>Cek E[S_60] = 60/5 = 12 dan SD[S_60] = sqrt(60)/5 = 1,549.</p>
-<h4>Contoh &amp; latihan</h4><p>Skor Z dari sisi waktu: (10 - 12)/1,549 = -1,29 -&gt; P(S_60 &lt;= 10) ≈ 9,8% (sangat dekat dengan 9,0% dari sisi hitungan.). Latihan: Mengapa kedua pendekatan Normal memberi angka hampir sama (~9-10%)? Kunci: Karena dualitas eksak {N(10) &gt;= 60} &lt;=&gt; {S_60 &lt;= 10}.</p>
+<h4>Contoh &amp; latihan</h4><p>Skor Z dari sisi waktu: (10 - 12)/1,549 = -1,29 -&gt; P(S_60 &lt;= 10) ≈ 9,8% (sangat dekat dengan 9,0% dari sisi hitungan). Latihan: Mengapa kedua pendekatan Normal memberi angka hampir sama (~9-10%)? Kunci: Karena dualitas eksak {N(10) &gt;= 60} &lt;=&gt; {S_60 &lt;= 10}.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 13 menuju latihan selang antar-kedatangan di Bab 14.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 13 menuju paket latihan selang antar-kedatangan di Bab 14. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Lupa mengurangi 1 pada dualitas {N(t) &lt; k} &lt;=&gt; {S_k &gt; t}.</p>
@@ -1022,7 +1022,7 @@
 <h4>Poin bahasan</h4><p>mu = 0,25 * 10 = 2,5 (e^{-2,5} ≈ 0,08208).</p>
 <h4>Definisi &amp; notasi</h4><p>Jumlah tiga peubah eksponensial menurunkan CV dari 100% ke 57,7%.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P(N(10) &lt;= 2) lalu kurangi dari 1.</p>
-<h4>Contoh &amp; latihan</h4><p>P(N&lt;=2) = 0,08208 * (1 + 2,5 + 6,25/2) = 0,08208 * 6,625 = 0,5438. Jadi P(S_3 &lt;= 10) = 1 - 0,5438 = 0,4562 (45,6%.). E[S_3] = 3/0,25 = 12 menit; SD = sqrt(3)/0,25 = 6,93 menit. Latihan: Berapa peluang kejadian ke-2 tiba dalam &lt;= 10 menit? Kunci: 1 - e^{-2,5}(1 + 2,5) = 1 - 0,2873 = 0,7127 (71,3%).</p>
+<h4>Contoh &amp; latihan</h4><p>P(N&lt;=2) = 0,08208 * (1 + 2,5 + 6,25/2) = 0,08208 * 6,625 = 0,5438. Jadi P(S_3 &lt;= 10) = 1 - 0,5438 = 0,4562 (45,6%). E[S_3] = 3/0,25 = 12 menit; SD = sqrt(3)/0,25 = 6,93 menit. Latihan: Berapa peluang kejadian ke-2 tiba dalam &lt;= 10 menit? Kunci: 1 - e^{-2,5}(1 + 2,5) = 1 - 0,2873 = 0,7127 (71,3%).</p>
 <h4>Batas Cakupan</h4><p>Latihan dualitas waktu kejadian ke-3 (Erlang-3).</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju soal campuran di Subbab C. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Lupa bahwa S_3 &lt;= 10 berarti N(10) &gt;= 3 (bukan N(10) &lt;= 3).</p>
@@ -1035,10 +1035,10 @@
 <h4>Poin bahasan</h4><p>T_min ~ Exp(10/jam); t = 0,1 jam -&gt; mu = 1.</p>
 <h4>Definisi &amp; notasi</h4><p>Keduanya belum selesai dalam 6 menit tepat sama dengan min(T_A, T_B) &gt; 0,1 jam.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung e^{-10 * 0,1} dan peluang A selesai duluan.</p>
-<h4>Contoh &amp; latihan</h4><p>P(T_min &gt; 6 menit) = e^{-1} = 0,3679 (36,8%.). Peluang A selesai lebih dulu dari B = 4/10 = 40%. Latihan: Berapa rata-rata waktu sampai salah satu server selesai duluan? Kunci: 1/10 jam = 6 menit.</p>
+<h4>Contoh &amp; latihan</h4><p>P(T_min &gt; 6 menit) = e^{-1} = 0,3679 (36,8%). Peluang A selesai lebih dulu dari B = 4/10 = 40%. Latihan: Berapa rata-rata waktu sampai salah satu server selesai duluan? Kunci: 1/10 jam = 6 menit.</p>
 <h4>Batas Cakupan</h4><p>Latihan kompetisi dua server eksponensial.</p>
 <h4>Keterkaitan</h4><p>Menuju pembahasan lengkap di Subbab D. Sumber: Ross (2023), Ch. 5.2.</p>
-<h4>Kesalahan umum</h4><p>Menghitung peluang A selesai dulu sebagai 6/10 (terbalik.).</p>
+<h4>Kesalahan umum</h4><p>Menghitung peluang A selesai dulu sebagai 6/10 (terbalik).</p>
 </details>
 <details>
 <summary><h3>D. Pembahasan</h3></summary>
@@ -1046,7 +1046,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca memastikan kewajaran angka peluang menggunakan posisi t terhadap rata-rata.</p>
 <h4>Poin bahasan</h4><p>t = 10 &lt; E[S_3] = 12.</p>
-<h4>Definisi &amp; notasi</h4><p>Karena distribusi miring ke kanan, peluang berada di bawah rata-rata berkisar sedikit di atas atau dekat 0,45-0,55 (pada mu=2,5 didapat 0,456 -&gt; sangat wajar.).</p>
+<h4>Definisi &amp; notasi</h4><p>Karena distribusi miring ke kanan, peluang berada di bawah rata-rata berkisar sedikit di atas atau dekat 0,45-0,55 (pada mu=2,5 didapat 0,456 -&gt; sangat wajar).</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan juga P(S_2 &lt;= 10) = 0,7127 &gt; P(S_3 &lt;= 10) = 0,4562.</p>
 <h4>Contoh &amp; latihan</h4><p>Tentu kejadian ke-2 lebih mungkin selesai dalam 10 menit daripada kejadian ke-3 (0,713 &gt; 0,456). Latihan: Cek apakah 1 - e^{-1} = 0,6321 (Subbab 14C) adalah peluang minimal satu server selesai dalam 6 menit. Kunci: Ya, 1 - 0,3679 = 0,6321.</p>
 <h4>Batas Cakupan</h4><p>Audit kewajaran urutan peluang S_1, S_2, S_3.</p>
@@ -1061,7 +1061,7 @@
 <h4>Poin bahasan</h4><p>e^{-4*0,1} * e^{-6*0,1} = e^{-0,4} * e^{-0,6} = e^{-1,0}.</p>
 <h4>Definisi &amp; notasi</h4><p>Perkalian ini langsung membuktikan rumus laju gabungan lambda_A + lambda_B.</p>
 <h4>Rumus &amp; prosedur</h4><p>Evaluasi kedua eksponensial lalu kalikan.</p>
-<h4>Contoh &amp; latihan</h4><p>0,6703 * 0,5488 = 0,3679 (identik tepat dengan e^{-1} di Subbab 14C.). Latihan: Bagaimana jika ada server ke-3 C (lambda_C = 2/jam)? Kunci: Laju gabungan 12/jam -&gt; P(semua &gt; 6 menit) = e^{-1,2} ≈ 0,3012.</p>
+<h4>Contoh &amp; latihan</h4><p>0,6703 * 0,5488 = 0,3679 (identik tepat dengan e^{-1} di Subbab 14C). Latihan: Bagaimana jika ada server ke-3 C (lambda_C = 2/jam)? Kunci: Laju gabungan 12/jam -&gt; P(semua &gt; 6 menit) = e^{-1,2} ≈ 0,3012.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 14 menuju soal cerita kedatangan kendaraan di Bab 15.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 14 menuju soal cerita kedatangan kendaraan di Bab 15. Sumber: Ross (2023), Ch. 5.2.</p>
 <h4>Kesalahan umum</h4><p>Menjumlahkan peluang P(T_A &gt; 0,1) + P(T_B &gt; 0,1).</p>
@@ -1082,7 +1082,7 @@
 <h4>Contoh &amp; latihan</h4><p>Data: lambda_tot = 1,0/mnt (60/jam); lambda_mobil = 0,8/mnt (48/jam); lambda_truk = 0,2/mnt (12/jam). Latihan: Berapa rata-rata jarak antar-kedatangan truk? Kunci: 1 / 0,2 = 5 menit.</p>
 <h4>Batas Cakupan</h4><p>Ekstraksi dan penapisan laju lalu lintas gerbang tol.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 15 menuju perhitungan di Subbab B. Sumber: Ross (2023), Ch. 5.3.</p>
-<h4>Kesalahan umum</h4><p>Membagi 180 dengan 3 lalu menulis satuan sebagai per menit (salah 60x.).</p>
+<h4>Kesalahan umum</h4><p>Membagi 180 dengan 3 lalu menulis satuan sebagai per menit (salah 60x).</p>
 </details>
 <details>
 <summary><h3>B. Menghitung</h3></summary>
@@ -1092,7 +1092,7 @@
 <h4>Poin bahasan</h4><p>mu_truk(10) = 2; mu_tot(2) = 2; Bin(n=5, p=0,2).</p>
 <h4>Definisi &amp; notasi</h4><p>Setiap pertanyaan memakai sub-alat yang paling ringkas dan akurat.</p>
 <h4>Rumus &amp; prosedur</h4><p>Selesaikan ketiga pertanyaan secara berurutan.</p>
-<h4>Contoh &amp; latihan</h4><p>(1) P(tidak ada truk 10 menit) = e^{-2} = 0,1353 (13,5%). (2) P(3 kendaraan 2 menit) = e^{-2} * 8/6 = 0,1804 (18,0%). (3) P(&gt;=2 truk | N=5) = 1 - [0,8^5 + 5(0,2)(0,8)^4] = 1 - (0,3277 + 0,4096) = 0,2627 (26,3%.). Latihan: Berapa peluang kendaraan pertama yang datang dalam 1 menit adalah truk? Kunci: P(N(1)&gt;=1) * 0,2 = (1 - e^{-1})(0,2) = 0,1264 (12,6%).</p>
+<h4>Contoh &amp; latihan</h4><p>(1) P(tidak ada truk 10 menit) = e^{-2} = 0,1353 (13,5%). (2) P(3 kendaraan 2 menit) = e^{-2} * 8/6 = 0,1804 (18,0%). (3) P(&gt;=2 truk | N=5) = 1 - [0,8^5 + 5(0,2)(0,8)^4] = 1 - (0,3277 + 0,4096) = 0,2627 (26,3%). Latihan: Berapa peluang kendaraan pertama yang datang dalam 1 menit adalah truk? Kunci: P(N(1)&gt;=1) * 0,2 = (1 - e^{-1})(0,2) = 0,1264 (12,6%).</p>
 <h4>Batas Cakupan</h4><p>Tiga perhitungan terpadu gerbang tol.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Melupakan syarat P(N(1) &gt;= 1) saat ditanya peluang kedatangan pertama adalah truk dalam 1 menit.</p>
@@ -1116,7 +1116,7 @@
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mengenali bahwa bila jam 1 = 30 kendaraan, jam 2 = 60, jam 3 = 90, proses bersifat non-homogen.</p>
 <h4>Poin bahasan</h4><p>Pengamatan per jam idealnya berfluktuasi di sekitar 60 +/- 7,7 (SD = sqrt(60)).</p>
-<h4>Definisi &amp; notasi</h4><p>Fluktuasi 30 sampai 90 (+-30 = +-3,9 SD.) membantah asumsi laju konstan stasioner.</p>
+<h4>Definisi &amp; notasi</h4><p>Fluktuasi 30 sampai 90 (+-30 = +-3,9 SD) membantah asumsi laju konstan stasioner.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan rentang data aktual per jam terhadap 60 +/- 2 * sqrt(60) = [44,5; 75,5].</p>
 <h4>Contoh &amp; latihan</h4><p>Jika ketiga jam mencatat [54, 65, 61]: semuanya jatuh rapi di dalam [44,5; 75,5] -&gt; asumsi Poisson homogen sangat sah. Latihan: Apa tanda bahwa lalu lintas membutuhkan model Poisson non-homogen lambda(t)? Kunci: Saat jumlah kendaraan per jam berubah sistematis (pagi padat, siang sepi, sore padat).</p>
 <h4>Batas Cakupan</h4><p>Uji stasioneritas laju per jam terhadap +/- 2 sqrt(lambda).</p>
@@ -1149,7 +1149,7 @@
 <h4>Poin bahasan</h4><p>lambda_topi = k / T; SE = sqrt(lambda_topi / T) = sqrt(k) / T; CI 95% ≈ lambda_topi +/- 1,96 SE.</p>
 <h4>Definisi &amp; notasi</h4><p>Untuk k kecil (k &lt; 20), pendekatan Normal kurang simetris dan selang eksak Chi-square lebih tepat.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung lambda_topi = 100/4 = 25, SE = 10/4 = 2,5, lalu CI 95% = 25 +/- 1,96(2,5).</p>
-<h4>Contoh &amp; latihan</h4><p>Taksiran: 25/jam; SE = 2,5/jam; CI 95% = [20,1; 29,9] kejadian/jam. Latihan: Jika waktu pengamatan diperpanjang 4x menjadi T = 16 jam (mendapat k = 400), berapa SE dan CI 95% barunya? Kunci: SE = 20/16 = 1,25/jam -&gt; CI 95% = [22,55; 27,45] (menyempit tepat setengahnya.).</p>
+<h4>Contoh &amp; latihan</h4><p>Taksiran: 25/jam; SE = 2,5/jam; CI 95% = [20,1; 29,9] kejadian/jam. Latihan: Jika waktu pengamatan diperpanjang 4x menjadi T = 16 jam (mendapat k = 400), berapa SE dan CI 95% barunya? Kunci: SE = 20/16 = 1,25/jam -&gt; CI 95% = [22,55; 27,45] (menyempit tepat setengahnya).</p>
 <h4>Batas Cakupan</h4><p>Estimator titik dan selang kepercayaan 95% untuk lambda.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 16 menuju pemeriksaan kewajaran di Subbab B. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Membagi sqrt(lambda_topi) dengan k alih-alih T.</p>
@@ -1162,7 +1162,7 @@
 <h4>Poin bahasan</h4><p>Galat relatif 95% = 1,96 / sqrt(k).</p>
 <h4>Definisi &amp; notasi</h4><p>Mengamati 100 kejadian dalam 1 jam memberikan ketelitian relatif sama persis (19,6%) dengan 100 kejadian dalam 1 tahun.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung galat relatif 1,96 / sqrt(k) untuk k = 16, 100, dan 400.</p>
-<h4>Contoh &amp; latihan</h4><p>k=16: galat relatif 49,0% (sangat kasar.). k=100: 19,6%. k=400: 9,8%. Latihan: Berapa banyak kejadian k yang harus diamati agar galat relatif 95% turun menjadi &lt;= 5%? Kunci: 1,96 / sqrt(k) &lt;= 0,05 -&gt; sqrt(k) &gt;= 39,2 -&gt; k &gt;= 1.537 kejadian.</p>
+<h4>Contoh &amp; latihan</h4><p>k=16: galat relatif 49,0% (sangat kasar). k=100: 19,6%. k=400: 9,8%. Latihan: Berapa banyak kejadian k yang harus diamati agar galat relatif 95% turun menjadi &lt;= 5%? Kunci: 1,96 / sqrt(k) &lt;= 0,05 -&gt; sqrt(k) &gt;= 39,2 -&gt; k &gt;= 1.537 kejadian.</p>
 <h4>Batas Cakupan</h4><p>Hukum galat relatif 1,96 / sqrt(k).</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Memakai T kecil dan k = 4 lalu berharap CI Normal akurat.</p>
@@ -1201,7 +1201,7 @@
 <h4>Poin bahasan</h4><p>lambda_topi = (k_1 + k_2) / (T_1 + T_2).</p>
 <h4>Definisi &amp; notasi</h4><p>Estimator gabungan otomatis memberi bobot lebih besar pada sesi pengamatan yang lebih lama.</p>
 <h4>Rumus &amp; prosedur</h4><p>Jumlahkan k dan T dari kedua sesi lalu hitung SE.</p>
-<h4>Contoh &amp; latihan</h4><p>k_tot = 48, T_tot = 5 jam -&gt; lambda_topi = 48 / 5 = 9,6/jam; SE = sqrt(48) / 5 = 6,93 / 5 = 1,39/jam; CI 95% = [6,88; 12,32]/jam. Latihan: Hitung jika sesi pertama T=1 jam (k=2) dan sesi kedua T=9 jam (k=90): mengapa rata-rata biasa (2+10)/2=6 salah? Kunci: Karena sesi 9 jam membawa informasi 9x lebih banyak (nilai benar 92/10 = 9,2/jam.).</p>
+<h4>Contoh &amp; latihan</h4><p>k_tot = 48, T_tot = 5 jam -&gt; lambda_topi = 48 / 5 = 9,6/jam; SE = sqrt(48) / 5 = 6,93 / 5 = 1,39/jam; CI 95% = [6,88; 12,32]/jam. Latihan: Hitung jika sesi pertama T=1 jam (k=2) dan sesi kedua T=9 jam (k=90): mengapa rata-rata biasa (2+10)/2=6 salah? Kunci: Karena sesi 9 jam membawa informasi 9x lebih banyak (nilai benar 92/10 = 9,2/jam).</p>
 <h4>Batas Cakupan</h4><p>Penggabungan bobot tepat beberapa sesi pengamatan.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan selang antar kejadian di Subbab F. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Merata-ratakan laju sesi pendek dan sesi panjang dengan bobot sama.</p>
@@ -1245,10 +1245,10 @@
 <h4>Poin bahasan</h4><p>Rasio buffer = (c - mu) / mu = z / sqrt(mu).</p>
 <h4>Definisi &amp; notasi</h4><p>Saat beban rata-rata naik 4x (16 ke 64), buffer tambahan hanya naik 2x (7 ke 14).</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan persen buffer untuk mu = 16 vs mu = 64 pada target 95%.</p>
-<h4>Contoh &amp; latihan</h4><p>mu = 16: buffer 6,58 (41,1% di atas rata-rata.). mu = 64: buffer 13,16 (hanya 20,6% di atas rata-rata.). Latihan: Berapa buffer persen pada mu = 400 untuk target 95%? Kunci: 1,645 / 20 = 8,2% saja.</p>
+<h4>Contoh &amp; latihan</h4><p>mu = 16: buffer 6,58 (41,1% di atas rata-rata). mu = 64: buffer 13,16 (hanya 20,6% di atas rata-rata). Latihan: Berapa buffer persen pada mu = 400 untuk target 95%? Kunci: 1,645 / 20 = 8,2% saja.</p>
 <h4>Batas Cakupan</h4><p>Bukti matematis skala ekonomis pooling kapasitas.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 5.3.</p>
-<h4>Kesalahan umum</h4><p>Menambahkan buffer tetap 40% pada pusat layanan besar mu = 400 (pemborosan besar.).</p>
+<h4>Kesalahan umum</h4><p>Menambahkan buffer tetap 40% pada pusat layanan besar mu = 400 (pemborosan besar).</p>
 </details>
 <details>
 <summary><h3>C. Menyimpulkan</h3></summary>
@@ -1258,7 +1258,7 @@
 <h4>Poin bahasan</h4><p>Pada mu = 16: dari 95% (23) ke 99% (26) butuh +3 unit (+13% kapasitas) untuk memangkas risiko 4 poin persen.</p>
 <h4>Definisi &amp; notasi</h4><p>Mengejar 99,9% (z = 3,09) membutuhkan lonjakan biaya kapasitas yang jauh lebih mahal.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan tambahan unit dari 90% -&gt; 95% -&gt; 99% -&gt; 99,9% pada mu = 16.</p>
-<h4>Contoh &amp; latihan</h4><p>90% (z=1,28): 22 unit. 95%: 23 unit (+1). 99%: 26 unit (+3). 99,9%: 29 unit (+3 lagi.). Latihan: Berapa persen risiko kelebihan beban yang dipangkas dari 95% ke 99%? Kunci: Dari 5% turun ke 1% (turun 80% secara relatif.).</p>
+<h4>Contoh &amp; latihan</h4><p>90% (z=1,28): 22 unit. 95%: 23 unit (+1). 99%: 26 unit (+3). 99,9%: 29 unit (+3 lagi). Latihan: Berapa persen risiko kelebihan beban yang dipangkas dari 95% ke 99%? Kunci: Dari 5% turun ke 1% (turun 80% secara relatif).</p>
 <h4>Batas Cakupan</h4><p>Analisis biaya marjinal tingkat layanan.</p>
 <h4>Keterkaitan</h4><p>Menuju pencatatan hasil di Subbab D. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Menetapkan target 99,99% secara sepihak tanpa menghitung lonjakan biaya buffer.</p>
@@ -1271,7 +1271,7 @@
 <h4>Poin bahasan</h4><p>Kolom: Tingkat Layanan | z | c = ceil(mu + z sqrt(mu)) | Buffer %.</p>
 <h4>Definisi &amp; notasi</h4><p>Menyajikan beberapa tingkat sekaligus memudahkan manajemen memilih sesuai anggaran.</p>
 <h4>Rumus &amp; prosedur</h4><p>Isi keempat baris untuk mu = 16.</p>
-<h4>Contoh &amp; latihan</h4><p>90%: 22 (37,5%). 95%: 23 (43,8%). 99%: 26 (62,5%). 99,9%: 29 (81,3%). Latihan: Jika anggaran hanya cukup untuk 24 unit, di antara target layanan mana kinerja aktual berada? Kunci: Di antara 95% dan 99% (sekitar 97,7%, karena Z = 2,0.).</p>
+<h4>Contoh &amp; latihan</h4><p>90%: 22 (37,5%). 95%: 23 (43,8%). 99%: 26 (62,5%). 99,9%: 29 (81,3%). Latihan: Jika anggaran hanya cukup untuk 24 unit, di antara target layanan mana kinerja aktual berada? Kunci: Di antara 95% dan 99% (sekitar 97,7%, karena Z = 2,0).</p>
 <h4>Batas Cakupan</h4><p>Tabel rekomendasi kapasitas bertingkat.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan selang antar kejadian di Subbab E. Sumber: Ross (2023), Ch. 5.3.</p>
 <h4>Kesalahan umum</h4><p>Melaporkan hanya satu opsi kapasitas tanpa membandingkan trade-off biayanya.</p>
@@ -1305,7 +1305,7 @@
 <h4>Contoh &amp; latihan</h4><p>lambda_tot = 30,0/jam; SE = sqrt(150)/5 = 2,45/jam; CI 95% = [25,2; 34,8]/jam. Laju reguler = 24/jam; laju kilat = 6/jam (rata-rata 1 surat kilat setiap 10 menit). Latihan: Hitung peluang tidak ada surat kilat dalam 20 menit (1/3 jam). Kunci: mu = 6/3 = 2 -&gt; e^{-2} = 13,5%.</p>
 <h4>Batas Cakupan</h4><p>Ekstraksi, uji stasioneritas, dan penapisan data kantor pos.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 18 menuju perhitungan lengkap di Subbab B. Sumber: Ross (2023), Ch. 5.3.</p>
-<h4>Kesalahan umum</h4><p>Langsung melanjutkan analisis tanpa memeriksa kelayakan fluktuasi [26.34] terhadap CI [19.41].</p>
+<h4>Kesalahan umum</h4><p>Langsung melanjutkan analisis tanpa memeriksa kelayakan fluktuasi [26–34] terhadap CI [19–41].</p>
 </details>
 <details>
 <summary><h3>B. Menghitung</h3></summary>
@@ -1341,7 +1341,7 @@
 <h4>Poin bahasan</h4><p>Lima elemen wajib laporan kasus.</p>
 <h4>Definisi &amp; notasi</h4><p>Laporan mencantumkan batasan bahwa model belum mengukur waktu tunggu antrean menit-ke-menit.</p>
 <h4>Rumus &amp; prosedur</h4><p>Rangkai seluruh hasil Subbab A sampai C dalam Bahasa Indonesia baku.</p>
-<h4>Contoh &amp; latihan</h4><p>Laporan: 'Dari 150 surat dalam 5 jam (fluktuasi [26.34] lolos uji stasioneritas [19.41]), diperoleh lambda_tot = 30,0/jam (CI 95%: [25,2; 34,8]/jam), terbagi menjadi reguler 24/jam dan kilat 6/jam. Kapasitas 95% membutuhkan 40 surat/jam menurut hampiran Normal ceil (39 menurut Poisson eksak; 45 pada batas atas CI). Direkomendasikan kapasitas dasar 40 surat/jam dengan dukungan fleksibel ke 45-49 pada jam sibuk serta jalur prioritas untuk surat kilat.' Latihan: Sebutkan 1 data tambahan yang perlu direkam bulan depan. Kunci: Waktu antar-kedatangan tepat per surat untuk menghitung CV dan memastikan CV ≈ 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Laporan: 'Dari 150 surat dalam 5 jam (fluktuasi [26–34] lolos uji stasioneritas [19–41]), diperoleh lambda_tot = 30,0/jam (CI 95%: [25,2; 34,8]/jam), terbagi menjadi reguler 24/jam dan kilat 6/jam. Kapasitas 95% membutuhkan 40 surat/jam menurut hampiran Normal ceil (39 menurut Poisson eksak; 45 pada batas atas CI). Direkomendasikan kapasitas dasar 40 surat/jam dengan dukungan fleksibel ke 45-49 pada jam sibuk serta jalur prioritas untuk surat kilat.' Latihan: Sebutkan 1 data tambahan yang perlu direkam bulan depan. Kunci: Waktu antar-kedatangan tepat per surat untuk menghitung CV dan memastikan CV ≈ 1.</p>
 <h4>Batas Cakupan</h4><p>Laporan akhir kajian kasus Buku 26.</p>
 <h4>Keterkaitan</h4><p>Menutup dengan rangkuman akhir Buku 26 di Subbab E. Sumber: Ross (2023), Ch. 5.3 &amp; 7.1.</p>
 <h4>Kesalahan umum</h4><p>Menghilangkan catatan rencana uji lanjutan CV selang antar-surat.</p>
@@ -1351,7 +1351,7 @@
 <p><strong>Catatan:</strong> Merangkum seluruh rangkaian Buku 26 (aksioma Poisson, penambahan bebas, Eksponensial, Erlang-k, superposition, thinning, perpanjangan, dan kajian pos).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca memiliki peta utuh proses waktu kontinu sebelum melangkah ke Buku 27 (Proses Percabangan).</p>
-<h4>Poin bahasan</h4><p>Lima rumus inti: P(k)=e^{-mu}mu^k/k.; T~Exp(lambda); S_k~Erlang(k,lambda); CV_perpanjangan; E[R]/E[T].</p>
+<h4>Poin bahasan</h4><p>Lima rumus inti: P(k)=e^{-mu}mu^k / k!; T~Exp(lambda); S_k~Erlang(k,lambda); CV_perpanjangan; E[R]/E[T].</p>
 <h4>Definisi &amp; notasi</h4><p>Buku 26 menuntaskan proses hitung kedatangan waktu kontinu; Buku 27 kembali ke generasi diskret pada proses percabangan Galton-Watson.</p>
 <h4>Rumus &amp; prosedur</h4><p>Arsipkan peta perbandingan Poisson vs Perpanjangan (Bab 11D) sebagai rujukan utama.</p>
 <h4>Contoh &amp; latihan</h4><p>Ringkasan akhir Buku 26: Poisson dicirikan CV = 1 dan sifat tak bermemori; tertutup terhadap superposition dan thinning; bila CV != 1 gunakan proses perpanjangan dengan koreksi (CV^2 - 1)/2 dan renewal reward E[R]/E[T]. Latihan: Sebutkan perbedaan utama objek yang dimodelkan di Buku 26 vs Buku 27. Kunci: Buku 26 memodelkan kedatangan kejadian seiring waktu t, sedangkan Buku 27 memodelkan jumlah keturunan per generasi n.</p>
