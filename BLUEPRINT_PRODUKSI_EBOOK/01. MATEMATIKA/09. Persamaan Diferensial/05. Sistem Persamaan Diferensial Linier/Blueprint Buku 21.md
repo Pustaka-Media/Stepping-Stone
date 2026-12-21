@@ -57,7 +57,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sistem osilator harmonik x' = v, v' = -ω²x memiliki matriks A = [[0, 1], [-ω², 0]] dengan ω > 0 dan vektor keadaan X = [x, v]^T (Hirsch, Smale, & Devaney, 2012). Fungsi energi E(t) = v(t)² + ω²x(t)² bernilai konstan terhadap waktu.</p>
+  <p>Sistem osilator harmonik x' = v, v' = -ω²x memiliki matriks A = [[0, 1], [-ω², 0]] dengan ω > 0 dan vektor keadaan X = [x, v]^T (Hirsch, Smale, & Devaney, 2012). Fungsi energi E(t) = (1/2)v(t)² + (1/2)ω²x(t)² bernilai konstan terhadap waktu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tuliskan dE/dt = 2v·v' + 2ω²x·x' = 2v(-ω²x) + 2ω²xv = 0. 2) Simpulkan E(t) = E(0). 3) Tentukan batas atas ||X(t)||² dalam fungsi E(0) dan ω.</p>
@@ -2927,7 +2927,7 @@
   <p>1) Susun tabel Routh dalam fungsi dua parameter (a, b). 2) Tuliskan tiap syarat positif. 3) Sederhanakan irisan menjadi batas b sebagai fungsi a.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk λ³ + aλ² + bλ + 6 = 0 dengan a > 0, b > 0: syarat Routh tunggal adalah ab > 6, yakni daerah di atas hiperbola b = 6/a di kuadran I. Jika spesifikasi menuntut margin Re(λ) < -1, pergeseran s = λ - 1 menghasilkan batas baru yang jauh lebih ketat. Latihan: tentukan syarat (a, b) agar λ³ + 4λ² + aλ + b = 0 stabil asimptotik.</p>
+  <p>Untuk λ³ + aλ² + bλ + 6 = 0 dengan a > 0, b > 0: syarat Routh tunggal adalah ab > 6, yakni daerah di atas hiperbola b = 6/a di kuadran I. Jika spesifikasi menuntut margin Re(λ) < -1, pergeseran λ = s - 1 (ekuivalen dengan s = λ + 1) menghasilkan batas baru yang jauh lebih ketat. Latihan: tentukan syarat (a, b) agar λ³ + 4λ² + aλ + b = 0 stabil asimptotik.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mencakup optimasi konveks LMI (Linear Matrix Inequalities).</p>
@@ -3078,7 +3078,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjalankan uji Routh standar serta uji pergeseran s = λ - 0,5 untuk memperoleh daerah kerja yang sah.</p>
+  <p>Menjalankan uji Routh standar serta uji pergeseran λ = s - 0,5 (ekuivalen dengan s = λ + 0,5) untuk memperoleh daerah kerja yang sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
