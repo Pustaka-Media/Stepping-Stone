@@ -69,7 +69,7 @@
   <ul>
     <li>Alarm palsu (false positive) pada uji mutu, keamanan siber, dan skrining klinis</li>
     <li>Deteksi terlewat (false negative) pada evaluasi obat penyelamat nyawa dan uji struktural</li>
-    <li>Fungsi kerugian sederhana L(α,β) = c₁·π₀·α + c₂·π₁·β</li>
+    <li>Fungsi kerugian linier ilustratif (pengantar keputusan, bukan rumus eksplisit ICH E9): L(α,β) = c₁·π₀·α + c₂·π₁·β</li>
     <li>Peran etika dan standar profesi dalam memilih batas galat (ICH E9, 1998)</li>
     <li>Perbedaan beban pembuktian antara uji konfirmatori dan uji eksploratori</li>
   </ul>
@@ -2150,7 +2150,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Mulai dari n kandidat. 2) Cari c terkecil yang menjaga α ≤ 0,05. 3) Cek nilai β pada c tersebut; jika β > 0,10, naikkan n dan ulangi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: Menaikkan sampel dari n = 15 ke n = 45 dengan batas terima c = 4 (tolak jika cacat ≥ 5) menghasilkan α = 0,0729 dan β = 0,0382 — daya deteksi lot buruk melonjak dari 0,6020 menjadi 0,9618 (> 95%!) sambil tetap menjaga risiko produsen di bawah 7%. Latihan: Cari nilai c terbaik pada n = 45 agar α ≤ 0,05 dan sebutkan nilai β barunya.</p>
+  <p>Contoh kasus: Menaikkan sampel dari n = 15 ke n = 45 dengan batas terima c = 5 (tolak jika cacat ≥ 6) menghasilkan α = 0,0239 (≤ 0,05) dan β = 0,0902 (≤ 0,10) — daya deteksi lot buruk melonjak dari 0,6020 menjadi 0,9098 (> 90%) sekaligus memenuhi kedua target risiko produsen dan konsumen secara simultan. Latihan: Bandingkan risiko α dan β bila n tetap 45 tetapi batas terima diturunkan ke c = 4.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada rencana sampling tunggal (single sampling); sampling ganda atau sekuensial tidak dihitung di sini.</p>
   <h4>Keterkaitan</h4>
@@ -2178,7 +2178,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tetapkan prevalensi lot buruk π_buruk historis. 2) Hitung E[TC] untuk rencana lama (n = 15) dan rencana baru (n = 45). 3) Bandingkan penghematan bersih per 100 lot.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Bila π_buruk = 0,10, C_lolos = Rp50.000.000, C_tolak = Rp10.000.000, dan c_uji = Rp50.000/unit: rencana lama (n=15) punya E[TC] = Rp750.000 + 0,10×0,398×50jt + 0,90×0,036×10jt = Rp3.064.000/lot. Rencana baru (n=45, c=4) punya E[TC] = Rp2.250.000 + 0,10×0,047×50jt + 0,90×0,070×10jt = Rp3.115.000/lot — selisih tipis namun menghindari risiko besar; bila C_lolos = Rp100 jt, rencana baru menghemat jutaan per lot! Latihan: Hitung E[TC] kedua rencana bila C_lolos = Rp100.000.000.</p>
+  <p>Contoh: Bila π_buruk = 0,10, C_lolos = Rp50.000.000, C_tolak = Rp10.000.000, dan c_uji = Rp50.000/unit: rencana lama (n=15, c=2; α=0,0362, β=0,3980) punya E[TC] = Rp750.000 + 0,10×0,3980×Rp50.000.000 + 0,90×0,0362×Rp10.000.000 = Rp3.065.800/lot. Rencana baru (n=45, c=5; α=0,0239, β=0,0902) punya E[TC] = Rp2.250.000 + 0,10×0,0902×Rp50.000.000 + 0,90×0,0239×Rp10.000.000 = Rp2.916.100/lot — langsung menghemat Rp149.700/lot sekaligus menekan risiko lot cacat lolos secara drastis! Latihan: Hitung E[TC] kedua rencana bila C_lolos = Rp100.000.000.</p>
   <h4>Batas Cakupan</h4>
   <p>Perhitungan menyederhanakan biaya kerusakan reputasi jangka panjang menjadi satu angka dolar/rupiah tetap.</p>
   <h4>Keterkaitan</h4>
@@ -2206,7 +2206,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Evaluasi L(p) untuk rentang p dari 0,05 hingga 0,30. 2) Cari nilai p tempat kurva OC memotong garis horizontal 0,50. 3) Laporkan p_IQL sebagai ukuran ketajaman inspeksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada n = 15, c = 2, p_IQL ≈ 0,175 (lot dengan cacat 17,5% masih punya peluang 50:50 lolos tanpa terdeteksi!). Pada n = 45, c = 4, titik p_IQL bergeser turun ke sekitar 0,104 — kurva jauh lebih tajam memisahkan lot baik dan buruk. Latihan: Taksir p_IQL jika inspeksi hanya memakai n = 10, c = 1.</p>
+  <p>Contoh: Pada n = 15, c = 2, p_IQL ≈ 0,175 (lot dengan cacat 17,5% masih punya peluang 50:50 lolos tanpa terdeteksi!). Pada n = 45, c = 5, titik p_IQL bergeser turun ke sekitar 0,125 (dan pada n = 15, c = 2 tepatnya 0,174) — kurva jauh lebih tajam memisahkan lot baik dan buruk. Latihan: Taksir p_IQL jika inspeksi hanya memakai n = 10, c = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk lot berukuran sangat kecil (N < 100), gunakan distribusi hipergeometrik exact alih-alih binomial.</p>
   <h4>Keterkaitan</h4>
