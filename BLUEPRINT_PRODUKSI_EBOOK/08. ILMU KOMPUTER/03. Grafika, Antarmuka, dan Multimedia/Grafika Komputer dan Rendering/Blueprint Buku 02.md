@@ -537,7 +537,7 @@
   <p>$\mathrm{SLERP}(q_1,q_2,t)=\frac{\sin((1-t)\Omega)}{\sin\Omega}q_1+\frac{\sin(t\Omega)}{\sin\Omega}q_2$; fallback NLERP bila $\Omega<10^{-3}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $q_1=(1,0,0,0)$ dan $q_2=(0{,}7071,0,0,0{,}7071)$ pada $t=0{,}5$: $\Omega=45^\circ$, hasil $\mathrm{SLERP}=(0{,}9239,0,0,0{,}3827)$ yang setara rotasi tepat $22{,}5^\circ$ sumbu Z.</p>
+  <p>Untuk $q_1=(1,0,0,0)$ dan $q_2=(0{,}7071,0,0,0{,}7071)$ pada $t=0{,}5$: $\Omega=45^\circ$, hasil $\mathrm{SLERP}=(0{,}9239,0,0,0{,}3827)$ yang setara rotasi tepat $45^\circ$ sumbu Z (dengan setengah-sudut $\theta/2 = 22{,}5^\circ$).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada rumus konversi dan interpolasi dasar; blending skeletal multi-bone dibahas di cabang Animasi 3D.</p>
@@ -1330,7 +1330,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Definisi determinan 2D $E_{ab}(P)=(P_x-a_x)(b_y-a_y)-(P_y-a_y)(b_x-a_x)$.</li>
+    <li>Definisi determinan 2D $E_{ab}(P)=(b_x-a_x)(P_y-a_y)-(b_y-a_y)(P_x-a_x)$.</li>
     <li>Hubungan tanda $E$ dengan orientasi CCW/CW segitiga.</li>
     <li>Keunggulan paralelisme SIMD/GPU dibanding scanline klasik.</li>
   </ul>
@@ -1958,7 +1958,7 @@
   <p>Susun indeks segitiga secara lokalitas spasial (mis. algoritma Forsyth/Tipsify) sebelum diunggah ke GPU.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada mesh $10.000$ segitiga dengan urutan acak ($	ext{ACMR}\approx 2{,}8$), VS dijalankan $28.000$ kali. Setelah pengurutan ulang ($	ext{ACMR}\approx 0{,}65$), VS hanya dijalankan $6.500$ kali ($4{,}3\times$ lebih cepat).</p>
+  <p>Pada mesh $10.000$ segitiga dengan urutan acak ($\text{ACMR}\approx 2{,}8$), VS dijalankan $28.000$ kali. Setelah pengurutan ulang ($\text{ACMR}\approx 0{,}65$), VS hanya dijalankan $6.500$ kali ($4{,}3\times$ lebih cepat).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membahas prinsip cache vertex; detail algoritma pengurutan ulang indeks dibahas di Subbab 15.B.</p>
@@ -2468,7 +2468,7 @@
   <p>Perhatikan apakah transformasi model mengandung skala negatif ($\det(M_3)<0$), yang membalik orientasi segitiga.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada bola padat tertutup berisi $2.000$ segitiga, back-face culling langsung membuang sekitar $1.000$ segitiga ($pprox 50\%$) sebelum tahap rasterisasi.</p>
+  <p>Pada bola padat tertutup berisi $2.000$ segitiga, back-face culling langsung membuang sekitar $1.000$ segitiga ($\approx 50\%$) sebelum tahap rasterisasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada culling sisi belakang; two-sided shading normal flip dibahas di Buku 05.</p>
