@@ -1293,7 +1293,7 @@
   <p>Gunakan asumsi E[X] = 0 (hilangkan suku it) dan E[X²] = 1 (suku −t²/2); pangkatkan n lalu ambil limit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada lempar koin simetris ±1, φ(t) = cos(t). Substitusi t/√n memberi [cos(t/√n)]^n ≈ [1 − t²/(2n)]^n. Pada n = 20 dan t = 1: cos(1/√20)^{20} ≈ 0,6028 vs. e^{−0,5} ≈ 0,6065! Latihan: hitung untuk n = 100 dan t = 1.</p>
+  <p>Contoh: pada lempar koin simetris ±1, φ(t) = cos(t). Substitusi t/√n memberi [cos(t/√n)]^n ≈ [1 − t²/(2n)]^n. Pada n = 20 dan t = 1: (1 − 1/40)^{20} ≈ 0,6027, cos(1/√20)^{20} ≈ 0,6040, vs. e^{−0,5} ≈ 0,6065! Latihan: hitung untuk n = 100 dan t = 1.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sketsa bukti elegan; pembahasan aplikasi CLT penuh ada di Buku 20.</p>
@@ -1929,7 +1929,7 @@
   <p>Tanyakan apakah fungsi g(x) = x atau x² terbatas; jika tidak, periksa ekor distribusi terlebih dahulu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada distribusi X_n = 100n (peluang 1/n) dan 0 (1 − 1/n), X_n →^d 0 dan →^P 0, tetapi E[X_n] = 100 selamanya! Latihan: hitung E[X_n] untuk X_n = n² (peluang 1/n) yang tetap →^d 0.</p>
+  <p>Contoh: pada distribusi X_n = 100n (peluang 1/n) dan 0 (1 − 1/n), X_n →^d 0 dan →^P 0, tetapi E[X_n] = 100 selamanya! Latihan: hitung E[X_n] untuk X_n = n² (peluang 1/n) dan 0 (peluang 1 − 1/n) yang tetap →^d 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Peringatan bagi pemakai Portmanteau Bab 2E.</p>
@@ -2186,7 +2186,7 @@
   <p>Aplikasi berurutan CMT dulu baru Slutsky.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Z_n² →^d χ²₁ ⇒ 2Z_n² + Y_n →^d 2χ²₁ + 4.</p>
+  <p>Z_n² →^d χ²₁ dengan Y_n →^P 4 ⇒ 2Z_n² + Y_n →^d 2χ²₁ + 4.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Sederhanakan tiap suku kontinu terlebih dahulu (CMT); lalu ganti setiap suku yang menuju konstanta (Slutsky).</p>
