@@ -197,7 +197,7 @@
   <h4>Poin bahasan</h4><ul><li>Konstruksi kopling maksimal antara Bernoulli(p) dan Pois(p) melalui peubah seragam U ~ U(0,1).</li><li>Perhitungan eksak P(I ≠ J) = p(1 − e^(−p)) ≤ p².</li><li>Penggunaan subaditivitas: P(ΣIᵢ ≠ ΣJᵢ) ≤ ΣP(Iᵢ ≠ Jᵢ).</li></ul>
   <h4>Definisi &amp; notasi</h4><p>I = 1 jika U &gt; 1−p, 0 jika sebaliknya; J = k jika F_Pois(k−1) &lt; U ≤ F_Pois(k); P(I ≠ J) = ½ Σ|p_I(k) − p_J(k)|.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah bukti: (1) periksa 1 − p ≤ e^(−p) untuk semua p ≥ 0; (2) tunjukkan pada selang U ∈ (1−p, e^(−p)] nilai I = 1 tetapi J = 0, serta pada U &gt; e^(−p)+pe^(−p) nilai J ≥ 2 tetapi I = 1; (3) total panjang daerah ketidaksamaan tepat p(1 − e^(−p)) ≤ p²; (4) jumlahkan n pasang independen.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk p = 0,02, e^(−0,02) ≈ 0,980199. Panjang selang I ≠ J adalah 0,02 × (1 − 0,980199) ≈ 0,000396, sedikit di bawah batas atas p² = 0,000400. Untuk n = 100, jumlahnya 0,039602 ≤ 0,040000. Latihan: hitung P(I ≠ J) eksak untuk p = 0,10 dan bandingkan dengan p².</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk p = 0,02, e^(−0,02) ≈ 0,980199. Panjang selang I ≠ J adalah 0,02 × (1 − 0,980199) ≈ 0,000396, sedikit di bawah batas atas p² = 0,000400. Untuk n = 100, jumlahnya 0,039603 ≤ 0,040000. Latihan: hitung P(I ≠ J) eksak untuk p = 0,10 dan bandingkan dengan p².</p>
   <h4>Batas Cakupan</h4><p>Hanya memakai kopling independen antarpasang; kopling bersyarat untuk peubah dependen tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Bab 3.A, Bab 3.C (generalisasi pᵢ berbeda). Sumber: Ross (2019/2023) §8.6; Grimmett &amp; Stirzaker (2020) §4.12.</p>
   <h4>Kesalahan umum</h4><p>Mengira P(ΣIᵢ ≠ ΣJᵢ) sama dengan d_TV; menurut lemma kopling, d_TV ≤ P(ΣIᵢ ≠ ΣJᵢ) (pertidaksamaan satu arah).</p>
@@ -621,7 +621,7 @@
   <p><strong>Catatan:</strong> Mengonvolusi hasil segitiga Bab 9.A dengan satu peubah U(0, 1) lagi untuk membentuk kurva lonceng kuadratik sepotong-sepotong.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menurunkan dan mengevaluasi tiga cabang PDF Irwin-Hall untuk n = 3 pada [0, 3].</p>
-  <h4>Poin bahasan</h4><ul><li>Cabang 1 (0 ≤ z ≤ 1): f₃(z) = z²/2.</li><li>Cabang 2 (1 &lt; z ≤ 2): f₃(z) = (3 − 2(z − 1,5)²)/2 = −z² + 3z − 3/2.</li><li>Cabang 3 (2 &lt; z ≤ 3): f₃(z) = (3 − z)²/2.</li></ul>
+  <h4>Poin bahasan</h4><ul><li>Cabang 1 (0 ≤ z ≤ 1): f₃(z) = z²/2.</li><li>Cabang 2 (1 &lt; z ≤ 2): f₃(z) = 3/4 − (z − 1,5)² = −z² + 3z − 3/2.</li><li>Cabang 3 (2 &lt; z ≤ 3): f₃(z) = (3 − z)²/2.</li></ul>
   <h4>Definisi &amp; notasi</h4><p>S₃ = U₁ + U₂ + U₃; dukungan [0, 3]; E[S₃] = 1,5; Var(S₃) = 3/12 = 0,25; σ = 0,5.</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah evaluasi: (1) bagi [0, 3] menjadi tiga interval satuan; (2) periksa titik sambung z = 1 dan z = 2 (nilai f₃(1) = f₃(2) = 0,5); (3) cek puncak di z = 1,5 (f₃(1,5) = 0,75).</p>
   <h4>Contoh &amp; latihan</h4><p>Peluang P(S₃ ≤ 1) = ∫_0^1 (z²/2) dz = 1/6 ≈ 0,166667. Secara simetris P(S₃ ≥ 2) = 1/6, sehingga P(1 ≤ S₃ ≤ 2) = 4/6 ≈ 0,666667. Bandingkan dengan hampiran normal N(1,5; 0,25): P(1 ≤ Z ≤ 2) = P(|N| ≤ 1) ≈ 0,6827 (selisih hanya 0,016!). Latihan: buktikan f₃'(z) kontinu di z = 1 dan z = 2.</p>
