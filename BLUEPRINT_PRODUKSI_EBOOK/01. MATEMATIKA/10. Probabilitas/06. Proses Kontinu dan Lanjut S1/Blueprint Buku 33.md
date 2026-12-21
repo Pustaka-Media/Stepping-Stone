@@ -34,13 +34,15 @@
 <ul>
 <li>Papoulis, A., &amp; Pillai, S. U. (2002). <em>Probability, Random Variables, and Stochastic Processes</em> (4th ed.). McGraw-Hill. https://archive.org/details/probabilityrando0000unse_d0h8</li>
 <li>Grimmett, G. R., &amp; Stirzaker, D. R. (2020). <em>Probability and Random Processes</em> (4th ed.). Oxford University Press. https://www.semanticscholar.org/paper/Probability-and-random-processes-Grimmett-Stirzaker/2643a234e7bbe9e9a104a4e7f4dd9a13a68893c5</li>
-<li>Ross, S. M. (2019). <em>Introduction to Probability Models</em> (12th ed.). Academic Press / Elsevier. https://dokumen.pub/introduction-to-probability-models-12nbsped-0128143460-9780128143469.html</li>
+<li>Ross, S. M. (2019). <em>Introduction to Probability Models</em> (12th ed.). Academic Press / Elsevier. https://www.sciencedirect.com/book/9780128143469/introduction-to-probability-models</li>
+<li>Brockwell, P. J., &amp; Davis, R. A. (2016). <em>Introduction to Time Series and Forecasting</em> (3rd ed.). Springer. https://doi.org/10.1007/978-3-319-29854-2</li>
+<li>Kay, S. M. (1988). <em>Modern Spectral Estimation: Theory and Application</em>. Prentice Hall (ISBN 0-13-598582-X). https://www.dsprelated.com/books/259.php</li>
 <li>Resnick, S. I. (2005). <em>Adventures in Stochastic Processes</em> (4th printing). Birkhäuser. https://www.cmat.edu.uy/~mordecki/digital-library/Resnick%20-%202005%20-%20Adventures%20in%20Stochastic%20Processes%20-%20Birkhauser%20(4th%20Printing).pdf</li>
 </ul>
 
 <details>
 <summary><h2>Bab 1: Proses Stokastik Orde Dua dan Ruang $L^2$</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 1 adalah Proses Stokastik Orde Dua dan Ruang $L^2$, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 1 adalah Proses Stokastik Orde Dua dan Ruang $L^2$ — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Proses Stokastik dan Fungsi Realisasi</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Proses Stokastik dan Fungsi Realisasi dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -115,7 +117,7 @@
 
 <details>
 <summary><h2>Bab 2: Fungsi Rata-Rata, Autokorelasi, dan Autokovariansi</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 2 adalah Fungsi Rata-Rata, Autokorelasi, dan Autokovariansi, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 2 adalah Fungsi Rata-Rata, Autokorelasi, dan Autokovariansi — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Fungsi Rata-Rata $\mu_X(t)$ dan Interpretasi Ansambel</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Fungsi Rata-Rata $\mu_X(t)$ dan Interpretasi Ansambel dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -204,7 +206,7 @@
 
 <details>
 <summary><h2>Bab 3: Stasioneritas Kuat (Strict-Sense Stationary / SSS)</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 3 adalah Stasioneritas Kuat (Strict-Sense Stationary / SSS), mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 3 adalah Stasioneritas Kuat (Strict-Sense Stationary / SSS) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Invariansi Distribusi Bersama terhadap Pergeseran Waktu</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Invariansi Distribusi Bersama terhadap Pergeseran Waktu dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -269,7 +271,7 @@
   <h4>Poin bahasan</h4><p>Bangun proses dengan struktur ketergantungan yang bergantung pada paritas waktu; bandingkan hukum berurutan pada pasangan genap-ganjil dan ganjil-genap, meskipun marginalnya seragam.</p>
   <h4>Definisi &amp; notasi</h4><p>Ambil pasangan peubah acak $(Z,W)$ dengan marginal sama tetapi hukum gabungannya tidak invariant terhadap pertukaran koordinat; tetapkan $X_{2m}=Z$ dan $X_{2m+1}=W$ untuk $m\in\mathbb Z$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk setiap $t$, $\mathcal L(X_t)$ sama dengan marginal $Z$ dan $W$; namun hukum $(X_0,X_1)=\mathcal L(Z,W)$ berbeda dari $(X_1,X_2)=\mathcal L(W,Z)$, sehingga syarat SSS gagal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pilih pasangan Bernoulli dengan $P(Z=1)=P(W=1)=1/2$, tetapi $P(Z=1,W=1)=1/4$ dan $P(Z=1,W=0)=1/2$; verifikasi bahwa hukum pasangan tidak simetris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pilih $(Z,W)$ pada $\{0,1,2\}^2$ bermarginal seragam $1/3$ namun tak simetris: $P(Z=0,W=1)=P(Z=1,W=2)=P(Z=2,W=0)=1/3$ (selainnya $0$), sehingga $P(X_0=0,X_1=1)=1/3 \neq P(X_1=0,X_2=1)=0$.</p>
   <h4>Batas Cakupan</h4><p>Contoh ini hanya menunjukkan kegagalan SSS meskipun marginal konstan; tidak dimaksudkan sebagai model empiris, proses Gaussian, atau pembahasan estimasi ketergantungan.</p>
   <h4>Keterkaitan</h4><p>Konstruksi tersebut menegaskan Subbab A dan C: invariansi marginal perlu tetapi tidak cukup, sebab pergeseran waktu juga harus mempertahankan seluruh hukum gabungan.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap marginal yang sama pada semua waktu sebagai bukti SSS; periksa pula pasangan dan vektor berdimensi lebih tinggi, serta hindari mengasumsikan hukum gabungan simetris.</p>
@@ -279,7 +281,7 @@
 
 <details>
 <summary><h2>Bab 4: Stasioneritas Lemah (Wide-Sense Stationary / WSS)</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 4 adalah Stasioneritas Lemah (Wide-Sense Stationary / WSS), mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 4 adalah Stasioneritas Lemah (Wide-Sense Stationary / WSS) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi WSS: Rata-Rata Konstan dan Autokorelasi Bergantung Lag</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi WSS: Rata-Rata Konstan dan Autokorelasi Bergantung Lag dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -354,7 +356,7 @@
 
 <details>
 <summary><h2>Bab 5: Sifat Aljabar dan Geometris Fungsi Autokorelasi WSS</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 5 adalah Sifat Aljabar dan Geometris Fungsi Autokorelasi WSS, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 5 adalah Sifat Aljabar dan Geometris Fungsi Autokorelasi WSS — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Sifat Simetri Genap $R_X(-\tau) = R_X(\tau)$</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Sifat Simetri Genap $R_X(-\tau) = R_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -443,7 +445,7 @@
 
 <details>
 <summary><h2>Bab 6: Katalog Model Proses Stasioner Diskret dan Kontinu</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 6 adalah Katalog Model Proses Stasioner Diskret dan Kontinu, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 6 adalah Katalog Model Proses Stasioner Diskret dan Kontinu — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Derau Putih Diskret (White Noise) dan Sifat Delta Kronecker</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Derau Putih Diskret (White Noise) dan Sifat Delta Kronecker dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -456,7 +458,7 @@
   <h4>Batas Cakupan</h4><p>Cakupan dibatasi pada derau putih diskret dalam pengertian momen orde dua dan transformasi linear berhingga. Tidak dibahas pembangkitan derau, inferensi spektral empiris, atau estimasi parameter dari data deret waktu.</p>
   <h4>Keterkaitan</h4><p>Delta Kronecker menjadi alat dasar untuk menghitung kovarians keluaran MA(q) dan solusi AR(1) yang digerakkan inovasi putih. Konsep ini juga menyiapkan perbandingan dengan korelasi yang meluruh pada proses kontinu.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa komponen derau putih selalu independen: ketakberkorelasian saja tidak cukup, kecuali dengan asumsi tambahan seperti Gaussian bersama. Jangan pula menyamakan autokovarians nol pada lag taknol dengan varians nol.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>B. Proses Rata-Rata Bergerak MA(q) Orde Berhingga</h3></summary>
@@ -470,7 +472,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan mencakup MA berhingga sebagai model probabilistik teoretis dan autokovarians analitisnya. Tidak mencakup pencocokan model pada data, pemilihan orde, ataupun estimasi deret waktu statistik empiris lanjut.</p>
   <h4>Keterkaitan</h4><p>MA(q) memperlihatkan bagaimana delta Kronecker pada kovarians inovasi menghasilkan autokovarians keluaran yang hanya memiliki dukungan berhingga. Model ini menjadi pembanding langsung bagi autokovarians AR(1) yang meluruh.</p>
   <h4>Kesalahan umum</h4><p>Jangan menghilangkan suku koefisien yang tumpang tindih saat mengalikan dua penjumlahan; itulah asal batas \(q-k\). Jangan menyatakan kovarians nol untuk semua lag selain nol, karena MA(q) umumnya berkorelasi hingga lag \(q\).</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>C. Proses Autoregresif AR(1) dan Syarat Kestasioneran $|\phi| &lt; 1$</h3></summary>
@@ -484,7 +486,7 @@
   <h4>Batas Cakupan</h4><p>Kajian dibatasi pada AR(1) dengan inovasi putih dan kestasioneran orde dua; distribusi Gaussian hanya diperlukan bila dibahas kestasioneran ketat melalui asumsi tambahan. Tidak dibahas estimasi, diagnostik, atau model AR berorde lebih tinggi.</p>
   <h4>Keterkaitan</h4><p>Representasi AR(1) sebagai jumlah takhingga inovasi menghubungkan derau putih dengan proses berkorelasi. Peluruhan geometriknya kontras dengan autokovarians MA(q) yang tepat nol setelah lag berhingga.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyebut \(\phi=1\) stasioner karena persamaan memiliki rerata tetap; varians solusi akumulatif tidak hingga. Jangan pula memakai rumus varians \(\sigma^2/(1-\phi^2)\) ketika \(|\phi|\ge1\).</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>D. Sinyal Kosinus dengan Fase Acak Seragam</h3></summary>
@@ -498,7 +500,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan memakai fase seragam dan amplitudo deterministik, serta menilai stasioneritas melalui distribusi bersama atau momen orde dua. Tidak mencakup spektrum empiris, modulasi acak, atau inferensi parameter sinyal.</p>
   <h4>Keterkaitan</h4><p>Contoh ini menunjukkan bahwa autokovarians dapat berosilasi dan tidak harus meluruh agar proses stasioner. Dibandingkan MA(q), korelasinya tidak terpotong; dibandingkan AR(1), nilainya tidak meluruh geometrik.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap kosinus dengan fase tetap stasioner: reratanya umumnya berubah terhadap waktu. Jangan pula menyebut fase seragam sebagai fase Gaussian; keseragaman pada lingkaranlah yang menjamin invariansi terhadap pergeseran fase.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>E. Proses Telegraf Acak (Random Telegraph Signal)</h3></summary>
@@ -512,13 +514,13 @@
   <h4>Batas Cakupan</h4><p>Cakupan terbatas pada sinyal simetris dengan amplitudo tetap dan pembalikan berintensitas konstan, termasuk momen dan autokovariansnya. Tidak membahas proses Poisson kompaun, rantai Markov stasioner, atau inferensi statistik dari rekaman.</p>
   <h4>Keterkaitan</h4><p>Autokovarians eksponensialnya menghubungkan peristiwa pembalikan diskret dengan proses kontinu berwaktu. Bentuk peluruhan menyerupai AR(1), tetapi di sini waktu kontinu dan nilai proses hanya \(\pm A\).</p>
   <h4>Kesalahan umum</h4><p>Jangan memakai \(e^{-\lambda|\tau|}\): korelasi bergantung pada paritas jumlah pembalikan dan menghasilkan faktor \(2\lambda\). Tanpa peluang tanda awal yang seimbang, rerata nol dan bentuk stasioner yang dinyatakan tidak berlaku.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Proses Stasioner Gaussian dan Ornstein-Uhlenbeck</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 7 adalah Proses Stasioner Gaussian dan Ornstein-Uhlenbeck, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 7 adalah Proses Stasioner Gaussian dan Ornstein-Uhlenbeck — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Struktur Kovariansi Proses Gaussian Stasioner</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Struktur Kovariansi Proses Gaussian Stasioner dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -531,7 +533,7 @@
   <h4>Batas Cakupan</h4><p>Fokus pada karakterisasi teoritis proses Gaussian stasioner dan kovariansinya; tidak membahas pembuktian konstruksi lintasan, inferensi parameter dari data, atau stasioneritas rantai Markov.</p>
   <h4>Keterkaitan</h4><p>Struktur ini menjadi landasan untuk model Ornstein–Uhlenbeck dan distribusi bersyarat Gaussian. Konsep kovariansi sebagai fungsi jeda juga menghubungkan bab ini dengan autokorelasi proses stasioner sebelumnya.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan stasioneritas orde dua dengan stasioneritas ketat untuk proses umum; kesetaraan itu memerlukan asumsi Gaussian. Fungsi simetris saja juga belum cukup menjadi kovariansi: definit non-negatif tetap wajib.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>B. Proses Ornstein-Uhlenbeck sebagai Solusi Stasioner</h3></summary>
@@ -545,7 +547,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan mencakup solusi linear dan hukum stasionernya, bukan teori umum persamaan diferensial stokastik, pembuktian keberadaan kuat untuk koefisien umum, atau pemodelan data finansial.</p>
   <h4>Keterkaitan</h4><p>Solusi integral menghasilkan kovariansi eksponensial dan transisi Gaussian, sehingga menghubungkan persamaan stokastik dengan subbab autokorelasi serta prediksi bersyarat pada proses Ornstein–Uhlenbeck.</p>
   <h4>Kesalahan umum</h4><p>Jika $\alpha\leq0$, argumen kestabilan dan distribusi stasioner tersebut tidak berlaku. Jangan menganggap sembarang nilai awal menghasilkan proses stasioner; nilai awal harus berdistribusi $N(\mu,\sigma^2)$.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>C. Fungsi Autokorelasi Eksponensial $R_X(\tau) = \sigma^2 e^{-\alpha|\tau|}$</h3></summary>
@@ -559,7 +561,7 @@
   <h4>Batas Cakupan</h4><p>Fokus pada autokovariansi dan autokorelasi OU dalam waktu kontinu; tidak mengembangkan spektrum daya, estimasi empiris, atau prosedur pencocokan model deret waktu.</p>
   <h4>Keterkaitan</h4><p>Rumus ini mengikuti solusi stasioner OU dan menentukan seluruh distribusi berdimensi hingga dalam kasus Gaussian. Nilai $1/\alpha$ memberi skala waktu peluruhan yang berguna untuk prediksi.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyebut $R_X(\tau)$ sebagai korelasi ternormalisasi bila nilainya pada nol adalah $\sigma^2$, bukan $1$. Untuk proses bermean $\mu\ne0$, gunakan kovariansi terpusat atau pisahkan suku $\mu^2$.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>D. Distribusi Bersyarat dan Prediksi Linear Gaussian</h3></summary>
@@ -573,7 +575,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada satu pengamatan kini dan prediksi OU Gaussian. Tidak mencakup penyaringan dengan banyak observasi bising, estimasi parameter, atau teori prediksi deret waktu empiris.</p>
   <h4>Keterkaitan</h4><p>Distribusi bersyarat diperoleh dari matriks kovariansi Gaussian dan hukum transisi yang tersirat dalam solusi OU; hasilnya menerapkan autokorelasi eksponensial untuk meramalkan keadaan mendatang.</p>
   <h4>Kesalahan umum</h4><p>Varians bersyarat harus nol saat $h=0$ dan mendekati $\sigma^2$ ketika $h\to\infty$. Jangan memakai $1-e^{-\alpha h}$ sebagai pengganti $1-e^{-2\alpha h}$ pada varians.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>E. Perbandingan Ornstein-Uhlenbeck dengan Gerak Brown</h3></summary>
@@ -587,13 +589,13 @@
   <h4>Batas Cakupan</h4><p>Perbandingan dibatasi pada Brown standar dan OU stasioner satu dimensi. Tidak membahas gerak Brown geometrik, waktu henti, refleksi, atau aplikasi finansial dan fisika terapan.</p>
   <h4>Keterkaitan</h4><p>OU dibangun dengan penggerak Brown, tetapi suku pemulih mengubah perilaku jangka panjang dan menghasilkan kovariansi stasioner. Perbandingan ini memperjelas peran dinamika, bukan sekadar sumber derau.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa OU memiliki kenaikan bebas hanya karena digerakkan oleh Brown. Sebaliknya, gerak Brown bukan proses stasioner: distribusi $W_t$ berubah terhadap $t$, walaupun kenaikannya stasioner.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Siklostasioneritas dan Proses dengan Inkrement Stasioner</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 8 adalah Siklostasioneritas dan Proses dengan Inkrement Stasioner, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 8 adalah Siklostasioneritas dan Proses dengan Inkrement Stasioner — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Proses Siklostasioner Orde Luas (WSCS)</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Proses Siklostasioner Orde Luas (WSCS) dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -606,7 +608,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada sifat orde luas, bukan periodisitas seluruh distribusi berdimensi hingga. Tidak dikembangkan analisis spektral siklostasioner, deteksi empiris, atau model stasioner rantai Markov.</p>
   <h4>Keterkaitan</h4><p>Definisi ini memperluas WSS dengan mengizinkan momen bergantung pada fase waktu modulo $T$. Subbab B menuliskan ketergantungan tersebut melalui lag dan waktu acuan, sedangkan subbab C merata-ratakan fasenya.</p>
   <h4>Kesalahan umum</h4><p>Jangan mensyaratkan $R_X(t,s)$ periodik jika hanya satu argumen digeser; syaratnya adalah pergeseran serentak. Periodisitas momen orde dua juga tidak dengan sendirinya menjadikan proses stasioner dalam arti distribusi.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>B. Rata-Rata dan Autokorelasi Periodik terhadap Waktu</h3></summary>
@@ -620,7 +622,7 @@
   <h4>Batas Cakupan</h4><p>Fokusnya adalah representasi periodik dalam domain waktu dan identitas momen orde dua. Deret Fourier siklostasioner, kerapatan spektral siklik, serta prosedur estimasi dari data tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Notasi $(t,\tau)$ membuat syarat WSCS pada subbab A lebih mudah diperiksa: pergeseran kedua waktu bersama menjadi pergeseran $t$ saja. Rerata fase pada subbab C menghilangkan ketergantungan periodik itu.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan autokorelasi periodik terhadap $t$ dengan fungsi yang konstan terhadap $t$. Pada WSCS, nilai dapat berubah sepanjang siklus; yang diwajibkan ialah pengulangan setelah satu periode.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>C. Teknik Pengacakan Fase untuk Stasionerisasi</h3></summary>
@@ -634,7 +636,7 @@
   <h4>Batas Cakupan</h4><p>Hasilnya menyangkut stasioneritas orde luas setelah fase acak ditambahkan; tidak menyatakan bahwa proses asal telah WSS atau bahwa proses hasilnya stasioner ketat. Fase harus seragam dan independen.</p>
   <h4>Keterkaitan</h4><p>Teknik ini memanfaatkan periodisitas rerata dan autokorelasi pada subbab B. Hasil WSS yang diperoleh menjadi pembanding bagi proses berinkremen stasioner, yang tidak harus mempunyai momen absolut konstan.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap pergeseran deterministik menghapus siklostasioneritas; ia hanya mengubah fase. Penghapusan ketergantungan fase terjadi melalui perataan acak seragam, bukan dengan memilih satu nilai $U$ tetap.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>D. Proses dengan Inkrement Stasioner dan Contoh Dasar</h3></summary>
@@ -648,7 +650,7 @@
   <h4>Batas Cakupan</h4><p>Contoh dibatasi pada definisi dan sifat dasar gerak Brown. Konstruksi proses Lévy, proses Poisson kompaun, teorema limit, dan inferensi dari lintasan teramati berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Inkrement stasioner memusatkan perhatian pada selisih nilai, sedangkan stasioneritas biasa menuntut invariansi hukum nilai proses. Perbedaan sasaran ini menjadi pokok perbandingan pada subbab E.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa inkremen stasioner berarti nilai $X(t)$ berdistribusi sama untuk semua $t$. Syarat tersebut berlaku pada perubahan selama selang yang dipindahkan, bukan pada nilai absolut di ujung selang.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
   <details>
   <summary><h3>E. Pembedaan Proses Stasioner dengan Inkrement Stasioner</h3></summary>
@@ -662,13 +664,13 @@
   <h4>Batas Cakupan</h4><p>Perbandingan ini tidak membahas syarat tambahan agar inkremen stasioner menjamin sifat stasioner lain, ataupun klasifikasi proses berdasarkan hukum lintasan. Kesimpulan dibatasi pada definisi dan contoh yang diberikan.</p>
   <h4>Keterkaitan</h4><p>Subbab A–C membahas invariansi momen absolut atau penghilangan fase pada proses periodik; subbab D membahas invariansi perubahan. Pembedaan ini mencegah penyamaan WSS siklik dengan stasioneritas inkremen.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyatakan kedua konsep setara atau menganggap salah satunya otomatis mengakibatkan yang lain. Periksa objek invariansi, domain waktu, dan tingkat distribusi yang digunakan sebelum membuat kesimpulan.</p>
-  <p><em>Sumber: Ross (2019), Bab 5–6; Resnick (2005), Bab 1–2; Papoulis &amp; Pillai (2002), Bab 10.</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 10.1–10.3; Brockwell &amp; Davis (2016), Bab 2–3 (AR, MA, proses stasioner).</em></p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Kekontinuan Kuadrat Rata-Rata (Mean-Square Continuity)</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 9 adalah Kekontinuan Kuadrat Rata-Rata (Mean-Square Continuity), mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 9 adalah Kekontinuan Kuadrat Rata-Rata (Mean-Square Continuity) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Kekontinuan Mean-Square di Titik $t$</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Kekontinuan Mean-Square di Titik $t$ dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -743,7 +745,7 @@
 
 <details>
 <summary><h2>Bab 10: Diferensiabilitas Kuadrat Rata-Rata (MS Differentiation)</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 10 adalah Diferensiabilitas Kuadrat Rata-Rata (MS Differentiation), mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 10 adalah Diferensiabilitas Kuadrat Rata-Rata (MS Differentiation) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Turunan Mean-Square Proses Stokastik</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Turunan Mean-Square Proses Stokastik dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -832,7 +834,7 @@
 
 <details>
 <summary><h2>Bab 11: Integrabilitas Kuadrat Rata-Rata (MS Integration)</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 11 adalah Integrabilitas Kuadrat Rata-Rata (MS Integration), mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 11 adalah Integrabilitas Kuadrat Rata-Rata (MS Integration) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Integral Riemann Kuadrat Rata-Rata</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Integral Riemann Kuadrat Rata-Rata dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -907,7 +909,7 @@
 
 <details>
 <summary><h2>Bab 12: Kerapatan Spektral Daya (PSD) dan Teorema Wiener-Khinchin</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 12 adalah Kerapatan Spektral Daya (PSD) dan Teorema Wiener-Khinchin, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 12 adalah Kerapatan Spektral Daya (PSD) dan Teorema Wiener-Khinchin — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Kerapatan Spektral Daya $S_X(\omega)$ melalui Transformasi Fourier</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Kerapatan Spektral Daya $S_X(\omega)$ melalui Transformasi Fourier dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -982,7 +984,7 @@
 
 <details>
 <summary><h2>Bab 13: Kerapatan Spektral Silang dan Koherensi</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 13 adalah Kerapatan Spektral Silang dan Koherensi, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 13 adalah Kerapatan Spektral Silang dan Koherensi — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Cross-Spectral Density $S_{XY}(\omega)$</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Cross-Spectral Density $S_{XY}(\omega)$ dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -1057,7 +1059,7 @@
 
 <details>
 <summary><h2>Bab 14: Sistem LTI dengan Masukan Proses Stasioner</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 14 adalah Sistem LTI dengan Masukan Proses Stasioner, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 14 adalah Sistem LTI dengan Masukan Proses Stasioner — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Tanggapan Keluaran Sistem LTI melalui Integral Konvolusi</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Tanggapan Keluaran Sistem LTI melalui Integral Konvolusi dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -1146,7 +1148,7 @@
 
 <details>
 <summary><h2>Bab 15: Konsep Dasar Ergodisitas: Rata-Rata Waktu vs Ansambel</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 15 adalah Konsep Dasar Ergodisitas: Rata-Rata Waktu vs Ansambel, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 15 adalah Konsep Dasar Ergodisitas: Rata-Rata Waktu vs Ansambel — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Definisi Rata-Rata Waktu Terbatas $\langle X \rangle_T$</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Definisi Rata-Rata Waktu Terbatas $\langle X \rangle_T$ dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -1221,7 +1223,7 @@
 
 <details>
 <summary><h2>Bab 16: Ergodisitas Rata-Rata (Mean-Ergodic Theorem)</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 16 adalah Ergodisitas Rata-Rata (Mean-Ergodic Theorem), mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 16 adalah Ergodisitas Rata-Rata (Mean-Ergodic Theorem) — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Rumus Variansi Rata-Rata Waktu melalui Fungsi Autokovariansi</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Rumus Variansi Rata-Rata Waktu melalui Fungsi Autokovariansi dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -1296,7 +1298,7 @@
 
 <details>
 <summary><h2>Bab 17: Ergodisitas Autokorelasi dan Pengenalan Teorema Birkhoff</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 17 adalah Ergodisitas Autokorelasi dan Pengenalan Teorema Birkhoff, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 17 adalah Ergodisitas Autokorelasi dan Pengenalan Teorema Birkhoff — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Penduga Rata-Rata Waktu untuk Fungsi Autokorelasi $\hat{R}_X(\tau)$</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Penduga Rata-Rata Waktu untuk Fungsi Autokorelasi $\hat{R}_X(\tau)$ dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -1371,7 +1373,7 @@
 
 <details>
 <summary><h2>Bab 18: Estimasi Spektral Dasar dan Keterbatasan Periodogram</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 18 adalah Estimasi Spektral Dasar dan Keterbatasan Periodogram, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 18 adalah Estimasi Spektral Dasar dan Keterbatasan Periodogram — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Konstruksi Periodogram dari Sampel Berhingga</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Konstruksi Periodogram dari Sampel Berhingga dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -1384,7 +1386,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan membatasi diri pada data berhingga dan definisi spektral dasar; tidak mencakup pemilihan model deret waktu, inferensi parameter, ataupun prosedur estimasi empiris lanjutan.</p>
   <h4>Keterkaitan</h4><p>Periodogram menjadi objek yang bias dan bervariansi besar pada subbab berikutnya; definisi transformasi Fourier dan kovariansi stasioner menjadi prasyarat untuk memahami sifat-sifat tersebut.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan periodogram dengan spektrum sejati atau mengabaikan faktor $2\pi$; periodogram mentah berfluktuasi dan normalisasinya harus konsisten dengan konvensi spektrum yang dipakai.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>B. Bias Periodogram akibat Jendela Persegi Panjang (Spectral Leakage)</h3></summary>
@@ -1393,12 +1395,12 @@
   <h4>Tujuan</h4><p>Menjelaskan bahwa pemotongan pengamatan dengan jendela persegi panjang menyebabkan kebocoran spektral, sehingga daya pada frekuensi lain turut memengaruhi nilai harapan periodogram.</p>
   <h4>Poin bahasan</h4><p>Hubungkan jendela waktu berhingga dengan konvolusi spektrum oleh kernel Fejér; bahas pelebaran puncak, sidelobe, dan dampak komponen kuat yang tidak tepat berada pada kisi Fourier.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk spektrum $f$ dan kernel $F_N(u)=(2\pi N)^{-1}|\sum_{t=0}^{N-1}e^{-itu}|^2$, berlaku $E[I_N(\omega)]=\int_{-\pi}^{\pi} f(\lambda)F_N(\omega-\lambda)\,d\lambda$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tafsirkan harapan periodogram sebagai konvolusi periodik dengan kernel Fejér yang bermassa satu setelah normalisasi faktor (2\pi)^{-1}; saat $N$ membesar kernel menyempit, tetapi sidelobe tetap dapat mencampurkan daya frekuensi berdekatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tafsirkan harapan periodogram sebagai konvolusi periodik dengan kernel Fejér yang sudah bermassa satu pada $[-\pi,\pi]$ karena faktor $(2\pi N)^{-1}$ terintegrasi menjadi $1$; saat $N$ membesar kernel menyempit, tetapi sidelobe tetap dapat mencampurkan daya frekuensi berdekatan.</p>
   <h4>Contoh &amp; latihan</h4><p>Tinjau sinyal sinus yang frekuensinya tidak tepat pada kisi $2\pi j/N$; tunjukkan bahwa periodogramnya menyebar ke bin lain, lalu jelaskan perubahan sebaran saat $N$ bertambah.</p>
   <h4>Batas Cakupan</h4><p>Fokusnya ialah bias akibat pengamatan persegi panjang dan mekanisme kebocoran; perancangan jendela alternatif serta analisis resolusi lanjut tidak dikembangkan di sini.</p>
   <h4>Keterkaitan</h4><p>Konvolusi oleh Fejér menjelaskan bias yang melekat pada periodogram mentah; penghalusan kovariansi berbobot pada metode Blackman–Tukey menawarkan cara lain mengendalikan bentuk estimasi.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyebut kebocoran sebagai kesalahan komputasi atau menganggap penambahan panjang sampel menghapusnya sepenuhnya; sidelobe jendela tetap memindahkan daya antarfrekuensi.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>C. Variansi Periodogram yang Tidak Menuju Nol</h3></summary>
@@ -1412,7 +1414,7 @@
   <h4>Batas Cakupan</h4><p>Hasil asimtotik dinyatakan untuk kondisi regularitas dan frekuensi interior yang sesuai; kasus frekuensi batas, spektrum nol, dan teori distribusi yang lebih umum tidak dibahas.</p>
   <h4>Keterkaitan</h4><p>Kegagalan konsistensi ini memotivasi penghalusan periodogram melalui perataan frekuensi atau perataan beberapa periodogram, yang diperkenalkan pada dua subbab sesudahnya.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa bias kecil menjamin estimasi stabil; periodogram mentah dapat tetap berfluktuasi besar, dan pendekatan eksponensial memerlukan asumsi yang tidak berlaku bagi semua proses.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>D. Metode Penghalusan Jendela Lag (Blackman-Tukey)</h3></summary>
@@ -1426,7 +1428,7 @@
   <h4>Batas Cakupan</h4><p>Pembahasan berfokus pada prinsip estimator lag-window dan kompromi dasarnya; sifat positif definit umum, pemilihan bandwidth optimal, serta teori inferensi spektral tidak dirinci.</p>
   <h4>Keterkaitan</h4><p>Metode ini menghaluskan melalui kovariansi berbobot, sedangkan Welch merata-ratakan periodogram segmen; keduanya mengurangi fluktuasi dengan mengorbankan sebagian resolusi.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap setiap pilihan bobot menghasilkan estimasi nonnegatif; pemotongan lag dan penggunaan kovariansi sampel juga menimbulkan bias yang bergantung pada $M$.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>E. Konsep Dasar Metode Welch untuk Pengurangan Variansi</h3></summary>
@@ -1440,13 +1442,13 @@
   <h4>Batas Cakupan</h4><p>Welch diperkenalkan secara konseptual sebagai teknik pengurangan variansi; analisis pemilihan parameter optimal dan estimasi ketidakpastian terperinci berada di luar cakupan bab.</p>
   <h4>Keterkaitan</h4><p>Welch menanggapi variansi periodogram mentah yang tidak menghilang dengan merata-ratakan segmen; seperti Blackman–Tukey, pengurangan variansi disertai kompromi resolusi.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan variansi berkurang tepat sebesar $1/K$ ketika segmen overlap atau berkorelasi; pastikan pula normalisasi jendela dan skala spektrum konsisten.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 19: Prediksi Linear Optimal dan Persamaan Yule-Walker</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 19 adalah Prediksi Linear Optimal dan Persamaan Yule-Walker, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Fokus Bab 19 adalah Prediksi Linear Optimal dan Persamaan Yule-Walker — menekankan ketepatan asumsi, notasi formal, serta keterhubungan ke materi lanjutan.</p>
   <details>
   <summary><h3>A. Masalah Prediksi Satu Langkah ke Depan (Minimum MSE)</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Masalah Prediksi Satu Langkah ke Depan (Minimum MSE) dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -1459,7 +1461,7 @@
   <h4>Batas Cakupan</h4><p>Fokus pada prediksi linear berdasarkan sejumlah pengamatan lampau dan MSE tak bersyarat. Jangan menyamakan hasilnya dengan prediksi optimal di antara semua fungsi atau membahas pemilihan orde secara mendalam.</p>
   <h4>Keterkaitan</h4><p>Masalah ini menjadi dasar prinsip ortogonalitas dan persamaan normal Yule-Walker. Solusi koefisiennya bergantung pada autokovariansi, sedangkan galat minimumnya terkait matriks kovariansi Toeplitz.</p>
   <h4>Kesalahan umum</h4><p>Hindari mencampur autokorelasi dengan autokovariansi tanpa memperhitungkan skala, melupakan pemusatan ketika μ ≠ 0, atau menganggap prediktor linear selalu sama dengan harapan bersyarat.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>B. Prinsip Ortogonalitas dalam Ruang Hilbert $L^2$</h3></summary>
@@ -1473,7 +1475,7 @@
   <h4>Batas Cakupan</h4><p>Gunakan ruang L² dan proyeksi pada subruang linear tertutup sebagai landasan. Pembuktian teorema proyeksi secara abstrak, ruang berdimensi tak hingga, dan prediksi nonlinear berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Ortogonalitas mengubah optimasi MSE menjadi persamaan linear bagi koefisien prediktor. Penerapannya pada pengamatan proses stasioner menghasilkan persamaan normal Yule-Walker.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan galat bebas dari masa lalu hanya karena ortogonal terhadapnya; hal itu memerlukan asumsi tambahan. Pastikan pula semua peubah yang digunakan berada di L².</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>C. Penurunan Persamaan Normal Yule-Walker</h3></summary>
@@ -1487,7 +1489,7 @@
   <h4>Batas Cakupan</h4><p>Turunkan sistem untuk prediksi linear satu langkah dengan data terpusat dan stasioner lemah. Jangan menyamakan sistem prediksi ini dengan seluruh persamaan parameter AR tanpa memeriksa asumsi model.</p>
   <h4>Keterkaitan</h4><p>Sistem normal merupakan bentuk koordinat dari proyeksi ortogonal di L². Struktur Toeplitz matriks Γₚ mencerminkan stasioneritas dan menentukan keberadaan solusi koefisien.</p>
   <h4>Kesalahan umum</h4><p>Perhatikan indeks lag: γ(k−j) mengikuti selisih waktu antara target dan pengamatan. Kesalahan tanda, urutan koefisien, atau tidak memusatkan data dapat mengubah sistem.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>D. Solusi Eksplisit untuk Proses AR(1) dan AR(2)</h3></summary>
@@ -1501,7 +1503,7 @@
   <h4>Batas Cakupan</h4><p>Bahas prediksi linear satu langkah pada model AR berorde satu dan dua yang stasioner. Hindari pembahasan lengkap wilayah kestasioneran, estimasi parameter, atau prediksi banyak langkah.</p>
   <h4>Keterkaitan</h4><p>Contoh ini menerapkan persamaan Yule-Walker dan memperlihatkan peran matriks Toeplitz. Pada model AR yang benar, inovasi menjadi galat prediksi satu langkah berdasarkan masa lalu.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap koefisien AR(2) selalu sama dengan koefisien prediksi dari dua lag; kesetaraan perlu kondisi model tepat. Jangan pula mengabaikan syarat kestasioneran.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>E. Galat Prediksi Minimum dan Hubungannya dengan Matriks Toeplitz</h3></summary>
@@ -1515,13 +1517,13 @@
   <h4>Batas Cakupan</h4><p>Batasi pembahasan pada orde berhingga dan matriks kovariansi invertibel; bila matriks singular, solusi proyeksi masih dapat ada tetapi rumus invers biasa tidak berlaku. Jangan bahas rekursi orde lanjut.</p>
   <h4>Keterkaitan</h4><p>Hasil ini menutup rangkaian dari optimasi MSE, ortogonalitas, hingga persamaan Yule-Walker. Struktur Toeplitz memungkinkan analisis sistematis saat orde prediksi bertambah.</p>
   <h4>Kesalahan umum</h4><p>Jangan menghilangkan suku silang saat mengembangkan MSE atau memakai invers ketika Γₚ singular. MSE harus taknegatif; nilai negatif menandakan kesalahan aljabar atau kovariansi.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
 </details>
 
 <details>
 <summary><h2>Bab 20: Aplikasi Lintas Bidang dan Batas Model Stasioner</h2></summary>
-<p><strong>Catatan:</strong> Fokus Bab 20 adalah Aplikasi Lintas Bidang dan Batas Model Stasioner, mencakup perumusan syarat, pembuktian inti, dan contoh terhitung yang menjadi jembatan ke bab selanjutnya.</p>
+<p><strong>Catatan:</strong> Bab 20 menutup rangkaian teori proses stasioner dengan aplikasi lintas bidang (komunikasi, mekanik, kontrol) dan menegaskan batas transisi menuju analisis deret waktu empiris pada Cabang 11 Statistika.</p>
   <details>
   <summary><h3>A. Model Derau Termal dan Analisis SNR pada Komunikasi</h3></summary>
   <p><strong>Catatan:</strong> Pemeriksaan terfokus pada Model Derau Termal dan Analisis SNR pada Komunikasi dengan notasi baku dan batas asumsi yang tegas.</p>
@@ -1530,11 +1532,11 @@
   <h4>Poin bahasan</h4><p>Bahas derau termal sebagai pendekatan proses acak bermean nol dengan autokorelasi yang hanya bergantung pada selang waktu, kerapatan spektrum daya, lebar pita penerima, dan pengaruhnya pada keterandalan komunikasi; tekankan batas model pada kondisi fisik yang berubah.</p>
   <h4>Definisi &amp; notasi</h4><p>Nyatakan derau sebagai X(t), dengan E[X(t)]=0 dan R_X(τ)=E[X(t)X(t+τ)]; untuk derau putih ideal, S_X(f) konstan. Pada suhu T, konstanta Boltzmann k, dan pita B Hz, daya derau termal tersedia ialah N=kTB.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk daya sinyal rata-rata P_s dan derau termal N=kTB, hitung SNR=P_s/(kTB); dalam desibel, SNR_dB=10 log₁₀(SNR). Samakan satuan daya dan pastikan B adalah lebar pita ekuivalen derau yang dipakai model.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada T=290 K dan B=10⁶ Hz, gunakan k≈1,38×10⁻²³ J/K untuk memperoleh N≈4,00×10⁻¹⁵ W; jika P_s=4,00×10⁻¹² W, hitung SNR dan nyatakan asumsi pita serta suhu tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T=290 K dan B=10⁶ Hz, gunakan k≈1,38×10⁻²³ J/K untuk memperoleh N≈4,00×10⁻¹⁵ W; jika P_s=4,00×10⁻¹² W, maka SNR = P_s / N = 1000 (setara 30 dB) dengan asumsi pita frekuensi serta suhu konstan.</p>
   <h4>Batas Cakupan</h4><p>Model kTB mengandaikan kesetimbangan termal dan pita yang terdefinisi; ia bukan deskripsi lengkap derau berwarna, interferensi, atau kanal berubah waktu. Pembahasan tidak mencakup desain kode, estimasi kanal, maupun pemrosesan sinyal komunikasi lanjut.</p>
   <h4>Keterkaitan</h4><p>Autokorelasi dan spektrum daya menghubungkan deskripsi waktu dengan frekuensi, sedangkan SNR merangkum perbandingan daya. Contoh ini menerapkan konsep stasioner pada komunikasi tanpa mengubahnya menjadi kajian statistik data terukur.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan kerapatan spektrum dengan daya total: daya derau diperoleh dengan mengintegralkan spektrum pada pita. Jangan pula memakai N=kTB sebagai daya derau tegangan tanpa memperhitungkan impedansi dan definisi spektrum.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>B. Karakterisasi Getaran Acak Struktur Mekanik</h3></summary>
@@ -1548,7 +1550,7 @@
   <h4>Batas Cakupan</h4><p>Hubungan spektrum ini mengandaikan respons linear, parameter tetap, dan masukan stasioner. Benturan, plastisitas, kerusakan yang berkembang, serta identifikasi parameter dari rekaman lapangan melampaui model pengantar dan tidak disimpulkan dari puncak spektrum saja.</p>
   <h4>Keterkaitan</h4><p>Sifat kovarians stasioner memungkinkan spektrum daya menjadi ringkasan frekuensi, sementara fungsi alih meneruskan masukan ke keluaran. Penerapan ini memperlihatkan kegunaan teori tanpa masuk ke inferensi deret waktu empiris.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan frekuensi puncak respons dengan frekuensi alami secara pasti; bentuk spektrum masukan dan redaman turut berpengaruh. Pastikan pula konvensi spektrum satu sisi atau dua sisi cocok dengan rumus varians.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>C. Fluktuasi Stasioner dalam Sistem Kontrol Stokastik</h3></summary>
@@ -1562,7 +1564,7 @@
   <h4>Batas Cakupan</h4><p>Model mengandaikan dinamika linear tak berubah waktu dan gangguan dengan momen orde dua yang terdefinisi. Kendali adaptif, saturasi aktuator, transisi operasi, serta rantai Markov tidak dibahas; kestabilan saja tidak membuktikan semua asumsi stasioner.</p>
   <h4>Keterkaitan</h4><p>Teori autokorelasi memberi ukuran fluktuasi keluaran, sedangkan fungsi alih menjelaskan penyaringan gangguan. Kerangka ini menjadi contoh lintas bidang bagi proses stasioner tanpa mengulas optimasi pengendali atau estimasi parameter.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan keluaran stasioner hanya karena persamaan sistem linear; masukan, kestabilan, dan pengaruh kondisi awal juga penting. Derau putih ideal pun perlu dipahami sebagai model dengan daya per pita terbatas.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>D. Deteksi Non-Stasioneritas Kualitatif: Tren dan Heteroskedastisitas</h3></summary>
@@ -1576,7 +1578,7 @@
   <h4>Batas Cakupan</h4><p>Pemeriksaan ini hanya bersifat kualitatif: tren tampak dapat dipengaruhi rentang pengamatan, dan variasi ragam dapat muncul karena pencilan. Detrending, uji akar unit, model volatilitas, serta inferensi empiris berada di luar cakupan.</p>
   <h4>Keterkaitan</h4><p>Kriteria mean dan kovarians stasioner menjadi tolok ukur untuk menilai kecocokan model pada komunikasi, mekanika, dan kontrol. Bagian ini mengantar pembaca memahami batas asumsi sebelum mempelajari analisis data deret waktu.</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap grafik yang tampak mendatar membuktikan stasioneritas, atau setiap perubahan lokal sebagai tren. Stasioneritas melibatkan sifat probabilistik; pengamatan terbatas hanya memberi petunjuk, bukan kepastian.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
   <details>
   <summary><h3>E. Batas Cakupan menuju Analisis Deret Waktu Empiris</h3></summary>
@@ -1590,6 +1592,6 @@
   <h4>Batas Cakupan</h4><p>Tidak dibahas estimasi parameter deret waktu, pemilihan orde model, uji formal stasioneritas, prediksi empiris, atau inferensi ketidakpastian. Topik tersebut memerlukan asumsi dan metode statistika yang melampaui teori probabilitas pengantar ini.</p>
   <h4>Keterkaitan</h4><p>Bab-bab sebelumnya mendefinisikan stasioneritas, autokorelasi, spektrum, dan ergodik sebagai sifat proses. Analisis empiris memakai gagasan tersebut, tetapi memerlukan jembatan metodologis untuk menghubungkan satu rekaman dengan hukum probabilitas.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyamakan rata-rata waktu dari satu rekaman dengan harapan probabilistik tanpa syarat ergodik yang sesuai. Jangan pula menganggap data terbatas dapat memastikan stasioneritas atau menentukan model populasi secara unik.</p>
-  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13 (Spectral Estimation &amp; Linear Prediction); Ross (2019).</em></p>
+  <p><em>Sumber: Papoulis &amp; Pillai (2002), Bab 12–13; Kay (1988) (periodogram, Blackman–Tukey, Welch, Yule–Walker); Brockwell &amp; Davis (2016), Bab 4–5.</em></p>
   </details>
 </details>
