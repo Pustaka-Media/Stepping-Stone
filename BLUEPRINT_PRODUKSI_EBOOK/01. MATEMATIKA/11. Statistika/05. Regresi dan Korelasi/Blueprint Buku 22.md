@@ -488,7 +488,7 @@
   <li>Pengodean ulang salah satu variabel dapat membalik tanda tanpa mengubah intensitas asosiasi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Korelasi sampel negatif memenuhi $r<0$, dengan arah asosiasi linear berlawanan pada pasangan pengamatan (Hogg, McKean &amp; Craig, 2019).</p>
+<p>Korelasi sampel negatif memenuhi $r&lt;0$, dengan arah asosiasi linear berlawanan pada pasangan pengamatan (Hogg, McKean &amp; Craig, 2019).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa tanda $r$ untuk arah, lalu nilai $|r|$ untuk besar asosiasi linear. Sebelum menafsirkan, pastikan pengodean tinggi-rendah kedua variabel konsisten dengan maknanya.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -542,7 +542,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Buat diagram pencar sebelum menyimpulkan pola dari koefisien. Untuk pola melengkung, pertimbangkan transformasi atau model nonlinear yang sesuai dengan bentuk data.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset B, $y=x^2$ untuk $x=-3,-2,-1,0,1,2,3$ menghasilkan $r=0{,}0000$ dan $\rho_s=0{,}0000$, meskipun hubungan berbentuk kuadratik. <strong>Latihan pembaca (4E):</strong> Untuk pasangan $x=-2,-1,0,1,2$ dan $y=4,1,0,1,4$, jelaskan mengapa korelasi linear nol tidak membuktikan ketiadaan pola.</p>
+<p>Pada Dataset B, $y=x^2$ untuk $x=-3,-2,-1,0,1,2,3$ menghasilkan $r=0{,}0000$ dan $\rho_s=0{,}0000$, meskipun hubungan berbentuk kuadratik. <strong>Latihan pembaca (4E):</strong> Hitung korelasi Pearson untuk pola simetris berbentuk V $x=(-3,-1,0,1,3)$ dan $y=(9,1,0,1,9)$, lalu jelaskan mengapa $r=0$ walau hubungan sangat teratur.</p>
 <h4>Batas Cakupan</h4>
 <p>Korelasi nol tidak dengan sendirinya menentukan bentuk hubungan nonlinear.</p>
 <h4>Keterkaitan</h4>
@@ -563,7 +563,7 @@
   <li>Unit analisis harus dicocokkan dengan unit tempat kesimpulan substantif hendak diterapkan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Korelasi ekologis mengukur asosiasi antara ringkasan kelompok, misalnya $\operatorname{Corr}(\bar X_g,\bar Y_g)$, bukan otomatis asosiasi individu (Wasserstein &amp; Lazar, 2016).</p>
+<p>Korelasi ekologis mengukur asosiasi antara ringkasan kelompok, misalnya $\operatorname{Corr}(\bar X_g,\bar Y_g)$, bukan otomatis asosiasi individu (Moore, McCabe &amp; Craig, 2021).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung rerata tiap variabel per kelompok, kemudian korelasikan pasangan rerata antarkelompok. Bandingkan dengan analisis individual yang mempertahankan identitas kelompok.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -978,7 +978,7 @@
   <li>Tafsirkan perbedaan ukuran bersama konteks, skala pengukuran, dan pola observasi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Selisih diagnostik dapat ditulis sebagai $\Delta=|r-r_s|$, dengan $r$ korelasi Pearson dan $r_s$ korelasi Spearman (Wasserstein &amp; Lazar, 2016).</p>
+<p>Selisih diagnostik dapat ditulis sebagai $\Delta=|r-r_s|$, dengan $r$ korelasi Pearson dan $r_s$ korelasi Spearman (Moore, McCabe &amp; Craig, 2021).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung kedua koefisien pada observasi yang sama, lalu evaluasi besar |r-r_s| bersama grafik sebar. Selisih tersebut merupakan petunjuk deskriptif, bukan ambang keputusan universal.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1687,7 +1687,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung rata-rata kedua variabel, lalu jumlahkan hasil kali deviasi pasangan dan bagi dengan akar hasil kali jumlah kuadrat deviasi masing-masing variabel.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dari lima pasangan pertama Dataset A, yaitu (2,52), (3,58), (4,60), (5,66), dan (6,70), diperoleh $r\approx0{,}993$. <strong>Latihan pembaca (13A):</strong> Hitung $r$ untuk pasangan (1,4), (2,5), (3,7), (4,8), dan (5,11), lalu jelaskan tanda hasilnya.</p>
+<p>Dari lima pasangan pertama Dataset A, yaitu (2,52), (3,58), (4,60), (5,66), dan (6,70), diperoleh $r\approx0{,}992$. <strong>Latihan pembaca (13A):</strong> Hitung $r$ untuk pasangan (1,4), (2,5), (3,7), (4,8), dan (5,11), lalu jelaskan tanda hasilnya.</p>
 <h4>Batas Cakupan</h4>
 <p>Latihan ini membatasi analisis pada hubungan linear antara dua variabel numerik.</p>
 <h4>Keterkaitan</h4>
@@ -2152,7 +2152,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung korelasi secara terpisah pada setiap kelompok dengan definisi variabel yang sama. Bandingkan arah, besar, dan selang estimasi, bukan hanya nilai p.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Jika sampel yang sama dibagi menurut tingkat kelas, korelasi Dataset A secara keseluruhan 0,9947 belum memberi tahu kestabilan tiap tingkat. <strong>Latihan pembaca (16C):</strong> Kelompok pertama memiliki n=18 dan r=0,72, sedangkan kelompok kedua n=20 dan r=0,29; sebutkan dua pemeriksaan sebelum menyimpulkan perbedaan.</p>
+<p>Pada Dataset A ($n=10$, $r=0{,}9947$), membagi data menjadi dua subkelompok memberi $r_1 = 0{,}9918$ untuk $x \le 6$ ($n_1=5$) dan $r_2 = 0{,}9780$ untuk $x \ge 7$ ($n_2=5$), menegaskan konsistensi pola positif di kedua segmen. <strong>Latihan pembaca (16C):</strong> Kelompok pertama memiliki n=18 dan r=0,72, sedangkan kelompok kedua n=20 dan r=0,29; sebutkan dua pemeriksaan sebelum menyimpulkan perbedaan.</p>
 <h4>Batas Cakupan</h4>
 <p>Analisis subkelompok tidak menjamin bahwa hasil berlaku bagi populasi di luar kelompok yang diamati.</p>
 <h4>Keterkaitan</h4>
@@ -2202,7 +2202,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk dua studi bebas, hitung transformasi Fisher masing-masing, lalu standard error selisih sebagai akar dari $1/(n_1-3)+1/(n_2-3)$. Bandingkan selisih transformasi dengan standard error tersebut.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dua korelasi r=0,60 dan r=0,35 berasal dari studi berukuran 40 dan 50; perbedaan perlu dinilai pada skala Fisher, bukan dari koefisien saja. <strong>Latihan pembaca (16E):</strong> Studi pertama melaporkan r=0,48 dengan n=32, dan studi kedua r=0,67 dengan n=45; hitung standard error selisih transformasi Fisher.</p>
+<p>Untuk $r_1=0{,}60$ ($n_1=40$) dan $r_2=0{,}35$ ($n_2=50$): $z_1 = \operatorname{atanh}(0{,}60) \approx 0{,}6931$, $z_2 = \operatorname{atanh}(0{,}35) \approx 0{,}3654$, $SE = \sqrt{1/37 + 1/47} \approx 0{,}2198$, dan $z_{\text{uji}} = (0{,}6931 - 0{,}3654)/0{,}2198 \approx 1{,}49$ (belum signifikan pada $\alpha=0{,}05$ dua sisi). <strong>Latihan pembaca (16E):</strong> Studi pertama melaporkan r=0,48 dengan n=32, dan studi kedua r=0,67 dengan n=45; hitung standard error selisih transformasi Fisher.</p>
 <h4>Batas Cakupan</h4>
 <p>Perbandingan ini mengasumsikan sampel bebas dan tidak mengatasi ketidakseragaman pengukuran antarstudi.</p>
 <h4>Keterkaitan</h4>
@@ -2353,7 +2353,7 @@
   <li>Praspesifikasikan estimand, ukuran sampel, hasil utama, dan analisis sensitivitas terhadap asumsi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Efek perlakuan rata-rata dapat ditulis $\operatorname{ATE}=E[Y(1)-Y(0)]$ untuk populasi sasaran yang ditentukan (Wasserstein &amp; Lazar, 2016).</p>
+<p>Efek perlakuan rata-rata dapat ditulis $\operatorname{ATE}=E[Y(1)-Y(0)]$ untuk populasi sasaran yang ditentukan (Moore, McCabe &amp; Craig, 2021).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Nyatakan estimand sebagai selisih rerata hasil potensial, $E[Y(1)-Y(0)]$, sebelum memilih desain. Jika pengacakan tidak layak, jelaskan strategi pengendalian perancu dan asumsi identifikasinya.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2412,7 +2412,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk menguji korelasi, hitung $t=r\sqrt{(n-2)/(1-r^2)}$ dengan derajat bebas $n-2$; interval Fisher menggunakan $z=\operatorname{atanh}(r)$ dan galat baku $1/\sqrt{n-3}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset E, $r=0{,}9987$, $R^2=0{,}9973$, $t=60{,}9115$ dengan $df=10$, dan SK 95% Fisher adalah $[0{,}9950; 0{,}9996]$; $ρ_s=1{,}0000$. <strong>Latihan pembaca (18B):</strong> Untuk Dataset F, bandingkan korelasi peringkat eksak 0,9756 dengan rumus pintas 0,9762 ketika jumlah kuadrat selisih peringkat 2,00.</p>
+<p>Pada Dataset E, $r=0{,}9987$, $R^2=0{,}9973$, $t=60{,}9115$ dengan $df=10$, dan SK 95% Fisher adalah $[0{,}9950; 0{,}9996]$; $\rho_s=1{,}0000$. <strong>Latihan pembaca (18B):</strong> Untuk Dataset F, bandingkan korelasi peringkat eksak 0,9756 dengan rumus pintas 0,9762 ketika jumlah kuadrat selisih peringkat 2,00.</p>
 <h4>Batas Cakupan</h4>
 <p>Indikator korelasi ini merangkum asosiasi pasangan data, bukan besaran efek kausal iklan.</p>
 <h4>Keterkaitan</h4>
@@ -2441,7 +2441,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan ini tidak mengidentifikasi efek musiman tanpa informasi kalender dan rancangan pengukuran yang memadai.</p>
 <h4>Keterkaitan</h4>
-<p>Pola waktu yang terdeteksi dapat memotivasi perluasan model regresi lin linier pada Buku 19-21.</p>
+<p>Pola waktu yang terdeteksi dapat memotivasi perluasan model regresi linier pada Buku 19-21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menafsirkan kenaikan bersama selama setahun sebagai dampak iklan mengabaikan tren waktu yang mungkin sama-sama memengaruhi seri.</p>
 </details>
@@ -2458,7 +2458,7 @@
   <li>Bandingkan korelasi dengan pola lokal sebelum membuat rekomendasi anggaran.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ekstrapolasi adalah penggunaan pola terestimasi pada nilai prediktor di luar rentang pengamatan, misalnya $x<\min(x_i)$ (Casella &amp; Berger, 2002).</p>
+<p>Ekstrapolasi adalah penggunaan pola terestimasi pada nilai prediktor di luar rentang pengamatan, misalnya $x&lt;\min(x_i)$ (Casella &amp; Berger, 2002).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Catat rentang teramati $[x_{\min},x_{\max}]$ dan bandingkan dengan nilai iklan sasaran; nilai di luar rentang menandai ekstrapolasi.</p>
 <h4>Contoh &amp; latihan</h4>
