@@ -2,4331 +2,1503 @@
 
 <h2>Daftar Bab Buku 01</h2>
 
-<p><strong>Batas Cakupan:</strong> pengantar data — populasi dan sampel, jenis variabel, penyajian tabel serta diagram — tanpa analisis inferensial. Ukuran pemusatan dan penyebaran menjadi milik Buku 02, penalaran serta kesimpulan menjadi milik Buku 04, teori peluang dasar menjadi milik cabang Probabilitas.</p>
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA | Cabang 11. Statistika | Rumpun 01. Statistika Deskriptif dan Penalaran Data | Blueprint Buku 01</p>
+<p><strong>Tingkat &amp; Pembaca Sasaran:</strong> Mahasiswa tahun pertama S1, pendidik, dan praktisi pemula yang membangun fondasi literasi data, perancangan pengambilan sampel dasar, kualitas data, serta penyajian tabel dan grafik.</p>
+<p><strong>Tujuan Umum:</strong> Membekali pembaca kemampuan merumuskan pertanyaan statistika, mengenali jenis dan skala data, membedakan populasi dari sampel, memilih desain pengumpulan data bebas bias, membersihkan data secara transparan, serta menyajikan dan mengkritisi tabel serta grafik deskriptif sesuai standar literasi statistik.</p>
+<p><strong>Batas Cakupan:</strong> Buku ini dibatasi pada konsep data, populasi, sampel, kualitas data, dan penyajian tabel/grafik dasar. Pembahasan teknis mendalam tentang ukuran pemusatan dan penyebaran diserahkan ke Buku 02, analisis data eksploratif lanjut (boxplot, transformasi, korelasi) ke Buku 03, dan penalaran statistika inferensial dari pertanyaan hingga kesimpulan ke Buku 04.</p>
+<p><strong>Ringkasan Struktur:</strong> 19 bab, 98 subbab (variasi 5–6 subbab per bab).</p>
+<ol>
+<li>Bab 1: Hakikat Statistika dan Siklus Kerja Data</li>
+<li>Bab 2: Entitas Data, Variabel, dan Observasi</li>
+<li>Bab 3: Skala Pengukuran Stevens dan Jenis Variabel</li>
+<li>Bab 4: Populasi, Kerangka Sampling, dan Sampel</li>
+<li>Bab 5: Teknik Penarikan Sampel Acak Dasar</li>
+<li>Bab 6: Desain Studi: Observasional versus Eksperimen Terkontrol</li>
+<li>Bab 7: Kualitas Data, Bias Pengukuran, dan Validitas</li>
+<li>Bab 8: Pengumpulan, Dokumentasi, dan Kamus Data</li>
+<li>Bab 9: Pembersihan dan Penyiapan Data Awal</li>
+<li>Bab 10: Tabel Distribusi Frekuensi Data Kategorik</li>
+<li>Bab 11: Tabel Kontingensi Dua Arah dan Proporsi Bersyarat</li>
+<li>Bab 12: Tabel Distribusi Frekuensi Data Kuantitatif</li>
+<li>Bab 13: Penyajian Grafik Data Kategorik</li>
+<li>Bab 14: Penyajian Grafik Dasar Data Kuantitatif</li>
+<li>Bab 15: Penyajian Data Berurut Waktu dan Deret Sederhana</li>
+<li>Bab 16: Pengenalan Ringkasan Numerik Tingkat Orientasi</li>
+<li>Bab 17: Membaca Grafik dan Tabel Secara Kritis</li>
+<li>Bab 18: Pelaporan dan Komunikasi Hasil Deskriptif</li>
+<li>Bab 19: Integrasi Kasus Mini dan Peta Lanjut Statistika</li>
+</ol>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Freedman, D., Pisani, R., &amp; Purves, R. (2007). <em>Statistics</em> (4th ed.). W. W. Norton &amp; Company. https://www.wiley.com/en-au/shop/general-introductory-statistics/statistics-4th-edition-p-9780393929720</li>
+<li>Moore, D. S., McCabe, G. P., &amp; Craig, B. A. (2021). <em>Introduction to the Practice of Statistics</em> (10th ed.). W. H. Freeman. https://books.google.co.id/books?id=99QREAAAQBAJ</li>
+<li>GAISE College Report ASA Revision Committee (2016). <em>Guidelines for Assessment and Instruction in Statistics Education College Report</em>. American Statistical Association. https://www.researchgate.net/publication/318276149_GAISE_2016_PROMOTES_STATISTICAL_LITERACY</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Gagasan statistika sebagai cara menjawab pertanyaan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui pertanyaan yang dapat dijawab data; Peta cabang statistika dari deskripsi ke inferensi; Contoh pertanyaan bisnis; Menyimpulkan batas statistika. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan statistika sebagai cara menjawab pertanyaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Hakikat Statistika dan Siklus Kerja Data</h2></summary>
+<p><strong>Catatan:</strong> Bab 1 membahas hakikat statistika dan siklus kerja data beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Pertanyaan yang dapat dijawab data</h3></summary>
-
+  <summary><h3>A. Perbedaan Statistika Deskriptif, Inferensial, dan Penalaran Data</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan perbedaan statistika deskriptif, inferensial, dan penalaran data secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertanyaan yang dapat dijawab data secara tepat dalam rangkaian gagasan statistika sebagai cara menjawab pertanyaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pertanyaan yang dapat dijawab data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan yang dapat dijawab data dalam gagasan statistika sebagai cara menjawab pertanyaan</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pertanyaan yang dapat dijawab data sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (pertanyaan yang dapat dijawab data) diurai lebih dulu, sebab kekeliruan pada gagasan statistika sebagai cara menjawab pertanyaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pertanyaan yang dapat dijawab data diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pertanyaan yang dapat dijawab data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pertanyaan yang dapat dijawab data dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada pertanyaan yang dapat dijawab data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pertanyaan yang dapat dijawab data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pertanyaan yang dapat dijawab data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan statistika sebagai cara menjawab pertanyaan. Ruang subbab berikutnya ("Peta cabang statistika dari deskripsi ke inferensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pertanyaan yang dapat dijawab data meletakkan bekal bagi seluruh rangkaian gagasan statistika sebagai cara menjawab pertanyaan. Ke depan, hasilnya diteruskan ke "Peta cabang statistika dari deskripsi ke inferensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pertanyaan yang dapat dijawab data sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan statistika deskriptif, inferensial, dan penalaran data, lalu memilih cara membaca hasil sesuai tujuan kajian. Penekanan diberikan pada peran data, konteks, dan ketidakpastian.</p>
+  <h4>Poin bahasan</h4><p>Uraikan deskripsi sebagai peringkasan data yang diamati, inferensi sebagai generalisasi berbasis sampel, dan penalaran data sebagai proses menilai bukti serta konteks. Tegaskan bahwa ketiganya berkaitan, tetapi bukan istilah yang saling menggantikan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Statistika deskriptif merangkum data teramati; statistika inferensial menaksir atau menguji klaim tentang populasi dari sampel; penalaran data menafsirkan bukti secara kritis. Notasi sampel n dan populasi N membantu membedakan cakupan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada satu rumus yang mendefinisikan ketiga ranah. Tentukan tujuan, identifikasi data yang tersedia, rangkum data untuk deskripsi, dan nyatakan populasi serta proses sampling bila hendak membuat inferensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 20 nilai ujian, hitung banyak nilai di atas 75 untuk mendeskripsikan kelas; jangan menyebutnya hasil seluruh kampus tanpa dasar sampling. Latihan: klasifikasikan klaim dan jelaskan bukti yang diperlukan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membangun pembedaan konseptual, bukan menguraikan estimator, uji hipotesis, atau ukuran pemusatan dan penyebaran secara mendalam. Teknik EDA lanjut serta kerangka inferensi lengkap dibahas pada buku lain.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan ini menjadi landasan untuk PPDAC, perumusan pertanyaan, dan pemisahan fakta dari kesimpulan. Deskripsi dapat menjadi masukan inferensi, sedangkan penalaran data mengawasi mutu kedua tahap tersebut.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim ialah menganggap semua angka sebagai inferensi, menyamakan sampel dengan populasi, atau mengira ringkasan deskriptif membuktikan sebab-akibat. Klaim harus disesuaikan dengan rancangan dan cakupan data.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Peta cabang statistika dari deskripsi ke inferensi</h3></summary>
-
+  <summary><h3>B. Siklus Investigasi Statistika (PPDAC: Problem, Plan, Data, Analysis, Conclusion)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan siklus investigasi statistika (ppdac: problem, plan, data, analysis, conclusion) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta cabang statistika dari deskripsi ke inferensi secara tepat dalam rangkaian gagasan statistika sebagai cara menjawab pertanyaan. Pada akhir subbab, pembaca sanggup membedakan peta cabang statistika dari deskripsi ke inferensi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan statistika sebagai cara menjawab pertanyaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok peta cabang statistika dari deskripsi ke inferensi dalam gagasan statistika sebagai cara menjawab pertanyaan</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta cabang statistika dari deskripsi ke inferensi sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — peta cabang statistika dari deskripsi ke inferensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan statistika sebagai cara menjawab pertanyaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta cabang statistika dari deskripsi ke inferensi diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta cabang statistika dari deskripsi ke inferensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta cabang statistika dari deskripsi ke inferensi dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada peta cabang statistika dari deskripsi ke inferensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta cabang statistika dari deskripsi ke inferensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta cabang statistika dari deskripsi ke inferensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan statistika sebagai cara menjawab pertanyaan. Ruang subbab sebelumnya ("Pertanyaan yang dapat dijawab data") dan subbab berikutnya ("Contoh pertanyaan bisnis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan yang dapat dijawab data" sebagai bekal masuk; tanpa bekal itu, peta cabang statistika dari deskripsi ke inferensi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pertanyaan bisnis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta cabang statistika dari deskripsi ke inferensi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan PPDAC sebagai siklus investigasi statistika yang menghubungkan pertanyaan, rancangan, pengumpulan data, analisis, dan kesimpulan. Siklus dapat ditinjau ulang ketika bukti belum memadai.</p>
+  <h4>Poin bahasan</h4><p>Bahas Problem sebagai perumusan masalah, Plan sebagai rancangan pengamatan, Data sebagai hasil pengumpulan, Analysis sebagai pengorganisasian dan pemeriksaan bukti, serta Conclusion sebagai jawaban yang dibatasi konteks dan mutu data.</p>
+  <h4>Definisi &amp; notasi</h4><p>PPDAC adalah singkatan Problem, Plan, Data, Analysis, Conclusion. Urutan ini bukan resep mekanis: kesimpulan atau pemeriksaan data dapat memunculkan pertanyaan baru dan mengharuskan revisi rancangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nyatakan masalah dan populasi sasaran; rancang variabel serta cara memperoleh data; kumpulkan dan periksa data; lakukan analisis yang sesuai; simpulkan dengan menyebut batas bukti. Catat perubahan langkah dan alasannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menilai waktu perjalanan mahasiswa, tetapkan pertanyaan, pilih hari dan cara pencatatan, kumpulkan durasi, rangkum hasil, lalu simpulkan hanya untuk kondisi yang diamati. Latihan: tunjukkan risiko tiap tahap.</p>
+  <h4>Batas Cakupan</h4><p>PPDAC diperkenalkan sebagai kerangka kerja, bukan protokol sampling atau analisis lengkap. Subbab tidak membahas desain eksperimen secara rinci, perhitungan inferensial, maupun teknik visualisasi lanjut.</p>
+  <h4>Keterkaitan</h4><p>PPDAC merangkai pertanyaan deskriptif, komparatif, atau asosiatif dengan pilihan data dan bentuk kesimpulan. Perhatian pada variabilitas diperlukan sejak perencanaan hingga interpretasi hasil.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memulai analisis sebelum pertanyaan jelas, mengumpulkan data tanpa rancangan, atau menyimpulkan lebih luas daripada cakupan pengamatan. Tahap Conclusion bukan sekadar mengulang angka hasil.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pertanyaan bisnis</h3></summary>
-
+  <summary><h3>C. Peran Variabilitas dalam Setiap Pengamatan Empiris</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan peran variabilitas dalam setiap pengamatan empiris secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pertanyaan bisnis secara tepat dalam rangkaian gagasan statistika sebagai cara menjawab pertanyaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pertanyaan bisnis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pertanyaan bisnis dalam gagasan statistika sebagai cara menjawab pertanyaan</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pertanyaan bisnis, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — contoh pertanyaan bisnis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan statistika sebagai cara menjawab pertanyaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pertanyaan bisnis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pertanyaan bisnis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan statistika sebagai cara menjawab pertanyaan yang memuat contoh pertanyaan bisnis: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada contoh pertanyaan bisnis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pertanyaan bisnis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pertanyaan bisnis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan statistika sebagai cara menjawab pertanyaan. Ruang subbab sebelumnya ("Peta cabang statistika dari deskripsi ke inferensi") dan subbab berikutnya ("Menyimpulkan batas statistika") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta cabang statistika dari deskripsi ke inferensi" sebagai bekal masuk; tanpa bekal itu, contoh pertanyaan bisnis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan batas statistika", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa memahami variabilitas sebagai perbedaan hasil pengamatan yang wajar dan penting dalam data empiris. Mereka mampu menanyakan sumber variasi sebelum menafsirkan pola atau membandingkan kelompok.</p>
+  <h4>Poin bahasan</h4><p>Jelaskan bahwa pengamatan berulang pada objek berbeda atau waktu berbeda dapat menghasilkan nilai berlainan. Sumbernya meliputi variasi alami, kondisi pengukuran, alat, pencatatan, dan pemilihan unit yang diamati.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabilitas adalah keragaman nilai dalam suatu kumpulan pengamatan atau antarulangan. Jika xᵢ menyatakan pengamatan ke-i untuk i = 1,…,n, nilai xᵢ tidak harus sama meskipun prosedur serupa digunakan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulailah dengan memeriksa satuan, rentang nilai, dan pola pengamatan secara kontekstual; telusuri kemungkinan sumber variasi dan kesalahan pencatatan. Ukuran penyebaran formal dibahas pada bab tersendiri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua pengukuran durasi perjalanan, 24 dan 31 menit, berbeda 7 menit; periksa rute, waktu, dan cara ukur sebelum menyebut satu nilai sebagai kebiasaan. Latihan: usulkan sumber variasi untuk suhu harian.</p>
+  <h4>Batas Cakupan</h4><p>Subbab menekankan makna dan sumber variabilitas, bukan derivasi rentang, varians, atau simpangan baku. Pembahasan tidak mencakup distribusi teoretis, model probabilitas, maupun analisis EDA lanjut.</p>
+  <h4>Keterkaitan</h4><p>Variabilitas menjelaskan mengapa sampel tidak identik dan mengapa ringkasan tunggal dapat menghilangkan informasi. Konsep ini mendukung perbandingan kelompok, perencanaan pengumpulan data, dan kehati-hatian inferensial.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan setiap perbedaan sebagai kesalahan atau sebagai efek nyata. Mengabaikan variasi, mencampur variasi alami dengan kekeliruan ukur, dan hanya melaporkan nilai tipikal dapat menyesatkan pembaca.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan batas statistika</h3></summary>
-
+  <summary><h3>D. Jenis Pertanyaan Statistika: Deskriptif, Komparatif, dan Asosiatif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan jenis pertanyaan statistika: deskriptif, komparatif, dan asosiatif secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan batas statistika secara tepat dalam rangkaian gagasan statistika sebagai cara menjawab pertanyaan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan batas statistika dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan statistika sebagai cara menjawab pertanyaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan batas statistika dalam gagasan statistika sebagai cara menjawab pertanyaan</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan batas statistika, dibaca persis dalam pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — menyimpulkan batas statistika — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan statistika sebagai cara menjawab pertanyaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan batas statistika.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan batas statistika, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan statistika sebagai cara menjawab pertanyaan yang memuat menyimpulkan batas statistika: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada menyimpulkan batas statistika baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan batas statistika diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan batas statistika, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan statistika sebagai cara menjawab pertanyaan. Ruang subbab sebelumnya ("Contoh pertanyaan bisnis") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pertanyaan bisnis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan batas statistika kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan batas statistika ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali pertanyaan deskriptif, komparatif, dan asosiatif serta menghubungkan masing-masing dengan data yang dibutuhkan. Tujuannya ialah menjaga kesesuaian antara pertanyaan, analisis, dan klaim.</p>
+  <h4>Poin bahasan</h4><p>Pertanyaan deskriptif menanyakan ciri satu kelompok; komparatif menanyakan perbedaan antarkelompok; asosiatif menanyakan keterkaitan dua variabel. Tekankan bahwa asosiasi tidak dengan sendirinya menunjukkan sebab-akibat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk unit pengamatan i, Xᵢ dan Yᵢ dapat menyatakan dua variabel. Deskripsi merangkum satu variabel atau kelompok; komparasi membandingkan kelompok; asosiasi menelaah perubahan bersama X dan Y.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi unit, variabel, kelompok, dan cakupan waktu; rumuskan apa yang ingin diketahui; tentukan data yang sesuai. Pilih ringkasan atau perbandingan yang relevan tanpa mengklaim kausalitas dari keterkaitan saja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Berapa lama perjalanan mahasiswa? adalah deskriptif; apakah durasi berbeda menurut moda? adalah komparatif; apakah jarak berkaitan dengan durasi? adalah asosiatif. Latihan: klasifikasikan pertanyaan tentang jam belajar dan nilai.</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi ini membantu merancang kajian, bukan mengajarkan teknik komparasi atau pengukuran korelasi. Boxplot, korelasi, pemodelan, dan penentuan sebab-akibat berada di luar cakupan subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Jenis pertanyaan menentukan variabel yang dicatat dan bentuk penyajian yang masuk akal dalam siklus PPDAC. Perumusan yang tepat juga membatasi kesimpulan agar sesuai dengan data yang benar-benar tersedia.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut pertanyaan dua variabel selalu kausal, membandingkan kelompok yang definisinya tidak jelas, atau merumuskan pertanyaan tanpa populasi dan periode. Bedakan keterkaitan dari pengaruh.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Pembedaan Fakta Data, Model, dan Kesimpulan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pembedaan fakta data, model, dan kesimpulan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian gagasan statistika sebagai cara menjawab pertanyaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menata data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam gagasan statistika sebagai cara menjawab pertanyaan</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menata data sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (latihan menata data) diurai lebih dulu, sebab kekeliruan pada gagasan statistika sebagai cara menjawab pertanyaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menata data diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menata data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menata data dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada latihan menata data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menata data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menata data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan statistika sebagai cara menjawab pertanyaan. Ruang subbab sebelumnya ("Menyimpulkan batas statistika") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan batas statistika" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menata data sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan fakta data yang tercatat, model yang menyederhanakan fenomena, dan kesimpulan yang menafsirkan bukti. Pembedaan ini mencegah asumsi model disajikan seolah-olah hasil pengamatan langsung.</p>
+  <h4>Poin bahasan</h4><p>Bahas asal data dan aturan pencatatan; model sebagai representasi dengan asumsi; serta kesimpulan sebagai jawaban terhadap pertanyaan. Jelaskan bahwa interpretasi selalu bergantung pada konteks dan kualitas pengukuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fakta data adalah nilai yang dicatat melalui prosedur tertentu; model adalah representasi konseptual atau matematis; kesimpulan adalah pernyataan yang ditarik dari data dan model. Ketiganya memiliki status epistemik berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap klaim, telusuri nilai yang diamati, asumsi yang ditambahkan, dan langkah penalaran menuju kesimpulan. Nyatakan keterbatasan pengukuran, cakupan data, serta asumsi model yang relevan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan menunjukkan suhu 18 °C; model menganggap perubahan suhu harian halus; kesimpulan menyatakan pagi itu lebih sejuk daripada siang setelah data pembanding diperiksa. Latihan: tandai fakta, asumsi, dan simpulan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab memperkenalkan perbedaan konseptual, bukan teori pemodelan atau evaluasi formal kecocokan model. Tidak dibahas pemilihan model statistik, estimasi parameter, atau pengujian asumsi secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan ini melengkapi PPDAC: data diperoleh pada tahap Data, model dapat membantu Analysis, dan Conclusion harus menyatakan dasar serta batas penafsirannya. Ini juga menopang penalaran data yang transparan.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan angka tercatat dengan fenomena tanpa galat ukur, atau menganggap model sebagai kenyataan. Kesimpulan yang melampaui data, mengabaikan asumsi, atau tidak menyebut konteks berisiko menyesatkan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jenis peubah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian gagasan statistika sebagai cara menjawab pertanyaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jenis peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam gagasan statistika sebagai cara menjawab pertanyaan</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jenis peubah sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — memeriksa jenis peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan statistika sebagai cara menjawab pertanyaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jenis peubah diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jenis peubah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jenis peubah dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada memeriksa jenis peubah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jenis peubah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jenis peubah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan statistika sebagai cara menjawab pertanyaan. Ruang subbab sebelumnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan statistika sebagai cara menjawab pertanyaan untuk dipakai pada bab berikutnya, "Populasi dan sampel". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jenis peubah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jenis peubah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan statistika sebagai cara menjawab pertanyaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Populasi dan sampel</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui beda keduanya; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan populasi dan sampel sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Entitas Data, Variabel, dan Observasi</h2></summary>
+<p><strong>Catatan:</strong> Bab 2 membahas entitas data, variabel, dan observasi beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Beda keduanya</h3></summary>
-
+  <summary><h3>A. Unit Observasi, Individu, Kasus, dan Konteks Pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan unit observasi, individu, kasus, dan konteks pengukuran secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beda keduanya secara tepat dalam rangkaian populasi dan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil beda keduanya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok beda keduanya dalam populasi dan sampel</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: beda keduanya dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (beda keduanya) diurai lebih dulu, sebab kekeliruan pada populasi dan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada beda keduanya bertumpu pada pakem cabang ini: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal beda keduanya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi populasi dan sampel diambil kasus yang memuat beda keduanya, lalu beda keduanya dikerjakan mengikuti pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data beda keduanya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga beda keduanya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini populasi dan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, beda keduanya meletakkan bekal bagi seluruh rangkaian populasi dan sampel. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan populasi dan sampel dengan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menentukan unit observasi secara tepat, membedakannya dari individu dan kasus, serta menjelaskan bagaimana konteks pengukuran membatasi makna dan cakupan setiap observasi dalam suatu penelitian.</p>
+  <h4>Poin bahasan</h4><p>Uraikan unit sebagai entitas tempat data dicatat, individu sebagai anggota populasi, dan kasus sebagai unit analisis. Bahas pula konteks pengukuran: siapa atau apa yang diukur, kapan, di mana, dan dengan prosedur apa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Unit observasi ialah entitas yang menghasilkan satu atau lebih catatan pengukuran. Individu dapat berupa orang, rumah tangga, atau organisasi; kasus adalah unit yang dianalisis. Simbol i dapat menandai unit ke-i.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus khusus. Tentukan pertanyaan penelitian, identifikasi entitas yang diukur, tetapkan unit pencatatan dan analisis, lalu dokumentasikan waktu, tempat, instrumen, serta prosedur agar observasi dapat ditafsirkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei mencatat tinggi 60 mahasiswa; mahasiswa menjadi unit observasi dan setiap mahasiswa satu kasus. Jika tinggi dicatat dua kali, jumlah catatan menjadi 120, tetapi jumlah individu tetap 60. Jelaskan unit analisisnya.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan berfokus pada penentuan unit dan konteks pencatatan. Teknik pemilihan sampel, ketergantungan antarpengukuran, pembobotan, serta generalisasi ke populasi dibahas terpisah dan tidak dikembangkan di sini.</p>
+  <h4>Keterkaitan</h4><p>Penetapan unit observasi mendahului identifikasi variabel dan penyusunan tabel data. Kejelasan unit juga diperlukan untuk membedakan data potong lintang, deret waktu, dan panel pada subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyamakan individu dengan catatan pengukuran, atau menganggap setiap baris selalu mewakili orang. Pengukuran berulang dapat menghasilkan beberapa catatan dari satu individu.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Konsep Variabel sebagai Atribut yang Bervariasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan konsep variabel sebagai atribut yang bervariasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian populasi dan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam populasi dan sampel</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada populasi dan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi populasi dan sampel diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam populasi dan sampel. Ruang subbab sebelumnya ("Beda keduanya") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Beda keduanya" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan populasi dan sampel dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan variabel sebagai atribut yang nilainya dapat berbeda antarunit atau waktu, serta membedakan variabel dari nilai hasil pengamatan dan mengenali perannya dalam pencatatan data.</p>
+  <h4>Poin bahasan</h4><p>Bahas atribut yang diukur atau diklasifikasikan, variasi nilai antarunit, dan kemungkinan nilai berubah sepanjang waktu. Kenalkan bentuk numerik dan kategoris tanpa membahas pemilihan ringkasan statistik atau analisis lanjut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel adalah karakteristik yang dapat mengambil nilai berbeda pada unit pengamatan. X dapat menandai suatu variabel, sedangkan xᵢ menyatakan nilai variabel X pada unit ke-i; kategori juga merupakan nilai yang sah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak diperlukan rumus. Untuk menetapkan variabel, nyatakan atribut, unit pengukuran atau kategori, aturan pencatatan, dan periode rujukan; periksa bahwa nilai yang dicatat sesuai definisi operasional yang konsisten.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada data 4 toko, jumlah pekerja berturut-turut 3, 5, 5, dan 8 merupakan nilai variabel jumlah pekerja. Jenis toko, misalnya pasar atau apotek, adalah variabel kategoris. Tentukan nilai tiap variabel.</p>
+  <h4>Batas Cakupan</h4><p>Subbab membahas makna dan pencatatan variabel, bukan skala pengukuran secara mendalam, pengodean kompleks, pemilihan ukuran pemusatan atau penyebaran, maupun pemodelan hubungan antarvariabel.</p>
+  <h4>Keterkaitan</h4><p>Variabel mengisi kolom dalam struktur data, sementara nilainya dicatat untuk unit pada baris. Pembedaan ini menjadi dasar membaca tabel serta memahami peran variabel bebas, terikat, dan perancu.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan variabel dengan satu nilai tertentu: usia adalah variabel, sedangkan 19 tahun adalah satu nilainya. Nama kolom yang kabur atau satu kolom berisi beberapa atribut juga menyulitkan interpretasi.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Distingsi Variabel Bebas, Terikat, dan Perancu (Confounding)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan distingsi variabel bebas, terikat, dan perancu (confounding) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian populasi dan sampel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam populasi dan sampel</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam populasi dan sampel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang populasi dan sampel yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini populasi dan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali peran variabel bebas dan terikat dalam pertanyaan penelitian serta menjelaskan bahwa variabel perancu dapat terkait dengan keduanya, tanpa menyimpulkan hubungan sebab-akibat hanya dari asosiasi.</p>
+  <h4>Poin bahasan</h4><p>Jelaskan variabel bebas sebagai faktor penjelas yang ditelaah dan variabel terikat sebagai hasil yang diamati. Perancu berkaitan dengan paparan dan hasil, sehingga asosiasi keduanya dapat memberi gambaran yang menyesatkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan X variabel bebas dan Y variabel terikat. Z disebut perancu bila berkaitan dengan X dan Y dalam konteks kajian sehingga hubungan X–Y dapat tercampur. Penetapannya bergantung pada pertanyaan dan rancangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus tunggal untuk menetapkan perancu. Nyatakan pertanyaan dan urutan waktu, gambarkan alasan substantif hubungan X, Y, dan kandidat Z, lalu bedakan pengamatan asosiasi dari bukti efek kausal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data observasional menunjukkan pemakaian payung berkaitan dengan jalan basah. Hujan dapat menjadi perancu karena mendorong orang memakai payung sekaligus membasahi jalan. Identifikasi X, Y, dan Z pada contoh ini.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan hanya memperkenalkan peran variabel dan gagasan perancuan. Diagram kausal formal, pengendalian statistik, rancangan eksperimen, identifikasi efek, dan kerangka inferensi kausal tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Peran variabel bergantung pada tujuan studi, bukan semata-mata jenis datanya. Pengenalan ini membantu membaca tabel dan menilai konteks pengukuran sebelum pembahasan inferensi pada buku lanjutan.</p>
+  <h4>Kesalahan umum</h4><p>Variabel bebas tidak otomatis menyebabkan perubahan pada variabel terikat, terutama dalam data observasional. Perancu juga bukan sekadar variabel yang berkorelasi dengan hasil; konteks hubungan dengan paparan perlu dipertimbangkan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Data Cross-Sectional, Deret Waktu, dan Panel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan data cross-sectional, deret waktu, dan panel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian populasi dan sampel. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam populasi dan sampel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam populasi dan sampel</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada populasi dan sampel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini populasi dan sampel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan data cross-sectional, deret waktu, dan panel berdasarkan unit serta dimensi waktu, kemudian memilih deskripsi struktur yang sesuai dengan cara observasi dikumpulkan.</p>
+  <h4>Poin bahasan</h4><p>Cross-sectional mencatat banyak unit pada satu waktu atau periode; deret waktu mencatat satu unit atau agregat berulang sepanjang waktu; panel mengikuti banyak unit yang sama pada beberapa waktu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Data cross-sectional dapat ditulis xᵢ untuk unit i. Deret waktu dapat ditulis xₜ untuk waktu t. Panel memerlukan dua indeks, xᵢₜ, bagi unit i pada waktu t; keberadaan kedua indeks tidak menjamin data lengkap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi unit, waktu pencatatan, dan apakah unit yang sama diikuti. Hitung jumlah unit dan periode secara terpisah, lalu tandai data hilang atau pergantian unit sebelum menyebut struktur cross-sectional, deret waktu, atau panel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pendapatan 30 rumah tangga pada 2024 bersifat cross-sectional. Suhu harian satu kota selama 7 hari adalah deret waktu. Pendapatan 30 rumah tangga yang sama pada 2023 dan 2024 membentuk panel.</p>
+  <h4>Batas Cakupan</h4><p>Subbab membedakan struktur berdasarkan unit dan waktu, bukan membahas pemodelan tren, musiman, autokorelasi, data panel tak seimbang, atau metode inferensial untuk pengamatan berulang.</p>
+  <h4>Keterkaitan</h4><p>Struktur waktu menentukan arti satu baris dan satu observasi, sehingga terkait langsung dengan unit observasi serta tata letak data tidy. Identifikasi struktur juga mencegah salah membaca pengukuran berulang sebagai unit baru.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut pengamatan berulang pada satu unit sebagai panel. Panel mensyaratkan banyak unit yang diikuti lintas waktu; deret waktu biasanya menekankan urutan nilai pada satu unit atau agregat.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa jenis peubah</h3></summary>
-
+  <summary><h3>E. Struktur Data Tidy: Baris, Kolom, dan Satu Nilai per Sel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan struktur data tidy: baris, kolom, dan satu nilai per sel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian populasi dan sampel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jenis peubah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam populasi dan sampel</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jenis peubah sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jenis peubah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di populasi dan sampel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jenis peubah diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jenis peubah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jenis peubah dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada memeriksa jenis peubah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jenis peubah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jenis peubah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam populasi dan sampel. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal populasi dan sampel untuk dipakai pada bab berikutnya, "Jenis data menurut skala". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jenis peubah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membaca dan menyusun data dalam format tidy dengan mengenali baris sebagai unit observasi, kolom sebagai variabel, dan setiap sel sebagai satu nilai, disertai pengenal yang jelas.</p>
+  <h4>Poin bahasan</h4><p>Terangkan prinsip satu variabel per kolom, satu observasi per baris, dan satu nilai per sel. Bahas nama kolom yang informatif, pengenal unit, serta pencatatan nilai hilang tanpa menggabungkan beberapa informasi dalam satu sel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam tabel tidy, baris i mewakili satu observasi, kolom j mewakili variabel, dan sel (i,j) berisi satu nilai. Pengenal membedakan unit; nilai yang hilang dicatat secara eksplisit menurut konvensi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat tabel dengan satu kolom pengenal dan kolom terpisah untuk tiap variabel. Periksa bahwa setiap baris mewakili satu unit pada satu konteks waktu, sel berisi satu nilai, dan nama kolom menjelaskan isinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabel mahasiswa memuat kolom ID, program studi, dan usia; tiap baris satu mahasiswa. Jika daftar mata kuliah ditulis sebagai Matematika;Fisika dalam satu sel, pisahkan catatan agar tiap sel memuat satu nilai.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mengenalkan tata letak tabular dan prinsip tidy, bukan sintaks perangkat lunak, normalisasi basis data, transformasi kompleks, pengelolaan basis data, atau visualisasi eksploratif tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Format tidy menerapkan pembedaan unit observasi dan variabel dalam tabel yang dapat dibaca. Struktur ini memudahkan pengenalan data cross-sectional, deret waktu, dan panel melalui pengenal serta kolom waktu.</p>
+  <h4>Kesalahan umum</h4><p>Hindari menaruh beberapa nilai dalam satu sel, memakai satu kolom untuk banyak variabel, atau menggabungkan beberapa observasi dalam satu baris. Sel kosong tanpa penjelasan juga dapat disalahartikan sebagai nol.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Jenis data menurut skala</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui nominal; Ordinal; Interval dan rasio; Contoh kasus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jenis data menurut skala sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Skala Pengukuran Stevens dan Jenis Variabel</h2></summary>
+<p><strong>Catatan:</strong> Bab 3 membahas skala pengukuran stevens dan jenis variabel beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Nominal</h3></summary>
-
+  <summary><h3>A. Variabel Kategorik (Nominal dan Ordinal) serta Sifat Operasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan variabel kategorik (nominal dan ordinal) serta sifat operasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nominal secara tepat dalam rangkaian jenis data menurut skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok nominal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok nominal dalam jenis data menurut skala</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nominal sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (nominal) diurai lebih dulu, sebab kekeliruan pada jenis data menurut skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nominal diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nominal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nominal dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada nominal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nominal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nominal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jenis data menurut skala. Ruang subbab berikutnya ("Ordinal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nominal meletakkan bekal bagi seluruh rangkaian jenis data menurut skala. Ke depan, hasilnya diteruskan ke "Ordinal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nominal sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan variabel nominal dan ordinal serta menjelaskan operasi yang bermakna pada masing-masing skala, sehingga kode kategori tidak keliru ditafsirkan sebagai besaran numerik yang dapat dihitung.</p>
+  <h4>Poin bahasan</h4><p>Nominal mengelompokkan objek tanpa urutan, sedangkan ordinal menetapkan urutan kategori tanpa menjamin jarak antarkategori sama. Keduanya menyatakan kategori; urutan hanya bermakna pada skala ordinal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel nominal X memetakan objek ke label kategori, misalnya golongan darah. Variabel ordinal X memetakan objek ke kategori berurutan, misalnya tingkat kepuasan rendah, sedang, tinggi; jaraknya tidak terukur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk nominal, gunakan kesamaan dan frekuensi kategori; untuk ordinal, gunakan pula relasi urutan. Pengodean 1, 2, 3 pada ordinal menunjukkan peringkat, bukan selisih yang setara atau operasi aritmetika yang sah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Golongan darah A, B, AB, O berskala nominal; peringkat lomba pertama, kedua, ketiga berskala ordinal. Latihan: tentukan apakah median peringkat bermakna dan jelaskan mengapa selisih kode 1 dan 2 tidak terukur.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan membatasi diri pada pengenalan skala, operasi yang sah, dan ringkasan dasar. Pengembangan model kategori, analisis ordinal lanjut, serta derivasi ukuran pemusatan dan penyebaran dibahas di luar subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan kategori tanpa urutan dan kategori berurutan membantu menetapkan jenis variabel sebelum memilih tabel atau grafik. Bagian ini menjadi landasan untuk membahas kode numerik dan transformasi skala.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghitung rata-rata kode nominal atau menganggap jarak ordinal seragam. Angka yang dipakai sebagai label tidak mengubah makna kategori; interpretasi harus kembali pada sifat variabel.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Ordinal</h3></summary>
-
+  <summary><h3>B. Variabel Kuantitatif Diskret dan Kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan variabel kuantitatif diskret dan kontinu secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ordinal secara tepat dalam rangkaian jenis data menurut skala. Pada akhir subbab, pembaca sanggup membedakan ordinal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jenis data menurut skala.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ordinal dalam jenis data menurut skala</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ordinal, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — ordinal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jenis data menurut skala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ordinal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ordinal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jenis data menurut skala yang memuat ordinal: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada ordinal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ordinal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ordinal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jenis data menurut skala. Ruang subbab sebelumnya ("Nominal") dan subbab berikutnya ("Interval dan rasio") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nominal" sebagai bekal masuk; tanpa bekal itu, ordinal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Interval dan rasio", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali variabel kuantitatif diskret dan kontinu dari nilai yang mungkin, serta memilih cara pencatatan yang sesuai tanpa menyamakan ketelitian alat ukur dengan sifat variabel.</p>
+  <h4>Poin bahasan</h4><p>Variabel diskret memiliki nilai terpisah yang dapat dihitung, sering berupa bilangan cacah. Variabel kontinu dapat mengambil nilai pada suatu rentang; pencatatan desimalnya bergantung pada ketelitian pengukuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel kuantitatif X menyatakan besaran numerik. X diskret memiliki himpunan nilai terhitung, seperti jumlah anak; X kontinu secara konseptual dapat mengambil sembarang nilai dalam rentang, seperti massa atau waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan apakah nilai berasal dari penghitungan atau pengukuran, lalu periksa nilai yang mungkin secara konseptual. Catat satuan dan ketelitian instrumen; pembulatan hasil ukur tidak otomatis menjadikan variabel kontinu bersifat diskret.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jumlah buku pada rak berupa 0, 1, 2, dan seterusnya sehingga diskret. Massa paket 2,35 kg merupakan pengukuran kontinu yang dibulatkan. Latihan: klasifikasikan durasi perjalanan dan jumlah penumpang.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini menjelaskan klasifikasi variabel serta peran pencatatan dan ketelitian. Distribusi peluang diskret atau kontinu, pemodelan, dan teknik analisis lanjut tidak dibahas karena berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Klasifikasi diskret atau kontinu melengkapi pembedaan kategori dan kuantitas. Bersama skala pengukuran, klasifikasi ini membantu menentukan bentuk penyajian data yang tidak menyiratkan sifat yang keliru.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut data kontinu sebagai diskret hanya karena dicatat dalam bilangan bulat. Sebaliknya, kode bilangan untuk kategori bukan variabel kuantitatif hanya karena nilainya dapat dijumlahkan secara aritmetika.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Interval dan rasio</h3></summary>
-
+  <summary><h3>C. Skala Interval versus Skala Rasio dan Makna Nol Mutlak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan skala interval versus skala rasio dan makna nol mutlak secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan interval dan rasio secara tepat dalam rangkaian jenis data menurut skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok interval tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok interval dalam jenis data menurut skala</li>
-    <li>Pokok rasio pada subbab ini</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti interval dan rasio sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — interval; rasio — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jenis data menurut skala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur interval dan rasio diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi interval dan rasio pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus interval dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada interval dan rasio, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data interval yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang interval dan rasio dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jenis data menurut skala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ordinal") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ordinal" sebagai bekal masuk; tanpa bekal itu, interval dan rasio kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil interval dan rasio sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan skala interval dan rasio dengan menilai makna nol serta operasi perbandingan yang sah, dan menjelaskan mengapa rasio nilai bermakna hanya pada skala rasio.</p>
+  <h4>Poin bahasan</h4><p>Skala interval memiliki urutan dan selisih bermakna, tetapi nolnya bukan ketiadaan besaran. Skala rasio memiliki sifat tersebut sekaligus nol mutlak, sehingga perbandingan kelipatan dapat ditafsirkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada skala interval, selisih X₂−X₁ bermakna, tetapi X=0 bergantung pada titik acuan. Pada skala rasio, nol menyatakan ketiadaan besaran; karena itu, rasio X₂/X₁ dapat bermakna.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah perbedaan nilai memiliki satuan yang tetap, lalu tanyakan apakah nol menyatakan ketiadaan besaran. Jika nol hanya acuan, tafsirkan selisih, bukan rasio; jika nol mutlak, rasio dapat ditafsirkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Suhu 20°C bukan dua kali lebih panas daripada 10°C karena titik nol Celsius bukan nol mutlak. Massa 4 kg adalah dua kali massa 2 kg. Latihan: jelaskan mengapa selisih suhu tetap bermakna.</p>
+  <h4>Batas Cakupan</h4><p>Fokus subbab ialah makna nol, selisih, dan rasio pada contoh pengukuran. Pembahasan ketidakpastian pengukuran, konversi satuan secara rinci, serta inferensi tentang parameter tidak termasuk cakupan.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan interval dan rasio memperhalus klasifikasi variabel kuantitatif. Makna skala ini menentukan apakah ringkasan berbasis selisih atau perbandingan, serta mencegah tafsir rasio yang menyesatkan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut nol pada skala interval sebagai ketiadaan sifat, lalu menafsirkan rasio nilai Celsius. Nol harus dinilai menurut definisi besaran, bukan sekadar karena angka nol muncul.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Contoh kasus</h3></summary>
-
+  <summary><h3>D. Implikasi Skala Pengukuran terhadap Ringkasan dan Grafik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan implikasi skala pengukuran terhadap ringkasan dan grafik secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian jenis data menurut skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam jenis data menurut skala</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jenis data menurut skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jenis data menurut skala yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jenis data menurut skala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Interval dan rasio") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Interval dan rasio" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menghubungkan skala pengukuran dengan ringkasan dan grafik yang sesuai, serta menghindari penyajian yang menambahkan urutan, jarak, atau makna kuantitatif yang tidak didukung data.</p>
+  <h4>Poin bahasan</h4><p>Kategori nominal diringkas dengan frekuensi atau proporsi; ordinal mempertahankan urutan. Data kuantitatif dapat diringkas numerik dan ditampilkan menurut nilai, dengan pilihan grafik disesuaikan tujuan serta sifat data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan adalah penyajian terpilih atas data, sedangkan grafik menampilkan pola secara visual. Kesesuaiannya bergantung pada skala: label kategori, peringkat, atau besaran numerik dengan satuan dan jarak bermakna.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi skala dan tujuan, lalu pilih tabel frekuensi untuk kategori, susunan berurutan untuk ordinal, atau ringkasan dan grafik kuantitatif untuk besaran. Cantumkan label, satuan, serta dasar pengurutan yang relevan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk warna kendaraan, tampilkan frekuensi tiap warna; jangan buat sumbu numerik dari kode warna. Untuk tingkat kepuasan, urutkan kategori. Latihan: pilih penyajian yang tepat bagi panjang benda dalam sentimeter.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mencakup prinsip pemilihan ringkasan dan grafik dasar, bukan teknik EDA lanjut, boxplot, violin, korelasi, atau perbandingan mendalam ukuran pemusatan dan penyebaran.</p>
+  <h4>Keterkaitan</h4><p>Bagian ini menerapkan klasifikasi variabel dan skala pada komunikasi data. Pilihan penyajian yang tepat mendukung pembacaan pola serta mengurangi risiko pembaca menafsirkan kode atau urutan secara keliru.</p>
+  <h4>Kesalahan umum</h4><p>Grafik batang kategori yang diberi jarak seolah-olah membentuk skala numerik dapat menyiratkan urutan palsu. Jangan menghapus urutan ordinal atau memberi satuan kuantitatif pada kode kategori.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Kesalahan Umum Mengkodekan Kategori sebagai Angka Numerik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan kesalahan umum mengkodekan kategori sebagai angka numerik secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian jenis data menurut skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam jenis data menurut skala</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jenis data menurut skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jenis data menurut skala yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jenis data menurut skala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jenis data menurut skala untuk dipakai pada bab berikutnya, "Data kuantitatif dan kategorik". Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengidentifikasi kode angka yang sekadar menjadi label kategori, menjelaskan akibat analisis aritmetika yang keliru, serta merancang pencatatan dan penyajian yang mempertahankan makna variabel.</p>
+  <h4>Poin bahasan</h4><p>Kode numerik memudahkan entri dan pengolahan, tetapi tidak otomatis menyatakan besaran. Untuk kategori nominal, angka hanya label; untuk ordinal, angka dapat menyatakan urutan, namun belum menyatakan jarak antartingkat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan C kategori dan g(C) kode numerik. Jika g hanya memberi label, operasi aritmetika pada kodenya tidak bermakna. Pada kode ordinal, urutan kode mencerminkan peringkat, bukan selisih terukur.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum menghitung, periksa definisi variabel dan kamus kode. Hitung frekuensi berdasarkan kategori, bukan jumlah label; untuk data ordinal, pertahankan urutan tanpa menganggap selisih antarkode setara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kode jenis kelamin 1 dan 2 tidak menghasilkan kategori bermakna melalui rata-rata 1,5. Kode kepuasan 1–3 dapat menunjukkan urutan, tetapi selisih 1 dan 2 tidak otomatis setara dengan selisih 2 dan 3.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas pengodean, interpretasi, dan pencegahan kesalahan deskriptif. Pemrograman, pemodelan statistik kategori, serta prosedur inferensial untuk variabel kategorik tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman kode kategori menghubungkan skala nominal dan ordinal dengan pemilihan ringkasan, grafik, serta transformasi. Kamus kode yang jelas membantu menjaga interpretasi sejak pengumpulan hingga pelaporan.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung rata-rata kode, menjumlahkan kategori, atau menganggap kenaikan kode sebagai kenaikan besaran adalah kekeliruan. Mengubah angka label tidak mengubah variabel kategori menjadi kuantitatif.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
   </details>
-
+  <details>
+  <summary><h3>F. Transformasi yang Sah pada Masing-Masing Skala</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan transformasi yang sah pada masing-masing skala secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan transformasi yang mempertahankan informasi pada skala nominal, ordinal, interval, dan rasio, serta membedakan perubahan kode yang sah dari perubahan yang merusak makna pengukuran.</p>
+  <h4>Poin bahasan</h4><p>Transformasi yang sah harus mempertahankan relasi yang menjadi dasar skala. Nominal mempertahankan kesamaan, ordinal mempertahankan urutan, interval mempertahankan selisih, dan rasio mempertahankan selisih serta rasio terhadap nol mutlak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Transformasi f memetakan nilai X menjadi f(X). Untuk nominal, pemetaan satu-ke-satu menjaga label; untuk ordinal harus monoton naik; interval mengizinkan f(X)=aX+b dengan a&gt;0; rasio mengizinkan f(X)=aX dengan a&gt;0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan relasi yang wajib dipertahankan, lalu uji transformasi terhadap relasi itu. Pergantian label boleh untuk nominal; transformasi monoton untuk ordinal; skala dan pergeseran positif untuk interval; pengalian positif untuk rasio.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengubah suhu Celsius menjadi Fahrenheit memakai F=1,8C+32 dan mempertahankan selisih interval. Mengubah meter menjadi sentimeter mengalikan nilai dengan 100 dan mempertahankan rasio. Latihan: uji penggeseran nilai rasio.</p>
+  <h4>Batas Cakupan</h4><p>Bagian ini menyajikan prinsip transformasi skala dan contoh sederhana, bukan teori pengukuran formal atau transformasi untuk model inferensial. Perhitungan konversi satuan kompleks tidak menjadi fokus pembahasan.</p>
+  <h4>Keterkaitan</h4><p>Transformasi yang sah menerangkan mengapa pengodean ulang kategori dapat dilakukan tanpa mengubah makna, tetapi operasi pada skala kuantitatif dibatasi sifat interval atau rasio. Ini melengkapi pembahasan nol mutlak.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap transformasi numerik sah dapat mengubah interpretasi. Menambahkan konstanta pada skala rasio menggeser nol mutlak; transformasi ordinal yang membalik urutan juga tidak mempertahankan makna peringkat.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1; Freedman, Pisani, &amp; Purves (2007), Bab 1–2.</em></p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 4: Data kuantitatif dan kategorik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan data kuantitatif dan kategorik sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Populasi, Kerangka Sampling, dan Sampel</h2></summary>
+<p><strong>Catatan:</strong> Bab 4 membahas populasi, kerangka sampling, dan sampel beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Definisi Populasi Target, Populasi Terjangkau, dan Kerangka Sampling</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan definisi populasi target, populasi terjangkau, dan kerangka sampling secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian data kuantitatif dan kategorik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam data kuantitatif dan kategorik</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada data kuantitatif dan kategorik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data kuantitatif dan kategorik diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data kuantitatif dan kategorik. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian data kuantitatif dan kategorik. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan data kuantitatif dan kategorik dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menetapkan siapa atau apa yang menjadi sasaran kajian, membedakan sasaran konseptual dari unit yang benar-benar dapat dijangkau, serta menilai apakah daftar calon unit memadai untuk memilih sampel.</p>
+  <h4>Poin bahasan</h4><p>Uraikan populasi target sebagai seluruh unit yang menjadi sasaran kesimpulan, populasi terjangkau sebagai bagian yang dapat diakses dalam kondisi penelitian, dan kerangka sampling sebagai daftar atau mekanisme identifikasi unit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Populasi target adalah himpunan unit yang ingin dideskripsikan; populasi terjangkau adalah unit yang dapat dijangkau; kerangka sampling adalah daftar operasional unit tersebut. Ketiganya dapat berbeda cakupan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus baku. Tetapkan unit analisis, karakteristik kelayakan, tempat, dan periode; nyatakan populasi target, tentukan populasi terjangkau, lalu periksa sumber, kelengkapan, kemutakhiran, dan duplikasi kerangka.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kajian mahasiswa aktif Universitas X pada 2025 menargetkan seluruh mahasiswa aktif, menjangkau mahasiswa pada kampus yang disurvei, dan memakai daftar registrasi; tandai siapa yang luput bila daftar tidak mencakup mahasiswa cuti.</p>
+  <h4>Batas Cakupan</h4><p>Bahasan berfokus pada penetapan populasi dan kerangka, bukan desain sampling probabilitas secara rinci, pembobotan, estimasi, atau koreksi matematis terhadap kerangka yang tidak lengkap.</p>
+  <h4>Keterkaitan</h4><p>Ketepatan definisi populasi mendasari interpretasi parameter dan batas generalisasi. Kerangka sampling menghubungkan populasi terjangkau dengan proses pemilihan sampel yang dibahas bersama variabilitas sampling.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan populasi target dengan daftar yang tersedia atau menganggap kerangka selalu lengkap. Menyebut responden sebagai populasi tanpa menetapkan unit, lokasi, dan periode juga membuat sasaran kabur.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Distingsi Parameter Populasi dan Statistik Sampel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan distingsi parameter populasi dan statistik sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian data kuantitatif dan kategorik. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam data kuantitatif dan kategorik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam data kuantitatif dan kategorik</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam data kuantitatif dan kategorik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang data kuantitatif dan kategorik yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data kuantitatif dan kategorik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa dapat menjelaskan bahwa parameter merangkum karakteristik populasi, sedangkan statistik dihitung dari sampel, serta mengenali perbedaan keduanya tanpa menganggap nilai sampel pasti sama dengan nilai populasi.</p>
+  <h4>Poin bahasan</h4><p>Bahas perbedaan objek yang diringkas, sumber nilai, dan peran dalam penelitian: parameter mendeskripsikan populasi, sementara statistik mendeskripsikan sampel dan dapat digunakan untuk menaksir parameter.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter adalah ukuran numerik populasi, misalnya μ atau p; statistik adalah ukuran numerik sampel, misalnya x̄ atau p̂. Nilai parameter tetap untuk populasi tertentu, tetapi umumnya tidak diketahui.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk data sampel x₁ hingga xₙ, hitung x̄ = Σxᵢ/n; hasil itu statistik, bukan otomatis parameter. Tentukan dahulu himpunan populasi yang dirujuk sebelum memberi makna pada kedua nilai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika 40 dari 100 mahasiswa terpilih menyatakan setuju, statistik sampel p̂ = 40/100 = 0,40. Proporsi seluruh mahasiswa aktif merupakan parameter yang berbeda dan tidak diketahui hanya dari angka sampel.</p>
+  <h4>Batas Cakupan</h4><p>Subbab mengenalkan perbedaan konseptual dan notasi, bukan teori estimator, sifat tak bias, interval kepercayaan, uji hipotesis, atau prosedur inferensial lengkap yang menjadi bahasan buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Distingsi ini menjelaskan mengapa hasil sampel tidak serta-merta sama dengan kondisi populasi. Ia menjadi dasar pembahasan variabilitas sampling dan penggunaan notasi populasi serta sampel.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyebut x̄ sebagai rerata populasi, menganggap parameter berubah setiap kali sampel diganti, atau menafsirkan statistik sampel sebagai kepastian tentang semua unit.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Bias Cakupan (Undercoverage) dan Kesalahan Non-Sampling</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan bias cakupan (undercoverage) dan kesalahan non-sampling secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian data kuantitatif dan kategorik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam data kuantitatif dan kategorik</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada data kuantitatif dan kategorik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data kuantitatif dan kategorik diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data kuantitatif dan kategorik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan data kuantitatif dan kategorik dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali unit populasi yang tidak tercakup kerangka dan membedakan bias cakupan dari kesalahan non-sampling lain, serta menilai bagaimana masalah tersebut dapat membatasi keterwakilan hasil.</p>
+  <h4>Poin bahasan</h4><p>Jelaskan undercoverage ketika sebagian unit populasi target tidak memiliki peluang masuk melalui kerangka. Bahas pula nonrespons, kesalahan pengukuran, dan kesalahan pengolahan sebagai sumber kesalahan non-sampling.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bias cakupan timbul bila kerangka secara sistematis menghilangkan atau kurang mewakili bagian populasi. Kesalahan non-sampling mencakup masalah pengumpulan dan pengolahan yang tidak semata-mata berasal dari pemilihan sampel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus koreksi universal. Bandingkan definisi target dengan isi kerangka, cari kelompok yang terlewat, telaah pola nonrespons dan mutu pengukuran, lalu laporkan keterbatasan cakupan secara eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei daring tentang penggunaan internet yang hanya memakai daftar pelanggan surel dapat luput dari warga tanpa akses atau alamat surel; jelaskan kelompok yang kurang tercakup dan mengapa hasil perlu ditafsirkan hati-hati.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mengidentifikasi sumber dan konsekuensi kualitatif kesalahan, bukan mengembangkan penyesuaian bobot, model nonrespons, koreksi bias, atau audit operasional survei secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Cakupan kerangka menentukan unit yang mungkin terpilih dan berbeda dari variasi acak antarsampel. Karena itu, keterwakilan dan variabilitas sampling perlu dipahami sebagai persoalan yang berlainan.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut semua kesalahan sebagai bias sampling. Sampel besar tidak otomatis memperbaiki undercoverage, dan respons yang banyak tidak menjamin pengukuran akurat atau kelompok yang luput telah terwakili.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Variabilitas Sampling sebagai Sifat Alami Penarikan Sampel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan variabilitas sampling sebagai sifat alami penarikan sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian data kuantitatif dan kategorik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam data kuantitatif dan kategorik</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada data kuantitatif dan kategorik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data kuantitatif dan kategorik. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa memahami bahwa sampel berbeda dari populasi dan bahwa pengambilan sampel berulang dapat menghasilkan statistik yang berlainan, tanpa menyamakan variasi alami ini dengan kesalahan pencatatan atau bias.</p>
+  <h4>Poin bahasan</h4><p>Perkenalkan variabilitas sampling sebagai perubahan statistik antarsampel yang mungkin diperoleh dari populasi sama dengan prosedur sama. Tekankan sifat alaminya, bahkan ketika pemilihan dilakukan secara cermat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabilitas sampling adalah perbedaan nilai statistik yang muncul karena unit yang terpilih berubah antarsampel. Istilah ini merujuk pada variasi akibat pemilihan, bukan kesalahan sistematis pada kerangka.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Belum diperlukan rumus galat baku. Secara konseptual, bayangkan prosedur pemilihan yang sama diulang pada populasi tetap, catat statistik tiap sampel, lalu amati bahwa nilainya tidak harus identik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari kelas yang sama, dua sampel berukuran 10 dapat memiliki rerata nilai berbeda karena berisi mahasiswa berbeda. Jelaskan sumber perbedaan itu dan bedakan dari nilai yang salah akibat salah input.</p>
+  <h4>Batas Cakupan</h4><p>Subbab memberi intuisi, bukan distribusi sampling, teorema limit pusat, rumus galat baku, ukuran sampel optimal, ataupun penarikan kesimpulan inferensial yang dibahas dalam materi berikutnya.</p>
+  <h4>Keterkaitan</h4><p>Variabilitas sampling menjelaskan mengapa statistik hanya memberi gambaran sampel dan dapat berubah. Konsep ini melengkapi pembedaan parameter-statistik, tetapi tidak mengatasi bias cakupan atau kesalahan pengukuran.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap setiap perbedaan antarsampel menandakan survei gagal atau bias. Sebaliknya, jangan mengira sampel yang besar menghapus seluruh variasi maupun kesalahan non-sampling.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Notasi Standar Populasi ($N, \mu, \sigma, p$) vs Sampel ($n, \bar{x}, s, \hat{p}$)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan notasi standar populasi ($n, \mu, \sigma, p$) vs sampel ($n, \bar{x}, s, \hat{p}$) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian data kuantitatif dan kategorik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menata data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam data kuantitatif dan kategorik</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menata data sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (latihan menata data) diurai lebih dulu, sebab kekeliruan pada data kuantitatif dan kategorik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menata data diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menata data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menata data dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada latihan menata data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menata data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menata data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam data kuantitatif dan kategorik. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menata data sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa dapat membaca dan menggunakan notasi lazim untuk ukuran populasi dan sampel, mengaitkan setiap simbol dengan objeknya, serta menghindari pertukaran simbol ketika menjelaskan ringkasan data.</p>
+  <h4>Poin bahasan</h4><p>Kenalkan N dan n sebagai ukuran populasi dan sampel, μ dan x̄ sebagai rerata, σ dan s sebagai simpangan baku, serta p dan p̂ sebagai proporsi populasi dan proporsi sampel.</p>
+  <h4>Definisi &amp; notasi</h4><p>N menyatakan banyak unit populasi, n banyak unit sampel; μ, σ, dan p merujuk pada parameter populasi; x̄, s, dan p̂ merujuk pada statistik sampel. Notasi dapat bervariasi menurut sumber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk data sampel, x̄ = Σxᵢ/n dan p̂ = k/n, dengan k banyaknya unit berkategori sasaran. Gunakan simbol sesuai himpunan yang diringkas; jangan menghitung parameter dari data sampel tanpa penjelasan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari sampel 25 mahasiswa, 10 memilih opsi A, sehingga n = 25 dan p̂ = 10/25 = 0,40. Nilai p adalah proporsi seluruh populasi yang memilih A, bukan otomatis 0,40.</p>
+  <h4>Batas Cakupan</h4><p>Notasi diperkenalkan sebagai alat membaca deskripsi dan membedakan populasi dari sampel. Turunan rumus s, sifat estimator, distribusi sampling, dan inferensi tidak menjadi sasaran subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Simbol menyatukan konsep populasi target, parameter, statistik, dan variabilitas sampling. Konsistensi notasi membantu pembaca mengenali apakah suatu angka merujuk pada seluruh populasi atau hanya sampel.</p>
+  <h4>Kesalahan umum</h4><p>Hindari menukar N dengan n, μ dengan x̄, σ dengan s, atau p dengan p̂. Jangan menyimpulkan bahwa simbol beraksen topi menunjukkan parameter; p̂ adalah statistik dari data sampel.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jenis peubah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian data kuantitatif dan kategorik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jenis peubah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam data kuantitatif dan kategorik</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jenis peubah dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jenis peubah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di data kuantitatif dan kategorik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jenis peubah bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jenis peubah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi data kuantitatif dan kategorik diambil kasus yang memuat memeriksa jenis peubah, lalu memeriksa jenis peubah dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jenis peubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jenis peubah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam data kuantitatif dan kategorik. Ruang subbab sebelumnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal data kuantitatif dan kategorik untuk dipakai pada bab berikutnya, "Penyajian tabel frekuensi". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan data kuantitatif dan kategorik dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Penyajian tabel frekuensi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui menyusun kelas; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyajian tabel frekuensi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Teknik Penarikan Sampel Acak Dasar</h2></summary>
+<p><strong>Catatan:</strong> Bab 5 membahas teknik penarikan sampel acak dasar beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Menyusun kelas</h3></summary>
-
+  <summary><h3>A. Penarikan Sampel Acak Sederhana (SRS) Tanpa dan Dengan Pengembalian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penarikan sampel acak sederhana (srs) tanpa dan dengan pengembalian secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kelas secara tepat dalam rangkaian penyajian tabel frekuensi. Pada akhir subbab, pembaca sanggup membedakan menyusun kelas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penyajian tabel frekuensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun kelas dalam penyajian tabel frekuensi</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun kelas sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (menyusun kelas) diurai lebih dulu, sebab kekeliruan pada penyajian tabel frekuensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun kelas diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun kelas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun kelas dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada menyusun kelas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun kelas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun kelas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian tabel frekuensi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun kelas meletakkan bekal bagi seluruh rangkaian penyajian tabel frekuensi. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun kelas sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun kelas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyajian tabel frekuensi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan pemilihan unit secara acak sederhana, membedakan pengambilan dengan dan tanpa pengembalian, serta menentukan peluang terpilihnya unit atau sampel dalam populasi terbatas.</p>
+  <h4>Poin bahasan</h4><p>Bahas kerangka sampel, ukuran populasi N dan sampel n, pengacakan yang memberi peluang setara, serta perbedaan peluang pemilihan pada setiap tahap antara prosedur dengan dan tanpa pengembalian.</p>
+  <h4>Definisi &amp; notasi</h4><p>SRS adalah prosedur yang memilih unit dari kerangka sampel secara acak. Tanpa pengembalian, unit terpilih tidak dikembalikan; dengan pengembalian, unit dapat terpilih lagi. N menyatakan populasi dan n ukuran sampel.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk SRS tanpa pengembalian, peluang tiap unit masuk sampel adalah n/N dan ada C(N,n) sampel berukuran n yang setara peluangnya. Dengan pengembalian, peluang satu unit terpilih pada satu tarikan adalah 1/N.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 10 nama, pilih 3 tanpa pengembalian: tiap nama berpeluang 3/10 masuk sampel dan terdapat 120 sampel berbeda. Latihan: bandingkan peluang satu nama muncul pada satu tarikan dengan pengembalian.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menekankan mekanisme dan peluang dasar, bukan penurunan estimator, distribusi sampling, galat baku, atau perhitungan ukuran sampel. Topik tersebut memerlukan kerangka inferensial pada Buku 04.</p>
+  <h4>Keterkaitan</h4><p>SRS menjadi acuan untuk memahami rancangan berstrata, klaster, dan sistematis. Kualitas hasil tetap bergantung pada kerangka sampel yang memadai, sehingga perlu dikaitkan dengan definisi populasi pada Buku 01.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan peluang unit terpilih dengan peluang semua sampel tertentu, atau menganggap pengembalian tidak mengubah prosedur. Sampel acak juga tidak menjamin setiap karakteristik sampel persis mewakili populasi.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Penarikan Sampel Acak Berstrata (Stratified Random Sampling)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penarikan sampel acak berstrata (stratified random sampling) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penyajian tabel frekuensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam penyajian tabel frekuensi</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada penyajian tabel frekuensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penyajian tabel frekuensi. Ruang subbab sebelumnya ("Menyusun kelas") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kelas" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali pembagian populasi ke dalam strata, menjelaskan pemilihan acak di setiap strata, dan membedakan alokasi proporsional dari alokasi yang ditetapkan menurut tujuan atau biaya.</p>
+  <h4>Poin bahasan</h4><p>Uraikan strata yang saling lepas dan mencakup populasi, dasar pengelompokan yang relevan, pengambilan sampel di tiap strata, serta pertimbangan alokasi ukuran sampel dan kebutuhan perbandingan antarkelompok.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penarikan berstrata membagi populasi menjadi H strata, lalu memilih sampel acak dari setiap strata. Nₕ adalah ukuran strata ke-h, nₕ ukuran sampelnya, dan jumlah seluruh unit sampel adalah n.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada alokasi proporsional, tetapkan nₕ = nNₕ/N untuk setiap strata, lalu lakukan SRS di dalamnya. Jika hasil bukan bilangan bulat, pembulatan harus disesuaikan agar jumlah nₕ tetap sama dengan n.</p>
+  <h4>Contoh &amp; latihan</h4><p>Populasi 100 mahasiswa terdiri atas 60 tahun pertama dan 40 tahun kedua. Untuk sampel proporsional n = 20, ambil 12 dan 8 mahasiswa secara acak. Latihan: tentukan alokasi bila n dinaikkan menjadi 30.</p>
+  <h4>Batas Cakupan</h4><p>Brief ini membahas struktur rancangan dan alokasi sederhana, bukan pembobotan, estimasi gabungan, atau optimasi alokasi berdasarkan ragam dan biaya. Analisis inferensial berstrata dibatasi untuk Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Stratifikasi menggunakan pengetahuan tentang subkelompok populasi sebelum pengumpulan data. Rancangan ini melengkapi SRS dan dapat mendukung penyajian per kelompok, tetapi tidak menggantikan definisi variabel yang dibahas pada Buku 01.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan strata dengan klaster: sampel diambil dari setiap strata, sedangkan pada klaster unit biasanya dipilih melalui klaster terpilih. Strata yang tumpang tindih atau tidak mencakup populasi merusak rancangan.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Penarikan Sampel Klaster (Cluster Sampling) dan Trade-Off Biaya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penarikan sampel klaster (cluster sampling) dan trade-off biaya secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penyajian tabel frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penyajian tabel frekuensi</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyajian tabel frekuensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian tabel frekuensi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian tabel frekuensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian tabel frekuensi dengan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan pengambilan sampel melalui kelompok alami, membedakan unit klaster dari unit pengamatan, dan menilai pertukaran antara biaya operasional, cakupan wilayah, serta keragaman data.</p>
+  <h4>Poin bahasan</h4><p>Bahas pembentukan klaster yang mencakup populasi, pemilihan acak sebagian klaster, pencacahan seluruh anggota atau subsampel di dalamnya, serta pengaruh perjalanan dan kemiripan anggota terhadap efisiensi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dalam penarikan klaster, populasi dibagi menjadi kelompok alami yang disebut klaster; sejumlah klaster dipilih secara acak. Unit yang dianalisis dapat berupa seluruh anggota klaster terpilih atau subsampel anggotanya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur dasar: susun daftar klaster, pilih klaster secara acak, lalu catat seluruh unit di klaster terpilih atau pilih unit di dalamnya. Banyaknya klaster terpilih dan unit per klaster ditentukan sesuai sumber daya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah survei mencakup 20 sekolah yang masing-masing memiliki 50 siswa. Memilih 4 sekolah lalu mencacah semua siswanya menghasilkan 200 pengamatan. Latihan: bandingkan perjalanan dengan memilih 200 siswa tersebar.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan dibatasi pada alasan operasional dan trade-off kualitatif. Tidak dibahas efek rancangan, korelasi intraklaster, estimator klaster, maupun rumus ukuran sampel; semua itu termasuk materi inferensial.</p>
+  <h4>Keterkaitan</h4><p>Klaster berguna saat daftar individu sulit diperoleh tetapi daftar kelompok tersedia, misalnya sekolah atau desa. Berbeda dari strata, tidak semua klaster harus terwakili; kerangka kelompok tetap harus mencakup populasi sasaran.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengira banyak pengamatan otomatis setara dengan banyak unit independen: anggota satu klaster dapat serupa. Memilih klaster yang mudah dijangkau tanpa pengacakan juga dapat menimbulkan bias cakupan.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Penarikan Sampel Sistematis dan Risiko Periodisitas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penarikan sampel sistematis dan risiko periodisitas secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penyajian tabel frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penyajian tabel frekuensi</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada penyajian tabel frekuensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian tabel frekuensi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian tabel frekuensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian tabel frekuensi dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan pemilihan sistematis dengan titik awal acak dan interval tetap, serta mengenali bahwa pola periodik pada urutan kerangka sampel dapat mengganggu keterwakilan.</p>
+  <h4>Poin bahasan</h4><p>Jelaskan penyusunan urutan unit, penentuan interval, pemilihan titik awal secara acak, penerapan lompatan tetap, dan pemeriksaan apakah susunan data berkaitan dengan siklus yang seirama dengan interval.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penarikan sistematis memilih titik awal secara acak, lalu mengambil setiap unit ke-k dalam daftar. N adalah jumlah unit, n ukuran sampel, dan interval k umumnya mendekati N/n bila pembagian sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk N = nk, pilih r secara acak dari 1 sampai k, lalu ambil posisi r, r+k, r+2k, hingga r+(n−1)k. Bila N tidak habis dibagi n, aturan interval dan cakupan akhir perlu ditetapkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 100 catatan dengan n = 10, k = 10. Jika titik awal acak r = 4, pilih posisi 4, 14, 24, hingga 94. Latihan: jelaskan risikonya jika daftar memiliki siklus setiap 10 posisi.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan berfokus pada prosedur pemilihan dan risiko periodisitas, bukan analisis peluang terperinci untuk semua bentuk kerangka atau estimasi varians. Perbandingan inferensial rancangan berada di Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Metode ini dapat lebih praktis daripada undian SRS pada daftar panjang, tetapi mutu hasil bergantung pada urutan kerangka. Pemeriksaan urutan menghubungkan rancangan sampel dengan pemahaman data dan populasi.</p>
+  <h4>Kesalahan umum</h4><p>Jangan memilih titik awal secara sengaja atau menganggap interval tetap selalu bebas bias. Pola daftar yang berulang dan selaras dengan k dapat membuat karakteristik tertentu terlalu sering atau tidak pernah terpilih.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa jenis peubah</h3></summary>
-
+  <summary><h3>E. Pengenalan Penarikan Sampel Non-Peluang dan Batas Generalisasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pengenalan penarikan sampel non-peluang dan batas generalisasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian penyajian tabel frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jenis peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam penyajian tabel frekuensi</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jenis peubah dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — memeriksa jenis peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyajian tabel frekuensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jenis peubah bertumpu pada pakem cabang ini: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jenis peubah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian tabel frekuensi diambil kasus yang memuat memeriksa jenis peubah, lalu memeriksa jenis peubah dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jenis peubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jenis peubah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian tabel frekuensi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyajian tabel frekuensi untuk dipakai pada bab berikutnya, "Penyajian diagram batang dan garis". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian tabel frekuensi dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa jenis peubah, kekeliruan khas pembaca adalah tertukar antara memeriksa jenis peubah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan pemilihan berbasis peluang dari non-peluang, mengenali contoh teknik non-peluang, dan membatasi klaim generalisasi sesuai cara peserta atau unit direkrut.</p>
+  <h4>Poin bahasan</h4><p>Kenalkan sampel kemudahan, sukarela, dan purposif; jelaskan bahwa peluang inklusi tidak diketahui atau tidak dikendalikan melalui pengacakan; bahas bias seleksi, cakupan, serta kegunaan eksploratif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sampel non-peluang dipilih tanpa mekanisme acak yang memberi peluang inklusi terdefinisi kepada setiap unit. Peserta dapat direkrut karena mudah dijangkau, mendaftar sendiri, atau memenuhi kriteria tertentu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus peluang pemilihan yang berlaku umum untuk sampel non-peluang. Catat kriteria rekrutmen, saluran perekrutan, dan karakteristik peserta; nyatakan populasi sasaran serta keterbatasan klaim secara eksplisit.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei tautan daring di kelas dijawab 80 mahasiswa yang memilih sendiri. Angka 80 adalah jumlah responden, bukan bukti sampel acak. Latihan: sebutkan dua kelompok yang mungkin kurang terwakili dan alasannya.</p>
+  <h4>Batas Cakupan</h4><p>Pengenalan ini tidak membahas koreksi bias berbasis model, pembobotan pascasurvei, atau pembuktian keterwakilan. Penilaian utama ialah kehati-hatian dalam generalisasi, bukan perhitungan inferensial untuk sampel peluang.</p>
+  <h4>Keterkaitan</h4><p>Pembahasan melengkapi rancangan acak dengan menunjukkan bahwa tujuan eksplorasi atau kemudahan tidak otomatis mendukung generalisasi populasi. Hubungkan klaim dengan definisi populasi dan cara data dikumpulkan.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut sampel besar sebagai sampel representatif tanpa melihat mekanisme seleksi. Responden sukarela dapat berbeda dari yang tidak merespons; hasil deskriptif sampel tidak otomatis berlaku bagi seluruh populasi.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Penyajian diagram batang dan garis</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyajian diagram batang dan garis sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Desain Studi: Observasional versus Eksperimen Terkontrol</h2></summary>
+<p><strong>Catatan:</strong> Bab 6 membahas desain studi: observasional versus eksperimen terkontrol beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Ciri Utama Studi Observasional dan Risiko Variabel Pengganggu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan ciri utama studi observasional dan risiko variabel pengganggu secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penyajian diagram batang dan garis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam penyajian diagram batang dan garis</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram batang dan garis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian diagram batang dan garis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian penyajian diagram batang dan garis. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan studi observasional dari eksperimen dan menjelaskan bagaimana variabel pengganggu dapat menghasilkan asosiasi yang menyesatkan tanpa adanya perlakuan yang ditetapkan peneliti.</p>
+  <h4>Poin bahasan</h4><p>Peneliti mengamati paparan dan hasil sebagaimana terjadi, tanpa menetapkan perlakuan. Perbedaan usia, kondisi awal, atau pilihan peserta dapat terkait dengan paparan sekaligus hasil dan menjadi sumber perancuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Studi observasional mencatat paparan X dan hasil Y tanpa intervensi. Variabel Z disebut pengganggu bila berhubungan dengan X dan Y sehingga asosiasi X–Y tidak langsung menunjukkan pengaruh X terhadap Y.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus tunggal untuk menghapus perancuan. Catat cara pemilihan peserta, paparan, hasil, dan faktor Z yang relevan; bandingkan kelompok dengan konteks yang sebanding serta nyatakan faktor yang tidak terukur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam data dua kelompok, 80 dari 100 perokok sakit dan 20 dari 100 bukan perokok sakit. Hitung proporsi sakit masing-masing, lalu diskusikan apakah usia atau faktor lain dapat menjelaskan sebagian asosiasi tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini mengenalkan perancuan dan keterbatasan pengamatan, bukan teknik penyesuaian statistik, regresi, pencocokan, atau pembuktian kausal. Penilaian dibatasi pada rancangan dan faktor yang masuk akal.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan ini menjadi dasar untuk memahami pengacakan pada eksperimen dan kehati-hatian menafsirkan survei. Hubungkan dengan pembahasan asosiasi dan kausalitas, tanpa beralih ke prosedur inferensial lengkap.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap hubungan antara paparan dan hasil membuktikan sebab-akibat, atau menyatakan semua faktor pengganggu telah terkendali hanya karena beberapa karakteristik peserta dicatat, padahal faktor lain mungkin tak terukur.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Prinsip Dasar Eksperimen: Kontrol, Pengacakan, dan Replikasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan prinsip dasar eksperimen: kontrol, pengacakan, dan replikasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penyajian diagram batang dan garis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penyajian diagram batang dan garis</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyajian diagram batang dan garis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian diagram batang dan garis diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian diagram batang dan garis. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian diagram batang dan garis dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menguraikan fungsi kontrol, pengacakan, dan replikasi dalam eksperimen serta menjelaskan bagaimana ketiganya membantu membandingkan hasil perlakuan secara lebih adil dan menilai variasi.</p>
+  <h4>Poin bahasan</h4><p>Kontrol menyediakan pembanding, pengacakan mengurangi pemilihan sistematis kelompok, dan replikasi menerapkan perlakuan pada banyak unit. Ketiganya berbeda fungsi dan tidak menjamin hasil bebas dari semua bias.</p>
+  <h4>Definisi &amp; notasi</h4><p>Eksperimen menetapkan perlakuan T pada unit penelitian dan mengukur hasil Y. Kelompok kontrol menerima pembanding yang ditentukan; pengacakan mengalokasikan unit secara acak, sedangkan replikasi mengulang perlakuan pada unit berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan unit, perlakuan, hasil, dan pembanding; alokasikan unit dengan mekanisme acak yang jelas; terapkan prosedur seragam; ukur hasil dan catat penyimpangan. Replikasi menambah unit, bukan sekadar mengulang ukurannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Acak 80 peserta menjadi dua kelompok berisi 40 orang; satu menerima program baru dan satu program pembanding. Jika 24 dari 40 peserta kelompok baru membaik, proporsinya 60%; bandingkan dengan kelompok kontrol.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan berfokus pada prinsip rancangan eksperimen, bukan uji hipotesis, perhitungan ukuran sampel, rancangan faktorial, atau analisis efek. Pengacakan dipaparkan sebagai prinsip alokasi, bukan jaminan kepastian.</p>
+  <h4>Keterkaitan</h4><p>Kontrol dan pengacakan memperkuat dasar perbandingan sebab-akibat, sedangkan replikasi membantu melihat variasi hasil. Prinsip ini menyiapkan pembahasan penyamaran tanpa masuk ke inferensi statistik lengkap.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan pengacakan dengan pemilihan sampel acak, mengira kelompok kontrol selalu tanpa perlakuan, atau menganggap banyak pengukuran pada satu unit setara dengan replikasi pada banyak unit.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Efek Plasebo, Penyamaran (Blinding), dan Studi Tersamar Ganda</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan efek plasebo, penyamaran (blinding), dan studi tersamar ganda secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penyajian diagram batang dan garis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penyajian diagram batang dan garis</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyajian diagram batang dan garis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian diagram batang dan garis diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian diagram batang dan garis. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian diagram batang dan garis dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan efek plasebo, fungsi penyamaran bagi peserta dan peneliti, serta alasan studi tersamar ganda dapat mengurangi pengaruh harapan terhadap pelaksanaan dan penilaian hasil.</p>
+  <h4>Poin bahasan</h4><p>Plasebo menyerupai perlakuan tetapi tidak mengandung komponen aktif yang diuji. Penyamaran membatasi pengetahuan tentang alokasi; penerapannya perlu menjaga etika, keselamatan, dan kemungkinan membuka kode saat diperlukan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Efek plasebo adalah perubahan yang berkaitan dengan harapan atau konteks perlakuan, bukan semata-mata komponen aktif. Tersamar ganda umumnya berarti peserta dan penilai tidak mengetahui alokasi kelompok.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Siapkan perlakuan dan plasebo yang tampak serupa, acak alokasi, samarkan kode, lalu ukur hasil dengan prosedur seragam. Tetapkan pihak yang disamarkan dan cara membuka kode demi keselamatan sebelum studi dimulai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 50 peserta penerima plasebo, 15 melaporkan perbaikan; proporsinya 30%. Jelaskan mengapa angka ini tidak membuktikan efek zat aktif dan sebutkan satu sumber bias yang dapat dikurangi dengan penyamaran.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas konsep dan tujuan penyamaran, bukan evaluasi klinis rinci, analisis efek plasebo, atau protokol etik lengkap. Tidak semua eksperimen memungkinkan plasebo maupun penyamaran ganda.</p>
+  <h4>Keterkaitan</h4><p>Plasebo menyediakan pembanding dalam eksperimen, sementara penyamaran melengkapi kontrol dan pengacakan dengan mengurangi pengaruh harapan. Keduanya mendukung interpretasi, tetapi tidak menghapus seluruh sumber bias.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap plasebo sama sekali tidak menimbulkan perubahan, atau menyimpulkan bahwa tersamar ganda otomatis menghilangkan semua bias. Penyamaran juga dapat gagal bila perlakuan mudah dikenali peserta atau penilai.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Perbedaan Asosiasi Statistik dan Hubungan Kausal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan perbedaan asosiasi statistik dan hubungan kausal secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penyajian diagram batang dan garis. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penyajian diagram batang dan garis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam penyajian diagram batang dan garis</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada penyajian diagram batang dan garis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penyajian diagram batang dan garis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan asosiasi statistik dari hubungan kausal, menyebutkan penjelasan alternatif bagi pola data, dan menyesuaikan kekuatan kesimpulan dengan rancangan serta informasi yang tersedia.</p>
+  <h4>Poin bahasan</h4><p>Asosiasi menunjukkan pola keterkaitan variabel, bukan mekanisme sebab-akibat. Kausalitas memerlukan urutan waktu dan pertimbangan penjelasan alternatif, termasuk perancu, bias pemilihan, serta kemungkinan arah hubungan terbalik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Asosiasi antara X dan Y berarti distribusi atau nilai Y berbeda menurut X dalam data. Klaim kausal menyatakan perubahan X menyebabkan perubahan Y pada kondisi tertentu dan memerlukan dukungan rancangan serta asumsi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum menyatakan sebab, periksa urutan waktu, mekanisme yang masuk akal, kelompok pembanding, cara alokasi, dan faktor perancu. Laporkan pola sebagai asosiasi bila desain tidak memadai untuk membedakan penjelasan tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data menunjukkan penjualan es krim dan kasus sengatan matahari meningkat pada musim panas. Keduanya berasosiasi, tetapi musim dapat memengaruhi keduanya; jelaskan mengapa pola itu belum membuktikan es krim menyebabkan sengatan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membangun kehati-hatian konseptual, bukan kriteria kausal formal, diagram kausal, atau metode identifikasi efek. Pembahasan tidak mencakup kerangka inferensi lengkap maupun pembuktian dari data observasional.</p>
+  <h4>Keterkaitan</h4><p>Perbedaan ini merangkum risiko perancu pada studi observasional dan nilai rancangan eksperimen. Terapkan saat menafsirkan hasil survei, laporan berita, maupun contoh asosiasi dalam penyajian data.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah kata ‘berhubungan’ menjadi ‘menyebabkan’ tanpa dasar, mengabaikan urutan waktu, atau menganggap korelasi yang kuat dan masuk akal secara teori sudah cukup untuk menyingkirkan penjelasan alternatif.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Bahaya Menarik Kesimpulan Kausal dari Survei Cross-Sectional</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan bahaya menarik kesimpulan kausal dari survei cross-sectional secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian penyajian diagram batang dan garis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menata data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam penyajian diagram batang dan garis</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menata data dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — latihan menata data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram batang dan garis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menata data bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menata data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian diagram batang dan garis diambil kasus yang memuat latihan menata data, lalu latihan menata data dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menata data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menata data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian diagram batang dan garis. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyajian diagram batang dan garis untuk dipakai pada bab berikutnya, "Penyajian diagram lingkaran". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian diagram batang dan garis dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan mengapa survei cross-sectional rentan terhadap kesimpulan kausal yang keliru, terutama ketika paparan dan hasil diukur pada waktu yang sama tanpa urutan temporal yang jelas.</p>
+  <h4>Poin bahasan</h4><p>Survei cross-sectional menggambarkan paparan dan hasil pada satu rentang waktu. Keterbatasannya mencakup ketidakjelasan mana yang lebih dahulu, kemungkinan kausalitas terbalik, perancu, serta perbedaan partisipasi responden.</p>
+  <h4>Definisi &amp; notasi</h4><p>Survei cross-sectional mengukur variabel X dan Y pada satu waktu atau periode singkat untuk menggambarkan populasi sasaran. Keterkaitan X–Y pada potret tersebut merupakan asosiasi, bukan urutan sebab-akibat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa periode pengukuran, cara memilih responden, definisi paparan dan hasil, serta faktor lain yang mungkin terkait. Sajikan sebagai proporsi atau asosiasi deskriptif; hindari menyebut sebab jika urutan waktu tak diketahui.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei pada 200 mahasiswa menemukan 60 orang kurang tidur dan 30 dari mereka melaporkan stres tinggi. Proporsi stres pada kelompok kurang tidur adalah 50%; tanyakan apakah data satu waktu menetapkan kurang tidur sebagai penyebab.</p>
+  <h4>Batas Cakupan</h4><p>Fokusnya pada batas interpretasi survei satu waktu, bukan teknik pembobotan, koreksi nonrespons, analisis longitudinal, atau estimasi kausal. Populasi sasaran dan cara pengumpulan tetap perlu dijelaskan secara deskriptif.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menerapkan pembedaan asosiasi dan kausalitas pada survei serta menghubungkan risiko perancu dengan desain observasional. Perbandingannya dengan eksperimen menegaskan pentingnya urutan waktu dan kontrol.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan paparan mendahului hasil hanya dari perbedaan proporsi, mengabaikan kemungkinan hasil memengaruhi paparan, atau menggeneralisasi temuan responden survei kepada populasi tanpa menilai cara pemilihannya.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Penyajian diagram lingkaran</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyajian diagram lingkaran sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Kualitas Data, Bias Pengukuran, dan Validitas</h2></summary>
+<p><strong>Catatan:</strong> Bab 7 membahas kualitas data, bias pengukuran, dan validitas beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Validitas Pengukuran versus Reliabilitas Instrumen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan validitas pengukuran versus reliabilitas instrumen secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penyajian diagram lingkaran. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penyajian diagram lingkaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam penyajian diagram lingkaran</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian diagram lingkaran. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian penyajian diagram lingkaran. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan ketepatan makna pengukuran dari konsistensi hasil instrumen, lalu menilai keduanya sesuai konstruk, populasi, konteks penggunaan, dan bukti yang tersedia.</p>
+  <h4>Poin bahasan</h4><p>Validitas menyangkut kecocokan interpretasi skor dengan konstruk dan tujuan; reliabilitas menyangkut kestabilan atau konsistensi skor. Instrumen dapat konsisten tetapi mengukur hal yang keliru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan X adalah skor teramati dan T skor sasaran menurut konstruk. Reliabilitas merujuk pada konsistensi X antarpengukuran; validitas merujuk pada dukungan bukti bagi interpretasi X sebagai ukuran T.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada satu rumus yang membuktikan validitas. Tetapkan konstruk dan penggunaan, kumpulkan bukti isi, proses respons, serta hubungan dengan ukuran relevan; periksa konsistensi instrumen secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Timbangan yang selalu menunjukkan 2 kg lebih tinggi dapat konsisten tetapi tidak akurat. Latihan: jelaskan mengapa pengulangan hasil serupa mendukung reliabilitas, tetapi belum cukup membuktikan validitas.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menekankan konsep dan evaluasi bukti pengukuran, bukan teori psikometrik, pemodelan faktor, koefisien reliabilitas lanjutan, atau validasi instrumen klinis secara profesional.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini memberi landasan untuk mengenali bias pengukuran dan kesalahan pencatatan. Interpretasi data deskriptif hanya bermakna jika konstruk yang diukur dan konsistensi instrumennya dipahami.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan reliabilitas dengan validitas atau menganggap satu koefisien konsistensi membuktikan instrumen tepat. Bukti validitas juga bergantung pada tujuan, populasi, dan cara penggunaan.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Bias Seleksi, Bias Non-Respons, dan Bias Respons</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan bias seleksi, bias non-respons, dan bias respons secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penyajian diagram lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penyajian diagram lingkaran</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian diagram lingkaran diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian diagram lingkaran. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian diagram lingkaran dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali siapa yang masuk atau tidak masuk dalam data, menilai potensi perbedaan antara responden dan nonresponden, serta menjelaskan bagaimana cara bertanya memengaruhi jawaban.</p>
+  <h4>Poin bahasan</h4><p>Bias seleksi muncul ketika peluang terpilih berkaitan dengan karakteristik yang diteliti; bias nonrespons terjadi saat sebagian sampel tidak menjawab; bias respons timbul ketika jawaban menyimpang akibat proses pelaporan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan Y adalah karakteristik sasaran, S menandai terpilih, dan R menandai merespons. Seleksi terkait hubungan S dengan Y; nonrespons terkait R setelah terpilih; respons menyangkut ketidakakuratan jawaban Y.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan cakupan sampel, tingkat respons, dan karakteristik yang tersedia bagi responden serta nonresponden. Tinjau redaksi, urutan, moda, dan privasi pertanyaan; angka respons tinggi saja tidak meniadakan bias.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei kepuasan melalui tautan sukarela dapat menarik pengguna yang sangat puas atau kecewa. Latihan: bedakan masalah keterwakilan akibat partisipasi sukarela dari jawaban yang berubah karena pertanyaan menggiring.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada diagnosis konseptual dan pemeriksaan desain survei. Pembobotan nonrespons, penyesuaian peluang inklusi, eksperimen survei, dan inferensi berbasis desain dibahas di luar subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Bias seleksi dan nonrespons membatasi keterwakilan data, sedangkan bias respons merusak pengukuran. Ketiganya perlu diperiksa sebelum merangkum sampel atau menafsirkan perbedaan antarkelompok.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa sampel besar otomatis mewakili populasi atau bahwa nonrespons selalu menimbulkan bias. Bias bergantung pada perbedaan karakteristik yang terkait dengan sasaran pengukuran.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Kesalahan Pengukuran Sistematis versus Acak</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan kesalahan pengukuran sistematis versus acak secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penyajian diagram lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penyajian diagram lingkaran</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian diagram lingkaran diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian diagram lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian diagram lingkaran dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan kesalahan sistematis yang menggeser pengukuran secara terarah dari kesalahan acak yang menghasilkan variasi tidak menentu, serta mengantisipasi dampaknya pada ringkasan data.</p>
+  <h4>Poin bahasan</h4><p>Kesalahan sistematis dapat berasal dari kalibrasi, prosedur, atau instrumen dan cenderung menggeser hasil; kesalahan acak berubah antarobservasi. Keduanya berbeda dari variasi nyata antarsubjek.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nyatakan pengukuran sebagai X = T + b + ε, dengan T nilai sasaran, b komponen bias sistematis, dan ε galat acak. Bentuk ini konseptual; dalam praktik, komponen dapat bergantung pada subjek dan kondisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa alat dengan standar acuan, ulangi pengukuran pada kondisi terkendali, lalu bandingkan arah dan besar selisih. Pengulangan membantu menilai variasi acak, tetapi tidak menghapus bias yang tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika termometer selalu membaca 0,5 °C terlalu tinggi, selisihnya sistematis; pembacaan berulang yang berfluktuasi di sekitar nilai benar menunjukkan komponen acak. Latihan: klasifikasikan kedua pola.</p>
+  <h4>Batas Cakupan</h4><p>Model hanya memperkenalkan komponen galat secara konseptual. Propagasi ketidakpastian, kalibrasi metrologis terperinci, estimasi galat baku, dan pemodelan struktur galat tidak menjadi sasaran.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan ini memperjelas mengapa instrumen konsisten masih dapat bias dan mengapa pengulangan tidak selalu memperbaiki akurasi. Audit data perlu mencari pola pergeseran maupun variasi pencatatan.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap nilai rata-rata pengukuran berulang pasti benar: galat acak dapat saling meniadakan, tetapi bias tetap bertahan. Jangan pula menyebut variasi nyata antarindividu sebagai galat instrumen.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Definisi Operasional Variabel yang Dapat Direplikasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan definisi operasional variabel yang dapat direplikasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penyajian diagram lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam penyajian diagram lingkaran</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian diagram lingkaran diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian diagram lingkaran. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian diagram lingkaran dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyusun definisi operasional yang menjelaskan variabel, unit pengamatan, prosedur ukur, satuan, aturan pengodean, serta penanganan kondisi khusus agar pengumpulan data dapat diulang.</p>
+  <h4>Poin bahasan</h4><p>Definisi operasional mengubah konsep menjadi aturan yang dapat diterapkan konsisten. Uraikan apa yang dihitung atau diukur, pada siapa, kapan, dengan alat dan skala apa, serta bagaimana nilai dicatat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Variabel adalah karakteristik yang nilainya dapat berbeda antarunit. Definisi operasional menetapkan prosedur pengamatan dan representasi nilainya; misalnya umur dalam tahun penuh pada tanggal pencatatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis protokol berurutan: unit, waktu rujukan, alat, satuan, pilihan kategori, kode nilai hilang, dan aturan pembulatan. Uji pada beberapa kasus, revisi ambiguitas, lalu simpan versi prosedur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Alih-alih mencatat status hadir tanpa aturan, tetapkan hadir jika mahasiswa berada di kelas saat pemeriksaan pukul 08.00 dan kode 1; selain itu kode 0. Latihan: rumuskan aturan untuk keterlambatan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab membahas spesifikasi dan replikasi pencatatan, bukan pengembangan konstruk teoretis, validasi skala secara psikometrik, kamus data organisasi besar, atau desain eksperimen lengkap.</p>
+  <h4>Keterkaitan</h4><p>Definisi yang jelas mendukung reliabilitas, mengurangi perbedaan antarpetugas, dan membantu audit anomali. Aturan pengodean juga menentukan apakah ringkasan deskriptif dapat ditafsirkan secara konsisten.</p>
+  <h4>Kesalahan umum</h4><p>Jangan memakai label abstrak seperti sehat atau aktif tanpa kriteria teramati. Hindari aturan yang mengandalkan penilaian bebas, satuan tak jelas, atau kode kosong yang mencampur data hilang dengan nilai nol.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Audit Awal Kualitas Data dan Deteksi Anomali Pencatatan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan audit awal kualitas data dan deteksi anomali pencatatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian penyajian diagram lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menata data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam penyajian diagram lingkaran</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menata data sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (latihan menata data) diurai lebih dulu, sebab kekeliruan pada penyajian diagram lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menata data diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menata data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menata data dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada latihan menata data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menata data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menata data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian diagram lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menata data sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu melakukan pemeriksaan awal kelengkapan, rentang, konsistensi, duplikasi, dan pola pencatatan, lalu menandai anomali untuk verifikasi tanpa langsung mengubah atau membuang observasi.</p>
+  <h4>Poin bahasan</h4><p>Audit awal memeriksa struktur tabel, tipe dan satuan variabel, nilai hilang, kategori tak sah, duplikasi, serta ketidakselarasan antarvariabel. Anomali adalah sinyal untuk ditinjau, bukan bukti otomatis kesalahan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Anomali pencatatan ialah nilai atau pola yang tidak sesuai aturan, konteks, atau hubungan yang diharapkan. Nilai ekstrem dapat benar; statusnya perlu dibedakan dari salah ketik melalui sumber dan protokol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan aturan validasi sebelum pemeriksaan; hitung nilai hilang dan duplikasi, periksa rentang serta kombinasi kategori, lalu cocokkan temuan dengan formulir sumber. Catat keputusan dan jangan menimpa data mentah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika rentang umur yang ditetapkan 18–99 tahun, catatan 188 perlu diverifikasi, bukan otomatis diubah menjadi 88. Latihan: buat pemeriksaan untuk tinggi badan dan tandai nilai yang melanggar satuan atau rentang.</p>
+  <h4>Batas Cakupan</h4><p>Audit dibatasi pada pemeriksaan dasar dan dokumentasi temuan. Deteksi anomali berbasis pembelajaran mesin, imputasi nilai hilang, pembersihan otomatis skala besar, dan analisis eksploratori lanjutan tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan awal menilai apakah definisi operasional diterapkan konsisten dan apakah kesalahan pencatatan mungkin terjadi. Hasil audit memberi konteks sebelum penyajian ringkasan atau interpretasi pola data.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menghapus pencilan hanya karena tampak ekstrem, mengganti nilai berdasarkan dugaan, atau menganggap lolos validasi berarti data benar. Simpan data asli, aturan pemeriksaan, dan jejak setiap koreksi.</p>
+  <p><em>Sumber: Freedman, Pisani, &amp; Purves (2007), Bab 1–2 &amp; 19; Moore, McCabe, &amp; Craig (2021), Bab 3.</em></p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jenis peubah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian penyajian diagram lingkaran. Pada akhir subbab, pembaca sanggup membedakan memeriksa jenis peubah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penyajian diagram lingkaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam penyajian diagram lingkaran</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jenis peubah sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (memeriksa jenis peubah) diurai lebih dulu, sebab kekeliruan pada penyajian diagram lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jenis peubah diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jenis peubah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jenis peubah dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada memeriksa jenis peubah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jenis peubah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jenis peubah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian diagram lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyajian diagram lingkaran untuk dipakai pada bab berikutnya, "Penyajian histogram dan poligon". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jenis peubah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jenis peubah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam penyajian diagram lingkaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Penyajian histogram dan poligon</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyajian histogram dan poligon sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Pengumpulan, Dokumentasi, dan Kamus Data</h2></summary>
+<p><strong>Catatan:</strong> Bab 8 membahas pengumpulan, dokumentasi, dan kamus data beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Perancangan Instrumen Kuesioner dan Prinsip Netralitas Pertanyaan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan perancangan instrumen kuesioner dan prinsip netralitas pertanyaan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penyajian histogram dan poligon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam penyajian histogram dan poligon</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada penyajian histogram dan poligon umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian histogram dan poligon diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian histogram dan poligon dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian penyajian histogram dan poligon. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian histogram dan poligon dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Subbab ini membekali mahasiswa merancang kuesioner yang menghasilkan data relevan, dapat ditafsirkan, dan konsisten. Perhatian utama ialah kesesuaian butir dengan tujuan pengukuran, kejelasan bahasa, serta netralitas pilihan jawaban.</p>
+  <h4>Poin bahasan</h4><p>Bahas urutan pertanyaan, satu gagasan per butir, periode rujukan, pilihan jawaban yang lengkap dan tidak tumpang tindih, serta uji coba instrumen. Jelaskan pengaruh redaksi, urutan, dan konteks terhadap respons.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kuesioner adalah seperangkat pertanyaan atau butir terstruktur untuk memperoleh informasi dari responden. Butir netral tidak mengarahkan jawaban; periode rujukan menyatakan rentang waktu yang menjadi acuan respons.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus umum untuk menjamin netralitas. Tetapkan konstruk dan populasi sasaran, tulis butir sederhana, tentukan periode rujukan, periksa opsi jawaban, lalu uji coba dan revisi berdasarkan keterpahaman serta beban responden.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan butir, Apakah Anda setuju bahwa layanan sangat baik?, dengan, Bagaimana penilaian Anda terhadap layanan? Minta mahasiswa mengidentifikasi arahan, lalu menyusun ulang pertanyaan tentang frekuensi membaca dalam tujuh hari terakhir.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan berfokus pada rancangan dasar dan netralitas, bukan validasi psikometrik, teori respons butir, atau estimasi reliabilitas mendalam. Analisis statistik lanjutan atas hasil kuesioner dibahas pada buku terkait.</p>
+  <h4>Keterkaitan</h4><p>Kualitas butir menentukan arti variabel yang kelak dicatat dalam kamus data. Prinsip ini juga mendukung pembacaan distribusi data yang cermat, tanpa menggantikan pembahasan penyajian, analisis eksploratif, atau inferensi.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi meliputi pertanyaan ganda, istilah kabur, pilihan jawaban tumpang tindih, serta redaksi yang mengisyaratkan jawaban tertentu. Periode rujukan yang tidak disebutkan juga membuat respons sukar dibandingkan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Metadata, Kamus Data (Codebook), dan Satuan Pengukuran</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan metadata, kamus data (codebook), dan satuan pengukuran secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penyajian histogram dan poligon. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penyajian histogram dan poligon</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyajian histogram dan poligon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyajian histogram dan poligon yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian histogram dan poligon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Subbab ini menjelaskan dokumentasi variabel agar data dapat dibaca dan digunakan secara konsisten. Mahasiswa berlatih menghubungkan nama variabel, definisi operasional, kode, satuan, serta aturan pencatatan dengan isi berkas.</p>
+  <h4>Poin bahasan</h4><p>Bahas metadata tingkat berkas dan variabel, nama serta label variabel, definisi, tipe data, kode nilai, satuan, sumber, dan penanganan nilai hilang. Bedakan dokumentasi data dari nilai yang tercatat pada setiap baris.</p>
+  <h4>Definisi &amp; notasi</h4><p>Metadata menerangkan konteks dan struktur data; kamus data atau codebook merinci variabel beserta maknanya. Satuan pengukuran menjelaskan besaran dan skala pencatatan, misalnya umur dalam tahun atau massa dalam kilogram.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus numerik baku. Untuk setiap variabel, catat nama unik, definisi, tipe, satuan, himpunan kode yang sah, arti kode khusus, dan sumber; periksa kesesuaian dokumentasi dengan nilai aktual sebelum analisis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk variabel umur_tahun, dokumentasikan definisi sebagai umur lengkap saat survei, tipe bilangan bulat, satuan tahun, dan kode hilang yang ditetapkan. Latihan: lengkapi entri serupa untuk tinggi dalam sentimeter.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini mengenalkan dokumentasi dan satuan, bukan teori pengukuran mendalam, validasi instrumen, atau pemilihan metode statistik berdasarkan skala. Rincian analisis ukuran pemusatan dan penyebaran berada di Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Codebook menjembatani rancangan kuesioner dengan tabel data dan membantu pembaca menafsirkan nilai secara benar. Dokumentasi satuan juga mencegah pencampuran besaran saat data disajikan atau diringkas.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memakai nama variabel tanpa definisi, menghilangkan satuan, menyamakan kode kategori dengan nilai numerik, atau tidak menjelaskan kode khusus. Akibatnya, nilai yang sama dapat ditafsirkan berbeda.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Versi Berkas Data dan Reproduksibilitas Pencatatan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan versi berkas data dan reproduksibilitas pencatatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penyajian histogram dan poligon. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penyajian histogram dan poligon</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian histogram dan poligon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyajian histogram dan poligon yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian histogram dan poligon. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Subbab ini membangun kebiasaan menyimpan riwayat perubahan data secara tertib. Mahasiswa memahami cara mengenali versi, mempertahankan data mentah, dan mencatat transformasi agar proses pencatatan dapat ditelusuri serta diulang.</p>
+  <h4>Poin bahasan</h4><p>Bahas pemisahan data mentah dan hasil olahan, penamaan berkas yang konsisten, tanggal atau nomor versi, catatan perubahan, serta penyimpanan salinan. Tekankan bahwa perubahan harus terdokumentasi dan tidak menimpa sumber tanpa jejak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Versi berkas adalah penanda keadaan berkas pada waktu atau tahap tertentu. Reproduksibilitas pencatatan berarti orang lain dapat memahami asal, perubahan, dan aturan yang menghasilkan berkas yang dianalisis.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak diperlukan rumus. Simpan salinan mentah hanya-baca, beri nama berkas yang informatif, catat tanggal, pelaku, perubahan, dan alasan pada log, lalu simpan hasil olahan terpisah beserta aturan transformasinya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misalnya, survei_2025-03-01_mentah.csv dipertahankan, sedangkan survei_2025-03-03_bersih.csv menjadi hasil olahan. Latihan: buat log yang mencatat koreksi salah ketik tanpa menghapus nilai sumber.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mencakup disiplin dasar versi dan pencatatan, bukan pengembangan perangkat lunak, sistem kontrol versi tingkat lanjut, atau otomasi alur kerja. Teknik analisis yang dapat direproduksi dibahas sesuai cakupan buku berikutnya.</p>
+  <h4>Keterkaitan</h4><p>Riwayat versi melengkapi metadata dan codebook dengan menjelaskan perubahan yang terjadi pada berkas. Praktik ini membantu pemeriksaan penyajian data dan memberi dasar dokumentasi untuk analisis selanjutnya.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum mencakup menimpa data mentah, memakai nama akhir atau terbaru yang tidak jelas, mengubah kode tanpa memperbarui codebook, dan tidak mencatat alasan koreksi. Semua itu menyulitkan penelusuran hasil.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Format Penyimpanan Data Terbuka (CSV, TSV) dan Konvensi Penulisan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan format penyimpanan data terbuka (csv, tsv) dan konvensi penulisan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penyajian histogram dan poligon. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam penyajian histogram dan poligon.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam penyajian histogram dan poligon</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyajian histogram dan poligon. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyajian histogram dan poligon yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian histogram dan poligon. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Subbab ini mengenalkan penyimpanan tabel sederhana dalam format teks terbuka agar data mudah dipertukarkan. Mahasiswa belajar membedakan CSV dan TSV serta menerapkan konvensi yang menjaga batas kolom dan keterbacaan nilai.</p>
+  <h4>Poin bahasan</h4><p>Bahas pemisah koma pada CSV dan tab pada TSV, baris tajuk, satu observasi per baris, aturan tanda kutip, pengodean karakter, serta konsistensi penulisan nilai hilang. Periksa pemisah desimal agar tidak rancu dengan koma.</p>
+  <h4>Definisi &amp; notasi</h4><p>CSV adalah format teks tabular yang memisahkan kolom dengan koma; TSV menggunakan tab. Baris tajuk memuat nama variabel, sedangkan baris data memuat nilai untuk satu unit pengamatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus. Tetapkan pemisah, tulis tajuk unik, gunakan aturan kutip untuk nilai yang mengandung pemisah atau tanda kutip, pertahankan jumlah kolom tiap baris, lalu uji buka kembali berkas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam CSV, nilai nama yang memuat koma perlu dikutip, misalnya "Sari, Ani"; TSV memisahkan kolom dengan tab. Latihan: susun tiga kolom id, umur, dan kota, lalu periksa jumlah pemisah pada tiap baris.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas CSV dan TSV untuk tabel sederhana, bukan basis data relasional, format biner, atau pemodelan data kompleks. Penanganan data berskala besar dan otomasi konversi berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Konvensi format memastikan berkas selaras dengan kamus data dan dapat dibaca oleh perangkat lunak berbeda. Pemeriksaan struktur juga mendukung dokumentasi versi serta mencegah kesalahan saat penyajian data.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum meliputi ketidakcocokan pemisah, tajuk berulang, baris dengan jumlah kolom berbeda, serta penggunaan koma desimal tanpa aturan yang jelas. Nilai bertanda kutip keliru dapat menggeser pembacaan kolom.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa jenis peubah</h3></summary>
-
+  <summary><h3>E. Etika Dasar, Anonimisasi, dan Persetujuan Responden</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan etika dasar, anonimisasi, dan persetujuan responden secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian penyajian histogram dan poligon. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jenis peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam penyajian histogram dan poligon</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jenis peubah sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jenis peubah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian histogram dan poligon, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jenis peubah diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jenis peubah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jenis peubah dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada memeriksa jenis peubah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jenis peubah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jenis peubah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian histogram dan poligon dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyajian histogram dan poligon untuk dipakai pada bab berikutnya, "Penyajian diagram sebar". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jenis peubah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Subbab ini mengenalkan tanggung jawab dasar saat mengumpulkan dan menyimpan data responden. Mahasiswa memahami perlunya persetujuan yang layak, pembatasan akses, dan pengurangan risiko identifikasi dalam dokumentasi data.</p>
+  <h4>Poin bahasan</h4><p>Bahas tujuan pengumpulan, informasi yang disampaikan sebelum persetujuan, kesukarelaan, kerahasiaan, pembatasan akses, serta penghapusan pengenal langsung bila tidak diperlukan. Tekankan bahwa risiko identifikasi dapat tetap ada.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persetujuan responden adalah kesediaan yang diberikan setelah menerima informasi memadai tentang kegiatan pengumpulan data. Anonimisasi mengurangi keterkaitan data dengan individu, tetapi tidak selalu menjamin identitas mustahil diketahui.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus. Jelaskan tujuan dan penggunaan data, minta persetujuan sebelum pencatatan, kumpulkan hanya informasi perlu, pisahkan pengenal, batasi akses, dan tinjau risiko identifikasi sebelum data dibagikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei kelas dapat meminta persetujuan, tidak mencatat nama bila tidak diperlukan, dan menyimpan daftar kontak terpisah dari jawaban. Latihan: tandai pengenal langsung dan tidak langsung pada tabel responden.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan memberi orientasi etika dasar, bukan pengganti penilaian komite etik, nasihat hukum, atau standar perlindungan data yang berlaku. Prosedur khusus harus mengikuti aturan institusi dan konteks penelitian.</p>
+  <h4>Keterkaitan</h4><p>Persetujuan dan perlindungan identitas perlu direncanakan sebelum instrumen disebarkan serta dicatat dalam metadata yang aman. Pengelolaan berkas dan versi harus menjaga akses sesuai tujuan penggunaan data.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap penghapusan nama selalu cukup, mengumpulkan informasi berlebihan, atau menyamakan persetujuan dengan kewajiban menjawab. Data gabungan pun dapat berisiko jika kelompok sangat kecil.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Penyajian diagram sebar</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyajian diagram sebar sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Pembersihan dan Penyiapan Data Awal</h2></summary>
+<p><strong>Catatan:</strong> Bab 9 membahas pembersihan dan penyiapan data awal beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Identifikasi Nilai Hilang (Missing Values) dan Jenis Pola Hilang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan identifikasi nilai hilang (missing values) dan jenis pola hilang secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penyajian diagram sebar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam penyajian diagram sebar</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyajian diagram sebar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyajian diagram sebar yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penyajian diagram sebar. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian penyajian diagram sebar. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali nilai yang tidak tercatat, membedakan kode kehilangan dari nilai sah, serta merangkum lokasi dan frekuensinya sebelum analisis. Tujuannya ialah menjaga interpretasi data tanpa menganggap semua kekosongan bermakna sama.</p>
+  <h4>Poin bahasan</h4><p>Bahas sel kosong, NA, kode khusus seperti −99, dan pola hilang menurut variabel atau kelompok. Bedakan hilang pada satu butir dari satu baris yang seluruhnya kosong; catat jumlah dan proporsinya dengan penyebut yang jelas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai hilang adalah nilai yang tidak tersedia atau tidak dapat digunakan untuk variabel tertentu. Nyatakan n sebagai jumlah baris, mⱼ sebagai banyaknya nilai hilang pada variabel j, dan mⱼ/n sebagai proporsi hilang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa kode kehilangan dalam kamus data, seragamkan penanda yang telah dikonfirmasi menjadi NA, lalu hitung mⱼ dan mⱼ/n. Tabulasikan pola lintas variabel dan kelompok; jangan mengubah kode yang mungkin merupakan nilai sah tanpa verifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 40 responden, 6 tidak mengisi umur dan 2 di antaranya juga tidak mengisi pendapatan. Proporsi umur hilang adalah 6/40 = 15%; buat tabel pola hilang dan jelaskan mengapa jumlah baris terdampak bukan jumlah seluruh sel hilang.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas identifikasi dan deskripsi pola, bukan metode imputasi atau pembuktian mekanisme kehilangan. Istilah MCAR, MAR, dan MNAR dikenalkan sebagai konsep, tanpa pengujian formal atau prosedur inferensial.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan nilai hilang mendahului ringkasan statistik dan penyajian data karena penyebut dapat berubah antarkolom. Hasil pencatatan juga menjadi masukan bagi keputusan analisis berikutnya, yang harus dijelaskan secara transparan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap sel kosong sebagai nol, menghapus semua baris yang memiliki satu NA, atau menyatukan kode khusus tanpa memeriksa kamus data. Tindakan tersebut dapat mengubah jumlah kasus dan makna variabel.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Penanganan Data Duplikat dan Inkonsistensi Penulisan Kategori</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penanganan data duplikat dan inkonsistensi penulisan kategori secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penyajian diagram sebar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penyajian diagram sebar</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram sebar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian diagram sebar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian diagram sebar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian diagram sebar dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menemukan baris berulang dan variasi ejaan kategori, lalu menentukan tindakan berdasarkan unit observasi dan aturan pengodean. Pembersihan harus mencegah hitung ganda tanpa menghapus pengamatan sah.</p>
+  <h4>Poin bahasan</h4><p>Bahas duplikat identik dan duplikat berdasarkan kunci, seperti ID responden, serta variasi kapitalisasi, spasi, tanda baca, dan ejaan kategori. Bedakan rekaman ganda dari dua kejadian sah yang kebetulan memiliki nilai serupa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Duplikat adalah rekaman yang berulang menurut identitas atau kunci yang ditetapkan, bukan sekadar baris dengan beberapa nilai sama. Inkonsistensi kategori ialah perbedaan label untuk kategori yang secara substantif sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan unit observasi dan kunci unik; tandai baris dengan kunci berulang, periksa sumber, lalu putuskan mempertahankan, menggabungkan, atau menghapus dengan alasan. Normalisasi spasi dan kapitalisasi hanya setelah makna label dipastikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data memuat ID 17 dua kali dengan jawaban identik, sedangkan kategori kota tertulis “Bandung” dan “bandung ”. Periksa ID terhadap sumber sebelum menghapus; rapikan label menjadi satu bentuk dan catat jumlah baris terdampak.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan pencocokan rekaman probabilistik atau penggabungan basis data kompleks. Kasus dengan ID berulang tetapi isi berbeda memerlukan pemeriksaan substantif, bukan aturan otomatis untuk menghapus salah satu baris.</p>
+  <h4>Keterkaitan</h4><p>Penetapan unit observasi dan kamus kategori menghubungkan pembersihan dengan rancangan pengumpulan data. Data tanpa duplikasi keliru dan label konsisten mendukung tabulasi frekuensi serta komunikasi hasil yang dapat ditelusuri.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghapus setiap baris yang tampak sama tanpa memeriksa ID, atau menyamakan label yang sebenarnya berbeda makna. Normalisasi otomatis juga dapat merusak kategori yang peka terhadap kapitalisasi atau tanda baca.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Verifikasi Rentang Nilai Masuk Akal (Plausibility Checks)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan verifikasi rentang nilai masuk akal (plausibility checks) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penyajian diagram sebar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penyajian diagram sebar</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam penyajian diagram sebar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyajian diagram sebar yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penyajian diagram sebar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menilai apakah nilai berada dalam rentang yang masuk akal menurut definisi variabel dan konteks pengukuran. Pemeriksaan ini menandai kasus untuk verifikasi, bukan menetapkan bahwa semua nilai tak lazim pasti salah.</p>
+  <h4>Poin bahasan</h4><p>Bahas batas teknis dan substantif, nilai di luar rentang, urutan tanggal yang mustahil, serta pemeriksaan konsistensi antarvariabel. Bedakan pelanggaran aturan pasti dari nilai yang hanya jarang atau mengejutkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan plausibilitas membandingkan nilai tercatat dengan batas atau hubungan yang didukung definisi data. Untuk variabel x, aturan dapat dinyatakan L ≤ x ≤ U, dengan L dan U harus beralasan dan terdokumentasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rujuk instrumen, satuan, dan populasi sasaran untuk menetapkan batas; tandai nilai yang melanggar, cocokkan dengan sumber, lalu koreksi hanya bila bukti tersedia. Simpan nilai awal, nilai revisi, dan alasan tindakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika umur dicatat dalam tahun penuh dan aturan formulir menetapkan 0–120, nilai 250 perlu ditandai, bukan langsung diganti. Untuk 35 dari 40 catatan valid, proporsi valid adalah 35/40 = 87,5%.</p>
+  <h4>Batas Cakupan</h4><p>Pemeriksaan ini bukan metode untuk menentukan distribusi atau menghapus nilai ekstrem statistik. Batas harus berasal dari konteks dan definisi variabel; penetapan ambang berdasarkan hasil yang diinginkan tidak dibenarkan.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan rentang melengkapi validasi tipe dan satuan, serta mengurangi kesalahan yang dapat merusak tabel dan grafik. Kasus yang ditandai perlu ditinjau sebelum ringkasan deskriptif disusun.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menerapkan batas universal tanpa konteks, mengoreksi nilai secara diam-diam, atau menganggap nilai yang tidak lazim pasti salah. Aturan terlalu ketat dapat menyingkirkan pengamatan nyata.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Konversi Tipe Data dan Standarisasi Satuan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan konversi tipe data dan standarisasi satuan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penyajian diagram sebar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam penyajian diagram sebar</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram sebar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyajian diagram sebar yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian diagram sebar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengubah representasi data ke tipe dan satuan yang sesuai tanpa mengubah makna pengukuran. Konversi yang terdokumentasi membuat perhitungan dan perbandingan antarpengamatan dapat dilakukan secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>Bahas teks yang tampak numerik, tanggal, kategori, pemisah desimal, satuan ukur, serta nilai gagal dikonversi. Bedakan kode kategori numerik dari besaran kuantitatif agar operasi aritmetika tidak diterapkan secara keliru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tipe data menentukan operasi yang sah, sedangkan satuan menyatakan skala pengukuran. Konversi linear dapat ditulis y = ax + b; nilai numerik tanpa satuan atau definisi tipe belum tentu dapat dibandingkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa format sumber dan kamus variabel, tetapkan tipe tujuan, konversi dengan aturan lokal yang sesuai, lalu hitung kegagalan. Untuk satuan, gunakan faktor konversi dan uji beberapa nilai sebelum menerapkan transformasi pada seluruh data.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tinggi 1,70 m setara dengan 170 cm karena dikalikan 100. Konversikan 2,5 kg menjadi 2.500 g; jelaskan mengapa kode jenis kelamin 1 dan 2 tetap kategori, bukan ukuran yang boleh dirata-ratakan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membatasi diri pada konversi dasar yang memiliki definisi dan faktor jelas. Tidak membahas transformasi untuk pemodelan, normalisasi statistik, atau penanganan kompleks format tanggal lintas sistem.</p>
+  <h4>Keterkaitan</h4><p>Tipe dan satuan yang benar diperlukan untuk pemeriksaan rentang, tabulasi, dan penyajian yang terbaca. Kamus data menghubungkan keputusan konversi dengan makna variabel serta menjaga konsistensi selama analisis.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghapus tanda desimal secara keliru, mencampur meter dengan sentimeter, atau memperlakukan kode kategori sebagai besaran. Konversi tanpa menyimpan aturan asal menyulitkan audit dan reproduksi.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Transparansi Log Pembersihan Data Tanpa Manipulasi Hasil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan transparansi log pembersihan data tanpa manipulasi hasil secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian penyajian diagram sebar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menata data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam penyajian diagram sebar</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menata data sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — latihan menata data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian diagram sebar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menata data diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menata data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menata data dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada latihan menata data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menata data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menata data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penyajian diagram sebar. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyajian diagram sebar untuk dipakai pada bab berikutnya, "Membaca tabel dan diagram". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menata data sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mendokumentasikan setiap perubahan data agar proses dapat ditinjau dan diulang. Log yang transparan memisahkan perbaikan berbukti dari pilihan analitis serta mencegah pembersihan digunakan untuk mengarahkan hasil.</p>
+  <h4>Poin bahasan</h4><p>Bahas pencatatan tanggal, variabel, jumlah baris terdampak, nilai sebelum dan sesudah, aturan, alasan, serta pelaksana. Simpan data mentah terpisah dan laporkan keputusan yang memengaruhi cakupan atau interpretasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Log pembersihan adalah catatan berurutan tentang pemeriksaan dan perubahan pada data. Tiap entri mengaitkan tindakan dengan aturan dan bukti, sehingga versi data hasil dapat ditelusuri kembali ke sumber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simpan salinan mentah hanya-baca, beri versi pada berkas kerja, dan catat setiap operasi beserta jumlah kasus terdampak. Jalankan ulang prosedur pada salinan untuk memeriksa hasil; jangan menimpa sumber atau menyembunyikan perubahan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catat bahwa 3 label kategori diseragamkan berdasarkan kamus, tanpa mengubah jumlah baris. Buat entri berisi tanggal, kolom, aturan, dan alasan; bedakan tindakan itu dari penghapusan kasus yang memerlukan bukti tersendiri.</p>
+  <h4>Batas Cakupan</h4><p>Log bukan jaminan bahwa keputusan benar dan tidak menggantikan penilaian metodologis. Subbab ini membahas dokumentasi dasar, bukan sistem kendali versi, tata kelola data sensitif, atau audit perangkat lunak secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Transparansi menghubungkan pembersihan dengan pelaporan statistik, karena perubahan dapat memengaruhi jumlah kasus dan ringkasan. Dokumentasi memudahkan pemeriksaan dosen, kolaborator, dan pembaca atas keputusan yang diambil.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah hanya mencatat perubahan besar, menimpa berkas mentah, atau menulis alasan samar seperti “data salah”. Tanpa jumlah kasus dan aturan, pembaca tidak dapat menilai dampak maupun mengulang proses.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
   </details>
-
+  <details>
+  <summary><h3>F. Perbedaan Pencilan Kesalahan Entri dan Nilai Ekstrem Nyata</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan perbedaan pencilan kesalahan entri dan nilai ekstrem nyata secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan pencilan akibat kesalahan entri dari nilai ekstrem yang mungkin sah. Penilaian menggabungkan konteks, sumber, dan pola data; posisi jauh dari nilai lain saja tidak cukup untuk menghapus pengamatan.</p>
+  <h4>Poin bahasan</h4><p>Bahas salah ketik, salah satuan, salah kode, dan nilai ekstrem nyata yang mungkin mencerminkan variasi populasi. Tandai kasus untuk pemeriksaan, lalu gunakan instrumen atau sumber asal untuk menilai apakah koreksi dapat dibenarkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pencilan adalah pengamatan yang menyimpang dari pola mayoritas menurut konteks atau aturan analisis. Kesalahan entri berasal dari pencatatan keliru; nilai ekstrem nyata adalah pengamatan sah, walau jarang atau besar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai nilai yang mencolok melalui pemeriksaan data, telusuri catatan sumber dan satuan, lalu klasifikasikan sebagai terverifikasi, terkoreksi dengan bukti, atau belum terselesaikan. Pertahankan nilai sah dan dokumentasikan keputusan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Berat 6.500 kg pada catatan individu mungkin salah satuan atau salah ketik; verifikasi formulir sebelum mengubahnya. Berat 650 kg juga tidak otomatis dihapus: tentukan konteks unit observasi dan bukti pencatatan.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini tidak mengajarkan deteksi pencilan dengan boxplot, violin plot, korelasi, atau ambang statistik. Fokusnya ialah validitas data dan penelusuran sumber, bukan penghapusan berdasarkan posisi relatif semata.</p>
+  <h4>Keterkaitan</h4><p>Pembedaan ini melengkapi pemeriksaan plausibilitas dan log perubahan. Keputusan tentang nilai ekstrem memengaruhi ringkasan deskriptif; karena itu, status verifikasi dan perlakuannya perlu dijelaskan saat hasil disajikan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menghapus nilai hanya karena jauh dari pusat, atau mengoreksi nilai ekstrem agar tampak wajar tanpa bukti. Sebaliknya, menerima semua angka tanpa memeriksa salah satuan juga dapat menyesatkan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1 &amp; 3; ASA GAISE College Report (2016).</em></p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Membaca tabel dan diagram</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca tabel dan diagram sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Tabel Distribusi Frekuensi Data Kategorik</h2></summary>
+<p><strong>Catatan:</strong> Bab 10 membahas tabel distribusi frekuensi data kategorik beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Penyusunan Tabel Frekuensi Absolut, Relatif, dan Persentase</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penyusunan tabel frekuensi absolut, relatif, dan persentase secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian membaca tabel dan diagram. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam membaca tabel dan diagram</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca tabel dan diagram. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca tabel dan diagram. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian membaca tabel dan diagram. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyusun tabel satu arah untuk merangkum banyaknya pengamatan pada setiap kategori, lalu menyajikan frekuensi dalam bentuk absolut, relatif, dan persentase agar komposisi data kategorik mudah dibaca.</p>
+  <h4>Poin bahasan</h4><p>Uraikan penetapan kategori yang saling terpisah dan mencakup seluruh data, pencacahan frekuensi, pemilihan penyebut, serta penamaan kolom dan judul tabel yang menjelaskan populasi atau sampel dan konteks pengamatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan ada k kategori dan n pengamatan. Frekuensi absolut kategori ke-i ditulis fᵢ, frekuensi relatif pᵢ, dan persentase qᵢ. Untuk data lengkap, jumlah seluruh frekuensi absolut sama dengan n.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung fᵢ untuk tiap kategori, lalu peroleh pᵢ = fᵢ/n dan qᵢ = 100pᵢ%. Periksa bahwa jumlah fᵢ = n dan jumlah pᵢ = 1 sebelum membulatkan persentase untuk pelaporan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 40 pilihan, terdapat 18 teh, 14 kopi, dan 8 air. Frekuensi relatifnya 0,45; 0,35; dan 0,20, sedangkan persentasenya 45%, 35%, dan 20%. Susun tabel dengan total yang sesuai.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada tabel frekuensi satu arah dan perhitungan proporsi dasar. Pembahasan tidak mencakup ukuran pemusatan atau penyebaran, visualisasi kategorik tingkat lanjut, tabel silang, maupun penarikan kesimpulan inferensial.</p>
+  <h4>Keterkaitan</h4><p>Tabel frekuensi mengubah daftar kategori menjadi ringkasan yang siap ditafsirkan dan menjadi dasar pembahasan proporsi pada subbab E. Prinsip kelengkapan kategori juga penting saat membaca atau membandingkan tabel.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dicegah meliputi menghitung satu pengamatan lebih dari sekali, menghilangkan kategori tanpa penjelasan, memakai penyebut yang tidak konsisten, serta menyamakan frekuensi absolut dengan persentase.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Aturan Pembulatan Persentase dan Total 100%</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan aturan pembulatan persentase dan total 100% secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membaca tabel dan diagram. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam membaca tabel dan diagram</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada membaca tabel dan diagram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca tabel dan diagram diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca tabel dan diagram. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan membaca tabel dan diagram dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membulatkan persentase tabel secara transparan, memahami bahwa pembulatan tiap baris dapat mengubah jumlah yang tercetak, serta membedakan ketepatan hitung dari tampilan angka hasil pembulatan.</p>
+  <h4>Poin bahasan</h4><p>Bahas ketelitian desimal yang konsisten, jumlah persentase sebelum dan sesudah pembulatan, penyebab total tercetak bukan tepat 100%, dan cara memberi catatan bila penyesuaian tampilan diperlukan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persentase tak dibulatkan kategori ke-i ialah qᵢ = 100fᵢ/n. Total persentase teoretisnya 100%, sedangkan total persentase tercetak adalah jumlah angka qᵢ setelah pembulatan pada ketelitian yang dipilih.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung seluruh qᵢ dari frekuensi yang sama, lalu bulatkan dengan jumlah angka desimal seragam. Jumlahkan nilai tercetak dan laporkan selisih kecil sebagai akibat pembulatan; jangan mengubah data atau penyebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk frekuensi 1, 1, dan 1 dengan n = 3, persentase tepat tiap kategori 33,333…%. Jika dibulatkan ke satu desimal, totalnya 99,9%, bukan 100%; jelaskan penyebabnya dalam catatan tabel.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas pembulatan dan pelaporan total persentase, bukan metode numerik umum atau pemilihan tingkat ketelitian berdasarkan model. Tidak ada pembahasan estimasi, galat baku, atau ketidakpastian inferensial.</p>
+  <h4>Keterkaitan</h4><p>Aturan pembulatan melengkapi penyusunan tabel pada subbab A dan membantu pembaca menafsirkan persentase pada subbab E. Konsistensi tampilan penting saat kategori pada tabel dibandingkan.</p>
+  <h4>Kesalahan umum</h4><p>Hindari memaksa total menjadi 100% dengan mengubah angka secara diam-diam, mencampur jumlah desimal, atau menganggap selisih 0,1 poin persentase sebagai kesalahan pencacahan tanpa memeriksa data asal.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Pengurutan Kategori Nominal (Frekuensi/Pareto) vs Ordinal (Alami)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pengurutan kategori nominal (frekuensi/pareto) vs ordinal (alami) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membaca tabel dan diagram. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membaca tabel dan diagram</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca tabel dan diagram. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca tabel dan diagram. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membaca tabel dan diagram. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu memilih urutan kategori yang sesuai dengan skala pengukuran dan tujuan penyajian: mempertahankan urutan bermakna pada data ordinal serta menentukan urutan informatif untuk kategori nominal.</p>
+  <h4>Poin bahasan</h4><p>Bedakan kategori nominal tanpa tingkatan dari kategori ordinal yang memiliki urutan alami. Untuk nominal, pertimbangkan urutan abjad atau frekuensi menurun; jelaskan alasan pemilihan agar pembaca tidak menyangka urutan itu bermakna.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kategori nominal hanya membedakan kelompok, tanpa urutan intrinsik. Kategori ordinal memiliki tingkatan yang bermakna. Urutan Pareto menyusun kategori nominal dari frekuensi terbesar ke terkecil untuk menonjolkan kategori dominan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi skala terlebih dahulu. Pertahankan urutan alami kategori ordinal; untuk nominal, tetapkan aturan seperti abjad atau urutkan menurut fᵢ menurun. Jika seri, gunakan aturan pemecah seri yang konsisten.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tingkat kepuasan rendah, sedang, tinggi, pertahankan urutan tersebut meski frekuensinya berbeda. Untuk warna dengan frekuensi merah 12, biru 9, hijau 5, urutan Pareto ialah merah, biru, hijau.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada pengurutan baris tabel satu arah. Tidak membahas diagram Pareto, analisis prioritas sebab, pemodelan kategori ordinal, atau prosedur EDA lanjut untuk membandingkan distribusi.</p>
+  <h4>Keterkaitan</h4><p>Urutan kategori memengaruhi kemudahan membaca tabel yang frekuensi dan persentasenya dibahas pada subbab A. Pemilihan urutan yang tepat juga mengurangi risiko pembaca mengira kategori nominal memiliki peringkat.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengurutkan kategori ordinal berdasarkan frekuensi hingga urutan tingkatannya hilang. Sebaliknya, urutan Pareto pada kategori nominal bukan bukti bahwa kategori berfrekuensi besar memiliki nilai atau mutu yang lebih tinggi.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Penggabungan Kategori Kecil dan Risiko Kehilangan Informasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penggabungan kategori kecil dan risiko kehilangan informasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian membaca tabel dan diagram. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam membaca tabel dan diagram</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca tabel dan diagram, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca tabel dan diagram diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca tabel dan diagram. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan membaca tabel dan diagram dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menilai kapan kategori berfrekuensi kecil layak digabung untuk menyederhanakan tabel, menyebutkan dasar penggabungan, dan menjelaskan bahwa penggabungan mengurangi rincian yang dapat dipelajari.</p>
+  <h4>Poin bahasan</h4><p>Bahas tujuan ringkas, kesesuaian makna kategori, transparansi aturan pengelompokan, dan pelaporan kategori gabungan. Bedakan penggabungan yang substantif dari tindakan yang hanya dilakukan untuk menyembunyikan nilai kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kategori gabungan terbentuk dengan menjumlahkan frekuensi beberapa kategori asal. Jika kategori a dan b digabung, frekuensi gabungannya fₐ₊ᵦ = fₐ + fᵦ; identitas kategori asal tidak lagi tampak pada ringkasan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan alasan dan aturan sebelum menafsirkan hasil, gabungkan hanya kategori yang maknanya dapat dipertanggungjawabkan, lalu jumlahkan frekuensinya dan hitung ulang persentase dengan penyebut n yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam 50 jawaban, kategori A berjumlah 3 dan B berjumlah 2. Jika alasan substantif mendukung penggabungan sebagai kategori lain, frekuensinya 5 dan persentasenya 10%; catat bahwa rincian A dan B hilang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menetapkan ambang universal untuk kategori kecil dan tidak membahas perlindungan kerahasiaan secara teknis. Fokusnya ialah keputusan penyajian, keterbandingan kategori, dan kehilangan informasi pada tabel deskriptif.</p>
+  <h4>Keterkaitan</h4><p>Penggabungan mengubah kategori yang ditampilkan pada tabel subbab A dan dapat memengaruhi urutan frekuensi pada subbab C. Karena itu, aturan penggabungan perlu dinyatakan agar pembaca memahami dasar perbandingan.</p>
+  <h4>Kesalahan umum</h4><p>Hindari menggabungkan kategori yang tidak sejenis hanya demi tabel ringkas, menyebut kategori gabungan tanpa menerangkan isinya, atau membandingkan hasil setelah penggabungan dengan tabel terperinci seolah informasinya setara.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Interpretasi Proporsi dan Rasio Dasar pada Tabel Satu Arah</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan interpretasi proporsi dan rasio dasar pada tabel satu arah secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian membaca tabel dan diagram. Pada akhir subbab, pembaca sanggup membedakan latihan menata data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca tabel dan diagram.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam membaca tabel dan diagram</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menata data dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — latihan menata data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca tabel dan diagram. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menata data bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menata data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca tabel dan diagram diambil kasus yang memuat latihan menata data, lalu latihan menata data dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menata data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menata data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca tabel dan diagram. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan membaca tabel dan diagram dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membaca proporsi sebagai bagian dari keseluruhan yang ditentukan, menyatakan pembilang dan penyebut secara tepat, serta menghitung rasio dasar tanpa mencampuradukkan rasio dengan proporsi atau persentase.</p>
+  <h4>Poin bahasan</h4><p>Jelaskan proporsi kategori terhadap seluruh pengamatan, perbandingan dua frekuensi sebagai rasio, serta pentingnya menyebut kelompok acuan dan penyebut. Tafsirkan hasil hanya untuk populasi atau sampel yang dicakup tabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Proporsi kategori i adalah fᵢ/n, yaitu bagian pengamatan dalam kategori tersebut. Rasio dua kategori a dan b adalah fₐ/fᵦ. Persentase menyatakan proporsi dalam skala per seratus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk proporsi, bagi frekuensi kategori dengan jumlah seluruh pengamatan; untuk rasio a terhadap b, bagi fₐ dengan fᵦ. Nyatakan urutan pembilang-penyebut dan tafsirkan satuan atau makna perbandingannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 40 responden, 18 memilih teh dan 12 memilih kopi. Proporsi pemilih teh ialah 18/40 = 0,45 atau 45%; rasio teh terhadap kopi ialah 18/12 = 1,5, yakni 1,5 banding 1.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan mencakup interpretasi aritmetis tabel satu arah saja. Tidak membahas rasio risiko, odds, hubungan antarvariabel, generalisasi dari sampel, atau klaim sebab-akibat.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini memakai frekuensi dan persentase yang disusun pada subbab A serta aturan pembulatan pada subbab B. Penyebutan penyebut yang jelas menjaga interpretasi tabel tetap sejalan dengan cakupan datanya.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan 45% sebagai 45 pengamatan tanpa mengetahui n, menyebut rasio 18/12 sebagai proporsi dari seluruh responden, atau membuat klaim tentang kelompok di luar data yang diringkas.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jenis peubah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian membaca tabel dan diagram. Pada akhir subbab, pembaca sanggup membedakan memeriksa jenis peubah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca tabel dan diagram.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam membaca tabel dan diagram</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jenis peubah dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (memeriksa jenis peubah) diurai lebih dulu, sebab kekeliruan pada membaca tabel dan diagram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jenis peubah bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jenis peubah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca tabel dan diagram diambil kasus yang memuat memeriksa jenis peubah, lalu memeriksa jenis peubah dikerjakan mengikuti pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jenis peubah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jenis peubah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca tabel dan diagram. Ruang subbab sebelumnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca tabel dan diagram untuk dipakai pada bab berikutnya, "Kesalahan penyajian data". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan membaca tabel dan diagram dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa jenis peubah, kekeliruan khas pembaca adalah tertukar antara memeriksa jenis peubah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan penyajian data</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui sumbu terpotong; Kelas tak saling menutup; Diagram dipilih tak sesuai jenis data; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan penyajian data sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Tabel Kontingensi Dua Arah dan Proporsi Bersyarat</h2></summary>
+<p><strong>Catatan:</strong> Bab 11 membahas tabel kontingensi dua arah dan proporsi bersyarat beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Sumbu terpotong</h3></summary>
-
+  <summary><h3>A. Struktur Tabel Kontingensi $r \times c$ dan Frekuensi Marginal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan struktur tabel kontingensi $r \times c$ dan frekuensi marginal secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sumbu terpotong secara tepat dalam rangkaian kesalahan penyajian data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sumbu terpotong — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sumbu terpotong dalam kesalahan penyajian data</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sumbu terpotong sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — sumbu terpotong — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan penyajian data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sumbu terpotong diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sumbu terpotong pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sumbu terpotong dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada sumbu terpotong, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sumbu terpotong yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sumbu terpotong dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan penyajian data. Ruang subbab berikutnya ("Kelas tak saling menutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sumbu terpotong meletakkan bekal bagi seluruh rangkaian kesalahan penyajian data. Ke depan, hasilnya diteruskan ke "Kelas tak saling menutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sumbu terpotong sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan cara membaca susunan kategori pada tabel r × c serta menghubungkan sel, total baris, total kolom, dan total keseluruhan sebagai ringkasan frekuensi dua variabel kategoris.</p>
+  <h4>Poin bahasan</h4><p>Baris dan kolom mewakili kategori dua variabel; isi sel adalah frekuensi gabungan. Jumlah setiap baris dan kolom disebut frekuensi marginal, sedangkan jumlah seluruh sel menjadi ukuran sampel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk tabel dengan r baris dan c kolom, nᵢⱼ menyatakan frekuensi pada baris i dan kolom j. Marginal baris nᵢ· = Σⱼ nᵢⱼ, marginal kolom n·ⱼ = Σᵢ nᵢⱼ, dan N = ΣᵢΣⱼ nᵢⱼ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun kategori yang saling lepas pada tiap dimensi, isikan hitungan setiap pasangan kategori, lalu jumlahkan sel per baris dan kolom. Periksa bahwa jumlah semua marginal baris dan kolom sama dengan N.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabel dengan sel 12, 8 pada baris pertama dan 5, 15 pada baris kedua memiliki marginal baris 20 dan 20, marginal kolom 17 dan 23, serta N = 40; verifikasi kedua cara penjumlahan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada struktur dan pemeriksaan frekuensi, bukan pemilihan ukuran pemusatan atau penyebaran. Pengodean kategori dan pembahasan desain sampel hanya disentuh seperlunya untuk memahami tabel.</p>
+  <h4>Keterkaitan</h4><p>Marginal menjadi dasar menghitung distribusi satu variabel, sedangkan isi sel mendukung distribusi bersama dan bersyarat pada subbab berikutnya; tabel juga menyediakan konteks untuk membaca kelompok.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim meliputi menjumlahkan kategori secara keliru, menghilangkan kategori kosong, menganggap marginal sebagai frekuensi sel, atau memperoleh total baris dan kolom yang tidak konsisten dengan N.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Kelas tak saling menutup</h3></summary>
-
+  <summary><h3>B. Distribusi Bersama (Joint) versus Distribusi Bersyarat (Conditional)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan distribusi bersama (joint) versus distribusi bersyarat (conditional) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kelas tak saling menutup secara tepat dalam rangkaian kesalahan penyajian data. Pada akhir subbab, pembaca sanggup membedakan kelas tak saling menutup dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan penyajian data.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kelas tak saling menutup dalam kesalahan penyajian data</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kelas tak saling menutup sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (kelas tak saling menutup) diurai lebih dulu, sebab kekeliruan pada kesalahan penyajian data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kelas tak saling menutup diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kelas tak saling menutup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kelas tak saling menutup dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada kelas tak saling menutup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kelas tak saling menutup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kelas tak saling menutup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan penyajian data. Ruang subbab sebelumnya ("Sumbu terpotong") dan subbab berikutnya ("Diagram dipilih tak sesuai jenis data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sumbu terpotong" sebagai bekal masuk; tanpa bekal itu, kelas tak saling menutup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Diagram dipilih tak sesuai jenis data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kelas tak saling menutup sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan distribusi bersama, yang merangkum proporsi pasangan kategori dalam seluruh data, dari distribusi bersyarat, yang merangkum proporsi kategori setelah satu kelompok tertentu ditetapkan.</p>
+  <h4>Poin bahasan</h4><p>Proporsi bersama memakai total keseluruhan sebagai penyebut; proporsi bersyarat memakai marginal kelompok yang menjadi syarat. Keduanya menjawab pertanyaan berbeda meskipun bersumber dari sel tabel yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika frekuensi sel nᵢⱼ dan total N, proporsi bersama ialah nᵢⱼ/N. Proporsi kolom j bersyarat pada baris i ialah nᵢⱼ/nᵢ·; penyebut harus sesuai kelompok yang ditetapkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan apakah pertanyaan meminta bagian dari seluruh sampel atau bagian dalam kelompok tertentu. Bagi frekuensi sel dengan N untuk distribusi bersama, atau dengan marginal kelompok untuk distribusi bersyarat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sel 12 dari tabel N = 40 dan marginal barisnya 20, proporsi bersama adalah 12/40 = 0,30, sedangkan proporsi kolom pertama dalam baris itu 12/20 = 0,60; jelaskan perbedaan maknanya.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada interpretasi deskriptif proporsi dalam tabel. Tidak digunakan untuk menyimpulkan sebab-akibat, menguji hipotesis, atau mengembangkan kerangka inferensi tentang populasi.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman penyebut ini menyiapkan pemilihan arah persentase pada subbab C. Distribusi marginal pada subbab A menyediakan jumlah kelompok yang diperlukan untuk menghitung proporsi bersyarat.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan proporsi bersama dan bersyarat atau membagi dengan total yang tidak menjawab pertanyaan. Persentase bersyarat dalam tiap kelompok yang sama harus berjumlah 100%.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Diagram dipilih tak sesuai jenis data</h3></summary>
-
+  <summary><h3>C. Pemilihan Arah Persentase: Baris vs Kolom Sesuai Pertanyaan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pemilihan arah persentase: baris vs kolom sesuai pertanyaan secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu diagram dipilih tak sesuai jenis data secara tepat dalam rangkaian kesalahan penyajian data. Pada akhir subbab, pembaca sanggup membedakan diagram dipilih tak sesuai jenis data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan penyajian data.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok diagram dipilih tak sesuai jenis data dalam kesalahan penyajian data</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: diagram dipilih tak sesuai jenis data dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — diagram dipilih tak sesuai jenis data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan penyajian data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada diagram dipilih tak sesuai jenis data bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal diagram dipilih tak sesuai jenis data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan penyajian data diambil kasus yang memuat diagram dipilih tak sesuai jenis data, lalu diagram dipilih tak sesuai jenis data dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data diagram dipilih tak sesuai jenis data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga diagram dipilih tak sesuai jenis data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan penyajian data. Ruang subbab sebelumnya ("Kelas tak saling menutup") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kelas tak saling menutup" sebagai bekal masuk; tanpa bekal itu, diagram dipilih tak sesuai jenis data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan penyajian data dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melatih pemilihan penyebut persentase berdasarkan pertanyaan: persentase baris untuk membandingkan komposisi kategori kolom di dalam tiap baris, atau persentase kolom untuk arah kebalikannya.</p>
+  <h4>Poin bahasan</h4><p>Arah persentase ditentukan oleh kelompok pembanding dan kategori hasil yang ingin ditelaah, bukan oleh tampilan tabel. Nyatakan secara eksplisit kelompok yang menjadi penyebut sebelum membandingkan angka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persentase baris sel i,j adalah 100 × nᵢⱼ/nᵢ· dan jumlahnya 100% pada setiap baris. Persentase kolom adalah 100 × nᵢⱼ/n·ⱼ dan jumlahnya 100% pada setiap kolom.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai variabel kelompok dan hasil dalam pertanyaan, lalu gunakan marginal kelompok sebagai penyebut. Hitung persentase dengan arah seragam untuk semua kelompok agar perbandingan setara.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pertanyaannya membandingkan proporsi lulus di antara kelas A dan B, gunakan total masing-masing kelas sebagai penyebut. Dengan 18/30 dan 24/40, kedua proporsi lulus sama-sama 60%.</p>
+  <h4>Batas Cakupan</h4><p>Subbab membahas pilihan dan pembacaan persentase, bukan visualisasi lanjutan atau ukuran asosiasi formal. Tidak membahas koreksi terhadap perancu maupun penalaran kausal.</p>
+  <h4>Keterkaitan</h4><p>Persentase baris atau kolom merupakan bentuk distribusi bersyarat dari subbab B. Pilihan yang tepat menjadi prasyarat perbandingan risiko dasar pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Membalik penyebut dapat mengubah pertanyaan yang dijawab. Hindari membandingkan persentase baris satu kelompok dengan persentase kolom kelompok lain, serta jangan mengabaikan jumlah kasus tiap kelompok.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Membandingkan Kelompok dengan Perbandingan Risiko Dasar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan membandingkan kelompok dengan perbandingan risiko dasar secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan penyajian data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan penyajian data</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan penyajian data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan penyajian data diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan penyajian data. Ruang subbab sebelumnya ("Diagram dipilih tak sesuai jenis data") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Diagram dipilih tak sesuai jenis data" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan penyajian data dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan perbandingan proporsi kejadian antarkelompok dengan penyebut yang sesuai, sehingga pembaca dapat membedakan banyaknya kasus dari risiko atau proporsi kejadian dalam kelompok.</p>
+  <h4>Poin bahasan</h4><p>Untuk tiap kelompok, hitung kasus kejadian dibagi seluruh anggota kelompok. Bandingkan proporsi tersebut melalui selisih atau rasio risiko dasar, sambil memperhatikan ukuran kelompok dan konteks data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Risiko atau proporsi kejadian pada kelompok g ditulis p_g = x_g/n_g, dengan x_g kasus kejadian dan n_g seluruh anggota kelompok. Selisih risiko ialah p₁ − p₂; rasio risiko ialah p₁/p₂.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan kejadian dan kelompok, hitung p untuk setiap kelompok dengan penyebut kelompoknya, lalu nyatakan selisih dalam poin persentase atau rasio tanpa mencampur penyebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kejadian tercatat pada 30 dari 100 anggota kelompok A dan 20 dari 100 kelompok B, risikonya 30% dan 20%; selisihnya 10 poin persentase dan rasio risikonya 1,5.</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan bersifat deskriptif dan tidak membuktikan kelompok menyebabkan perbedaan. Penyesuaian perancu, ketidakpastian estimasi, dan uji inferensial berada di luar cakupan bab ini.</p>
+  <h4>Keterkaitan</h4><p>Perhitungan menggunakan distribusi bersyarat dan arah persentase yang tepat dari subbab B–C. Perbedaan komposisi kelompok menjadi perhatian saat membaca tabel teragregasi pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Jangan membandingkan jumlah kasus tanpa mempertimbangkan ukuran kelompok. Selisih 10 poin persentase bukan rasio 10%, dan rasio risiko tidak terdefinisi bila proporsi pembanding bernilai nol.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa jenis peubah</h3></summary>
-
+  <summary><h3>E. Pengantar Paradoks Simpson dalam Tabel Teragregasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pengantar paradoks simpson dalam tabel teragregasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian kesalahan penyajian data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jenis peubah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam kesalahan penyajian data</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jenis peubah, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — memeriksa jenis peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan penyajian data. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jenis peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jenis peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan penyajian data yang memuat memeriksa jenis peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada memeriksa jenis peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jenis peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jenis peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan penyajian data. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan penyajian data untuk dipakai pada bab berikutnya, "Latihan tabel frekuensi". Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan kemungkinan bahwa pola gabungan dalam tabel teragregasi berlawanan dengan pola pada setiap subkelompok, serta menekankan perlunya memeriksa komposisi kelompok sebelum menarik kesimpulan.</p>
+  <h4>Poin bahasan</h4><p>Paradoks Simpson dapat muncul ketika kelompok memiliki proporsi kejadian berbeda dan proporsi subkelompok tidak sama. Agregasi menggabungkan komposisi yang berlainan sehingga perbandingan keseluruhan dapat berubah arah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Paradoks Simpson adalah pembalikan atau perubahan pola asosiasi setelah data dikelompokkan menurut variabel ketiga. Tabel keseluruhan dan tabel bersyarat tetap benar, tetapi menjawab perbandingan dengan komposisi berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung proporsi kejadian untuk tiap kelompok di setiap subkategori, lalu hitung kembali proporsi gabungan dengan total kelompok masing-masing sebagai penyebut. Bandingkan arah pola dan ukuran subkelompok.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada subkategori mudah, A = 9/10 = 90% dan B = 80/100 = 80%; pada sulit, A = 30/100 = 30% dan B = 2/10 = 20%. Gabungan A = 39/110 = 35,5%, B = 82/110 = 74,5%.</p>
+  <h4>Batas Cakupan</h4><p>Contoh hanya memperlihatkan pembalikan deskriptif akibat komposisi subkelompok. Penentuan sebab-akibat, pemodelan multivariabel, dan metode inferensial untuk mengatasi perancu tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menggabungkan tabel kontingensi, proporsi bersyarat, dan perbandingan risiko. Ia mengingatkan bahwa persentase keseluruhan saja dapat menyembunyikan pola antarkelompok.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap pembalikan sebagai kesalahan hitung atau memilih hasil agregat maupun subkelompok tanpa mempertimbangkan pertanyaan. Periksa penyebut, definisi subkategori, dan komposisi tiap kelompok.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan tabel frekuensi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui soal data kecil; Soal data sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan tabel frekuensi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Tabel Distribusi Frekuensi Data Kuantitatif</h2></summary>
+<p><strong>Catatan:</strong> Bab 12 membahas tabel distribusi frekuensi data kuantitatif beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Soal data kecil</h3></summary>
-
+  <summary><h3>A. Penentuan Jumlah Kelas dan Lebar Kelas (Aturan Sturges/Freedman-Diaconis)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penentuan jumlah kelas dan lebar kelas (aturan sturges/freedman-diaconis) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data kecil secara tepat dalam rangkaian latihan tabel frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal data kecil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data kecil dalam latihan tabel frekuensi</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal data kecil sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — soal data kecil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan tabel frekuensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal data kecil diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal data kecil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal data kecil dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada soal data kecil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal data kecil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal data kecil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan tabel frekuensi. Ruang subbab berikutnya ("Soal data sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal data kecil meletakkan bekal bagi seluruh rangkaian latihan tabel frekuensi. Ke depan, hasilnya diteruskan ke "Soal data sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal data kecil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa dapat memilih jumlah dan lebar kelas yang masuk akal untuk merangkum data kuantitatif, memahami bahwa aturan praktis memberi titik awal, bukan jawaban tunggal, serta menilai akibat pilihan tersebut bagi keterbacaan tabel.</p>
+  <h4>Poin bahasan</h4><p>Bandingkan aturan Sturges yang bergantung pada ukuran sampel dengan aturan Freedman–Diaconis yang memakai rentang antarkuartil; jelaskan pembulatan jumlah kelas, penyesuaian lebar, dan perlunya mencakup seluruh rentang data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gunakan n untuk banyak data, R = maksimum − minimum untuk rentang, k untuk jumlah kelas, h untuk lebar kelas, dan IQR = Q₃ − Q₁; nilai aturan merupakan pedoman awal, bukan sifat tetap data.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan Sturges memberi k = 1 + 3,322 log₁₀ n; Freedman–Diaconis memberi h = 2IQR/n^(1/3). Tentukan k atau h, lalu sesuaikan agar interval berurutan, sama lebar bila sesuai, dan mencakup R.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 64, Sturges memberi k = 1 + 3,322 log₁₀ 64 ≈ 7; bila R = 28, lebar awal 28/7 = 4. Latihan: bandingkan pilihan ini dengan lebar Freedman–Diaconis dari IQR yang diberikan.</p>
+  <h4>Batas Cakupan</h4><p>Cukup gunakan aturan sebagai panduan penyusunan tabel; jangan mengembangkan teori pemilihan bin, optimasi visual, atau analisis eksplorasi lanjut. Pembahasan ukuran pemusatan dan penyebaran secara mendalam berada di Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Jumlah dan lebar kelas menentukan interval yang dipakai untuk batas, tepi, titik tengah, serta frekuensi kumulatif pada subbab berikutnya; pilihan bin juga memengaruhi bentuk yang tampak, dibahas pada subbab E.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap Sturges atau Freedman–Diaconis selalu menghasilkan pilihan terbaik, membulatkan k tanpa alasan, atau memilih h yang meninggalkan data di luar tabel; periksa cakupan rentang dan keterbacaan hasil.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Soal data sedang</h3></summary>
-
+  <summary><h3>B. Batas Kelas, Tepi Kelas, dan Titik Tengah Kelas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan batas kelas, tepi kelas, dan titik tengah kelas secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data sedang secara tepat dalam rangkaian latihan tabel frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal data sedang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data sedang dalam latihan tabel frekuensi</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal data sedang, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (soal data sedang) diurai lebih dulu, sebab kekeliruan pada latihan tabel frekuensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal data sedang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal data sedang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan tabel frekuensi yang memuat soal data sedang: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada soal data sedang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal data sedang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal data sedang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan tabel frekuensi. Ruang subbab sebelumnya ("Soal data kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data kecil" sebagai bekal masuk; tanpa bekal itu, soal data sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan batas kelas, tepi kelas, dan titik tengah, lalu menggunakannya secara konsisten untuk menyusun interval data kuantitatif tanpa celah atau tumpang tindih.</p>
+  <h4>Poin bahasan</h4><p>Terangkan bahwa batas menyatakan nilai yang dicantumkan pada interval, tepi memisahkan kelas bersebelahan pada skala kontinu, dan titik tengah mewakili pusat interval; jelaskan penyesuaian tepi menurut ketelitian pengukuran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk kelas dengan batas bawah L dan batas atas U, titik tengah m = (L + U)/2. Tepi bawah dan atas menentukan cakupan kontinu; nilainya bergantung pada ketelitian pencatatan, bukan selalu selisih 0,5.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan interval dengan lebar seragam bila sesuai; tetapkan aturan inklusi batas, lalu tentukan tepi yang berimpit antarkelas. Hitung titik tengah dengan merata-ratakan kedua batas dan periksa seluruh nilai terakomodasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika data dicatat sebagai bilangan bulat dan kelasnya 10–14, tepinya 9,5 dan 14,5, sedangkan titik tengahnya (10 + 14)/2 = 12. Latihan: tentukan ketiga nilai untuk kelas 15–19.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada istilah dan konstruksi interval tabel frekuensi; tidak membahas pengelompokan data dengan ketelitian campuran atau metode estimasi lanjutan. Grafik histogram hanya dapat disebut sebagai konteks, bukan materi utama.</p>
+  <h4>Keterkaitan</h4><p>Lebar kelas dari subbab A membantu menetapkan batas interval; tepi dan aturan inklusi memastikan frekuensi pada subbab C tidak menghitung pengamatan dua kali atau menghilangkan nilai di antara kelas.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan batas kelas dengan tepi kelas, memakai koreksi 0,5 tanpa mengetahui ketelitian pencatatan, atau menganggap titik tengah sebagai nilai data yang benar-benar teramati.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Frekuensi Kumulatif Kurang Dari dan Lebih Dari</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan frekuensi kumulatif kurang dari dan lebih dari secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan tabel frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan tabel frekuensi</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan tabel frekuensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan tabel frekuensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal data sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan tabel frekuensi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa dapat menghitung dan menafsirkan frekuensi kumulatif kurang dari maupun lebih dari, serta memilih arah penjumlahan yang sesuai dengan pertanyaan tentang banyak pengamatan.</p>
+  <h4>Poin bahasan</h4><p>Jelaskan penjumlahan frekuensi dari kelas pertama ke kelas terakhir untuk kumulatif kurang dari, dan dari kelas terakhir ke kelas pertama untuk kumulatif lebih dari; tegaskan arti batas yang digunakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika frekuensi kelas ke-i adalah fᵢ, kumulatif kurang dari sampai kelas i ialah jumlah f₁ hingga fᵢ; kumulatif lebih dari mulai kelas i ialah jumlah fᵢ hingga kelas terakhir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jumlah berjalan untuk setiap kelas. Pada tabel dengan total n, kumulatif kurang dari terakhir harus n; kumulatif lebih dari pertama juga n. Nyatakan apakah acuan memakai batas atau tepi kelas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tiga kelas berfrekuensi 3, 5, dan 2, kumulatif kurang dari ialah 3, 8, 10; kumulatif lebih dari ialah 10, 7, 2. Latihan: jelaskan banyak data sampai kelas kedua dan mulai kelas kedua.</p>
+  <h4>Batas Cakupan</h4><p>Bahas tabel dan interpretasi hitungan kumulatif saja; tidak mengembangkan fungsi distribusi empiris atau prosedur inferensial. Perbedaan konvensi batas perlu disebut agar frasa kurang dari dan lebih dari tidak ambigu.</p>
+  <h4>Keterkaitan</h4><p>Frekuensi kumulatif memakai frekuensi kelas yang dibentuk pada subbab A dan B; hasilnya menjadi dasar frekuensi relatif kumulatif serta estimasi persentil pada subbab D.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dicegah meliputi menjumlahkan dari arah yang keliru, mengulang frekuensi kelas, dan mengabaikan pemeriksaan total; jelaskan pula bahwa kumulatif lebih dari dapat memakai konvensi batas berbeda.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Frekuensi Relatif Kumulatif dan Estimasi Persentil dari Tabel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan frekuensi relatif kumulatif dan estimasi persentil dari tabel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan tabel frekuensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan tabel frekuensi</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan tabel frekuensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan tabel frekuensi yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan tabel frekuensi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengubah frekuensi kumulatif menjadi proporsi atau persentase, lalu membaca perkiraan persentil dari tabel berkelompok dengan menyatakan asumsi dan keterbatasan interpolasinya.</p>
+  <h4>Poin bahasan</h4><p>Hubungkan frekuensi kumulatif dengan n untuk memperoleh frekuensi relatif kumulatif; jelaskan pencarian kelas persentil dan interpolasi di dalam kelas sebagai pendekatan, bukan nilai data pasti.</p>
+  <h4>Definisi &amp; notasi</h4><p>Frekuensi relatif kumulatif ialah frekuensi kumulatif dibagi n; dalam persen, kalikan 100%. Persentil ke-p membatasi sekitar p% pengamatan di bawahnya, dengan p dinyatakan pada skala 0–100.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk kelas persentil, gunakan posisi pn/100 dan interpolasi xₚ ≈ L + [(pn/100 − C)/f]h, dengan L tepi bawah, C kumulatif sebelum kelas, f frekuensi kelas, dan h lebar kelas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan n = 50, C = 18, f = 12, L = 20, dan h = 10, persentil ke-40 diperkirakan 20 + [(20 − 18)/12]10 ≈ 21,67. Latihan: hitung frekuensi relatif kumulatif dari tabel yang diberikan.</p>
+  <h4>Batas Cakupan</h4><p>Estimasi persentil di sini hanya pendekatan dari tabel berkelompok dengan asumsi sebaran merata dalam kelas; tidak membahas kuantil data mentah, ketidakpastian estimasi, atau penalaran inferensial lengkap.</p>
+  <h4>Keterkaitan</h4><p>Frekuensi kumulatif dari subbab C menentukan kelas yang memuat posisi persentil; lebar dan tepi kelas dari subbab A–B diperlukan untuk interpolasi, sedangkan pilihan kelas memengaruhi ketelitian hasil.</p>
+  <h4>Kesalahan umum</h4><p>Jangan melaporkan interpolasi sebagai persentil eksak, memakai C yang mencakup kelas persentil, mencampur p dengan pn/100, atau lupa mengubah proporsi menjadi persen ketika menyajikan frekuensi relatif.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Dampak Lebar Kelas terhadap Persepsi Bentuk Distribusi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan dampak lebar kelas terhadap persepsi bentuk distribusi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian latihan tabel frekuensi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan tabel frekuensi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam latihan tabel frekuensi</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada latihan tabel frekuensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan tabel frekuensi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan tabel frekuensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan tabel frekuensi untuk dipakai pada bab berikutnya, "Latihan memilih diagram". Pada peta cabang Statistika, pokok ini bertumpu pada pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa dapat menjelaskan bagaimana lebar kelas dan titik awal interval memengaruhi bentuk distribusi yang terlihat, serta menghindari kesimpulan berlebihan dari satu tabel berkelompok.</p>
+  <h4>Poin bahasan</h4><p>Bahas kompromi antara detail dan kestabilan tampilan: kelas sempit dapat menonjolkan variasi lokal, sedangkan kelas lebar dapat menyamarkan puncak, celah, kemencengan, atau kelompok data.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk distribusi terkelompok adalah pola frekuensi menurut interval yang dipilih. Lebar kelas h dan titik awal batas memengaruhi pengelompokan; pola tersebut merangkum data, bukan menggantikan pengamatan individual.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan tabel dari data sama dengan beberapa pilihan h dan titik awal, pastikan cakupan serta total frekuensi tetap sama, lalu catat ciri yang berubah. Hindari menyimpulkan perubahan pada data dari perubahan tampilan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: kelompokkan data yang sama dengan h = 2 dan h = 5, lalu bandingkan puncak serta celah yang tampak; jangan menyatakan frekuensi total berubah. Nyatakan ciri yang hanya muncul pada salah satu pilihan.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan dibatasi pada pengaruh pengelompokan terhadap persepsi tabel distribusi frekuensi; teknik EDA lanjut, boxplot, violin, dan korelasi termasuk Buku 03 dan tidak dikembangkan di sini.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menutup rangkaian dengan menilai pilihan jumlah dan lebar kelas dari A serta interval dan frekuensi dari B–D; hasilnya menegaskan bahwa tabel adalah ringkasan yang bergantung pada rancangan kelas.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan pola tabel dengan bentuk pasti data mentah, memilih lebar hanya agar tampilan dramatis, atau membandingkan tabel dengan cakupan berbeda tanpa penjelasan; selalu ungkapkan pilihan kelas.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan memilih diagram</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui soal data kategorik; Soal data kuantitatif; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan memilih diagram sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Penyajian Grafik Data Kategorik</h2></summary>
+<p><strong>Catatan:</strong> Bab 13 membahas penyajian grafik data kategorik beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Soal data kategorik</h3></summary>
-
+  <summary><h3>A. Diagram Batang (Bar Chart) Vertikal, Horizontal, dan Terurut</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram batang (bar chart) vertikal, horizontal, dan terurut secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data kategorik secara tepat dalam rangkaian latihan memilih diagram. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal data kategorik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data kategorik dalam latihan memilih diagram</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal data kategorik sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — soal data kategorik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memilih diagram, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal data kategorik diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal data kategorik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal data kategorik dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada soal data kategorik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal data kategorik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal data kategorik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memilih diagram dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal data kuantitatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal data kategorik meletakkan bekal bagi seluruh rangkaian latihan memilih diagram. Ke depan, hasilnya diteruskan ke "Soal data kuantitatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal data kategorik sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu memilih orientasi diagram batang sesuai nama dan panjang label kategori, menyusun kategori secara alfabetis atau berdasarkan frekuensi, serta membandingkan tinggi batang tanpa mengubah makna data.</p>
+  <h4>Poin bahasan</h4><p>Batang mewakili kategori yang terpisah dan memiliki lebar seragam; tinggi atau panjangnya menyatakan frekuensi atau proporsi. Orientasi vertikal dan horizontal menyajikan informasi yang sama, sedangkan urutan perlu dijelaskan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk kategori ke-i, nᵢ menyatakan frekuensi dan pᵢ = nᵢ/N proporsi dari N pengamatan. Diagram batang memakai batang terpisah; sumbu kategori berisi label, sedangkan sumbu kuantitatif menunjukkan nᵢ atau pᵢ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nᵢ untuk tiap kategori, lalu—bila diperlukan—hitung pᵢ = nᵢ/N. Pilih orientasi, beri label sumbu dan satuan, serta nyatakan aturan pengurutan; tinggi batang harus sebanding dengan nilai yang digambarkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei 40 mahasiswa mencatat moda: bus 18, jalan kaki 12, sepeda 6, dan mobil 4. Buat diagram vertikal menurut abjad dan diagram horizontal menurut frekuensi menurun; periksa bahwa jumlah frekuensi 40.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas penyajian frekuensi kategori sederhana, bukan pemodelan hubungan, peringkasan numerik mendalam, atau inferensi. Grafik tidak menjelaskan sebab perbedaan dan tidak menggantikan pemeriksaan cara data dikumpulkan.</p>
+  <h4>Keterkaitan</h4><p>Frekuensi kategori menjadi dasar bagi diagram berkelompok, bertumpuk, dan Pareto pada subbab berikutnya. Pemilihan skala menghubungkan pembacaan grafik dengan prinsip sumbu nol, sedangkan proporsi membantu membandingkan kelompok berlainan ukuran.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan lazim meliputi membuat batang saling bersentuhan seperti histogram, menghilangkan label atau satuan, serta mengubah urutan tanpa alasan yang dinyatakan. Tinggi batang juga tidak boleh menyatakan angka yang berbeda dari tabel sumber.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Soal data kuantitatif</h3></summary>
-
+  <summary><h3>B. Diagram Batang Berkelompok dan Bertumpuk (Grouped &amp; Stacked)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram batang berkelompok dan bertumpuk (grouped &amp; stacked) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data kuantitatif secara tepat dalam rangkaian latihan memilih diagram. Pada akhir subbab, pembaca sanggup membedakan soal data kuantitatif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan memilih diagram.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data kuantitatif dalam latihan memilih diagram</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal data kuantitatif, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — soal data kuantitatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memilih diagram. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal data kuantitatif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal data kuantitatif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilih diagram yang memuat soal data kuantitatif: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada soal data kuantitatif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal data kuantitatif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal data kuantitatif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memilih diagram dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal data kategorik") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data kategorik" sebagai bekal masuk; tanpa bekal itu, soal data kuantitatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyajikan dua variabel kategorik dalam diagram batang berkelompok atau bertumpuk, membaca frekuensi total dan komponen secara tepat, serta memilih bentuk yang paling mendukung tujuan perbandingan.</p>
+  <h4>Poin bahasan</h4><p>Diagram berkelompok menempatkan batang subkategori berdampingan untuk membandingkan nilai antarkelompok. Diagram bertumpuk menggabungkan subkategori dalam satu batang total; urutan segmen, legenda, dan skala harus konsisten.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misalkan nᵢⱼ adalah frekuensi kategori ke-i pada kelompok ke-j. Jumlah baris atau kolom memberi total kelompok; bila memakai proporsi, nyatakan penyebutnya, misalnya proporsi dalam kelompok, bukan dari keseluruhan data.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel silang nᵢⱼ dan verifikasi totalnya. Untuk batang berkelompok, gambar setiap nᵢⱼ berdampingan; untuk batang bertumpuk, tinggi total ialah Σⱼ nᵢⱼ. Labeli legenda dan jelaskan dasar proporsi jika digunakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 50 responden, pilihan A dipilih 12 perempuan dan 8 laki-laki, sedangkan B dipilih 10 perempuan dan 20 laki-laki. Buat kedua bentuk grafik; total A 20, B 30, perempuan 22, dan laki-laki 28.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada perbandingan deskriptif tabel silang. Grafik bertumpuk tidak selalu memudahkan pembandingan segmen yang bukan dasar batang; subbab ini tidak menguji asosiasi secara inferensial atau membahas ukuran hubungan kategorik.</p>
+  <h4>Keterkaitan</h4><p>Diagram ini memperluas diagram batang tunggal dengan menambahkan pengelompokan, sehingga tabel silang menjadi prasyarat penting. Pilihan frekuensi atau proporsi mengaitkannya dengan perbandingan kelompok yang ukurannya tidak sama.</p>
+  <h4>Kesalahan umum</h4><p>Jangan membandingkan frekuensi mentah antarkelompok berukuran berbeda seolah penyebutnya sama. Kesalahan lain ialah legenda tidak konsisten, total batang bertumpuk tidak sesuai tabel, atau proporsi dihitung dengan penyebut yang keliru.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Diagram Pareto untuk Prioritas Kategori</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram pareto untuk prioritas kategori secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan memilih diagram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan memilih diagram</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memilih diagram, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memilih diagram. Ruang subbab sebelumnya ("Soal data kuantitatif") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data kuantitatif" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyusun diagram Pareto untuk mengenali kategori berfrekuensi terbesar dan menetapkan urutan prioritas deskriptif, sambil memahami bahwa urutan grafik saja tidak membuktikan penyebab atau efektivitas tindakan.</p>
+  <h4>Poin bahasan</h4><p>Diagram Pareto berupa batang kategori yang diurutkan dari frekuensi terbesar ke terkecil, sering disertai garis persentase kumulatif. Label, jumlah pengamatan, serta dasar pengelompokan kategori perlu dilaporkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk frekuensi terurut n₁ ≥ n₂ ≥ … ≥ nₖ dengan total N, persentase kumulatif sampai kategori ke-j ialah Cⱼ = 100(Σᵢ₌₁ʲ nᵢ)/N. Cⱼ mencapai 100% pada kategori terakhir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tabulasikan kategori, hitung N = Σnᵢ, urutkan nᵢ menurun, lalu hitung Cⱼ secara berurutan. Gambar batang pada sumbu frekuensi dan garis kumulatif pada sumbu persen 0–100%; beri keterangan kedua sumbu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keluhan berjumlah 40: keterlambatan 20, kerusakan 12, tagihan 8. Persentase kumulatif berurutan ialah 50%, 80%, dan 100%. Buat diagram Pareto dan nyatakan dua kategori pertama mencakup 80% keluhan.</p>
+  <h4>Batas Cakupan</h4><p>Pareto di sini merupakan alat pengurutan deskriptif, bukan hukum universal bahwa sedikit sebab selalu menjelaskan sebagian besar akibat. Penetapan prioritas memerlukan konteks biaya, risiko, mutu data, dan tujuan keputusan.</p>
+  <h4>Keterkaitan</h4><p>Diagram Pareto memakai prinsip diagram batang terurut dan menambahkan pembacaan akumulasi. Hasilnya dapat membantu merumuskan pertanyaan lanjutan, tetapi hubungan sebab-akibat memerlukan rancangan dan analisis di luar penyajian grafik.</p>
+  <h4>Kesalahan umum</h4><p>Jangan mengurutkan batang secara alfabetis lalu menyebutnya Pareto, atau menghitung persentase kumulatif dari penyebut yang berubah. Garis kumulatif harus berakhir pada 100%, dan kategori perlu saling lepas serta mencakup data.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Diagram Lingkaran (Pie Chart): Kapan Tepat dan Keterbatasannya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram lingkaran (pie chart): kapan tepat dan keterbatasannya secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan memilih diagram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan memilih diagram</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memilih diagram. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memilih diagram. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan memilih diagram. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menilai kapan diagram lingkaran layak digunakan untuk menunjukkan bagian dari satu keseluruhan, mengubah frekuensi menjadi proporsi atau sudut secara benar, dan mengenali keterbatasan perbandingan luas sudut.</p>
+  <h4>Poin bahasan</h4><p>Diagram lingkaran membagi satu lingkaran utuh menjadi sektor yang mewakili proporsi kategori. Bentuk ini paling sesuai untuk sedikit kategori yang saling lepas dan mencakup seluruh total, dengan label atau legenda yang terbaca.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika kategori ke-i memiliki frekuensi nᵢ dari total N, proporsinya pᵢ = nᵢ/N dan persentasenya 100pᵢ%. Sudut sektor ialah θᵢ = 360°pᵢ; seluruh proporsi berjumlah satu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan kategori membentuk satu keseluruhan, hitung pᵢ = nᵢ/N, lalu tentukan θᵢ = 360°pᵢ. Gambar sektor secara proporsional dan cantumkan jumlah, persentase, atau legenda tanpa menyiratkan ketelitian berlebih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 40 pemilih, 20 memilih A, 12 memilih B, dan 8 memilih C. Proporsinya 50%, 30%, dan 20%; sudut sektornya 180°, 108°, dan 72°, yang berjumlah 360°.</p>
+  <h4>Batas Cakupan</h4><p>Diagram lingkaran tidak cocok untuk membandingkan banyak kategori, nilai yang berdekatan, atau kelompok dengan total berbeda. Subbab ini tidak mencakup grafik komposisi kompleks; batang sering lebih jelas untuk membandingkan kategori.</p>
+  <h4>Keterkaitan</h4><p>Pie chart menyajikan proporsi kategori yang juga dapat ditampilkan sebagai batang, sehingga pemilihan bentuk bergantung pada tugas pembaca. Konsep total dan penyebut menghubungkannya dengan diagram bertumpuk berbasis persentase.</p>
+  <h4>Kesalahan umum</h4><p>Hindari memakai diagram lingkaran untuk kategori yang tumpang tindih, total yang tidak diketahui, atau kategori sisa yang tidak dijelaskan. Sudut sektor harus proporsional; efek tiga dimensi dan label berlebihan mengganggu perbandingan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Prinsip Sumbu Nol dan Skala Proporsional pada Diagram Batang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan prinsip sumbu nol dan skala proporsional pada diagram batang secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian latihan memilih diagram. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menata data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam latihan memilih diagram</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menata data, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (latihan menata data) diurai lebih dulu, sebab kekeliruan pada latihan memilih diagram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menata data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menata data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilih diagram yang memuat latihan menata data: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada latihan menata data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menata data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menata data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memilih diagram. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan sumbu nol pada diagram batang frekuensi, mengenali distorsi akibat pemotongan skala, dan memilih skala proporsional dengan interval seragam agar panjang batang mewakili nilai secara jujur.</p>
+  <h4>Poin bahasan</h4><p>Batang menyandikan nilai melalui panjang dari garis dasar, sehingga sumbu kuantitatif umumnya dimulai dari nol. Interval skala harus seragam; batas sumbu, satuan, dan setiap pemotongan yang dibenarkan perlu tampak jelas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk nilai vᵢ dan skala linear dengan garis dasar nol, panjang batang Lᵢ = kvᵢ, dengan k tetap. Jika sumbu dimulai pada a &gt; 0, panjang yang tampak sebanding dengan vᵢ − a dan dapat membesar-besarkan selisih.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan rentang nilai, pilih interval seragam, dan tetapkan garis dasar nol untuk diagram batang. Periksa bahwa panjang batang berbanding lurus dengan frekuensi; jangan memotong sumbu secara diam-diam atau memakai interval yang berubah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Frekuensi dua kategori 20 dan 24 berbeda 4. Dengan garis dasar nol, perbandingan panjangnya 20:24; jika sumbu dipotong pada 18, panjang tampak 2 dan 6, sehingga selisih visual menjadi tiga kali lipat.</p>
+  <h4>Batas Cakupan</h4><p>Prinsip ini berfokus pada diagram batang kategorik, bukan pilihan skala untuk semua grafik. Grafik garis dan titik memiliki konvensi berbeda; keputusan skala tetap harus menghindari kesan menyesatkan serta menyebut batas sumbu secara terbuka.</p>
+  <h4>Keterkaitan</h4><p>Sumbu nol melengkapi kaidah pembuatan diagram batang vertikal, horizontal, berkelompok, bertumpuk, dan Pareto. Pemeriksaan skala juga membantu pembaca membandingkan proporsi tanpa tertipu pemotongan atau interval yang tidak seragam.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan utama ialah memulai sumbu batang dari nilai bukan nol tanpa penanda yang jelas, memakai interval tak seragam, atau mengubah skala antarpanel. Ketiganya mengacaukan perbandingan panjang dan dapat melebihkan perbedaan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jenis peubah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian latihan memilih diagram. Pada akhir subbab, pembaca sanggup membedakan memeriksa jenis peubah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan memilih diagram.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam latihan memilih diagram</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jenis peubah, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (memeriksa jenis peubah) diurai lebih dulu, sebab kekeliruan pada latihan memilih diagram umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jenis peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jenis peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memilih diagram yang memuat memeriksa jenis peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada memeriksa jenis peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jenis peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jenis peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memilih diagram. Ruang subbab sebelumnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan memilih diagram untuk dipakai pada bab berikutnya, "Soal cerita data tinggi badan siswa". Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa jenis peubah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita data tinggi badan siswa</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui membaca data mentah; Menata tabel; Menggambar; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita data tinggi badan siswa sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Penyajian Grafik Dasar Data Kuantitatif</h2></summary>
+<p><strong>Catatan:</strong> Bab 14 membahas penyajian grafik dasar data kuantitatif beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Membaca data mentah</h3></summary>
-
+  <summary><h3>A. Diagram Titik (Dot Plot) untuk Ukuran Sampel Kecil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram titik (dot plot) untuk ukuran sampel kecil secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data mentah secara tepat dalam rangkaian soal cerita data tinggi badan siswa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data mentah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data mentah dalam soal cerita data tinggi badan siswa</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data mentah, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (membaca data mentah) diurai lebih dulu, sebab kekeliruan pada soal cerita data tinggi badan siswa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data mentah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data mentah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita data tinggi badan siswa yang memuat membaca data mentah: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada membaca data mentah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data mentah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data mentah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita data tinggi badan siswa dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menata tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data mentah meletakkan bekal bagi seluruh rangkaian soal cerita data tinggi badan siswa. Ke depan, hasilnya diteruskan ke "Menata tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu memilih diagram titik untuk data kuantitatif berukuran kecil, menyusun titik secara akurat, dan membaca sebaran nilai tanpa kehilangan pengamatan individual yang penting.</p>
+  <h4>Poin bahasan</h4><p>Uraikan sumbu bilangan, penumpukan titik pada nilai berulang, jarak antartitik, serta pembacaan konsentrasi, rentang, dan nilai yang terpisah; tekankan bahwa setiap titik mewakili satu pengamatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram titik menempatkan satu tanda untuk setiap pengamatan pada sumbu nilai kuantitatif. Untuk nilai x yang berulang, tanda ditumpuk vertikal; n menyatakan banyak pengamatan dan xᵢ nilai pengamatan ke-i.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak diperlukan rumus khusus. Urutkan nilai, buat sumbu dengan skala seragam, letakkan satu titik untuk tiap nilai, lalu tumpuk titik yang sama; periksa jumlah titik agar sama dengan n.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk data 2, 3, 3, 5, 7, buat lima posisi nilai dan tumpuk dua titik pada 3. Latihan: gambarkan 1, 1, 2, 4, 4, 4; jumlah titik harus enam dan tumpukan tertinggi tiga.</p>
+  <h4>Batas Cakupan</h4><p>Batasi pembahasan pada konstruksi dan pembacaan visual dasar untuk sampel kecil. Jangan memperluasnya menjadi analisis pencilan formal, ukuran pemusatan atau penyebaran mendalam, maupun pemodelan distribusi.</p>
+  <h4>Keterkaitan</h4><p>Diagram titik melengkapi tabel data dan diagram batang-daun ketika ukuran sampel memungkinkan semua nilai ditampilkan. Pengamatan pola awal dapat memotivasi ringkasan berikutnya, bukan menggantikan data mentah.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari meliputi menghilangkan titik berulang, memberi jarak sumbu tidak seragam, atau menganggap tinggi tumpukan sebagai frekuensi relatif. Pastikan setiap pengamatan muncul tepat satu kali.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Menata tabel</h3></summary>
-
+  <summary><h3>B. Diagram Batang-Daun (Stem-and-Leaf Plot) dan Pelestarian Nilai Asli</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan diagram batang-daun (stem-and-leaf plot) dan pelestarian nilai asli secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menata tabel secara tepat dalam rangkaian soal cerita data tinggi badan siswa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menata tabel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menata tabel dalam soal cerita data tinggi badan siswa</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menata tabel, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — menata tabel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita data tinggi badan siswa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menata tabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menata tabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita data tinggi badan siswa yang memuat menata tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada menata tabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menata tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menata tabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita data tinggi badan siswa. Ruang subbab sebelumnya ("Membaca data mentah") dan subbab berikutnya ("Menggambar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data mentah" sebagai bekal masuk; tanpa bekal itu, menata tabel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menggambar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membangun diagram batang-daun dari data kuantitatif, mempertahankan keterbacaan nilai pengamatan, serta menjelaskan hubungan antara susunan digit dan frekuensi tiap kelompok.</p>
+  <h4>Poin bahasan</h4><p>Bahas pemisahan digit menjadi batang dan daun, pengurutan daun, pemilihan satuan batang, kunci pembacaan, serta konsekuensi pengelompokan. Tunjukkan bahwa setiap daun tetap mewakili nilai data asli.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagram batang-daun memisahkan nilai menjadi batang untuk digit awal dan daun untuk digit akhir. Kunci 2|7 = 27 menjelaskan skala; setiap daun mewakili satu pengamatan, termasuk nilai yang berulang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan kunci dan satuan digit, tulis batang berurutan, tempatkan tiap daun pada batang yang sesuai, lalu urutkan daun. Cocokkan banyak daun dengan n dan uji beberapa nilai menggunakan kunci.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data 21, 24, 24, 37, dengan kunci 2|1 = 21, menghasilkan 2|1 4 4 dan 3|7. Latihan: susun 12, 15, 18, 22; hasilnya dua batang dan empat daun.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada data numerik yang jumlahnya tidak terlalu besar dan pilihan satuan batang yang mudah dibaca. Jangan membahas teknik pemadatan ekstrem, transformasi, atau analisis eksploratif lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Diagram ini menghubungkan daftar nilai individual dengan ringkasan distribusi, berbeda dari histogram yang mengelompokkan nilai ke dalam kelas. Ia dapat membantu memeriksa data sebelum grafik yang lebih ringkas dibuat.</p>
+  <h4>Kesalahan umum</h4><p>Hindari daun yang tidak diurutkan, kunci yang tidak dicantumkan, atau pilihan batang yang membuat grafik terlalu panjang. Jangan menyimpulkan angka tanpa membaca kunci; 2|7 tidak selalu berarti 27.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menggambar</h3></summary>
-
+  <summary><h3>C. Histogram Frekuensi vs Histogram Kerapatan (Density)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan histogram frekuensi vs histogram kerapatan (density) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menggambar secara tepat dalam rangkaian soal cerita data tinggi badan siswa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menggambar dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menggambar dalam soal cerita data tinggi badan siswa</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menggambar, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (menggambar) diurai lebih dulu, sebab kekeliruan pada soal cerita data tinggi badan siswa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menggambar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menggambar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita data tinggi badan siswa yang memuat menggambar: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada menggambar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menggambar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menggambar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita data tinggi badan siswa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menata tabel") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menata tabel" sebagai bekal masuk; tanpa bekal itu, menggambar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menggambar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan histogram frekuensi dan histogram kerapatan, memilih skala vertikal yang sesuai, serta membaca luas batang ketika lebar kelas tidak sama.</p>
+  <h4>Poin bahasan</h4><p>Jelaskan kelas berurutan, batas kelas, lebar kelas, dan batang yang saling berdempetan. Bandingkan tinggi frekuensi dengan tinggi kerapatan; untuk kelas tak sama, frekuensi direpresentasikan oleh luas batang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Histogram menyajikan distribusi kuantitatif melalui batang untuk interval kelas. Frekuensi kelas ke-j adalah fⱼ; lebar kelas wⱼ. Kerapatan frekuensi dⱼ = fⱼ/wⱼ, sehingga luas batang sama dengan fⱼ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun kelas tanpa celah atau tumpang tindih, hitung fⱼ, lalu pilih skala. Untuk frekuensi, tinggi batang fⱼ; untuk kerapatan, tinggi fⱼ/wⱼ. Periksa bahwa jumlah luas setara dengan total frekuensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kelas lebar 5 dengan frekuensi 10 memiliki kerapatan 2. Kelas lebar 10 dengan frekuensi 10 memiliki kerapatan 1; luas keduanya tetap 10. Latihan: hitung kerapatan kelas lebar 4 berfrekuensi 12, yaitu 3.</p>
+  <h4>Batas Cakupan</h4><p>Bahas konstruksi dan interpretasi dasar, bukan aturan optimal pemilihan banyak kelas, estimasi kepadatan statistik, atau perbandingan inferensial. Rumus kerapatan digunakan untuk menjelaskan luas, bukan menaksir model.</p>
+  <h4>Keterkaitan</h4><p>Histogram merangkum data kuantitatif setelah pengelompokan dan melengkapi diagram titik atau batang-daun. Pilihan kelas memengaruhi tampilan, sehingga grafik tetap perlu dibaca bersama skala dan batas intervalnya.</p>
+  <h4>Kesalahan umum</h4><p>Jangan memberi celah ant batang histogram, menyamakan tinggi dengan frekuensi saat lebar kelas berbeda, atau mengabaikan satuan sumbu. Dengan kelas tak sama, frekuensi dibaca dari luas, bukan tinggi saja.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Poligon Frekuensi dan Kurva Ogive Kumulatif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan poligon frekuensi dan kurva ogive kumulatif secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita data tinggi badan siswa. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita data tinggi badan siswa</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita data tinggi badan siswa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita data tinggi badan siswa yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita data tinggi badan siswa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menggambar") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menggambar" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyusun poligon frekuensi dan ogive dari tabel distribusi, mengenali informasi yang ditonjolkan masing-masing, serta menghindari penafsiran kurva sebagai data mentah.</p>
+  <h4>Poin bahasan</h4><p>Bahas titik tengah kelas dan frekuensinya untuk poligon, serta batas kelas dan frekuensi kumulatif untuk ogive. Tegaskan urutan kelas, titik awal yang sesuai, dan perbedaan pola naik kedua grafik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Poligon frekuensi menghubungkan titik tengah kelas dengan frekuensi kelas fⱼ. Ogive menghubungkan batas kelas dengan frekuensi kumulatif Fⱼ, yaitu jumlah frekuensi hingga batas tersebut; Fⱼ tidak menurun.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung titik tengah mⱼ = (bawahⱼ + atasⱼ)/2 dan Fⱼ = f₁ + … + fⱼ. Plot (mⱼ, fⱼ) untuk poligon; plot batas atas dan Fⱼ untuk ogive, dengan skala sumbu konsisten.</p>
+  <h4>Contoh &amp; latihan</h4><p>Frekuensi kelas 0–10, 10–20, 20–30 sebesar 2, 3, 1 memberi titik poligon (5,2), (15,3), (25,1) dan kumulatif 2, 5, 6. Latihan: jumlah akhir ogive harus 6.</p>
+  <h4>Batas Cakupan</h4><p>Penyajian dibatasi pada distribusi berkelompok sederhana dan pembacaan tren umum. Jangan menggunakan ogive untuk inferensi, interpolasi presisi, atau estimasi kuantil mendalam yang memerlukan asumsi tambahan.</p>
+  <h4>Keterkaitan</h4><p>Poligon dapat memperjelas perubahan frekuensi antarkelas, sedangkan ogive menyoroti akumulasi. Keduanya diturunkan dari tabel yang sama dan dapat dibaca bersama histogram tanpa mengubah data asal.</p>
+  <h4>Kesalahan umum</h4><p>Hindari menghubungkan frekuensi pada batas kelas untuk poligon, menjumlah kumulatif secara keliru, atau membuat ogive menurun. Pastikan titik akhir ogive sama dengan jumlah seluruh pengamatan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa jenis peubah</h3></summary>
-
+  <summary><h3>E. Perbandingan Histogram dengan Diagram Batang Data Kategorik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan perbandingan histogram dengan diagram batang data kategorik secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian soal cerita data tinggi badan siswa. Pada akhir subbab, pembaca sanggup membedakan memeriksa jenis peubah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita data tinggi badan siswa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam soal cerita data tinggi badan siswa</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jenis peubah, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jenis peubah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita data tinggi badan siswa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jenis peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jenis peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita data tinggi badan siswa yang memuat memeriksa jenis peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada memeriksa jenis peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jenis peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jenis peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita data tinggi badan siswa. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita data tinggi badan siswa untuk dipakai pada bab berikutnya, "Menaksir keterbacaan sajian". Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan histogram untuk variabel kuantitatif dari diagram batang untuk kategori, memilih bentuk grafik berdasarkan jenis data, dan menerangkan alasan batang berdempetan atau berjeda.</p>
+  <h4>Poin bahasan</h4><p>Bandingkan sumbu horizontal berupa interval numerik berurutan dengan kategori, serta makna tinggi batang. Bahas batang histogram yang berdempetan dan diagram kategorik berjeda, tanpa menganggap kategori memiliki jarak numerik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Histogram merangkum nilai kuantitatif dalam interval kelas berurutan; diagram batang kategorik membandingkan frekuensi atau proporsi kategori. Simbol fⱼ dapat menyatakan frekuensi kelas atau kategori sesuai konteks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kenali tipe variabel terlebih dahulu. Untuk data kuantitatif, tetapkan interval dan gunakan batang berdempetan; untuk kategori, hitung frekuensi tiap kategori dan beri jarak antarbatan g. Verifikasi total frekuensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nilai tinggi badan dikelompokkan ke interval 150–159 dan 160–169, sehingga sesuai histogram. Jenis buah apel 8, jeruk 5, pir 3 sesuai diagram kategorik; total 16. Latihan: pilih grafik untuk warna favorit.</p>
+  <h4>Batas Cakupan</h4><p>Batasi perbandingan pada grafik dasar frekuensi atau proporsi. Jangan membahas desain grafik kategorik kompleks, variabel ordinal secara mendalam, atau perbandingan statistik antargrup yang membutuhkan metode lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Pemilihan grafik bergantung pada skala pengukuran yang telah dibahas dalam bab data. Histogram berkaitan dengan distribusi kuantitatif, sedangkan diagram batang kategorik berhubungan dengan ringkasan frekuensi kategori.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memberi celah pada histogram, merapatkan batang kategori hingga tampak sebagai interval, atau mengurutkan kategori nominal seolah jaraknya bermakna. Selalu nyatakan apa yang diwakili tiap batang.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
+  <details>
+  <summary><h3>F. Identifikasi Awal Bentuk, Puncak, dan Celah Data</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan identifikasi awal bentuk, puncak, dan celah data secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengidentifikasi secara awal bentuk distribusi, jumlah puncak yang tampak, dan celah pada grafik kuantitatif, dengan bahasa deskriptif serta kehati-hatian terhadap variasi sampel.</p>
+  <h4>Poin bahasan</h4><p>Latih pembacaan bentuk umum, konsentrasi, puncak lokal, celah, dan nilai terpisah pada diagram titik atau histogram. Tekankan bahwa lebar kelas dan ukuran sampel dapat mengubah pola visual yang terlihat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk distribusi adalah pola sebaran frekuensi sepanjang nilai data. Puncak adalah kawasan frekuensi relatif tinggi; celah adalah interval tanpa pengamatan pada tampilan, bukan otomatis bukti adanya kelompok berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus klasifikasi wajib. Periksa sumbu dan skala, amati rentang serta kawasan padat, lalu catat puncak dan celah yang tampak. Bandingkan pilihan kelas sebelum menyatakan pola histogram.</p>
+  <h4>Contoh &amp; latihan</h4><p>Histogram dengan frekuensi kelas 1, 4, 6, 3, 0 menunjukkan puncak tertinggi pada kelas ketiga dan kelas terakhir kosong. Latihan: sebutkan temuan visual, tetapi jangan menyimpulkan sebab celah tanpa konteks.</p>
+  <h4>Batas Cakupan</h4><p>Penilaian dibatasi pada deskripsi visual awal; tidak mencakup uji formal kemencengan, identifikasi pencilan berbasis aturan, pemodelan campuran, atau penentuan mekanisme pembentuk data.</p>
+  <h4>Keterkaitan</h4><p>Pembacaan bentuk merangkum informasi yang tampak pada diagram titik, batang-daun, histogram, dan poligon. Temuan deskriptif dapat menjadi pertanyaan lanjutan, tetapi bukan kesimpulan inferensial atau penjelasan kausal.</p>
+  <h4>Kesalahan umum</h4><p>Hindari menetapkan jumlah puncak secara mutlak dari satu pilihan kelas, menyamakan celah dengan kesalahan data, atau menyimpulkan sebab hanya dari bentuk. Sebutkan grafik dan skala yang mendasari pengamatan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir keterbacaan sajian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir keterbacaan sajian sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Penyajian Data Berurut Waktu dan Deret Sederhana</h2></summary>
+<p><strong>Catatan:</strong> Bab 15 membahas penyajian data berurut waktu dan deret sederhana beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Grafik Garis Waktu (Time Plot) dan Konvensi Sumbu Horizontal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan grafik garis waktu (time plot) dan konvensi sumbu horizontal secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir keterbacaan sajian. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir keterbacaan sajian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir keterbacaan sajian</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir keterbacaan sajian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir keterbacaan sajian diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir keterbacaan sajian. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir keterbacaan sajian. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir keterbacaan sajian dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyusun grafik garis untuk data berurutan waktu, menetapkan sumbu horizontal secara proporsional, serta membaca perubahan tanpa mengaburkan jarak waktu antarobservasi.</p>
+  <h4>Poin bahasan</h4><p>Bahas urutan kronologis, titik yang mewakili observasi, dan garis penghubung sebagai panduan visual. Jarak horizontal harus sebanding dengan selang waktu, bukan sekadar jarak antarlabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafik garis waktu atau time plot menampilkan nilai pengamatan y_t pada waktu t. Sumbu horizontal menyatakan waktu menurut urutan dan skala yang sesuai; sumbu vertikal menyatakan variabel yang diamati.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun pasangan (t, y_t) secara kronologis, tentukan skala waktu yang konsisten, lalu plot titik dan hubungkan berurutan. Periksa label, satuan, rentang sumbu, serta kesetaraan jarak waktu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data penjualan Januari–Maret ialah 12, 15, dan 14 unit. Plot pada jarak bulanan yang sama, hubungkan titik, lalu jelaskan kenaikan Februari dan penurunan Maret tanpa menyebut sebab yang belum diketahui.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas konstruksi dan pembacaan visual dasar, bukan pemodelan deret waktu, pemulusan, dekomposisi formal, atau pengujian statistik. Grafik hanya menyajikan pola yang tampak pada data.</p>
+  <h4>Keterkaitan</h4><p>Konvensi grafik ini menerapkan prinsip penyajian data deskriptif dan menjadi landasan untuk mengenali pola pada subbab berikutnya. Pemilihan skala yang jujur juga mendukung perbandingan yang tidak menyesatkan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah mengatur jarak titik sama untuk selang waktu yang berbeda, menghilangkan label satuan, atau memotong sumbu vertikal tanpa penanda sehingga perubahan tampak jauh lebih besar.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Identifikasi Tren, Pola Musiman, dan Lonjakan Sesaat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan identifikasi tren, pola musiman, dan lonjakan sesaat secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir keterbacaan sajian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir keterbacaan sajian</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir keterbacaan sajian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir keterbacaan sajian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan kecenderungan jangka panjang, pola berulang menurut musim atau kalender, dan lonjakan sesaat melalui pengamatan grafik, tanpa menganggap pola visual sebagai penjelasan sebab-akibat.</p>
+  <h4>Poin bahasan</h4><p>Amati arah umum nilai, pengulangan pada periode tertentu, serta penyimpangan yang hanya muncul sesaat. Catat rentang waktu dan skala pengamatan karena pola dapat terlihat berbeda pada cakupan yang berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tren ialah kecenderungan umum nilai dalam jangka waktu tertentu; pola musiman ialah perubahan yang berulang pada interval kalender tetap; lonjakan sesaat ialah perubahan mencolok yang tidak berulang secara jelas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa grafik dari kiri ke kanan, tentukan arah umum, bandingkan periode kalender berulang bila tersedia, lalu tandai penyimpangan. Nyatakan pola sebagai deskripsi dan sebutkan periode yang mendukungnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika kunjungan bulanan selama beberapa tahun selalu meningkat pada Desember lalu turun pada Januari, hal itu mengisyaratkan pola musiman. Satu nilai tinggi pada Juni saja lebih tepat disebut lonjakan sesaat.</p>
+  <h4>Batas Cakupan</h4><p>Identifikasi di sini bersifat deskriptif, bukan penetapan tren dengan regresi atau pemisahan komponen secara formal. Pola berulang yang tampak belum membuktikan mekanisme penyebab maupun keberlanjutannya.</p>
+  <h4>Keterkaitan</h4><p>Pembacaan pola bergantung pada grafik waktu yang berskala tepat dan membantu menentukan pertanyaan untuk analisis lanjutan. Perbandingan nilai nominal dan relatif dapat mengubah kesan tentang besarnya perubahan.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyebut setiap kenaikan sebagai tren, menyimpulkan musiman dari satu pengulangan, atau menyebut lonjakan sebagai kejadian luar biasa tanpa memeriksa satuan, cakupan data, dan kemungkinan perubahan pencatatan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Perbandingan Nilai Nominal versus Nilai Relatif/Indeks</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan perbandingan nilai nominal versus nilai relatif/indeks secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir keterbacaan sajian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir keterbacaan sajian</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir keterbacaan sajian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir keterbacaan sajian yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir keterbacaan sajian. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan perbedaan pembacaan nilai nominal dan nilai relatif atau indeks, serta memilih bentuk penyajian sesuai pertanyaan perbandingan tanpa mencampur perubahan jumlah dengan perubahan proporsi.</p>
+  <h4>Poin bahasan</h4><p>Nilai nominal menyatakan besaran pada satuan aslinya, sedangkan nilai relatif membandingkan nilai terhadap acuan. Indeks memudahkan perbandingan perubahan dari dasar yang sama, tetapi tidak menunjukkan besaran asli secara langsung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk nilai x_t dengan nilai dasar x_0, indeks dasar 100 didefinisikan I_t = 100 × x_t / x_0. Nilai nominal tetap dinyatakan dalam satuan variabel, seperti rupiah, orang, atau ton.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pilih nilai dasar yang bermakna dan bukan nol, hitung I_t = 100 × x_t / x_0, lalu beri label periode dasar dan satuan. Sajikan nilai nominal bila besaran aktual penting bagi pembaca.</p>
+  <h4>Contoh &amp; latihan</h4><p>Harga naik dari Rp20.000 menjadi Rp25.000. Indeks dengan dasar 100 adalah 100 × 25.000/20.000 = 125, sehingga kenaikannya 25%; harga nominal tetap Rp25.000.</p>
+  <h4>Batas Cakupan</h4><p>Indeks dalam subbab ini hanya alat deskriptif untuk membandingkan relatif terhadap dasar. Pembobotan indeks, penyesuaian inflasi, dan pemilihan keranjang komoditas berada di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Penyajian nominal menunjukkan skala aktual, sedangkan indeks menyoroti perubahan relatif dari periode dasar. Kedua bentuk melengkapi grafik waktu dan harus dibaca bersama konteks satuan serta acuan.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan indeks 125 sebagai kenaikan 125%; terhadap dasar 100, nilainya 25% lebih tinggi. Hindari pula membandingkan indeks dengan periode dasar berbeda tanpa menyelaraskan acuannya.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Kesalahan Membandingkan Interval Waktu yang Tidak Setara</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan kesalahan membandingkan interval waktu yang tidak setara secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir keterbacaan sajian. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir keterbacaan sajian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir keterbacaan sajian</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir keterbacaan sajian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir keterbacaan sajian yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir keterbacaan sajian. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali bahwa jarak waktu yang tidak setara dapat merusak perbandingan visual dan numerik, serta menyajikan data dengan penanda waktu yang jujur atau ukuran laju yang sesuai.</p>
+  <h4>Poin bahasan</h4><p>Periksa apakah setiap nilai mewakili durasi, jumlah hari, atau kesempatan pencatatan yang sama. Bulan memiliki panjang berbeda, dan data tahunan tidak setara dengan data bulanan bila diperlakukan seolah berjarak sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interval waktu ialah durasi antara dua waktu pengamatan berturutan. Untuk perubahan nilai Δy selama durasi Δt, laju rata-rata sederhana dapat dinyatakan Δy/Δt, dengan satuan nilai per satuan waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat waktu pengamatan aktual, hitung selang Δt, lalu tampilkan jarak horizontal sebanding dengannya. Jika membandingkan laju, hitung Δy/Δt dan nyatakan satuan serta asumsi interval.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nilai naik dari 10 ke 16 dalam 2 bulan, lalu dari 16 ke 22 dalam 4 bulan. Kenaikan total sama-sama 6, tetapi lajunya 3 dan 1,5 unit per bulan.</p>
+  <h4>Batas Cakupan</h4><p>Pembagian Δy/Δt memberi laju rata-rata sederhana, bukan model perubahan di antara pengamatan. Penyesuaian hari kerja, agregasi kalender, dan metode interpolasi tidak dibahas di sini.</p>
+  <h4>Keterkaitan</h4><p>Konvensi ini melengkapi sumbu waktu pada grafik garis dan mencegah kesan keliru saat membandingkan perubahan. Pemeriksaan interval juga penting sebelum mengenali tren atau lonjakan.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan jarak visual untuk interval berbeda, membandingkan kenaikan total tanpa memperhatikan durasinya, atau menghitung laju tanpa menyebut satuan dan panjang interval yang digunakan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Batas Penyajian Deret Waktu Sebelum Analisis Lanjut</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan batas penyajian deret waktu sebelum analisis lanjut secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian menaksir keterbacaan sajian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menata data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam menaksir keterbacaan sajian</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menata data, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — latihan menata data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir keterbacaan sajian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menata data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menata data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir keterbacaan sajian yang memuat latihan menata data: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada latihan menata data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menata data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menata data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir keterbacaan sajian. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir keterbacaan sajian untuk dipakai pada bab berikutnya, "Tabel jenis data dan sajian". Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menetapkan batas penafsiran grafik deret waktu sederhana, membedakan deskripsi pola dari kesimpulan analitis, serta menyatakan keterbatasan data sebelum memilih metode lanjutan.</p>
+  <h4>Poin bahasan</h4><p>Penyajian menunjukkan urutan nilai dan pola yang tampak, tetapi tidak dengan sendirinya menguraikan penyebab, memisahkan komponen, atau meramalkan nilai. Periksa kelengkapan, satuan, dan perubahan cara pencatatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Deret waktu sederhana ialah kumpulan nilai y_t yang dicatat menurut urutan waktu t. Grafiknya merupakan ringkasan deskriptif; bentuk visual bergantung pada periode, skala, dan mutu pengamatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum menafsirkan, verifikasi urutan waktu, satuan, nilai hilang, dan konsistensi definisi variabel. Uraikan pola yang terlihat, cantumkan rentang data, lalu nyatakan hal yang belum dapat disimpulkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Grafik suhu tahunan yang naik selama lima tahun menunjukkan kenaikan pada periode tercatat. Latihan: tulis satu deskripsi yang didukung grafik dan satu klaim sebab-akibat yang tidak dapat dipastikan darinya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas peramalan, autokorelasi, model tren, dekomposisi, inferensi, ataupun evaluasi sebab-akibat. Metode tersebut memerlukan tujuan, asumsi, dan pemeriksaan data yang melampaui penyajian dasar.</p>
+  <h4>Keterkaitan</h4><p>Batas ini menghubungkan penyajian data dengan pembahasan EDA dan penalaran inferensial pada buku berikutnya. Grafik yang terbaca baik membantu merumuskan pertanyaan, tetapi tidak menggantikan analisis yang sesuai.</p>
+  <h4>Kesalahan umum</h4><p>Hindari menyamakan urutan waktu dengan bukti kausal, menganggap tren pasti berlanjut, atau menyembunyikan data hilang dan perubahan definisi. Jangan menyimpulkan lebih luas daripada rentang pengamatan.</p>
+  <p><em>Sumber: Moore, McCabe, &amp; Craig (2021), Bab 1–2; Freedman, Pisani, &amp; Purves (2007), Bab 3.</em></p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Tabel jenis data dan sajian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui kolom jenis data; Kolom sajian yang cocok; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel jenis data dan sajian sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Pengenalan Ringkasan Numerik Tingkat Orientasi</h2></summary>
+<p><strong>Catatan:</strong> Bab 16 membahas pengenalan ringkasan numerik tingkat orientasi beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Kolom jenis data</h3></summary>
-
+  <summary><h3>A. Gagasan Umum Letak Pusat: Rata-Rata, Median, dan Modus sebagai Peta Awal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan gagasan umum letak pusat: rata-rata, median, dan modus sebagai peta awal secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom jenis data secara tepat dalam rangkaian tabel jenis data dan sajian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom jenis data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom jenis data dalam tabel jenis data dan sajian</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom jenis data, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — kolom jenis data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis data dan sajian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom jenis data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom jenis data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jenis data dan sajian yang memuat kolom jenis data: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada kolom jenis data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom jenis data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom jenis data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel jenis data dan sajian. Ruang subbab berikutnya ("Kolom sajian yang cocok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom jenis data meletakkan bekal bagi seluruh rangkaian tabel jenis data dan sajian. Ke depan, hasilnya diteruskan ke "Kolom sajian yang cocok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengenalkan tiga ringkasan letak pusat sebagai peta awal untuk memahami posisi nilai dalam kumpulan data, tanpa menganggap satu ukuran selalu paling tepat. Mahasiswa berlatih membaca makna ringkasan sebelum menafsirkan hasil.</p>
+  <h4>Poin bahasan</h4><p>Rata-rata merangkum seluruh nilai, median membagi data terurut menjadi dua bagian, dan modus menunjukkan nilai atau kategori yang paling sering muncul. Ketiganya menjawab pertanyaan tentang pusat dengan cara berbeda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk data x₁, x₂, …, xₙ, rata-rata sampel ditulis x̄; median adalah nilai tengah setelah pengurutan; modus adalah nilai dengan frekuensi tertinggi. Data dapat memiliki lebih dari satu modus atau tidak memiliki modus tunggal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung x̄ = Σxᵢ/n dengan menjumlahkan semua nilai lalu membagi banyaknya data. Untuk median, urutkan data dan ambil nilai tengah, atau rata-rata dua nilai tengah jika n genap; tentukan modus melalui frekuensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada data 2, 3, 3, 8, rata-rata = 4, median = 3,5, dan modus = 3. Latihan: tentukan ketiga ringkasan untuk 1, 2, 2, 5; jawabannya berturut-turut 2,5; 2; dan 2.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan hanya memberi orientasi makna dan perhitungan dasar rata-rata, median, serta modus. Sifat matematis, pengaruh pencilan secara mendalam, ukuran tahan, dan pembandingan formal antarpemusat dibahas dalam Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Ringkasan pusat melengkapi tabel dan grafik dengan angka yang merangkum lokasi data. Pemilihannya bergantung pada skala pengukuran dan bentuk sebaran, sehingga angka pusat perlu dibaca bersama konteks serta variasi.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari ialah menyamakan ketiga ukuran, menghitung median sebelum mengurutkan data, atau menyebut rata-rata sebagai nilai yang paling sering muncul. Modus adalah ukuran frekuensi, bukan hasil pembagian.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom sajian yang cocok</h3></summary>
-
+  <summary><h3>B. Gagasan Umum Sebaran: Jangkauan dan Variansi sebagai Ukuran Keberagaman</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan gagasan umum sebaran: jangkauan dan variansi sebagai ukuran keberagaman secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom sajian yang cocok secara tepat dalam rangkaian tabel jenis data dan sajian. Pada akhir subbab, pembaca sanggup membedakan kolom sajian yang cocok dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel jenis data dan sajian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom sajian yang cocok dalam tabel jenis data dan sajian</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom sajian yang cocok dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (kolom sajian yang cocok) diurai lebih dulu, sebab kekeliruan pada tabel jenis data dan sajian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom sajian yang cocok bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom sajian yang cocok dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel jenis data dan sajian diambil kasus yang memuat kolom sajian yang cocok, lalu kolom sajian yang cocok dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom sajian yang cocok dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom sajian yang cocok harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel jenis data dan sajian. Ruang subbab sebelumnya ("Kolom jenis data") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom jenis data" sebagai bekal masuk; tanpa bekal itu, kolom sajian yang cocok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tabel jenis data dan sajian dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memperkenalkan gagasan bahwa data dengan pusat sama dapat memiliki keberagaman berbeda. Mahasiswa mengenali jangkauan dan variansi sebagai ringkasan awal sebaran, bukan sebagai uraian lengkap tentang bentuk distribusi.</p>
+  <h4>Poin bahasan</h4><p>Jangkauan membandingkan nilai maksimum dan minimum, sedangkan variansi merangkum kuadrat penyimpangan dari rata-rata. Jangkauan mudah dibaca tetapi hanya memakai dua nilai; variansi mempertimbangkan seluruh pengamatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk n pengamatan, jangkauan R = x maksimum − x minimum. Variansi sampel s² mengukur sebaran kuadrat terhadap x̄; satuannya adalah kuadrat dari satuan data, sehingga tidak langsung sebanding dengan nilai asal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan R dengan mengurangkan nilai minimum dari maksimum. Untuk sampel, hitung s² = Σ(xᵢ − x̄)²/(n − 1): cari rata-rata, kuadratkan tiap penyimpangan, jumlahkan, lalu bagi n − 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Data 1, 2, 3 memiliki R = 2, x̄ = 2, dan s² = [(−1)² + 0² + 1²]/2 = 1. Latihan: untuk 2, 4, 6, jangkauannya 4 dan variansi sampelnya 4.</p>
+  <h4>Batas Cakupan</h4><p>Jangkauan dan variansi diperkenalkan sebagai konsep serta prosedur dasar. Interpretasi komprehensif, simpangan baku, ukuran tahan, pengaruh pencilan, dan pemilihan ukuran sebaran secara mendalam termasuk materi Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Ukuran sebaran memberi informasi yang tidak tersedia dari rata-rata atau median saja. Membandingkan pusat dan sebaran membantu mengenali apakah dua kelompok dengan nilai pusat serupa menunjukkan tingkat keberagaman berbeda.</p>
+  <h4>Kesalahan umum</h4><p>Jangan membagi jumlah kuadrat penyimpangan sampel dengan n saat menggunakan rumus s², atau melupakan bahwa variansi bersatuan kuadrat. Jangkauan juga peka pada nilai ekstrem dan tidak menggambarkan semua pola sebaran.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Pemilihan Ringkasan yang Sesuai dengan Skala Data</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan pemilihan ringkasan yang sesuai dengan skala data secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel jenis data dan sajian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel jenis data dan sajian</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis data dan sajian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jenis data dan sajian yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis data dan sajian. Ruang subbab sebelumnya ("Kolom sajian yang cocok") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom sajian yang cocok" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membimbing mahasiswa memilih ringkasan yang selaras dengan skala data. Fokusnya ialah memastikan operasi dan interpretasi angka memiliki makna, bukan menerapkan semua ukuran secara otomatis pada setiap variabel.</p>
+  <h4>Poin bahasan</h4><p>Data nominal umumnya diringkas dengan modus; data ordinal dapat diringkas dengan median atau modus. Rata-rata, jangkauan, dan variansi memerlukan nilai numerik dengan jarak yang bermakna, seperti pada skala interval atau rasio.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skala nominal membedakan kategori tanpa urutan; ordinal memiliki urutan tanpa jarak terukur; interval dan rasio mendukung interpretasi selisih numerik. Simbol x̄ dan s² hanya layak bila operasi numeriknya bermakna.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Kenali jenis variabel dan skala pengukurannya terlebih dahulu, lalu pilih ringkasan yang dapat ditafsirkan. Untuk kategori nominal, hitung frekuensi modus; untuk data numerik, ringkasan pusat dan sebaran dapat dihitung sesuai tujuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Golongan darah berskala nominal: modus dapat dilaporkan, tetapi rata-rata kode A=1, B=2 tidak bermakna. Untuk urutan kepuasan 1–5, median dapat dipakai; latihan: tentukan skala dan ringkasan bagi jenis kelamin.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan memberi pedoman pemilihan awal berdasarkan skala, bukan tinjauan seluruh perdebatan pengukuran atau model data. Pemilihan statistik lanjutan dan analisis variabel kategoris dibahas pada materi yang sesuai.</p>
+  <h4>Keterkaitan</h4><p>Skala pengukuran menghubungkan definisi variabel pada tahap pengumpulan data dengan ringkasan yang disajikan. Pilihan yang tepat mencegah tafsir semu dan mendukung komunikasi statistik yang dapat dipertanggungjawabkan.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah label kategori menjadi angka tidak otomatis membuatnya kuantitatif; kode kategori tidak boleh dirata-ratakan tanpa makna jarak. Urutan ordinal juga tidak menjamin selisih antarperingkat setara.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Mengapa Angka Ringkasan Selalu Harus Disertai Konteks dan Ukuran Sampel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan mengapa angka ringkasan selalu harus disertai konteks dan ukuran sampel secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel jenis data dan sajian. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel jenis data dan sajian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel jenis data dan sajian</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis data dan sajian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis data dan sajian. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menata data", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan bahwa angka ringkasan tidak berdiri sendiri: pembaca memerlukan konteks variabel, populasi atau kelompok yang diringkas, satuan, waktu, dan ukuran sampel untuk menilai arti serta keterbatasannya.</p>
+  <h4>Poin bahasan</h4><p>Rata-rata tanpa satuan atau keterangan kelompok mudah disalahartikan. Ukuran sampel memberi informasi tentang banyaknya pengamatan, tetapi tidak menjamin keterwakilan; cara memperoleh data tetap menentukan batas penafsiran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ukuran sampel n menyatakan banyaknya unit yang diamati. Konteks mencakup definisi variabel, satuan, kelompok, periode, dan cara pengumpulan data; unsur-unsur ini diperlukan untuk memahami cakupan ringkasan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum melaporkan statistik, catat nilai ringkasan, satuan, definisi kelompok, periode, dan n. Periksa sumber serta cara pengumpulan data; jangan menyimpulkan keterwakilan atau sebab-akibat hanya dari angka dan ukuran sampel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rata-rata waktu 30 menit tidak cukup ditafsirkan tanpa mengetahui siapa yang diukur dan kapan. Jika 30 menit berasal dari 5 orang, laporkan n = 5; latihan: sebutkan konteks yang masih perlu diketahui.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini menekankan kelengkapan pelaporan dan kehati-hatian deskriptif. Penilaian formal atas galat sampling, ketidakpastian, rancangan survei, dan generalisasi inferensial dibahas dalam Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Konteks menghubungkan ringkasan numerik dengan definisi data, populasi sasaran, dan penyajiannya. Pelaporan n bersama ringkasan membantu pembaca memahami cakupan bukti tanpa menyamakan banyak data dengan data representatif.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menafsirkan ringkasan tanpa mengetahui variabel atau kelompoknya, dan jangan menganggap n besar otomatis menghapus bias. Mencampur satuan, periode, atau populasi juga membuat perbandingan menyesatkan.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan menata data</h3></summary>
-
+  <summary><h3>E. Batas Cakupan menuju Analisis Pemusatan &amp; Penyebaran (Buku 02)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan batas cakupan menuju analisis pemusatan &amp; penyebaran (buku 02) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menata data secara tepat dalam rangkaian tabel jenis data dan sajian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menata data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menata data dalam tabel jenis data dan sajian</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menata data sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (latihan menata data) diurai lebih dulu, sebab kekeliruan pada tabel jenis data dan sajian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menata data diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menata data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menata data dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada latihan menata data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menata data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menata data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel jenis data dan sajian. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan menata data kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menata data sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan batas antara pengenalan ringkasan numerik dan kajian pemusatan serta penyebaran yang lebih mendalam. Mahasiswa diarahkan memahami peta konsep sebelum mempelajari sifat, pemilihan, dan interpretasi ukuran secara sistematis.</p>
+  <h4>Poin bahasan</h4><p>Bab ini memperkenalkan rata-rata, median, modus, jangkauan, dan variansi sebagai kosakata awal. Buku 02 mengembangkan perhitungan, satuan, sifat, pengaruh pencilan, serta hubungan antarrangkuman secara lebih terperinci.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemusatan merujuk pada lokasi tipikal atau pusat data, sedangkan penyebaran menggambarkan keberagaman nilai. Istilah ini menjadi orientasi konseptual; notasi x̄, s², dan R diperkenalkan tanpa derivasi mendalam.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada tahap ini, gunakan prosedur dasar: hitung x̄, tentukan median dan modus, cari R, serta kenali rumus s². Untuk pembuktian, pemilihan rinci, atau interpretasi kasus kompleks, ikuti pembahasan Buku 02.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk 2, 4, 6, x̄ = 4, median = 4, modus tidak ada, R = 4, dan s² = 4. Latihan orientasi: identifikasi ukuran pusat dan sebaran pada contoh; penjelasan sifatnya ditunda ke Buku 02.</p>
+  <h4>Batas Cakupan</h4><p>Tidak dibahas derivasi mendalam, ukuran pemusatan atau penyebaran tambahan, EDA lanjut, boxplot, violin, korelasi, maupun kerangka inferensial lengkap. Materi itu berada pada Buku 02, Buku 03, atau Buku 04.</p>
+  <h4>Keterkaitan</h4><p>Bab ini menjadi penghubung dari pengenalan data dan penyajian menuju analisis numerik terstruktur. Istilah yang diperkenalkan akan diperdalam pada Buku 02, sementara visualisasi lanjut dan inferensi berada pada buku berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap pengenalan rumus setara dengan penguasaan analisis lengkap, atau menerapkan ringkasan tanpa memeriksa skala dan konteks. Hindari pula membawa teknik di luar cakupan sebagai prasyarat bab ini.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jenis peubah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian tabel jenis data dan sajian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jenis peubah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam tabel jenis data dan sajian</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jenis peubah, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — memeriksa jenis peubah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel jenis data dan sajian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jenis peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jenis peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel jenis data dan sajian yang memuat memeriksa jenis peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada memeriksa jenis peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jenis peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jenis peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel jenis data dan sajian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menata data") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menata data" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel jenis data dan sajian untuk dipakai pada bab berikutnya, "Penyajian dan pesan data". Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Penyajian dan pesan data</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan penyajian dan pesan data sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Membaca Grafik dan Tabel Secara Kritis</h2></summary>
+<p><strong>Catatan:</strong> Bab 17 membahas membaca grafik dan tabel secara kritis beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Distorsi Skala Sumbu Y dan Pemotongan Baseline pada Batang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan distorsi skala sumbu y dan pemotongan baseline pada batang secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian penyajian dan pesan data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam penyajian dan pesan data</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian dan pesan data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyajian dan pesan data yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini penyajian dan pesan data dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian penyajian dan pesan data. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu mengenali ketika skala sumbu vertikal atau pangkal batang mengubah kesan besar perbedaan, lalu menilai apakah pilihan skala itu sesuai dengan jenis data dan tujuan komunikasi grafik.</p>
+  <h4>Poin bahasan</h4><p>Periksa titik awal, batas atas, interval tanda skala, dan keseragaman satuan. Pada grafik batang, panjang batang harus sebanding dengan nilai; sumbu yang dipotong dapat memperbesar selisih secara visual.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemotongan sumbu adalah penghilangan sebagian rentang skala, terutama bagian di bawah nilai awal yang ditampilkan. Untuk batang, baseline ialah nilai nol; tinggi visual h tidak selalu mewakili nilai x bila skala dimulai selain nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan panjang visual dengan selisih nilai sebenarnya: jika skala dimulai pada b, panjang batang sebanding dengan x − b, bukan x. Catat b dan interval, lalu hitung ulang rasio nilai menggunakan angka berlabel.</p>
+  <h4>Contoh &amp; latihan</h4><p>Batang 90 dan 100 dengan sumbu dari 80 tampak berukuran 10 dan 20, sehingga yang kedua terlihat dua kali lebih panjang; nilai sebenarnya hanya berbeda 100/90 ≈ 1,11 kali. Gambar ulang dari nol.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan terbatas pada pembacaan kritis skala dan baseline grafik, bukan perancangan visualisasi lengkap, pemilihan skala transformasi untuk analisis, ataupun penurunan ukuran pemusatan dan penyebaran.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini melengkapi pembacaan tabel dan grafik dasar dengan pemeriksaan apakah bentuk visual setia pada angka. Pemeriksaan tersebut mendahului evaluasi klaim, tanpa menyimpulkan sebab-akibat atau signifikansi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap sumbu yang tidak dimulai dari nol pasti menipu, atau sebaliknya menerima grafik karena angkanya tercantum. Nilai perlu dibaca bersama rentang sumbu, jenis grafik, dan tujuan penyajian.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Manipulasi Area/Volume pada Grafik 3D dan Piktogram</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan manipulasi area/volume pada grafik 3d dan piktogram secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian penyajian dan pesan data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam penyajian dan pesan data</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian dan pesan data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi penyajian dan pesan data diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam penyajian dan pesan data. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan penyajian dan pesan data dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan bagaimana luas, volume, atau ukuran simbol dapat membesar-besarkan perbedaan data, serta memilih pembacaan yang mengutamakan nilai numerik dan legenda daripada kesan visual semata.</p>
+  <h4>Poin bahasan</h4><p>Pada grafik tiga dimensi, perspektif dan kedalaman mengubah persepsi ukuran; pada piktogram, luas atau volume gambar dapat tumbuh lebih cepat daripada nilai. Periksa apakah simbol diskalakan secara konsisten.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengodean area memetakan nilai ke luas gambar, sedangkan pengodean volume memetakannya ke ruang tiga dimensi. Jika panjang sisi simbol dikalikan k, luasnya menjadi k² dan volumenya k³.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Baca nilai dan legenda, lalu identifikasi dimensi yang diskalakan. Untuk simbol serupa, bandingkan rasio panjang sisi k dengan rasio luas k² atau volume k³; pastikan besar visual tidak ditafsirkan sebagai rasio nilai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika panjang gambar piktogram dinaikkan dari 1 menjadi 2 untuk mewakili nilai dua kali lipat, luasnya menjadi 4 kali lipat. Tandai potensi pembesaran kesan, lalu usulkan batang 1D dengan skala jelas.</p>
+  <h4>Batas Cakupan</h4><p>Fokusnya pada distorsi persepsi dalam grafik 3D dan piktogram, bukan teori persepsi visual, perangkat lunak desain, atau evaluasi semua jenis grafik statistik dan teknik eksplorasi data lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Pemeriksaan area dan volume memperluas telaah skala sumbu pada subbab sebelumnya. Keduanya menekankan pemisahan antara besaran data dan besaran tinta, sebelum pembaca menilai klaim yang diringkas secara visual.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap gambar yang tampak dua kali lebih besar selalu mewakili nilai dua kali lipat. Pembesaran sisi, luas, dan volume berbeda; legenda tanpa penjelasan cara penskalaan belum cukup untuk memverifikasi kesan.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Cherry-Picking Rentang Waktu dan Kelompok Pembanding</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan cherry-picking rentang waktu dan kelompok pembanding secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian penyajian dan pesan data. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam penyajian dan pesan data</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian dan pesan data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penyajian dan pesan data. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menilai apakah rentang waktu dan kelompok pembanding dipilih secara seimbang, serta menjelaskan bagaimana pemilihan tersebut dapat mengubah kesan tren atau besar perbedaan tanpa mengubah data dasarnya.</p>
+  <h4>Poin bahasan</h4><p>Tinjau titik awal dan akhir periode, kelengkapan pengamatan, musim atau kejadian khusus, serta kesetaraan kelompok. Pembanding yang berubah komposisi atau durasi dapat menghasilkan kesan yang tidak sebanding.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cherry-picking ialah pemilihan periode, kelompok, atau hasil tertentu yang mendukung pesan, dengan mengabaikan konteks relevan. Misalkan x(t) nilai pada waktu t; tren yang terlihat bergantung pada interval [t₁,t₂].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat interval [t₁,t₂], frekuensi data, serta definisi kelompok. Ulangi perbandingan pada rentang lebih luas yang relevan dan kelompok setara; laporkan perubahan awal-ke-akhir sebagai selisih, bukan kesimpulan sebab.</p>
+  <h4>Contoh &amp; latihan</h4><p>Nilai naik dari 10 menjadi 15 dalam satu tahun, tetapi lima tahun sebelumnya turun dari 20 ke 10. Klaim kenaikan jangka panjang tidak didukung oleh rentang satu tahun saja; periksa seluruh seri.</p>
+  <h4>Batas Cakupan</h4><p>Subbab membahas kewajaran pemilihan periode dan pembanding, bukan pemodelan deret waktu, pengendalian perancu, desain eksperimen, atau kerangka lengkap penalaran inferensial dan kausal.</p>
+  <h4>Keterkaitan</h4><p>Rentang dan pembanding menentukan konteks bagi angka yang ditampilkan, sebagaimana skala menentukan kesan visualnya. Pemeriksaan ini membantu menilai klaim ringkasan, tetapi tidak dengan sendirinya membuktikan mekanisme penyebab.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan pola umum dari dua titik yang dipilih, atau membandingkan kelompok dengan definisi dan durasi berbeda. Periksa periode alternatif yang relevan serta perubahan komposisi sebelum menyatakan tren.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Daftar Periksa Verifikasi Judul, Sumber, Satuan, dan $n$</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan daftar periksa verifikasi judul, sumber, satuan, dan $n$ secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian penyajian dan pesan data. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam penyajian dan pesan data</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di penyajian dan pesan data, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penyajian dan pesan data. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jenis peubah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jenis peubah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan daftar periksa untuk memverifikasi judul, sumber, satuan, dan ukuran sampel n, sehingga konteks, asal, serta cakupan angka dalam tabel atau grafik dapat dinilai sebelum interpretasi.</p>
+  <h4>Poin bahasan</h4><p>Cocokkan judul dengan variabel dan populasi; telusuri sumber serta tanggal; pastikan satuan, skala, dan periode dinyatakan; cari n keseluruhan dan per kelompok, termasuk data hilang atau penyebut persentase.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ukuran sampel n adalah banyaknya unit pengamatan yang dianalisis, bukan otomatis jumlah seluruh populasi. Satuan menyatakan kuantitas pengukuran, sedangkan sumber mengidentifikasi asal data dan cara pengumpulannya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan urutan: identifikasi judul dan cakupan; catat sumber serta waktu; cocokkan satuan pada sumbu dan tabel; cari n dan penyebut; tandai unsur yang tidak tersedia sebagai informasi yang belum terverifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Grafik menyebut 40% responden memilih A, dengan n = 50. Jumlahnya 0,40 × 50 = 20 responden; jika n tidak dicantumkan, jumlah orang tidak dapat dipastikan hanya dari persentase.</p>
+  <h4>Batas Cakupan</h4><p>Daftar periksa ini memeriksa kelengkapan metadata dan keterbacaan, bukan audit mutu sampel secara mendalam, estimasi ketidakpastian, prosedur pembobotan, atau pengujian hipotesis.</p>
+  <h4>Keterkaitan</h4><p>Judul, sumber, satuan, dan n memberi konteks untuk menguji distorsi skala, pemilihan pembanding, serta klaim visual. Kelengkapan informasi meningkatkan keterlacakan, tetapi tidak menjamin data bebas bias.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan n dengan ukuran populasi, mengabaikan penyebut persentase, atau menerima judul sebagai bukti metodologi. Periksa apakah satuan dan sumber cocok dengan angka serta kelompok yang benar-benar ditampilkan.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa jenis peubah</h3></summary>
-
+  <summary><h3>E. Menemukan Klaim Berlebihan dari Ringkasan Visual</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan menemukan klaim berlebihan dari ringkasan visual secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jenis peubah secara tepat dalam rangkaian penyajian dan pesan data. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jenis peubah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jenis peubah dalam penyajian dan pesan data</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jenis peubah, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (memeriksa jenis peubah) diurai lebih dulu, sebab kekeliruan pada penyajian dan pesan data umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jenis peubah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jenis peubah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang penyajian dan pesan data yang memuat memeriksa jenis peubah: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada memeriksa jenis peubah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jenis peubah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jenis peubah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam penyajian dan pesan data. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jenis peubah kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal penyajian dan pesan data untuk dipakai pada bab berikutnya, "Kajian kasus penyajian data survei sekolah". Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu membedakan informasi yang langsung didukung grafik dari kesimpulan yang melampauinya, dengan menilai cakupan data, ketidakpastian yang tampak, dan bahasa klaim sebelum menerima ringkasan visual.</p>
+  <h4>Poin bahasan</h4><p>Uji apakah klaim menyebut lebih dari yang diukur, menggeneralisasi di luar kelompok atau periode, menyiratkan sebab dari hubungan, atau mengabaikan variasi dan kelompok pembanding. Cocokkan setiap frasa dengan bukti.</p>
+  <h4>Definisi &amp; notasi</h4><p>Klaim berlebihan ialah pernyataan yang cakupan, kepastian, atau kekuatan sebab-akibatnya melampaui informasi yang disajikan. Grafik ringkasan menampilkan sebagian data dan belum tentu menunjukkan variasi seluruh pengamatan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan klaim menjadi variabel, populasi, periode, dan jenis hubungan. Untuk tiap unsur, tunjuk bukti pada grafik; jika cakupan atau sebab tidak didukung, batasi rumusan menjadi deskripsi data yang teramati.</p>
+  <h4>Contoh &amp; latihan</h4><p>Grafik menunjukkan penjualan dan iklan sama-sama naik selama dua bulan. Klaim iklan menyebabkan kenaikan belum didukung; tulis ulang sebagai keduanya meningkat pada periode tersebut dan minta bukti tambahan untuk kausalitas.</p>
+  <h4>Batas Cakupan</h4><p>Penilaian dibatasi pada kecocokan klaim dengan ringkasan visual, bukan pembuktian kausal, pengujian statistik, interval kepercayaan, atau kerangka inferensial lengkap yang dibahas pada buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menyatukan pemeriksaan skala, simbol, rentang, pembanding, dan metadata. Kesimpulan yang layak harus konsisten dengan angka serta batas informasi, bukan hanya dengan kesan yang ditimbulkan desain.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan pola yang terlihat dengan sebab-akibat, menganggap ringkasan mewakili semua individu, atau mengulang kata seperti selalu dan terbukti tanpa dasar. Lunakkan klaim sesuai populasi, periode, dan data yang tersedia.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus penyajian data survei sekolah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Statistika Dasar: Data, Populasi, Sampel, dan Penyajian" (Bidang Matematika, cabang Statistika, kelompok 01. Statistika Deskriptif dan Penalaran Data). Isi bab bergerak melalui membaca data; Menata; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus penyajian data survei sekolah sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Pelaporan dan Komunikasi Hasil Deskriptif</h2></summary>
+<p><strong>Catatan:</strong> Bab 18 membahas pelaporan dan komunikasi hasil deskriptif beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Struktur Ringkasan Eksekutif Berbasis Bukti Data</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan struktur ringkasan eksekutif berbasis bukti data secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus penyajian data survei sekolah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus penyajian data survei sekolah</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada kajian kasus penyajian data survei sekolah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus penyajian data survei sekolah diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penyajian data survei sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus penyajian data survei sekolah. Ke depan, hasilnya diteruskan ke "Menata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kajian kasus penyajian data survei sekolah dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menyusun ringkasan eksekutif yang menyampaikan temuan deskriptif utama, konteks data, dan implikasi praktis secara ringkas, berurutan, serta dapat ditelusuri kembali ke tabel atau grafik pendukung.</p>
+  <h4>Poin bahasan</h4><p>Bahas urutan konteks dan tujuan, sumber serta cakupan data, dua atau tiga temuan utama, variasi yang relevan, dan penutup yang menyatakan arti temuan tanpa mengubah deskripsi menjadi klaim sebab-akibat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan eksekutif adalah ikhtisar mandiri atas temuan dan batas interpretasi. Sebutkan n untuk banyaknya unit yang diamati, satuan variabel, periode pengumpulan, dan populasi sasaran bila memang ditetapkan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus khusus. Susun draf dengan urutan konteks, metode pengumpulan secara singkat, temuan berangka beserta pembandingnya, lalu batas kesimpulan; cocokkan setiap angka dengan keluaran analisis.</p>
+  <h4>Contoh &amp; latihan</h4><p>Latihan: dari 80 mahasiswa yang disurvei, 52 melaporkan belajar sedikitnya 10 jam per minggu. Tulis ikhtisar satu paragraf yang menyebut 65%, kelompok teramati, dan batas generalisasi.</p>
+  <h4>Batas Cakupan</h4><p>Fokusnya komunikasi hasil deskriptif, bukan penghitungan ukuran pemusatan atau penyebaran secara mendalam, EDA lanjut, maupun penarikan kesimpulan inferensial lengkap tentang populasi.</p>
+  <h4>Keterkaitan</h4><p>Subbab ini menyatukan pilihan penyajian, kalimat kuantitatif, dan pengungkapan keterbatasan. Ringkasan yang baik merujuk pada tabel atau grafik rinci, bukan menggantikan dokumentasi data.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dihindari meliputi menyembunyikan ukuran sampel, menonjolkan angka tanpa konteks, menyebut sampel sebagai seluruh populasi, serta menyimpulkan sebab dari pola deskriptif.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>B. Menata</h3></summary>
-
+  <summary><h3>B. Memilih Tabel vs Grafik vs Teks Narasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan memilih tabel vs grafik vs teks narasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menata secara tepat dalam rangkaian kajian kasus penyajian data survei sekolah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menata dalam kajian kasus penyajian data survei sekolah</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menata, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — menata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penyajian data survei sekolah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penyajian data survei sekolah yang memuat menata: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada menata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penyajian data survei sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu memilih tabel, grafik, atau narasi sesuai jenis variabel dan tujuan komunikasi, sehingga pembaca dapat membandingkan nilai, melihat pola, atau memahami konteks tanpa beban visual yang tidak perlu.</p>
+  <h4>Poin bahasan</h4><p>Bandingkan kegunaan tabel untuk nilai tepat dan banyak kategori, grafik untuk pola atau perbandingan visual, serta narasi untuk konteks dan sorotan. Periksa skala, label, satuan, dan keterbacaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tabel mengatur nilai dalam baris dan kolom; grafik memetakan nilai ke unsur visual; narasi menjelaskan temuan dengan kalimat. Frekuensi adalah hitungan kategori, sedangkan proporsi menyatakan bagian dari keseluruhan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk proporsi, bagi frekuensi kategori dengan jumlah pengamatan yang relevan, lalu kalikan 100% bila melaporkan persentase. Pilih bentuk penyajian, beri judul dan satuan, kemudian verifikasi jumlah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 40 responden, 10 memilih A dan 30 memilih B; proporsinya 25% dan 75%. Latihan: pilih tabel atau grafik batang untuk membandingkan dua kategori, lalu jelaskan pilihan dan beri label sumbu.</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan membatasi diri pada tabel dan grafik dasar serta narasi pendamping. Teknik EDA lanjut, boxplot, violin, dan korelasi tidak menjadi materi; hindari menyiratkan pola yang belum diperiksa.</p>
+  <h4>Keterkaitan</h4><p>Keputusan format mendukung ringkasan eksekutif dan kalimat kuantitatif. Keterangan sumber, jumlah pengamatan, definisi kategori, dan periode menjadikan tampilan dapat dibaca tanpa menebak konteks.</p>
+  <h4>Kesalahan umum</h4><p>Jangan memakai grafik dekoratif yang mengaburkan skala, menghilangkan satuan, atau membandingkan kategori dengan penyebut berbeda tanpa penjelasan. Tabel terlalu padat juga dapat menutupi pesan utama.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Penulisan Kalimat Kuantitatif yang Akurat dan Bebas Jargon</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penulisan kalimat kuantitatif yang akurat dan bebas jargon secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus penyajian data survei sekolah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus penyajian data survei sekolah</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penyajian data survei sekolah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penyajian data survei sekolah yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penyajian data survei sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menata") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menata" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menulis kalimat kuantitatif yang tepat, terbaca, dan bebas jargon, dengan angka yang relevan, satuan yang jelas, serta pembanding yang membantu pembaca menafsirkan temuan secara proporsional.</p>
+  <h4>Poin bahasan</h4><p>Latih penyebutan jumlah dan persentase secara konsisten, definisi kelompok, pembanding, satuan, serta periode. Gunakan kata yang sesuai kekuatan data; bedakan pengamatan, perkiraan, dan penjelasan kausal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kalimat kuantitatif menyatakan ukuran numerik bersama konteksnya. n menandai jumlah pengamatan, % menandai persentase, dan satuan menerangkan besaran; istilah teknis perlu dijelaskan saat pertama digunakan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa angka terhadap sumber, pastikan pembilang dan penyebut sesuai, sertakan satuan serta kelompok, lalu sederhanakan istilah. Jika 18 dari 60 orang setuju, persentasenya 18 ÷ 60 × 100% = 30%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ubah kalimat “rerata menunjukkan tendensi sentral” menjadi “nilai rata-rata waktu belajar kelompok ini 8 jam per minggu”. Latihan: tulis ulang hasil 18 dari 60 responden setuju sebagai kalimat dengan persentase.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini membahas pelaporan angka, bukan derivasi ukuran statistik atau pemilihan model. Istilah rata-rata hanya dipakai bila nilainya telah dihitung dengan benar dan sesuai dengan variabel yang dijelaskan.</p>
+  <h4>Keterkaitan</h4><p>Kalimat yang jelas melengkapi tabel dan grafik, serta menjadi bahan ringkasan eksekutif. Pernyataan harus selaras dengan keterbatasan sampel dan tidak lebih luas daripada bukti yang tersedia.</p>
+  <h4>Kesalahan umum</h4><p>Hindari angka tanpa satuan, persentase tanpa penyebut, jargon yang tidak dijelaskan, pembulatan yang menyesatkan, dan kata seperti membuktikan atau menyebabkan ketika data hanya menggambarkan pola.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Menyajikan Keterbatasan Data dan Ruang Lingkup Generalisasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan menyajikan keterbatasan data dan ruang lingkup generalisasi secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus penyajian data survei sekolah. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus penyajian data survei sekolah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus penyajian data survei sekolah</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus penyajian data survei sekolah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penyajian data survei sekolah yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus penyajian data survei sekolah. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menjelaskan keterbatasan data dan ruang lingkup generalisasi, termasuk siapa yang tercakup, bagaimana data diperoleh, serta alasan suatu temuan tidak otomatis berlaku bagi kelompok lain.</p>
+  <h4>Poin bahasan</h4><p>Uraikan populasi sasaran, sampel yang diamati, cara pemilihan, waktu, cakupan respons, dan potensi data hilang. Bedakan keterbatasan pengukuran dari batas keterwakilan dan konteks penerapan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Populasi sasaran ialah kelompok yang ingin dipahami; sampel ialah unit yang benar-benar diamati. Generalisasi adalah penerapan temuan di luar sampel dan harus didukung rancangan serta cakupan data yang sesuai.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tidak ada rumus tunggal untuk menetapkan batas generalisasi. Catat sasaran, sampel, metode pemilihan, periode, dan respons; bandingkan cakupannya dengan klaim, lalu persempit klaim bila tidak cocok.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei sukarela pada 120 pengunjung satu kampus menggambarkan responden tersebut, bukan otomatis semua mahasiswa. Latihan: tulis satu batas generalisasi dan informasi tambahan yang diperlukan untuk klaim lebih luas.</p>
+  <h4>Batas Cakupan</h4><p>Bahasan tidak mengembangkan teori sampling, galat baku, interval kepercayaan, atau pengujian hipotesis. Tekankan batas deskriptif dan hindari menyajikan prosedur inferensial sebagai jalan pintas mengatasi bias.</p>
+  <h4>Keterkaitan</h4><p>Pernyataan batas harus hadir dalam ringkasan dan mendampingi angka, tabel, atau grafik. Kesesuaian antara cakupan data dan bahasa klaim merupakan bagian penting dari komunikasi yang jujur.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap sampel besar pasti mewakili, menyamakan responden dengan populasi sasaran, atau mengabaikan nonrespons dan periode pengamatan. Hindari pula menyebut keterbatasan secara kabur tanpa dampaknya.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Kepatuhan pada Pedoman Literasi Statistik (ASA GAISE)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan kepatuhan pada pedoman literasi statistik (asa gaise) secara spesifik dan operasional sesuai level pengantar statistika.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus penyajian data survei sekolah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus penyajian data survei sekolah</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus penyajian data survei sekolah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus penyajian data survei sekolah yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus penyajian data survei sekolah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Statistika Deskriptif dan Penalaran Data. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mahasiswa mampu menerapkan prinsip literasi statistik ASA GAISE dengan menempatkan data dan konteks sebagai dasar komunikasi, mengakui variasi, serta menyampaikan temuan secara transparan dan bertanggung jawab.</p>
+  <h4>Poin bahasan</h4><p>Tekankan pertanyaan yang bermakna, konteks pengumpulan data, variasi, penyajian yang jujur, dan interpretasi yang selaras bukti. Jelaskan sumber, definisi, cakupan, serta keterbatasan agar pembaca menilai klaim.</p>
+  <h4>Definisi &amp; notasi</h4><p>Literasi statistik mencakup kemampuan memahami, mengevaluasi, dan mengomunikasikan informasi berbasis data. ASA GAISE memberi panduan pendidikan; bukan rumus analisis atau daftar format laporan yang kaku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pemeriksaan berurutan: apakah pertanyaan dan konteks jelas, apakah data serta ukuran dijelaskan, apakah tampilan tidak menyesatkan, dan apakah kesimpulan dibatasi oleh bukti yang tersedia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tinjau grafik dengan sumbu vertikal terpotong: jelaskan bagaimana pilihan skala dapat membesar-besarkan perbedaan visual. Latihan: revisi judul dan keterangan agar kelompok, periode, serta sumber data jelas.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini menerapkan prinsip GAISE pada pelaporan deskriptif, bukan membahas seluruh kurikulum, penalaran inferensial, atau evaluasi kausal. Panduan digunakan sebagai orientasi, bukan pengganti penilaian konteks.</p>
+  <h4>Keterkaitan</h4><p>Prinsip GAISE merangkum praktik pada subbab sebelumnya: pilih tampilan tepat, tulis angka jelas, dan nyatakan batas data. Penerapannya membantu pembaca mengevaluasi hasil tanpa klaim berlebih.</p>
+  <h4>Kesalahan umum</h4><p>Jangan memperlakukan GAISE sebagai resep mekanis, menghapus konteks demi ringkas, atau menganggap visual yang menarik pasti informatif. Transparansi penyebut, sumber, skala, dan keterbatasan tetap diperlukan.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
   </details>
+</details>
 
+<details>
+<summary><h2>Bab 19: Integrasi Kasus Mini dan Peta Lanjut Statistika</h2></summary>
+<p><strong>Catatan:</strong> Bab 19 membahas integrasi kasus mini dan peta lanjut statistika beserta prinsip konseptual, prosedur operasional, contoh terukur, dan batas penerapannya dalam statistika deskriptif dasar.</p>
+  <details>
+  <summary><h3>A. Studi Kasus Terpadu: Dari Raw CSV hingga Tabel dan Grafik Ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan studi kasus terpadu: dari raw csv hingga tabel dan grafik ringkas secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Subbab ini melatih mahasiswa menelusuri satu berkas CSV mentah sampai menjadi tabel dan grafik ringkas yang dapat diperiksa. Fokusnya ialah alur kerja, bukan pemodelan atau penarikan kesimpulan di luar data.</p>
+  <h4>Poin bahasan</h4><p>Gunakan data hipotetis waktu perjalanan lima mahasiswa, dalam menit: 2, 3, 3, 4, 8. Periksa baris, kolom, satuan, nilai kosong, dan duplikasi; susun tabel frekuensi serta grafik batang yang sesuai untuk data kuantitatif diskret.</p>
+  <h4>Definisi &amp; notasi</h4><p>CSV adalah berkas teks dengan nilai dipisahkan tanda pembatas; satu baris biasanya mewakili satu unit observasi dan satu kolom satu variabel. Catat nama variabel, satuan, kode, dan aturan penanganan nilai hilang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Impor berkas, cocokkan jumlah baris dengan catatan sumber, periksa tipe serta rentang nilai, lalu dokumentasikan perubahan. Frekuensi relatif dihitung sebagai frekuensi kategori dibagi total observasi; jumlah frekuensi harus lima.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk data 2, 3, 3, 4, 8, tabel frekuensi memuat 2:1, 3:2, 4:1, dan 8:1; totalnya 5. Buat grafik batang dengan sumbu menit dan jumlah mahasiswa, lalu pastikan tinggi batang menjumlah 5.</p>
+  <h4>Batas Cakupan</h4><p>Latihan berhenti pada pemeriksaan data, tabel, dan grafik ringkas. Pembahasan tidak mengembangkan ukuran pemusatan atau penyebaran, grafik EDA lanjut, hubungan antarvariabel, ataupun inferensi dari sampel.</p>
+  <h4>Keterkaitan</h4><p>Alur ini merangkum prinsip penyajian data yang ditekankan Freedman, Pisani, dan Purves serta Moore, McCabe, dan Craig. Pemeriksaan konteks dan transparansi juga selaras dengan rekomendasi ASA GAISE.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan yang perlu dicegah meliputi menganggap setiap baris pasti responden berbeda, menghapus nilai tanpa alasan, mengubah satuan diam-diam, dan membuat grafik dengan sumbu atau kategori yang tidak cocok dengan jenis variabel.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
+  </details>
+  <details>
+  <summary><h3>B. Evaluasi Bias Desain dan Kualitas Data pada Kasus Nyata</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan evaluasi bias desain dan kualitas data pada kasus nyata secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Subbab ini membangun kebiasaan menilai bagaimana rancangan pengumpulan data dan mutu pencatatan membatasi deskripsi. Mahasiswa membedakan masalah cakupan, nonrespons, pengukuran, dan entri tanpa mengklaim sebab yang belum terbukti.</p>
+  <h4>Poin bahasan</h4><p>Tinjau kasus survei waktu perjalanan yang hanya dibagikan melalui grup kelas daring. Bahas siapa yang berpeluang menjawab, siapa yang mungkin tidak terjangkau, periode rujukan, kejelasan pertanyaan, dan kemungkinan pencatatan keliru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bias desain adalah penyimpangan sistematis yang dapat timbul dari pemilihan atau pengukuran; nilai hilang ialah informasi yang tidak tercatat. Keduanya berbeda dari variasi alami antarobservasi dan kesalahan acak.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat daftar pemeriksaan: populasi sasaran, kerangka kontak, cara memilih responden, tingkat respons jika diketahui, definisi variabel, satuan, serta pemeriksaan konsistensi. Tandai tiap temuan sebagai diketahui, diduga, atau belum tersedia.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika lima jawaban berasal dari satu grup kelas, laporkan bahwa cakupan hanya mencakup anggota yang melihat dan menjawab tautan. Jangan menyebutnya sampel acak atau menggeneralisasi hasil ke seluruh mahasiswa tanpa dasar desain.</p>
+  <h4>Batas Cakupan</h4><p>Subbab mengidentifikasi keterbatasan dan mutu data secara deskriptif, bukan menghitung koreksi bias, merancang eksperimen lengkap, atau membangun teori inferensial. Dampak yang tidak terukur harus dinyatakan sebagai ketidakpastian.</p>
+  <h4>Keterkaitan</h4><p>Penilaian konteks mendukung praktik statistik berbasis pertanyaan dan data autentik dalam ASA GAISE. Gagasan sampel dan representativitas menjadi bekal bagi pembahasan inferensi di Buku 04, bukan penggantinya.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menyamakan ukuran sampel besar dengan keterwakilan, menganggap respons sukarela bebas bias, atau menyebut setiap data hilang sebagai nol. Hindari pula menyimpulkan arah dan besarnya bias tanpa informasi pendukung.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
+  </details>
+  <details>
+  <summary><h3>C. Penyusunan Narasi Deskriptif yang Tidak Melampaui Bukti</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan penyusunan narasi deskriptif yang tidak melampaui bukti secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Subbab ini melatih penulisan narasi yang tepat, ringkas, dan sebanding dengan bukti. Mahasiswa menyajikan pola yang terlihat dalam tabel atau grafik, menyatakan kelompok yang diamati, serta membatasi klaim pada data yang tersedia.</p>
+  <h4>Poin bahasan</h4><p>Susun narasi dari pertanyaan, cakupan data, ringkasan angka, pola visual, lalu batas interpretasi. Bedakan pernyataan tentang lima observasi dari klaim tentang semua mahasiswa, dan hindari bahasa sebab-akibat untuk data deskriptif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Narasi deskriptif ialah uraian verbal yang merujuk pada data teramati. Gunakan n untuk jumlah observasi yang benar-benar dianalisis, sebutkan satuan, periode, dan kelompok, serta bedakan fakta tercatat dari tafsiran.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan setiap angka narasi dengan tabel sumber; sebutkan pembilang dan penyebut saat melaporkan proporsi. Gunakan kata seperti tercatat atau pada data ini, lalu nyatakan keterbatasan cakupan sebelum pembaca menarik generalisasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada data lima mahasiswa, dua dari lima mencatat 3 menit, yakni 40 persen. Narasi yang aman: nilai 3 menit paling sering tercatat pada kumpulan ini; hasil tersebut tidak dengan sendirinya mewakili mahasiswa lain.</p>
+  <h4>Batas Cakupan</h4><p>Narasi tidak membahas uji hipotesis, interval kepercayaan, atau penjelasan kausal. Ukuran pemusatan dan penyebaran lanjutan, hubungan antarvariabel, serta pembacaan EDA mendalam disediakan pada buku berikutnya.</p>
+  <h4>Keterkaitan</h4><p>Disiplin membedakan data dan klaim sejalan dengan Freedman, Pisani, dan Purves serta prinsip komunikasi statistik yang bertanggung jawab. Narasi ini menjadi pengantar bagi penalaran inferensial di Buku 04.</p>
+  <h4>Kesalahan umum</h4><p>Hindari menyebut frekuensi terbesar sebagai mayoritas bila jumlahnya tidak melebihi separuh, menyamakan hubungan dengan sebab, menghilangkan penyebut, atau memakai kata semua padahal hanya sebagian populasi teramati.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
+  </details>
+  <details>
+  <summary><h3>D. Audit Ulang Keterlacakan Angka dan Konsistensi Pembulatan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan audit ulang keterlacakan angka dan konsistensi pembulatan secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Subbab ini membiasakan audit angka agar pembaca dapat menelusuri hasil dari catatan mentah ke tabel, grafik, dan narasi. Mahasiswa memeriksa kesesuaian total, satuan, aturan pembulatan, serta konsistensi pelaporan.</p>
+  <h4>Poin bahasan</h4><p>Bangun jejak audit berisi nama berkas, tanggal, definisi variabel, aturan pembersihan, jumlah baris sebelum dan sesudah, tabel turunan, serta pembulatan. Cocokkan angka dalam teks dengan keluaran tabel dan label grafik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keterlacakan adalah kemampuan menghubungkan angka terbitan dengan data dan langkah yang menghasilkannya. Pembulatan menyajikan pendekatan; nilai tersimpan dan nilai yang dilaporkan perlu dibedakan secara jelas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ulang jumlah frekuensi dan proporsi dari data yang sama, periksa satuan, lalu tetapkan ketelitian sebelum menulis. Bulatkan hanya pada tahap pelaporan; jumlah proporsi yang dibulatkan dapat berbeda sedikit dari 100 persen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari frekuensi 1, 2, 1, 1 untuk total 5, proporsinya 20, 40, 20, dan 20 persen; jumlahnya tepat 100 persen. Telusuri tiap nilai ke tabel, lalu pastikan grafik menggunakan total yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Audit dalam subbab ini berfokus pada konsistensi dan dokumentasi hasil deskriptif, bukan validasi perangkat lunak tingkat lanjut, reproduksibilitas komputasi penuh, atau analisis ketidakpastian pengukuran yang mendalam.</p>
+  <h4>Keterkaitan</h4><p>Kebiasaan memeriksa asal angka memperkuat transparansi penyajian yang menjadi dasar statistika deskriptif. Keterlacakan juga memudahkan evaluasi ulang saat Buku 02 dan Buku 03 memperkenalkan ringkasan tambahan.</p>
+  <h4>Kesalahan umum</h4><p>Hindari membulatkan nilai antara berulang kali, mencampur menit dengan jam, mengubah total tanpa catatan, atau menyalin angka narasi yang tidak cocok dengan tabel. Pastikan aturan desimal diterapkan seragam.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
+  </details>
+  <details>
+  <summary><h3>E. Jembatan menuju Ukuran Pemusatan (Buku 02), EDA (Buku 03), dan Penalaran (Buku 04)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menguraikan jembatan menuju ukuran pemusatan (buku 02), eda (buku 03), dan penalaran (buku 04) secara spesifik dan operasional sesuai level pengantar statistika.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Subbab ini memetakan kelanjutan belajar tanpa mendahului isi buku berikutnya. Mahasiswa memahami bahwa ringkasan dasar membuka pertanyaan baru tentang pusat data, bentuk distribusi, dan batas kesimpulan yang dapat ditarik.</p>
+  <h4>Poin bahasan</h4><p>Hubungkan tabel dan grafik dasar dengan tiga jalur: ukuran pemusatan pada Buku 02, EDA lanjut pada Buku 03, serta penalaran inferensial pada Buku 04. Jelaskan pertanyaan yang dijawab tiap jalur dan prasyarat datanya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ukuran pemusatan merangkum lokasi tipikal; EDA mengeksplorasi pola dan kejanggalan; inferensi menggunakan data sampel untuk menalar populasi dengan ketidakpastian. Ketiganya menjawab pertanyaan berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari variabel dan tujuan: tanyakan nilai tipikal untuk menuju Buku 02, bentuk atau pencilan untuk Buku 03, dan generalisasi berbasis desain sampel untuk Buku 04. Periksa konteks sebelum memilih langkah lanjut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk waktu 2, 3, 3, 4, 8 menit, pertanyaan nilai tipikal mengarah ke Buku 02; pemeriksaan bentuk distribusi ke Buku 03; generalisasi ke seluruh mahasiswa memerlukan desain dan penalaran Buku 04.</p>
+  <h4>Batas Cakupan</h4><p>Bagian ini hanya memberi peta konsep dan pertanyaan pengarah. Tidak menguraikan rumus ukuran pemusatan atau penyebaran, teknik boxplot, violin, korelasi, maupun kerangka inferensial lengkap.</p>
+  <h4>Keterkaitan</h4><p>Urutan tersebut menjaga kesinambungan dari penyajian dan pemeriksaan data menuju eksplorasi serta inferensi. Pendekatan bertahap sesuai dengan cakupan Freedman, Pisani, dan Purves, Moore, McCabe, dan Craig, serta ASA GAISE.</p>
+  <h4>Kesalahan umum</h4><p>Jangan menganggap satu grafik menjawab semua pertanyaan, memilih teknik sebelum mengenali variabel, atau melompat dari sampel kecil ke populasi. Peta lanjut bukan pengganti pemeriksaan mutu dan desain data.</p>
+  <p><em>Sumber: ASA GAISE College Report (2016); Freedman, Pisani, &amp; Purves (2007), Bab 1–3; Moore, McCabe, &amp; Craig (2021), Bab 1–3.</em></p>
+  </details>
 </details>
