@@ -3170,7 +3170,7 @@
   <p>Tetapkan nilai target T dan s stabil → hitung K = 0,5·s dan H = 5·s → perbarui C+ dan C- setiap kali data baru masuk → selidiki ketika salah satu melebihi H.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Suatu instrumen ICP mengalami penurunan sensitivitas sebesar -0,8s secara konstan. Pada kartu Shewhart belum satu pun titik keluar dari ±2s hingga hari ke-15, tetapi pada CUSUM nilai C- melampaui batas H = 5s pada hari ke-9. Latihan: hitung nilai C+ dan C- untuk 8 hari data simulasi.</p>
+  <p>Suatu instrumen ICP mengalami penurunan sensitivitas sebesar -1,1s secara konstan. Pada kartu Shewhart belum satu pun titik keluar dari ±2s hingga hari ke-15, tetapi pada CUSUM nilai C- melampaui batas H = 5s pada hari ke-9 (9 × 0,6s = 5,4s). Latihan: hitung nilai C+ dan C- untuk 8 hari data simulasi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada penggunaan operasional dasar CUSUM kimia; tidak menurunkan teori average run length (ARL) Markov.</p>
