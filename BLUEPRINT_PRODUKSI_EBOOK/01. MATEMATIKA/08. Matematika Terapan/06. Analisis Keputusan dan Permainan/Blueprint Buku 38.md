@@ -105,7 +105,7 @@
   <h4>Batas Cakupan</h4>
   <p>Pengembangan penuh teori utilitas von Neumann–Morgenstern dan koefisien penghindaran risiko berada di luar Buku 38 (dirujuk ke Buku 37).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar interpretasi perhitungan EMV di Bab 3 dan diskusi keterbatasan di Bab 17. <strong>Sumber:</strong> Raiffa (1968), Bab 1; Clemen &amp; Reilly (2014), Bab 1–2.; Hillier &amp; Lieberman (2021), Bab 16</p>
+  <p>Menyiapkan dasar interpretasi perhitungan EMV di Bab 3 dan diskusi keterbatasan di Bab 17. <strong>Sumber:</strong> Raiffa (1968), Bab 1; Clemen &amp; Reilly (2014), Bab 1–2; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap nilai harap selalu aman hanya karena angkanya positif, tanpa memeriksa dampak skenario kerugian terburuk terhadap kapasitas modal.</p>
   </details>
@@ -415,7 +415,7 @@
   <h4>Batas Cakupan</h4>
   <p>Optimisasi portofolio rata-rata–variansi Markowitz berada di luar cakupan Buku 38.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi 3A–3E dan mempersiapkan pembaca menilai profil risiko di Bab 6 serta Bab 17. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Winston (2004), Bab 13.; Clemen &amp; Reilly (2014)</p>
+  <p>Melengkapi 3A–3E dan mempersiapkan pembaca menilai profil risiko di Bab 6 serta Bab 17. <strong>Sumber:</strong> Hillier &amp; Lieberman (2021), Bab 16; Winston (2004), Bab 13; Clemen &amp; Reilly (2014), Bab 3.</p>
   <h4>Kesalahan umum</h4>
   <p>Menilai dua alternatif identik hanya karena EMV-nya sama tanpa melihat bahwa satu alternatif bebas risiko dan lainnya berpotensi rugi besar.</p>
   </details>
@@ -960,7 +960,7 @@
   <h4>Batas Cakupan</h4>
   <p>Detail pembaruan peluang posterior dibahas mendalam pada Bab 10; subbab ini hanya memetakan urutan kronologis makro.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi cetak biru struktur bagi Bab 8, Bab 9, Bab 10, Bab 15, dan Bab 16. <strong>Sumber:</strong> Howard (1966), hlm. 22–26; Raiffa &amp; Schlaifer (1961), Bab 1.; Clemen &amp; Reilly (2014)</p>
+  <p>Menjadi cetak biru struktur bagi Bab 8, Bab 9, Bab 10, Bab 15, dan Bab 16. <strong>Sumber:</strong> Howard (1966), hlm. 22–26; Raiffa &amp; Schlaifer (1961), Bab 1; Clemen &amp; Reilly (2014), Bab 3–5.</p>
   <h4>Kesalahan umum</h4>
   <p>Meletakkan biaya survei di dalam pohon <strong>setelah</strong> keputusan konstruksi utama sehingga pohon tidak mencerminkan manfaat informasi.</p>
   </details>
@@ -1115,7 +1115,7 @@
   <h4>Batas Cakupan</h4>
   <p>Fokus pada variasi satu parameter peluang ($p$); sensitivitas multiparameter dibahas terbatas di Bab 17.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 8 dan mempersiapkan dasar uji sensitivitas Bab 17. <strong>Sumber:</strong> Raiffa (1968), Bab 2; Berger (1985), Bab 1; Howard (1966).; Clemen &amp; Reilly (2014)</p>
+  <p>Menutup Bab 8 dan mempersiapkan dasar uji sensitivitas Bab 17. <strong>Sumber:</strong> Raiffa (1968), Bab 2; Berger (1985), Bab 1; Howard (1966), hlm. 22–26; Clemen &amp; Reilly (2014), Bab 5.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira bahwa semakin besar $p$ selalu memperbesar nilai informasi, padahal $p=0,99$ justru membuat informasi hampir tak berguna.</p>
   </details>
@@ -1270,7 +1270,7 @@
   <h4>Batas Cakupan</h4>
   <p>Validasi mekanisme pembaruan Bayes dibahas terperinci pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 dan mengantar langsung ke teknik perhitungan peluang posterior (Bab 10). <strong>Sumber:</strong> Raiffa &amp; Schlaifer (1961), Bab 1–2; Winston (2004), Bab 13.; Hillier &amp; Lieberman (2021), Bab 16</p>
+  <p>Menutup Bab 9 dan mengantar langsung ke teknik perhitungan peluang posterior (Bab 10). <strong>Sumber:</strong> Raiffa &amp; Schlaifer (1961), Bab 1–2; Winston (2004), Bab 13; Hillier &amp; Lieberman (2021), Bab 16.</p>
   <h4>Kesalahan umum</h4>
   <p>Memakai hasil $\text{EVSI} &lt; 0$ sebagai argumen bahwa survei 'merusak informasi' padahal seharusnya minimal $0$ sebelum biaya dikurangkan.</p>
   </details>
@@ -2436,7 +2436,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Selesaikan cabang <code>Tanpa Survei</code> lebih dahulu untuk $\text{EMV}^*$, lalu cabang <code>Dengan Survei</code> (bruto lalu kurangi $c_s = 15$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tanpa survei: $\text{EMV}(\text{Besar}) = 0,55(240)+0,45(-90) = 132-40,5 = 91,50$; $\text{EMV}(\text{Kecil}) = 0,55(179,09)+0,45(55) = 98,50+24,75 = 123,25$ (menang). Dengan survei cabang <code>+</code>: $\text{EMV}(\text{Besar}\mid +) = 0,7964(240)+0,2036(-90) \approx 172,81$; $\text{EMV}(\text{Kecil}\mid +) = 0,7964(179,09)+0,2036(55) \approx 153,82$ (pilih Besar). Cabang <code>-</code>: $\text{EMV}(\text{Besar}\mid -) \approx -8,88$; $\text{EMV}(\text{Kecil}\mid -) \approx 85,50$ (pilih Kecil). Bruto survei $= 0,5525(172,81)+0,4475(85,50) \approx 95,48+38,26 = 133,74$. Bersih ($-15$) $= 118,74 &lt; 123,25$. **Pemenang: <code>Bertahap Kecil Tanpa Survei</code> ($123,25$ juta)**! Latihan: tulis kalimat strategi kontingensi JIKA–MAKA.</p>
+  <p>Tanpa survei: $\text{EMV}(\text{Besar}) = 0,55(240)+0,45(-90) = 132-40,5 = 91,50$; $\text{EMV}(\text{Kecil}) = 0,55(179,09)+0,45(55) = 98,50+24,75 = 123,25$ (menang). Dengan survei cabang <code>+</code>: $\text{EMV}(\text{Besar}\mid +) = 0,7964(240)+0,2036(-90) \approx 172,81$; $\text{EMV}(\text{Kecil}\mid +) = 0,7964(179,09)+0,2036(55) \approx 153,82$ (pilih Besar). Cabang <code>-</code>: $\text{EMV}(\text{Besar}\mid -) \approx -8,89$; $\text{EMV}(\text{Kecil}\mid -) \approx 85,50$ (pilih Kecil). Bruto survei $= 0,5525(172,81)+0,4475(85,50) \approx 95,48+38,26 = 133,74$. Bersih ($-15$) $= 118,74 &lt; 123,25$. <strong>Pemenang: <code>Bertahap Kecil Tanpa Survei</code> ($123,25$ juta)!</strong> Latihan: tulis kalimat strategi kontingensi JIKA–MAKA.</p>
   <h4>Batas Cakupan</h4>
   <p>Angka akhir dibulatkan ke dua desimal juta rupiah.</p>
   <h4>Keterkaitan</h4>
