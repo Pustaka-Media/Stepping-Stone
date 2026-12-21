@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan variabel acak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 1 membahas <strong>Gagasan variabel acak</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 1 (<em>Gagasan variabel acak</em>) berfokus pada mengubah hasil percobaan acak menjadi fungsi numerik diskrit dan ruang nilainya dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Mengubah Hasil Acak Menjadi Bilangan Nyata</h3></summary>
@@ -206,7 +206,7 @@
 <details>
 <summary><h2>Bab 2: Fungsi massa peluang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 2 membahas <strong>Fungsi massa peluang</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 2 (<em>Fungsi massa peluang</em>) berfokus pada membangun serta memverifikasi fungsi massa peluang (PMF) dan syarat normalisasi dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Definisi dan Dua Syarat Wajib PMF</h3></summary>
@@ -259,7 +259,7 @@
   <p>Letakkan nilai x di sumbu mendatar; gambar garis vertikal setinggi p_X(x) pada setiap x di support; amati titik tertinggi sebagai modus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: distribusi jumlah cacat per kotak: p(0)=0,50; p(1)=0,30; p(2)=0,15; p(3)=0,05 tampak jelas menceng ke kanan dengan modus di x = 0. Latihan: sketsa diagram batang untuk p(x) = (4 − |x − 3|)/9 pada {0, 1, 2, 3, 4, 5, 6} dan identifikasi modusnya.</p>
+  <p>Contoh: distribusi jumlah cacat per kotak: p(0)=0,50; p(1)=0,30; p(2)=0,15; p(3)=0,05 tampak jelas menceng ke kanan dengan modus di x = 0. Latihan: sketsa diagram batang untuk p(x) = (4 − |x − 3|)/16 pada {0, 1, 2, 3, 4, 5, 6} dan identifikasi modusnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Representasi grafis statis satu variabel.</p>
@@ -373,7 +373,7 @@
 <details>
 <summary><h2>Bab 3: Fungsi sebaran kumulatif diskrit</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 3 membahas <strong>Fungsi sebaran kumulatif diskrit</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 3 (<em>Fungsi sebaran kumulatif diskrit</em>) berfokus pada membaca dan menggambar fungsi tangga kumulatif (CDF) beserta kuantil diskrit dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Definisi Fungsi Sebaran Kumulatif (CDF) F_X(x)</h3></summary>
@@ -540,7 +540,7 @@
 <details>
 <summary><h2>Bab 4: Hubungan massa dan kumulatif</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 4 membahas <strong>Hubungan massa dan kumulatif</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 4 (<em>Hubungan massa dan kumulatif</em>) berfokus pada mengonversi PMF, CDF, dan fungsi ekor (survival) secara dua arah dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Dari PMF ke CDF: Akumulasi Kiri ke Kanan</h3></summary>
@@ -707,7 +707,7 @@
 <details>
 <summary><h2>Bab 5: Nilai harapan diskrit</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 5 membahas <strong>Nilai harapan diskrit</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 5 (<em>Nilai harapan diskrit</em>) berfokus pada menghitung nilai harapan sebagai rata-rata berbobot dan pusat keseimbangan dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Definisi Nilai Harapan (Mean) sebagai Rata-rata Berbobot</h3></summary>
@@ -874,7 +874,7 @@
 <details>
 <summary><h2>Bab 6: Harapan fungsi peubah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 6 membahas <strong>Harapan fungsi peubah</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 6 (<em>Harapan fungsi peubah</em>) berfokus pada menerapkan hukum LOTUS untuk mengevaluasi harapan fungsi tak linier dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Hukum Ahli Statistik Tak Sadar (LOTUS)</h3></summary>
@@ -1041,7 +1041,7 @@
 <details>
 <summary><h2>Bab 7: Varian dan simpangan baku</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 7 membahas <strong>Varian dan simpangan baku</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 7 (<em>Varian dan simpangan baku</em>) berfokus pada mengukur lebar sebaran melalui varian dan simpangan baku bersatuan asli dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Definisi Varian sebagai Rata-rata Kuadrat Simpangan</h3></summary>
@@ -1208,7 +1208,7 @@
 <details>
 <summary><h2>Bab 8: Sifat linier harapan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 8 membahas <strong>Sifat linier harapan</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 8 (<em>Sifat linier harapan</em>) berfokus pada memanfaatkan kelinieran harapan pada transformasi dan penjumlahan variabel dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Aturan Transformasi Linier E[aX + b] = aE[X] + b</h3></summary>
@@ -1375,7 +1375,7 @@
 <details>
 <summary><h2>Bab 9: Sifat varian terhadap penggeseran</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 9 membahas <strong>Sifat varian terhadap penggeseran</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 9 (<em>Sifat varian terhadap penggeseran</em>) berfokus pada memahami invariansi varian terhadap penggeseran serta efek penskalaan kuadratik dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Invariansi Varian terhadap Penggeseran: Var(X + b) = Var(X)</h3></summary>
@@ -1542,7 +1542,7 @@
 <details>
 <summary><h2>Bab 10: Momen dan momen pusat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 10 membahas <strong>Momen dan momen pusat</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 10 (<em>Momen dan momen pusat</em>) berfokus pada merangkum bentuk distribusi lewat momen mentah, momen pusat, skewness, dan kurtosis dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Definisi Momen Mentah ke-k: E[X^k]</h3></summary>
@@ -1709,7 +1709,7 @@
 <details>
 <summary><h2>Bab 11: Peubah indikator</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 11 membahas <strong>Peubah indikator</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 11 (<em>Peubah indikator</em>) berfokus pada menyederhanakan perhitungan harapan majemuk dengan teknik peubah indikator dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Definisi Peubah Indikator I_A dan Jembatan Peluang-Harapan</h3></summary>
@@ -1876,7 +1876,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum variabel acak diskrit</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 12 membahas <strong>Kesalahan umum variabel acak diskrit</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 12 (<em>Kesalahan umum variabel acak diskrit</em>) berfokus pada mengidentifikasi dan mencegah kesalahan klasik analisis variabel acak diskrit dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Salah Membaca Batas Ketaksamaan Diskrit (< vs. ≤)</h3></summary>
@@ -2043,7 +2043,7 @@
 <details>
 <summary><h2>Bab 13: Latihan massa peluang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 13 membahas <strong>Latihan massa peluang</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 13 (<em>Latihan massa peluang</em>) berfokus pada melatih penyusunan, normalisasi, dan konversi PMF maupun CDF bertahap dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Latihan Menentukan Konstanta Normalisasi c</h3></summary>
@@ -2210,7 +2210,7 @@
 <details>
 <summary><h2>Bab 14: Latihan harapan dan varian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 14 membahas <strong>Latihan harapan dan varian</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 14 (<em>Latihan harapan dan varian</em>) berfokus pada mengasah perhitungan mean, varian, LOTUS, dan transformasi linier lengkap dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Latihan Lengkap Lima Kolom: Mean, Varian, dan SD</h3></summary>
@@ -2377,7 +2377,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita nilai hadiah undian</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 15 membahas <strong>Soal cerita nilai hadiah undian</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 15 (<em>Soal cerita nilai hadiah undian</em>) berfokus pada menganalisis nilai harapan bersih dan risiko tinggi pada skema hadiah undian dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Menghitung Nilai Harapan Kotor dan Bersih Tiket Undian</h3></summary>
@@ -2478,7 +2478,7 @@
   <details>
   <summary><h3>D. Membandingkan Dua Skema Hadiah: Satu Besar vs. Banyak Kecil</h3></summary>
 
-  <p><strong>Catatan:</strong> Menbandingkan efek psikologis dan matematis antara 1 hadiah Rp6 juta vs. 60 hadiah Rp100 ribu.</p>
+  <p><strong>Catatan:</strong> Membandingkan efek psikologis dan matematis antara 1 hadiah Rp6 juta vs. 60 hadiah Rp100 ribu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2494,7 +2494,7 @@
   <p>Hitung P(menang ≥ Rp1) dan SD(X) untuk masing-masing skema menggunakan rumus subbab C.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari 1.000 tiket, Skema A (1×Rp6 juta) memberi μ = Rp6.000, E[X²] = 36.000, SD ≈ Rp189.600. Skema B (60×Rp100 ribu) memberi μ = Rp6.000, E[X²] = 600, SD ≈ Rp23.700 (8× lebih tenang!). Latihan: hitung peluang sama sekali tidak menang pada kedua skema.</p>
+  <p>Contoh: dari 1.000 tiket, Skema A (1×Rp6 juta) memberi μ = Rp6.000, E[X²] = 36.000, SD ≈ Rp189.640. Skema B (60×Rp100 ribu) memberi μ = Rp6.000, E[X²] = 600, SD ≈ Rp23.750 (8× lebih tenang!). Latihan: hitung peluang sama sekali tidak menang pada kedua skema.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perbandingan statis dua distribusi ber-mean sama.</p>
@@ -2544,7 +2544,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir rata-rata jangka panjang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 16 membahas <strong>Menaksir rata-rata jangka panjang</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 16 (<em>Menaksir rata-rata jangka panjang</em>) berfokus pada menaksir rata-rata jangka panjang serta kisaran total pada N percobaan dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Menghubungkan Rata-rata Teoritis μ dengan Pengamatan Sampel</h3></summary>
@@ -2711,7 +2711,7 @@
 <details>
 <summary><h2>Bab 17: Tabel sebaran dan momen</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 17 membahas <strong>Tabel sebaran dan momen</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 17 (<em>Tabel sebaran dan momen</em>) berfokus pada menyajikan kamus ringkas sebaran diskrit dasar, momen, dan daftar periksa dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Tabel Referensi Pola Diskrit Dasar</h3></summary>
@@ -2878,7 +2878,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus sebaran cacat per kotak</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 18 membahas <strong>Kajian kasus sebaran cacat per kotak</strong> dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada verifikasi PMF/CDF, hukum LOTUS, sifat linier harapan dan varian, momen, peubah indikator, serta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 18 (<em>Kajian kasus sebaran cacat per kotak</em>) berfokus pada mengintegrasikan seluruh konsep pada kajian kasus sebaran cacat per kotak dalam buku <em>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</em>.</p>
 
   <details>
   <summary><h3>A. Merumuskan PMF dan CDF Sebaran Cacat per Kotak</h3></summary>
