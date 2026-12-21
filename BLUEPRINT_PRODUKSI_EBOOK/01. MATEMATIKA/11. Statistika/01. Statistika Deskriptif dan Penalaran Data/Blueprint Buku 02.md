@@ -2012,7 +2012,7 @@
   <p>Hitung empat ukuran (x̄, Me, s, IQR) sebelum dan sesudah mengganti nilai maksimum dengan kelipatan besar, lalu laporkan persen perubahannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada data [4, 6, 6, 8, 10, 12, 16, 24] (n = 8): x̄ = 10,75, Me = 9,0, s = 6,67, IQR = 8,0. Bila 24 diubah menjadi 80: x̄ melonjak ke 17,75 (+65,1%), s melonjak ke 25,47 (+281,9%!), sedangkan Me tetap 9,0 (0%) dan IQR tetap 8,0 (0%). Latihan: uji perubahan bila 24 diganti 40.</p>
+  <p>Pada data [4, 6, 6, 8, 10, 12, 16, 24] (n = 8): x̄ = 10,75, Me = 9,0, s = 6,58, IQR = 8,0. Bila 24 diubah menjadi 80: x̄ melonjak ke 17,75 (+65,1%), s melonjak ke 25,44 (+286,4%!), sedangkan Me tetap 9,0 (0%) dan IQR tetap 8,0 (0%). Latihan: uji perubahan bila 24 diganti 40.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pengenalan konseptual breakdown point tanpa teori estimasi robust asimtotik.</p>
@@ -2152,7 +2152,7 @@
   <p>Gunakan python/kalkulator untuk memastikan ketepatan akar kuadrat dan kuartil sebelum membandingkan persentase.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Data awal [10, 12, 13, 14, 15, 16] (n = 6): x̄ = 13,33, Me = 13,5, s = 2,16. Jika masuk nilai 34 (n = 7): x̄ = 16,29 (+22,2%), Me = 14,0 (+3,7%), s = 8,06 (+273,1%). Latihan: hitung perubahan IQR pada kedua kondisi tersebut.</p>
+  <p>Data awal [10, 12, 13, 14, 15, 16] (n = 6): x̄ = 13,33, Me = 13,5, s = 2,16. Jika masuk nilai 34 (n = 7): x̄ = 16,29 (+22,2%), Me = 14,0 (+3,7%), s = 8,06 (+272,9%). Latihan: hitung perubahan IQR pada kedua kondisi tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Latihan satu variabel tanpa uji pencilan Grubbs formal.</p>
