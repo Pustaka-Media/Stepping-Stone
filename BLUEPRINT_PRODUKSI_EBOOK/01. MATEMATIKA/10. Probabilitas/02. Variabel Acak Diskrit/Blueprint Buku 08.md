@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 08</h2>
 
-<p><strong>Batas Cakupan:</strong> dua variabel acak diskrit — fungsi massa peluang bersama, sebaran marjinal, sebaran bersyarat dan harapan bersyarat dari tabel, uji kebebasan, harapan jumlah dan hasil kali, kovariansi, korelasi teoretis, varian jumlah dan selisih dua peubah, sifat bilinieritas kovariansi, latihan bertahap, soal cerita dua mesin produksi, tabel lengkap, serta kajian kasus sebaran dua jenis kerusakan; satu variabel acak diskrit menjadi milik Buku 07, distribusi diskret bernama dibahas pada buku lanjutan rumpun 02, dan distribusi kontinu bersama menjadi milik rumpun 03.</p>
+<p><strong>Batas Cakupan:</strong> dua variabel acak diskrit — fungsi massa peluang bersama, sebaran marjinal, pembacaan dasar sebaran bersyarat dan harapan bersyarat dari tabel dua arah sederhana (teori penuhnya dibahas pada buku lanjutan rumpun 02), uji kebebasan, harapan jumlah dan hasil kali, kovariansi, korelasi teoretis, varian jumlah dan selisih dua peubah, sifat bilinieritas kovariansi, latihan bertahap, soal cerita dua mesin produksi, tabel lengkap, serta kajian kasus sebaran dua jenis kerusakan; satu variabel acak diskrit menjadi milik Buku 07, distribusi diskret bernama dibahas pada buku lanjutan rumpun 02, dan distribusi kontinu bersama menjadi milik rumpun 03.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan dua peubah diskrit</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 1 membahas <strong>Gagasan dua peubah diskrit</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 1 (<em>Gagasan dua peubah diskrit</em>) berfokus pada mengenalkan pasangan acak diskrit (X, Y), ruang nilai bersama, dan motivasi tabel acuan 3×2 dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Mengapa Perlu Mengamati Dua Variabel Sekaligus?</h3></summary>
@@ -60,7 +60,7 @@
   <p>Uji setiap pasangan (x, y) yang relevan: apakah kedua nilai tersebut secara fisik mungkin terjadi bersamaan dalam satu percobaan?</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika X = banyak bola terambil (2 bola) dan Y = banyak bola merah terambil, maka wajib 0 ≤ Y ≤ X sehingga pasangan (1, 2) mustahil (berpeluang 0). Latihan: tentukan semua pasangan support untuk lempar dua dadu dengan X = mata dadu pertama dan Y = maksimum kedua mata dadu.</p>
+  <p>Contoh: jika hasil koin/dadu menentukan banyak bola acak yang diambil X ∈ {0, 1, 2} dan Y = banyak bola merah terambil, maka wajib 0 ≤ Y ≤ X sehingga pasangan (1, 2) mustahil (berpeluang 0). Latihan: tentukan semua pasangan support untuk lempar dua dadu dengan X = mata dadu pertama dan Y = maksimum kedua mata dadu.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Support diskret berhingga pada kisi titik bilangan bulat.</p>
@@ -206,7 +206,7 @@
 <details>
 <summary><h2>Bab 2: Fungsi massa bersama</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 2 membahas <strong>Fungsi massa bersama</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 2 (<em>Fungsi massa bersama</em>) berfokus pada merumuskan fungsi massa peluang bersama, normalisasi pada kisi, dan wilayah kejadian dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Definisi dan Dua Syarat Wajib PMF Bersama</h3></summary>
@@ -364,7 +364,7 @@
   <p>Menutup Bab 2 dan menyiapkan ekstraksi baris/kolom pada Bab 3. Sumber: Ross (2019); Bertsekas &amp; Tsitsiklis (2008).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira P(a < X ≤ b, c < Y ≤ d) sama dengan F(b, d) − F(a, c) (lupa menambahkan kembali F(a, c) setelah mengurangkan dua persegi panjang).</p>
+  <p>Mengira P(a < X ≤ b, c < Y ≤ d) sama dengan F(b, d) − F(a, c) (rumus lengkapnya adalah P(a &lt; X ≤ b, c &lt; Y ≤ d) = F(b, d) − F(b, c) − F(a, d) + F(a, c)).</p>
 
   </details>
 
@@ -373,7 +373,7 @@
 <details>
 <summary><h2>Bab 3: Sebaran marjinal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 3 membahas <strong>Sebaran marjinal</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 3 (<em>Sebaran marjinal</em>) berfokus pada mengekstrak distribusi marjinal baris/kolom beserta informasi yang hilang saat memarjinalkan dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Mengekstrak PMF Marjinal p_X(x) dan p_Y(y)</h3></summary>
@@ -540,7 +540,7 @@
 <details>
 <summary><h2>Bab 4: Sebaran bersyarat dari tabel</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 4 membahas <strong>Sebaran bersyarat dari tabel</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 4 (<em>Sebaran bersyarat dari tabel</em>) berfokus pada membaca distribusi dan harapan bersyarat dari satu baris/kolom tabel dua arah sederhana dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Definisi PMF Bersyarat p_{X|Y}(x | y) dan p_{Y|X}(y | x)</h3></summary>
@@ -707,7 +707,7 @@
 <details>
 <summary><h2>Bab 5: Peubah saling bebas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 5 membahas <strong>Peubah saling bebas</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 5 (<em>Peubah saling bebas</em>) berfokus pada menguji kebebasan dua peubah melalui faktorisasi, uji cepat nol, dan tabel pembanding dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Definisi Kebebasan Dua Peubah Acak Diskrit</h3></summary>
@@ -874,7 +874,7 @@
 <details>
 <summary><h2>Bab 6: Harapan jumlah peubah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 6 membahas <strong>Harapan jumlah peubah</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 6 (<em>Harapan jumlah peubah</em>) berfokus pada membuktikan kelinieran harapan jumlah dan menerapkan LOTUS dua variabel dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Bukti Langsung E[X + Y] = E[X] + E[Y] dari Tabel Bersama</h3></summary>
@@ -1041,7 +1041,7 @@
 <details>
 <summary><h2>Bab 7: Harapan hasil kali peubah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 7 membahas <strong>Harapan hasil kali peubah</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 7 (<em>Harapan hasil kali peubah</em>) berfokus pada menghitung momen silang E[XY] dan memisahkan sifat bebas dari sekadar tak berkorelasi dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Menghitung E[XY] Langsung dari Tabel Bersama</h3></summary>
@@ -1208,7 +1208,7 @@
 <details>
 <summary><h2>Bab 8: Kovariansi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 8 membahas <strong>Kovariansi</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 8 (<em>Kovariansi</em>) berfokus pada merumuskan kovariansi, rumus cepat E[XY] − E[X]E[Y], satuan, serta contoh tandingan dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Definisi Kovariansi sebagai Rata-rata Produk Simpangan</h3></summary>
@@ -1375,7 +1375,7 @@
 <details>
 <summary><h2>Bab 9: Korelasi sebagai ukuran teori</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 9 membahas <strong>Korelasi sebagai ukuran teori</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 9 (<em>Korelasi sebagai ukuran teori</em>) berfokus pada menormalisasi kovariansi menjadi korelasi teoretis ρ beserta batas Cauchy-Schwarz [−1, 1] dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Definisi Koefisien Korelasi Pearson Teoretis ρ(X, Y)</h3></summary>
@@ -1542,7 +1542,7 @@
 <details>
 <summary><h2>Bab 10: Varian jumlah dua peubah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 10 membahas <strong>Varian jumlah dua peubah</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 10 (<em>Varian jumlah dua peubah</em>) berfokus pada menghitung varian jumlah, selisih, dan kombinasi linier dua peubah berkorelasi dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Rumus Umum Var(X + Y) = Var(X) + Var(Y) + 2 Cov(X, Y)</h3></summary>
@@ -1709,7 +1709,7 @@
 <details>
 <summary><h2>Bab 11: Sifat kovariansi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 11 membahas <strong>Sifat kovariansi</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 11 (<em>Sifat kovariansi</em>) berfokus pada menggunakan simetri, bilinieritas, dan matriks kovariansi 2×2 dalam penyederhanaan aljabar dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Simetri dan Identitas Diri Cov(X, X) = Var(X)</h3></summary>
@@ -1876,7 +1876,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum dua peubah</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 12 membahas <strong>Kesalahan umum dua peubah</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 12 (<em>Kesalahan umum dua peubah</em>) berfokus pada mencegah kekeliruan klasik dua variabel seperti Cov = 0 dianggap bebas atau salah tanda selisih dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Mengira Tabel Bermarjinal Sama Pasti Identik</h3></summary>
@@ -2043,7 +2043,7 @@
 <details>
 <summary><h2>Bab 13: Latihan tabel bersama</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 13 membahas <strong>Latihan tabel bersama</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 13 (<em>Latihan tabel bersama</em>) berfokus pada melatih normalisasi, marjinal, bersyarat, kebebasan, dan domain segitiga pada tabel bersama dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Latihan Dasar: Normalisasi dan Ekstraksi Marjinal</h3></summary>
@@ -2210,7 +2210,7 @@
 <details>
 <summary><h2>Bab 14: Latihan kovariansi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 14 membahas <strong>Latihan kovariansi</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 14 (<em>Latihan kovariansi</em>) berfokus pada mengasah perhitungan kovariansi, korelasi, bilinieritas, proyeksi, dan contoh tandingan dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Latihan Paket Lengkap: Cov, ρ, dan Var(X + Y)</h3></summary>
@@ -2350,16 +2350,16 @@
   <p>Memverifikasi Cov(X, Y) = 0 sekaligus membuktikan ketergantungan pada satu tabel simetris 3×2.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Support berbentuk huruf V: (−1, 1), (0, 0), (1, 1) berpeluang 1/3 masing-masing.</p>
+  <p>Support berbentuk belah ketupat/lingkaran satuan: {(−1, 0), (1, 0), (0, −1), (0, 1)} berpeluang 1/4 masing-masing.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>E[X] = 0, E[XY] = (−1 + 0 + 1)/3 = 0 ⇒ Cov = 0; namun p(0, 1) = 0 ≠ p_X(0)p_Y(1).</p>
+  <p>E[X] = 0, E[Y] = 0, dan pada keempat titik X·Y = 0 ⇒ Cov = 0; namun p(1, 1) = 0 ≠ p_X(1)p_Y(1) = 1/16.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung E[X], E[Y], dan E[XY] untuk membuktikan Cov = 0; tunjukkan satu sel bernilai 0 yang melanggar p_X·p_Y.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terbimbing: jika diketahui X = 0, maka Y pasti 0 (peluang 1); jika X = ±1, maka Y pasti 1. Hubungan deterministik penuh Y = X² tetap memberi ρ = 0! Latihan mandiri: ulangi pembuktian yang sama pada bobot peluang [0,25; 0,50; 0,25].</p>
+  <p>Contoh terbimbing: pada pola belah ketupat {(−1,0), (1,0), (0,−1), (0,1)}, setiap titik memenuhi X² + Y² = 1 sehingga jika diketahui X = ±1 maka Y pasti 0, namun E[XY] = 0 dan Cov = 0! Latihan mandiri: ulangi pembuktian dengan bobot simetris [(0,1); (0,1); (0,4); (0,4)] pada keempat titik tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menutup Bab 14 sebelum soal cerita dua mesin Bab 15.</p>
@@ -2368,7 +2368,7 @@
   <p>Menegaskan kembali Bab 8D dan Bab 12B. Sumber: Ross (2019); Bertsekas &amp; Tsitsiklis (2008).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira bobot tak merata [0,25; 0,50; 0,25] merusak hasil Cov = 0 (tetap 0 selama simetris di sekitar 0!).</p>
+  <p>Mengira hubungan kuadratik seperti X² + Y² = 1 pasti menghasilkan korelasi linier tak nol.</p>
 
   </details>
 
@@ -2377,7 +2377,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita dua mesin produksi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 15 membahas <strong>Soal cerita dua mesin produksi</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 15 (<em>Soal cerita dua mesin produksi</em>) berfokus pada menerapkan Var(A ± B) dan diversifikasi korelasi pada studi dua mesin produksi dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Deskripsi Kasus: Dua Mesin Bekerja Bersama</h3></summary>
@@ -2439,7 +2439,7 @@
   <p>Menunjukkan nilai nyata rumus Var(X − Y) Bab 10B. Sumber: Bertsekas &amp; Tsitsiklis (2008); Ross (2019).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Bingung mengapa korelasi positif memperburuk risiko total (A+B) namun memperbaik stabilitas selisih (A−B).</p>
+  <p>Bingung mengapa korelasi positif memperburuk risiko total (A+B) namun memperbaiki stabilitas selisih (A−B).</p>
 
   </details>
 
@@ -2544,7 +2544,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir arah hubungan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 16 membahas <strong>Menaksir arah hubungan</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 16 (<em>Menaksir arah hubungan</em>) berfokus pada menaksir arah serta kekuatan hubungan dari pola diagonal, rata-rata bersyarat, dan tabel 2×2 dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Membaca Arah Hubungan dari Pola Diagonal Tabel</h3></summary>
@@ -2661,7 +2661,7 @@
   <p>Pada tabel 2×2 biner, cukup hitung determinan a·d − b·c untuk langsung mengetahui tanda dan besar kovariansi!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada tabel 2×2 [[0,40, 0,10], [0,20, 0,30]], diperoleh ad − bc = 0,12 − 0,02 = +0,10 (positif!). Karena marjinal keduanya [0,5; 0,5], SD keduanya 0,5 sehingga ρ = 0,10 / 0,25 = +0,40! Latihan: cek rumus ad − bc pada tabel independen [[0,24, 0,16], [0,36, 0,24]].</p>
+  <p>Contoh: pada tabel 2×2 [[0,40, 0,10], [0,20, 0,30]], diperoleh ad − bc = 0,12 − 0,02 = +0,10 (positif!). Marjinal baris X adalah [0,50; 0,50] (SD(X) = 0,50) sedangkan marjinal kolom Y adalah [0,60; 0,40] (SD(Y) = √0,24 ≈ 0,4899), sehingga ρ = 0,10 / (0,50 × √0,24) ≈ +0,4082! Latihan: cek rumus ad − bc pada tabel independen [[0,24, 0,16], [0,36, 0,24]].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Trik determinan super bersih khusus untuk tabel 2×2 biner {0, 1}².</p>
@@ -2711,7 +2711,7 @@
 <details>
 <summary><h2>Bab 17: Tabel bersama lengkap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 17 membahas <strong>Tabel bersama lengkap</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 17 (<em>Tabel bersama lengkap</em>) berfokus pada menyajikan templat lembar kerja tabel bersama lengkap, aturan aljabar, dan daftar periksa dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Anatomi Tabel Bersama Lengkap (Sel, Marjinal, Momen)</h3></summary>
@@ -2878,7 +2878,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus sebaran dua jenis kerusakan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab 18 membahas <strong>Kajian kasus sebaran dua jenis kerusakan</strong> dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em> (Bidang 01. Matematika, cabang 10. Probabilitas, rumpun 02. Variabel Acak Diskrit) dengan penekanan pada tabel dua arah, marjinal, bersyarat, uji kebebasan, kovariansi, korelasi, dan varian jumlah dua peubah beserta contoh numerik terhitung.</p>
+<p><em>Konteks bab:</em> Bab 18 (<em>Kajian kasus sebaran dua jenis kerusakan</em>) berfokus pada mengintegrasikan seluruh analisis pada kajian kasus kerusakan ringan dan berat di pabrik kemasan dalam buku <em>Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan</em>.</p>
 
   <details>
   <summary><h3>A. Profil Kerusakan Ringan (X) dan Berat (Y) di Pabrik Kemasan</h3></summary>
