@@ -156,6 +156,7 @@
     <li>Bandingkan dengan ANOVA dua arah (≥ 2 faktor, Buku 26)</li>
     <li>Bandingkan dengan Kruskal–Wallis (data ordinal/sangat miring, Buku 30)</li>
     <li>Bandingkan dengan uji χ² kontingensi (respons kategorik, Buku 28)</li>
+    <li>Rujukan: Montgomery (2012), Bab 3</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>ANOVA satu arah juga dikenal sebagai One-Way Analysis of Variance atau F-test untuk rancangan acak lengkap (CRD) (Montgomery, 2012).</p>
@@ -196,7 +197,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung Ȳ_·· dan setiap Ȳ_i·. 2) Untuk titik Y_ij, hitung selisih total d_tot = Y_ij − Ȳ_··. 3) Hitung d_antar = Ȳ_i· − Ȳ_·· dan d_dalam = Y_ij − Ȳ_i·. 4) Verifikasi d_tot = d_antar + d_dalam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A (Ȳ_·· = 16,33, Ȳ₁ = 14,00), observasi pertama Y₁₁ = 12 memiliki simpangan total 12 − 16 = −4 menit. Terpecah menjadi komponen antar-kelompok (14 − 16 = −2) dan komponen dalam-kelompok (12 − 14 = −2), tepat −2 + (−2) = −4. Latihan: Uraikan titik Y₂₃ = 19 pada Dataset A.</p>
+  <p>Contoh: Pada Dataset A (Ȳ_·· = 16,33, Ȳ₁ = 14,00), observasi pertama Y₁₁ = 12 memiliki simpangan total 12 − 16,33 = −4,33 menit. Terpecah menjadi komponen antar-kelompok (14 − 16,33 = −2,33) dan komponen dalam-kelompok (12 − 14 = −2,00), tepat −2,33 + (−2,00) = −4,33. Latihan: Uraikan titik Y₂₃ = 19 pada Dataset A.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya membahas dekomposisi untuk satu faktor tetap; dekomposisi interaksi dibahas di Buku 26.</p>
   <h4>Keterkaitan</h4>
@@ -280,7 +281,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Kuadratkan ruas kanan identitas dekomposisi. 2) Terapkan operator penjumlahan ganda Σ_i Σ_j. 3) Keluarkan faktor konstan (Ȳ_i· − Ȳ_··) dari penjumlahan j. 4) Tunjukkan faktor Σ_j(Y_ij − Ȳ_i·) = 0 sehingga suku silang lenyap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A, kita dapat memverifikasi secara numerik bahwa suku silang pada kelompok 1 adalah 2×(14−16)×[(12−14)+(14−14)+(15−14)+(13−14)+(16−14)] = −4×0 = 0. Latihan: Buktikan apakah identitas tetap berlaku bila ukuran sampel n_i tidak sama.</p>
+  <p>Contoh: Pada Dataset A, kita dapat memverifikasi secara numerik bahwa suku silang pada kelompok 1 adalah 2×(14−16,33)×[(12−14)+(14−14)+(15−14)+(13−14)+(16−14)] = −4,67×0 = 0. Latihan: Buktikan apakah identitas tetap berlaku bila ukuran sampel n_i tidak sama.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembuktian disajikan dalam notasi sigma aljabar; bukti ruang vektor proyeksi ortogonal dirujuk ke buku model linier.</p>
   <h4>Keterkaitan</h4>
@@ -342,7 +343,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung N dan jumlah total T. 2) Hitung FK = T²/N. 3) Jumlahkan kuadrat tiap observasi ΣY_ij². 4) Kurangi dengan FK (atau gunakan selisih langsung Σ(Y_ij − Ȳ_··)²).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A (N = 15, T = 240, Ȳ_·· = 16), ΣY_ij² = 3.934 dan FK = 240²/15 = 3.840, sehingga SST = 3.934 − 3.840 = 93,33. Verifikasi deviasi: tepat 93,33. Latihan: Hitung SST untuk dua himpunan data kecil yang digeser +1000 satuan dan amati kestabilannya.</p>
+  <p>Contoh: Pada Dataset A (N = 15, T = 245, Ȳ_·· = 16,33), ΣY_ij² = 4.095 dan FK = 245²/15 = 4.001,67, sehingga SST = 4.095 − 4.001,67 = 93,33. Verifikasi deviasi: tepat 93,33. Latihan: Hitung SST untuk dua himpunan data kecil yang digeser +1000 satuan dan amati kestabilannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada satu faktor; pemisahan blok/faktor kedua dibahas di Buku 26.</p>
   <h4>Keterkaitan</h4>
@@ -370,7 +371,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung total kelompok T_i atau rata-rata Ȳ_i·. 2) Kuadratkan (Ȳ_i· − Ȳ_··) dan kalikan n_i (atau hitung T_i²/n_i). 3) Jumlahkan seluruh k kelompok.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A (n = 5, Ȳ_·· = 16), rata-rata kelompok adalah 14, 19, dan 16. Maka SSB = 5×[(14−16)² + (19−16)² + (16−16)²] = 5×(4+9+0) = 63,33. Cek komputasi: (70²+95²+80²)/5 − 3.840 = 3.905 − 3.840 = 65,00. Latihan: Ulangi jika kelompok 2 hanya memiliki n₂ = 3 dengan total T₂ = 57.</p>
+  <p>Contoh: Pada Dataset A (n = 5, Ȳ_·· = 16,33), rata-rata kelompok adalah 14, 19, dan 16. Maka SSB = 5×[(14−16,33)² + (19−16,33)² + (16−16,33)²] = 5×(5,444+7,111+0,111) = 63,33. Cek komputasi: (70²+95²+80²)/5 − 4.001,67 = 4.065,00 − 4.001,67 = 63,33. Latihan: Ulangi jika kelompok 2 hanya memiliki n₂ = 3 dengan total T₂ = 57.</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk perhitungan faktor ganda dengan desain tak seimbang (Tipe I/II/III SS), rujuk Buku 26.</p>
   <h4>Keterkaitan</h4>
@@ -398,7 +399,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung Σ(Y_ij − Ȳ_i·)² untuk tiap kelompok secara terpisah. 2) Jumlahkan seluruh kelompok untuk memperoleh SSW. 3) Verifikasi bahwa SSB + SSW sama persis dengan SST.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A, simpangan kuadrat tiap kelompok adalah 10, 10, dan 10 (karena setiap kelompok berbentuk 14.0 ± 0, ±1, ±2 → 0+1+1+4+4 = 10). Maka SSW = 10 + 10 + 10 = 30,00. Verifikasi: SSB + SSW = 65 + 30 = 95 = SST. Latihan: Hitung SSW untuk satu kelompok berisi data [4, 7, 9, 12].</p>
+  <p>Contoh: Pada Dataset A, simpangan kuadrat tiap kelompok adalah 10, 10, dan 10 (karena setiap kelompok berbentuk 14.0 ± 0, ±1, ±2 → 0+1+1+4+4 = 10). Maka SSW = 10 + 10 + 10 = 30,00. Verifikasi: SSB + SSW = 63,33 + 30,00 = 93,33 = SST. Latihan: Hitung SSW untuk satu kelompok berisi data [4, 7, 9, 12].</p>
   <h4>Batas Cakupan</h4>
   <p>Dalam buku ini SSW mengasumsikan seluruh galat murni berasal dari variasi acak tanpa pemblokan.</p>
   <h4>Keterkaitan</h4>
@@ -656,7 +657,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Ambil nilai SSB dan df_antar = k − 1. 2) Hitung MSB = SSB / (k − 1). 3) Catat satuan kuadratnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A (SSB = 63,33, df₁ = 2), maka MSB = 65 / 2 = 31,67 menit². Nilai ini memuat taksiran ragam acak sekaligus sinyal perbedaan waktu antar-metode. Latihan: Hitung MSB bila k = 4 dan SSB = 180.</p>
+  <p>Contoh: Pada Dataset A (SSB = 63,33, df₁ = 2), maka MSB = 63,33 / 2 = 31,67 menit². Nilai ini memuat taksiran ragam acak sekaligus sinyal perbedaan waktu antar-metode. Latihan: Hitung MSB bila k = 4 dan SSB = 180.</p>
   <h4>Batas Cakupan</h4>
   <p>MSB sendiri tidak memberi kesimpulan signifikansi sebelum dibandingkan terhadap MSW.</p>
   <h4>Keterkaitan</h4>
@@ -711,7 +712,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Verifikasi SST = SSB + SSW terlebih dahulu. 2) Jika menghitung MST, gunakan SST/(N−1), bukan MSB + MSW. 3) Gunakan nilai MST untuk menaksir simpangan baku total seluruh populasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A, MSB = 32,50 dan MSW = 2,50 (jumlahnya 35,00), tetapi MST = SST/df_total = 95/14 = 6,667. Cek rata-rata tertimbang: (2×32,50 + 12×2,50)/14 = (65+30)/14 = 6,786. Latihan: Hitung MST untuk k=4, N=20, MSB=40, MSW=5.</p>
+  <p>Contoh: Pada Dataset A, MSB = 31,67 dan MSW = 2,50 (jumlahnya 34,17), tetapi MST = SST/df_total = 93,33/14 = 6,667. Cek rata-rata tertimbang: (2×31,67 + 12×2,50)/14 = (63,33+30,00)/14 = 93,33/14 = 6,667. Latihan: Hitung MST untuk k=4, N=20, MSB=40, MSW=5.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berfungsi sebagai konfirmasi aljabar dan pembacaan output perangkat lunak.</p>
   <h4>Keterkaitan</h4>
@@ -773,7 +774,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pastikan MSB dan MSW sudah dihitung dengan benar. 2) Bagi MSB oleh MSW. 3) Catat df₁ = k − 1 (pembilang) dan df₂ = N − k (penyebut).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A (MSB = 31,67, MSW = 2,50), maka F = 32,50 / 2,50 = 12,67 dengan df = (2, 12). Latihan: Hitung F dan tulis notasi derajat bebasnya bila SSB = 90, SSW = 120, k = 4, N = 24.</p>
+  <p>Contoh: Pada Dataset A (MSB = 31,67, MSW = 2,50), maka F = 31,67 / 2,50 = 12,67 dengan df = (2, 12). Latihan: Hitung F dan tulis notasi derajat bebasnya bila SSB = 90, SSW = 120, k = 4, N = 24.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan berfokus pada distribusi F sentral (di bawah H₀); distribusi F non-sentral dirujuk untuk analisis daya.</p>
   <h4>Keterkaitan</h4>
@@ -885,7 +886,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung η² = SSB/SST. 2) Hitung pembilang terkoreksi SSB − (k−1)·MSW; jika negatif tetapkan ω² = 0. 3) Bagi dengan SST + MSW untuk memperoleh ω².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Dataset A (SSB = 65, SST = 95, df₁ = 2, MSW = 2,50): η² = 65/95 = 0,679 (68,4%), sedangkan ω² = (65 − 2×2,50)/(95 + 2,50) = 60/97,5 = 0,609 (61,5%) — keduanya menunjukkan efek sangat besar. Latihan: Hitung η² dan ω² pada data dengan F = 0,80 (SSB < df₁·MSW).</p>
+  <p>Contoh: Pada Dataset A (SSB = 63,33, SST = 93,33, df₁ = 2, MSW = 2,50): η² = 63,33/93,33 = 0,679 (67,9%), sedangkan ω² = (63,33 − 2×2,50)/(93,33 + 2,50) = 58,33/95,83 = 0,609 (60,9%) — keduanya menunjukkan efek sangat besar. Latihan: Hitung η² dan ω² pada data dengan F = 0,80 (SSB < df₁·MSW).</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk ANOVA multi-faktor gunakan partial η² / generalized η² yang dibahas di Buku 26.</p>
   <h4>Keterkaitan</h4>
@@ -919,7 +920,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis tiga baris sumber ragam. 2) Isi SS dan df lalu verifikasi penjumlahannya ke baris Total. 3) Hitung MS = SS/df untuk baris 1 dan 2. 4) Hitung F = MSB/MSW dan nilai p pada baris 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tabel ANOVA Dataset A: Antarkelompok (SS = 65,00; df = 2; MS = 32,50; F = 12,67; p = 0,0011), Dalam Kelompok (SS = 30,00; df = 12; MS = 2,50), Total (SS = 95,00; df = 14). Latihan: Susun tabel rapi untuk Dataset B dari data mentah.</p>
+  <p>Contoh: Tabel ANOVA Dataset A: Antarkelompok (SS = 63,33; df = 2; MS = 31,67; F = 12,67; p = 0,0011), Dalam Kelompok (SS = 30,00; df = 12; MS = 2,50), Total (SS = 93,33; df = 14). Latihan: Susun tabel rapi untuk Dataset B dari data mentah.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada keluaran satu arah klasik; tabel ANOVA Welch hanya menampilkan F, df₁, df₂ pecahan, dan nilai p.</p>
   <h4>Keterkaitan</h4>
@@ -975,7 +976,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Cari baris faktor perlakuan dan baris sisaan/error. 2) Pastikan kolom F dihitung dari rasio MS baris pertama terhadap baris kedua. 3) Salin nilai p eksak, atau tulis p < 0,001 bila terpotong 0,000.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada Excel Data Analysis, baris 'Between Groups' memuat SS = 65, df = 2, MS = 32,5, F = 12,67, P-value = 0,0011, F crit = 3,885; pada R `aov()`, baris yang sama berlabel nama variabel faktor dan baris kedua berlabel 'Residuals'. Latihan: Padankan satu screenshot output SPSS ke format pelaporan APA.</p>
+  <p>Contoh: Pada Excel Data Analysis, baris 'Between Groups' memuat SS = 63,33, df = 2, MS = 31,67, F = 12,67, P-value = 0,0011, F crit = 3,885; pada R `aov()`, baris yang sama berlabel nama variabel faktor dan baris kedua berlabel 'Residuals'. Latihan: Padankan satu screenshot output SPSS ke format pelaporan APA.</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada pembacaan keluaran standar, bukan tutorial pemrograman baris per baris.</p>
   <h4>Keterkaitan</h4>
@@ -1988,7 +1989,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung SSB dan SSW. 2) Pastikan SSB + SSW = SST. 3) Hitung MSB, MSW, dan F. 4) Bandingkan dengan F kritis tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpecahkan: SSB = 299,00, SSW = 32,00, SST = 331,00. MSB = 99,67, MSW = 2,67, sehingga F(3, 12) = 37,38, p = 0,0000 (< 0,0001; tolak H₀). Ukuran efek η² = 0,903. Latihan mandiri: Hitung ω² untuk Dataset C.</p>
+  <p>Contoh terpecahkan: SSB = 299,00, SSW = 32,00, SST = 331,00. MSB = 99,67, MSW = 2,67, sehingga F(3, 12) = 37,38, p < 0,0001 (tolak H₀). Ukuran efek η² = 0,903. Latihan mandiri: Hitung ω² untuk Dataset C.</p>
   <h4>Batas Cakupan</h4>
   <p>Asumsi homogenitas terpenuhi penuh karena keempat s_i identik.</p>
   <h4>Keterkaitan</h4>
@@ -2568,7 +2569,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung SSB = 5·Σ(Ȳ_i − 27,25)² dan SSW = 4 × 10 = 40,00. 2) Bagi dengan df₁ = 3 dan df₂ = 16. 3) Evaluasi F = MSB/MSW serta η² dan ω².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kasus: Tabel ANOVA memberi F(3, 16) = 43,17, p = 0,0000 (< 0,0001; tolak H₀). Ukuran efek sangat besar: η² = 323,75/363,75 = 0,890 (89,0%) dan ω² = 0,863 (86,4%). Latihan: Hitung ulang SST memakai rumus faktor koreksi FK = T²/20.</p>
+  <p>Contoh kasus: Tabel ANOVA memberi F(3, 16) = 43,17, p < 0,0001 (tolak H₀). Ukuran efek sangat besar: η² = 323,75/363,75 = 0,890 (89,0%) dan ω² = 0,863 (86,4%). Latihan: Hitung ulang SST memakai rumus faktor koreksi FK = T²/20.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada skala panen kontinu (kg/petak).</p>
   <h4>Keterkaitan</h4>
@@ -2695,6 +2696,7 @@
   <li>Brown, M. B., &amp; Forsythe, A. B. (1974). Robust tests for the equality of variances. <em>Journal of the American Statistical Association</em>, 69(346), 364–367.</li>
   <li>Casella, G., &amp; Berger, R. L. (2002). <em>Statistical Inference</em> (ed. ke-2). Duxbury Press.</li>
   <li>Cohen, J. (1988). <em>Statistical Power Analysis for the Behavioral Sciences</em> (ed. ke-2). Lawrence Erlbaum Associates.</li>
+  <li>Faul, F., Erdfelder, E., Lang, A.-G., &amp; Buchner, A. (2007). G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. <em>Behavior Research Methods</em>, 39(2), 175–191.</li>
   <li>Fisher, R. A. (1925). <em>Statistical Methods for Research Workers</em>. Oliver and Boyd.</li>
   <li>Games, P. A., &amp; Howell, J. F. (1976). Pairwise multiple comparison procedures with unequal N's and/or variances: A Monte Carlo study. <em>Journal of Educational Statistics</em>, 1(2), 113–125.</li>
   <li>Hogg, R. V., McKean, J. W., &amp; Craig, A. T. (2019). <em>Introduction to Mathematical Statistics</em> (ed. ke-8). Pearson.</li>
