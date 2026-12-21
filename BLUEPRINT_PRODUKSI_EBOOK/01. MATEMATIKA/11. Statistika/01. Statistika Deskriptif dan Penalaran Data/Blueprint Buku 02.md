@@ -1718,7 +1718,7 @@
   <p>Hitung Q_1 dan Q_3 dengan konvensi konsisten, lalu bagi selisihnya dengan jumlahnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Data gaji karyawan (Bab 2D): dengan Q_1 = 5,90 dan Q_3 = 7,25, diperoleh QCD = (1,35)/(13,15) = 0,1027 (≈ 10,3%). Bandingkan dengan CV biasa s/x̄ = 7,43/8,58 = 86,6% yang membengkak tajam karena satu gaji Rp32 juta! Latihan: hitung QCD untuk data [10, 12, 14, 16, 18, 120].</p>
+  <p>Data gaji karyawan (Bab 18A, n = 12): dengan Q_1 = 5,90 dan Q_3 = 7,25, diperoleh QCD = (1,35)/(13,15) = 0,1027 (≈ 10,3%). Bandingkan dengan CV biasa s/x̄ = 7,43/8,58 = 86,6% yang membengkak tajam karena satu gaji Rp32 juta! Latihan: hitung QCD untuk data [10, 12, 14, 16, 18, 120].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Khusus data nonnegatif yang membutuhkan pembanding relatif tahan pencilan.</p>
@@ -2152,7 +2152,7 @@
   <p>Gunakan python/kalkulator untuk memastikan ketepatan akar kuadrat dan kuartil sebelum membandingkan persentase.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Data awal [10, 12, 13, 14, 15, 16] (n = 6): x̄ = 13,33, Me = 13,5, s = 2,16. Jika masuk nilai 34 (n = 7): x̄ = 16,29 (+22,2%), Me = 14,0 (+3,7%), s = 8,06 (+272,9%). Latihan: hitung perubahan IQR pada kedua kondisi tersebut.</p>
+  <p>Data awal [10, 12, 13, 14, 15, 16] (n = 6): x̄ = 13,33, Me = 13,5, s = 2,16. Jika masuk nilai 34 (n = 7): x̄ = 16,29 (+22,1%), Me = 14,0 (+3,7%), s = 8,06 (+272,9%). Latihan: hitung perubahan IQR pada kedua kondisi tersebut.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Latihan satu variabel tanpa uji pencilan Grubbs formal.</p>
