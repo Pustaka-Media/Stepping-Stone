@@ -1,6396 +1,1353 @@
 <h1>Simulasi: Cloth, Hair, dan Rigid Body</h1>
-
 <h2>Daftar Bab Buku 09</h2>
-
-<p><strong>Batas Cakupan:</strong> Simulasi (cloth, hair, rigid body, soft body; particle system; fluid: SPH); aplikasi (film, game, iklan); aplikasi industri. TIDAK membahas animasi karakter (dibahas di Buku 08)</p>
-
+<p><strong>Batas Cakupan:</strong> Simulasi fisika animasi 3D (sistem massa-pegas, PBD/XPBD, cloth, hair/fur dynamics, rigid body, destruksi Voronoi, soft body, sistem partikel, pengantar fluida SPH, kopling multi-fisika, serta caching Alembic/OpenVDB/USD untuk film, game, dan iklan). Prasyarat: rigging/skinning dasar (Buku 07) dan animasi karakter/wajah (Buku 08). Di luar cakupan: mocap/retargeting (Buku 10) dan lighting/rendering (Buku 11).</p>
 <details>
-<summary><h2>Bab 1: Peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini; Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan peta dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok kedudukan bahasan buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pemetaan UV menentukan letak tekstur pada model, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok kegagalan model peta pada subbab ini</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body dengan pakem tweening menginterpolasi gerak antar keyframe; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai peta dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pemetaan UV menentukan letak tekstur pada model); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam peta dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi industri". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: simulasi: Cloth, Hair, dan Rigid Body dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 1: Peta Cakupan dan Arsitektur Simulasi 3D</h2></summary>
+<p><strong>Catatan:</strong> Menetapkan batas cakupan Buku 09 terhadap Buku 07–08 dan 10–11, spektrum kebutuhan film/game/iklan, serta tata kelola pipeline simulasi.</p>
+<details>
+<summary><h3>A. Posisi Buku 09 dalam Alur Produksi Animasi 3D</h3></summary>
+<p><strong>Catatan:</strong> Pemetaan batas antara simulasi fisika dengan rigging dasar, animasi karakter, mocap, dan rendering.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memetakan batas kerja simulasi cloth, hair, rigid/soft body, partikel, dan pengantar fluida SPH agar terpisah tegas dari disiplin lain.</p>
+<h4>Poin bahasan</h4><ul><li>Simulasi fisika menerima geometri animasi dari rigging (Buku 07) serta karakter/akting (Buku 08), lalu memasok cache siap render (Buku 11).</li><li>Perubahan pada mesh dasar atau FPS mengharuskan simulasi di-rebake agar tidak terjadi desinkronisasi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Urutan pipeline: Rigging (Buku 07) → Animasi/Mocap (Buku 08/10) → Simulasi (Buku 09) → Lighting/Rendering (Buku 11).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan jenis keluaran per departemen: mesh animasi (<code>.abc</code>/<code>.usd</code>) ke departemen CFX, lalu cache final kembali ke lookdev/lighting.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Klip berdurasi <code>10 s</code> pada <code>24 FPS</code> memerlukan <code>240 frame</code> simulasi aktif ditambah <code>24 frame</code> pre-roll sehingga total evaluasi solver adalah <code>264 frame</code>. Latihan: Hitung total frame evaluasi untuk shot <code>15 s</code> pada <code>30 FPS</code> dengan pre-roll <code>1,5 s</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Posisi Buku 09 dalam Alur Produksi Animasi 3D' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Meneruskan geometri karakter/lingkungan dari rigging dasar (Buku 07) dan animasi karakter (Buku 08) menuju alur simulasi fisika. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Jangan membongkar skinning karakter (Buku 07) atau pengaturan shader/ray tracing (Buku 11) pada tahap CFX.</p>
 </details>
-
 <details>
-<summary><h2>Bab 2: Model teoretis untuk aplikasi industri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui penerapan aplikasi industri pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi industri; Sejarah singkat pemahaman tentang aplikasi industri; Perbandingan dengan pendekatan lain dalam aplikasi industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi industri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Penerapan aplikasi industri pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian model teoretis untuk aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi industri pada kasus nyata dalam model teoretis untuk aplikasi industri</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi industri. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi industri. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dua belas prinsip animasi membuat gerak meyakinkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian model teoretis untuk aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam model teoretis untuk aplikasi industri</li>
-    <li>Pokok kegagalan model aplikasi industri pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi industri. Ruang subbab sebelumnya ("Penerapan aplikasi industri pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi industri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian model teoretis untuk aplikasi industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri dalam model teoretis untuk aplikasi industri</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi industri. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi industri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Perbandingan dengan pendekatan lain dalam aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian model teoretis untuk aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi industri dalam model teoretis untuk aplikasi industri</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi industri diambil kasus yang memuat aplikasi industri, lalu aplikasi industri dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini model teoretis untuk aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi industri dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian model teoretis untuk aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri dalam model teoretis untuk aplikasi industri</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi industri diambil kasus yang memuat aplikasi industri, lalu aplikasi industri dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi industri. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi industri untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang aplikasi industri". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi industri dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>B. Spektrum Real-Time Game vs Simulasi Offline Film</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan anggaran waktu komputasi per frame antara game interaktif dan produksi film/iklan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan target latensi, akurasi numerik, dan anggaran memori antara simulasi game (60 FPS) dan film offline (24 FPS).</p>
+<h4>Poin bahasan</h4><ul><li>Game membatasi anggaran fisika sekitar 1–4 ms per frame pada CPU/GPU sehingga mengandalkan PBD/XPBD atau proxy ringan.</li><li>Film dan iklan memprioritaskan kualitas lipatan dan kolisi presisi meskipun satu frame memerlukan detik hingga menit.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Anggaran waktu per frame: <code>T_frame = 1000 / FPS</code> (ms). Pada 60 FPS, <code>T_frame ≈ 16,67 ms</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih solver berdasarkan rasio anggaran fisika terhadap <code>T_frame</code> (mis. 15% untuk fisika pada game = <code>2,5 ms</code>).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika satu frame film berdurasi <code>12 s</code> untuk simulasi kain <code>50.000</code> segitiga pada <code>240 frame</code>, total waktu bake adalah <code>2.880 s = 48 menit</code>. Latihan: Hitung waktu bake total untuk <code>180 frame</code> dengan rata-rata <code>8,5 s/frame</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Spektrum Real-Time Game vs Simulasi Offline Film' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Meneruskan geometri karakter/lingkungan dari rigging dasar (Buku 07) dan animasi karakter (Buku 08) menuju alur simulasi fisika. Sumber: Macklin et al. (2016), XPBD; Unreal Engine Chaos Physics Documentation.</p>
+<h4>Kesalahan umum</h4><p>Hindari memakai parameter offline beriterasi tinggi langsung di engine game tanpa reduksi mesh kolisi.</p>
 </details>
-
 <details>
-<summary><h2>Bab 3: Batas keabsahan uraian tentang aplikasi industri</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi industri; Mekanisme aplikasi industri langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi industri; Salah tafsir yang lazim mengenai aplikasi industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan batas keabsahan uraian tentang aplikasi industri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam batas keabsahan uraian tentang aplikasi industri</li>
-    <li>Pokok hubungan dasar aplikasi industri pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi industri langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang aplikasi industri. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi industri langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam batas keabsahan uraian tentang aplikasi industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem graph editor menyetel kurva interpolasi antar bingkai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aplikasi industri langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi industri langkah demi langkah dalam batas keabsahan uraian tentang aplikasi industri</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi industri diambil kasus yang memuat aplikasi industri, lalu aplikasi industri dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi industri. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi industri dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri, kekeliruan khas pembaca adalah tertukar antara aplikasi industri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam batas keabsahan uraian tentang aplikasi industri</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi industri pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi industri. Ruang subbab sebelumnya ("Mekanisme aplikasi industri langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi industri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi industri. Pada akhir subbab, pembaca sanggup membedakan aplikasi industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang aplikasi industri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi industri dalam batas keabsahan uraian tentang aplikasi industri</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang aplikasi industri. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi industri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi industri dalam batas keabsahan uraian tentang aplikasi industri</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem dua belas prinsip animasi membuat gerak meyakinkan diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi industri. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi industri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian batas keabsahan uraian tentang aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi industri dalam batas keabsahan uraian tentang aplikasi industri</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — aplikasi industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang aplikasi industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang aplikasi industri diambil kasus yang memuat aplikasi industri, lalu aplikasi industri dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini batas keabsahan uraian tentang aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang aplikasi industri untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi (film, game, iklan)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang aplikasi industri dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri, kekeliruan khas pembaca adalah tertukar antara aplikasi industri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h3>C. Sistem Satuan, Skala Dunia, dan Gravitasi</h3></summary>
+<p><strong>Catatan:</strong> Standarisasi skala meter, kilogram, dan detik (SI) agar konstanta fisika bekerja konsisten.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyeragamkan satuan panjang, massa, dan waktu antar aplikasi DCC dan game engine agar respons simulasi realistis.</p>
+<h4>Poin bahasan</h4><ul><li>Perbedaan skala 10× atau 100× (cm vs m) mengubah kelengkungan kain, kecepatan jatuh, dan kekakuan pegas secara drastis.</li><li>Gravitasi standar bumi ditetapkan <code>g = 9,81 m/s²</code> ke arah sumbu vertikal negatif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jarak jatuh bebas: <code>y = 0,5 × g × t²</code> (m). Pada skala <code>1 unit = 1 cm</code>, nilai gravitasi numerik menjadi <code>981 unit/s²</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu terapkan transformasi skala (<code>scale = 1,1,1</code>) pada collider dan mesh simulasi sebelum memulai solve.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah batu yang jatuh bebas selama <code>t = 1,2 s</code> menempuh <code>0,5 × 9,81 × 1,44 = 7,0632 m</code>. Latihan: Hitung jarak jatuh bebas pada <code>t = 0,8 s</code> dengan <code>g = 9,81 m/s²</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Sistem Satuan, Skala Dunia, dan Gravitasi' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Meneruskan geometri karakter/lingkungan dari rigging dasar (Buku 07) dan animasi karakter (Buku 08) menuju alur simulasi fisika. Sumber: Erleben et al. (2005), Physics-Based Animation; Blender Manual (Physics Units).</p>
+<h4>Kesalahan umum</h4><p>Jangan mengubah nilai gravitasi menjadi <code>-30</code> untuk menutupi kesalahan skala karakter 3× terlalu besar.</p>
 </details>
-
 <details>
-<summary><h2>Bab 4: Salah tafsir yang lazim tentang aplikasi (film, game, iklan)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung aplikasi (film, game, iklan); Penerapan aplikasi (film, game, iklan) pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi (film, game, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang aplikasi (film, game, iklan) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (film dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (film, game, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (film, game, iklan) diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (film, game, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (film dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada aplikasi (film, game, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (film, game, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi (film, game, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (film, game, iklan) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi (film, game, iklan). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (film, game, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (film pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem dua belas prinsip animasi membuat gerak meyakinkan diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi (film, game, iklan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (film, game, iklan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi (film, game, iklan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (film dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (film, game, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (film, game, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (film dan game, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (film, game, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (film tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan)</li>
-    <li>Pokok kegagalan model aplikasi (film pada subbab ini</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (film; game; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi (film, game, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Penerapan aplikasi (film, game, iklan) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (film, game, iklan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (film, game, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (film tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (film dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (film, game, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (film, game, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (film dan game, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (film, game, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (film tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (film dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (film; game; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi (film, game, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini salah tafsir yang lazim tentang aplikasi (film, game, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (film, game, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi (film, game, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (film dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi (film, game, iklan) untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada aplikasi (film, game, iklan)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang aplikasi (film, game, iklan) dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>D. Konvensi Timestep, Substep, dan Pre-Roll</h3></summary>
+<p><strong>Catatan:</strong> Pengaturan langkah waktu integrasi, pembagian substep, dan fase pemanasan posisi awal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung ukuran timestep dan jumlah substep optimal untuk mencegah penetrasi serta ledakan numerik.</p>
+<h4>Poin bahasan</h4><ul><li>Timestep per frame <code>Δt_frame = 1 / FPS</code> sering terlalu besar bagi gerak cepat sehingga perlu dipecah menjadi <code>N</code> substep.</li><li>Pre-roll menenangkan posisi kain/rambut dari <em>T-pose</em> ke pose awal shot sebelum frame perekaman dimulai.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>Δt_sub = 1 / (FPS × N_substep)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan <code>N_substep = 4–10</code> untuk kain bergerak cepat; tambah <code>pre-roll = 15–30 frame</code> transisi halus dari pose referensi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada <code>24 FPS</code> dengan <code>8 substep</code>, <code>Δt_sub = 1 / 192 ≈ 0,005208 s</code> (<code>5,21 ms</code>). Latihan: Hitung <code>Δt_sub</code> pada <code>30 FPS</code> dengan <code>6 substep</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Konvensi Timestep, Substep, dan Pre-Roll' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Meneruskan geometri karakter/lingkungan dari rigging dasar (Buku 07) dan animasi karakter (Buku 08) menuju alur simulasi fisika. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>Jangan melompati pose karakter di frame pre-roll tanpa interpolasi halus karena dapat memicu impuls ekstrem.</p>
 </details>
-
 <details>
-<summary><h2>Bab 5: Besaran dan hubungan kunci pada aplikasi (film, game, iklan)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini; Batas keabsahan dan kegagalan model aplikasi (film, game, iklan); Salah tafsir yang lazim mengenai aplikasi (film, game, iklan); Sejarah singkat pemahaman tentang aplikasi (film, game, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi (film, game, iklan) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (film dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (film, game, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (film, game, iklan) diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (film, game, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (film dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi (film, game, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (film, game, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (film, game, iklan) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada aplikasi (film, game, iklan). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (film, game, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (film, game, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan)</li>
-    <li>Pokok kegagalan model aplikasi (film pada subbab ini</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (film, game, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (film dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (film dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (film, game, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (film; game; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (film, game, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (film, game, iklan) diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (film, game, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (film dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi (film, game, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (film, game, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (film, game, iklan) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi (film, game, iklan) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem graph editor menyetel kurva interpolasi antar bingkai, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (film dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (film; game; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada aplikasi (film, game, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian besaran dan hubungan kunci pada aplikasi (film, game, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (film dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada aplikasi (film, game, iklan) untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aplikasi industri". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem graph editor menyetel kurva interpolasi antar bingkai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>E. Tata Kelola Versi Cache dan Reprodusibilitas</h3></summary>
+<p><strong>Catatan:</strong> Pengorganisasian penamaan versi cache, seed deterministik, dan metadata scene simulasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan struktur penamaan cache dan penyimpanan seed agar hasil simulasi dapat diulang secara identik.</p>
+<h4>Poin bahasan</h4><ul><li>Simulasi yang baik harus deterministik pada mesin dan versi solver yang sama.</li><li>Metadata minimal mencatat FPS, substep, iterasi constraint, dan rentang frame bake.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pola penamaan: <code>{shot}_{asset}_{sim}_{ver}.{####}.{ext}</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan berkas parameter JSON bersama folder cache dan arsipkan versi lama sebelum melakukan iterasi ulang.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Folder shot <code>sh010</code> dengan <code>240 frame</code> kain (<code>1,8 MB/frame</code>) memakai ruang disk <code>432 MB</code> per versi; menyimpan 4 versi memerlukan <code>1.728 MB</code>. Latihan: Hitung kebutuhan ruang untuk 3 versi rambut <code>180 frame</code> berukuran <code>4,2 MB/frame</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Tata Kelola Versi Cache dan Reprodusibilitas' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Meneruskan geometri karakter/lingkungan dari rigging dasar (Buku 07) dan animasi karakter (Buku 08) menuju alur simulasi fisika. Sumber: Alliance for OpenUSD Documentation; Alembic Specification.</p>
+<h4>Kesalahan umum</h4><p>Jangan menimpa cache aktif secara langsung tanpa menaikkan nomor versi saat revisi sutradara berlangsung.</p>
 </details>
-
-<details>
-<summary><h2>Bab 6: Contoh penerapan gagasan aplikasi industri</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi industri; Penerapan aplikasi industri pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi industri; Pertanyaan terbuka terkait aplikasi industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aplikasi industri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian contoh penerapan gagasan aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam contoh penerapan gagasan aplikasi industri</li>
-    <li>Pokok hubungan dasar aplikasi industri pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi industri diambil kasus yang memuat aplikasi industri, lalu aplikasi industri dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi industri. Ruang subbab berikutnya ("Penerapan aplikasi industri pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aplikasi industri. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi industri pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi industri dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi industri, kekeliruan khas pembaca adalah tertukar antara aplikasi industri dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan aplikasi industri pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian contoh penerapan gagasan aplikasi industri. Pada akhir subbab, pembaca sanggup membedakan aplikasi industri dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi industri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi industri pada kasus nyata dalam contoh penerapan gagasan aplikasi industri</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motion capture merekam gerak aktor nyata); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian contoh penerapan gagasan aplikasi industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi industri dalam contoh penerapan gagasan aplikasi industri</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — aplikasi industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi industri. Ruang subbab sebelumnya ("Penerapan aplikasi industri pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi industri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem tweening menginterpolasi gerak antar keyframe; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam contoh penerapan gagasan aplikasi industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem skinning mengikat mesh ke rig lewat bobot verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian contoh penerapan gagasan aplikasi industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi industri dalam contoh penerapan gagasan aplikasi industri</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi industri. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi industri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian contoh penerapan gagasan aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi industri dalam contoh penerapan gagasan aplikasi industri</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi industri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi industri") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian contoh penerapan gagasan aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri dalam contoh penerapan gagasan aplikasi industri</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — aplikasi industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh penerapan gagasan aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aplikasi industri untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami particle system". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 7: Perbandingan pendekatan dalam memahami particle system</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui besaran penentu dan hubungan dasar particle system; Bukti, data, dan contoh pendukung particle system; Penerapan particle system pada kasus nyata; Batas keabsahan dan kegagalan model particle system. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami particle system sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Besaran penentu dan hubungan dasar particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian perbandingan pendekatan dalam memahami particle system. Pada akhir subbab, pembaca sanggup membedakan particle system dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami particle system.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami particle system</li>
-    <li>Pokok hubungan dasar particle system pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah particle system, dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks particle system.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada particle system, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami particle system yang memuat particle system: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada particle system baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada particle system diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada particle system, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, particle system meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami particle system. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada particle system ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian perbandingan pendekatan dalam memahami particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami particle system</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung particle system pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah particle system, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — particle system — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami particle system. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks particle system.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada particle system, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami particle system yang memuat particle system: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada particle system baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada particle system diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada particle system, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar particle system") dan subbab berikutnya ("Penerapan particle system pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan particle system pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan particle system pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian perbandingan pendekatan dalam memahami particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan particle system pada kasus nyata dalam perbandingan pendekatan dalam memahami particle system</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (particle system) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami particle system umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung particle system") dan subbab berikutnya ("Batas keabsahan dan kegagalan model particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami particle system dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada particle system, kekeliruan khas pembaca adalah tertukar antara particle system dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian perbandingan pendekatan dalam memahami particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam perbandingan pendekatan dalam memahami particle system</li>
-    <li>Pokok kegagalan model particle system pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti particle system sebagaimana dirumuskan pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur particle system diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi particle system pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus particle system dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada particle system, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data particle system yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang particle system dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami particle system. Ruang subbab sebelumnya ("Penerapan particle system pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan particle system pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil particle system sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian perbandingan pendekatan dalam memahami particle system. Pada akhir subbab, pembaca sanggup membedakan particle system dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami particle system.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang particle system dalam perbandingan pendekatan dalam memahami particle system</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah particle system, dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (particle system) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami particle system umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks particle system.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada particle system, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami particle system yang memuat particle system: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada particle system baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada particle system diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada particle system, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model particle system") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian perbandingan pendekatan dalam memahami particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan particle system dalam perbandingan pendekatan dalam memahami particle system</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti particle system sebagaimana dirumuskan pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Istilah penyusunnya — particle system — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami particle system. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur particle system diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi particle system pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus particle system dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada particle system, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data particle system yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang particle system dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami particle system. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami particle system untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan aplikasi (film, game, iklan)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil particle system sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada particle system rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami particle system. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tweening menginterpolasi gerak antar keyframe, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h2>Bab 2: Fondasi Dinamika dan Integrasi Numerik</h2></summary>
+<p><strong>Catatan:</strong> Membahas hukum gerak Newton, skema integrasi Euler eksplisit/semi-implisit/implisit, Verlet, dan kriteria stabilitas numerik.</p>
+<details>
+<summary><h3>A. Hukum Newton dan Sistem Massa-Pegas</h3></summary>
+<p><strong>Catatan:</strong> Formulasi gaya gravitasi, pegas Hooke, dan redaman viskos pada jaringan titik massa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merumuskan gaya total pada partikel bermassa yang terhubung pegas elastis dan peredam linier.</p>
+<h4>Poin bahasan</h4><ul><li>Setiap vertex simulasi dimodelkan sebagai massa titik <code>m_i</code> yang dipengaruhi gaya eksternal dan internal.</li><li>Pegas linier menentang perubahan panjang dari panjang diam <code>L_0</code>.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>F_spring = -k (|x_j - x_i| - L_0) d̂</code>; <code>F_damp = -c ((v_j - v_i) · d̂) d̂</code>; <code>a = F_total / m</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung gaya pegas dan redaman pada seluruh tepi mesh, lalu jumlahkan dengan gaya gravitasi dan angin.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pegas <code>k = 120 N/m</code> dengan panjang diam <code>L_0 = 0,10 m</code> meregang menjadi <code>0,12 m</code> menghasilkan gaya tarik <code>120 × 0,02 = 2,4 N</code>. Latihan: Hitung gaya pegas jika <code>k = 80 N/m</code> dan regangan <code>0,035 m</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Hukum Newton dan Sistem Massa-Pegas' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 1 menuju penerapan lanjutan dan integrasi pipeline pada Bab 3. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyetel <code>k</code> ekstrem tanpa mengecilkan timestep karena memicu osilasi tak terbatas.</p>
 </details>
-
 <details>
-<summary><h2>Bab 8: Contoh penerapan gagasan aplikasi (film, game, iklan)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui bukti, data, dan contoh pendukung aplikasi (film, game, iklan); Salah tafsir yang lazim mengenai aplikasi (film, game, iklan); Sejarah singkat pemahaman tentang aplikasi (film, game, iklan); Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan aplikasi (film, game, iklan) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam contoh penerapan gagasan aplikasi (film, game, iklan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (film pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (film, game, iklan). Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (film, game, iklan) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan aplikasi (film, game, iklan). Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan aplikasi (film, game, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi (film dalam contoh penerapan gagasan aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (film, game, iklan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (skinning mengikat mesh ke rig lewat bobot verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (film dalam contoh penerapan gagasan aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (film, game, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (film, game, iklan) diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (film, game, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (film dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada aplikasi (film, game, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (film, game, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (film, game, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (film, game, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (film dalam contoh penerapan gagasan aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (film, game, iklan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian contoh penerapan gagasan aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi (film dalam contoh penerapan gagasan aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan aplikasi (film, game, iklan) untuk dipakai pada bab berikutnya, "Aplikasi (film, game, iklan)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Euler Eksplisit vs Semi-Implisit (Symplectic)</h3></summary>
+<p><strong>Catatan:</strong> Perbedaan urutan pembaruan posisi dan kecepatan serta dampaknya pada stabilitas energi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan pembaruan eksplisit dan semi-implisit pada sistem osilator harmonik.</p>
+<h4>Poin bahasan</h4><ul><li>Euler eksplisit memakai kecepatan lama untuk memperbarui posisi sehingga energi mekanik cenderung bertambah terus.</li><li>Euler semi-implisit memperbarui kecepatan lebih dulu, lalu memakai kecepatan baru untuk posisi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Eksplisit: <code>x_{n+1} = x_n + v_n Δt</code>. Semi-implisit: <code>v_{n+1} = v_n + a_n Δt</code>, <code>x_{n+1} = x_n + v_{n+1} Δt</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan Euler semi-implisit sebagai basis minimum solver interaktif atau sebelum langkah proyeksi constraint.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dengan <code>x_0 = 0 m</code>, <code>v_0 = 0 m/s</code>, <code>a = -9,81 m/s²</code>, <code>Δt = 0,05 s</code>: Euler semi-implisit memberi <code>v_1 = -0,4905 m/s</code> dan <code>x_1 = -0,024525 m</code> (eksplisit masih <code>0 m</code>). Latihan: Hitung <code>v_2</code> dan <code>x_2</code> dengan Euler semi-implisit.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Euler Eksplisit vs Semi-Implisit (Symplectic)' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 1 menuju penerapan lanjutan dan integrasi pipeline pada Bab 3. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Hindari Euler eksplisit murni untuk kain kaku atau rantai pegas berfrekuensi tinggi.</p>
 </details>
-
 <details>
-<summary><h2>Bab 9: Aplikasi (film, game, iklan)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi (film, game, iklan); Mekanisme aplikasi (film, game, iklan) langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi (film, game, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi (film, game, iklan) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian aplikasi (film, game, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (film dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (film dalam aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (film, game, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (film, game, iklan) diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (film, game, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (film dari awal sampai akhir: rumusan soal, penerapan pakem skinning mengikat mesh ke rig lewat bobot verteks pada aplikasi (film, game, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (film, game, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi (film, game, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (film, game, iklan) meletakkan bekal bagi seluruh rangkaian aplikasi (film, game, iklan). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (film, game, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian aplikasi (film, game, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam aplikasi (film, game, iklan)</li>
-    <li>Pokok hubungan dasar aplikasi (film pada subbab ini</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi (film, game, iklan) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (film, game, iklan) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan aplikasi (film, game, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (film, game, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (film dan game, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme aplikasi (film, game, iklan) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (film dalam aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (film; game; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (film, game, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: motion capture merekam gerak aktor nyata. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (film, game, iklan)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan aplikasi (film, game, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (film, game, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (film dan game, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian aplikasi (film, game, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (film dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam aplikasi (film, game, iklan)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi (film pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (film, game, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (film, game, iklan) diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (film, game, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (film dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi (film, game, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (film, game, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Mekanisme aplikasi (film, game, iklan) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (film, game, iklan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (film, game, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian aplikasi (film, game, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam aplikasi (film, game, iklan)</li>
-    <li>Pokok kegagalan model aplikasi (film pada subbab ini</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi (film, game, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan aplikasi (film, game, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian aplikasi (film, game, iklan). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (film tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi (film dalam aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini aplikasi (film, game, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (film, game, iklan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (film dalam aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi (film, game, iklan) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi (film, game, iklan) diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi (film, game, iklan) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (film dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi (film, game, iklan), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (film yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi (film, game, iklan) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi (film, game, iklan) untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar aplikasi (film, game, iklan)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (film, game, iklan) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Integrasi Verlet dan Keunggulan Posisi</h3></summary>
+<p><strong>Catatan:</strong> Skema integrasi bebas kecepatan eksplisit yang populer untuk kain dan tali ringan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan pembaruan posisi berbasis selisih dua langkah waktu terakhir.</p>
+<h4>Poin bahasan</h4><ul><li>Verlet menghitung kecepatan secara implisit dari <code>x_n - x_{n-1}</code>.</li><li>Modifikasi posisi langsung saat resolusi constraint mudah dikombinasikan dengan Verlet.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>x_{n+1} = 2x_n - x_{n-1} + a_n Δt²</code> (atau dengan redaman <code>d</code>: <code>x_n + (1-d)(x_n - x_{n-1}) + a_n Δt²</code>).</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan posisi kini dan sebelumnya; setelah proyeksi jarak selesai, batasi simpangan agar tidak meledak.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk <code>x_n = 1,00 m</code>, <code>x_{n-1} = 0,95 m</code>, <code>a = -10 m/s²</code>, <code>Δt = 0,02 s</code>: <code>x_{n+1} = 2,00 - 0,95 + (-10)(0,0004) = 1,046 m</code>. Latihan: Ulangi dengan faktor redaman <code>d = 0,05</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Integrasi Verlet dan Keunggulan Posisi' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 1 menuju penerapan lanjutan dan integrasi pipeline pada Bab 3. Sumber: Jakobsen (2001) dalam Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Perhatikan bahwa perubahan <code>Δt</code> variabel merusak akurasi Verlet standar jika tidak diskalakan.</p>
 </details>
-
 <details>
-<summary><h2>Bab 10: Pertanyaan terbuka seputar aplikasi (film, game, iklan)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini; Mekanisme aplikasi (film, game, iklan) langkah demi langkah; Penerapan aplikasi (film, game, iklan) pada kasus nyata; Sejarah singkat pemahaman tentang aplikasi (film, game, iklan). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi (film, game, iklan) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (film, game, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (film dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi (film dalam pertanyaan terbuka seputar aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (film, game, iklan). Ruang subbab berikutnya ("Mekanisme aplikasi (film, game, iklan) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi (film, game, iklan) meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar aplikasi (film, game, iklan). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (film, game, iklan) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi (film, game, iklan) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme aplikasi (film, game, iklan) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (film, game, iklan). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (film — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme aplikasi (film dalam pertanyaan terbuka seputar aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) langkah demi langkah pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi (film, game, iklan) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (film, game, iklan) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (film, game, iklan) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi (film, game, iklan) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motion capture merekam gerak aktor nyata); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan aplikasi (film, game, iklan) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan aplikasi (film dalam pertanyaan terbuka seputar aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (film, game, iklan) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (aplikasi (film; game; iklan)) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar aplikasi (film, game, iklan) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi (film, game, iklan) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi (film, game, iklan) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar aplikasi (film, game, iklan) diambil kasus yang memuat aplikasi (film, lalu aplikasi (film, game, iklan) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (film dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (film, game, iklan) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi (film, game, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi (film, game, iklan) langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (film, game, iklan) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar aplikasi (film, game, iklan) dengan pakem tweening menginterpolasi gerak antar keyframe; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada aplikasi (film, game, iklan), kekeliruan khas pembaca adalah tertukar antara aplikasi (film dan game, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (film, game, iklan). Pada akhir subbab, pembaca sanggup membedakan aplikasi (film dari game dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar aplikasi (film, game, iklan).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang aplikasi (film dalam pertanyaan terbuka seputar aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (film; game; iklan) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar aplikasi (film, game, iklan), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi (film, game, iklan). Ruang subbab sebelumnya ("Penerapan aplikasi (film, game, iklan) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (film, game, iklan) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (film, game, iklan)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi (film, game, iklan)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (film, game, iklan) secara tepat dalam rangkaian pertanyaan terbuka seputar aplikasi (film, game, iklan). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (film dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi (film dalam pertanyaan terbuka seputar aplikasi (film, game, iklan)</li>
-    <li>Pokok game pada subbab ini</li>
-    <li>Pokok iklan) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (film, game, iklan), dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — aplikasi (film; game; iklan) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar aplikasi (film, game, iklan). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (film, game, iklan).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (film, game, iklan), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar aplikasi (film, game, iklan) yang memuat aplikasi (film: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada aplikasi (film, game, iklan) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (film diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (film, game, iklan), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar aplikasi (film, game, iklan) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (film, game, iklan)" sebagai bekal masuk; tanpa bekal itu, aplikasi (film, game, iklan) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar aplikasi (film, game, iklan) untuk dipakai pada bab berikutnya, "Pendalaman: particle system". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>D. Integrasi Implisit (Backward Euler) untuk Kain Kaku</h3></summary>
+<p><strong>Catatan:</strong> Penyelesaian sistem linear gaya pada akhir langkah waktu guna menjaga stabilitas pada stiffness tinggi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan prinsip Backward Euler yang dipopulerkan Baraff-Witkin untuk simulasi kain film.</p>
+<h4>Poin bahasan</h4><ul><li>Gaya dievaluasi di posisi masa depan <code>x_{n+1}</code> sehingga timestep besar tetap stabil.</li><li>Membutuhkan perakitan matriks Jacobian dan penyelesaian sistem linear (mis. Conjugate Gradient).</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>(I - Δt M⁻¹ ∂F/∂v - Δt² M⁻¹ ∂F/∂x) Δv = Δt M⁻¹ (F_0 + Δt ∂F/∂x v_0)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun blok matriks jarang (sparse) per tepi, lalu selesaikan iterasi Conjugate Gradient sampai residu kecil.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Mesh kain <code>10.000</code> vertex memiliki <code>30.000</code> derajat kebebasan (DOF); menyimpan matriks Jacobian penuh memerlukan <code>30.000² × 4 B = 3,6 GB</code>, sehingga wajib memakai format sparse. Latihan: Hitung ukuran vektor kecepatan (3 float/vertex) untuk <code>10.000</code> vertex.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Integrasi Implisit (Backward Euler) untuk Kain Kaku' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 1 menuju penerapan lanjutan dan integrasi pipeline pada Bab 3. Sumber: Baraff & Witkin (1998), Large Steps in Cloth Simulation.</p>
+<h4>Kesalahan umum</h4><p>Redaman numerik berlebih pada Backward Euler dapat membuat kain terasa seperti bergerak di dalam air.</p>
 </details>
-
 <details>
-<summary><h2>Bab 11: Pendalaman: particle system</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian particle system dan kedudukannya dalam bab ini; Mekanisme particle system langkah demi langkah; Penerapan particle system pada kasus nyata; Salah tafsir yang lazim mengenai particle system. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: particle system sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian particle system dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian pendalaman: particle system. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok particle system tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian particle system dalam pendalaman: particle system</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: particle system. Ruang subbab berikutnya ("Mekanisme particle system langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, particle system meletakkan bekal bagi seluruh rangkaian pendalaman: particle system. Ke depan, hasilnya diteruskan ke "Mekanisme particle system langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: particle system dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme particle system langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian pendalaman: particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme particle system langkah demi langkah dalam pendalaman: particle system</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (particle system) diurai lebih dulu, sebab kekeliruan pada pendalaman: particle system umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: particle system. Ruang subbab sebelumnya ("Pengertian particle system dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan particle system pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian particle system dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan particle system pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: particle system dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada particle system, kekeliruan khas pembaca adalah tertukar antara particle system dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan particle system pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian pendalaman: particle system. Pada akhir subbab, pembaca sanggup membedakan particle system dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: particle system.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan particle system pada kasus nyata dalam pendalaman: particle system</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah particle system, dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Unsur istilah yang menyusunnya (particle system) diurai lebih dulu, sebab kekeliruan pada pendalaman: particle system umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks particle system.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada particle system, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: particle system yang memuat particle system: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada particle system baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada particle system diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada particle system, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme particle system langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme particle system langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada particle system ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian pendalaman: particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai particle system dalam pendalaman: particle system</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — particle system — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: particle system. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: particle system. Ruang subbab sebelumnya ("Penerapan particle system pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan particle system pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: particle system dengan pakem tweening menginterpolasi gerak antar keyframe; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada particle system, kekeliruan khas pembaca adalah tertukar antara particle system dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian pendalaman: particle system. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil particle system dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang particle system dalam pendalaman: particle system</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai particle system") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: particle system dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian pendalaman: particle system. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok particle system tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan particle system dalam pendalaman: particle system</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: particle system. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: particle system untuk dipakai pada bab berikutnya, "Studi kasus: fluid: SPH) pada sistem nyata". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: particle system dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada particle system, kekeliruan khas pembaca adalah tertukar antara particle system dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
+<summary><h3>E. Analisis Stabilitas dan Batas Frekuensi Alami</h3></summary>
+<p><strong>Catatan:</strong> Hubungan kekakuan pegas, massa, dan batas timestep maksimum pada integrasi eksplisit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan batas aman timestep berdasarkan frekuensi sudut alami pegas.</p>
+<h4>Poin bahasan</h4><ul><li>Stabilitas eksplisit menuntut langkah waktu lebih kecil dari periode osilasi tercepat.</li><li>Benda sangat ringan yang terhubung pegas kaku adalah penyebab utama simulasi meledak.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>ω = sqrt(k / m)</code>; syarat stabilitas eksplisit orde pertama: <code>Δt < 2 / ω</code> (aman di praktik: <code>Δt ≤ 0,5 / ω</code>).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa rasio <code>k/m</code> tertinggi pada mesh, lalu naikkan jumlah substep atau turunkan stiffness ekstrem.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika <code>k = 400 N/m</code> dan <code>m = 0,04 kg</code>, maka <code>ω = sqrt(10.000) = 100 rad/s</code> dan batas teoritis <code>2 / ω = 0,02 s</code>. Latihan: Hitung <code>ω</code> dan batas aman <code>0,5 / ω</code> untuk <code>k = 900 N/m</code>, <code>m = 0,09 kg</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Analisis Stabilitas dan Batas Frekuensi Alami' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 1 menuju penerapan lanjutan dan integrasi pipeline pada Bab 3. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Jangan mengandalkan nilai massa nol pada partikel dinamis karena menyebabkan pembagian nol.</p>
 </details>
-
-<details>
-<summary><h2>Bab 12: Studi kasus: fluid: SPH) pada sistem nyata</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui mekanisme fluid: SPH) langkah demi langkah; Bukti, data, dan contoh pendukung fluid: SPH); Batas keabsahan dan kegagalan model fluid: SPH); Pertanyaan terbuka terkait fluid: SPH). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: fluid: SPH) pada sistem nyata sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Mekanisme fluid: SPH) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian studi kasus: fluid: SPH) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fluid: SPH) langkah demi langkah dalam studi kasus: fluid: SPH) pada sistem nyata</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: fluid: SPH) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: fluid: SPH) pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fluid: SPH) meletakkan bekal bagi seluruh rangkaian studi kasus: fluid: SPH) pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fluid: SPH) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: fluid: SPH) pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pemetaan UV menentukan letak tekstur pada model, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian studi kasus: fluid: SPH) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fluid: SPH) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam studi kasus: fluid: SPH) pada sistem nyata</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fluid: SPH) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: fluid: SPH) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem skinning mengikat mesh ke rig lewat bobot verteks pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: fluid: SPH) pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme fluid: SPH) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fluid: SPH) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem tweening menginterpolasi gerak antar keyframe; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Batas keabsahan dan kegagalan model fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian studi kasus: fluid: SPH) pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluid: SPH) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam studi kasus: fluid: SPH) pada sistem nyata</li>
-    <li>Pokok kegagalan model fluid: SPH) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: fluid: SPH) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: fluid: SPH) pada sistem nyata yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: fluid: SPH) pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fluid: SPH)") dan subbab berikutnya ("Pertanyaan terbuka terkait fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian studi kasus: fluid: SPH) pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fluid: SPH) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fluid: SPH) dalam studi kasus: fluid: SPH) pada sistem nyata</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: fluid: SPH) pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: fluid: SPH) pada sistem nyata yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: fluid: SPH) pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fluid: SPH)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian studi kasus: fluid: SPH) pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fluid: SPH) dalam studi kasus: fluid: SPH) pada sistem nyata</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (fluid: SPH)) diurai lebih dulu, sebab kekeliruan pada studi kasus: fluid: SPH) pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: fluid: SPH) pada sistem nyata yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: fluid: SPH) pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: fluid: SPH) pada sistem nyata untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada particle system". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fluid: SPH) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 13: Parameter penentu dan sensitivitasnya pada particle system</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui bukti, data, dan contoh pendukung particle system; Salah tafsir yang lazim mengenai particle system; Pertanyaan terbuka terkait particle system; Teknik pengukuran yang terkait dengan particle system. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada particle system sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Bukti, data, dan contoh pendukung particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada particle system. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok particle system tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada particle system</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung particle system pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah particle system, dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks particle system.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada particle system, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada particle system yang memuat particle system: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada particle system baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada particle system diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada particle system, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada particle system. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, particle system meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada particle system. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Salah tafsir yang lazim mengenai particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada particle system. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok particle system tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai particle system dalam parameter penentu dan sensitivitasnya pada particle system</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti particle system sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — particle system — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada particle system. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur particle system diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi particle system pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus particle system dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada particle system, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data particle system yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang particle system dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada particle system. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung particle system") dan subbab berikutnya ("Pertanyaan terbuka terkait particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil particle system sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada particle system rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada particle system. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dua belas prinsip animasi membuat gerak meyakinkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada particle system. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil particle system dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait particle system dalam parameter penentu dan sensitivitasnya pada particle system</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti particle system sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (particle system) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada particle system umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur particle system diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi particle system pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus particle system dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada particle system, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data particle system yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang particle system dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada particle system. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai particle system") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem tweening menginterpolasi gerak antar keyframe; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil particle system sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Teknik pengukuran yang terkait dengan particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada particle system. Pada akhir subbab, pembaca sanggup membedakan particle system dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada particle system.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan particle system dalam parameter penentu dan sensitivitasnya pada particle system</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah particle system, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (particle system) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada particle system umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks particle system.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada particle system, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada particle system yang memuat particle system: diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada particle system baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada particle system diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada particle system, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada particle system. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait particle system") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada particle system ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (graph editor menyetel kurva interpolasi antar bingkai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Perbandingan dengan pendekatan lain dalam particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam particle system dalam parameter penentu dan sensitivitasnya pada particle system</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Unsur istilah yang menyusunnya (particle system) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada particle system umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada particle system. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada particle system untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi industri". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada particle system dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h2>Bab 3: Position Based Dynamics (PBD) dan XPBD</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan metode proyeksi posisi PBD, ekstensi elastis XPBD dengan compliance independen timestep, serta strategi solver.</p>
+<details>
+<summary><h3>A. Kerangka Kerja Position Based Dynamics</h3></summary>
+<p><strong>Catatan:</strong> Proyeksi posisi langsung sebagai alternatif stabil dan cepat terhadap integrasi gaya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan siklus prediksi posisi, proyeksi constraint geometris, dan pembaruan kecepatan pada PBD.</p>
+<h4>Poin bahasan</h4><ul><li>PBD menghindari ledakan numerik karena setiap iterasi langsung memindahkan partikel ke posisi valid.</li><li>Banyak dipakai di engine modern (Chaos, PhysX, Houdini Vellum).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Prediksi: <code>p_i = x_i + Δt v_i</code>; koreksi posisi <code>Δp</code> memenuhi <code>C(p) = 0</code>; kecepatan baru <code>v_i = (p_i - x_i) / Δt</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan prediksi posisi dengan gaya eksternal, iterasikan seluruh constraint <code>K</code> kali, lalu perbarui kecepatan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dua partikel bermassa sama berjarak <code>1,20 m</code> dengan panjang diam <code>1,00 m</code> mengalami galat <code>C = 0,20 m</code>; masing-masing bergeser <code>0,10 m</code> saling mendekat. Latihan: Hitung pergeseran masing-masing jika <code>m_1 = 1 kg</code> dan <code>m_2 = 3 kg</code> (bobot terbalik <code>w_1 = 1</code>, <code>w_2 = 1/3</code>).</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Kerangka Kerja Position Based Dynamics' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 2 menuju penerapan lanjutan dan integrasi pipeline pada Bab 4. Sumber: Müller et al. (2007), Position Based Dynamics.</p>
+<h4>Kesalahan umum</h4><p>Ingat bahwa kekakuan PBD murni ikut mengeras bila jumlah iterasi atau substep dinaikkan.</p>
 </details>
-
 <details>
-<summary><h2>Bab 14: Mekanisme di balik aplikasi industri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi industri dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi industri; Bukti, data, dan contoh pendukung aplikasi industri; Batas keabsahan dan kegagalan model aplikasi industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik aplikasi industri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi industri dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian mekanisme di balik aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi industri dalam mekanisme di balik aplikasi industri</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi industri. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi industri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem tweening menginterpolasi gerak antar keyframe; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian mekanisme di balik aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam mekanisme di balik aplikasi industri</li>
-    <li>Pokok hubungan dasar aplikasi industri pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi industri. Ruang subbab sebelumnya ("Pengertian aplikasi industri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi industri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pemetaan UV menentukan letak tekstur pada model, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian mekanisme di balik aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik aplikasi industri</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi industri pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian mekanisme di balik aplikasi industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam mekanisme di balik aplikasi industri</li>
-    <li>Pokok kegagalan model aplikasi industri pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — aplikasi industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi industri") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian mekanisme di balik aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai aplikasi industri dalam mekanisme di balik aplikasi industri</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Istilah penyusunnya — aplikasi industri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi industri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem dua belas prinsip animasi membuat gerak meyakinkan diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi industri. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi industri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada aplikasi industri ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (graph editor menyetel kurva interpolasi antar bingkai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Teknik pengukuran yang terkait dengan aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian mekanisme di balik aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan aplikasi industri dalam mekanisme di balik aplikasi industri</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi industri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem skinning mengikat mesh ke rig lewat bobot verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Perbandingan dengan pendekatan lain dalam aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian mekanisme di balik aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi industri dalam mekanisme di balik aplikasi industri</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi industri. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi industri untuk dipakai pada bab berikutnya, "Fluid: SPH)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Constraint Jarak dan Bend Geometris</h3></summary>
+<p><strong>Catatan:</strong> Formulasi constraint peregangan tepi dan sudut tekuk dihedral antar dua segitiga bertetangga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merancang kombinasi distance constraint dan dihedral bending constraint pada permukaan kain.</p>
+<h4>Poin bahasan</h4><ul><li>Distance constraint menjaga panjang tepi segitiga/quad.</li><li>Bending constraint menahan sudut antara normal dua segitiga yang berbagi satu tepi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>C_dist(p_1, p_2) = |p_1 - p_2| - d</code>; <code>C_bend = arccos(n_1 · n_2) - φ_0</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terapkan distance constraint terlebih dahulu agar tidak melar berlebih, lalu selipkan bending constraint dengan kekakuan lebih kecil.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Segitiga kain persegi dengan <code>100 × 100</code> titik memiliki <code>10.000</code> partikel dan <code>19.800</code> tepi struktural (<code>9.900</code> horizontal + <code>9.900</code> vertikal). Latihan: Hitung jumlah tepi diagonal jika setiap quad dibelah satu diagonal.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Constraint Jarak dan Bend Geometris' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 2 menuju penerapan lanjutan dan integrasi pipeline pada Bab 4. Sumber: Müller et al. (2007), Position Based Dynamics.</p>
+<h4>Kesalahan umum</h4><p>Bending constraint terlalu tinggi menyebabkan lipatan kain menjadi kaku seperti papan karton.</p>
 </details>
-
 <details>
-<summary><h2>Bab 15: Fluid: SPH)</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian fluid: SPH) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung fluid: SPH); Penerapan fluid: SPH) pada kasus nyata; Batas keabsahan dan kegagalan model fluid: SPH). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fluid: SPH) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian fluid: SPH) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian fluid: SPH). Pada akhir subbab, pembaca sanggup membedakan fluid: SPH) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam fluid: SPH).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fluid: SPH) dalam fluid: SPH)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluid: SPH) dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluid: SPH) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluid: SPH) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fluid: SPH) diambil kasus yang memuat fluid: SPH), lalu fluid: SPH) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluid: SPH) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluid: SPH) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam fluid: SPH). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fluid: SPH) meletakkan bekal bagi seluruh rangkaian fluid: SPH). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan fluid: SPH) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian fluid: SPH). Pada akhir subbab, pembaca sanggup membedakan fluid: SPH) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam fluid: SPH).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam fluid: SPH)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fluid: SPH) pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fluid: SPH) yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian fluid: SPH) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan fluid: SPH) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fluid: SPH) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fluid: SPH) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan fluid: SPH) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian fluid: SPH). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fluid: SPH) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fluid: SPH) pada kasus nyata dalam fluid: SPH)</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam fluid: SPH). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fluid: SPH)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fluid: SPH) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam fluid: SPH). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pemetaan UV menentukan letak tekstur pada model, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian fluid: SPH). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam fluid: SPH)</li>
-    <li>Pokok kegagalan model fluid: SPH) pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (fluid: SPH)) diurai lebih dulu, sebab kekeliruan pada fluid: SPH) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem skinning mengikat mesh ke rig lewat bobot verteks pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan fluid: SPH) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fluid: SPH) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian fluid: SPH). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fluid: SPH) dalam fluid: SPH)</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluid: SPH) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (fluid: SPH)) diurai lebih dulu, sebab kekeliruan pada fluid: SPH) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluid: SPH) bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluid: SPH) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fluid: SPH) diambil kasus yang memuat fluid: SPH), lalu fluid: SPH) dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluid: SPH) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluid: SPH) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model fluid: SPH)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan fluid: SPH) dengan pakem tweening menginterpolasi gerak antar keyframe; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fluid: SPH), kekeliruan khas pembaca adalah tertukar antara fluid: SPH) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian fluid: SPH). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fluid: SPH) dalam fluid: SPH)</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam fluid: SPH). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem skinning mengikat mesh ke rig lewat bobot verteks pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam fluid: SPH). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fluid: SPH) untuk dipakai pada bab berikutnya, "Mekanisme di balik particle system". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem tweening menginterpolasi gerak antar keyframe; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. XPBD dan Konsep Compliance Fisik</h3></summary>
+<p><strong>Catatan:</strong> Pelepasan ketergantungan kekakuan terhadap ukuran timestep dan jumlah iterasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan parameter compliance <code>α = 1 / k</code> dan Lagrange multiplier total pada XPBD.</p>
+<h4>Poin bahasan</h4><ul><li>XPBD memperkenalkan <code>α̃ = α / Δt²</code> sehingga kekakuan material tetap konsisten di 30 FPS maupun 120 FPS.</li><li>Memungkinkan estimasi gaya constraint nyata untuk memicu efek sobekan atau audio.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>Δλ = (-C - α̃ λ) / (Σ w_i |∇C_i|² + α̃)</code>; dengan <code>α = 1 / k</code> dan <code>α̃ = α / Δt²</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Reset <code>λ = 0</code> di awal setiap substep, lalu akumulasikan <code>Δλ</code> selama seluruh iterasi constraint.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika kekakuan <code>k = 100 N/m</code> maka <code>α = 0,01 m/N</code>. Pada <code>Δt = 0,01 s</code>, <code>α̃ = 0,01 / 0,0001 = 100</code>. Latihan: Hitung <code>α̃</code> jika <code>Δt = 0,005 s</code> dengan <code>α = 0,01</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'XPBD dan Konsep Compliance Fisik' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 2 menuju penerapan lanjutan dan integrasi pipeline pada Bab 4. Sumber: Macklin et al. (2016), XPBD: Position-Based Simulation of Compliant Constrained Dynamics.</p>
+<h4>Kesalahan umum</h4><p>Jangan lupa mereset akumulator <code>λ</code> tiap substep karena nilai sisa akan memicu pantulan liar.</p>
 </details>
-
 <details>
-<summary><h2>Bab 16: Mekanisme di balik particle system</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian particle system dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung particle system; Penerapan particle system pada kasus nyata; Sejarah singkat pemahaman tentang particle system. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik particle system sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian particle system dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian mekanisme di balik particle system. Pada akhir subbab, pembaca sanggup membedakan particle system dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik particle system.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian particle system dalam mekanisme di balik particle system</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah particle system, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — particle system — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik particle system. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks particle system.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada particle system, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik particle system yang memuat particle system: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada particle system baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada particle system diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada particle system, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik particle system. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, particle system meletakkan bekal bagi seluruh rangkaian mekanisme di balik particle system. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian mekanisme di balik particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam mekanisme di balik particle system</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung particle system pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah particle system, dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — particle system — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik particle system. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks particle system.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada particle system, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik particle system yang memuat particle system: diketahui dan ditanyakan ditulis lebih dulu, pakem dua belas prinsip animasi membuat gerak meyakinkan diterapkan pada particle system baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada particle system diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada particle system, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik particle system. Ruang subbab sebelumnya ("Pengertian particle system dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan particle system pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian particle system dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan particle system pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pemetaan UV menentukan letak tekstur pada model dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan particle system pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian mekanisme di balik particle system. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok particle system tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan particle system pada kasus nyata dalam mekanisme di balik particle system</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (particle system) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik particle system umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung particle system") dan subbab berikutnya ("Sejarah singkat pemahaman tentang particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik particle system dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada particle system, kekeliruan khas pembaca adalah tertukar antara particle system dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian mekanisme di balik particle system. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil particle system dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang particle system dalam mekanisme di balik particle system</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti particle system sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur particle system diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi particle system pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus particle system dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada particle system, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data particle system yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang particle system dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan particle system pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan particle system pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem tweening menginterpolasi gerak antar keyframe; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil particle system sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian mekanisme di balik particle system. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai particle system — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan particle system dalam mekanisme di balik particle system</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti particle system sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — particle system — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik particle system. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur particle system diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi particle system pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus particle system dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada particle system, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data particle system yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang particle system dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik particle system dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang particle system") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil particle system sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada particle system rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik particle system. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tweening menginterpolasi gerak antar keyframe, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian mekanisme di balik particle system. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil particle system dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam particle system dalam mekanisme di balik particle system</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti particle system sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur particle system diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi particle system pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus particle system dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada particle system, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data particle system yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang particle system dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik particle system. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan particle system") dan subbab berikutnya ("Sintesis sementara mengenai particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai particle system", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil particle system sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai particle system</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan particle system secara tepat dalam rangkaian mekanisme di balik particle system. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok particle system tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai particle system dalam mekanisme di balik particle system</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: particle system dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — particle system — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik particle system, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada particle system bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal particle system dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik particle system diambil kasus yang memuat particle system, lalu particle system dikerjakan mengikuti pakem skinning mengikat mesh ke rig lewat bobot verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data particle system dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga particle system harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik particle system. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam particle system") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam particle system" sebagai bekal masuk; tanpa bekal itu, particle system kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik particle system untuk dipakai pada bab berikutnya, "Pendalaman: fluid: SPH)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik particle system dengan pakem tweening menginterpolasi gerak antar keyframe; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
+<summary><h3>D. Gauss-Seidel, Jacobi, dan Graph Coloring</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan kecepatan konvergensi serta paralelisasi constraint pada GPU.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih pola eksekusi iterasi constraint untuk CPU tunggal maupun GPU paralel.</p>
+<h4>Poin bahasan</h4><ul><li>Gauss-Seidel memperbarui posisi langsung sehingga cepat konvergen namun sulit diparalelkan tanpa pewarnaan graf.</li><li>Jacobi merata-ratakan koreksi dari semua constraint paralel sehingga lebih lambat tetapi ramah GPU.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>N_warna</code> minimum = derajat simpul maksimum + 1 pada graf konflik constraint (batas atas heuristik).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kelompokkan tepi kain yang tidak berbagi vertex ke dalam batch warna yang sama sebelum dijalankan paralel.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada grid kain terstruktur, tepi horizontal dan vertikal dapat diwarnai dengan <code>4 batch</code> bebas konflik sehingga <code>20.000</code> tepi diproses GPU tanpa kondisi balapan. Latihan: Jelaskan mengapa dua tepi yang berbagi satu vertex tidak boleh berjalan paralel pada Gauss-Seidel.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Gauss-Seidel, Jacobi, dan Graph Coloring' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 2 menuju penerapan lanjutan dan integrasi pipeline pada Bab 4. Sumber: Macklin et al. (2016), XPBD; SideFX Houdini Vellum Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menjalankan Gauss-Seidel secara paralel tanpa graph coloring menghasilkan kedutan acak (race condition).</p>
 </details>
-
 <details>
-<summary><h2>Bab 17: Pendalaman: fluid: SPH)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian fluid: SPH) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fluid: SPH); Penerapan fluid: SPH) pada kasus nyata; Salah tafsir yang lazim mengenai fluid: SPH). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: fluid: SPH) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian fluid: SPH) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian pendalaman: fluid: SPH). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fluid: SPH) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fluid: SPH) dalam pendalaman: fluid: SPH)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: fluid: SPH) yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem tweening menginterpolasi gerak antar keyframe diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fluid: SPH) meletakkan bekal bagi seluruh rangkaian pendalaman: fluid: SPH). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian pendalaman: fluid: SPH). Pada akhir subbab, pembaca sanggup membedakan fluid: SPH) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: fluid: SPH).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam pendalaman: fluid: SPH)</li>
-    <li>Pokok hubungan dasar fluid: SPH) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluid: SPH) dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (fluid: SPH)) diurai lebih dulu, sebab kekeliruan pada pendalaman: fluid: SPH) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluid: SPH) bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluid: SPH) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: fluid: SPH) diambil kasus yang memuat fluid: SPH), lalu fluid: SPH) dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluid: SPH) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluid: SPH) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: fluid: SPH). Ruang subbab sebelumnya ("Pengertian fluid: SPH) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan fluid: SPH) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fluid: SPH) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fluid: SPH) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: fluid: SPH) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fluid: SPH), kekeliruan khas pembaca adalah tertukar antara fluid: SPH) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan fluid: SPH) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian pendalaman: fluid: SPH). Pada akhir subbab, pembaca sanggup membedakan fluid: SPH) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: fluid: SPH).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fluid: SPH) pada kasus nyata dalam pendalaman: fluid: SPH)</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (fluid: SPH)) diurai lebih dulu, sebab kekeliruan pada pendalaman: fluid: SPH) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem dua belas prinsip animasi membuat gerak meyakinkan pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: fluid: SPH). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fluid: SPH)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fluid: SPH) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: fluid: SPH). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motion capture merekam gerak aktor nyata, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Salah tafsir yang lazim mengenai fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian pendalaman: fluid: SPH). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluid: SPH) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai fluid: SPH) dalam pendalaman: fluid: SPH)</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem skinning mengikat mesh ke rig lewat bobot verteks pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: fluid: SPH). Ruang subbab sebelumnya ("Penerapan fluid: SPH) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fluid: SPH) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fluid: SPH) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: fluid: SPH). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motion capture merekam gerak aktor nyata, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Pertanyaan terbuka terkait fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian pendalaman: fluid: SPH). Pada akhir subbab, pembaca sanggup membedakan fluid: SPH) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: fluid: SPH).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fluid: SPH) dalam pendalaman: fluid: SPH)</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: fluid: SPH). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: fluid: SPH). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai fluid: SPH)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian pendalaman: fluid: SPH). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluid: SPH) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fluid: SPH) dalam pendalaman: fluid: SPH)</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: fluid: SPH). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fluid: SPH)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem tweening menginterpolasi gerak antar keyframe; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Teknik pengukuran yang terkait dengan fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian pendalaman: fluid: SPH). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluid: SPH) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fluid: SPH) dalam pendalaman: fluid: SPH)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: fluid: SPH). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: fluid: SPH). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: fluid: SPH) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi industri". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada fluid: SPH) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: fluid: SPH). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dua belas prinsip animasi membuat gerak meyakinkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
+<summary><h3>E. Substepping Kecil vs Banyak Iterasi Constraint</h3></summary>
+<p><strong>Catatan:</strong> Strategi optimal membagi anggaran CPU antara pembagian waktu dan iterasi dalam satu substep.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan rasio substep terhadap iterasi constraint untuk mempercepat konvergensi material kaku.</p>
+<h4>Poin bahasan</h4><ul><li>Dalam XPBD, meningkatkan jumlah substep jauh lebih efektif mengeraskan pegas daripada menambah iterasi pada timestep besar.</li><li>Substep kecil juga meningkatkan akurasi deteksi kolisi benda bergerak cepat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Biaya kira-kira sebanding dengan <code>N_substep × (T_collision + K_iter × T_constraint)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji konfigurasi <code>4 substep × 4 iter</code> dibanding <code>1 substep × 16 iter</code> pada adegan jatuhan kain berkecepatan sama.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika <code>T_collision = 1 ms</code> dan <code>T_constraint = 0,1 ms</code>: <code>4×(1+0,4) = 5,6 ms</code> vs <code>1×(1+1,6) = 2,6 ms</code>, namun konfigurasi pertama memangkas energi galat elastis lebih tajam. Latihan: Hitung total waktu untuk <code>6 substep × 2 iter</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Substepping Kecil vs Banyak Iterasi Constraint' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 2 menuju penerapan lanjutan dan integrasi pipeline pada Bab 4. Sumber: Macklin et al. (2016), XPBD; Unreal Engine Chaos Physics Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menaikkan substep berlebihan untuk adegan statis yang hanya membutuhkan penyelesaian kolisi pelan.</p>
 </details>
-
-<details>
-<summary><h2>Bab 18: Parameter penentu dan sensitivitasnya pada aplikasi industri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian aplikasi industri dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar aplikasi industri; Bukti, data, dan contoh pendukung aplikasi industri; Pertanyaan terbuka terkait aplikasi industri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada aplikasi industri sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian aplikasi industri dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian aplikasi industri dalam parameter penentu dan sensitivitasnya pada aplikasi industri</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi industri dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada aplikasi industri bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal aplikasi industri dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi industri diambil kasus yang memuat aplikasi industri, lalu aplikasi industri dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi industri dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi industri harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, aplikasi industri meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi industri dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi industri — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada aplikasi industri</li>
-    <li>Pokok hubungan dasar aplikasi industri pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: motion capture merekam gerak aktor nyata. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi industri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi industri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada aplikasi industri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi industri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem motion capture merekam gerak aktor nyata, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi industri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam parameter penentu dan sensitivitasnya pada aplikasi industri</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung aplikasi industri pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi industri, dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi industri.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi industri, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi industri yang memuat aplikasi industri: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada aplikasi industri baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi industri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi industri, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi industri") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait aplikasi industri dalam parameter penentu dan sensitivitasnya pada aplikasi industri</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — aplikasi industri — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi industri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi industri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi industri") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi industri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sintesis sementara mengenai aplikasi industri</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi industri secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi industri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi industri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai aplikasi industri dalam parameter penentu dan sensitivitasnya pada aplikasi industri</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti aplikasi industri sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (aplikasi industri) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi industri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur aplikasi industri diringkas oleh pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi aplikasi industri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi industri dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada aplikasi industri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi industri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang aplikasi industri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi industri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi industri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi industri" sebagai bekal masuk; tanpa bekal itu, aplikasi industri kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi industri untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi industri sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
-
 <details>
-<summary><h2>Bab 19: Pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian simulasi (cloth, hair, rigid body, soft body dan kedudukannya dalam bab ini; Penerapan simulasi (cloth, hair, rigid body, soft body pada kasus nyata; Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body; Pertanyaan terbuka terkait simulasi (cloth, hair, rigid body, soft body. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian simulasi (cloth, hair, rigid body, soft body dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok simulasi (cloth tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian simulasi (cloth dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti simulasi (cloth, hair, rigid body, soft body sebagaimana dirumuskan pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — simulasi (cloth; hair; rigid body — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur simulasi (cloth, hair, rigid body, soft body diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi simulasi (cloth, hair, rigid body, soft body pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus simulasi (cloth dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada simulasi (cloth, hair, rigid body, soft body, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data simulasi (cloth yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang simulasi (cloth, hair, rigid body, soft body dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Ruang subbab berikutnya ("Penerapan simulasi (cloth, hair, rigid body, soft body pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, simulasi (cloth, hair, rigid body, soft body meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Ke depan, hasilnya diteruskan ke "Penerapan simulasi (cloth, hair, rigid body, soft body pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pemetaan UV menentukan letak tekstur pada model; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil simulasi (cloth, hair, rigid body, soft body sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan simulasi (cloth, hair, rigid body, soft body pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai simulasi (cloth — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan simulasi (cloth dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti simulasi (cloth, hair, rigid body, soft body sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — simulasi (cloth; hair; rigid body — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur simulasi (cloth, hair, rigid body, soft body diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi simulasi (cloth, hair, rigid body, soft body pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus simulasi (cloth dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada simulasi (cloth, hair, rigid body, soft body, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data simulasi (cloth yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang simulasi (cloth, hair, rigid body, soft body dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian simulasi (cloth, hair, rigid body, soft body dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian simulasi (cloth, hair, rigid body, soft body dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil simulasi (cloth, hair, rigid body, soft body sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada simulasi (cloth, hair, rigid body, soft body rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem dua belas prinsip animasi membuat gerak meyakinkan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai simulasi (cloth — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai simulasi (cloth dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simulasi (cloth, hair, rigid body, soft body, dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — simulasi (cloth; hair; rigid body — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simulasi (cloth, hair, rigid body, soft body.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simulasi (cloth, hair, rigid body, soft body, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body yang memuat simulasi (cloth: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada simulasi (cloth, hair, rigid body, soft body baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simulasi (cloth diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simulasi (cloth, hair, rigid body, soft body, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Ruang subbab sebelumnya ("Penerapan simulasi (cloth, hair, rigid body, soft body pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan simulasi (cloth, hair, rigid body, soft body pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait simulasi (cloth, hair, rigid body, soft body", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada simulasi (cloth, hair, rigid body, soft body ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (dua belas prinsip animasi membuat gerak meyakinkan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pertanyaan terbuka terkait simulasi (cloth, hair, rigid body, soft body</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil simulasi (cloth dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait simulasi (cloth dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simulasi (cloth, hair, rigid body, soft body, dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (simulasi (cloth; hair; rigid body) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simulasi (cloth, hair, rigid body, soft body.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simulasi (cloth, hair, rigid body, soft body, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body yang memuat simulasi (cloth: diketahui dan ditanyakan ditulis lebih dulu, pakem motion capture merekam gerak aktor nyata diterapkan pada simulasi (cloth, hair, rigid body, soft body baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simulasi (cloth diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simulasi (cloth, hair, rigid body, soft body, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body") dan subbab berikutnya ("Sejarah singkat pemahaman tentang simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang simulasi (cloth, hair, rigid body, soft body", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang simulasi (cloth, hair, rigid body, soft body</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil simulasi (cloth dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang simulasi (cloth dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti simulasi (cloth, hair, rigid body, soft body sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — simulasi (cloth; hair; rigid body — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur simulasi (cloth, hair, rigid body, soft body diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi simulasi (cloth, hair, rigid body, soft body pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus simulasi (cloth dari awal sampai akhir: rumusan soal, penerapan pakem tweening menginterpolasi gerak antar keyframe pada simulasi (cloth, hair, rigid body, soft body, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data simulasi (cloth yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang simulasi (cloth, hair, rigid body, soft body dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait simulasi (cloth, hair, rigid body, soft body" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar simulasi (cloth, hair, rigid body, soft body untuk dipakai pada bab berikutnya, "Pendalaman: simulasi (cloth, hair, rigid body, soft body". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem graph editor menyetel kurva interpolasi antar bingkai; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil simulasi (cloth, hair, rigid body, soft body sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h2>Bab 4: Deteksi dan Respons Kolisi untuk Simulasi</h2></summary>
+<p><strong>Catatan:</strong> Membahas broad-phase BVH/Spatial Hash, narrow-phase primitif/SDF, continuous collision detection (CCD), dan gesekan Coulomb.</p>
+<details>
+<summary><h3>A. Broad-Phase: AABB, SAP, dan BVH</h3></summary>
+<p><strong>Catatan:</strong> Penyaringan cepat pasangan objek berpotensi bertabrakan sebelum uji segitiga mahal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan kompleksitas Sweep-and-Prune (SAP) dan Bounding Volume Hierarchy (BVH).</p>
+<h4>Poin bahasan</h4><ul><li>Uji pasangan naif memakan biaya <code>O(N²)</code> yang tidak skalabel di atas ratusan objek.</li><li>BVH dan Spatial Hash memangkas pasangan kandidat hingga mendekati <code>O(N log N)</code> atau <code>O(N)</code>.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pasangan naif untuk <code>N</code> objek: <code>N(N - 1) / 2</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bangun AABB sedikit mengembang (margin <code>thickness</code>) agar objek cepat tidak terlewat di antara substep.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk <code>1.000</code> objek, uji naif memerlukan <code>499.500</code> pemeriksaan AABB, sedangkan BVH dengan rata-rata <code>12</code> kandidat per objek hanya butuh sekitar <code>12.000</code> uji (pangkas <code>97,6%</code>). Latihan: Hitung jumlah pasangan naif untuk <code>400</code> objek.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Broad-Phase: AABB, SAP, dan BVH' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 3 menuju penerapan lanjutan dan integrasi pipeline pada Bab 5. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>AABB yang terlalu ketat tanpa margin kecepatan dapat menyembunyikan kolisi pada gerak cepat.</p>
 </details>
-
 <details>
-<summary><h2>Bab 20: Pendalaman: simulasi (cloth, hair, rigid body, soft body</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian simulasi (cloth, hair, rigid body, soft body dan kedudukannya dalam bab ini; Mekanisme simulasi (cloth, hair, rigid body, soft body langkah demi langkah; Bukti, data, dan contoh pendukung simulasi (cloth, hair, rigid body, soft body; Batas keabsahan dan kegagalan model simulasi (cloth, hair, rigid body, soft body. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: simulasi (cloth, hair, rigid body, soft body sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian simulasi (cloth, hair, rigid body, soft body dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pendalaman: simulasi (cloth, hair, rigid body, soft body. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai simulasi (cloth — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian simulasi (cloth dalam pendalaman: simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti simulasi (cloth, hair, rigid body, soft body sebagaimana dirumuskan pakem kelompok Animasi 3D: graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — simulasi (cloth; hair; rigid body — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: simulasi (cloth, hair, rigid body, soft body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur simulasi (cloth, hair, rigid body, soft body diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi simulasi (cloth, hair, rigid body, soft body pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus simulasi (cloth dari awal sampai akhir: rumusan soal, penerapan pakem pemetaan UV menentukan letak tekstur pada model pada simulasi (cloth, hair, rigid body, soft body, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data simulasi (cloth yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang simulasi (cloth, hair, rigid body, soft body dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: simulasi (cloth, hair, rigid body, soft body. Ruang subbab berikutnya ("Mekanisme simulasi (cloth, hair, rigid body, soft body langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, simulasi (cloth, hair, rigid body, soft body meletakkan bekal bagi seluruh rangkaian pendalaman: simulasi (cloth, hair, rigid body, soft body. Ke depan, hasilnya diteruskan ke "Mekanisme simulasi (cloth, hair, rigid body, soft body langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil simulasi (cloth, hair, rigid body, soft body sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Mekanisme simulasi (cloth, hair, rigid body, soft body langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pendalaman: simulasi (cloth, hair, rigid body, soft body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil simulasi (cloth dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme simulasi (cloth dalam pendalaman: simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: simulasi (cloth, hair, rigid body, soft body dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Pembaca dikenalkan pada kosakata pokoknya — simulasi (cloth; hair; rigid body — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: simulasi (cloth, hair, rigid body, soft body, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada simulasi (cloth, hair, rigid body, soft body bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal simulasi (cloth, hair, rigid body, soft body dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: simulasi (cloth, hair, rigid body, soft body diambil kasus yang memuat simulasi (cloth, lalu simulasi (cloth, hair, rigid body, soft body dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data simulasi (cloth dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga simulasi (cloth, hair, rigid body, soft body harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: simulasi (cloth, hair, rigid body, soft body dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian simulasi (cloth, hair, rigid body, soft body dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian simulasi (cloth, hair, rigid body, soft body dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung simulasi (cloth, hair, rigid body, soft body", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: simulasi (cloth, hair, rigid body, soft body dengan pakem skinning mengikat mesh ke rig lewat bobot verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada simulasi (cloth, hair, rigid body, soft body, kekeliruan khas pembaca adalah tertukar antara simulasi (cloth dan hair, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti, data, dan contoh pendukung simulasi (cloth, hair, rigid body, soft body</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pendalaman: simulasi (cloth, hair, rigid body, soft body. Pada akhir subbab, pembaca sanggup membedakan simulasi (cloth dari hair dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: simulasi (cloth, hair, rigid body, soft body.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam pendalaman: simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung simulasi (cloth pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: simulasi (cloth, hair, rigid body, soft body dipahami mengikuti pakem kelompok Animasi 3D — skinning mengikat mesh ke rig lewat bobot verteks. Istilah penyusunnya — simulasi (cloth; hair; rigid body — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: simulasi (cloth, hair, rigid body, soft body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada simulasi (cloth, hair, rigid body, soft body bertumpu pada pakem kelompok ini: pemetaan UV menentukan letak tekstur pada model. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal simulasi (cloth, hair, rigid body, soft body dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: simulasi (cloth, hair, rigid body, soft body diambil kasus yang memuat simulasi (cloth, lalu simulasi (cloth, hair, rigid body, soft body dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data simulasi (cloth dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga simulasi (cloth, hair, rigid body, soft body harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: simulasi (cloth, hair, rigid body, soft body. Ruang subbab sebelumnya ("Mekanisme simulasi (cloth, hair, rigid body, soft body langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme simulasi (cloth, hair, rigid body, soft body langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model simulasi (cloth, hair, rigid body, soft body", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: simulasi (cloth, hair, rigid body, soft body dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model simulasi (cloth, hair, rigid body, soft body</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pendalaman: simulasi (cloth, hair, rigid body, soft body. Pada akhir subbab, pembaca sanggup membedakan simulasi (cloth dari hair dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: simulasi (cloth, hair, rigid body, soft body.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam pendalaman: simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok kegagalan model simulasi (cloth pada subbab ini</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: simulasi (cloth, hair, rigid body, soft body dipahami mengikuti pakem kelompok Animasi 3D — motion capture merekam gerak aktor nyata. Unsur istilah yang menyusunnya (simulasi (cloth; hair; rigid body) diurai lebih dulu, sebab kekeliruan pada pendalaman: simulasi (cloth, hair, rigid body, soft body umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada simulasi (cloth, hair, rigid body, soft body bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal simulasi (cloth, hair, rigid body, soft body dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: simulasi (cloth, hair, rigid body, soft body diambil kasus yang memuat simulasi (cloth, lalu simulasi (cloth, hair, rigid body, soft body dikerjakan mengikuti pakem dua belas prinsip animasi membuat gerak meyakinkan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data simulasi (cloth dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga simulasi (cloth, hair, rigid body, soft body harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: simulasi (cloth, hair, rigid body, soft body dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung simulasi (cloth, hair, rigid body, soft body") dan subbab berikutnya ("Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung simulasi (cloth, hair, rigid body, soft body" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: simulasi (cloth, hair, rigid body, soft body dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pendalaman: simulasi (cloth, hair, rigid body, soft body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil simulasi (cloth dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah tafsir yang lazim mengenai simulasi (cloth dalam pendalaman: simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: simulasi (cloth, hair, rigid body, soft body dipahami mengikuti pakem kelompok Animasi 3D — graph editor menyetel kurva interpolasi antar bingkai. Istilah penyusunnya — simulasi (cloth; hair; rigid body — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pendalaman: simulasi (cloth, hair, rigid body, soft body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada simulasi (cloth, hair, rigid body, soft body bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal simulasi (cloth, hair, rigid body, soft body dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: simulasi (cloth, hair, rigid body, soft body diambil kasus yang memuat simulasi (cloth, lalu simulasi (cloth, hair, rigid body, soft body dikerjakan mengikuti pakem tweening menginterpolasi gerak antar keyframe sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data simulasi (cloth dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga simulasi (cloth, hair, rigid body, soft body harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pendalaman: simulasi (cloth, hair, rigid body, soft body dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model simulasi (cloth, hair, rigid body, soft body") dan subbab berikutnya ("Sintesis sementara mengenai simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model simulasi (cloth, hair, rigid body, soft body" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai simulasi (cloth, hair, rigid body, soft body", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: simulasi (cloth, hair, rigid body, soft body dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada simulasi (cloth, hair, rigid body, soft body, kekeliruan khas pembaca adalah tertukar antara simulasi (cloth dan hair, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sintesis sementara mengenai simulasi (cloth, hair, rigid body, soft body</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan simulasi (cloth, hair, rigid body, soft body secara tepat dalam rangkaian pendalaman: simulasi (cloth, hair, rigid body, soft body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil simulasi (cloth dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai simulasi (cloth dalam pendalaman: simulasi (cloth, hair, rigid body, soft body</li>
-    <li>Pokok hair pada subbab ini</li>
-    <li>Pokok rigid body pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah simulasi (cloth, hair, rigid body, soft body, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Unsur istilah yang menyusunnya (simulasi (cloth; hair; rigid body) diurai lebih dulu, sebab kekeliruan pada pendalaman: simulasi (cloth, hair, rigid body, soft body umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks simulasi (cloth, hair, rigid body, soft body.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada simulasi (cloth, hair, rigid body, soft body, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: simulasi (cloth, hair, rigid body, soft body yang memuat simulasi (cloth: diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada simulasi (cloth, hair, rigid body, soft body baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada simulasi (cloth diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada simulasi (cloth, hair, rigid body, soft body, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: simulasi (cloth, hair, rigid body, soft body. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai simulasi (cloth, hair, rigid body, soft body" sebagai bekal masuk; tanpa bekal itu, simulasi (cloth, hair, rigid body, soft body kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: simulasi (cloth, hair, rigid body, soft body untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami fluid: SPH)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
+<summary><h3>B. Narrow-Phase dan Signed Distance Field (SDF)</h3></summary>
+<p><strong>Catatan:</strong> Representasi volume jarak bertanda untuk kolisi karakter yang halus dan bebas lubang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan SDF dan uji vertex-triangle untuk mendeteksi penetrasi dengan presisi.</p>
+<h4>Poin bahasan</h4><ul><li>SDF menyimpan jarak terdekat ke permukaan: negatif di dalam, nol di permukaan, positif di luar.</li><li>Sangat stabil sebagai collider tubuh untuk kain dan rambut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Penetrasi terjadi jika <code>φ(x) < r_thickness</code>; normal dorongan adalah <code>n = ∇φ(x) / |∇φ(x)|</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah mesh karakter menjadi volume SDF resolusi sedang, lalu dorong vertex keluar searah normal gradien.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Volume SDF <code>128 × 128 × 128</code> float32 memerlukan <code>2.097.152 × 4 B = 8.388.608 B</code> (<code>8,39 MB</code> desimal). Latihan: Hitung ukuran SDF <code>64³</code> dengan float32.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Narrow-Phase dan Signed Distance Field (SDF)' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 3 menuju penerapan lanjutan dan integrasi pipeline pada Bab 5. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>SDF beresolusi terlalu rendah membulatkan ujung jari dan lipatan ketiak sehingga kain melayang.</p>
 </details>
-
 <details>
-<summary><h2>Bab 21: Perbandingan pendekatan dalam memahami fluid: SPH)</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian fluid: SPH) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar fluid: SPH); Mekanisme fluid: SPH) langkah demi langkah; Bukti, data, dan contoh pendukung fluid: SPH). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami fluid: SPH) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian fluid: SPH) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami fluid: SPH). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fluid: SPH) dalam perbandingan pendekatan dalam memahami fluid: SPH)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami fluid: SPH) yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami fluid: SPH). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fluid: SPH) meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami fluid: SPH). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Besaran penentu dan hubungan dasar fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami fluid: SPH). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami fluid: SPH)</li>
-    <li>Pokok hubungan dasar fluid: SPH) pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami fluid: SPH) yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami fluid: SPH). Ruang subbab sebelumnya ("Pengertian fluid: SPH) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme fluid: SPH) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fluid: SPH) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme fluid: SPH) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem tweening menginterpolasi gerak antar keyframe dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fluid: SPH) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (graph editor menyetel kurva interpolasi antar bingkai); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Mekanisme fluid: SPH) langkah demi langkah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami fluid: SPH). Pada akhir subbab, pembaca sanggup membedakan fluid: SPH) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami fluid: SPH).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mekanisme fluid: SPH) langkah demi langkah dalam perbandingan pendekatan dalam memahami fluid: SPH)</li>
-    <li>Kerangka: skinning mengikat mesh ke rig lewat bobot verteks; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami fluid: SPH) yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem graph editor menyetel kurva interpolasi antar bingkai diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami fluid: SPH). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar fluid: SPH)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem motion capture merekam gerak aktor nyata dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fluid: SPH) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (skinning mengikat mesh ke rig lewat bobot verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Bukti, data, dan contoh pendukung fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami fluid: SPH). Pada akhir subbab, pembaca sanggup membedakan fluid: SPH) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami fluid: SPH).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami fluid: SPH)</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung fluid: SPH) pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluid: SPH) dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami fluid: SPH). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluid: SPH) bertumpu pada pakem kelompok ini: graph editor menyetel kurva interpolasi antar bingkai. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluid: SPH) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami fluid: SPH) diambil kasus yang memuat fluid: SPH), lalu fluid: SPH) dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluid: SPH) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluid: SPH) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme fluid: SPH) langkah demi langkah") dan subbab berikutnya ("Penerapan fluid: SPH) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mekanisme fluid: SPH) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan fluid: SPH) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami fluid: SPH) dengan pakem dua belas prinsip animasi membuat gerak meyakinkan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Penerapan fluid: SPH) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami fluid: SPH). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fluid: SPH) pada kasus nyata dalam perbandingan pendekatan dalam memahami fluid: SPH)</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (fluid: SPH)) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami fluid: SPH) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami fluid: SPH) yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami fluid: SPH). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung fluid: SPH)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fluid: SPH) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (motion capture merekam gerak aktor nyata); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Sejarah singkat pemahaman tentang fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami fluid: SPH). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluid: SPH) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fluid: SPH) dalam perbandingan pendekatan dalam memahami fluid: SPH)</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluid: SPH) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami fluid: SPH). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluid: SPH) bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluid: SPH) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami fluid: SPH) diambil kasus yang memuat fluid: SPH), lalu fluid: SPH) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluid: SPH) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluid: SPH) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami fluid: SPH). Ruang subbab sebelumnya ("Penerapan fluid: SPH) pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fluid: SPH) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami fluid: SPH) dengan pakem pemetaan UV menentukan letak tekstur pada model; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian perbandingan pendekatan dalam memahami fluid: SPH). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fluid: SPH) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai fluid: SPH) dalam perbandingan pendekatan dalam memahami fluid: SPH)</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan pendekatan dalam memahami fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami fluid: SPH) untuk dipakai pada bab berikutnya, "Mekanisme di balik fluid: SPH)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>C. Continuous Collision Detection (CCD) Anti-Tunneling</h3></summary>
+<p><strong>Catatan:</strong> Pencegahan objek tipis menembus permukaan pada kecepatan tinggi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung waktu dampak (TOI) sepanjang lintasan gerak <code>x_n → x_{n+1}</code>.</p>
+<h4>Poin bahasan</h4><ul><li>Discrete Collision Detection (DCD) gagal saat perpindahan satu substep melebihi ketebalan collider.</li><li>CCD menyapu lintasan titik atau tepi untuk menemukan kontak pertama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Syarat rawan tunneling: <code>|v| × Δt_sub > thickness</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aktifkan CCD pada kain tipis, proyektil cepat, atau lengan karakter yang mengayun keras.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kain bergerak <code>v = 6 m/s</code> pada <code>24 FPS</code> (<code>1 substep</code>) berpindah <code>0,25 m</code>/frame, jauh melampaui ketebalan <code>0,01 m</code>; diperlukan minimal <code>25 substep</code> tanpa CCD. Latihan: Hitung perpindahan per substep untuk <code>v = 4 m/s</code> pada <code>48 Hz</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Continuous Collision Detection (CCD) Anti-Tunneling' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 3 menuju penerapan lanjutan dan integrasi pipeline pada Bab 5. Sumber: House & Breen (2000), Cloth Modeling and Animation.</p>
+<h4>Kesalahan umum</h4><p>Jangan mematikan ketebalan margin (collision offset) saat menguji CCD pada kain satu lapis.</p>
 </details>
-
 <details>
-<summary><h2>Bab 22: Mekanisme di balik fluid: SPH)</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian fluid: SPH) dan kedudukannya dalam bab ini; Penerapan fluid: SPH) pada kasus nyata; Pertanyaan terbuka terkait fluid: SPH); Sejarah singkat pemahaman tentang fluid: SPH). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik fluid: SPH) sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian fluid: SPH) dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian mekanisme di balik fluid: SPH). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluid: SPH) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian fluid: SPH) dalam mekanisme di balik fluid: SPH)</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluid: SPH) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Unsur istilah yang menyusunnya (fluid: SPH)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik fluid: SPH) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluid: SPH) bertumpu pada pakem kelompok ini: skinning mengikat mesh ke rig lewat bobot verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluid: SPH) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik fluid: SPH) diambil kasus yang memuat fluid: SPH), lalu fluid: SPH) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluid: SPH) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluid: SPH) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan fluid: SPH) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, fluid: SPH) meletakkan bekal bagi seluruh rangkaian mekanisme di balik fluid: SPH). Ke depan, hasilnya diteruskan ke "Penerapan fluid: SPH) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik fluid: SPH) dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Penerapan fluid: SPH) pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian mekanisme di balik fluid: SPH). Pada akhir subbab, pembaca sanggup membedakan fluid: SPH) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik fluid: SPH).</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan fluid: SPH) pada kasus nyata dalam mekanisme di balik fluid: SPH)</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: dua belas prinsip animasi membuat gerak meyakinkan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluid: SPH) dipahami mengikuti pakem kelompok Animasi 3D — tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluid: SPH) bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluid: SPH) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik fluid: SPH) diambil kasus yang memuat fluid: SPH), lalu fluid: SPH) dikerjakan mengikuti pakem graph editor menyetel kurva interpolasi antar bingkai sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluid: SPH) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluid: SPH) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini mekanisme di balik fluid: SPH) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian fluid: SPH) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian fluid: SPH) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik fluid: SPH) dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada fluid: SPH), kekeliruan khas pembaca adalah tertukar antara fluid: SPH) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Pertanyaan terbuka terkait fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian mekanisme di balik fluid: SPH). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil fluid: SPH) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pertanyaan terbuka terkait fluid: SPH) dalam mekanisme di balik fluid: SPH)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fluid: SPH) yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem dua belas prinsip animasi membuat gerak meyakinkan diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik fluid: SPH). Ruang subbab sebelumnya ("Penerapan fluid: SPH) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan fluid: SPH) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Sejarah singkat pemahaman tentang fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian mekanisme di balik fluid: SPH). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok fluid: SPH) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang fluid: SPH) dalam mekanisme di balik fluid: SPH)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: skinning mengikat mesh ke rig lewat bobot verteks</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: fluid: SPH) dipahami mengikuti pakem kelompok Animasi 3D — dua belas prinsip animasi membuat gerak meyakinkan. Pembaca dikenalkan pada kosakata pokoknya — fluid: SPH) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik fluid: SPH), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada fluid: SPH) bertumpu pada pakem kelompok ini: tweening menginterpolasi gerak antar keyframe. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal fluid: SPH) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik fluid: SPH) diambil kasus yang memuat fluid: SPH), lalu fluid: SPH) dikerjakan mengikuti pakem pemetaan UV menentukan letak tekstur pada model sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data fluid: SPH) dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga fluid: SPH) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik fluid: SPH). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait fluid: SPH)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik fluid: SPH) dengan pakem motion capture merekam gerak aktor nyata; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Teknik pengukuran yang terkait dengan fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian mekanisme di balik fluid: SPH). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluid: SPH) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok teknik pengukuran yang terkait dengan fluid: SPH) dalam mekanisme di balik fluid: SPH)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah fluid: SPH), dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fluid: SPH). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks fluid: SPH).</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada fluid: SPH), lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik fluid: SPH) yang memuat fluid: SPH): diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada fluid: SPH) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada fluid: SPH) diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada fluid: SPH), lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik fluid: SPH). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang fluid: SPH)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam fluid: SPH)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada fluid: SPH) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (tweening menginterpolasi gerak antar keyframe); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam fluid: SPH)</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan fluid: SPH) secara tepat dalam rangkaian mekanisme di balik fluid: SPH). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai fluid: SPH) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam fluid: SPH) dalam mekanisme di balik fluid: SPH)</li>
-    <li>Kerangka: pemetaan UV menentukan letak tekstur pada model; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti fluid: SPH) sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Istilah penyusunnya — fluid: SPH) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik fluid: SPH). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur fluid: SPH) diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi fluid: SPH) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus fluid: SPH) dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada fluid: SPH), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data fluid: SPH) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang fluid: SPH) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik fluid: SPH). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan fluid: SPH)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan fluid: SPH)" sebagai bekal masuk; tanpa bekal itu, fluid: SPH) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik fluid: SPH) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil fluid: SPH) sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>D. Gesekan Statis dan Dinamis Coulomb</h3></summary>
+<p><strong>Catatan:</strong> Model penahanan tangensial agar kain tidak meluncur licin di bahu dan rigid body tidak selip.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan batas gaya/impuls gesekan tangensial berdasarkan gaya normal.</p>
+<h4>Poin bahasan</h4><ul><li>Gesekan statis menahan objek tetap diam hingga gaya tangensial melewati ambang <code>μ_s F_n</code>.</li><li>Gesekan dinamis bekerja saat objek sudah bergeser menggunakan koefisien <code>μ_d ≤ μ_s</code>.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>|F_t| ≤ μ_s F_n</code> (statis); <code>F_t = -μ_d F_n t̂</code> (dinamis).</p>
+<h4>Rumus &amp; prosedur</h4><p>Proyeksikan perpindahan relatif ke bidang tangen kontak, lalu batasi besarnya sesuai <code>μ × d_penetrasi</code>.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Balok bermassa <code>5 kg</code> di lantai datar (<code>F_n = 49,05 N</code>) dengan <code>μ_s = 0,6</code> menahan gaya dorong hingga <code>29,43 N</code> sebelum mulai bergeser. Latihan: Hitung gaya gesek dinamis saat bergeser jika <code>μ_d = 0,4</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Gesekan Statis dan Dinamis Coulomb' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 3 menuju penerapan lanjutan dan integrasi pipeline pada Bab 5. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Koefisien gesek nol membuat gaun terus merosot dari bahu meski karakter hanya berdiri.</p>
 </details>
-
 <details>
-<summary><h2>Bab 23: Sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Simulasi: Cloth, Hair, dan Rigid Body" (Bidang Ilmu Komputer, cabang Grafika, Antarmuka, dan Multimedia, kelompok Animasi 3D). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata; Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: motion capture merekam gerak aktor nyata</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Animasi 3D: dua belas prinsip animasi membuat gerak meyakinkan. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: motion capture merekam gerak aktor nyata. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem graph editor menyetel kurva interpolasi antar bingkai dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok data pada subbab ini</li>
-    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
-    <li>Kerangka: motion capture merekam gerak aktor nyata; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: graph editor menyetel kurva interpolasi antar bingkai. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem pemetaan UV menentukan letak tekstur pada model diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem skinning mengikat mesh ke rig lewat bobot verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
-    <li>Kerangka: graph editor menyetel kurva interpolasi antar bingkai; kerangka kerja terkait: tweening menginterpolasi gerak antar keyframe</li>
-    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Animasi 3D: motion capture merekam gerak aktor nyata. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pemetaan UV menentukan letak tekstur pada model. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem skinning mengikat mesh ke rig lewat bobot verteks diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem dua belas prinsip animasi membuat gerak meyakinkan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pemetaan UV menentukan letak tekstur pada model); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok kegagalan model sintesis pada subbab ini</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; kerangka kerja terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Animasi 3D — pemetaan UV menentukan letak tekstur pada model. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: dua belas prinsip animasi membuat gerak meyakinkan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem motion capture merekam gerak aktor nyata sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body dengan pakem graph editor menyetel kurva interpolasi antar bingkai; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: tweening menginterpolasi gerak antar keyframe; dimensi hitung terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: skinning mengikat mesh ke rig lewat bobot verteks. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: tweening menginterpolasi gerak antar keyframe. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem dua belas prinsip animasi membuat gerak meyakinkan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok perbandingan dengan pendekatan lain dalam sintesis dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; dimensi hitung terkait: pemetaan UV menentukan letak tekstur pada model</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: pemetaan UV menentukan letak tekstur pada model. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: skinning mengikat mesh ke rig lewat bobot verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem graph editor menyetel kurva interpolasi antar bingkai pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem motion capture merekam gerak aktor nyata; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sintesis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body</li>
-    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
-    <li>Kerangka: dua belas prinsip animasi membuat gerak meyakinkan; kerangka kerja terkait: graph editor menyetel kurva interpolasi antar bingkai</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Animasi 3D: tweening menginterpolasi gerak antar keyframe. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: dua belas prinsip animasi membuat gerak meyakinkan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem motion capture merekam gerak aktor nyata pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: simulasi: Cloth, Hair, dan Rigid Body. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Animasi 3D. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem skinning mengikat mesh ke rig lewat bobot verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
-
-  </details>
-
+<summary><h3>E. Self-Collision pada Kain dan Penanganan Pinning</h3></summary>
+<p><strong>Catatan:</strong> Resolusi tabrakan antar lipatan kain sendiri agar tidak saling menembus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menonaktifkan pasangan vertex berdekatan secara topologis sambil memantau lipatan jauh.</p>
+<h4>Poin bahasan</h4><ul><li>Self-collision memicu biaya komputasi tinggi namun wajib untuk gaun berlapis dan bendera berlipat.</li><li>Pasangan tepi yang terlalu rapat harus dikecualikan agar tidak saling mendorong permanen.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jarak aman self-collision: <code>d_self < min_edge_length</code> agar vertex tetangga tidak berkonflik.</p>
+<h4>Rumus &amp; prosedur</h4><p>Atur <code>d_self</code> sekitar <code>40%–60%</code> panjang tepi rata-rata mesh simulasi dan aktifkan deteksi hanya pada panel aktif.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kain dengan panjang tepi rata-rata <code>1,2 cm</code> idealnya memakai radius self-collision <code>0,5–0,7 cm</code>. Latihan: Tentukan rentang radius aman untuk tepi <code>0,8 cm</code>.</p>
+<h4>Batas Cakupan</h4><p>Fokus pembahasan 'Self-Collision pada Kain dan Penanganan Pinning' dibatasi pada fondasi numerik dan solver simulasi; implementasi skinning tulang dasar (Buku 07) serta shader/render (Buku 11) berada di luar lingkup.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 3 menuju penerapan lanjutan dan integrasi pipeline pada Bab 5. Sumber: House & Breen (2000), Cloth Modeling and Animation.</p>
+<h4>Kesalahan umum</h4><p>Radius self-collision lebih besar dari panjang tepi membuat kain langsung menggembung dan meledak.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 5: Simulasi Kain (Cloth): Topologi dan Parameter Material</h2></summary>
+<p><strong>Catatan:</strong> Membedah struktur mesh kain, jenis pegas (structural/shear/bending), karakteristik tekstil, anisotropy, dan proxy wrapping.</p>
+<details>
+<summary><h3>A. Topologi Mesh Kain dan Kepadatan Segitiga</h3></summary>
+<p><strong>Catatan:</strong> Pengaruh bentuk quad, segitiga isotropik, dan resolusi poligon terhadap kealamian lipatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih topologi seragam agar kerutan terbentuk halus tanpa bias arah grid.</p>
+<h4>Poin bahasan</h4><ul><li>Grid quad berorientasi seragam cenderung memicu lipatan diagonal kaku.</li><li>Triangulasi isotropik atau remesh merata menghasilkan drape lebih organik.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kerapatan permukaan: <code>ρ_poly = N_tri / A_kain</code> (segitiga/m²).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan ukuran sisi seragam di seluruh panel pakaian; hindari segitiga sangat tipis (sliver).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jubah seluas <code>1,5 m²</code> dengan tepi rata-rata <code>2 cm</code> (luas segitiga <code>≈ 1,732 × 10⁻⁴ m²</code>) membutuhkan sekitar <code>8.660</code> segitiga. Latihan: Hitung perkiraan jumlah segitiga bila tepi diperkecil ke <code>1 cm</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Topologi Mesh Kain dan Kepadatan Segitiga' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 4 menuju penerapan lanjutan dan integrasi pipeline pada Bab 6. Sumber: House & Breen (2000), Cloth Modeling and Animation.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai mesh render beresolusi tinggi berhiasan kancing 3D langsung sebagai mesh simulasi.</p>
+</details>
+<details>
+<summary><h3>B. Pegas Structural, Shear, dan Bending</h3></summary>
+<p><strong>Catatan:</strong> Tiga komponen mekanis pembentuk perilaku elastis lembaran tekstil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan fungsi ketahanan tarik, geser bidang, dan tekukan pada model kain.</p>
+<h4>Poin bahasan</h4><ul><li>Structural mengatur kelenturan tarik (stretch) sepanjang arah benang.</li><li>Shear menahan deformasi jajar genjang; bending mengendalikan radius lipatan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Energi elastis kira-kira <code>E = E_stretch + E_shear + E_bend</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Naikkan stiffness stretch hingga kain hampir tak melar, lalu sesuaikan bending sesuai ketebalan tekstil.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kain sutra memakai rasio <code>k_bend / k_stretch</code> sangat kecil (<code>~0,001</code>) sehingga mudah berkerut halus, sedangkan kulit tebal memakai rasio jauh lebih tinggi. Latihan: Bandingkan jumlah jenis pegas yang aktif pada kain tenun dibanding tali 1D.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Pegas Structural, Shear, dan Bending' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 4 menuju penerapan lanjutan dan integrasi pipeline pada Bab 6. Sumber: House & Breen (2000), Cloth Modeling and Animation.</p>
+<h4>Kesalahan umum</h4><p>Membuat <code>k_stretch</code> terlalu rendah membuat celana panjang melorot seperti karet.</p>
+</details>
+<details>
+<summary><h3>C. Properti Kain Nyata: Sutra, Katun, Denim, dan Kulit</h3></summary>
+<p><strong>Catatan:</strong> Pemetaan massa per satuan luas (GSM), redaman, dan ketahanan lipat ke parameter solver.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerjemahkan spesifikasi fisik tekstil dunia nyata menjadi nilai awal simulasi.</p>
+<h4>Poin bahasan</h4><ul><li>GSM (gram per meter persegi) memberi titik awal langsung untuk atribut massa per luas.</li><li>Redaman (damping) tinggi menghilangkan getaran pascagerak pada bahan berat.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>m_vertex = (GSM / 1000) × (A_total / N_vertex)</code> (kg).</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dengan preset densitas berbasis GSM nyata sebelum melakukan penyesuaian artistik.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jaket denim <code>400 GSM</code> seluas <code>1,2 m²</code> memiliki massa total <code>0,48 kg</code>; pada <code>2.400</code> vertex, massa rata-rata per vertex adalah <code>0,0002 kg</code> (<code>0,2 g</code>). Latihan: Hitung massa per vertex untuk syal sutra <code>60 GSM</code> seluas <code>0,5 m²</code> dengan <code>1.000</code> vertex.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Properti Kain Nyata: Sutra, Katun, Denim, dan Kulit' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 4 menuju penerapan lanjutan dan integrasi pipeline pada Bab 6. Sumber: House & Breen (2000), Cloth Modeling and Animation; SideFX Houdini Vellum Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyamakan massa per vertex antara mesh rapat dan mesh renggang tanpa mengalikan luas lokal.</p>
+</details>
+<details>
+<summary><h3>D. Anisotropy Arah Warp/Weft dan Drag Aerodinamis</h3></summary>
+<p><strong>Catatan:</strong> Perbedaan kekakuan benang lusi/pakan serta pengaruh hambatan udara terhadap drape.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur kekakuan tak simetris (warp vs weft) dan gaya seret udara pada permukaan kain.</p>
+<h4>Poin bahasan</h4><ul><li>Banyak kain tenun lebih kaku pada arah memanjang (warp) dan sedikit melar diagonal (bias).</li><li>Gaya drag udara memperlambat jatuhan kain ringan sehingga melayang alami.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>F_aero = -0,5 × ρ_udara × C_d × A × |v_rel| × (v_rel · n̂) n̂</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pisahkan parameter drag normal (membuat kain menggelembung) dari drag tangensial (memperlambat geseran).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dengan <code>ρ = 1,225 kg/m³</code>, <code>C_d = 1,0</code>, luas panel <code>0,5 m²</code>, dan kecepatan tegak lurus <code>2 m/s</code>: <code>F_aero = 0,5 × 1,225 × 1,0 × 0,5 × 4 = 1,225 N</code>. Latihan: Hitung <code>F_aero</code> bila kecepatan menjadi <code>4 m/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Anisotropy Arah Warp/Weft dan Drag Aerodinamis' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 4 menuju penerapan lanjutan dan integrasi pipeline pada Bab 6. Sumber: House & Breen (2000), Cloth Modeling and Animation.</p>
+<h4>Kesalahan umum</h4><p>Angin seragam tanpa variasi noise membuat bendera tampak kaku seperti digerakkan kipas datar.</p>
+</details>
+<details>
+<summary><h3>E. Simulasi Proxy dan Surface Deform / Point Deform</h3></summary>
+<p><strong>Catatan:</strong> Memindahkan gerak mesh simulasi ringan ke pakaian render berdetail tinggi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan alur kerja proxy simulation untuk menjaga kecepatan tanpa mengorbankan detail jahitan.</p>
+<h4>Poin bahasan</h4><ul><li>Mesh proxy tanpa ketebalan dan tanpa kancing di-simulasikan lebih stabil.</li><li>Mesh render berketebalan diikat lewat bobot permukaan (surface/point deform).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio percepatan kasar: jika sim turun dari <code>80.000</code> ke <code>8.000</code> poligon, jumlah tepi berkurang sekitar <code>10×</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simulasikan pakaian dalam/lapisan luar sebagai proxy tunggal, lalu bake dan transfer deformasi ke aset final.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Mesh render <code>64.000</code> segitiga disetir proxy <code>6.400</code> segitiga menghemat waktu evaluasi sekitar <code>8–12×</code> per frame. Latihan: Jelaskan mengapa kancing kaku sebaiknya diikat ke satu titik permukaan, bukan ikut terdeformasi elastis.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Simulasi Proxy dan Surface Deform / Point Deform' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 4 menuju penerapan lanjutan dan integrasi pipeline pada Bab 6. Sumber: Blender Manual (Surface Deform); SideFX Houdini Vellum Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan lupa mengunci posisi istirahat (rest shape) sebelum mengikat Surface Deform.</p>
+</details>
+<details>
+<summary><h3>F. Simulasi Pakaian Multilapis Tipis vs Tebal</h3></summary>
+<p><strong>Catatan:</strong> Penyesuaian jumlah iterasi dan ketebalan efektif untuk perbedaan kain chiffon hingga wol tebal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan kebutuhan kekakuan tekuk dan kepadatan mesh antara bahan tipis melayang dan mantel tebal.</p>
+<h4>Poin bahasan</h4><ul><li>Kain tipis seperti chiffon membutuhkan mesh rapat agar kerutan halus tidak patah bersegi.</li><li>Mantel wol tebal memiliki radius tekuk lebar sehingga mesh lebih jarang tetap menghasilkan siluet meyakinkan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio kerapatan efektif: <code>r_bend_min ≈ 2 × L_avg</code> agar tidak muncul lipatan patah.</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji jatuhan selembar kain <code>1 × 1 m</code> di atas bola berjari-jari <code>0,25 m</code> sebelum memasang pola pakaian penuh.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Chiffon dengan tepi rata-rata <code>0,8 cm</code> menangkap lipatan beradius minimum <code>1,6 cm</code>, sedangkan wol bertepi <code>2,5 cm</code> menangkap lipatan mulai <code>5,0 cm</code>. Latihan: Tentukan ukuran tepi maksimum untuk sutra yang membutuhkan radius lipat <code>2,0 cm</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Simulasi Pakaian Multilapis Tipis vs Tebal' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 4 menuju penerapan lanjutan dan integrasi pipeline pada Bab 6. Sumber: House & Breen (2000), Cloth Modeling and Animation.</p>
+<h4>Kesalahan umum</h4><p>Memakai mesh jarang untuk kain tipis menciptakan lipatan kaku segitiga yang merusak kesan ringan bahan.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 6: Teknik Produksi Cloth Lanjutan</h2></summary>
+<p><strong>Catatan:</strong> Menguraikan draping/pinning, layering pakaian, jahitan/sobekan (tearing), koreksi kolisi karakter, dan penggabungan dengan animasi.</p>
+<details>
+<summary><h3>A. Pinning, Attach-to-Geometry, dan Rest Shape</h3></summary>
+<p><strong>Catatan:</strong> Pengikatan area bahu, pinggang, atau sabuk ke rig karakter selama simulasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan grup pin dan bobot transisi halus agar pakaian tidak robek atau tertarik kaku.</p>
+<h4>Poin bahasan</h4><ul><li>Pin keras <code>w = 1,0</code> mengikuti tulang persis; pin lunak <code>0 < w < 1</code> memberi ruang bernapas.</li><li>Rest length scaling dapat mengencangkan atau melonggarkan lipatan tanpa memodel ulang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>p_pin = lerp(p_sim, p_target, w_pin)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Cat peta bobot <code>pin</code> di bahu dan ban pinggang dengan gradasi 2–3 cincin vertex menuju kain bebas.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada ban pinggang berjarak <code>12 cm</code> dengan <code>6 cincin</code> vertex, setiap cincin berjarak <code>2 cm</code> sehingga bobot turun bertahap <code>1,0 → 0,75 → 0,50 → 0,25 → 0,0</code>. Latihan: Hitung selisih bobot per cincin jika digunakan <code>4</code> langkah.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Pinning, Attach-to-Geometry, dan Rest Shape' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 5 menuju penerapan lanjutan dan integrasi pipeline pada Bab 7. Sumber: SideFX Houdini Vellum Documentation; Blender Manual (Cloth Pinning).</p>
+<h4>Kesalahan umum</h4><p>Transisi biner (1 langsung ke 0) memicu garis lipatan tajam buatan di batas pin.</p>
+</details>
+<details>
+<summary><h3>B. Pakaian Berlapis (Layering) dan Urutan Solve</h3></summary>
+<p><strong>Catatan:</strong> Penanganan kemeja di bawah jaket dan jubah agar tidak saling menembus.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur prioritas lapisan kolisi dari dalam ke luar untuk pakaian kompleks.</p>
+<h4>Poin bahasan</h4><ul><li>Lapisan luar harus memperhitungkan ketebalan kumulatif lapisan di bawahnya.</li><li>Pendekatan berurutan (solve kemeja → jadikan collider → solve jaket) lebih stabil daripada satu solver raksasa.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jarak offset lapisan ke-<code>k</code>: <code>offset_k = Σ (thickness_j + gap_j)</code> untuk <code>j < k</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Bake pakaian dalam terlebih dahulu, periksa bebas penetrasi, baru aktifkan sebagai collider bagi lapisan luar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kemeja (<code>2 mm</code>) + gap (<code>3 mm</code>) + rompi (<code>4 mm</code>) membutuhkan offset minimum jaket <code>9 mm</code> dari kulit karakter. Latihan: Hitung offset mantel jika ditambah lapisan sweter <code>5 mm</code> dan gap <code>2 mm</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Pakaian Berlapis (Layering) dan Urutan Solve' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 5 menuju penerapan lanjutan dan integrasi pipeline pada Bab 7. Sumber: SideFX Houdini Vellum Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menjalankan seluruh 4 lapis pakaian dalam satu solver tanpa prioritas sering memicu getaran antar-lapisan.</p>
+</details>
+<details>
+<summary><h3>C. Pola Jahitan (Seams), Draping, dan Plasticity</h3></summary>
+<p><strong>Catatan:</strong> Pembentukan pakaian dari pola 2D datar serta lipatan permanen pada kain kusut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan pegas jahitan untuk menyatukan pola pakaian di tubuh dan plasticity untuk kerutan menetap.</p>
+<h4>Poin bahasan</h4><ul><li>Pola jahitan 2D menjamin ketegangan kain realistis dibanding memahat lipatan statis.</li><li>Plasticity mengubah rest shape sebagian ketika regangan melewati ambang batas.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pembaruan panjang diam plastis: <code>L_0 ← L_0 + η (L - L_0)</code> bila <code>|L - L_0| / L_0 > ε_yield</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dari pola datar yang melayang di sekitar tubuh, tarik pegas jahitan dalam pre-roll, lalu kunci rest pose.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kertas atau foil dengan <code>ε_yield = 0,02</code> dan <code>η = 0,5</code> yang meregang dari <code>10 cm</code> ke <code>10,6 cm</code> (<code>6%</code>) memiliki <code>L_0</code> baru <code>10,3 cm</code>. Latihan: Hitung <code>L_0</code> baru bila <code>η = 0,3</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Pola Jahitan (Seams), Draping, dan Plasticity' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 5 menuju penerapan lanjutan dan integrasi pipeline pada Bab 7. Sumber: House & Breen (2000), Cloth Modeling and Animation.</p>
+<h4>Kesalahan umum</h4><p>Nilai plasticity tanpa ambang batas membuat kain perlahan melar jatuh hanya karena gravitasi.</p>
+</details>
+<details>
+<summary><h3>D. Sobekan Kain (Tearing) dan Pengurangan Constraint</h3></summary>
+<p><strong>Catatan:</strong> Pemutusan topologi atau pelepasan weld constraint ketika tegangan melebihi kekuatan bahan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan ambang tegangan untuk simulasi kain robek, bendera koyak, atau jaring putus.</p>
+<h4>Poin bahasan</h4><ul><li>Pada XPBD/Vellum, gaya atau regangan tepi dibandingkan terhadap nilai <code>break_threshold</code>.</li><li>Memisahkan vertex (unweld) sepanjang jalur sobekan mengubah topologi mesh secara dinamis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Putus tepi bila <code>(|p_j - p_i| - L_0) / L_0 > ε_break</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan <code>break_threshold</code> bervariasi memakai noise agar sobekan mengikuti alur tak beraturan alami.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika <code>L_0 = 2,0 cm</code> dan <code>ε_break = 0,25</code>, tepi akan robek begitu panjangnya melewati <code>2,5 cm</code>. Latihan: Hitung panjang putus bila <code>ε_break = 0,15</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Sobekan Kain (Tearing) dan Pengurangan Constraint' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 5 menuju penerapan lanjutan dan integrasi pipeline pada Bab 7. Sumber: SideFX Houdini Vellum Documentation; Macklin et al. (2016), XPBD.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai ambang sobek seragam sangat rendah karena seluruh kain akan meledak menjadi serpihan di frame pertama.</p>
+</details>
+<details>
+<summary><h3>E. Hybrid Animation-Simulation dan Corrective Sculpt</h3></summary>
+<p><strong>Catatan:</strong> Pencampuran gerak art-directed dengan fisika serta perbaikan frame bermasalah pasca-bake.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggabungkan keyframe manual dengan simulasi lalu melakukan perbaikan lokal tanpa mengulang seluruh bake.</p>
+<h4>Poin bahasan</h4><ul><li>Sutradara sering meminta ayunan jubah spesifik yang sulit didapat murni dari angin acak.</li><li>Shape key korektif atau <em>delta smooth</em> pada cache dapat menghapus penetrasi minor 1–2 frame.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>x_final = (1 - α) x_anim + α x_sim</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan peta bobot spasial untuk menyatukan gerak keyframe di pinggang dengan simulasi bebas di ujung jubah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk <code>x_anim = 1,0 m</code> dan <code>x_sim = 1,4 m</code> dengan bobot <code>α = 0,75</code>, hasil akhir adalah <code>1,30 m</code>. Latihan: Hitung <code>x_final</code> bila <code>α = 0,35</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Hybrid Animation-Simulation dan Corrective Sculpt' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 5 menuju penerapan lanjutan dan integrasi pipeline pada Bab 7. Sumber: Bridson (2015); SideFX Houdini Vellum Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan mengulang simulasi 1 jam penuh hanya untuk memperbaiki satu titik kecil tembus lutut pada frame 142.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 7: Simulasi Rambut dan Bulu (Hair/Fur Dynamics)</h2></summary>
+<p><strong>Catatan:</strong> Membahas pemodelan strand 1D, guide curves, elastisitas twist/bend (Cosserat/XPBD), klumping, serta interpolasi rambut render.</p>
+<details>
+<summary><h3>A. Guide Curves vs Render Strands</h3></summary>
+<p><strong>Catatan:</strong> Arsitektur dua tingkat agar puluhan ribu helai rambut dapat disimulasikan secara efisien.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memisahkan jumlah guide curve yang disimulasikan dari jumlah helai rambut akhir yang dirender.</p>
+<h4>Poin bahasan</h4><ul><li>Menyimulasikan langsung 100.000 helai rambut secara penuh terlalu berat bagi CPU/GPU.</li><li>Biasanya 500–3.000 guide curves di-simulasikan, lalu helai render diinterpolasi di sekelilingnya.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Rasio interpolasi: <code>R = N_render / N_guide</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tempatkan guide curves lebih rapat di poni, pelipis, dan area siluet wajah tempat gerak paling terbaca.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kepala karakter memiliki <code>80.000</code> helai render dan <code>1.600</code> guide curves → rasio <code>50 helai/guide</code>. Latihan: Hitung jumlah guide jika diinginkan rasio <code>40</code> untuk <code>100.000</code> helai render.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Guide Curves vs Render Strands' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 6 menuju penerapan lanjutan dan integrasi pipeline pada Bab 8. Sumber: Blender Manual (Curves Hair); SideFX Houdini Vellum Hair Documentation.</p>
+<h4>Kesalahan umum</h4><p>Guide curves yang terlalu jarang menyebabkan interpolasi memotong telinga atau pipi karakter.</p>
+</details>
+<details>
+<summary><h3>B. Model Rod 1D: Stretch, Bend, dan Twist</h3></summary>
+<p><strong>Catatan:</strong> Derajat kebebasan tambahan pada batang elastis dibanding rantai partikel biasa.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan constraint peregangan, tekukan, dan puntiran pada ikal rambut.</p>
+<h4>Poin bahasan</h4><ul><li>Rantai jarak sederhana tidak dapat mempertahankan bentuk keriting atau spiral.</li><li>Orientasi frame (quaternion/Cosserat rod) menyimpan arah putar agar rambut ikal memantul kembali.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jumlah segmen per guide: <code>N_seg</code> menentukan panjang tiap ruas <code>L_seg = L_total / N_seg</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan minimal <code>8–16 segmen</code> untuk rambut panjang sebahu dan <code>4–6 segmen</code> untuk rambut pendek.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Rambut panjang <code>0,40 m</code> dengan <code>16 segmen</code> memiliki ruas <code>0,025 m</code> (<code>2,5 cm</code>); dengan <code>1.500</code> guide, total segmen yang diselesaikan adalah <code>24.000</code>. Latihan: Hitung total segmen untuk <code>2.000</code> guide dengan <code>12 segmen</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Model Rod 1D: Stretch, Bend, dan Twist' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 6 menuju penerapan lanjutan dan integrasi pipeline pada Bab 8. Sumber: Macklin et al. (2016), XPBD; SideFX Houdini Vellum Hair Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai 3 segmen untuk rambut panjang karena lekukan patah seperti kawat kaku.</p>
+</details>
+<details>
+<summary><h3>C. Kekakuan Akar-ke-Ujung dan Redaman Frizz</h3></summary>
+<p><strong>Catatan:</strong> Profil kekakuan bertahap sepanjang kurva dari kulit kepala menuju ujung rambut.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur kurva bobot stiffness dan damping dari akar (<code>t = 0</code>) ke ujung (<code>t = 1</code>).</p>
+<h4>Poin bahasan</h4><ul><li>Akar rambut harus kaku agar volume rambut tidak kempis menempel kulit kepala.</li><li>Ujung rambut lebih lentur agar merespons angin dan gerakan kepala.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kurva eksponensial sederhana: <code>k(t) = k_root × (1 - t)^p + k_tip</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kunci 2 titik pertama di kulit kepala dengan pin keras, lalu turunkan kekakuan secara halus ke ujung.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika <code>k_root = 1,0</code>, <code>k_tip = 0,1</code>, dan <code>p = 2</code>, maka di tengah rambut (<code>t = 0,5</code>), <code>k(0,5) = 0,25 + 0,1 = 0,35</code>. Latihan: Hitung <code>k(0,25)</code> dengan rumus yang sama.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Kekakuan Akar-ke-Ujung dan Redaman Frizz' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 6 menuju penerapan lanjutan dan integrasi pipeline pada Bab 8. Sumber: Blender Manual (Hair Dynamics); Unreal Engine Groom Documentation.</p>
+<h4>Kesalahan umum</h4><p>Kekakuan ujung sama besar dengan akar membuat rambut bergerak seperti helm plastik.</p>
+</details>
+<details>
+<summary><h3>D. Clumping, Frizz, dan Kolisi Kepala/Bahu</h3></summary>
+<p><strong>Catatan:</strong> Pengelompokan helai agar membentuk massa siluet serta resolusi tabrakan terhadap kulit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengelola gaya kohesi antar guide (clump) dan radius kolisi di sekitar kepala dan leher.</p>
+<h4>Poin bahasan</h4><ul><li>Clumping menyatukan beberapa helai berdekatan sehingga gerakan terlihat menyatu dan tidak kusut liar.</li><li>Radius kolisi rambut harus sedikit lebih besar dari kulit kepala untuk mencegah tusukan akar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Gaya/target clump mengarah ke kurva induk dengan bobot interpolasi <code>c ∈ [0,1]</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan proxy SDF kepala-leher-bahu yang dihaluskan untuk kolisi rambut, lalu tambahkan frizz pada tahap render.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Menambah <code>margin = 3 mm</code> pada kolisi rambut sepanjang <code>15 cm</code> menjaga akar tetap bersih tanpa terlihat mengambang di kamera medium. Latihan: Sebutkan 2 alasan tidak memodelkan frizz mikro langsung di solver fisika.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Clumping, Frizz, dan Kolisi Kepala/Bahu' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 6 menuju penerapan lanjutan dan integrasi pipeline pada Bab 8. Sumber: Unreal Engine Groom Documentation; SideFX Houdini Vellum Hair Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menyertakan self-collision penuh antar seluruh helai render dapat memperpanjang waktu solve puluhan kali lipat.</p>
+</details>
+<details>
+<summary><h3>E. Hair Cards vs Strand-Based untuk Game</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan performa simulasi rambut kartu poligon dan Alembic strand real-time.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih metode representasi dan simulasi rambut yang tepat berdasarkan target platform.</p>
+<h4>Poin bahasan</h4><ul><li>Game seluler dan konsol generasi lama dominan memakai hair cards dengan rantai tulang fisika ringan.</li><li>PC/konsol modern mulai memakai strand-based groom (Unreal Groom) pada karakter utama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Anggaran memori strand: <code>M = N_points × (3 × 4 B)</code> untuk posisi float32 saja.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan rantai tulang pegas (Spring/AnimDynamics) untuk hair cards di game, dan cache Alembic untuk cutscene.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: <code>50.000</code> helai dengan rata-rata <code>12 titik</code> = <code>600.000 titik</code>; menyimpan posisi float32 satu frame saja memerlukan <code>7,2 MB</code>. Latihan: Hitung ukuran memori posisi untuk <code>20.000</code> helai × <code>10 titik</code>.</p>
+<h4>Batas Cakupan</h4><p>Topik 'Hair Cards vs Strand-Based untuk Game' mencakup pengaturan kain dan rambut pada tahap CFX; pemodelan pakaian pola produksi penuh atau gromming artistik awal disiapkan sebelum simulasi.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 6 menuju penerapan lanjutan dan integrasi pipeline pada Bab 8. Sumber: Unreal Engine Groom & Chaos Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menaruh ribuan rantai tulang independen untuk hair cards pada karakter NPC latar belakang.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 8: Dinamika Rigid Body: Massa, Inersia, dan Tumpukan</h2></summary>
+<p><strong>Catatan:</strong> Membahas hukum Euler-Newton benda tegar, tensor inersia, impuls tabrakan dengan restitusi, solver kendala/constraint, dan sleeping.</p>
+<details>
+<summary><h3>A. Representasi Pose, Kecepatan Sudut, dan Tensor Inersia</h3></summary>
+<p><strong>Catatan:</strong> Deskripsi enam derajat kebebasan (6 DOF) benda tegar beserta distribusi massa rotasinya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung posisi pusat massa, orientasi quaternion, dan momen inersia bentuk primitif.</p>
+<h4>Poin bahasan</h4><ul><li>Rigid body tidak berubah bentuk sehingga hanya menyimpan posisi, orientasi, kecepatan linier, dan kecepatan sudut.</li><li>Tensor inersia <code>I</code> menentukan seberapa sulit benda diputar pada tiap sumbu lokal.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Balok pejal <code>m, w, h, d</code>: <code>I_x = (1/12) m (h² + d²)</code>; bola pejal: <code>I = (2/5) m r²</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan <code>I_body⁻¹</code> pada ruang lokal dan transformasikan ke ruang dunia via <code>R I_body⁻¹ Rᵀ</code> tiap langkah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Balok pejal <code>m = 6 kg</code> dengan <code>h = 1 m</code>, <code>d = 2 m</code> memiliki <code>I_x = 0,5 × (1 + 4) = 2,5 kg·m²</code>. Latihan: Hitung momen inersia bola pejal bermassa <code>5 kg</code> dan jari-jari <code>0,4 m</code>.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Representasi Pose, Kecepatan Sudut, dan Tensor Inersia' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 7 menuju penerapan lanjutan dan integrasi pipeline pada Bab 9. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Jangan memutar orientasi dengan matriks Euler langsung saat kecepatan sudut tinggi untuk menghindari gimbal lock.</p>
+</details>
+<details>
+<summary><h3>B. Impuls Tabrakan dan Koefisien Restitusi</h3></summary>
+<p><strong>Catatan:</strong> Penyelesaian pantulan instan dua benda tegar yang bertumbukan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung besaran impuls normal <code>j</code> menggunakan koefisien restitusi <code>e</code>.</p>
+<h4>Poin bahasan</h4><ul><li>Koefisien <code>e = 0</code> berarti tumbukan tak elastis (menempel); <code>e = 1</code> elastis sempurna (memantul penuh).</li><li>Impuls mengubah kecepatan linier dan kecepatan sudut secara serentak di titik kontak.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>j = -(1 + e) (v_rel · n) / (m_A⁻¹ + m_B⁻¹ + [(I_A⁻¹(r_A×n))×r_A + (I_B⁻¹(r_B×n))×r_B] · n)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Evaluasi kecepatan relatif di titik kontak, hitung <code>j</code> positif, lalu terapkan ke kedua benda.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk tumbukan sentral 1D (tanpa rotasi) dua bola sama besar <code>m = 2 kg</code>, bola A <code>v = 4 m/s</code> menabrak bola B diam dengan <code>e = 0,5</code>: penyebut <code>0,5 + 0,5 = 1,0</code>, sehingga <code>j = -1,5 × (-4) / 1 = 6 N·s</code>. Latihan: Hitung kecepatan baru kedua bola sesudah tumbukan.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Impuls Tabrakan dan Koefisien Restitusi' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 7 menuju penerapan lanjutan dan integrasi pipeline pada Bab 9. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Nilai <code>e > 1</code> menciptakan energi baru dari ketiadaan sehingga benda memantul makin tinggi tanpa henti.</p>
+</details>
+<details>
+<summary><h3>C. Bentuk Collider: Primitif, Convex Hull, dan Compound</h3></summary>
+<p><strong>Catatan:</strong> Pemilihan geometri tumbukan stabil yang meminimalkan beban narrow-phase.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan performa dan akurasi box/sphere, convex hull, compound shape, dan mesh cekung.</p>
+<h4>Poin bahasan</h4><ul><li>Primitif analitis (box, sphere, capsule) paling cepat dan bebas artefak sisi tajam.</li><li>Mesh segitiga cekung (concave) umumnya hanya boleh dipakai untuk collider statis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jumlah simpul convex hull game biasanya dijaga di kisaran <code>16–64</code> simpul per objek.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pecah objek cekung dinamis (seperti kursi atau gerbang) menjadi gabungan beberapa kotak/convex hull.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kursi kayu dinamis disusun dari <code>1</code> kotak dudukan + <code>1</code> kotak sandaran + <code>4</code> kotak kaki (<code>6 primitif</code>), jauh lebih stabil daripada mesh render <code>4.500</code> segitiga. Latihan: Rancang compound collider untuk bentuk huruf L.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Bentuk Collider: Primitif, Convex Hull, dan Compound' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 7 menuju penerapan lanjutan dan integrasi pipeline pada Bab 9. Sumber: Unity Physics / Unreal Engine Chaos Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan mengaktifkan concave trimesh dinamis pada tumpukan berat karena memicu getaran dan tunneling.</p>
+</details>
+<details>
+<summary><h3>D. Stabilitas Tumpukan (Stacking) dan Constraint Joint</h3></summary>
+<p><strong>Catatan:</strong> Penanganan tumpukan kotak tinggi dan sambungan engsel/bola-soket.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur jumlah iterasi solver impuls, warm-starting, dan batas sudut sendi.</p>
+<h4>Poin bahasan</h4><ul><li>Sequential Impulse Solver memperbaiki kontak berulang kali hingga kecepatan penetrasi menuju nol.</li><li>Joint (hinge, ball-socket, slider) membatasi derajat kebebasan relatif dua rigid body.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Sendi engsel (hinge) menyisakan <code>1 DOF</code> rotasi dari <code>6 DOF</code> awal (mengunci 5 DOF).</p>
+<h4>Rumus &amp; prosedur</h4><p>Aktifkan <em>warm starting</em> agar impuls tumpukan frame sebelumnya digunakan sebagai tebakan awal frame baru.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Menara <code>10</code> balok bertumpuk dengan massa atas-ke-bawah seragam (rasio <code>1:1</code>) jauh lebih stabil daripada balok <code>100 kg</code> di atas balok <code>1 kg</code> (rasio <code>100:1</code>). Latihan: Sebutkan 2 cara meredam getaran tumpukan tinggi.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Stabilitas Tumpukan (Stacking) dan Constraint Joint' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 7 menuju penerapan lanjutan dan integrasi pipeline pada Bab 9. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Rasio massa ekstrem di atas <code>10:1</code> pada tumpukan/sendi menyebabkan objek bawah tergencet dan melompat.</p>
+</details>
+<details>
+<summary><h3>E. Sleeping, Activation, dan Deaktivasi Awal</h3></summary>
+<p><strong>Catatan:</strong> Penghematan CPU dengan menidurkan benda tegar yang sudah berhenti bergerak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan ambang kecepatan linier/sudut dan timer tidur sebelum simulasi kembali statis.</p>
+<h4>Poin bahasan</h4><ul><li>Benda yang tidur tidak lagi dievaluasi di solver hingga terkena impuls dari benda aktif.</li><li>Fitur <em>start asleep</em> penting untuk menara bangunan sebelum dihantam proyektil.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Tidur bila <code>|v| < v_min</code> dan <code>|ω| < ω_min</code> selama <code>t ≥ t_sleep</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Setel ambang tidur ketat (mis. <code>0,05 m/s</code> dan <code>0,05 rad/s</code> selama <code>0,5 s</code>) untuk adegan kehancuran.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dari <code>500</code> batu bata, jika <code>420</code> sudah tidur dan hanya <code>80</code> aktif, beban evaluasi solver turun <code>84%</code>. Latihan: Hitung persentase penghematan bila <code>375</code> dari <code>500</code> bata sedang tidur.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Sleeping, Activation, dan Deaktivasi Awal' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 7 menuju penerapan lanjutan dan integrasi pipeline pada Bab 9. Sumber: Unreal Engine Chaos Documentation; SideFX Houdini RBD Documentation.</p>
+<h4>Kesalahan umum</h4><p>Ambang tidur terlalu besar menghentikan benda yang sedang menggelinding pelan secara mendadak.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 9: Destruksi (Fracture) dan Soft Body</h2></summary>
+<p><strong>Catatan:</strong> Membahas pemecahan Voronoi, glue/cone-twist constraints, aktivasi bertahap, serta model elastis soft body (tetrahedral/pressure).</p>
+<details>
+<summary><h3>A. Pre-Fracture Voronoi dan Pengelompokan Pecahan</h3></summary>
+<p><strong>Catatan:</strong> Pemisahan geometri utuh menjadi kepingan cembung siap simulasi kehancuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merancang pola titik sebar (scatter) Voronoi agar retakan tampak alami di area benturan.</p>
+<h4>Poin bahasan</h4><ul><li>Sel Voronoi membagi ruang berdasarkan jarak terdekat ke titik benih.</li><li>Kerapatan titik benih tinggi di dekat titik tumbukan menghasilkan serpihan kecil lebih realistis.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jarak sebar lokal diperkecil di sekitar dampak agar jumlah pecahan per satuan volume meningkat.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan pemetaan tekstur internal (inside UVs) pada bidang belahan baru agar bagian dalam tembok tidak terlihat datar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dinding beton dibagi menjadi <code>300</code> kepingan utama; <code>200</code> kepingan terkonsentrasi di radius <code>1 m</code> sekitar ledakan dan <code>100</code> sisanya di tepi dinding. Latihan: Jelaskan keuntungan memisahkan <em>proxy fracture</em> dari mesh render ber-bevel.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Pre-Fracture Voronoi dan Pengelompokan Pecahan' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 8 menuju penerapan lanjutan dan integrasi pipeline pada Bab 10. Sumber: SideFX Houdini RBD Destruction Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menyebar titik benih seragam sempurna karena pecahan tampak seperti pola ubin keramik buatan.</p>
+</details>
+<details>
+<summary><h3>B. Glue Constraints dan Pelepasan Bertahap</h3></summary>
+<p><strong>Catatan:</strong> Pengikatan pecahan agar tetap menyatu seperti benda utuh hingga gaya dampak cukup besar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonfigurasi kekuatan rekat (glue strength) berdasarkan luas bidang temu antar kepingan.</p>
+<h4>Poin bahasan</h4><ul><li>Tanpa glue constraint, dinding retak akan langsung runtuh oleh gravitasi sendiri sebelum ditabrak.</li><li>Propagasi gelombang kejut memecahkan ikatan lokal lebih dulu lalu menyebar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>S_glue = σ_bahan × A_kontak</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Putus glue constraint di dalam radius impuls tumbukan terlebih dahulu, lalu biarkan momentum sisa merobohkan bagian atas.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika kuat rekat beton <code>500 N/m²</code> dan bidang kontak dua kepingan seluas <code>0,04 m²</code>, maka kekuatan glue-nya <code>20 N</code>. Latihan: Hitung kuat rekat jika luas bidang kontak <code>0,12 m²</code>.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Glue Constraints dan Pelepasan Bertahap' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 8 menuju penerapan lanjutan dan integrasi pipeline pada Bab 10. Sumber: SideFX Houdini RBD Destruction Documentation; Unreal Engine Chaos Destruction.</p>
+<h4>Kesalahan umum</h4><p>Nilai kekuatan glue seragam terlalu tinggi menyebabkan seluruh dinding jatuh utuh seperti satu batu bata raksasa.</p>
+</details>
+<details>
+<summary><h3>C. Secondary Debris dan Integrasi Debu Awal</h3></summary>
+<p><strong>Catatan:</strong> Penambahan serpihan kecil otomatis saat kepingan besar saling bergesekan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan kecepatan sudut dan lokasi kontak pecahan besar sebagai sumber emitter debris.</p>
+<h4>Poin bahasan</h4><ul><li>Skala kehancuran terbaca jauh lebih meyakinkan bila disertai serpihan halus dan debu.</li><li>Serpihan sekunder biasanya tidak perlu saling bertabrakan penuh (cukup ke lantai/kepingan besar).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Laju emisi proporsional dengan impuls kontak di atas ambang <code>j_min</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan daftar titik tumbukan dari cache RBD utama untuk memicu sistem partikel serpihan terpisah.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Satu ledakan menghasilkan <code>250</code> pecahan besar di RBD utama dan memicu <code>5.000</code> serpihan ringan sebagai sistem partikel sekunder tanpa memperlambat solver RBD. Latihan: Sebutkan 2 alasan memisahkan solver debris dari solver dinding utama.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Secondary Debris dan Integrasi Debu Awal' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 8 menuju penerapan lanjutan dan integrasi pipeline pada Bab 10. Sumber: SideFX Houdini RBD Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan membiarkan ribuan kerikil mikro ikut menghitung kolisi dengan seluruh glue constraint dinding.</p>
+</details>
+<details>
+<summary><h3>D. Soft Body: Pressure/Volume Constraints</h3></summary>
+<p><strong>Catatan:</strong> Simulasi objek elastis berongga seperti balon, bola karet, atau bantal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjaga volume tertutup mesh dengan gaya tekanan internal atau constraint volume global.</p>
+<h4>Poin bahasan</h4><ul><li>Cloth murni akan langsung kempis rata saat kehilangan dukungan.</li><li>Constraint volume menghitung volume bertanda dari segitiga permukaan dan mendorong vertex keluar jika menyusut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Volume bertanda mesh tertutup: <code>V = (1/6) Σ (p_1 · (p_2 × p_3))</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kombinasikan constraint jarak dan tekuk kain dengan satu volume constraint global (<code>V_target = V_0</code>).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Bola karet berjari-jari <code>0,20 m</code> memiliki volume awal <code>(4/3)π(0,20)³ ≈ 0,0335 m³</code>; jika tertekan hingga <code>0,0300 m³</code>, galat volume adalah <code>-0,0035 m³</code> (<code>-10,4%</code>). Latihan: Hitung volume awal bola berjari-jari <code>0,15 m</code>.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Soft Body: Pressure/Volume Constraints' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 8 menuju penerapan lanjutan dan integrasi pipeline pada Bab 10. Sumber: Müller et al. (2007), Position Based Dynamics; Macklin et al. (2016), XPBD.</p>
+<h4>Kesalahan umum</h4><p>Pastikan seluruh normal segitiga menghadap keluar dan mesh tertutup rapat (watertight) sebelum menghitung volume.</p>
+</details>
+<details>
+<summary><h3>E. Tetrahedral Mesh dan Deformasi Kenyal (FEM Ringan)</h3></summary>
+<p><strong>Catatan:</strong> Representasi volume padat untuk daging, jeli, ban, dan bantalan empuk.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membangun jaring tetrahedron di dalam mesh permukaan untuk mempertahankan bentuk padat.</p>
+<h4>Poin bahasan</h4><ul><li>Constraint volume permukaan saja sulit menahan puntiran lokal di bagian dalam objek.</li><li>Tetrahedral mesh menambah strut internal dan constraint volume per elemen tetra.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Volume satu tetrahedron dengan simpul <code>p_0, p_1, p_2, p_3</code>: <code>V_t = (1/6) |(p_1-p_0) · ((p_2-p_0) × (p_3-p_0))|</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi mesh permukaan dengan tetrahedron kasar, simulasikan jaringan tetra, lalu ikat mesh render ke dalamnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Sebuah objek berisi <code>4.000</code> tetrahedron masing-masing menyimpan <code>4</code> indeks int32 sehingga array indeks elemen hanya berukuran <code>4.000 × 16 B = 64 KB</code>. Latihan: Hitung ukuran array indeks untuk <code>12.500</code> tetrahedron.</p>
+<h4>Batas Cakupan</h4><p>Cakupan 'Tetrahedral Mesh dan Deformasi Kenyal (FEM Ringan)' terfokus pada dinamika benda tegar, destruksi, dan benda lunak; integrasi gameplay scripting lanjutan ditangani di layer logika engine.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 8 menuju penerapan lanjutan dan integrasi pipeline pada Bab 10. Sumber: Erleben et al. (2005), Physics-Based Animation; SideFX Houdini Vellum Tetrahedral.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai tetrahedron bervolume mendekati nol (degenerate) karena menyebabkan pembagian nol di solver elastis.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 10: Sistem Partikel (Particle Systems): Emisi dan Gaya</h2></summary>
+<p><strong>Catatan:</strong> Membahas siklus hidup partikel, bentuk emitter, medan gaya (angin, vorteks, turbulensi), tabrakan sederhana, dan manajemen memori.</p>
+<details>
+<summary><h3>A. Atribut dan Siklus Hidup Partikel</h3></summary>
+<p><strong>Catatan:</strong> Struktur data ringkas per partikel: posisi, kecepatan, umur, massa, dan status hidup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merancang atribut minimal dan kurva usia untuk efek percikan, debu, daun, atau salju.</p>
+<h4>Poin bahasan</h4><ul><li>Partikel diperlakukan sebagai titik ringan tanpa matriks orientasi penuh bila tidak diperlukan.</li><li>Atribut <code>age / life</code> (<code>0→1</code>) mengendalikan ukuran, warna, dan gaya redaman sepanjang waktu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Jumlah partikel steady-state: <code>N_max = rate × life_avg</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan variasi acak terkendali pada umur dan kecepatan awal agar emisi tidak terlihat seperti semprotan mekanis.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Emitter dengan laju <code>400 partikel/s</code> dan umur rata-rata <code>2,5 s</code> stabil di kisaran <code>1.000</code> partikel aktif. Latihan: Hitung <code>N_max</code> untuk laju <code>1.200 partikel/s</code> dan umur <code>3,2 s</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Atribut dan Siklus Hidup Partikel' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 9 menuju penerapan lanjutan dan integrasi pipeline pada Bab 11. Sumber: Erleben et al. (2005), Physics-Based Animation; Unreal Engine Niagara Documentation.</p>
+<h4>Kesalahan umum</h4><p>Laju emisi terlalu besar dengan umur panjang menghabiskan memori tanpa menambah kejelasan visual.</p>
+</details>
+<details>
+<summary><h3>B. Emitter Titik, Permukaan, Volume, dan Subframe Emission</h3></summary>
+<p><strong>Catatan:</strong> Menghindari pola bergaris patah (stepping) saat emitter bergerak cepat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan interpolasi posisi emitter di antara frame saat melahirkan partikel.</p>
+<h4>Poin bahasan</h4><ul><li>Jika emitter hanya melahirkan partikel di posisi tiap frame, asap/api akan tampak seperti titik-titik terputus.</li><li>Subframe emission menyebar waktu lahir sepanjang segmen lintasan <code>x_n → x_{n+1}</code>.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Untuk partikel ke-<code>i</code> dengan faktor acak <code>u ∈ [0,1]</code>: <code>x_birth = lerp(x_n, x_{n+1}, u)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aktifkan interpolasi posisi emitter dan kecepatan bawaan (inherit velocity) untuk efek jejak roket atau obor.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Obor bergerak <code>0,60 m/frame</code> dan melahirkan <code>20 partikel/frame</code>; dengan subframe emission, jarak rata-rata antar titik lahir turun dari <code>0,60 m</code> menjadi <code>0,03 m</code>. Latihan: Hitung jarak rata-rata jika lahir <code>50 partikel/frame</code> pada perpindahan <code>0,50 m</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Emitter Titik, Permukaan, Volume, dan Subframe Emission' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 9 menuju penerapan lanjutan dan integrasi pipeline pada Bab 11. Sumber: Unreal Engine Niagara Documentation; SideFX Houdini POPs.</p>
+<h4>Kesalahan umum</h4><p>Tanpa inherit velocity, asap dari kendaraan melaju terasa kaku tertinggal di garis lurus.</p>
+</details>
+<details>
+<summary><h3>C. Medan Gaya: Gravitasi, Drag, Wind, dan Curl Noise</h3></summary>
+<p><strong>Catatan:</strong> Kombinasi gaya deterministik dan prosedural untuk gerak organik bebas divergensi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan gaya drag serta medan turbulensi <em>curl noise</em> agar partikel berputar alami.</p>
+<h4>Poin bahasan</h4><ul><li>Noise vektor biasa dapat menumpuk partikel secara tak wajar di titik konvergensi.</li><li>Curl noise (<code>∇ × ψ</code>) bersifat bebas divergensi sehingga menyerupai pusaran udara asli.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>v_{n+1} = v_n + (g + F_ext / m) Δt</code>; redaman eksponensial: <code>v ← v × exp(-k_drag Δt)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lapisi angin dominan berarah dengan curl noise frekuensi ganda (besar untuk arus utama, kecil untuk detail).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Partikel berkecepatan <code>10 m/s</code> dengan <code>k_drag = 0,5 s⁻¹</code> selama <code>Δt = 0,2 s</code> mengalami faktor <code>exp(-0,1) ≈ 0,9048</code> sehingga kecepatan menjadi <code>9,05 m/s</code>. Latihan: Hitung kecepatan setelah <code>0,4 s</code> dari kondisi awal sama.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Medan Gaya: Gravitasi, Drag, Wind, dan Curl Noise' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 9 menuju penerapan lanjutan dan integrasi pipeline pada Bab 11. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>Menumpuk terlalu banyak gaya besar tanpa drag menyebabkan kecepatan partikel terus naik melampaui batas.</p>
+</details>
+<details>
+<summary><h3>D. Kolisi Partikel, Restitusi, dan Event Spawn</h3></summary>
+<p><strong>Catatan:</strong> Respons tabrakan partikel ringan serta pemicuan percikan sekunder saat mendarat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonfigurasi aturan bounce, slide, atau kill saat partikel menyentuh collider.</p>
+<h4>Poin bahasan</h4><ul><li>Sebagian besar efek tidak memerlukan kolisi antar partikel (cukup partikel terhadap lingkungan).</li><li>Event spawn melahirkan cipratan baru tepat di lokasi benturan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kecepatan pantul: <code>v' = v_t - e (v · n) n</code> dengan komponen tangensial <code>v_t</code> teredam gesekan.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan event <em>Kill + Spawn</em> untuk efek tetesan hujan yang berubah menjadi riak kecil saat menyentuh lantai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Percikan api jatuh dengan komponen normal <code>-6 m/s</code> dan <code>e = 0,4</code> memantul dengan komponen normal <code>+2,4 m/s</code>. Latihan: Hitung kecepatan normal pantul jika <code>e = 0,65</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Kolisi Partikel, Restitusi, dan Event Spawn' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 9 menuju penerapan lanjutan dan integrasi pipeline pada Bab 11. Sumber: Unreal Engine Niagara Documentation; Unity VFX Graph.</p>
+<h4>Kesalahan umum</h4><p>Jangan lupa membatasi jumlah event spawn turunan agar satu tabrakan tidak memicu ledakan rekursif.</p>
+</details>
+<details>
+<summary><h3>E. Simulasi Partikel Berbasis GPU dan Anggaran Memori</h3></summary>
+<p><strong>Catatan:</strong> Pemanfaatan compute shader dan struktur SoA (Structure of Arrays) untuk jutaan titik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kebutuhan VRAM dan memilih CPU vs GPU simulation secara tepat.</p>
+<h4>Poin bahasan</h4><ul><li>GPU particle sangat unggul untuk efek visual murni (ribuan hingga jutaan titik paralel).</li><li>CPU particle lebih cocok bila hasil harus memengaruhi logika permainan (gameplay collision/damage).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>VRAM per partikel (posisi 12 B + kecepatan 12 B + umur/hidup 8 B + warna 16 B = <code>48 B</code>).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kemas atribut dalam buffer padat float4 di GPU agar akses memori koalesen dan hemat bandwidth.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: <code>500.000</code> partikel aktif × <code>48 B</code> memerlukan <code>24.000.000 B</code> (<code>24,0 MB</code> desimal) per buffer; dengan <em>double buffering</em> total VRAM <code>48,0 MB</code>. Latihan: Hitung total VRAM double-buffered untuk <code>1.000.000</code> partikel dengan ukuran <code>64 B/partikel</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Simulasi Partikel Berbasis GPU dan Anggaran Memori' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 9 menuju penerapan lanjutan dan integrasi pipeline pada Bab 11. Sumber: Unity VFX Graph Documentation; Unreal Engine Niagara Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menjalankan jutaan partikel tanpa culling jarak pandang memboroskan overdraw shader meski berada di luar kamera.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 11: Pengantar Fluida SPH (Smoothed Particle Hydrodynamics)</h2></summary>
+<p><strong>Catatan:</strong> Membedah konsep kernel penghalusan SPH, estimasi densitas, gaya tekanan dan viskositas, kondisi batas, serta rekonstruksi permukaan.</p>
+<details>
+<summary><h3>A. Konsep Lagrangian vs Eulerian pada Fluida</h3></summary>
+<p><strong>Catatan:</strong> Perbandingan pendekatan partikel bergerak (SPH) dan grid statis (Eulerian/FLIP).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih representasi fluida yang tepat untuk cipratan air kecil, sungai, atau asap.</p>
+<h4>Poin bahasan</h4><ul><li>Pendekatan Lagrangian melacak paket fluida sebagai partikel sehingga cocok untuk percikan bebas dan domain luas.</li><li>Pendekatan Eulerian menggunakan grid tetap sehingga ideal untuk volume asap atau api terkurung.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Turunan material: <code>D/Dt = ∂/∂t + u · ∇</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih SPH untuk percikan air kecil/interaktif dan FLIP/grid (Houdini/Mantaflow) untuk ombak atau asap berskala besar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Volume cairan seluas <code>1 × 1 × 1 m</code> dengan spasi partikel <code>0,05 m</code> memuat <code>20³ = 8.000</code> partikel (<code>0,125 L/partikel</code>). Latihan: Hitung jumlah partikel bila spasi diperhalus ke <code>0,025 m</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Konsep Lagrangian vs Eulerian pada Fluida' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 10 menuju penerapan lanjutan dan integrasi pipeline pada Bab 12. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan ukuran partikel terlalu kasar pada gelas minum membuat air tampak seperti kelereng besar.</p>
+</details>
+<details>
+<summary><h3>B. Kernel Penghalusan dan Estimasi Densitas</h3></summary>
+<p><strong>Catatan:</strong> Perhitungan massa jenis lokal menggunakan fungsi bobot radius <code>h</code> (Poly6).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengestimasi densitas partikel <code>ρ_i</code> dari seluruh tetangga di dalam radius dukungan <code>h</code>.</p>
+<h4>Poin bahasan</h4><ul><li>SPH menginterpolasi besaran kontinu dari partikel diskrit memakai fungsi kernel simetris.</li><li>Spatial hashing wajib dipakai agar pencarian tetangga berjalan mendekati <code>O(N)</code>.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>ρ_i = Σ_j m_j W(r_i - r_j, h)</code>; Poly6 3D: <code>W = (315 / 64πh⁹)(h² - r²)³</code> untuk <code>r ≤ h</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan tetangga per sel grid berukuran <code>h</code> sehingga hanya 27 sel (<code>3×3×3</code>) yang perlu diperiksa.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika 1 partikel memiliki rata-rata <code>20</code> tetangga dalam radius <code>h</code> pada total <code>50.000</code> partikel, jumlah evaluasi kernel adalah <code>1.000.000</code> per substep dibanding <code>2,5 miliar</code> uji naif. Latihan: Jelaskan mengapa ukuran sel spatial hash idealnya sama dengan <code>h</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Kernel Penghalusan dan Estimasi Densitas' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 10 menuju penerapan lanjutan dan integrasi pipeline pada Bab 12. Sumber: Müller, Charypar & Gross (2003), Particle-Based Fluid Simulation for Interactive Applications.</p>
+<h4>Kesalahan umum</h4><p>Memilih <code>h</code> terlalu kecil menyebabkan partikel kehilangan tetangga dan menghasilkan densitas berlubang.</p>
+</details>
+<details>
+<summary><h3>C. Gaya Tekanan, Viskositas, dan Persamaan Gas Ideal</h3></summary>
+<p><strong>Catatan:</strong> Penerjemahan kelebihan densitas menjadi gaya tolak tekanan serta gesekan antar lapisan cairan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung gaya tekanan memakai kernel <em>Spiky</em> dan viskositas memakai kernel <em>Viscosity Laplacian</em>.</p>
+<h4>Poin bahasan</h4><ul><li>Persamaan keadaan Tait/gas ideal mengaitkan tekanan <code>p</code> dengan selisih <code>ρ - ρ_0</code>.</li><li>Kernel Poly6 memiliki gradien nol di pusat sehingga gaya tekanan wajib memakai kernel Spiky.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>p_i = k_s (ρ_i - ρ_0)</code>; <code>F_press = -Σ_j m_j ((p_i + p_j)/(2ρ_j)) ∇W_spiky</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tambahkan gaya tekanan, viskositas (mengurangi perbedaan kecepatan tetangga), dan tegangan permukaan sesuai jenis cairan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk air (<code>ρ_0 = 1.000 kg/m³</code>) dengan <code>k_s = 200</code> dan densitas lokal <code>1.050 kg/m³</code>, tekanan yang timbul adalah <code>200 × 50 = 10.000 Pa</code>. Latihan: Hitung tekanan bila <code>ρ = 1.020 kg/m³</code> dan <code>k_s = 150</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Gaya Tekanan, Viskositas, dan Persamaan Gas Ideal' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 10 menuju penerapan lanjutan dan integrasi pipeline pada Bab 12. Sumber: Müller, Charypar & Gross (2003), Particle-Based Fluid Simulation for Interactive Applications.</p>
+<h4>Kesalahan umum</h4><p>Nilai <code>k_s</code> terlalu rendah membuat cairan terlihat kenyal dan mudah terkompresi seperti busa.</p>
+</details>
+<details>
+<summary><h3>D. Stabilitas SPH dan Syarat CFL (Courant-Friedrichs-Lewy)</h3></summary>
+<p><strong>Catatan:</strong> Pembatasan ukuran timestep agar partikel tidak melompat melampaui satu radius interaksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan batas timestep maksimum dari kecepatan fluida tertinggi dan parameter <code>h</code>.</p>
+<h4>Poin bahasan</h4><ul><li>Timestep SPH standar jauh lebih kecil daripada simulasi kain atau rigid body.</li><li>Kondisi CFL menjaga informasi tekanan tidak melewati sel grid dalam satu langkah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>Δt ≤ C × (h / v_max)</code> (umumnya <code>C ≈ 0,4</code>).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan timestep adaptif yang mengecil otomatis saat fluida menghantam dinding atau menyembur cepat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika <code>h = 0,04 m</code>, <code>v_max = 8 m/s</code>, dan <code>C = 0,4</code>, maka <code>Δt ≤ 0,4 × 0,005 = 0,002 s</code> (<code>500 Hz</code> atau ~21 substep pada 24 FPS). Latihan: Hitung <code>Δt</code> maksimum bila <code>v_max = 4 m/s</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Stabilitas SPH dan Syarat CFL (Courant-Friedrichs-Lewy)' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 10 menuju penerapan lanjutan dan integrasi pipeline pada Bab 12. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>Jangan memakai 1 substep per frame (<code>0,0417 s</code>) pada SPH berkecepatan tinggi karena partikel langsung tercerai-berai.</p>
+</details>
+<details>
+<summary><h3>E. Rekonstruksi Permukaan (Meshing) dan Render Fluida</h3></summary>
+<p><strong>Catatan:</strong> Pengubahan awan partikel menjadi permukaan mesh halus memakai Marching Cubes atau OpenVDB.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan field densitas/SDF dan pemulusan permukaan sebelum diekspor ke renderer.</p>
+<h4>Poin bahasan</h4><ul><li>Partikel SPH tidak memiliki topologi segitiga sehingga harus dibungkus isosurface.</li><li>Filter anisotropik dan smoothing Taubin mengurangi tampilan benjol (blobby).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Radius isosurface umumnya disetel <code>1,2–1,6 × r_partikel</code> agar permukaan mulus namun volume terjaga.</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversi partikel ke SDF OpenVDB, lakukan 1–2 iterasi smooth, lalu ekstrak mesh (atau simpan langsung <code>.vdb</code>).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Grid voxel ukuran <code>0,02 m</code> pada kotak fluida <code>2 × 1 × 1 m</code> memiliki <code>100 × 50 × 50 = 250.000</code> voxel total; struktur sparse OpenVDB hanya menyimpan voxel di sekitar permukaan. Latihan: Hitung jumlah voxel padat jika ukuran voxel diperkecil menjadi <code>0,01 m</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Rekonstruksi Permukaan (Meshing) dan Render Fluida' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 10 menuju penerapan lanjutan dan integrasi pipeline pada Bab 12. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2; OpenVDB Documentation.</p>
+<h4>Kesalahan umum</h4><p>Smoothing berlebihan mengikis ujung cipratan air dan membuat tetesan tipis lenyap.</p>
+</details>
+<details>
+<summary><h3>F. Kondisi Batas Dinding dan Pencegahan Kebocoran Partikel</h3></summary>
+<p><strong>Catatan:</strong> Penanganan partikel fluida di dekat wadah, lantai, dan penghalang bergerak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menerapkan SDF collider dan partikel batas (boundary particles) agar cairan tidak menembus dinding tipis.</p>
+<h4>Poin bahasan</h4><ul><li>Tanpa gaya tolak batas yang baik, fluida menumpuk di sepanjang dinding atau menembus keluar wadah.</li><li>Partikel batas menyumbang densitas tambahan agar cairan di dekat dinding tidak kekurangan tekanan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Pantulan batas dengan redaman: <code>v_n' = -e_wall v_n</code> bila <code>φ(x) < r_partikel</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Pastikan ketebalan SDF wadah minimal <code>2–3 × h</code> agar tidak ada partikel yang melompati sisi belakang dinding.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada kernel <code>h = 0,04 m</code>, ketebalan dinding wadah minimum adalah <code>0,08–0,12 m</code> pada collider proxy (meski mesh render hanya <code>0,01 m</code>). Latihan: Hitung ketebalan collider minimum untuk <code>h = 0,025 m</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Kondisi Batas Dinding dan Pencegahan Kebocoran Partikel' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 10 menuju penerapan lanjutan dan integrasi pipeline pada Bab 12. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan dinding satu lapis tanpa ketebalan (single-sided plane) sebagai wadah fluida SPH.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 12: Kopling Multi-Fisika (Two-Way Coupling)</h2></summary>
+<p><strong>Catatan:</strong> Membahas interaksi satu arah vs dua arah antara kain, rambut, rigid body, dan fluida agar seluruh elemen saling memengaruhi secara konsisten.</p>
+<details>
+<summary><h3>A. One-Way vs Two-Way Coupling</h3></summary>
+<p><strong>Catatan:</strong> Perbedaan collider kinematik satu arah dan interaksi impuls saling balas dua arah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih tingkat kopling yang sesuai antara kebutuhan visual dan anggaran komputasi.</p>
+<h4>Poin bahasan</h4><ul><li>One-way coupling lebih murah: tubuh karakter mendorong kain, tetapi kain tidak menarik tubuh.</li><li>Two-way coupling diperlukan saat benda besar (mis. batu berat di kain, atau perahu di atas air) saling memengaruhi.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Keseimbangan impuls pada dua arah: <code>Δp_A = -Δp_B</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan one-way untuk pakaian karakter biasa dan two-way khusus untuk objek interaksi utama (seperti tali pengangkat beban).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Bola besi <code>10 kg</code> jatuh ke trampolin kain <code>0,5 kg</code> harus memakai two-way coupling agar bola memantul kembali; jika one-way, kain hanya tertarik tanpa menahan bola. Latihan: Beri 2 contoh interaksi di game yang cukup memakai one-way coupling.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'One-Way vs Two-Way Coupling' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 11 menuju penerapan lanjutan dan integrasi pipeline pada Bab 13. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>Memaksa seluruh rambut karakter memengaruhi tulang leher secara dua arah hanya menambah ketidakstabilan.</p>
+</details>
+<details>
+<summary><h3>B. Interaksi Cloth dengan Rigid Body</h3></summary>
+<p><strong>Catatan:</strong> Penanganan tirai yang terdorong pintu, bendera di tiang bergerak, atau jaring penangkap bola.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyatukan solver XPBD atau mentransfer gaya kontak kembali ke rigid body tiap substep.</p>
+<h4>Poin bahasan</h4><ul><li>Solver terpadu (seperti Houdini Vellum atau Chaos) memudahkan kopling cloth-RBD dalam satu loop.</li><li>Jika solver terpisah, tukarkan buffer posisi dan impuls pada tiap substep kecil.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Gaya balik dari partikel kain ke rigid body: <code>F_RBD = -Σ F_kontak</code>; torsi <code>τ = Σ (r_i × (-F_i))</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jaga rasio massa total kain terhadap rigid body agar impuls balik tidak memicu osilasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jaring <code>4 kg</code> menahan bola <code>2 kg</code> memiliki rasio massa <code>2:1</code> (stabil), sedangkan sehelai syal <code>0,05 kg</code> mendorong meja <code>20 kg</code> (<code>1:400</code>) hampir tidak menggeser meja. Latihan: Hitung torsi jika gaya <code>10 N</code> bekerja tegak lurus <code>0,5 m</code> dari pusat massa.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Interaksi Cloth dengan Rigid Body' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 11 menuju penerapan lanjutan dan integrasi pipeline pada Bab 13. Sumber: Macklin et al. (2016), XPBD; SideFX Houdini Vellum Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menukar impuls hanya satu kali di akhir frame pada solver terpisah menyebabkan jaring melar menembus bola.</p>
+</details>
+<details>
+<summary><h3>C. Tali, Rantai, dan Constraint Lampiran Dinamis</h3></summary>
+<p><strong>Catatan:</strong> Pemodelan tali pengerek, kalung, atau kabel yang menghubungkan dua rigid body bergerak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan ujung constraint jarak/rod ke titik lokal (anchor) pada kedua benda tegar.</p>
+<h4>Poin bahasan</h4><ul><li>Rantai dapat dimodelkan sebagai rangkaian rigid body bersendi atau satu rod XPBD tipis.</li><li>Lampiran ke titik lokal memastikan torsi terbentuk benar saat tali menegang.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Posisi titik jangkar dunia: <code>x_w = x_cm + R r_local</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kurangi kepadatan segmen tali di area lurus dan hindari massa ujung yang jauh lebih kecil dari beban gantung.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Tali panjang <code>3 m</code> dengan <code>30 segmen</code> (ruas <code>0,1 m</code>) menggantung beban <code>10 kg</code> dengan massa tali <code>0,5 kg</code> (rasio <code>20:1</code>) memerlukan substep lebih tinggi agar tidak membal seperti karet. Latihan: Bagaimana menurunkan rasio efektif per segmen agar stabil?</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Tali, Rantai, dan Constraint Lampiran Dinamis' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 11 menuju penerapan lanjutan dan integrasi pipeline pada Bab 13. Sumber: Macklin et al. (2016), XPBD.</p>
+<h4>Kesalahan umum</h4><p>Tali terlalu elastis merusak kesan bobot beban berat di adegan aksi.</p>
+</details>
+<details>
+<summary><h3>D. Interaksi Fluida dengan Benda Apung (Buoyancy)</h3></summary>
+<p><strong>Catatan:</strong> Penerapan gaya apung Archimedes dan drag air pada rigid body ringan atau karakter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung volume tercelup dan menerapkan gaya angkat ke atas serta hambatan linier/sudut.</p>
+<h4>Poin bahasan</h4><ul><li>Gaya apung sama dengan berat fluida yang dipindahkan oleh bagian tercelup.</li><li>Menerapkan gaya apung di pusat volume tercelup (buoyancy center) menghasilkan olengan alami.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>F_buoy = ρ_fluida × V_submerged × g</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Sampel ketinggian permukaan fluida di beberapa titik dasar perahu (mis. 4 sudut) untuk menghitung gaya dan torsi oleng.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Balok kayu <code>0,2 m³</code> tercelup penuh dalam air (<code>ρ = 1.000 kg/m³</code>) menerima gaya apung <code>1.000 × 0,2 × 9,81 = 1.962 N</code>. Jika massa kayu <code>120 kg</code> (berat <code>1.177,2 N</code>), gaya resultan naik adalah <code>784,8 N</code>. Latihan: Hitung fraksi volume tercelup saat balok mengapung setimbang.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Interaksi Fluida dengan Benda Apung (Buoyancy)' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 11 menuju penerapan lanjutan dan integrasi pipeline pada Bab 13. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>Melupakan drag air membuat benda apung terus memantul naik-turun tanpa pernah tenang.</p>
+</details>
+<details>
+<summary><h3>E. Kain Basah dan Perubahan Parameter Dinamis</h3></summary>
+<p><strong>Catatan:</strong> Simulasi kain yang menyerap air dengan menaikkan massa, gesekan, dan daya lekat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memetakan atribut kebasahan (<code>wetmap ∈ [0,1]</code>) ke properti massa dan stiffness kain.</p>
+<h4>Poin bahasan</h4><ul><li>Kain basah terasa lebih berat, kurang mengembang karena angin, dan menempel ke kulit.</li><li>Nilai <code>wetmap</code> disimpan per vertex dan diakumulasi dari jarak ke partikel fluida.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>m(w) = m_dry × (1 + k_mass × w)</code>; <code>stiffness_bend(w) = lerp(k_dry, k_wet, w)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Transfer kedekatan air ke atribut <code>wetmap</code> yang meluruh lambat (pengeringan), lalu sambungkan ke atribut solver kain.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Kemeja katun kering <code>200 g</code> yang mampu menyerap air hingga <code>1,5×</code> beratnya (<code>k_mass = 1,5</code>) saat basah penuh (<code>w = 1,0</code>) bermassa <code>500 g</code>. Latihan: Hitung massa kemeja pada tingkat kebasahan <code>w = 0,4</code>.</p>
+<h4>Batas Cakupan</h4><p>Bahasan 'Kain Basah dan Perubahan Parameter Dinamis' berfokus pada partikel, pengantar SPH, dan kopling multi-fisika; simulasi atmosferik penuh skala kota atau CFD teknik sipil di luar cakupan.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 11 menuju penerapan lanjutan dan integrasi pipeline pada Bab 13. Sumber: SideFX Houdini Vellum Documentation; Bridson (2015).</p>
+<h4>Kesalahan umum</h4><p>Jangan lupa meneruskan atribut <code>wetmap</code> ke shader render agar warna kain ikut menggelap.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 13: Arsitektur Simulasi di Studio: Houdini, Blender, dan DCC</h2></summary>
+<p><strong>Catatan:</strong> Membandingkan alur kerja Vellum/RBD/FLIP di Houdini, modifier Cloth/Hair/Mantaflow di Blender, serta Chaos Physics di Unreal Engine.</p>
+<details>
+<summary><h3>A. Ekosistem Houdini: Vellum, RBD, POPs, dan FLIP</h3></summary>
+<p><strong>Catatan:</strong> Kekuatan solver terpadu berbasis atribut dan alur node prosedural untuk VFX film.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memetakan jenis efek simulasi ke konteks solver yang sesuai di SideFX Houdini.</p>
+<h4>Poin bahasan</h4><ul><li>Vellum menyatukan cloth, hair, soft body, dan grain di atas mesin XPBD tunggal.</li><li>RBD Bullet menangani ribuan kepingan kehancuran; FLIP memadukan partikel dan grid untuk fluida besar.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Alur standar: Geometry Prep → Constraint Setup → Solver (DOP/SOP) → Post-Sim → File Cache.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan SOP-level Vellum/RBD wrapper untuk iterasi cepat sebelum masuk ke jaringan DOP penuh.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Satu graf Vellum dapat memproses <code>1</code> gaun, <code>1</code> syal, dan <code>500</code> guide rambut secara serentak dalam <code>1</code> loop substep. Latihan: Sebutkan 2 keunggulan workflow prosedural dibanding modifier manual saat model karakter berubah.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Ekosistem Houdini: Vellum, RBD, POPs, dan FLIP' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 12 menuju penerapan lanjutan dan integrasi pipeline pada Bab 14. Sumber: SideFX Houdini Documentation (Vellum, RBD, FLIP).</p>
+<h4>Kesalahan umum</h4><p>Jangan mencampur satuan skala Houdini (default <code>1 unit = 1 m</code>) dengan ekspor Maya (default <code>cm</code>) tanpa konversi <code>0,01</code>.</p>
+</details>
+<details>
+<summary><h3>B. Alur Kerja Simulasi di Blender: Cloth, Hair, dan Mantaflow</h3></summary>
+<p><strong>Catatan:</strong> Pemanfaatan modifier bawaan Blender untuk produksi independen, iklan, dan previsualisasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun urutan modifier tumpukan agar simulasi berjalan stabil di Blender.</p>
+<h4>Poin bahasan</h4><ul><li>Urutan modifier sangat krusial: <em>Armature</em> harus berada di atas <em>Cloth</em>.</li><li>Mantaflow menjadi tulang punggung simulasi asap/api dan cairan berbasis grid-partikel (FLIP) di Blender.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Urutan stack aman: <code>Armature → Collision/Surface Prep → Cloth → Corrective Smooth → Subdivision</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu kunci rentang <em>Disk Cache</em> secara eksplisit dan jalankan <em>Bake All Dynamics</em> sebelum render farm.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Menaruh <em>Subdivision Surface</em> level 2 di atas <em>Cloth</em> menaikkan jumlah segitiga <code>16×</code> sehingga waktu simulasi melonjak drastis. Latihan: Hitung peningkatan segitiga bila Subdiv level 1 (<code>4×</code>) dipindah ke bawah Cloth.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Alur Kerja Simulasi di Blender: Cloth, Hair, dan Mantaflow' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 12 menuju penerapan lanjutan dan integrasi pipeline pada Bab 14. Sumber: Blender Manual (Physics, Cloth, Fluid Mantaflow).</p>
+<h4>Kesalahan umum</h4><p>Jangan membiarkan modifier <em>Subdivision</em> berada sebelum <em>Cloth</em> pada karakter animasi kecuali memang disengaja.</p>
+</details>
+<details>
+<summary><h3>C. Unreal Engine Chaos Physics dan Niagara</h3></summary>
+<p><strong>Catatan:</strong> Simulasi real-time terintegrasi untuk game interaktif, virtual production, dan cinematics.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur aset Chaos Cloth, Geometry Collection (destruksi), dan Niagara untuk 60 FPS.</p>
+<h4>Poin bahasan</h4><ul><li>Chaos Physics menggantikan PhysX sebagai mesin terpadu di Unreal Engine 5.</li><li>Painters bobot <em>Max Distance</em> membatasi seberapa jauh vertex kain boleh menyimpang dari pose skinning.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Batas jarak aman kain game: <code>MaxDistance ∈ [0, d_max]</code> cm.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terapkan <em>Max Distance</em> = 0 pada jahitan/bahu dan naik bertahap di ujung jubah agar selalu responsif meski karakter berlari kencang.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada karakter berlari <code>8 m/s</code>, membatasi <code>MaxDistance</code> di keliman jubah ke <code>15–25 cm</code> mencegah jubah tertinggal jauh atau menembus punggung. Latihan: Jelaskan perbedaan tujuan Chaos Cloth vs Niagara Cloth.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Unreal Engine Chaos Physics dan Niagara' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 12 menuju penerapan lanjutan dan integrasi pipeline pada Bab 14. Sumber: Unreal Engine Chaos Physics & Niagara Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menggunakan Geometry Collection beresolusi tinggi tanpa mengatur <em>LOD</em> atau cluster damage threshold.</p>
+</details>
+<details>
+<summary><h3>D. Pertimbangan Lisensi, Tim, dan Pertukaran Aset</h3></summary>
+<p><strong>Catatan:</strong> Pemilihan alat simulasi berdasarkan ukuran tim, anggaran lisensi, dan format ekspor terbuka.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelaraskan pemilihan DCC dengan format interchange (Alembic, OpenVDB, USD).</p>
+<h4>Poin bahasan</h4><ul><li>Pipeline campuran (animasi di Maya/Blender, simulasi di Houdini, render di Unreal/Cycles) sangat umum di studio.</li><li>Format terbuka mencegah ketergantungan pada satu vendor.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Format utama: Geometri berubah topologi/vertex (<code>.abc</code>/<code>.usd</code>), Volume (<code>.vdb</code>), Skeletal+Blend (<code>.fbx</code>/<code>.glb</code>).</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat dokumen kontrak nama objek, orientasi sumbu (Y-up vs Z-up), dan skala di awal proyek.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Ekspor dari Maya (<code>Y-up, cm</code>) ke Houdini/Blender (<code>Z-up/Y-up, m</code>) memerlukan faktor skala <code>0,01</code> agar baju <code>170 cm</code> tidak terbaca setinggi gedung <code>170 m</code>. Latihan: Identifikasi sumbu atas bawaan Blender, Maya, dan Unreal Engine.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Pertimbangan Lisensi, Tim, dan Pertukaran Aset' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 12 menuju penerapan lanjutan dan integrasi pipeline pada Bab 14. Sumber: Alliance for OpenUSD Documentation; Alembic Specification.</p>
+<h4>Kesalahan umum</h4><p>Mengirim berkas scene asli (<code>.hip</code>/<code>.blend</code>) lintas departemen tanpa cache membuat hasil render tidak deterministik.</p>
+</details>
+<details>
+<summary><h3>E. Studi Kasus Mini: Memilih Solver per Jenis Shot</h3></summary>
+<p><strong>Catatan:</strong> Pengambilan keputusan praktis antara simulasi real-time, bake DCC, atau gerak sekunder rig.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengevaluasi kompleksitas shot iklan, film pendek, dan game untuk memilih solusi paling hemat.</p>
+<h4>Poin bahasan</h4><ul><li>Tidak semua gerak sekunder membutuhkan simulasi fisika penuh.</li><li>Tulang pegas sederhana sering lebih dapat diprediksi untuk tali pendek atau antena.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Skor cepat: bandingkan <code>(kualitas visual / biaya iterasi)</code> antar kandidat solver.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan tulang pegas/driver untuk aksesori kaku kecil, PBD/Chaos untuk game, dan XPBD/Vellum untuk hero close-up film.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Iklan parfum <code>15 s</code> dengan percikan air macro memerlukan fluida offline (FLIP/SPH) beresolusi tinggi, sedangkan NPC penjaga dengan syal pendek di game cukup memakai <code>4</code> tulang pegas. Latihan: Tentukan solver paling tepat untuk bendera di latar jauh cutscene.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Studi Kasus Mini: Memilih Solver per Jenis Shot' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 12 menuju penerapan lanjutan dan integrasi pipeline pada Bab 14. Sumber: Bridson (2015); Erleben et al. (2005).</p>
+<h4>Kesalahan umum</h4><p>Menggunakan solver fluida offline mahal untuk objek yang hanya menempati 20 piksel di layar.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 14: Debugging dan Perbaikan Artefak Simulasi</h2></summary>
+<p><strong>Catatan:</strong> Membahas diagnosis sistematis terhadap ledakan numerik, penetrasi, jittering, melar berlebih, dan ketidaksesuaian skala.</p>
+<details>
+<summary><h3>A. Diagnosis Ledakan Numerik (Explosion / NaN)</h3></summary>
+<p><strong>Catatan:</strong> Identifikasi akar masalah ketika vertex melesat ke tak hingga dalam satu frame.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melacak penyebab ledakan numerik: penetrasi awal, massa nol, stiffness ekstrem, atau teleportasi collider.</p>
+<h4>Poin bahasan</h4><ul><li>Ledakan hampir selalu dimulai dari satu vertex atau satu frame loncatan besar.</li><li>Periksa posisi frame tepat sebelum artefak muncul (mode step frame-by-frame).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Indikator gerak tak wajar: perpindahan per substep <code>|Δx| > 2 × L_avg</code> atau muncul nilai <code>NaN/Inf</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Matikan gaya eksternal satu per satu (angin, self-collision, stiffness ekstrem) dengan metode eliminasi biner.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika karakter berpindah <code>1,2 m</code> antara frame 100 dan 101 akibat <em>camera cut</em> tanpa reset solver, kecepatan sesaat terbaca <code>28,8 m/s</code> (@ 24 FPS) dan langsung meledakkan kain. Latihan: Sebutkan solusi standar ketika terjadi perpindahan cut kamera dalam satu cache.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Diagnosis Ledakan Numerik (Explosion / NaN)' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 13 menuju penerapan lanjutan dan integrasi pipeline pada Bab 15. Sumber: Erleben et al. (2005), Physics-Based Animation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menutupi ledakan hanya dengan menaikkan damping ke 1,0 karena merusak seluruh rasa bobot simulasi.</p>
+</details>
+<details>
+<summary><h3>B. Penanganan Interpenetrasi dan Ghosting Collider</h3></summary>
+<p><strong>Catatan:</strong> Perbaikan kain atau rambut yang tersangkut di dalam siku, lutut, atau ketiak karakter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengecek konsistensi normal, margin ketebalan, dan penetrasi pada pose awal pre-roll.</p>
+<h4>Poin bahasan</h4><ul><li>Jika kain sudah menembus collider di frame pertama, dorongan normal justru menariknya makin masuk.</li><li>Jepit ketat di lipatan ketiak atau selangkangan adalah lokasi kegagalan nomor satu.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Aturan margin: <code>offset_collider ≥ 0,5 × thickness_cloth</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Buka pose karakter di awal pre-roll agar kain aman di luar kulit, lalu transisikan ke pose animasi frame 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Menambah <code>collision thickness</code> dari <code>1 mm</code> menjadi <code>4 mm</code> menghilangkan 90% penetrasi pada jaket denim tebal <code>3 mm</code>. Latihan: Jelaskan mengapa normal terbalik pada mesh collider menyebabkan kain tersedot masuk.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Penanganan Interpenetrasi dan Ghosting Collider' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 13 menuju penerapan lanjutan dan integrasi pipeline pada Bab 15. Sumber: SideFX Houdini Vellum Documentation; Blender Manual.</p>
+<h4>Kesalahan umum</h4><p>Menyembunyikan penetrasi kulit dengan memotong bagian tubuh secara destruktif tanpa menguji gerakan kamera lain.</p>
+</details>
+<details>
+<summary><h3>C. Menghilangkan Jittering dan Getaran Mikro</h3></summary>
+<p><strong>Catatan:</strong> Stabilisasi objek diam atau kain yang terus bergetar meski karakter berhenti.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur rasio iterasi, damping kecepatan, dan ambang tidur untuk menghentikan osilasi kecil.</p>
+<h4>Poin bahasan</h4><ul><li>Jittering sering timbul dari konflik dua constraint yang saling menarik (mis. pin keras vs collider terlalu dekat).</li><li>Substep tidak cukup pada self-collision yang rapat juga menimbulkan getaran terus-menerus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Uji perbandingan: matikan self-collision sesaat; jika getaran lenyap, masalahnya ada di radius <code>d_self</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Turunkan jarak margin yang tumpang tindih, tambah sedikit velocity damping (<code>0,01–0,05</code>), dan naikkan substep.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pinning di bahu dengan jarak hanya <code>1 mm</code> dari kulit sementara margin collider <code>5 mm</code> menciptakan gaya dorong tak pernah selesai setiap substep. Latihan: Tentukan jarak aman minimum antara pin dan permukaan collider.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Menghilangkan Jittering dan Getaran Mikro' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 13 menuju penerapan lanjutan dan integrasi pipeline pada Bab 15. Sumber: Macklin et al. (2016), XPBD.</p>
+<h4>Kesalahan umum</h4><p>Memakai filter smoothing kuat pasca-sim tanpa memperbaiki konflik constraint justru membuat kain tampak melayang.</p>
+</details>
+<details>
+<summary><h3>D. Mengatasi Efek Melar Berlebih (Over-Stretching)</h3></summary>
+<p><strong>Catatan:</strong> Pengurangan kesan karet pada pakaian berat atau rambut panjang yang terus memanjang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Meningkatkan konvergensi constraint jarak melalui substepping, <em>Long Range Attachments</em>, atau penurunan massa ekstrem.</p>
+<h4>Poin bahasan</h4><ul><li>Solver iteratif lokal merambatkan koreksi lambat sepanjang rantai vertex panjang.</li><li><em>Long Range Attachments</em> (LRA) langsung mengikat setiap vertex ke pin terdekat dengan batas jarak geodesik.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Batas LRA: <code>|p_i - p_pin| ≤ d_geodesic</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tambahkan <code>2–4×</code> substep atau aktifkan constraint LRA agar kain panjang tetap kencang di bawah gravitasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jubah sepanjang <code>100</code> baris vertex sering melar <code>15–20%</code> pada <code>4 iterasi</code> PBD biasa; menambah LRA memangkas pemanjangan hingga di bawah <code>2%</code>. Latihan: Mengapa menaikkan substep lebih efektif daripada menaikkan iterasi tunggal untuk mengatasi efek karet?</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Mengatasi Efek Melar Berlebih (Over-Stretching)' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 13 menuju penerapan lanjutan dan integrasi pipeline pada Bab 15. Sumber: Macklin et al. (2016), XPBD; SideFX Houdini Vellum Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan mengunci skala vertex dengan <em>hard clamp</em> ke pin memakai garis lurus jika kain seharusnya bisa menekuk.</p>
+</details>
+<details>
+<summary><h3>E. Daftar Periksa Audit Pra-Bake (Checklist CFX)</h3></summary>
+<p><strong>Catatan:</strong> Prosedur verifikasi 60 detik sebelum menjalankan bake panjang atau mengirim ke render farm.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan skala, normal, frame range, pre-roll, substep, dan ruang disk sudah benar.</p>
+<h4>Poin bahasan</h4><ul><li>Kesalahan kecil di awal membuang jam komputasi saat bake 500 frame selesai.</li><li>Verifikasi 10 frame pertama secara cepat memangkas 80% kegagalan farm.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ambang uji awal: <code>0</code> penetrasi di pose pre-roll, <code>0</code> nilai NaN, laju perubahan volume <code>< 5%</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lakukan <em>flipbook / playblast</em> rendah selama pre-roll + 24 frame pertama sebelum menekan tombol bake penuh.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Menjalankan tes <code>24 frame</code> (<code>12 s/frame = 4,8 menit</code>) sebelum bake penuh <code>480 frame</code> (<code>96 menit</code>) mencegah pemborosan 90 menit bila skala salah. Latihan: Susun 5 poin checklist pribadi untuk shot rambut panjang.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Daftar Periksa Audit Pra-Bake (Checklist CFX)' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 13 menuju penerapan lanjutan dan integrasi pipeline pada Bab 15. Sumber: Erleben et al. (2005); SideFX Houdini Documentation.</p>
+<h4>Kesalahan umum</h4><p>Langsung mengirim simulasi penuh ke render farm tanpa memverifikasi hasil playblast awal.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 15: Optimasi Performa dan Anggaran Komputasi</h2></summary>
+<p><strong>Catatan:</strong> Membahas paralelisasi CPU/GPU, optimasi jumlah poligon/substep, level of detail (LOD) simulasi, serta pemantauan bottleneck.</p>
+<details>
+<summary><h3>A. Profil Bottleneck: Broad-Phase, Narrow-Phase, atau Solver</h3></summary>
+<p><strong>Catatan:</strong> Pengukuran waktu tiap tahap simulasi agar optimasi tepat sasaran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membaca metrik profil waktu untuk membedakan hambatan kolisi, constraint, dan I/O cache.</p>
+<h4>Poin bahasan</h4><ul><li>Mengurangi iterasi constraint tidak banyak membantu bila 80% waktu habis di self-collision.</li><li>Selalu ukur waktu per substep pada shot yang representatif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Proporsi waktu: <code>T_total = T_broad + T_narrow + T_solve + T_io</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan profiler bawaan (Houdini Performance Monitor, Unreal Insights, Blender profiler) untuk mengurutkan biaya teratas.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika <code>T_broad = 2 ms</code>, <code>T_narrow = 18 ms</code>, <code>T_solve = 5 ms</code>, maka menyederhanakan collider memangkas waktu jauh lebih besar daripada menurunkan iterasi solver. Latihan: Hitung persentase kontribusi narrow-phase pada contoh tersebut.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Profil Bottleneck: Broad-Phase, Narrow-Phase, atau Solver' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 14 menuju penerapan lanjutan dan integrasi pipeline pada Bab 16. Sumber: Unreal Engine Chaos Physics Documentation; SideFX Houdini Documentation.</p>
+<h4>Kesalahan umum</h4><p>Mengoptimasi berdasarkan tebakan tanpa data profil sering menurunkan kualitas visual tanpa mempercepat frame.</p>
+</details>
+<details>
+<summary><h3>B. Reduksi Mesh Proxy dan Collider Cerdas</h3></summary>
+<p><strong>Catatan:</strong> Pemangkasan geometri tak terlihat untuk mempercepat kolisi dan evaluasi pegas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghapus poligon bagian dalam tubuh dan menjaga ukuran sisi mesh simulasi seefisien mungkin.</p>
+<h4>Poin bahasan</h4><ul><li>Collider untuk rok panjang tidak membutuhkan geometri detail di telinga atau jari tangan.</li><li>Menjaga poligon proxy tetap isotropik memudahkan pemakaian substep lebih sedikit.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Estimasi penghematan tepi: bila resolusi grid linear dibagi 2, jumlah segitiga turun <code>4×</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Potong collider menjadi bagian relevan saja (mis. torso-panggul-paha untuk rok) dan buat proxy sim 25–40% dari mesh render.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Memangkas mesh collider karakter dari <code>45.000</code> menjadi <code>6.000</code> segitiga memangkas kandidat uji narrow-phase hingga <code>86,7%</code>. Latihan: Hitung rasio pengurangan segitiga jika mesh <code>80.000</code> dipangkas ke <code>10.000</code>.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Reduksi Mesh Proxy dan Collider Cerdas' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 14 menuju penerapan lanjutan dan integrasi pipeline pada Bab 16. Sumber: House & Breen (2000), Cloth Modeling and Animation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menghapus terlalu banyak segmen di area sendi tekuk (siku/lutut) agar siluet collider tetap akurat.</p>
+</details>
+<details>
+<summary><h3>C. Level of Detail (LOD) Simulasi Berdasarkan Jarak Kamera</h3></summary>
+<p><strong>Catatan:</strong> Penerapan detail simulasi tinggi hanya pada karakter utama yang berada dekat kamera.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merancang 3 tingkat kualitas (Hero, Mid, Crowd) untuk efisiensi produksi massal.</p>
+<h4>Poin bahasan</h4><ul><li>Penonton tidak dapat membedakan lipatan mikro pada karakter berjarak 50 meter.</li><li>Karakter crowd dapat beralih ke cache siklus berulang atau tulang pegas ringan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kriteria jarak umum game: Hero <code>< 10 m</code>, Mid <code>10–25 m</code>, Crowd <code>> 25 m</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Turunkan substep, matikan self-collision, dan beralih ke hair cards atau baked loop pada tingkat Mid/Crowd.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Adegan <code>100</code> tentara berjubah: <code>3</code> Hero disimulasikan penuh (<code>10 ms</code> total), <code>97</code> sisanya memakai animasi loop/tulang pegas (<code>2 ms</code> total) sehingga seluruh pasukan selesai dalam <code>12 ms</code>. Latihan: Hitung estimasi waktu bila seluruh 100 tentara memakai simulasi penuh.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Level of Detail (LOD) Simulasi Berdasarkan Jarak Kamera' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 14 menuju penerapan lanjutan dan integrasi pipeline pada Bab 16. Sumber: Unreal Engine Chaos Physics Documentation.</p>
+<h4>Kesalahan umum</h4><p>Pastikan transisi LOD tidak menimbulkan loncatan pose mendadak (popping) di tengah shot.</p>
+</details>
+<details>
+<summary><h3>D. Multithreading CPU vs Akselerasi GPU</h3></summary>
+<p><strong>Catatan:</strong> Pemahaman kapan memori transfer CPU-GPU membatalkan keunggulan komputasi paralel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih backend CPU atau GPU berdasarkan jumlah partikel dan kebutuhan pembacaan balik.</p>
+<h4>Poin bahasan</h4><ul><li>GPU sangat cepat di atas puluhan ribu partikel, tetapi transfer data kembali ke CPU mahal.</li><li>CPU lebih praktis untuk simulasi kecil dengan logika percabangan kompleks.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Waktu total GPU: <code>T_gpu = T_upload + T_kernel + T_readback</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Biarkan seluruh siklus (simulasi → render) tetap tinggal di GPU untuk partikel VFX atau cloth besar.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika <code>T_kernel = 0,4 ms</code> namun <code>T_readback = 3,5 ms</code> untuk membaca posisi ke CPU tiap frame, total menjadi <code>3,9 ms</code> — lebih lambat dibanding CPU langsung (<code>1,8 ms</code>). Latihan: Sebutkan 2 skenario yang paling diuntungkan oleh solver GPU.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Multithreading CPU vs Akselerasi GPU' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 14 menuju penerapan lanjutan dan integrasi pipeline pada Bab 16. Sumber: Macklin et al. (2016), XPBD; SideFX Houdini Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menyalakan akselerasi GPU untuk 200 vertex kecil sering justru lebih lambat karena biaya overhead peluncuran kernel.</p>
+</details>
+<details>
+<summary><h3>E. Manajemen Ruang Disk dan Kompresi Cache</h3></summary>
+<p><strong>Catatan:</strong> Pengurangan ukuran berkas cache multi-frame dengan presisi half-float dan atribut selektif.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuang atribut sementara pasca-sim dan menyimpan hanya kanal yang diperlukan renderer.</p>
+<h4>Poin bahasan</h4><ul><li>Simpan hanya <code>P</code> (posisi), <code>N</code> (normal opsional), dan <code>v</code> (untuk motion blur) pada cache final.</li><li>Presisi 16-bit half-float (atau kompresi Ogawa/Blosc) memangkas ukuran disk tanpa kehilangan visual.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Ukuran posisi per titik: float32 = <code>12 B</code>; float16 = <code>6 B</code> (hemat <code>50%</code>).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hapus atribut debug (<code>stretch</code>, <code>strain</code>, <code>cluster</code>) sebelum menulis cache produksi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: <code>100.000</code> titik × <code>240 frame</code> menyimpan posisi + kecepatan float32 (<code>24 B/titik</code>) memakan <code>576 MB</code>; dengan menghapus <code>v</code> bila tidak memakai motion blur dan memakai float16 posisi (<code>6 B/titik</code>), ukuran turun menjadi <code>144 MB</code> (hemat <code>75%</code>). Latihan: Hitung ukuran cache float32 posisi saja untuk <code>50.000</code> titik × <code>180 frame</code>.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Manajemen Ruang Disk dan Kompresi Cache' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 14 menuju penerapan lanjutan dan integrasi pipeline pada Bab 16. Sumber: Alembic (Ogawa) Specification; OpenVDB Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menghapus atribut kecepatan (<code>v</code>) jika departemen lighting mengaktifkan <em>velocity-based motion blur</em> pada fluida atau partikel.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 16: Caching, Format Interchange, dan Integrasi Pipeline</h2></summary>
+<p><strong>Catatan:</strong> Membahas standar berkas Alembic, OpenVDB, USD, dan vertex cache untuk menyerahkan hasil simulasi ke departemen lighting dan game engine.</p>
+<details>
+<summary><h3>A. Alembic (.abc) untuk Geometri Dinamis dan Rambut</h3></summary>
+<p><strong>Catatan:</strong> Standar industri penyimpanan hasil simulasi mesh dan kurva rambut lintas DCC.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengekspor dan memverifikasi cache Alembic (backend Ogawa) dengan metadata frame rate tepat.</p>
+<h4>Poin bahasan</h4><ul><li>Alembic mendukung topologi berubah (seperti sobekan kain atau meshing fluida) serta kurva strand.</li><li>Backend Ogawa jauh lebih cepat dan mendukung akses multithreaded dibanding format HDF5 lama.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Cek konsistensi: <code>FPS_sumber == FPS_tujuan</code> dan <code>frame_start == frame_cache_start</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selalu gunakan backend Ogawa, sertakan UV statis serta atribut <code>v</code> bila motion blur aktif.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Ekspor <code>240 frame</code> pada <code>24 FPS</code> berdurasi <code>10 s</code>; jika diimpor ke scene <code>30 FPS</code> tanpa penyesuaian waktu, gerak simulasi akan berjalan <code>25%</code> lebih cepat (<code>8 s</code>). Latihan: Hitung durasi playback bila cache <code>24 FPS</code> diputar di scene <code>60 FPS</code> tanpa retiming.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Alembic (.abc) untuk Geometri Dinamis dan Rambut' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 15 menuju penerapan lanjutan dan integrasi pipeline pada Bab 17. Sumber: Alembic (Ogawa) Specification.</p>
+<h4>Kesalahan umum</h4><p>Jangan menggunakan format FBX untuk simulasi fluida berubah topologi karena tidak dirancang untuk jumlah vertex dinamis.</p>
+</details>
+<details>
+<summary><h3>B. OpenVDB (.vdb) untuk Volume dan SDF Sparse</h3></summary>
+<p><strong>Catatan:</strong> Struktur data hierarkis pohon-B untuk menyimpan asap, api, kabut, dan volume jarak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memilih presisi voxel dan ambang pemangkasan (pruning) agar berkas VDB tetap ramping.</p>
+<h4>Poin bahasan</h4><ul><li>VDB hanya mengalokasikan memori untuk voxel aktif di sekitar awan asap atau permukaan cairan.</li><li>Mendukung grid float (density, temperature) dan vektor (velocity).</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Grid density umumnya cukup disimpan pada 16-bit half-float; aktifkan pruning nilai <code>< 1e-4</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Hapus grid pembantu solver (<code>divergence</code>, <code>pressure</code>) sebelum menyimpan cache VDB akhir.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Menghapus grid <code>pressure</code> dan <code>divergence</code> dari 4 grid total menurunkan ukuran tiap berkas <code>.vdb</code> sekitar <code>40–50%</code>. Latihan: Sebutkan 3 grid minimal yang biasanya tetap dibutuhkan renderer untuk asap dan api.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'OpenVDB (.vdb) untuk Volume dan SDF Sparse' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 15 menuju penerapan lanjutan dan integrasi pipeline pada Bab 17. Sumber: OpenVDB Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menyimpan grid density pada ruang koordinat tidak seragam dapat membuat shader volume gagal membaca batas bounding box.</p>
+</details>
+<details>
+<summary><h3>C. Universal Scene Description (USD) untuk Layering Pipeline</h3></summary>
+<p><strong>Catatan:</strong> Komposisi non-destruktif yang memisahkan animasi, simulasi CFX, dan shader lookdev.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun struktur layer USD sehingga update simulasi tidak menimpa pengaturan material.</p>
+<h4>Poin bahasan</h4><ul><li>USD memungkinkan departemen lighting tetap menautkan shader saat departemen CFX menerbitkan versi cache baru.</li><li><em>TimeSamples</em> menyimpan animasi vertex per frame secara efisien.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Urutan kekuatan layer (terkuat di atas): <code>Shot Override > Sim Cache > Animation > Asset Model</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Publikasikan hasil simulasi sebagai layer <code>cfx.usd</code> terpisah yang menimpa atribut posisi mesh tanpa menyentuh material.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Revisi cache kain versi <code>v04</code> cukup mengganti 1 baris referensi payload di layer shot tanpa membuka ulang file lighting <code>500 MB</code>. Latihan: Jelaskan mengapa struktur layer USD mempercepat kolaborasi paralel antar tim.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Universal Scene Description (USD) untuk Layering Pipeline' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 15 menuju penerapan lanjutan dan integrasi pipeline pada Bab 17. Sumber: Alliance for OpenUSD Documentation.</p>
+<h4>Kesalahan umum</h4><p>Jangan menulis seluruh geometri statis lingkungan ke dalam layer cache simulasi karakter.</p>
+</details>
+<details>
+<summary><h3>D. Vertex Animation Textures (VAT) untuk Game Engine</h3></summary>
+<p><strong>Catatan:</strong> Pemanggangan simulasi kompleks (destruksi, kain, fluida) ke dalam tekstur posisi/normal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonversi deformasi offline menjadi tekstur 2D yang dibaca vertex shader di GPU.</p>
+<h4>Poin bahasan</h4><ul><li>VAT memungkinkan ribuan pecahan RBD atau lipatan kain film diputar murah di game tanpa solver fisika.</li><li>Tiap baris piksel tekstur merepresentasikan 1 frame; tiap kolom merepresentasikan 1 vertex.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Resolusi tekstur minimum: <code>lebar = N_vertex</code>, <code>tinggi = N_frame</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Encode posisi relatif terhadap bounding box agar dapat memakai tekstur 8-bit/16-bit terkompresi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Simulasi kain <code>2.048</code> vertex selama <code>120 frame</code> disimpan ke tekstur <code>2048 × 120</code> RGBA half-float (<code>8 B/piksel</code>) hanya memakan <code>1.966.080 B</code> (<code>1,97 MB</code> desimal). Latihan: Hitung ukuran tekstur untuk <code>1.024</code> vertex selama <code>90 frame</code> (<code>8 B/piksel</code>).</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Vertex Animation Textures (VAT) untuk Game Engine' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 15 menuju penerapan lanjutan dan integrasi pipeline pada Bab 17. Sumber: SideFX Houdini Labs VAT Documentation; Unreal Engine Documentation.</p>
+<h4>Kesalahan umum</h4><p>Pastikan filter tekstur disetel ke <em>Point/Nearest</em> (atau clamp akurat) dan mipmap dimatikan agar vertex tidak melompat.</p>
+</details>
+<details>
+<summary><h3>E. Validasi Integritas Cache Otomatis (QA Gate)</h3></summary>
+<p><strong>Catatan:</strong> Skrip pengecekan cepat terhadap frame hilang, jumlah vertex berubah tak terduga, dan bounding box.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjalankan validasi otomatis setelah bake selesai sebelum menyerahkan aset ke departemen lain.</p>
+<h4>Poin bahasan</h4><ul><li>Frame hilang atau ukuran berkas nol byte sering baru disadari saat render farm berjalan.</li><li>Pemeriksaan bounding box menangkap ledakan satu frame yang terlewat mata.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Aturan gagal otomatis: <code>size(frame) == 0</code>, <code>NaN count > 0</code>, atau <code>ΔBBox > 3× median</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalankan validator Python singkat setelah setiap proses cache berakhir dan tulis status ringkasan ke log.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dari <code>240 frame</code>, <code>239</code> memiliki ukuran rata-rata <code>2,1 MB</code> dan <code>frame 137</code> hanya <code>4 KB</code>; QA gate langsung menandai frame 137 rusak sebelum masuk lighting. Latihan: Tentukan 3 metrik lain yang layak dicek otomatis pada cache Alembic rambut.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Validasi Integritas Cache Otomatis (QA Gate)' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 15 menuju penerapan lanjutan dan integrasi pipeline pada Bab 17. Sumber: Alembic Specification; Alliance for OpenUSD Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menyerahkan cache tanpa memeriksa kelengkapan rentang frame dan ukuran berkas minimum.</p>
+</details>
+<details>
+<summary><h3>F. Retiming Cache Simulasi untuk Slow-Motion dan Ramp</h3></summary>
+<p><strong>Catatan:</strong> Interpolasi posisi vertex dan penanganan perubahan kecepatan pemutaran pasca-bake.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung interpolasi linier atau kubik antar frame cache saat sutradara meminta efek slow-motion.</p>
+<h4>Poin bahasan</h4><ul><li>Interpolasi linier antar dua frame cache berdekatan sering cukup halus bila perbedaan gerak kecil.</li><li>Untuk slow-motion ekstrem (>2×), simulasi ulang pada substep lebih rapat menghasilkan busur gerak yang jauh lebih mulus.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>p(t) = (1 - f) p_k + f p_{k+1}</code> dengan <code>f ∈ [0,1]</code> fraksi waktu antara frame <code>k</code> dan <code>k+1</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah jumlah vertex tetap konstan sebelum mengaktifkan interpolasi cache; matikan interpolasi pada frame sobekan atau cut.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk memperlambat cache <code>24 FPS</code> menjadi <code>0,5×</code>, frame antara <code>10</code> dan <code>11</code> dievaluasi pada <code>f = 0,5</code> (rata-rata posisi vertex kedua frame). Latihan: Sebutkan 2 risiko melakukan interpolasi linier pada simulasi fluida SPH berubah topologi.</p>
+<h4>Batas Cakupan</h4><p>Lingkup 'Retiming Cache Simulasi untuk Slow-Motion dan Ramp' diarahkan pada implementasi studio, debugging, optimasi, dan caching terbuka; manajemen render farm tingkat infrastruktur berada di luar buku ini.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 15 menuju penerapan lanjutan dan integrasi pipeline pada Bab 17. Sumber: Alembic (Ogawa) Specification; Alliance for OpenUSD Documentation.</p>
+<h4>Kesalahan umum</h4><p>Mengaktifkan retiming interpolasi melintasi perubahan topologi mesh mengakibatkan geometri pecah atau menghilang.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 17: Studi Kasus Produksi: Iklan, Film Pendek, dan Game</h2></summary>
+<p><strong>Catatan:</strong> Menerapkan seluruh konsep simulasi dalam tiga skenario nyata lengkap dengan anggaran frame, pilihan solver, dan titik kontrol kualitas.</p>
+<details>
+<summary><h3>A. Studi Kasus 1: Gaun dan Rambut Karakter Film Pendek</h3></summary>
+<p><strong>Catatan:</strong> Alur produksi lengkap kostum berlapis dan rambut panjang dalam satu shot dramatis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merencanakan pre-roll, urutan layering, dan cache final untuk adegan close-up 8 detik.</p>
+<h4>Poin bahasan</h4><ul><li>Gaun terdiri dari furing dalam dan rok luar; rambut memakai 1.800 guide curves untuk 72.000 helai render.</li><li>Target kualitas tinggi memerlukan 8 substep dengan self-collision aktif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Total evaluasi: <code>8 s × 24 FPS = 192 frame</code> aktif + <code>24 frame</code> pre-roll = <code>216 frame</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Selesaikan bake furing → jadikan collider → bake rok luar → bake rambut → validasi playblast → ekspor Alembic/USD.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jika furing butuh <code>3 s/frame</code>, rok luar <code>7 s/frame</code>, dan rambut <code>5 s/frame</code>, total waktu bake <code>216 frame</code> adalah <code>216 × 15 = 3.240 s = 54 menit</code>. Latihan: Hitung waktu bake jika pre-roll dipersingkat ke <code>16 frame</code>.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Studi Kasus 1: Gaun dan Rambut Karakter Film Pendek' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 16 menuju penerapan lanjutan dan integrasi pipeline pada Bab 18. Sumber: House & Breen (2000); SideFX Houdini Vellum Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menyatukan seluruh furing, rok luar, dan rambut dalam satu pass tanpa cek antara membuat proses revisi lambat.</p>
+</details>
+<details>
+<summary><h3>B. Studi Kasus 2: Kehancuran Menara pada Trailer Aksi</h3></summary>
+<p><strong>Catatan:</strong> Penggabungan pre-fracture Voronoi, glue constraints bertahap, dan partikel debu sekunder.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur rasio kepingan besar/kecil serta strategi sleep awal agar kehancuran tampak berbobot.</p>
+<h4>Poin bahasan</h4><ul><li>Menara setinggi 12 m dipecah menjadi 450 kepingan besar dengan aktivasi dipicu impuls proyektil.</li><li>Debu dan kerikil dijalankan sebagai sistem partikel sekunder memakai titik benturan RBD.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Durasi kehancuran: <code>5 s × 24 FPS = 120 frame</code> (<code>start asleep</code> pada frame 1–10 sebelum dampak).</p>
+<h4>Rumus &amp; prosedur</h4><p>Kunci kepingan dengan glue berdasarkan luas bidang kontak, jalankan simulasi RBD, lalu simpan titik benturan untuk emitter debu.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Pada dampak frame <code>11</code>, hanya <code>180</code> kepingan teratas yang aktif; <code>270</code> kepingan pondasi tetap tidur hingga runtuhan jatuh mengenai dasar di frame <code>38</code>. Latihan: Mengapa menara sebaiknya menggunakan <em>start asleep</em> pada 10 frame pertama?</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Studi Kasus 2: Kehancuran Menara pada Trailer Aksi' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 16 menuju penerapan lanjutan dan integrasi pipeline pada Bab 18. Sumber: SideFX Houdini RBD Destruction Documentation.</p>
+<h4>Kesalahan umum</h4><p>Melepaskan seluruh glue constraint secara serentak tanpa radius tumbukan membuat menara tampak hancur sendiri.</p>
+</details>
+<details>
+<summary><h3>C. Studi Kasus 3: Jubah dan Hair Cards Karakter Game 60 FPS</h3></summary>
+<p><strong>Catatan:</strong> Optimasi simulasi real-time untuk game aksi dunia terbuka dengan anggaran ketat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengonfigurasi proxy kain ringan, kapsul collider, dan Max Distance di Chaos Physics.</p>
+<h4>Poin bahasan</h4><ul><li>Anggaran fisika per karakter utama dibatasi <code>≤ 0,8 ms</code> pada 60 FPS (<code>16,67 ms</code> total frame).</li><li>Seluruh jari dan telinga dikeluarkan dari collider; hanya torso, bahu, dan paha yang memakai kapsul.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Kapasitas solver: <code>300–600</code> vertex kain proxy + <code>6</code> kapsul collider + <code>1</code> substep adaptif.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terapkan Max Distance 0 di bahu, naik gradual ke 20 cm di ujung jubah, lalu uji saat karakter melakukan roll dan lompat.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dengan <code>400</code> vertex kain dan <code>6</code> kapsul (anggaran <code>0,6 ms/karakter</code>), tiga karakter hero di layar bersamaan memakan <code>1,8 ms</code> (<code>10,8%</code> dari anggaran frame 60 FPS). Latihan: Hitung persentase anggaran frame bila hanya tampil 1 karakter pada 30 FPS (<code>33,33 ms</code>).</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Studi Kasus 3: Jubah dan Hair Cards Karakter Game 60 FPS' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 16 menuju penerapan lanjutan dan integrasi pipeline pada Bab 18. Sumber: Unreal Engine Chaos Physics Documentation.</p>
+<h4>Kesalahan umum</h4><p>Memakai self-collision penuh dan mesh render 20.000 segitiga pada jubah real-time menghabiskan seluruh anggaran frame.</p>
+</details>
+<details>
+<summary><h3>D. Studi Kasus 4: Percikan Air Produk Iklan 15 Detik</h3></summary>
+<p><strong>Catatan:</strong> Penggunaan simulasi SPH/FLIP resolusi tinggi untuk cairan bening dengan slow-motion.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung kepadatan partikel, skala waktu slow-motion, dan ukuran OpenVDB untuk render kaca.</p>
+<h4>Poin bahasan</h4><ul><li>Efek slow-motion <code>4×</code> lebih baik disimulasikan pada frame rate tinggi (<code>96 FPS</code> atau substep setara) lalu diretime ke <code>24 FPS</code>.</li><li>Permukaan mesh harus halus agar refraksi cahaya di renderer tidak berkilau patah-patah.</li></ul>
+<h4>Definisi &amp; notasi</h4><p><code>4 s</code> aksi nyata × <code>96 FPS</code> = <code>384 frame</code> → diputar <code>24 FPS</code> menjadi <code>16 s</code> slow-motion (dipotong <code>15 s</code>).</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalankan simulasi pada spasi partikel kasar dulu untuk menyetujui bentuk percikan, baru naikkan resolusi 2× pada pass final.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Menurunkan spasi partikel dari <code>8 mm</code> ke <code>4 mm</code> (<code>2×</code> lebih rapat) menaikkan jumlah partikel sekitar <code>2³ = 8×</code> lipat. Latihan: Jika pass kasar memakai <code>50.000</code> partikel, berapa perkiraan partikel pada pass final?</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Studi Kasus 4: Percikan Air Produk Iklan 15 Detik' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 16 menuju penerapan lanjutan dan integrasi pipeline pada Bab 18. Sumber: Bridson (2015), Fluid Simulation for Computer Graphics, ed. 2.</p>
+<h4>Kesalahan umum</h4><p>Langsung mensimulasikan resolusi final sebelum arah gerak percikan disetujui klien membuang berjam-jam waktu render.</p>
+</details>
+<details>
+<summary><h3>E. Evaluasi Artistik dan Fisika: Kapan Harus Melanggar Realisme</h3></summary>
+<p><strong>Catatan:</strong> Keseimbangan antara hukum fisika murni dan kebutuhan keterbacaan visual (appeal).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyesuaikan skala waktu, drag, dan gravitasi agar gerak terasa lebih ikonik dan dramatis.</p>
+<h4>Poin bahasan</h4><ul><li>Simulasi yang 100% akurat secara fisik terkadang terasa lamban atau membosankan di layar.</li><li>Animator CFX sering menyesuaikan gravitasi (<code>0,7g–1,3g</code>) atau drag sesuai gaya artistik film.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Modulasi gaya artistik tetap konsisten dalam satu shot: simpan seluruh override parameter di catatan shot.</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dari parameter fisik nyata sebagai jangkar, lalu ubah satu parameter pada satu waktu sesuai catatan review sutradara.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Jubah pahlawan pada adegan dramatis sering menggunakan gravitasi <code>0,75g</code> (<code>-7,36 m/s²</code>) agar melayang lebih anggun saat karakter mendarat. Latihan: Sebutkan 2 risiko jika parameter gravitasi diubah acak antar shot dalam satu adegan.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Evaluasi Artistik dan Fisika: Kapan Harus Melanggar Realisme' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 16 menuju penerapan lanjutan dan integrasi pipeline pada Bab 18. Sumber: Erleben et al. (2005); Bridson (2015).</p>
+<h4>Kesalahan umum</h4><p>Menyimpang terlalu jauh dari fisika tanpa dasar membuat benda terasa tanpa bobot (floaty) dan kehilangan kredibilitas.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 18: Otomasi Pipeline, Testing, dan Kontrol Kualitas</h2></summary>
+<p><strong>Catatan:</strong> Membahas skrip otomasi pra-flight, rendering flipbook perbandingan versi, manajemen antrean bake farm, dan metrik kualitas CFX.</p>
+<details>
+<summary><h3>A. Skrip Pre-Flight Check Sebelum Simulasi</h3></summary>
+<p><strong>Catatan:</strong> Pemeriksaan otomatis terhadap skala, transformasi beku, normal terbalik, dan nama aset.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menulis daftar uji otomatis sederhana agar masalah teknis terdeteksi dalam hitungan detik.</p>
+<h4>Poin bahasan</h4><ul><li>Memeriksa 50 aset secara manual rentan terlewat.</li><li>Skrip pre-flight memeriksa <code>scale == (1,1,1)</code>, jumlah face tak-manifold, dan keutuhan rentang frame.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Syarat lolos: <code>error_count == 0</code> sebelum job dikirim ke antrean bake.</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalankan validator pada mesh karakter dan collider tiap kali menerima pembaruan animasi dari departemen rigging/layout.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dari <code>12</code> aset pakaian dalam satu episode, validator mendeteksi <code>2</code> mesh memiliki skala <code>100,100,100</code> dalam <code>0,4 s</code> sebelum simulasi dimulai. Latihan: Sebutkan 3 uji pre-flight khusus untuk mesh kain tertutup (soft body).</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Skrip Pre-Flight Check Sebelum Simulasi' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 17 menuju penerapan lanjutan dan integrasi pipeline pada Bab 19. Sumber: Alliance for OpenUSD Documentation; SideFX Houdini Documentation.</p>
+<h4>Kesalahan umum</h4><p>Melewati pre-flight check saat tenggat mepet hampir selalu memperpanjang total waktu kerja karena bake gagal.</p>
+</details>
+<details>
+<summary><h3>B. Perbandingan Visual Side-by-Side (Flipbook Review)</h3></summary>
+<p><strong>Catatan:</strong> Evaluasi objektif perubahan parameter memakai video perbandingan berlabel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan versi <code>v02</code> vs <code>v03</code> dengan overlay nama parameter, substep, dan waktu bake.</p>
+<h4>Poin bahasan</h4><ul><li>Mengandalkan ingatan visual antar iterasi sering menimbulkan regresi.</li><li>Burn-in metadata (versi, frame, FPS, substep, waktu/frame) mempercepat persetujuan supervisor.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Metrik review: kecepatan siluet, bebas penetrasi, keluwesan lipatan, dan waktu hitung per frame.</p>
+<h4>Rumus &amp; prosedur</h4><p>Simpan video playblast ringan (<code>1280×720</code>) untuk tiap versi signifikan di folder review shot.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Perbandingan <code>4 substep</code> (<code>4,2 s/frame</code>) vs <code>8 substep</code> (<code>7,9 s/frame</code>) menunjukkan tidak ada perbedaan visual signifikan pada shot jarak jauh sehingga tim memilih <code>4 substep</code> dan menghemat <code>46,8%</code> waktu farm. Latihan: Hitung penghematan waktu untuk <code>300 frame</code>.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Perbandingan Visual Side-by-Side (Flipbook Review)' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 17 menuju penerapan lanjutan dan integrasi pipeline pada Bab 19. Sumber: Erleben et al. (2005); SideFX Houdini Documentation.</p>
+<h4>Kesalahan umum</h4><p>Mengirim hasil simulasi ke review tanpa burn-in nomor versi dan nomor frame.</p>
+</details>
+<details>
+<summary><h3>C. Antrean Bake, Checkpointing, dan Recovery</h3></summary>
+<p><strong>Catatan:</strong> Strategi pembagian simulasi panjang dengan titik simpan berkala agar tahan gangguan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengatur penyimpanan checkpoint state solver tiap <code>N</code> frame untuk melanjutkan tanpa mulai dari nol.</p>
+<h4>Poin bahasan</h4><ul><li>Simulasi panjang rawan terputus akibat listrik padam, crash memori, atau batas waktu node farm.</li><li>State checkpoint menyimpan posisi, kecepatan, dan kondisi constraint aktif.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Interval checkpoint ideal: sekitar tiap <code>20–50 frame</code> atau tiap <code>15–20 menit</code> waktu hitung.</p>
+<h4>Rumus &amp; prosedur</h4><p>Aktifkan penulisan checkpoint hanya pada 2 titik terakhir (rotasi) agar tidak memenuhi ruang disk.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Bake <code>400 frame</code> mengalami crash di frame <code>360</code>; dengan checkpoint tiap <code>50 frame</code>, simulasi cukup dilanjutkan dari frame <code>350</code> (hanya mengulang <code>10 frame</code>, menghemat <code>350 frame</code> atau <code>87,5%</code> waktu). Latihan: Hitung penghematan waktu jika crash terjadi di frame <code>280</code> dengan interval <code>100 frame</code>.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Antrean Bake, Checkpointing, dan Recovery' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 17 menuju penerapan lanjutan dan integrasi pipeline pada Bab 19. Sumber: SideFX Houdini Documentation; OpenVDB Documentation.</p>
+<h4>Kesalahan umum</h4><p>Menyimpan checkpoint di seluruh 400 frame tanpa rotasi dapat melipatgandakan penggunaan disk hingga 3× lipat.</p>
+</details>
+<details>
+<summary><h3>D. Rubrik Audit Kualitas CFX Akhir</h3></summary>
+<p><strong>Catatan:</strong> Standar penilaian objektif sebelum cache simulasi dinyatakan siap masuk departemen lighting.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengukur enam dimensi kualitas teknis dan estetika untuk menyetujui cache final.</p>
+<h4>Poin bahasan</h4><ul><li>Enam dimensi: (1) bebas penetrasi/interpenetrasi, (2) stabilitas (bebas jitter/NaN), (3) bobot & timing realistis, (4) kesinambungan loop/cut, (5) kesesuaian skala/FPS, (6) kelengkapan cache & atribut.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Nilai tiap dimensi <code>0–2</code> (maksimal <code>12</code>); ambang siap produksi: skor <code>≥ 10</code> tanpa nilai <code>0</code> di dimensi stabilitas dan bebas penetrasi.</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi rubrik bersama lead CFX sebelum menutup tiket shot di sistem manajemen produksi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Shot dengan skor <code>[2, 2, 2, 2, 2, 1] = 11/12</code> (hanya kekurangan metadata kecepatan di 1 file opsional) dapat disetujui dengan catatan, sedangkan skor <code>0</code> di penetrasi wajib dikerjakan ulang. Latihan: Tentukan prioritas perbaikan bila skor stabilitas <code>1</code> dan skor estetika <code>2</code>.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Rubrik Audit Kualitas CFX Akhir' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 17 menuju penerapan lanjutan dan integrasi pipeline pada Bab 19. Sumber: House & Breen (2000); Bridson (2015).</p>
+<h4>Kesalahan umum</h4><p>Meluluskan shot dengan jitter halus yang dianggap 'tak terlihat' hingga akhirnya menonjol di layar besar.</p>
+</details>
+<details>
+<summary><h3>E. Dokumentasi Shot dan Serah Terima ke Lighting</h3></summary>
+<p><strong>Catatan:</strong> Paket informasi minimal agar departemen render dapat memakai cache tanpa menebak parameter.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun ringkasan teknis serah terima yang memuat jalur cache, rentang frame, dan catatan motion blur.</p>
+<h4>Poin bahasan</h4><ul><li>Departemen lighting perlu mengetahui apakah cache berisi atribut kecepatan (<code>v</code>) atau normal (<code>N</code>).</li><li>Catatan frame cut kamera mencegah motion blur merentangkan geometri secara ekstrem antar potongan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Daftar metadata serah terima: <code>path, version, frame_range, fps, attributes, camera_cuts, collider_ver</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Lampirkan catatan singkat JSON/Markdown tepat di folder rilis final shot bersama video playblast terakhir.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Menyertakan daftar <code>camera_cuts = [101, 245]</code> mencegah renderer menghitung velocity blur melintasi perpindahan kamera frame 100→101. Latihan: Sebutkan 2 risiko jika versi collider yang dipakai CFX berbeda dari versi animasi terbaru.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Dokumentasi Shot dan Serah Terima ke Lighting' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Menyambung fondasi Bab 17 menuju penerapan lanjutan dan integrasi pipeline pada Bab 19. Sumber: Alliance for OpenUSD Documentation.</p>
+<h4>Kesalahan umum</h4><p>Mengubah lokasi folder cache final setelah departemen lighting mulai membangun file render.</p>
+</details>
+</details>
+<details>
+<summary><h2>Bab 19: Sintesis, Tren Masa Depan, dan Pertanyaan Terbuka</h2></summary>
+<p><strong>Catatan:</strong> Merangkum hubungan seluruh subsistem fisika grafika komputer, arah perkembangan machine learning/neural physics, dan proyek akhir integratif.</p>
+<details>
+<summary><h3>A. Peta Keterkaitan Materi Buku 09</h3></summary>
+<p><strong>Catatan:</strong> Integrasi konsep dari hukum Newton dasar hingga pipeline USD dan simulasi multi-fisika.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyatukan pemahaman solver eksplisit, implisit, XPBD, RBD, rambut, partikel, dan SPH dalam satu peta keputusan.</p>
+<h4>Poin bahasan</h4><ul><li>Setiap solver adalah kompromi antara kecepatan, stabilitas, kontrol artistik, dan akurasi fisik.</li><li>Tidak ada satu solver tunggal yang unggul di semua skenario industri.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Matriks pemilihan: <code>Real-Time (PBD/XPBD, Chaos)</code> | <code>Hero Film (Vellum/FEM/FLIP)</code> | <code>Mass Debris (RBD+Particle)</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tinjau ulang keputusan solver tiap proyek berdasarkan tiga kendala utama: resolusi kamera, batas memori, dan jadwal revisi.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Satu adegan peperangan menggabungkan <code>3</code> domain sekaligus: kain jubah (XPBD), kehancuran dinding (RBD + partikel), dan kabut debu (grid/VDB). Latihan: Petakan tiap elemen dalam adegan kapal di badai ke solver yang paling tepat.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Peta Keterkaitan Materi Buku 09' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan seluruh subsistem simulasi fisika Buku 09 sebelum serah terima cache ke tahap lighting dan rendering (Buku 11). Sumber: Erleben et al. (2005); Bridson (2015); Macklin et al. (2016).</p>
+<h4>Kesalahan umum</h4><p>Mempelajari tiap efek sebagai silo terpisah tanpa memahami cara mereka berbagi skala dan batas waktu.</p>
+</details>
+<details>
+<summary><h3>B. Neural Physics dan Surrogate Model Berbasis ML</h3></summary>
+<p><strong>Catatan:</strong> Pemanfaatan jaringan saraf untuk mempercepat deformasi pakaian dan fluida secara drastis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memahami peran model ML sebagai aproksimator cepat dari dataset simulasi offline.</p>
+<h4>Poin bahasan</h4><ul><li>Neural cloth deformation dapat memprediksi kerutan realistis langsung dari pose tulang dalam < 1 ms.</li><li>Kekurangannya terletak pada kemampuan generalisasi di luar distribusi pose latihan.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Biaya evaluasi inferensi jauh lebih rendah dari solve iteratif penuh: <code>T_infer << T_solve_offline</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan surrogate ML untuk previsualisasi cepat atau pakaian game hero sambil tetap mengaudit batas pose ekstrem.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Dataset <code>2.000</code> frame simulasi kain offline dipakai melatih model ringan yang berjalan <code>50×</code> lebih cepat saat playback interaktif. Latihan: Sebutkan 1 kelemahan utama neural physics saat karakter mengenakan bentuk pakaian baru.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Neural Physics dan Surrogate Model Berbasis ML' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan seluruh subsistem simulasi fisika Buku 09 sebelum serah terima cache ke tahap lighting dan rendering (Buku 11). Sumber: Macklin et al. (2016); literatur grafika komputer modern (SIGGRAPH).</p>
+<h4>Kesalahan umum</h4><p>Menganggap ML sepenuhnya menggantikan pemahaman fisika numerik padahal dataset latih tetap berasal dari solver fisika.</p>
+</details>
+<details>
+<summary><h3>C. Differentiable Physics dan Optimasi Otomatis</h3></summary>
+<p><strong>Catatan:</strong> Perhitungan gradien melalui solver fisika untuk menemukan parameter terbaik secara otomatis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan bagaimana differentiable simulation memudahkan pencocokan gerak referensi nyata.</p>
+<h4>Poin bahasan</h4><ul><li>Solver konvensional memproses input ke output secara satu arah.</li><li>Differentiable physics memungkinkan optimasi parameter (gesekan, kekakuan, gaya awal) lewat gradient descent.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Fungsi tujuan: <code>min_θ L(sim(θ), target)</code> dengan pembaruan <code>θ ← θ - α ∇_θ L</code>.</p>
+<h4>Rumus &amp; prosedur</h4><p>Terapkan pada pencocokan karakter gerak kain terhadap rekaman video nyata atau kalibrasi parameter tekstil.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Untuk menyamakan jatuhan kain virtual dengan video referensi <code>60 frame</code>, optimasi gradien mempersempit error posisi dari <code>8 cm</code> ke <code>1,2 cm</code> dalam beberapa puluh iterasi. Latihan: Mengapa tabrakan diskrit kaku sulit didiferensialkan?</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Differentiable Physics dan Optimasi Otomatis' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan seluruh subsistem simulasi fisika Buku 09 sebelum serah terima cache ke tahap lighting dan rendering (Buku 11). Sumber: Literatur SIGGRAPH Differentiable Physics; Erleben et al. (2005).</p>
+<h4>Kesalahan umum</h4><p>Mengasumsikan seluruh kontak tajam langsung memiliki gradien mulus tanpa penghalusan (soft contact).</p>
+</details>
+<details>
+<summary><h3>D. Pertanyaan Terbuka: Self-Collision Cepat dan Skala Besar</h3></summary>
+<p><strong>Catatan:</strong> Tantangan riset terkini pada pakaian sangat padat, rambut basah kusut, dan fluida berinteraksi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi batas komputasi saat ini agar pembaca siap mengikuti perkembangan standar baru.</p>
+<h4>Poin bahasan</h4><ul><li>Self-collision bebas penetrasi pada kecepatan ekstrem dengan biaya konstan tetap menjadi masalah riset aktif.</li><li>Kopling penuh multi-fase (padat-cair-gas-rambut) pada skala film membutuhkan manajemen memori luar biasa.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Area riset aktif: <code>IPC (Incremental Potential Contact)</code>, unified GPU solvers, dan adaptive remeshing.</p>
+<h4>Rumus &amp; prosedur</h4><p>Ikuti prosiding ACM SIGGRAPH dan jurnal TOG untuk memantau perbaikan stabilitas solver generasi berikutnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Simulasi jutaan helai rambut basah yang saling menempel melibatkan kopling gaya kapiler dan self-collision rapat yang masih memakan jam per detik animasi. Latihan: Bandingkan trade-off antara akurasi IPC dan kecepatan XPBD di game.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Pertanyaan Terbuka: Self-Collision Cepat dan Skala Besar' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan seluruh subsistem simulasi fisika Buku 09 sebelum serah terima cache ke tahap lighting dan rendering (Buku 11). Sumber: Bridson (2015); House & Breen (2000).</p>
+<h4>Kesalahan umum</h4><p>Menganggap seluruh masalah stabilitas simulasi sudah sepenuhnya tuntas di industri.</p>
+</details>
+<details>
+<summary><h3>E. Proyek Akhir Terpadu: Shot Multi-Simulasi 10 Detik</h3></summary>
+<p><strong>Catatan:</strong> Rancangan tugas puncak yang menggabungkan kain, rambut, rigid body, dan partikel dalam satu shot.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membangun, mengaudit, mem-bake, dan memaketkan satu shot multi-simulasi siap render.</p>
+<h4>Poin bahasan</h4><ul><li>Shot menampilkan karakter berjalan melewati tirai (cloth) saat tiang/benda jatuh (RBD) memicu debu (partikel) dan rambut tergerai (hair).</li><li>Seluruh hasil diserahkan dalam cache terbuka (<code>.abc</code>/<code>.usd</code>) lengkap dengan laporan QA.</li></ul>
+<h4>Definisi &amp; notasi</h4><p>Target spesifikasi: <code>240 frame @ 24 FPS</code>, <code>0</code> NaN, penetrasi tak terlihat pada playblast 1080p, catatan ukuran cache lengkap.</p>
+<h4>Rumus &amp; prosedur</h4><p>Kerjakan berurutan: (1) validasi pre-flight, (2) bake tirai + jubah, (3) bake rambut, (4) bake RBD + partikel debu, (5) review flipbook & QA gate.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh: Alokasi anggaran disk proyek akhir: jubah <code>180 MB</code>, tirai <code>120 MB</code>, rambut <code>260 MB</code>, RBD <code>45 MB</code>, debu <code>65 MB</code> → total <code>670 MB</code> per versi. Latihan: Buat jadwal waktu bake dan daftar risiko utama untuk shot 10 detik Anda.</p>
+<h4>Batas Cakupan</h4><p>Penekanan 'Proyek Akhir Terpadu: Shot Multi-Simulasi 10 Detik' diarahkan pada integrasi akhir, audit kualitas, dan tren riset terapan tanpa menggantikan dokumentasi resmi masing-masing vendor.</p>
+<h4>Keterkaitan</h4><p>Mengintegrasikan seluruh subsistem simulasi fisika Buku 09 sebelum serah terima cache ke tahap lighting dan rendering (Buku 11). Sumber: Erleben et al. (2005); Bridson (2015); Alliance for OpenUSD.</p>
+<h4>Kesalahan umum</h4><p>Melompat langsung ke proses render final tanpa mengarsipkan metadata parameter solver dan versi cache.</p>
+</details>
 </details>
