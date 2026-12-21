@@ -58,7 +58,7 @@
   <p>Tidak membahas pengujian hipotesis atau nilai-p (Rumpun 04).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan ukuran numerik Buku 02 ke inspeksi visual menyeluruh. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Melanjutkan ukuran numerik Buku 02 ke inspeksi visual menyeluruh. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung menghitung rata-rata atau korelasi tanpa pernah menggambar sebaran data mentah.</p>
@@ -93,7 +93,7 @@
   <p>Grafik interaktif berbasis kode Python/R berada pada bidang Ilmu Komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi peta navigasi untuk Bab 2 hingga Bab 9. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menjadi peta navigasi untuk Bab 2 hingga Bab 9. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan grafik garis untuk menghubungkan kategori yang tidak memiliki urutan waktu atau skala.</p>
@@ -128,7 +128,7 @@
   <p>Fokus pada literasi pembacaan grafik statis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah salah tafsir sumbu yang diperdalam pada Bab 12B. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Mencegah salah tafsir sumbu yang diperdalam pada Bab 12B. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung membaca bentuk puncak grafik tanpa mengecek label sumbu dan skalanya.</p>
@@ -163,7 +163,7 @@
   <p>Desain eksperimen pembuktian kausal dibahas pada Rumpun 01 Buku 01 dan Rumpun 04.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi dasar interpretasi tabel pola Bab 17. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menjadi dasar interpretasi tabel pola Bab 17. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengubah pengamatan kebetulan pada n = 8 menjadi kesimpulan sebab-akibat umum.</p>
@@ -198,7 +198,7 @@
   <p>Penaksiran visual awal tanpa perhitungan uji normalitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pola pikir untuk latihan histogram Bab 13 dan boxplot Bab 14. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Tukey (1977, Bab 1–2).</p>
+  <p>Menyiapkan pola pikir untuk latihan histogram Bab 13 dan boxplot Bab 14. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Tukey (1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya menyebut 'grafiknya tinggi di tengah' tanpa menaksir pusat, lebar, atau anomali.</p>
@@ -233,7 +233,7 @@
   <p>Inspeksi logis tingkat deskriptif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan pemahaman bentuk sebaran pada Bab 2 dan Bab 16. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mempersiapkan pemahaman bentuk sebaran pada Bab 2 dan Bab 16. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menafsirkan lonjakan pada kelipatan angka 5 sebagai fenomena populasi nyata padahal hanya efek pembulatan responden.</p>
@@ -275,7 +275,7 @@
   <p>Tidak membahas estimasi densitas kernel kontinu (KDE).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerjemahkan tabel frekuensi Buku 01–02 ke representasi luas visual. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menerjemahkan tabel frekuensi Buku 01–02 ke representasi luas visual. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai tinggi frekuensi mentah ketika lebar kelas histogram tidak seragam sehingga kelas lebar tampak membesar semu.</p>
@@ -345,7 +345,7 @@
   <p>Tidak menguraikan distribusi Pareto atau campuran parametrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar pemilihan transformasi logaritma pada Bab 10. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menyiapkan dasar pemilihan transformasi logaritma pada Bab 10. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan celah kosong antar-kelompok dan tetap melaporkan satu rata-rata gabungan.</p>
@@ -380,7 +380,7 @@
   <p>Tidak menguraikan rumus Freedman–Diaconis berbasis estimasi asimtotik galat kuadrat terintegrasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan kepekaan modus berkelompok Buku 02 Bab 5D ke visualisasi. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menghubungkan kepekaan modus berkelompok Buku 02 Bab 5D ke visualisasi. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya melihat satu setting lebar kelas bawaan perangkat lunak lalu menyimpulkan tidak ada pola bimodal.</p>
@@ -415,7 +415,7 @@
   <p>Audit grafik dua dimensi dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi standar pemeriksaan latihan histogram Bab 13. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menjadi standar pemeriksaan latihan histogram Bab 13. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memotong rentang sumbu mendatar sehingga batang kecil di ekor ekstrem terbuang tanpa keterangan.</p>
@@ -457,7 +457,7 @@
   <p>Fokus pada boxplot klasik Tukey; variasi violin plot hanya disebut sebagai perbandingan konseptual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mewujudkan ringkasan lima angka Buku 02 Bab 6E ke bentuk grafis. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mewujudkan ringkasan lima angka Buku 02 Bab 6E ke bentuk grafis. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggambar ujung kumis tepat di nilai pagar 1,5·IQR padahal tidak ada pengamatan di angka tersebut.</p>
@@ -492,7 +492,7 @@
   <p>Boxplot tidak dapat memperlihatkan sebaran bimodal secara jelas (keterbatasan utama).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pelengkap wajib pembacaan histogram Bab 2. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menjadi pelengkap wajib pembacaan histogram Bab 2. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengandalkan boxplot tunggal saja untuk menyimpulkan bahwa sebaran hanya memiliki satu puncak.</p>
@@ -527,7 +527,7 @@
   <p>Pembahasan konseptual tanpa plugin grafis violin/beeswarm.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengingatkan batas interpretasi visual dari Bab 1E dan Bab 2C. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Tukey (1977, Bab 1–2).</p>
+  <p>Mengingatkan batas interpretasi visual dari Bab 1E dan Bab 2C. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Tukey (1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan data 'berbentuk lonceng simetris' hanya dari sebuah boxplot yang tampak simetris.</p>
@@ -562,7 +562,7 @@
   <p>Pelaporan deskriptif standar satu peubah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi templat pencatatan latihan Bab 14 dan kajian kasus Bab 18. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi templat pencatatan latihan Bab 14 dan kajian kasus Bab 18. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menampilkan gambar boxplot tanpa mencantumkan ukuran sampel n sehingga stabilitas kuartil tidak dapat dinilai.</p>
@@ -597,7 +597,7 @@
   <p>Konvensi Tukey dengan simbol lingkaran/bintang sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengukuhkan keterampilan grafis sebelum masuk ke perbandingan multi-kelompok Bab 4. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengukuhkan keterampilan grafis sebelum masuk ke perbandingan multi-kelompok Bab 4. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggambar seluruh kotak dengan panjang yang sama saat membandingkan beberapa kelompok padahal skala sumbunya berbeda.</p>
@@ -639,7 +639,7 @@
   <p>Perbandingan visual deskriptif; uji ANOVA formal berada di Rumpun 04.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas boxplot tunggal Bab 3 ke perbandingan lintas kategori. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Memperluas boxplot tunggal Bab 3 ke perbandingan lintas kategori. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membandingkan dua boxplot yang dicetak berdampingan dengan rentang sumbu Y berbeda.</p>
@@ -674,7 +674,7 @@
   <p>Penilaian visual awal sebelum uji beda dua sampel (uji-t/Mann–Whitney).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan prinsip Buku 02 Bab 15 ke visualisasi komparatif. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Freedman, Pisani, & Purves (2007, Bab 3 & 8).</p>
+  <p>Menghubungkan prinsip Buku 02 Bab 15 ke visualisasi komparatif. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan dua kelompok berbeda nyata hanya karena garis mediannya tidak tepat sejajar pada piksel grafik.</p>
@@ -709,7 +709,7 @@
   <p>Desain tata letak visual statis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan prinsip tata letak papan ringkas data Bab 11. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menyiapkan prinsip tata letak papan ringkas data Bab 11. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membiarkan urutan alfabet bawaan pada perbandingan peringkat lebih dari 5 kelompok.</p>
@@ -744,7 +744,7 @@
   <p>Fokus pada 2–4 panel perbandingan statis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memadukan kekuatan histogram Bab 2 dengan perbandingan Bab 4. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Memadukan kekuatan histogram Bab 2 dengan perbandingan Bab 4. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menempatkan dua histogram bersejajar dengan lebar kelas berbeda atau skala frekuensi mentah saat n berbeda jauh.</p>
@@ -779,7 +779,7 @@
   <p>Pengambilan keputusan deskriptif tanpa simulasi risiko.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengulang kembali prinsip Buku 02 Bab 10 ke skenario banyak kelompok. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengulang kembali prinsip Buku 02 Bab 10 ke skenario banyak kelompok. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memilih kelompok hanya dari median terendah sambil mengabaikan kumis atas yang sangat panjang.</p>
@@ -814,7 +814,7 @@
   <p>Aturan praktis literasi visual S1.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi audit kewajaran visual sebelum pindah ke hubungan dua peubah Bab 5. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Tukey (1977, Bab 1–2).</p>
+  <p>Melengkapi audit kewajaran visual sebelum pindah ke hubungan dua peubah Bab 5. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Tukey (1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyembunyikan fakta bahwa salah satu kelompok pembanding hanya memiliki 4 pengamatan.</p>
@@ -856,7 +856,7 @@
   <p>Tidak menguraikan persamaan garis regresi kuadrat terkecil (Rumpun 05).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuka pembahasan bivariat setelah eksplorasi univariat Bab 1–4. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Membuka pembahasan bivariat setelah eksplorasi univariat Bab 1–4. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menukar sumbu X dan Y sembarangan sehingga pembaca bingung mana prediktor dan mana luaran.</p>
@@ -891,7 +891,7 @@
   <p>Prinsip proporsi visual statis dua dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar kritis terhadap manipulasi sumbu Bab 12B. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi pengantar kritis terhadap manipulasi sumbu Bab 12B. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memaksa sumbu X–Y selalu mulai di 0 atau sebaliknya meregangkan sumbu untuk menyamarkan keragaman vertikal.</p>
@@ -926,7 +926,7 @@
   <p>Penjelasan intuisi leverage tanpa matriks topi (hat matrix) regresi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pemeriksaan titik menyimpang dengan Bab 7 dan Bab 8. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menghubungkan pemeriksaan titik menyimpang dengan Bab 7 dan Bab 8. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan satu titik terpencil di sudut kanan atas yang tampak sendirian di luar awan utama.</p>
@@ -961,7 +961,7 @@
   <p>Dibatasi pada 1 peubah kategorik tambahan tanpa grafik 3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca mengenali variabel perancu (confounding) di Bab 6 dan Bab 12C. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menyiapkan pembaca mengenali variabel perancu (confounding) di Bab 6 dan Bab 12C. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai 12 warna berbeda yang mirip pada satu diagram sebar sehingga mata pembaca tidak mampu membedakan kelompoknya.</p>
@@ -996,7 +996,7 @@
   <p>Verifikasi visual data bivariat dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 5 sebelum analisis pola hubungan Bab 6. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menutup Bab 5 sebelum analisis pola hubungan Bab 6. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengurutkan kolom X dan kolom Y secara terpisah di spreadsheet sehingga merusak pasangan baris aslinya.</p>
@@ -1038,7 +1038,7 @@
   <p>Klasifikasi arah visual tanpa perhitungan koefisien korelasi Pearson.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melengkapi bahasa baku deskripsi diagram sebar Bab 5. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Melengkapi bahasa baku deskripsi diagram sebar Bab 5. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan 'tidak ada hubungan sama sekali' pada pola melengkung simetris berbentuk huruf U hanya karena arah lurusnya datar.</p>
@@ -1073,7 +1073,7 @@
   <p>Identifikasi bentuk secara grafis sebelum transformasi Bab 10 atau pemodelan regresi Rumpun 05.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah salah tafsir korelasi r ≈ 0 pada data melengkung. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mencegah salah tafsir korelasi r ≈ 0 pada data melengkung. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memaksa menarik garis lurus pada pola jelas melengkung hanya demi melaporkan satu angka r.</p>
@@ -1108,7 +1108,7 @@
   <p>Evaluasi kualitatif deskriptif; definisi R² dan r dijelaskan pada Rumpun 05.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membentuk intuisi korelasi sebelum memasuki regresi di rumpun lanjutan. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Membentuk intuisi korelasi sebelum memasuki regresi di rumpun lanjutan. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menilai kekuatan hubungan hanya dari besarnya kemiringan visual garis tanpa memeriksa lebar sebaran titiknya.</p>
@@ -1143,7 +1143,7 @@
   <p>Penalaran konseptual observasional; desain uji acak dibahas pada Rumpun 01 Buku 01.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengingat etis utama untuk Bab 12C dan Bab 17. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi pengingat etis utama untuk Bab 12C dan Bab 17. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan 'X menyebabkan Y' hanya karena diagram sebar keduanya miring kuat ke kanan atas.</p>
@@ -1178,7 +1178,7 @@
   <p>Latihan naratif terstruktur tingkat pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi acuan penulisan hasil eksplorasi Bab 17 dan Bab 18. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi acuan penulisan hasil eksplorasi Bab 17 dan Bab 18. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyebut hanya satu atribut (misal 'positif') dan mengabaikan bentuk lengkung maupun anomali.</p>
@@ -1220,7 +1220,7 @@
   <p>Tidak menguraikan uji formal Grubbs atau Dixon.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyatukan perhitungan IQR Buku 02 Bab 7B dengan boxplot Bab 3. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menyatukan perhitungan IQR Buku 02 Bab 7B dengan boxplot Bab 3. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung menghapus titik di luar pagar 1,5·IQR tanpa proses verifikasi domain (Bab 8).</p>
@@ -1255,7 +1255,7 @@
   <p>Ambang konvensional eksploratif, bukan batas nilai-p.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempertajam ketelitian pelaporan Bab 3E dan Bab 8. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Mempertajam ketelitian pelaporan Bab 3E dan Bab 8. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memperlakukan semua titik yang sedikit melewati 1,5·IQR pada sebaran miring sebagai kesalahan berat.</p>
@@ -1290,7 +1290,7 @@
   <p>Khusus pembanding terhadap aturan IQR; skor-z termodifikasi MAD hanya disebut sebagai pengantar konseptual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengontraskan kepekaan s Buku 02 Bab 11 dengan ketahanan IQR. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Mengontraskan kepekaan s Buku 02 Bab 11 dengan ketahanan IQR. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira aturan |z| > 3 tidak pernah gagal mendeteksi satu nilai ekstrem yang sangat besar pada sampel kecil.</p>
@@ -1325,7 +1325,7 @@
   <p>Tidak membahas boxplot adjusted (Hubert–Vandervieren) untuk data miring.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan aturan Bab 7A langsung ke transformasi data Bab 10. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menghubungkan aturan Bab 7A langsung ke transformasi data Bab 10. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghapus ekor atas alami dari data penjualan sehingga potensi pendapatan besar hilang dari laporan.</p>
@@ -1360,7 +1360,7 @@
   <p>Perhitungan numerik dasar satu dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memanfaatkan contoh terverifikasi Buku 02 Bab 11A untuk memperkuat pemahaman lintas buku. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Tukey (1977, Bab 1–2).</p>
+  <p>Memanfaatkan contoh terverifikasi Buku 02 Bab 11A untuk memperkuat pemahaman lintas buku. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Tukey (1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan hanya satu aturan skor-z pada sampel kecil tanpa memeriksa boxplot.</p>
@@ -1395,7 +1395,7 @@
   <p>Pengenalan kualitatif efek masking tanpa algoritma clustering.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 7 sebelum pengambilan keputusan penanganan di Bab 8. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menutup Bab 7 sebelum pengambilan keputusan penanganan di Bab 8. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mempercayai '0 pencilan' dari skrip otomatis tanpa pernah menatap grafiknya.</p>
@@ -1428,7 +1428,7 @@
   <p>Tidak ada aturan statistik murni yang dapat mengetahui apakah suatu angka ekstrem benar atau salah; keputusan selalu membutuhkan konteks domain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buat catatan audit 3 status: (a) Terbukti salah → perbaiki dari sumber; (b) Gangguan kondisi → tandai & pisahkan; (c) Sah secara substansi → pertahankan & analisis.</p>
+  <p>Buat catatan audit 3 status: (a) Terbukti salah → perbaiki dari sumber; (b) Gangguan kondisi → tandai &amp; pisahkan; (c) Sah secara substansi → pertahankan &amp; analisis.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pada data tinggi tanaman cm [45, 48, 50, 52, 510], nilai 510 diperiksa ke buku catatan lapangan dan terbukti tercatat 51,0 tanpa tanda koma → diperbaiki menjadi 51,0 cm. Sebaliknya, lonjakan penjualan Rp180 juta tepat pada tanggal promosi besar adalah fakta sah. Latihan: buat pertanyaan audit untuk suhu tubuh tercatat 30,5 °C.</p>
@@ -1437,7 +1437,7 @@
   <p>Prosedur investigasi deskriptif sebelum pemodelan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas etika data Buku 02 Bab 11B ke alur EDA penuh. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Freedman, Pisani, & Purves (2007, Bab 3 & 8).</p>
+  <p>Memperluas etika data Buku 02 Bab 11B ke alur EDA penuh. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghapus titik ekstrem tanpa pernah menghubungi pengumpul data atau mengecek log asalnya.</p>
@@ -1472,7 +1472,7 @@
   <p>Studi penalaran eksploratif kualitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi pengantar langsung soal cerita hasil panen Bab 15. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi pengantar langsung soal cerita hasil panen Bab 15. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuang pengamatan paling menjanjikan atau paling berbahaya hanya karena berada di luar pola mayoritas.</p>
@@ -1507,7 +1507,7 @@
   <p>Standar dokumentasi EDA dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sejalan dengan Buku 02 Bab 11C dan Bab 18B. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Sejalan dengan Buku 02 Bab 11C dan Bab 18B. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melaporkan hasil filter bersih secara diam-diam sehingga pembaca mengira itulah keseluruhan data.</p>
@@ -1536,13 +1536,13 @@
   <p>Isi satu baris tabel per kandidat pencilan yang melewati pagar 1,5·IQR atau |z| > 3.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Baris log: 'ID #14 | 510 cm | Pagar Tukey & |z|>3 | Verifikasi lembar lapangan: salah koma 51,0 | Diperbaiki ke 51,0 cm.' Latihan: tulis dua baris log untuk kasus penjualan promo dan kasus transaksi duplikat.</p>
+  <p>Baris log: 'ID #14 | 510 cm | Pagar Tukey &amp; |z|>3 | Verifikasi lembar lapangan: salah koma 51,0 | Diperbaiki ke 51,0 cm.' Latihan: tulis dua baris log untuk kasus penjualan promo dan kasus transaksi duplikat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Format catatan kerja sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melatih ketertelusuran data sebelum menyusun papan ringkas Bab 11. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Melatih ketertelusuran data sebelum menyusun papan ringkas Bab 11. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengingat alasan penghapusan data hanya di kepala tanpa menuliskannya di dokumen kerja.</p>
@@ -1577,7 +1577,7 @@
   <p>Analisis visual sensitivitas bivariat tanpa koefisien Cook's distance.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 6 dan Bab 7 ke ketajaman evaluasi Bab 12A. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menghubungkan Bab 6 dan Bab 7 ke ketajaman evaluasi Bab 12A. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Tidak pernah mengecek ulang grafik tanpa titik ekstrem sehingga ketergantungan pada 1 titik luput terdeteksi.</p>
@@ -1619,7 +1619,7 @@
   <p>Tidak membahas uji chi-kuadrat independensi (Rumpun 04).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas eksplorasi ke pasangan dua peubah kategorik setelah Bab 5–6. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Memperluas eksplorasi ke pasangan dua peubah kategorik setelah Bab 5–6. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memotong sumbu tegak diagram batang di atas nol sehingga perbandingan panjang batang menjadi palsu.</p>
@@ -1654,7 +1654,7 @@
   <p>Visualisasi dua dimensi untuk maksimal 3–5 kategori legenda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghindari salah tafsir ukuran kelompok yang sejajar dengan Bab 4D. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Freedman, Pisani, & Purves (2007, Bab 3 & 8).</p>
+  <p>Menghindari salah tafsir ukuran kelompok yang sejajar dengan Bab 4D. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membandingkan jumlah mentah dua segmen dari dua kelompok yang total ukurannya sangat timpang.</p>
@@ -1689,7 +1689,7 @@
   <p>Penilaian visual asosiasi tanpa perhitungan nilai-p chi-kuadrat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan pembacaan tabel kontingensi dengan penalaran bivariat Bab 6. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menghubungkan pembacaan tabel kontingensi dengan penalaran bivariat Bab 6. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membaca proporsi terbalik — mengacaukan P(Jalan | Asrama) dengan P(Asrama | Jalan).</p>
@@ -1724,7 +1724,7 @@
   <p>Prinsip estetika fungsional grafik statistik statis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan perancangan papan ringkas data Bab 11. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Mempersiapkan perancangan papan ringkas data Bab 11. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan warna pelangi tak terurut untuk skala kepuasan yang memiliki urutan alami.</p>
@@ -1759,7 +1759,7 @@
   <p>Analisis deskriptif kategorik dua arah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup rangkaian visualisasi peubah kategorik sebelum transformasi tampilan Bab 10. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menutup rangkaian visualisasi peubah kategorik sebelum transformasi tampilan Bab 10. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan masalah Tagihan lebih kecil di Telepon karena 25 lebih kecil dari 50 (padahal berbeda kanal dan kategori).</p>
@@ -1801,7 +1801,7 @@
   <p>Tidak mencakup regresi log-linear maupun Box-Cox optimal (Rumpun 05).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan gagasan Tukey tentang 're-expression' data miring Bab 2B & Bab 7D. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Melanjutkan gagasan Tukey tentang 're-expression' data miring Bab 2B &amp; Bab 7D. Sumber: Tukey (1977, Bab 3–4); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerapkan logaritma langsung pada kolom yang berisi angka 0 atau negatif tanpa penanganan khusus.</p>
@@ -1836,7 +1836,7 @@
   <p>Pembacaan visual skala log berbasis 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mencegah salah tafsir grafik berita epidemiologi/keuangan. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Mencegah salah tafsir grafik berita epidemiologi/keuangan. Sumber: Tukey (1977, Bab 3–4); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membaca titik di tengah antara 10 dan 100 sebagai angka 55 (itu skala linear, bukan log 10^1,5 ≈ 31,6).</p>
@@ -1871,7 +1871,7 @@
   <p>Pengenalan deskriptif; alasan teoritis varians Poisson berada di cabang Probabilitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi opsi alternatif ringan di samping transformasi logaritma Bab 10A. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi opsi alternatif ringan di samping transformasi logaritma Bab 10A. Sumber: Tukey (1977, Bab 3–4); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai transformasi akar kuadrat pada data negatif atau berlebihan pada data yang sudah simetris.</p>
@@ -1906,7 +1906,7 @@
   <p>Normalisasi dasar tingkat deskriptif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkuat penalaran proporsi yang dipakai di Bab 9B dan Bab 12. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Memperkuat penalaran proporsi yang dipakai di Bab 9B dan Bab 12. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membandingkan jumlah total kecelakaan dua provinsi tanpa menyesuaikannya dengan jumlah kendaraan atau penduduk.</p>
@@ -1941,7 +1941,7 @@
   <p>Transformasi satu peubah deskriptif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan sifat transformasi nonlinear ke peringatan Buku 02 Bab 2B. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menghubungkan sifat transformasi nonlinear ke peringatan Buku 02 Bab 2B. Sumber: Tukey (1977, Bab 3–4); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira 10^(x̄_log) menghasilkan rata-rata aritmetika data asli.</p>
@@ -1976,7 +1976,7 @@
   <p>Pertimbangan komunikasi visual praktis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 10 sebelum integrasi grafik ke papan ringkas Bab 11. Sumber: Tukey (1977, Bab 1–2); Freedman, Pisani, & Purves (2007, Bab 3 & 8).</p>
+  <p>Menutup Bab 10 sebelum integrasi grafik ke papan ringkas Bab 11. Sumber: Tukey (1977, Bab 3–4); Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai transformasi rumit secara otomatis hanya demi tampilan 'tampak canggih' padahal menyulitkan pembaca.</p>
@@ -2010,7 +2010,7 @@
   <p>Papan ringkas efektif menyatukan teks pendek, tabel inti, dan maksimal 3 grafik saling melengkapi dalam satu pandangan mata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Mulai dari pertanyaan utama audiens, pilih tepat 1 grafik untuk menjawab setiap sub-pertanyaan, lalu susun dari kiri-atas (ringkasan) ke kanan-bawah (detail & tindak lanjut).</p>
+  <p>Mulai dari pertanyaan utama audiens, pilih tepat 1 grafik untuk menjawab setiap sub-pertanyaan, lalu susun dari kiri-atas (ringkasan) ke kanan-bawah (detail &amp; tindak lanjut).</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Laporan bulanan layanan pelanggan memuat: kartu KPI (n=1.240 tiket, median waktu selesai 4,2 jam), histogram waktu selesai, boxplot perbandingan 3 tim, dan 2 kalimat tindak lanjut untuk tim dengan ekor terpanjang. Latihan: rancang susunan 4 panel untuk laporan hasil belajar satu semester.</p>
@@ -2019,7 +2019,7 @@
   <p>Rancangan papan ringkas statis; pembuatan dashboard interaktif web berada di bidang Ilmu Komputer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyatukan seluruh alat Bab 2 hingga Bab 10 ke satu produk komunikasi. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menyatukan seluruh alat Bab 2 hingga Bab 10 ke satu produk komunikasi. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menjejalkan 10 grafik berbeda warna ke satu halaman hingga tak ada satu pun pesan yang menonjol.</p>
@@ -2054,7 +2054,7 @@
   <p>Tata letak statis dua dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas disiplin Bab 4A dan Bab 9D ke tingkat dokumen multi-panel. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Memperluas disiplin Bab 4A dan Bab 9D ke tingkat dokumen multi-panel. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai warna acak berbeda untuk entitas yang sama di dua grafik bersebelahan.</p>
@@ -2089,7 +2089,7 @@
   <p>Penulisan komunikasi visual teknis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan semangat komunikasi jelas Buku 02 Bab 10D. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menerapkan semangat komunikasi jelas Buku 02 Bab 10D. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membuat judul sensasional yang melebihi bukti angka (misal mengklaim 'bukti mutlak' pada sampel kecil).</p>
@@ -2124,7 +2124,7 @@
   <p>Dokumentasi ringkas satu halaman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjamin ketertelusuran data dari Bab 1C dan Bab 8D. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Freedman, Pisani, & Purves (2007, Bab 3 & 8).</p>
+  <p>Menjamin ketertelusuran data dari Bab 1C dan Bab 8D. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyajikan papan ringkas tanpa tanggal periode atau sumber sehingga tak bisa diverifikasi ulang.</p>
@@ -2159,7 +2159,7 @@
   <p>Evaluasi keterbacaan desain statis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi transisi menuju daftar kesalahan umum eksplorasi Bab 12. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menjadi transisi menuju daftar kesalahan umum eksplorasi Bab 12. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menambahkan efek 3D, bayangan tebal, dan warna latar ramai sehingga angka inti justru tenggelam.</p>
@@ -2201,7 +2201,7 @@
   <p>Etika eksplorasi data dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengukuhkan aturan Bab 7 dan Bab 8. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengukuhkan aturan Bab 7 dan Bab 8. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyembunyikan pengamatan yang bertentangan dengan dugaan awal peneliti.</p>
@@ -2236,7 +2236,7 @@
   <p>Audit distorsi grafik dua dimensi statis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas pemeriksaan sumbu Bab 1C dan Bab 5B. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Memperluas pemeriksaan sumbu Bab 1C dan Bab 5B. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyajikan diagram batang dengan sumbu Y terpotong hanya agar perbedaan tipis tampak dramatis.</p>
@@ -2271,7 +2271,7 @@
   <p>Penalaran statistik observasional tingkat S1 awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengulang kembali prinsip Bab 6D dalam bentuk audit kesalahan. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengulang kembali prinsip Bab 6D dalam bentuk audit kesalahan. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengklaim hubungan sebab-akibat langsung hanya dari kemiripan dua kurva tren tahunan.</p>
@@ -2307,7 +2307,7 @@
   <p>Kendali mutu visualisasi manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi standar kelulusan sebelum memasuki blok latihan Bab 13–15. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi standar kelulusan sebelum memasuki blok latihan Bab 13–15. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mempercantik warna grafik sambil membiarkan sumbu terpotong dan judul bias tetap utuh.</p>
@@ -2342,7 +2342,7 @@
   <p>Dokumentasi audit sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan ketelitian kritik untuk latihan Bab 13–14 dan Bab 18. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menyiapkan ketelitian kritik untuk latihan Bab 13–14 dan Bab 18. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melakukan perbaikan diam-diam tanpa mencatat pelajaran apa yang menyebabkan distorsi awal.</p>
@@ -2384,7 +2384,7 @@
   <p>Latihan pembacaan bentuk tanpa perhitungan uji normalitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan langsung Bab 2A dan Bab 2E. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menguji penguasaan langsung Bab 2A dan Bab 2E. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyebut dua batang puncak bersebelahan sama tinggi sebagai sebaran 'bimodal dua subpopulasi' padahal keduanya membentuk satu dataran tengah.</p>
@@ -2419,7 +2419,7 @@
   <p>Penalaran arah sebaran tingkat dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguji integrasi Bab 2B dan Buku 02 Bab 1D. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menguji integrasi Bab 2B dan Buku 02 Bab 1D. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Terbalik menyebut histogram dengan batang tertinggi di kanan sebagai 'menceng kanan'.</p>
@@ -2454,7 +2454,7 @@
   <p>Diagnosis visual deskriptif tanpa pemodelan campuran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguji materi Bab 2C secara kontekstual. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menguji materi Bab 2C secara kontekstual. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melaporkan 'nilai rata-rata 27 menit' sebagai waktu khas padahal tidak satu pun pesanan berada di rentang 25–30 menit.</p>
@@ -2489,7 +2489,7 @@
   <p>Kunci pembahasan latihan manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menanamkan disiplin audit jawaban sesuai Bab 2E. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Freedman, Pisani, & Purves (2007, Bab 3 & 8).</p>
+  <p>Menanamkan disiplin audit jawaban sesuai Bab 2E. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Berhenti pada label 'menceng' saja tanpa menuliskan implikasi pemilihan ukuran pusatnya.</p>
@@ -2524,7 +2524,7 @@
   <p>Heuristik Sturges dasar tanpa algoritma adaptif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 2D secara langsung pada kasus baru. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengaplikasikan Bab 2D secara langsung pada kasus baru. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memilih lebar kelas ganjil rumit seperti 7,34 yang membuat sumbu sulit dibaca manusia.</p>
@@ -2559,7 +2559,7 @@
   <p>Prinsip dasar skala densitas histogram.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengokohkan kaidah penting Bab 2A sebelum masuk ke latihan boxplot Bab 14. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengokohkan kaidah penting Bab 2A sebelum masuk ke latihan boxplot Bab 14. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membaca sumbu tegak histogram skala densitas seolah-olah itu adalah angka jumlah orang.</p>
@@ -2601,7 +2601,7 @@
   <p>Konvensi Tukey untuk satu peubah numerik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan penuh Bab 3 dan Bab 7A–7B. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menguji penguasaan penuh Bab 3 dan Bab 7A–7B. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menarik ujung kumis atas hingga 30 walaupun tidak ada data bernilai 30.</p>
@@ -2636,7 +2636,7 @@
   <p>Perbandingan visual deskriptif tanpa uji-t formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengaplikasikan Bab 4A–4B ke skenario nyata. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Mengaplikasikan Bab 4A–4B ke skenario nyata. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa memeriksa apakah kedua boxplot memakai skala sumbu yang sama.</p>
@@ -2671,7 +2671,7 @@
   <p>Latihan penalaran visual deskriptif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menguji kesadaran keterbatasan boxplot dari Bab 3C. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Tukey (1977, Bab 1–2).</p>
+  <p>Menguji kesadaran keterbatasan boxplot dari Bab 3C. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Tukey (1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya mencocokkan nilai Min dan Maks tanpa memeriksa posisi kotak [Q_1, Q_3] dan median.</p>
@@ -2706,7 +2706,7 @@
   <p>Kunci pembahasan dan audit visual manual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperkuat standar ketelitian gambar Bab 3E. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Memperkuat standar ketelitian gambar Bab 3E. Sumber: Tukey (1977, Bab 1–2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mempercayai proporsi gambar sketsa tangan tanpa mengecek kesesuaian angka sumbunya.</p>
@@ -2741,7 +2741,7 @@
   <p>Interpretasi perbandingan visual tingkat pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi latihan langsung sebelum soal cerita hasil panen Bab 15. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi latihan langsung sebelum soal cerita hasil panen Bab 15. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan 'semua anggota kelompok B lebih baik daripada kelompok A' hanya karena median B lebih tinggi.</p>
@@ -2783,7 +2783,7 @@
   <p>Dataset sintetis realistis skala kecil untuk kejelasan perhitungan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan disiplin validasi data Bab 1C dan Bab 8A. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menerapkan disiplin validasi data Bab 1C dan Bab 8A. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membandingkan rata-rata kedua teknik tanpa memeriksa apakah semua petak memakai satuan ton/ha yang sama.</p>
@@ -2818,7 +2818,7 @@
   <p>Konvensi Tukey untuk sampel kecil n = 8 per kelompok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengintegrasikan Bab 3, Bab 4A, dan Bab 7A–7B. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengintegrasikan Bab 3, Bab 4A, dan Bab 7A–7B. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggambar ujung kumis atas Organik hingga 9,4 sehingga menyembunyikan status pencilan ekstremnya.</p>
@@ -2836,7 +2836,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Investigasi lapangan petak ekstrem (apakah salah catat atau perlakuan khusus)</li>
-    <li>Perbandingan rata-rata & s dengan n=8 vs. n=7</li>
+    <li>Perbandingan rata-rata &amp; s dengan n=8 vs. n=7</li>
     <li>Kestabilan median dan IQR terhadap keberadaan 9,4</li>
   </ul>
 
@@ -2853,7 +2853,7 @@
   <p>Evaluasi deskriptif eksploratif tanpa uji-t dua sampel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan protokol Bab 8B–8C secara utuh. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menerapkan protokol Bab 8B–8C secara utuh. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghapus 9,4 tanpa mengecek bahwa petak itu mungkin mendapat sumber air terbaik.</p>
@@ -2888,7 +2888,7 @@
   <p>Saran agronomis kontekstual berbasis EDA.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyatukan kemampuan baca grafik dan komunikasi keputusan Bab 11C. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menyatukan kemampuan baca grafik dan komunikasi keputusan Bab 11C. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengklaim 'teknik organik dijamin menghasilkan 9,4 ton/ha' dari satu petak ekstrem.</p>
@@ -2923,7 +2923,7 @@
   <p>Arsip analisis eksploratif satu halaman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup soal cerita dan membuka pendalaman taksiran bentuk Bab 16. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Freedman, Pisani, & Purves (2007, Bab 3 & 8).</p>
+  <p>Menutup soal cerita dan membuka pendalaman taksiran bentuk Bab 16. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Tidak menuliskan status verifikasi akhir dari nilai ekstrem 9,4 ton/ha.</p>
@@ -2965,7 +2965,7 @@
   <p>Indikator heuristik; dapat gagal pada sebaran bimodal atau berbentuk U.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjembatani statistik numerik Buku 02 kembali ke bentuk visual Buku 03. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjembatani statistik numerik Buku 02 kembali ke bentuk visual Buku 03. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap Sk_2 ≈ 0 mutlak menjamin grafik berbentuk lonceng unimodal (bisa saja dua puncak simetris!).</p>
@@ -3000,7 +3000,7 @@
   <p>Heuristik pembanding cepat; bukan pengganti uji kurtosis formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memperluas cek rasio dari Buku 02 Bab 16B ke klasifikasi visual. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Memperluas cek rasio dari Buku 02 Bab 16B ke klasifikasi visual. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan tanda bahaya rasio IQR/s < 0,8 saat menyimpulkan sebaran mendekati Normal.</p>
@@ -3017,8 +3017,8 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Jarak bawah Q_1 − Min sangat sempit dibanding Maks − Q_3 → efek lantai & ekor kanan</li>
-    <li>Jarak atas Maks − Q_3 sangat sempit dibanding Q_1 − Min → efek langit-langit & ekor kiri</li>
+    <li>Jarak bawah Q_1 − Min sangat sempit dibanding Maks − Q_3 → efek lantai &amp; ekor kanan</li>
+    <li>Jarak atas Maks − Q_3 sangat sempit dibanding Q_1 − Min → efek langit-langit &amp; ekor kiri</li>
     <li>Pemeriksaan kasar apakah data mungkin memuat nilai ekstrem</li>
   </ul>
 
@@ -3035,7 +3035,7 @@
   <p>Penaksiran deskriptif dari lima angka penting.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengokohkan keterampilan membaca boxplot Bab 3B dari angka mentahnya saja. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengokohkan keterampilan membaca boxplot Bab 3B dari angka mentahnya saja. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melihat selisih Q_3 − Me dan Me − Q_1 sama lalu langsung mengira kedua ekornya juga simetris.</p>
@@ -3070,7 +3070,7 @@
   <p>Penegasan literasi statistik kritis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengulang kembali pelajaran Kuartet Anscombe Bab 1A. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Mengulang kembali pelajaran Kuartet Anscombe Bab 1A. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Merasa yakin seratus persen terhadap bentuk lonceng hanya karena x̄ = Me dan Sk_2 = 0.</p>
@@ -3099,13 +3099,13 @@
   <p>Selesaikan ketiga cek (Sk_2, IQR/s, rasio ekor) secara teratur sebelum menarik kesimpulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Set 1: x̄=100, Me=99, s=15, IQR=20, Min=62, Maks=140 → Sk_2=+0,20, IQR/s=1,33, ekor 37 vs. 40 → hampir simetris lonceng. Set 2: x̄=42, Me=25, s=48, IQR=22, Min=2, Maks=260 → Sk_2=+1,06, IQR/s=0,46, ekor 23 vs. 213 → menceng kanan berat (rekomendasi cek log₁₀!). Latihan: analisis Set 3 (x̄=72, Me=78, s=14, IQR=18, Min=22, Maks=98).</p>
+  <p>Set 1: x̄=100, Me=99, s=15, IQR=20, Min=62, Maks=140 → Sk_2=+0,20, IQR/s=1,33, ekor (Me − Min vs. Maks − Me) 37 vs. 41 → hampir simetris lonceng. Set 2: x̄=42, Me=25, s=48, IQR=22, Min=2, Maks=260 → Sk_2=+1,06, IQR/s=0,46, ekor (Me − Min vs. Maks − Me) 23 vs. 235 → menceng kanan berat (rekomendasi cek log₁₀!). Latihan: analisis Set 3 (x̄=72, Me=78, s=14, IQR=18, Min=22, Maks=98).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Prediksi awal sebelum verifikasi grafik nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Memadukan Bab 16A–16C menjadi prosedur diagnostik lengkap. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Tukey (1977, Bab 1–2).</p>
+  <p>Memadukan Bab 16A–16C menjadi prosedur diagnostik lengkap. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Tukey (1977, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Berhenti pada perbandingan x̄ dan Me saja tanpa memeriksa rasio IQR/s dan kedua ekornya.</p>
@@ -3140,7 +3140,7 @@
   <p>Evaluasi literasi berita dan laporan sekunder.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 16 sebelum menyusun tabel panduan pola Bab 17. Sumber: Freedman, Pisani, & Purves (2007, Bab 3 & 8); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menutup Bab 16 sebelum menyusun tabel panduan pola Bab 17. Sumber: Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerima angka rata-rata tunggal dari laporan publik seolah-olah seluruh populasi berpusat di sana.</p>
@@ -3182,7 +3182,7 @@
   <p>Ringkasan pola dua dimensi tingkat S1 dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Merangkum kosakata visual Bab 2 hingga Bab 9. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Merangkum kosakata visual Bab 2 hingga Bab 9. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggunakan istilah kabur seperti 'grafik aneh' atau 'tidak rata' tanpa merinci arah dan ciri utamanya.</p>
@@ -3217,7 +3217,7 @@
   <p>Panduan diagnostik kualitatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menyatukan prinsip Bab 1D, Bab 6D, dan Bab 8. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menyatukan prinsip Bab 1D, Bab 6D, dan Bab 8. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan penyebab tunggal pasti dari satu pola tanpa menyusun langkah verifikasi.</p>
@@ -3253,7 +3253,7 @@
   <p>Contoh sintetis lintas departemen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi templat kerja siap pakai untuk kajian kasus Bab 18. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi templat kerja siap pakai untuk kajian kasus Bab 18. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyajikan daftar grafik berderet tanpa tabel sintesis yang menghubungkan pola dengan tindakan bisnis.</p>
@@ -3288,7 +3288,7 @@
   <p>Kendali mutu dokumen rujukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan disiplin audit Bab 12D. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Freedman, Pisani, & Purves (2007, Bab 3 & 8).</p>
+  <p>Menerapkan disiplin audit Bab 12D. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Freedman, Pisani, &amp; Purves (2007, Bab 3 &amp; 8).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyalin pernyataan umum yang tidak menyebutkan angka atau konteks dataset spesifiknya.</p>
@@ -3323,7 +3323,7 @@
   <p>Persiapan komunikasi eksekutif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung ke Bab 18. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menjadi jembatan langsung ke Bab 18. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memberi bobot sama pada seluruh 10 temuan kecil sehingga pesan utama menjadi kabur.</p>
@@ -3365,7 +3365,7 @@
   <p>Dataset sintetis realistis skala tahunan tanpa dekomposisi ARIMA lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menerapkan validasi konteks Bab 1C dan Bab 8A. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Menerapkan validasi konteks Bab 1C dan Bab 8A. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Langsung membuat histogram 12 bulan tanpa pernah melihat grafik urutan waktu Jan–Des.</p>
@@ -3394,13 +3394,13 @@
   <p>Urutkan 12 data: [72, 118, 120, 124, 126, 128, 130, 132, 134, 136, 150, 198]; hitung Q_1, Me, Q_3, IQR, dan pagar Tukey.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Data terurut (n=12): Q_1=122, Me=129, Q_3=135, IQR=13. Pagar bawah = 122 − 19,5 = 102,5; pagar atas = 135 + 19,5 = 154,5. Baik Apr (72 < 102,5) maupun Des (198 > 154,5) terdeteksi sebagai pencilan dengan penyebab sangat berbeda! Latihan: hitung ulang rata-rata dan simpangan baku pada n=12 vs. n=10 (tanpa Apr & Des).</p>
+  <p>Data terurut (n=12): Q_1=122, Me=129, Q_3=135, IQR=13. Pagar bawah = 122 − 19,5 = 102,5; pagar atas = 135 + 19,5 = 154,5. Baik Apr (72 < 102,5) maupun Des (198 > 154,5) terdeteksi sebagai pencilan dengan penyebab sangat berbeda! Latihan: hitung ulang rata-rata dan simpangan baku pada n=12 vs. n=10 (tanpa Apr &amp; Des).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konvensi Tukey untuk 12 pengamatan bulanan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan Bab 3, Bab 7A, dan Bab 8A dalam satu kajian nyata. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menggabungkan Bab 3, Bab 7A, dan Bab 8A dalam satu kajian nyata. Sumber: Tukey (1977, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan seluruh bulan Apr–Des sama-sama 'kesalahan data' hanya karena keduanya melewati pagar 1,5·IQR.</p>
@@ -3418,8 +3418,8 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Total tahunan tetap Rp1.568 juta (x̄ = Rp130,67 jt)</li>
-    <li>Kinerja normal 10 bulan di luar Apr & Des: x̄ = Rp129,80 jt, Me = Rp129,00 jt</li>
-    <li>Estimasi kasar kehilangan omzet Apr ≈ Rp55–58 juta dibanding tren normal</li>
+    <li>Kinerja normal 10 bulan di luar Apr &amp; Des: x̄ = Rp129,80 jt, Me = Rp129,00 jt</li>
+    <li>Estimasi kasar kehilangan omzet Apr ≈ Rp53 juta dibanding tren normal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3435,7 +3435,7 @@
   <p>Penalaran deskriptif tanpa peramalan runtun waktu formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menuntaskan sintesis Bab 8C dan Bab 11C. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menuntaskan sintesis Bab 8C dan Bab 11C. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghitung target penjualan bulanan rata-rata menggunakan angka Rp130,67 jt tanpa menyiapkan stok khusus menghadapi lonjakan Rp198 jt di Desember.</p>
@@ -3470,7 +3470,7 @@
   <p>Format tata letak laporan statis satu halaman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mewujudkan standar penuh Bab 11 dan Bab 17. Sumber: Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2); Moore, McCabe, & Craig (2021, Bab 1–2).</p>
+  <p>Mewujudkan standar penuh Bab 11 dan Bab 17. Sumber: Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2); Moore, McCabe, &amp; Craig (2021, Bab 1–2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memotong sumbu Y grafik penjualan di angka 100 atau menghapus bulan April secara diam-diam dari grafik.</p>
@@ -3505,7 +3505,7 @@
   <p>Penutup Buku 03.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan akhir eksplorasi visual Buku 03 ke topik lanjutan cabang Statistika. Sumber: Moore, McCabe, & Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, & Barr (2019, Bab 2).</p>
+  <p>Menghubungkan akhir eksplorasi visual Buku 03 ke topik lanjutan cabang Statistika. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 1–2); Diez, Çetinkaya-Rundel, &amp; Barr (2019, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa mengarsipkan log penyebab lonjakan Des dan anjloknya Apr sehingga analis tahun berikutnya mengira keduanya salah input.</p>
