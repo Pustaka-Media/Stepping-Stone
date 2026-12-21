@@ -15,13 +15,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemetaan sampel i.i.d. ke statistik urutan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Data terurut dari contoh acak</em> pada Bab 1: prosedur pengurutan: (1) catat nilai asli $(X_1,\dots,X_n)$; (2) urutkan secara tak turun untuk memperoleh. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: sampel empat waktu uji $X = (4{,}2;\, 1{,}8;\, 3{,}5;\, 2{,}1)$ jam terurut menjadi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemetaan sampel i.i.d. ke statistik urutan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Data terurut dari contoh acak</em>: Diberikan sampel acak saling bebas dan berdistribusi identik (i.i.d.) $X_1, X_2, \dots, X_n$ dengan CDF kontinu</li>
+    <li>Prosedur kerja Bab 1 (A): Prosedur pengurutan: (1) catat nilai asli $(X_1,\dots,X_n)$; (2) urutkan secara tak turun untuk memperoleh</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menyamakan $X_{(1)}$ dengan $X_1$; pengamatan pertama belum tentu menjadi nilai terkecil); perhatikan batas (Membahas peubah acak kontinu sehingga peluang kemunculan nilai kembar $P(X_i=X_j)=0$ untuk $i)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -52,13 +52,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep identifikasi kegagalan pertama dan terakhir secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Interpretasi peringkat pada data rekayasa</em> pada Bab 1: untuk $n$ komponen i.i.d. berumur $X_i$: sistem seri bertahan lebih dari $t$ bila $X_{(1)} \gt t$; sistem paralel. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=5$ lampu uji dengan umur $(120, 95, 140, 110, 130)$ jam, kegagalan pertama terjadi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi identifikasi kegagalan pertama dan terakhir dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Interpretasi peringkat pada data rekayasa</em>: Dalam sistem $n$ komponen paralel atau seri, waktu gagal pertama adalah $X_{(1)}$ (sistem seri), waktu gagal</li>
+    <li>Prosedur kerja Bab 1 (B): Untuk $n$ komponen i.i.d. berumur $X_i$: sistem seri bertahan lebih dari $t$ bila $X_{(1)} \gt t$; sistem paralel</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira sistem seri berhenti saat rata-rata umur tercapai, bukan saat komponen pertama $X_{(1)}$ gagal); perhatikan batas (Fokus pada pemetaan fisik ke peringkat urutan, belum menurunkan rumus CDF penuh (dibahas di)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -89,13 +89,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemeriksaan struktur ketaksamaan gabungan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Ketergantungan antar statistik urutan</em> pada Bab 1: uji cepat ketidakbebasan: periksa $P(X_{(1)} \gt a, X_{(n)} \lt b)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $U_1,\dots,U_5 \sim \mathrm{Uniform}(0,1)$, $P(U_{(1)} \gt 0{,}6) = (0{,}4)^5 =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemeriksaan struktur ketaksamaan gabungan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Ketergantungan antar statistik urutan</em>: Vektor urutan $(X_{(1)},\dots,X_{(n)})$ hidup pada daerah segitiga-tinggi (simpleks berurutan) $\{x_1 \le x_2 \le</li>
+    <li>Prosedur kerja Bab 1 (C): Uji cepat ketidakbebasan: periksa $P(X_{(1)} \gt a, X_{(n)} \lt b)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengalikan $F_{X_{(1)}}(x)$ dengan $F_{X_{(n)}}(y)$ seolah keduanya bebas seperti sampel asli); perhatikan batas (Tidak menurunkan matriks kovariansi lengkap; korelasi dua statistik urutan dibahas pada Bab 11)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -126,13 +126,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penggunaan notasi baku $F_{X_{(k)}}(x)$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Notasi CDF dan peluang titik nol</em> pada Bab 1: pastikan selalu memenuhi tiga aksioma CDF: $\lim_{x\to-\infty} F_{X_{(k)}}(x)=0$, $\lim_{x\to\infty}. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: jika $X_i \sim \mathrm{Uniform}(0,1)$ dan $n=4$, periksa $F_{X_{(4)}}(x) = x^4$ untuk $0 \le x.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penggunaan notasi baku $F_{X_{(k)}}(x)$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Notasi CDF dan peluang titik nol</em>: CDF statistik urutan ke-$k$ ditulis $F_{X_{(k)}}(x) = P(X_{(k)} \le x)$ dengan fungsi tahanan (survival)</li>
+    <li>Prosedur kerja Bab 1 (D): Pastikan selalu memenuhi tiga aksioma CDF: $\lim_{x\to-\infty} F_{X_{(k)}}(x)=0$, $\lim_{x\to\infty}</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menulis $f_{X_{(k)}}(x)$ sebagai peluang titik, bukan densitas); perhatikan batas (Berlaku pada sampel kontinu; untuk peubah diskrit perbedaan $P(\lt x)$ dan $P(\le x)$ harus)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -163,13 +163,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan memetakan indeks ke distribusi urutan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menyusun tabel perbandingan sampel asli dan terurut</em> pada Bab 1: isi empat kolom untuk setiap konteks soal: (1) peubah target; (2) peringkat $k$ dari $n$; (3) makna kejadian dalam. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5$ pengamatan dengan $F(x)=0{,}4$, kejadian $\{X_{(3)} \le x\}$ berarti minimal $3$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan memetakan indeks ke distribusi urutan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menyusun tabel perbandingan sampel asli dan terurut</em>: Tabel pemetaan membantu membedakan sifat sampel asli $(X_1,\dots,X_n)$ yang i.i.d. dengan sifat sampel terurut</li>
+    <li>Prosedur kerja Bab 1 (E): Isi empat kolom untuk setiap konteks soal: (1) peubah target; (2) peringkat $k$ dari $n$; (3) makna kejadian dalam</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menulis 'tepat $k$ pengamatan $\le x$' alih-alih 'paling sedikit $k$ pengamatan $\le x$'); perhatikan batas (Pendekatan jumlah kejadian Binomial hanya sah bila $X_1,\dots,X_n$ i.i.d. (bebas dan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -200,13 +200,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep validasi urutan stokastik antar peringkat secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Pemeriksaan kewajaran batas CDF statistik urutan</em> pada Bab 1: checklist cepat sebelum lanjut: evaluasi semua $F_{X_{(k)}}(x_0)$ pada satu titik uji $x_0$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ dengan $n=5$ di $x_0 = 0{,}5$: $F_{U_{(1)}}(0{,}5) = 1 - 0{,}5^5 = 0{,}9688$,.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi validasi urutan stokastik antar peringkat dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Pemeriksaan kewajaran batas CDF statistik urutan</em>: Karena $X_{(1)} \le X_{(2)} \le \dots \le X_{(n)}$ berlaku untuk setiap titik ruang sampel, kejadian $\{X_{(n)}</li>
+    <li>Prosedur kerja Bab 1 (F): Checklist cepat sebelum lanjut: evaluasi semua $F_{X_{(k)}}(x_0)$ pada satu titik uji $x_0$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira $F_{X_{(1)}}(x) \le F_{X_{(n)}}(x)$ karena $X_{(1)} \le X_{(n)}$; justru sebaliknya untuk CDF!); perhatikan batas (Uji titik uji hanya mendeteksi pelanggaran nyata; bukti analitik tetap memerlukan turunan tak)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -246,13 +246,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penurunan CDF nilai minimum $X_{(1)}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Pendekatan lewat komplemen fungsi tahanan</em> pada Bab 2: langkah: (1) tulis komplemen $P(X_{(1)} \gt x)$; (2) faktorkan karena i.i.d.; (3) substitusi $1-F(x)$; (4). Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: jika $n=4$ dan $F(x)=0{,}3$, maka $P(X_{(1)} \gt x) = (0{,}7)^4 = 0{,}2401$ dan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penurunan CDF nilai minimum $X_{(1)}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Pendekatan lewat komplemen fungsi tahanan</em>: Kejadian $\{X_{(1)} \gt x\}$ setara dengan seluruh pengamatan melebihi $x$: $\{X_1 \gt x, \dots, X_n \gt x\}$</li>
+    <li>Prosedur kerja Bab 2 (A): Langkah: (1) tulis komplemen $P(X_{(1)} \gt x)$; (2) faktorkan karena i.i.d.; (3) substitusi $1-F(x)$; (4)</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menulis $F_{X_{(1)}}(x) = [F(x)]^n$ (itu adalah rumus maksimum, bukan minimum!)); perhatikan batas (Tidak berlaku bila komponen saling bergantung (misal beban bersama); kasus tak bebas)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -283,13 +283,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep perolehan $f_{X_{(1)}}(x)$ dari aturan rantai secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Penurunan densitas minimum melalui turunan CDF</em> pada Bab 2: gunakan aturan rantai: $\frac{d}{dx}\bigl(1 - [1 - F(x)]^n\bigr) = -n[1 - F(x)]^{n-1}(-f(x)) = n[1 -. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ dengan $n=5$: $f_{U_{(1)}}(x) = 5(1-x)^4$ untuk $0 \lt x \lt 1$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi perolehan $f_{X_{(1)}}(x)$ dari aturan rantai dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Penurunan densitas minimum melalui turunan CDF</em>: Untuk $F(x)$ terdiferensialkan dengan PDF $f(x) = F'(x)$, menurunkan $F_{X_{(1)}}(x)$ memberi $f_{X_{(1)}}(x) = n</li>
+    <li>Prosedur kerja Bab 2 (B): Gunakan aturan rantai: $\frac{d}{dx}\bigl(1 - [1 - F(x)]^n\bigr) = -n[1 - F(x)]^{n-1}(-f(x)) = n[1 -</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa mengalikan faktor $n$ atau melupakan tanda minus ganda sehingga densitas tertulis negatif); perhatikan batas (Pada titik diskontinuitas $F(x)$ (misal ujung selang), turunan hanya berlaku di bagian dalam)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -320,13 +320,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemeriksaan sifat laju kegagalan aditif secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Kasus khusus minimum eksponensial dan sistem seri</em> pada Bab 2: laju kegagalan sistem seri adalah jumlah laju individu: $\lambda_{\min} = n\lambda$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: lima sensor i.i.d. berumur $\mathrm{Exp}(\lambda = 0{,}02\text{/jam})$ (rata-rata $50$ jam).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemeriksaan sifat laju kegagalan aditif dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Kasus khusus minimum eksponensial dan sistem seri</em>: Jika $X_1,\dots,X_n \stackrel{\text{i.i.d.}}{\sim} \mathrm{Exp}(\lambda)$, maka $[1-F(x)]^n = (e^{-\lambda x})^n =</li>
+    <li>Prosedur kerja Bab 2 (C): Laju kegagalan sistem seri adalah jumlah laju individu: $\lambda_{\min} = n\lambda$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Membagi rata-rata $50$ jam hanya dengan $\sqrt{5}$ alih-alih $5$ untuk sistem seri eksponensial); perhatikan batas (Untuk laju berbeda $\lambda_i$, rumusnya tetap eksponensial dengan laju $\sum_{i=1}^n)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -357,13 +357,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep evaluasi $P(a \lt X_{(1)} \le b)$ dengan aman secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menentukan peluang selang bagi nilai minimum</em> pada Bab 2: hitung $S(a) = 1-F(a)$ dan $S(b) = 1-F(b)$ terlebih dahulu, pangkatkan masing-masing dengan $n$, lalu kurangkan. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada contoh $5$ sensor $\mathrm{Exp}(0{,}02\text{/jam})$, $P(5 \lt X_{(1)} \le 10) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi evaluasi $P(a \lt X_{(1)} \le b)$ dengan aman dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menentukan peluang selang bagi nilai minimum</em>: Peluang nilai minimum berada dalam selang $(a,b]$ adalah $P(a \lt X_{(1)} \le b) = F_{X_{(1)}}(b) - F_{X_{(1)}}(a)</li>
+    <li>Prosedur kerja Bab 2 (D): Hitung $S(a) = 1-F(a)$ dan $S(b) = 1-F(b)$ terlebih dahulu, pangkatkan masing-masing dengan $n$, lalu kurangkan</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menulis $[F(b)-F(a)]^n$ yang sebenarnya adalah peluang seluruh $n$ pengamatan masuk selang $(a,b]$,); perhatikan batas (Pastikan $a \lt b$ dan keduanya berada di dalam daerah dukung; bila $a$ di bawah batas)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -394,13 +394,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep memeriksa luas total serta limit ekor $X_{(1)}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Audit numerik batas dan integral minimum</em> pada Bab 2: gunakan satu titik uji $x^*$ dengan $F(x^*)=0{,}5$: untuk setiap $n \ge 2$, harus terpenuhi $F_{X_{(1)}}(x^*) = 1. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=3$, $F_{X_{(1)}}(x^*) = 0{,}8750$; untuk $n=5$, $0{,}9688$; untuk $n=10$, $0{,}9990$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi memeriksa luas total serta limit ekor $X_{(1)}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Audit numerik batas dan integral minimum</em>: Verifikasi wajib sebaran minimum mencakup: (1) $F_{X_{(1)}}(x) \ge F(x)$ untuk semua $x$; (2) $f_{X_{(1)}}(x) \ge</li>
+    <li>Prosedur kerja Bab 2 (E): Gunakan satu titik uji $x^*$ dengan $F(x^*)=0{,}5$: untuk setiap $n \ge 2$, harus terpenuhi $F_{X_{(1)}}(x^*) = 1</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengabaikan uji titik saat rumus salah ketik sehingga kekeliruan pangkat lolos ke perhitungan harapan); perhatikan batas (Tidak membahas teori nilai ekstrem asimtotik (Gumbel/Weibull/Fréchet) yang menjadi ranah lanjut)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -440,13 +440,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penurunan $F_{X_{(n)}}(x) = [F(x)]^n$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Pendekatan langsung lewat CDF maksimum</em> pada Bab 3: prosedur: (1) pastikan sampel i.i.d.; (2) substitusi CDF tunggal $F(x)$; (3) pangkatkan $n$ langsung tanpa. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: tiga komponen paralel i.i.d. dengan $F(10)=0{,}6321$ ($\mathrm{Exp}(0{,}1\text{/jam})$).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penurunan $F_{X_{(n)}}(x) = [F(x)]^n$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Pendekatan langsung lewat CDF maksimum</em>: Kejadian $\{X_{(n)} \le x\}$ berarti seluruh pengamatan berada paling banyak di $x$, yaitu $\{X_1 \le x, \dots,</li>
+    <li>Prosedur kerja Bab 3 (A): Prosedur: (1) pastikan sampel i.i.d.; (2) substitusi CDF tunggal $F(x)$; (3) pangkatkan $n$ langsung tanpa</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menggunakan $1 - [1-F(x)]^n$ untuk maksimum karena tertukar dengan minimum); perhatikan batas (Rumus $[F(x)]^n$ gagal jika komponen saling bergantung atau memiliki distribusi berbeda (harus)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -477,13 +477,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep turunan pangkat dari CDF maksimum secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Penurunan densitas maksimum $f_{X_{(n)}}(x)$</em> pada Bab 3: gunakan aturan rantai $\frac{d}{dx}[F(x)]^n = n[F(x)]^{n-1}f(x)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $U_1,\dots,U_5 \stackrel{\text{i.i.d.}}{\sim} \mathrm{Uniform}(0,1)$, $f_{U_{(5)}}(x) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi turunan pangkat dari CDF maksimum dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Penurunan densitas maksimum $f_{X_{(n)}}(x)$</em>: Menurunkan $F_{X_{(n)}}(x) = [F(x)]^n$ terhadap $x$ menghasilkan densitas maksimum $f_{X_{(n)}}(x) = n</li>
+    <li>Prosedur kerja Bab 3 (B): Gunakan aturan rantai $\frac{d}{dx}[F(x)]^n = n[F(x)]^{n-1}f(x)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa faktor pengali $n$ sehingga luas di bawah kurva densitas hanya bernilai $1/n$); perhatikan batas (Berlaku pada interior daerah dukung tempat $F$ terdiferensialkan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -514,13 +514,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep kontras antara $X_{(1)}$ dan $X_{(n)}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Perbandingan sistem seri dan paralel</em> pada Bab 3: pada waktu $t$ dengan peluang gagal tunggal $p=F(t)$: gagal seri $= 1-(1-p)^n$, gagal paralel $= p^n$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=3$ dan $p=0{,}2$: sistem seri gagal dengan peluang $1 - 0{,}8^3 = 0{,}4880$ (tahan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi kontras antara $X_{(1)}$ dan $X_{(n)}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Perbandingan sistem seri dan paralel</em>: Menambahkan unit identik pada sistem seri menurunkan reliabilitas (memperbesar $F_{X_{(1)}}(t)$), sedangkan</li>
+    <li>Prosedur kerja Bab 3 (C): Pada waktu $t$ dengan peluang gagal tunggal $p=F(t)$: gagal seri $= 1-(1-p)^n$, gagal paralel $= p^n$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menganggap menggandakan komponen paralel membuat laju gagal menjadi setengahnya untuk $n=2$ eksponensial); perhatikan batas (Mengasumsikan biaya dan ruang tak dibatasi; optimasi biaya redundansi dibahas pada rekayasa)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -539,7 +539,7 @@
   <p>Menghubungkan Bab 2 dan Bab 3 ke pengambilan keputusan teknis di Bab 15 dan Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menganggap menggandakan komponen paralel membuat laju gagal menjadi setengahnya (hanya berlaku rata-rata jika diperiksa untuk $n=2$? Tidak! Untuk $n=2$ eksponensial, $E[X_{(2)}]=1{,}5/\lambda$, bukan $2/\lambda$!).</p>
+  <p>Menganggap menggandakan komponen paralel membuat laju gagal menjadi setengahnya untuk $n=2$ eksponensial identik, $E[X_{(2)}]=1{,}5/\lambda$, bukan $2/\lambda$.</p>
 
   <p><strong>Catatan:</strong> Untuk $n=2$ eksponensial identik, redundansi paralel memperpanjang umur rata-rata sebesar $50\%$, bukan $100\%$.</p>
 
@@ -551,13 +551,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep evaluasi $P(X_{(n)} \gt t)$ pada layanan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menghitung peluang ekor kanan dan waktu tunggu terakhir</em> pada Bab 3: tentukan kuantil ke-$q$ (misal persentil ke-95) dari $X_{(n)}$ dengan memecahkan $[F(t_q)]^n = q \implies F(t_q) =. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=3$ loket dengan layanan $\mathrm{Exp}(0{,}1\text{/menit})$, $P(X_{(3)} \gt 20) = 1 -.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi evaluasi $P(X_{(n)} \gt t)$ pada layanan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menghitung peluang ekor kanan dan waktu tunggu terakhir</em>: Dalam antrean atau pemrosesan paralel $n$ tugas bebas, seluruh tugas baru tuntas bila tugas terlama selesai, yaitu</li>
+    <li>Prosedur kerja Bab 3 (D): Tentukan kuantil ke-$q$ (misal persentil ke-95) dari $X_{(n)}$ dengan memecahkan $[F(t_q)]^n = q \implies F(t_q) =</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengalikan $q$ dengan $n$ atau membagi $t$ alih-alih menarik akar pangkat $n$ terhadap $q$); perhatikan batas (Model ini mengasumsikan seluruh $n$ tugas mulai serentak dan tidak saling berebut sumber daya)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -588,13 +588,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep validasi ujung kiri, kanan, dan monotonisitas secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Merakit daftar periksa normalisasi maksimum</em> pada Bab 3: uji wajib: (1) periksa $F_{X_{(n)}}(x) \le F(x)$; (2) periksa $F_{X_{(n)}}(\text{batas atas}) = 1$; (3). Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ dengan $n=5$: di $x=0{,}5$, $F_{U_{(5)}}(0{,}5) = 0{,}5^5 = 0{,}0313 \le 0{,}5$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi validasi ujung kiri, kanan, dan monotonisitas dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Merakit daftar periksa normalisasi maksimum</em>: Sebaran maksimum selalu memenuhi $F_{X_{(n)}}(x) \le F(x)$ di setiap titik $x$ karena $0 \le F(x) \le 1$ dan</li>
+    <li>Prosedur kerja Bab 3 (E): Uji wajib: (1) periksa $F_{X_{(n)}}(x) \le F(x)$; (2) periksa $F_{X_{(n)}}(\text{batas atas}) = 1$; (3)</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira pangkat $n$ membuat nilai CDF menjadi lebih besar dari $F(x)$); perhatikan batas (Tidak berlaku bagi peubah bernilai kompleks atau sampel tak terurut)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -634,13 +634,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penurunan $F_{X_{(k)}}(x)$ secara kombinatorial secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Reduksi ke peluang ekor Binomial</em> pada Bab 4: langkah: (1) definisikan sukses sebagai $X_i \le x$ dengan $p = F(x)$; (2) identifikasi $n$ dan peringkat $k$; (3). Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5$, $k=3$ (median), dan $F(x)=0{,}4$: $F_{X_{(3)}}(x) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penurunan $F_{X_{(k)}}(x)$ secara kombinatorial dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Reduksi ke peluang ekor Binomial</em>: Kejadian $\{X_{(k)} \le x\}$ terjadi tepat ketika paling sedikit $k$ dari $n$ pengamatan bernilai $\le x$</li>
+    <li>Prosedur kerja Bab 4 (A): Langkah: (1) definisikan sukses sebagai $X_i \le x$ dengan $p = F(x)$; (2) identifikasi $n$ dan peringkat $k$; (3)</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menghitung hanya suku $j=k$ alih-alih menjumlahkan seluruh $j = k, k+1, \dots, n$); perhatikan batas (Hanya sah untuk sampel i.i.d.; tidak mencakup kasus dengan bobot berbeda (Poisson binomial))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -671,13 +671,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep uji konsistensi rumus umum terhadap Bab 2–3 secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Memeriksa kasus tepi $k=1$ dan $k=n$</em> pada Bab 4: untuk $k=1$: $\sum_{j=1}^n \binom{n}{j}p^j(1-p)^{n-j} = 1 - \binom{n}{0}(1-p)^n = 1 - (1-F(x))^n$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=4, p=0{,}3$: $k=1 \implies 1 - 0{,}7^4 = 0{,}7599$; $k=4 \implies 0{,}3^4 = 0{,}0081$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi uji konsistensi rumus umum terhadap Bab 2–3 dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Memeriksa kasus tepi $k=1$ dan $k=n$</em>: Rumus umum urutan ke-$k$ harus kembali tepat menjadi rumus minimum saat $k=1$ dan rumus maksimum saat $k=n$</li>
+    <li>Prosedur kerja Bab 4 (B): Untuk $k=1$: $\sum_{j=1}^n \binom{n}{j}p^j(1-p)^{n-j} = 1 - \binom{n}{0}(1-p)^n = 1 - (1-F(x))^n$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menulis batas bawah jumlah sebagai $j=k-1$ sehingga kasus $k=n$ memuat dua suku dan salah hitung); perhatikan batas (Berlaku untuk seluruh $n \ge 1$ dan semua $F(x) \in [0,1]$)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -708,13 +708,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep optimasi hitungan suku Binomial secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menggunakan komplemen saat $k$ kecil</em> pada Bab 4: pilih jumlah suku terkecil: pakai penjumlahan atas ($j=k,\dots,n$) bila $n-k \le k-1$, dan pakai komplemen bawah. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=10, k=2, F(x)=0{,}2$: bentuk komplemen hanya butuh $2$ suku ($j=0,1$), yakni $1 -.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi optimasi hitungan suku Binomial dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menggunakan komplemen saat $k$ kecil</em>: Ketika $k$ jauh lebih kecil daripada $n/2$, menghitung ekor bawah lewat komplemen lebih cepat dan minim galat</li>
+    <li>Prosedur kerja Bab 4 (C): Pilih jumlah suku terkecil: pakai penjumlahan atas ($j=k,\dots,n$) bila $n-k \le k-1$, dan pakai komplemen bawah</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Memasukkan suku $j=k$ ke dalam jumlah komplemen sehingga peluangnya hilang satu suku); perhatikan batas (Hati-hati pada presisi desimal saat mengurangkan angka yang sangat dekat ke $1$)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -745,13 +745,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep jembatan menuju bentuk integral tertutup secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Hubungan dengan fungsi Beta teratur</em> pada Bab 4: kenali dua parameter Beta: $a = k$ (banyak pengamatan $\le x$) dan $b = n-k+1$ (banyak pengamatan sisanya). Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=3, k=2$, $I_p(2,2) = \frac{3!}{1!1!}\int_0^p t(1-t)\,dt =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi jembatan menuju bentuk integral tertutup dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Hubungan dengan fungsi Beta teratur</em>: Melalui integrasi parsial berulang, jumlah ekor Binomial tepat sama dengan fungsi Beta tak lengkap teratur:</li>
+    <li>Prosedur kerja Bab 4 (D): Kenali dua parameter Beta: $a = k$ (banyak pengamatan $\le x$) dan $b = n-k+1$ (banyak pengamatan sisanya)</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menukar parameter $a=k$ dan $b=n-k+1$ menjadi $(k, n-k)$ sehingga total parameter tidak bernilai $n+1$); perhatikan batas (Tidak membahas komputasi numerik fungsi Beta tak lengkap tingkat lanjut)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -782,13 +782,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan membalik masalah untuk sistem $k$-dari-$n$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menentukan peringkat yang memenuhi target peluang</em> pada Bab 4: diberikan $p=F(t)$ dan batas risiko gagal $\alpha$, uji berurutan nilai $k$ dari $1$ hingga $n$ memakai. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: dengan $n=5$ server dan peluang gagal tunggal $p=0{,}2$ dalam sebulan: gagal ke-1 ($k=1$).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan membalik masalah untuk sistem $k$-dari-$n$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menentukan peringkat yang memenuhi target peluang</em>: Pada desain sistem $k$-dari-$n$ (berfungsi jika minimal $n-k+1$ unit masih hidup), kegagalan sistem terjadi pada</li>
+    <li>Prosedur kerja Bab 4 (E): Diberikan $p=F(t)$ dan batas risiko gagal $\alpha$, uji berurutan nilai $k$ dari $1$ hingga $n$ memakai</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Tertukar antara '$k$ komponen harus hidup' dan 'kegagalan ke-$k$ menghentikan sistem'); perhatikan batas (Mengasumsikan kegagalan server independen tanpa pemulihan (non-repairable))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -819,13 +819,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemeriksaan konsistensi $X_{(k)}$ dan $X_{(n-k+1)}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Verifikasi simetri komplemen CDF pada distribusi simetris</em> pada Bab 4: substitusikan $p = F(m+d)$ dan $1-p = F(m-d)$ ke dalam rumus Binomial untuk memeriksa kesamaan tepat. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ ($m=0{,}5$) dengan $n=5, k=2$ ($n-k+1=4$) dan $d=0{,}1$: $F_{U_{(2)}}(0{,}6)$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemeriksaan konsistensi $X_{(k)}$ dan $X_{(n-k+1)}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Verifikasi simetri komplemen CDF pada distribusi simetris</em>: Jika distribusi induk simetris di sekitar titik $m$ (sehingga $F(m+d) = 1 - F(m-d)$), maka CDF urutan ke-$k$ dan</li>
+    <li>Prosedur kerja Bab 4 (F): Substitusikan $p = F(m+d)$ dan $1-p = F(m-d)$ ke dalam rumus Binomial untuk memeriksa kesamaan tepat</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Memakai pasangan indeks $(k, n-k)$ alih-alih $(k, n-k+1)$); perhatikan batas (Hanya berlaku jika sebaran asal simetris; tidak berlaku untuk sebaran miring seperti)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -865,13 +865,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemahaman koefisien multinomial $\frac{n!}{(k-1)!(n-k)!}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Penurunan densitas urutan ke-$k$ lewat argumen diferensial</em> pada Bab 5: hasil akhir densitas: $f_{X_{(k)}}(x) = \frac{n!}{(k-1)!(n-k)!} [F(x)]^{k-1} [1 - F(x)]^{n-k} f(x)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5, k=3$: koefisiennya $\frac{5!}{2!2!} = 30$, sehingga $f_{X_{(3)}}(x) = 30 [F(x)]^2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemahaman koefisien multinomial $\frac{n!}{(k-1)!(n-k)!}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Penurunan densitas urutan ke-$k$ lewat argumen diferensial</em>: Agar $X_{(k)}$ jatuh di selang sempit $[x, x+dx]$: tepat $k-1$ pengamatan harus $\lt x$ (peluang $F(x)^{k-1}$),</li>
+    <li>Prosedur kerja Bab 5 (A): Hasil akhir densitas: $f_{X_{(k)}}(x) = \frac{n!}{(k-1)!(n-k)!} [F(x)]^{k-1} [1 - F(x)]^{n-k} f(x)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa mengalikan koefisien $\frac{n!}{(k-1)!(n-k)!}$ atau salah menuliskan pangkat $k$ alih-alih $k-1$); perhatikan batas (Argumen diferensial berlaku pada sebaran kontinu yang memiliki PDF; suku $O((dx)^2)$ untuk)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -902,13 +902,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pembuktian analitik kesamaan rumus secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Konfirmasi turunan CDF dan uji khusus $k=1, k=n$</em> pada Bab 5: $\frac{d}{dx}\left[\frac{n!}{(k-1)!(n-k)!}\int_0^{F(x)} t^{k-1}(1-t)^{n-k}\,dt\right] =. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: uji $k=1$: $\frac{n!}{0!(n-1)!}[F]^0[1-F]^{n-1}f = n[1-F]^{n-1}f$ (identik Bab 2.B).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pembuktian analitik kesamaan rumus dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Konfirmasi turunan CDF dan uji khusus $k=1, k=n$</em>: Selain argumen heuristik, $f_{X_{(k)}}(x)$ dapat diturunkan secara rigor dengan mendiferensialkan fungsi Beta</li>
+    <li>Prosedur kerja Bab 5 (B): $\frac{d}{dx}\left[\frac{n!}{(k-1)!(n-k)!}\int_0^{F(x)} t^{k-1}(1-t)^{n-k}\,dt\right] =</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengabaikan faktor $f(x)$ dari aturan rantai saat mendiferensialkan batas atas integral $F(x)$); perhatikan batas (Memerlukan $F$ kontinu terdiferensialkan hampir di mana-mana)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -939,13 +939,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penyusunan densitas untuk PDF polinomial secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Mengenali pola pangkat pada distribusi tak standar</em> pada Bab 5: langkah: (1) hitung $F(x) = \int_{-\infty}^x f(t)\,dt$; (2) hitung $1-F(x)$; (3) masukkan ke rumus densitas. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: diberikan $f(x)=2x$ pada $(0,1)$, maka $F(x)=x^2$ dan $1-F(x)=1-x^2$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penyusunan densitas untuk PDF polinomial dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Mengenali pola pangkat pada distribusi tak standar</em>: Rumus $f_{X_{(k)}}(x)$ bekerja untuk sebarang PDF kontinu asal $F(x)$ dan $f(x)$ dihitung terlebih dahulu pada</li>
+    <li>Prosedur kerja Bab 5 (C): Langkah: (1) hitung $F(x) = \int_{-\infty}^x f(t)\,dt$; (2) hitung $1-F(x)$; (3) masukkan ke rumus densitas</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menggunakan $F(x)=x$ karena terbawa kebiasaan contoh $\mathrm{Uniform}(0,1)$); perhatikan batas (Tidak mencakup PDF sepotong-sepotong dengan lebih dari dua cabang yang memerlukan pemecahan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -976,13 +976,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep analisis puncak sebaran melalui turunan log-densitas secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menentukan modus densitas statistik urutan</em> pada Bab 5: persamaan stasioner umum: $(k-1)\frac{f(x)}{F(x)} - (n-k)\frac{f(x)}{1-F(x)} + \frac{f'(x)}{f(x)} = 0$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ ($f(x)=1, f'(x)=0$) untuk $1 \lt k \lt n$: $\frac{k-1}{x} = \frac{n-k}{1-x}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi analisis puncak sebaran melalui turunan log-densitas dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menentukan modus densitas statistik urutan</em>: Titik puncak (modus) dari $f_{X_{(k)}}(x)$ dicari dengan menyelesaikan $\frac{d}{dx}\ln f_{X_{(k)}}(x) = 0$ di</li>
+    <li>Prosedur kerja Bab 5 (D): Persamaan stasioner umum: $(k-1)\frac{f(x)}{F(x)} - (n-k)\frac{f(x)}{1-F(x)} + \frac{f'(x)}{f(x)} = 0$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menyamakan modus $\frac{k-1}{n-1}$ dengan nilai harapan $\frac{k}{n+1}$ pada sebaran seragam); perhatikan batas (Modus interior tidak ada jika $k=1$ atau $k=n$ pada sebaran seragam (puncak berada di ujung)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1013,13 +1013,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep verifikasi cepat integral densitas urutan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Audit normalisasi dan pemeriksaan koefisien faktorial</em> pada Bab 5: substitusikan $u = F(x), du = f(x)\,dx$, lalu cek apakah hasilnya berupa $\frac{n!}{(k-1)!(n-k)!}\int_0^1. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5, k=2$: koefisien $= \frac{120}{1!3!} = 20$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi verifikasi cepat integral densitas urutan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Audit normalisasi dan pemeriksaan koefisien faktorial</em>: Koefisien $\frac{n!}{(k-1)!(n-k)!}$ tepat sama dengan $1/B(k, n-k+1)$, sehingga integral terhadap variabel bantu</li>
+    <li>Prosedur kerja Bab 5 (E): Substitusikan $u = F(x), du = f(x)\,dx$, lalu cek apakah hasilnya berupa $\frac{n!}{(k-1)!(n-k)!}\int_0^1</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Salah menghitung $(n-k)!$ ketika menuliskan faktorial, misalnya menulis $n-k-1$!); perhatikan batas (Pastikan batas $u$ benar-benar $0$ sampai $1$ dengan mengecek limit $F(-\infty)=0$ dan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1059,13 +1059,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penghitungan $E[X_{(k)}]$ dan momen kedua secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Definisi nilai harapan urutan ke-$k$ lewat integral</em> pada Bab 6: substitusikan $f_{X_{(k)}}(x)$ ke integral momen, hitung $E[X_{(k)}]$ dan $E[X_{(k)}^2]$, lalu peroleh varian. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $U(0,1)$ dengan $n=3, k=2$: $f_{U_{(2)}}(x) = 6x(1-x)$. $E[U_{(2)}] = \int_0^1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penghitungan $E[X_{(k)}]$ dan momen kedua dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Definisi nilai harapan urutan ke-$k$ lewat integral</em>: Dengan densitas $f_{X_{(k)}}(x)$, momen ke-$r$ dihitung sebagai $E[X_{(k)}^r] = \int_{-\infty}^{\infty} x^r</li>
+    <li>Prosedur kerja Bab 6 (A): Substitusikan $f_{X_{(k)}}(x)$ ke integral momen, hitung $E[X_{(k)}]$ dan $E[X_{(k)}^2]$, lalu peroleh varian</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira $E[X_{(k)}] = F^{-1}\!\left(\frac{k}{n+1}\right)$ secara eksak untuk semua sebaran; itu umumnya); perhatikan batas (Beberapa sebaran berekor berat (misal Cauchy) tidak memiliki harapan hingga untuk $n$ kecil)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1096,13 +1096,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemeriksaan konservasi $\sum_{k=1}^n E[X_{(k)}] = n E[X]$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Identitas penjumlahan harapan semua urutan</em> pada Bab 6: setelah menghitung seluruh $E[X_{(1)}],\dots,E[X_{(n)}]$, jumlahkan semuanya dan cocokkan dengan $n \cdot E[X]$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ dengan $n=5$: $E[U_{(k)}] = k/6$, jumlahnya $(1+2+3+4+5)/6 = 15/6 = 2{,}5000 = 5.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemeriksaan konservasi $\sum_{k=1}^n E[X_{(k)}] = n E[X]$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Identitas penjumlahan harapan semua urutan</em>: Karena himpunan $\{X_{(1)},\dots,X_{(n)}\}$ merupakan permutasi dari $\{X_1,\dots,X_n\}$, jumlahnya identik:</li>
+    <li>Prosedur kerja Bab 6 (B): Setelah menghitung seluruh $E[X_{(1)}],\dots,E[X_{(n)}]$, jumlahkan semuanya dan cocokkan dengan $n \cdot E[X]$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mencoba menjumlahkan $\sum \mathrm{Var}(X_{(k)}) = n\mathrm{Var}(X)$; pernyataan ini salah karena); perhatikan batas (Identitas serupa tidak berlaku untuk jumlah varian karena statistik urutan saling berkorelasi!)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1128,18 +1128,18 @@
   </details>
 
   <details>
-  <summary><h3>C. Metode ekor (Darmodar/layer-cake) untuk peubah tak negatif</h3></summary>
+  <summary><h3>C. Metode ekor (tail integral / layer-cake) untuk peubah tak negatif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep perhitungan $E[X_{(1)}]$ dan $E[X_{(n)}]$ tanpa densitas secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Metode ekor (tail integral / layer-cake) untuk peubah tak negatif</em> pada Bab 6: untuk minimum: $E[X_{(1)}] = \int_0^{\infty} [1-F(x)]^n\,dx$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $\mathrm{Exp}(\lambda)$ ($1-F(x)=e^{-\lambda x}$): $E[X_{(1)}] = \int_0^{\infty}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi perhitungan $E[X_{(1)}]$ dan $E[X_{(n)}]$ tanpa densitas dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Metode ekor (tail integral / layer-cake) untuk peubah tak negatif</em>: Untuk peubah acak tak negatif ($X_i \ge 0$), berlaku $E[X_{(k)}] = \int_0^{\infty} P(X_{(k)} \gt x)\,dx$</li>
+    <li>Prosedur kerja Bab 6 (C): Untuk minimum: $E[X_{(1)}] = \int_0^{\infty} [1-F(x)]^n\,dx$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Memakai rumus ekor langsung pada peubah bernilai negatif tanpa memisahkan integral $(-\infty, 0)$); perhatikan batas (Hanya sah jika $X_i \ge 0$ hampir pasti; untuk peubah bertanda negatif–positif harus menambah)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1170,13 +1170,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep validasi urutan harapan terhadap rata-rata populasi secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menaksir bias dan ketaksamaan $E[X_{(1)}] \le E[X] \le E[X_{(n)}]$</em> pada Bab 6: cek cepat setelah menghitung: urutan nilai harapan harus monoton naik dari $k=1$ ke $k=n$, dan rata-rata populasi. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $\mathrm{Exp}(0{,}5)$ ($E[X]=2$) dengan $n=4$: $0{,}5000 \lt 1{,}1667 \lt 2{,}1667 \lt.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi validasi urutan harapan terhadap rata-rata populasi dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menaksir bias dan ketaksamaan $E[X_{(1)}] \le E[X] \le E[X_{(n)}]$</em>: Urutan stokastik $X_{(1)} \le X_{(2)} \le \dots \le X_{(n)}$ menjamin $E[X_{(1)}] \le E[X_{(2)}] \le \dots \le</li>
+    <li>Prosedur kerja Bab 6 (D): Cek cepat setelah menghitung: urutan nilai harapan harus monoton naik dari $k=1$ ke $k=n$, dan rata-rata populasi</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira harapan median sampel selalu sama dengan rata-rata populasi pada sebaran miring); perhatikan batas (Tidak membahas sifat asimtotik bias estimator kuantil secara mendalam)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1207,13 +1207,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan membedakan nilai eksak dan aproksimasi secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menyusun perbandingan harapan terhadap fungsi kuantil</em> pada Bab 6: hitung selisih $\Delta_k = E[X_{(k)}] - F^{-1}(k/(n+1))$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $\mathrm{Exp}(0{,}5)$ ($F^{-1}(u) = -2\ln(1-u)$), $n=4$: untuk $k=4$, $F^{-1}(4/5) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan membedakan nilai eksak dan aproksimasi dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menyusun perbandingan harapan terhadap fungsi kuantil</em>: Untuk sebarang $F$, nilai $F^{-1}(k/(n+1))$ sering digunakan sebagai taksiran awal $E[X_{(k)}]$, namun selisihnya</li>
+    <li>Prosedur kerja Bab 6 (E): Hitung selisih $\Delta_k = E[X_{(k)}] - F^{-1}(k/(n+1))$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menganggap $F^{-1}(k/(n+1))$ selalu akurat untuk ekor kanan pada sebaran miring); perhatikan batas (Pembahasan formal deret Taylor kuantil berada di luar lingkup buku ini)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1253,13 +1253,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep hubungan langsung $U_{(k)} \sim \mathrm{Beta}(k, n-k+1)$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Identifikasi sebaran Beta pada $\mathrm{Uniform}(0,1)$</em> pada Bab 7: tulis parameter $\alpha = k$ dan $\beta = n-k+1$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5$: $U_{(1)} \sim \mathrm{Beta}(1,5)$ dengan $E=1/6 \approx 0{,}1667$,.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi hubungan langsung $U_{(k)} \sim \mathrm{Beta}(k, n-k+1)$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Identifikasi sebaran Beta pada $\mathrm{Uniform}(0,1)$</em>: Jika $U_1,\dots,U_n \stackrel{\text{i.i.d.}}{\sim} \mathrm{Uniform}(0,1)$, maka $F(u)=u$ dan $f(u)=1$ pada $(0,1)$</li>
+    <li>Prosedur kerja Bab 7 (A): Tulis parameter $\alpha = k$ dan $\beta = n-k+1$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Membagi oleh $n$ alih-alih $n+1$ saat menghitung $E[U_{(k)}]$); perhatikan batas (Berlaku untuk $\mathrm{Uniform}(0,1)$; untuk selang umum $(a,b)$ wajib dilakukan penskalaan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1290,13 +1290,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep transformasi $X_{(k)} = a + (b-a)U_{(k)}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Penskalaan linear ke $\mathrm{Uniform}(a,b)$</em> pada Bab 7: harapan: $E[X_{(k)}] = a + (b-a)\frac{k}{n+1}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $X_1,\dots,X_4 \stackrel{\text{i.i.d.}}{\sim} \mathrm{Uniform}(0,10)$: $E[X_{(1)}] =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi transformasi $X_{(k)} = a + (b-a)U_{(k)}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Penskalaan linear ke $\mathrm{Uniform}(a,b)$</em>: Karena transformasi $g(u) = a + (b-a)u$ dengan $b \gt a$ bersifat monoton naik tegas, peringkat urutan tidak</li>
+    <li>Prosedur kerja Bab 7 (B): Harapan: $E[X_{(k)}] = a + (b-a)\frac{k}{n+1}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa mengkuadratkan lebar selang $(b-a)$ saat menghitung varian); perhatikan batas (Jika $b \lt a$ (dikalikan negatif), urutan berbalik sehingga maksimum menjadi minimum)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1327,13 +1327,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep membandingkan variabilitas tepi dan tengah secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Simetri varian dan penyebaran di tengah sampel</em> pada Bab 7: bandingkan rasio varian $\mathrm{Var}(U_{(k)}) / \mathrm{Var}(U_{(1)}) = \frac{k(n-k+1)}{n}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=5$: $\mathrm{Var}(U_{(1)}) = \mathrm{Var}(U_{(5)}) = 5/252 \approx 0{,}0198$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi membandingkan variabilitas tepi dan tengah dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Simetri varian dan penyebaran di tengah sampel</em>: Pada $\mathrm{Uniform}(0,1)$, rumus $\mathrm{Var}(U_{(k)}) = \frac{k(n-k+1)}{(n+1)^2(n+2)}$ simetris terhadap $k</li>
+    <li>Prosedur kerja Bab 7 (C): Bandingkan rasio varian $\mathrm{Var}(U_{(k)}) / \mathrm{Var}(U_{(1)}) = \frac{k(n-k+1)}{n}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengasumsikan median selalu memiliki varian lebih kecil daripada nilai ekstrem untuk semua distribusi); perhatikan batas (Sifat 'varian terkecil di tepi' khas untuk distribusi berdukungan terbatas seperti seragam,)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1364,13 +1364,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep integrasi langsung densitas $U_{(k)}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menghitung peluang selang dengan polinomial Beta</em> pada Bab 7: ekspansikan $(1-u)^{n-k}$ dengan teorema binomial, integralkan suku demi suku, lalu evaluasi selisih di batas $d$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=3, k=2$: $f_{U_{(2)}}(u) = 6u(1-u) = 6u - 6u^2$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi integrasi langsung densitas $U_{(k)}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menghitung peluang selang dengan polinomial Beta</em>: Peluang $P(c \le U_{(k)} \le d)$ dihitung langsung dengan mengintegralkan polinomial $f_{U_{(k)}}(u)$ pada $[c,d]$</li>
+    <li>Prosedur kerja Bab 7 (D): Ekspansikan $(1-u)^{n-k}$ dengan teorema binomial, integralkan suku demi suku, lalu evaluasi selisih di batas $d$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa mengevaluasi batas bawah $c$ ketika selang tidak dimulai dari $0$); perhatikan batas (Untuk $n$ besar, evaluasi langsung lewat fungsi Beta teratur atau tabel Binomial lebih efisien)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1401,13 +1401,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep intuisi simetri celah $E[U_{(k)} - U_{(k-1)}] = \frac{1}{n+1}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Mencocokkan celah antar statistik urutan seragam</em> pada Bab 7: gunakan $E[U_{(k)} - U_{(j)}] = \frac{k-j}{n+1}$ untuk $0 \le j \le k \le n+1$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $U(0,10)$ dengan $n=4$: setiap celah rata-rata selebar $10/5 = 2$ satuan, sehingga $E[R].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi intuisi simetri celah $E[U_{(k)} - U_{(k-1)}] = \frac{1}{n+1}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Mencocokkan celah antar statistik urutan seragam</em>: Jika $U_{(0)}=0$ dan $U_{(n+1)}=1$, maka $n$ nilai seragam membagi selang $[0,1]$ menjadi $n+1$ celah acak $D_k =</li>
+    <li>Prosedur kerja Bab 7 (E): Gunakan $E[U_{(k)} - U_{(j)}] = \frac{k-j}{n+1}$ untuk $0 \le j \le k \le n+1$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menganggap celah $D_k$ berdistribusi eksponensial bebas; itu hanya terjadi dalam limit penskalaan besar); perhatikan batas (Celah-celah $D_k$ identik dalam sebaran tetapi tidak bebas karena jumlahnya terkunci)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1438,13 +1438,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep validasi silang dengan identitas konservasi secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Pemeriksaan lengkap nilai harapan dan varian tabel seragam</em> pada Bab 7: verifikasi $\sum_{k=1}^n \frac{k}{n+1} = \frac{n(n+1)/2}{n+1} = \frac{n}{2}$ serta $\mathrm{Var}(U_{(k)}) =. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5$: jumlah harapan $= (1+2+3+4+5)/6 = 2{,}5 = 5/2$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi validasi silang dengan identitas konservasi dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Pemeriksaan lengkap nilai harapan dan varian tabel seragam</em>: Tabel momen lengkap untuk $\mathrm{Uniform}(0,1)$ harus lulus dua uji sekaligus: simetri pasangan $(k, n-k+1)$</li>
+    <li>Prosedur kerja Bab 7 (F): Verifikasi $\sum_{k=1}^n \frac{k}{n+1} = \frac{n(n+1)/2}{n+1} = \frac{n}{2}$ serta $\mathrm{Var}(U_{(k)}) =</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Salah menjumlahkan indeks hingga $n-1$ saja sehingga jumlah harapan kurang dari $n/2$); perhatikan batas (Berlaku pada $\mathrm{Uniform}(0,1)$ murni; untuk $\mathrm{Uniform}(a,b)$, jumlah harapan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1484,13 +1484,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep struktur tanpa ingatan antar kegagalan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Representasi celah eksponensial (Rényi)</em> pada Bab 8: tuliskan $X_{(k)} = \sum_{j=1}^k W_j$ dengan $W_j \stackrel{\text{bebas}}{\sim} \mathrm{Exp}((n-j+1)\lambda)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=4$ dan $\lambda = 0{,}5\text{/jam}$: $W_1 \sim \mathrm{Exp}(2{,}0)$, $W_2 \sim.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi struktur tanpa ingatan antar kegagalan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Representasi celah eksponensial (Rényi)</em>: Misalkan $X_1,\dots,X_n \stackrel{\text{i.i.d.}}{\sim} \mathrm{Exp}(\lambda)$ dan definisikan celah antar</li>
+    <li>Prosedur kerja Bab 8 (A): Tuliskan $X_{(k)} = \sum_{j=1}^k W_j$ dengan $W_j \stackrel{\text{bebas}}{\sim} \mathrm{Exp}((n-j+1)\lambda)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira semua celah berdistribusi sama $\mathrm{Exp}(\lambda)$ tanpa mengalikan jumlah unit tersisa); perhatikan batas (Representasi celah saling bebas ini eksklusif bagi keluarga Eksponensial (tidak berlaku untuk)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1521,13 +1521,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penjumlahan deret harmonik dan kebalikan kuadrat secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Rumus tertutup harapan dan varian $X_{(k)}$ eksponensial</em> pada Bab 8: untuk nilai maksimum ($k=n$): $E[X_{(n)}] = \frac{H_n}{\lambda}$ dengan bilangan harmonik $H_n = \sum_{m=1}^n. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=4, \lambda=0{,}5\text{/jam}$: $E[X_{(1)}] = 0{,}5000$ ($\mathrm{Var}=0{,}2500$),.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penjumlahan deret harmonik dan kebalikan kuadrat dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Rumus tertutup harapan dan varian $X_{(k)}$ eksponensial</em>: Karena $W_1,\dots,W_n$ saling bebas, baik harapan maupun varian dapat dijumlahkan langsung: $E[X_{(k)}] =</li>
+    <li>Prosedur kerja Bab 8 (B): Untuk nilai maksimum ($k=n$): $E[X_{(n)}] = \frac{H_n}{\lambda}$ dengan bilangan harmonik $H_n = \sum_{m=1}^n</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Salah mengganti $n-j+1$ dengan $j$ sehingga nilai minimum justru terbesar); perhatikan batas (Jangan memakai penjumlahan varian ini bila sebaran asal bukan eksponensial)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1558,13 +1558,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep evaluasi $P(X_1 \lt X_2)$ dan peluang tetap hidup secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menguji peluang urutan pada dua nilai eksponensial</em> pada Bab 8: gunakan representasi rentang eksponensial: $R = X_{(n)} - X_{(1)} = \sum_{j=2}^n W_j \stackrel{d}{=}. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=4, \lambda=0{,}5$: $E[R] = E[X_{(4)}] - E[X_{(1)}] = 4{,}1667 - 0{,}5000 = 3{,}6667 =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi evaluasi $P(X_1 \lt X_2)$ dan peluang tetap hidup dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menguji peluang urutan pada dua nilai eksponensial</em>: Sifat tanpa ingatan juga memberikan hasil ringkas bahwa jika $X_{(1)}$ sudah gagal, sisa umur $X_{(n)} - X_{(1)}$</li>
+    <li>Prosedur kerja Bab 8 (C): Gunakan representasi rentang eksponensial: $R = X_{(n)} - X_{(1)} = \sum_{j=2}^n W_j \stackrel{d}{=}</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengurangkan varian: menulis $\mathrm{Var}(R) = \mathrm{Var}(X_{(n)}) - \mathrm{Var}(X_{(1)})$ boleh di); perhatikan batas (Hanya berlaku bila seluruh komponen memiliki laju $\lambda$ sama (identik))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1595,13 +1595,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep verifikasi silang dengan rumus Bab 4 dan Bab 5 secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menghitung CDF dan densitas langsung $X_{(k)}$ eksponensial</em> pada Bab 8: cek khusus $k=1$: $f_{X_{(1)}}(x) = n\lambda e^{-n\lambda x}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=3, \lambda=0{,}1$: $F_{X_{(3)}}(10) = (1-e^{-1})^3 = 0{,}2526$, dan $E[X_{(3)}] =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi verifikasi silang dengan rumus Bab 4 dan Bab 5 dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menghitung CDF dan densitas langsung $X_{(k)}$ eksponensial</em>: Dengan $F(x) = 1 - e^{-\lambda x}$ dan $f(x) = \lambda e^{-\lambda x}$, rumus Bab 5 memberi $f_{X_{(k)}}(x) =</li>
+    <li>Prosedur kerja Bab 8 (D): Cek khusus $k=1$: $f_{X_{(1)}}(x) = n\lambda e^{-n\lambda x}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Salah menggabungkan pangkat eksponensial sehingga tertulis $e^{-n\lambda x}$ tanpa mengurangkan $k-1$); perhatikan batas (Domain selalu $x \gt 0$ (atau $x \ge 0$); untuk $x \lt 0$ densitas tepat $0$)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1632,13 +1632,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep interpretasi perilaku $H_n \approx \ln n + \gamma$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Audit pertumbuhan logaritmik waktu maksimum eksponensial</em> pada Bab 8: hitung kenaikan tambahan $\Delta E_n = E[X_{(n)}] - E[X_{(n-1)}] = \frac{1}{n\lambda}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $\lambda = 1$ (rata-rata $1$ satuan): $E[X_{(1)}] = 1{,}00$, $E[X_{(2)}] = 1{,}50$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi interpretasi perilaku $H_n \approx \ln n + \gamma$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Audit pertumbuhan logaritmik waktu maksimum eksponensial</em>: Pada sistem paralel eksponensial, harapan maksimum $E[X_{(n)}] = H_n / \lambda$ tumbuh sangat lambat (secara</li>
+    <li>Prosedur kerja Bab 8 (E): Hitung kenaikan tambahan $\Delta E_n = E[X_{(n)}] - E[X_{(n-1)}] = \frac{1}{n\lambda}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menduga menambah 5 komponen paralel akan melipatlimakan umur rata-rata sistem); perhatikan batas (Tidak mencakup optimasi biaya per komponen; hanya menyatakan sifat matematis pertumbuhan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1678,13 +1678,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep ukuran sebaran berbasis dua ekstrem secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Definisi rentang contoh $R = X_{(n)} - X_{(1)}$</em> pada Bab 9: dengan densitas bersama $(X_{(1)}, X_{(n)})$ (dijabarkan lebih lanjut di Bab 11), CDF rentang adalah $F_R(r) =. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada sampel empat skor waktu $(4{,}2;\, 1{,}8;\, 3{,}5;\, 2{,}1)$ jam, $R = 4{,}2 - 1{,}8 =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi ukuran sebaran berbasis dua ekstrem dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Definisi rentang contoh $R = X_{(n)} - X_{(1)}$</em>: Rentang contoh (sample range) didefinisikan sebagai $R = X_{(n)} - X_{(1)} \ge 0$</li>
+    <li>Prosedur kerja Bab 9 (A): Dengan densitas bersama $(X_{(1)}, X_{(n)})$ (dijabarkan lebih lanjut di Bab 11), CDF rentang adalah $F_R(r) =</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menggunakan $R = |X_n - X_1|$ (selisih titik terakhir dan pertama) alih-alih nilai terurut ekstrem); perhatikan batas (Fokus pada sebaran teoretis $R$ dari sampel kontinu; penggunaan peta kendali $R$-chart berada)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1715,17 +1715,17 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penurunan $F_R(r) = n r^{n-1} - (n-1)r^n$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Rumus tertutup rentang pada $\mathrm{Uniform}(0,1)$</em> pada Bab 9: perhatikan bahwa $R \sim \mathrm{Beta}(n-1, 2)$! Oleh sebab itu $E[R] = \frac{n-1}{n+1}$ dan $\mathrm{Var}(R) =. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=3$: $P(R \le 0{,}5) = 3(0{,}25) - 2(0{,}125) = 0{,}5000$, $\mathrm{Var}(R) = 4/80 =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penurunan $F_R(r) = n r^{n-1} - (n-1)r^n$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Rumus tertutup rentang pada $\mathrm{Uniform}(0,1)$</em>: Untuk $U_1,\dots,U_n \stackrel{\text{i.i.d.}}{\sim} \mathrm{Uniform}(0,1)$, rentang $R = U_{(n)} - U_{(1)}$</li>
+    <li>Prosedur kerja Bab 9 (B): Perhatikan bahwa $R \sim \mathrm{Beta}(n-1, 2)$! Oleh sebab itu $E[R] = \frac{n-1}{n+1}$ dan $\mathrm{Var}(R) =</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menghitung $\mathrm{Var}(R) = \mathrm{Var}(U_{(n)}) + \mathrm{Var}(U_{(1)})$ dan melupakan suku); perhatikan batas (Untuk $\mathrm{Uniform}(a,b)$, kalikan $R$ dengan $(b-a)$ dan varian dengan $(b-a)^2$; nilai)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $U_1,\dots,U_n \stackrel{\text{i.i.d.}}{\sim} \mathrm{Uniform}(0,1)$, rentang $R = U_{(n)} - U_{(1)}$ memiliki densitas $f_R(r) = n(n-1) r^{n-1}(1-r)$ dan CDF $F_R(r) = n r^{n-1} - (n-1)r^n$ untuk $0 \le r \le 1$ (Blitzstein &amp; Hwang, 2019).</p>
+  <p>Untuk $U_1,\dots,U_n \stackrel{\text{i.i.d.}}{\sim} \mathrm{Uniform}(0,1)$, rentang $R = U_{(n)} - U_{(1)}$ memiliki densitas $f_R(r) = n(n-1) r^{n-2}(1-r)$ dan CDF $F_R(r) = n r^{n-1} - (n-1)r^n$ untuk $0 \le r \le 1$ (Blitzstein &amp; Hwang, 2019).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Perhatikan bahwa $R \sim \mathrm{Beta}(n-1, 2)$! Oleh sebab itu $E[R] = \frac{n-1}{n+1}$ dan $\mathrm{Var}(R) = \frac{2(n-1)}{(n+1)^2(n+2)}$.</p>
@@ -1752,13 +1752,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemanfaatan sifat tanpa ingatan untuk $F_R(r)$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Rentang pada sebaran eksponensial</em> pada Bab 9: harapan: $E[R] = \frac{H_{n-1}}{\lambda}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=4, \lambda=0{,}5\text{/jam}$: $F_R(r) = (1 - e^{-0{,}5r})^3$, sehingga $P(R \le 2) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemanfaatan sifat tanpa ingatan untuk $F_R(r)$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Rentang pada sebaran eksponensial</em>: Pada $\mathrm{Exp}(\lambda)$, karena $R = X_{(n)} - X_{(1)}$ berdistribusi identik dengan maksimum dari $n-1$</li>
+    <li>Prosedur kerja Bab 9 (C): Harapan: $E[R] = \frac{H_{n-1}}{\lambda}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Memakai pangkat $n$ alih-alih $n-1$ pada $(1 - e^{-\lambda r})^{n-1}$); perhatikan batas (Sifat 'pindah ke $n-1$' ini khusus bagi sebaran eksponensial)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1789,13 +1789,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemeriksaan $F_R(0)=0$ dan limit $n$ besar secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Verifikasi integral dan batas ekstrem rentang</em> pada Bab 9: periksa turunan $f_R(r) = F_R'(r) \ge 0$ serta hitung $\int f_R(r)\,dr = 1$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $U(0,1)$ dengan $n=5$: $F_R(0)=0$, $F_R(1)=5-4=1$, $f_R(r)=20r^3(1-r) \ge 0$, dan $E[R].</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemeriksaan $F_R(0)=0$ dan limit $n$ besar dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Verifikasi integral dan batas ekstrem rentang</em>: Setiap CDF rentang kontinu wajib memenuhi $F_R(0)=0$, $F_R(\text{lebar maksimum})=1$, dan tidak turun</li>
+    <li>Prosedur kerja Bab 9 (D): Periksa turunan $f_R(r) = F_R'(r) \ge 0$ serta hitung $\int f_R(r)\,dr = 1$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengabaikan kondisi $r \ge 0$ saat menuliskan daerah dukung densitas rentang); perhatikan batas (Pada sebaran tak terbatas seperti Eksponensial atau Normal, $E[R]$ tumbuh tak terbatas saat $n)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1826,13 +1826,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan pembalikan rumus CDF rentang seragam secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Memilih parameter $n$ agar rentang sampel cukup lebar atau sempit</em> pada Bab 9: selesaikan ketaksamaan $1 - F_R(r_0) \ge 1 - \alpha$ secara coba-uji nilai bilangan bulat $n = 2, 3, 4, \dots$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk cakupan $r_0 = 0{,}6$ pada $\mathrm{Uniform}(0,1)$: $n=3 \implies P(R \gt 0{,}6) = 1 -.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan pembalikan rumus CDF rentang seragam dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Memilih parameter $n$ agar rentang sampel cukup lebar atau sempit</em>: Pada pengendalian cakupan selang (misal sensor ditempatkan acak di sepanjang koridor), kita sering perlu</li>
+    <li>Prosedur kerja Bab 9 (E): Selesaikan ketaksamaan $1 - F_R(r_0) \ge 1 - \alpha$ secara coba-uji nilai bilangan bulat $n = 2, 3, 4, \dots$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menaksir $n$ hanya dari rata-rata $E[R] \ge r_0$; untuk $n=4$, $E[R]=0{,}6$ tetapi peluang $R \gt 0{,}6$); perhatikan batas (Model mengandaikan penempatan titik seragam dan saling bebas tanpa aturan jarak minimum)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1872,13 +1872,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep perumusan $M_n$ dari peringkat tengah secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Definisi median contoh untuk $n$ ganjil dan genap</em> pada Bab 10: identifikasi paritas $n$: bila ganjil, pakai langsung rumus Bab 4–5 dengan $k=m+1$; bila genap, diperlukan. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5$, median adalah $X_{(3)}$ dengan $f_{X_{(3)}}(x) = 30[F(x)]^2[1-F(x)]^2 f(x)$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi perumusan $M_n$ dari peringkat tengah dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Definisi median contoh untuk $n$ ganjil dan genap</em>: Untuk sampel terurut berukuran ganjil $n=2m+1$, median contoh adalah nilai tunggal tengah $M_n = X_{(m+1)}$</li>
+    <li>Prosedur kerja Bab 10 (A): Identifikasi paritas $n$: bila ganjil, pakai langsung rumus Bab 4–5 dengan $k=m+1$; bila genap, diperlukan</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Memilih $X_{(n/2)}$ saja sebagai median contoh pada $n$ genap); perhatikan batas (Fokus utama adalah sebaran teoretis $M_n$ pada $n$ ganjil dan prinsip rata-rata tengah pada)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1909,13 +1909,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep evaluasi densitas Beta simetris secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Median sampel pada $\mathrm{Uniform}(0,1)$ ukuran $n=3$ dan $n=5$</em> pada Bab 10: harapan: $E[M_n] = 0{,}5$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=3$ ($m=1$): $\mathrm{Var}(M_3) = 1/20 = 0{,}0500$, $P(M_3 \le 0{,}3) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi evaluasi densitas Beta simetris dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Median sampel pada $\mathrm{Uniform}(0,1)$ ukuran $n=3$ dan $n=5$</em>: Untuk $n=2m+1$ pengamatan $\mathrm{Uniform}(0,1)$, median $M_n = U_{(m+1)}$ berdistribusi $\mathrm{Beta}(m+1,</li>
+    <li>Prosedur kerja Bab 10 (B): Harapan: $E[M_n] = 0{,}5$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira median selalu memiliki varian lebih kecil dari rata-rata sampel pada sebaran seragam); perhatikan batas (Rumus $\frac{1}{4(n+2)}$ hanya berlaku untuk $\mathrm{Uniform}(0,1)$ dan $n$ ganjil)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1946,13 +1946,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penghitungan bias median sampel terhadap median populasi secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Median sampel pada sebaran eksponensial</em> pada Bab 10: untuk $n=2m+1$ dan $\mathrm{Exp}(\lambda)$: $E[M_n] = \frac{1}{\lambda}\sum_{j=1}^{m+1}\frac{1}{n-j+1}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $\mathrm{Exp}(1)$ ($\tilde{\mu} = \ln 2 \approx 0{,}6931$): untuk $n=3$, $E[M_3] =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penghitungan bias median sampel terhadap median populasi dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Median sampel pada sebaran eksponensial</em>: Median populasi $\mathrm{Exp}(\lambda)$ adalah $\tilde{\mu} = \frac{\ln 2}{\lambda}$, sedangkan harapan median</li>
+    <li>Prosedur kerja Bab 10 (C): Untuk $n=2m+1$ dan $\mathrm{Exp}(\lambda)$: $E[M_n] = \frac{1}{\lambda}\sum_{j=1}^{m+1}\frac{1}{n-j+1}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menyamakan $E[M_n]$ dengan $\tilde{\mu} = \ln 2/\lambda$ untuk sampel kecil); perhatikan batas (Tidak membahas uji hipotesis median nonparametrik (ranah Statistika))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -1983,13 +1983,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep perbandingan sensitivitas $M_n$ dan $\bar{X}_n$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Ketahanan median terhadap satu pengamatan ekstrem</em> pada Bab 10: tulis batas perubahan maksimum: mengganti satu nilai pada $n=2m+1 \ge 3$ hanya dapat menggeser $M_n$ paling jauh. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada sampel $n=5$: $(10, 12, 14, 15, 16)$ memiliki $\bar{X}=13{,}4$ dan $M_5=14$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi perbandingan sensitivitas $M_n$ dan $\bar{X}_n$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Ketahanan median terhadap satu pengamatan ekstrem</em>: Jika satu pengamatan digeser menuju tak hingga, rata-rata sampel $\bar{X}_n$ ikut menuju tak hingga, sedangkan</li>
+    <li>Prosedur kerja Bab 10 (D): Tulis batas perubahan maksimum: mengganti satu nilai pada $n=2m+1 \ge 3$ hanya dapat menggeser $M_n$ paling jauh</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira median sama sekali tidak pernah berubah saat satu nilai pencilan ditambahkan; nilai $M_n$ tetap); perhatikan batas (Hanya membandingkan sifat aljabar sensitivitas titik (breakdown point intuitif), bukan teori)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2020,13 +2020,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep evaluasi selang simetris memakai CDF $F_{M_n}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Memeriksa peluang median berada di sekitar titik pusat</em> pada Bab 10: hitung $p = F(\mu + \delta)$, lalu evaluasi $F_{M_n}(\mu + \delta) = P(\mathrm{Bin}(n, p) \ge m+1)$ dan kalikan. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ dengan $n=5$ dan $\delta = 0{,}1$ ($p=0{,}6$): $F_{M_5}(0{,}6) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi evaluasi selang simetris memakai CDF $F_{M_n}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Memeriksa peluang median berada di sekitar titik pusat</em>: Untuk sebaran kontinu simetris terhadap $\mu$, peluang $P(\mu - \delta \le M_n \le \mu + \delta) = F_{M_n}(\mu +</li>
+    <li>Prosedur kerja Bab 10 (E): Hitung $p = F(\mu + \delta)$, lalu evaluasi $F_{M_n}(\mu + \delta) = P(\mathrm{Bin}(n, p) \ge m+1)$ dan kalikan</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa mengurangkan $1$ sesudah mengalikan $F_{M_n}(\mu+\delta)$ dengan $2$); perhatikan batas (Rumus $2F_{M_n}(\mu+\delta)-1$ hanya sah bila sebaran asal simetris di sekitar $\mu$)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2057,13 +2057,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep audit titik tengah $F_{M_n}(\tilde{\mu}) = 0{,}5$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Verifikasi simetri dan normalisasi densitas median</em> pada Bab 10: evaluasi $F_{M_n}(\tilde{\mu})$ pada setiap model sebagai uji bebas-kesalahan. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $\mathrm{Exp}(\lambda)$ di $x=\ln 2/\lambda$ ($F(x)=0{,}5$) dengan $n=3$:.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi audit titik tengah $F_{M_n}(\tilde{\mu}) = 0{,}5$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Verifikasi simetri dan normalisasi densitas median</em>: Untuk sebaran kontinu dengan median populasi $\tilde{\mu}$ ($F(\tilde{\mu}) = 0{,}5$) dan sampel ganjil $n=2m+1$,</li>
+    <li>Prosedur kerja Bab 10 (F): Evaluasi $F_{M_n}(\tilde{\mu})$ pada setiap model sebagai uji bebas-kesalahan</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira $E[M_n] = \tilde{\mu}$ hanya karena $F_{M_n}(\tilde{\mu}) = 0{,}5$; median dan harapan tetap); perhatikan batas (Identitas tepat $0{,}5$ berlaku untuk $n$ ganjil; pada $n$ genap, $M_n$ dapat meleset sedikit)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2103,13 +2103,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep argumen multinomial lima bagian secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Densitas bersama dua statistik urutan $(X_{(i)}, X_{(j)})$</em> pada Bab 11: pastikan menuliskan batas daerah dukung $x \lt y$ secara eksplisit; di luar itu densitas bersama bernilai $0$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $(X_{(1)}, X_{(n)})$ ($i=1, j=n$): $f_{X_{(1)}, X_{(n)}}(x,y) = n(n-1)[F(y)-F(x)]^{n-2}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi argumen multinomial lima bagian dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Densitas bersama dua statistik urutan $(X_{(i)}, X_{(j)})$</em>: Untuk $1 \le i \lt j \le n$ dan $x \lt y$, membagi $n$ pengamatan ke lima wilayah ($i-1$ di bawah $x$, $1$ di</li>
+    <li>Prosedur kerja Bab 11 (A): Pastikan menuliskan batas daerah dukung $x \lt y$ secara eksplisit; di luar itu densitas bersama bernilai $0$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa syarat $x \lt y$ dan mengintegralkan pada persegi $[0,1]^2$ sehingga luas melebihi $1$); perhatikan batas (Tidak menurunkan densitas bersama tiga atau lebih statistik urutan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2140,13 +2140,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penurunan $\mathrm{Cov}(U_{(i)}, U_{(j)})$ untuk $i \le j$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Momen silang dan kovariansi pada $\mathrm{Uniform}(0,1)$</em> pada Bab 11: korelasi: $\rho(U_{(i)}, U_{(j)}) = \sqrt{\frac{i(n-j+1)}{j(n-i+1)}}$ untuk $i \le j$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5, i=1, j=5$: $E[U_{(1)}U_{(5)}] = \frac{1 \cdot 6}{6 \cdot 7} = 1/7$, $\mathrm{Cov}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penurunan $\mathrm{Cov}(U_{(i)}, U_{(j)})$ untuk $i \le j$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Momen silang dan kovariansi pada $\mathrm{Uniform}(0,1)$</em>: Pada $\mathrm{Uniform}(0,1)$ dengan $1 \le i \le j \le n$, hasil integrasi bersama (atau celah Dirichlet) memberi</li>
+    <li>Prosedur kerja Bab 11 (B): Korelasi: $\rho(U_{(i)}, U_{(j)}) = \sqrt{\frac{i(n-j+1)}{j(n-i+1)}}$ untuk $i \le j$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Tertukar indeks $i$ dan $j$ pada pembilang $\mathrm{Cov}$: yang lebih kecil ($i$) berada di depan, dan); perhatikan batas (Rumus tertutup ini spesifik untuk $\mathrm{Uniform}(0,1)$; untuk $\mathrm{Uniform}(a,b)$)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2177,13 +2177,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep sifat Markov urutan statistik secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Sebaran bersyarat $X_{(j)}$ jika $X_{(i)}=x$ diketahui</em> pada Bab 11: tulis $f_{X_{(j)} \mid X_{(i)}}(y \mid x) = \frac{f_{X_{(i)}, X_{(j)}}(x,y)}{f_{X_{(i)}}(x)}$ pada $y \gt x$ dan. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ dengan $n=4$, diketahui $U_{(1)} = 0{,}2$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi sifat Markov urutan statistik dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Sebaran bersyarat $X_{(j)}$ jika $X_{(i)}=x$ diketahui</em>: Untuk sampel i.i.d. kontinu, jika nilai $X_{(i)}=x$ diketahui, maka $n-i$ statistik urutan di atasnya</li>
+    <li>Prosedur kerja Bab 11 (C): Tulis $f_{X_{(j)} \mid X_{(i)}}(y \mid x) = \frac{f_{X_{(i)}, X_{(j)}}(x,y)}{f_{X_{(i)}}(x)}$ pada $y \gt x$ dan</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Tetap mengintegralkan $y$ dari $0$ hingga $1$ alih-alih memulai dari batas bawah $x$); perhatikan batas (Berlaku pada sampel i.i.d. kontinu; nilai $X_{(i+1)}$ hanya bergantung pada $X_{(i)}$, bukan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2214,13 +2214,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep verifikasi konsistensi $\mathrm{Var}(X_{(n)} - X_{(1)})$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Penurunan ulang varian rentang dari kovariansi bersama</em> pada Bab 11: substitusikan $\mathrm{Var}(U_{(1)}) = \mathrm{Var}(U_{(n)}) = \frac{n}{(n+1)^2(n+2)}$ dan $\mathrm{Cov}(U_{(1)},. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=3$: $\mathrm{Var}(U_{(1)}) = 3/80$, $\mathrm{Cov}(U_{(1)}, U_{(3)}) = 1/80 \implies.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi verifikasi konsistensi $\mathrm{Var}(X_{(n)} - X_{(1)})$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Penurunan ulang varian rentang dari kovariansi bersama</em>: Rumus $\mathrm{Var}(R) = \mathrm{Var}(X_{(n)}) + \mathrm{Var}(X_{(1)}) - 2\mathrm{Cov}(X_{(1)}, X_{(n)})$</li>
+    <li>Prosedur kerja Bab 11 (D): Substitusikan $\mathrm{Var}(U_{(1)}) = \mathrm{Var}(U_{(n)}) = \frac{n}{(n+1)^2(n+2)}$ dan $\mathrm{Cov}(U_{(1)},</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Salah memberi tanda $+2\mathrm{Cov}$ alih-alih $-2\mathrm{Cov}$ untuk varian selisih); perhatikan batas (Jangan memakai rumus $R \sim \mathrm{Beta}(n-1, 2)$ pada distribusi non-seragam)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2251,13 +2251,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemeriksaan integrasi balik ke $f_{X_{(i)}}$ dan $f_{X_{(j)}}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Uji marjinal dan normalisasi densitas bersama</em> pada Bab 11: gunakan urutan batas tepat: $\int_x^{\infty} f_{X_{(i)}, X_{(j)}}(x,y)\,dy = f_{X_{(i)}}(x)$ dan $\int_{-\infty}^y. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $U(0,1), n=3, (1,3)$: $f(x,y)=6(y-x)$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemeriksaan integrasi balik ke $f_{X_{(i)}}$ dan $f_{X_{(j)}}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Uji marjinal dan normalisasi densitas bersama</em>: Integrasi densitas bersama $f_{X_{(i)}, X_{(j)}}(x,y)$ terhadap $y \in (x, \infty)$ wajib mengembalikan densitas</li>
+    <li>Prosedur kerja Bab 11 (E): Gunakan urutan batas tepat: $\int_x^{\infty} f_{X_{(i)}, X_{(j)}}(x,y)\,dy = f_{X_{(i)}}(x)$ dan $\int_{-\infty}^y</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menggunakan batas $0$ sampai $1$ bagi kedua peubah sehingga menghasilkan fungsi yang gagal sesuai Bab 5); perhatikan batas (Kesalahan batas integrasi pada daerah segitiga adalah penyebab utama kegagalan uji marjinal)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2297,13 +2297,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep diagnosis kesalahan komplemen ganda secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Tertukar rumus minimum dan maksimum</em> pada Bab 12: tulis kalimat uji cepat di satu titik $p = F(x_0) = 0{,}5$: untuk $n=3$, $F_{\min}(x_0)$ wajib $0{,}8750 \gt. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada soal $n=4$ sensor dengan $F(10)=0{,}2$, mahasiswa yang tertukar melaporkan $P(X_{(1)} \le.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi diagnosis kesalahan komplemen ganda dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Tertukar rumus minimum dan maksimum</em>: Kesalahan paling sering terjadi adalah menuliskan $F_{X_{(1)}}(x) = [F(x)]^n$ atau $F_{X_{(n)}}(x) = 1 -</li>
+    <li>Prosedur kerja Bab 12 (A): Tulis kalimat uji cepat di satu titik $p = F(x_0) = 0{,}5$: untuk $n=3$, $F_{\min}(x_0)$ wajib $0{,}8750 \gt</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menghafal rumus secara visual tanpa mengaitkannya dengan kalimat 'semua di atas $x$' atau 'semua di); perhatikan batas (Hanya membahas kekeliruan konseptual minimum vs maksimum pada sampel i.i.d)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2334,13 +2334,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep perbaikan error perkalian marjinal secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Salah pangkat kumulatif dan menganggap urutan saling bebas</em> pada Bab 12: periksa apakah $x \le y$: untuk $x \le y$, $P(X_{(1)} \gt x, X_{(n)} \le y) = [F(y) - F(x)]^n$, bukan $[1-F(x)]^n. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $U(0,1)$ dengan $n=3$, $x=0{,}3, y=0{,}7$: hasil benar adalah $(0{,}7-0{,}3)^3 = 0{,}0640$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi perbaikan error perkalian marjinal dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Salah pangkat kumulatif dan menganggap urutan saling bebas</em>: Mengalikan $P(X_{(1)} \le x, X_{(n)} \le y) = F_{X_{(1)}}(x) F_{X_{(n)}}(y)$ mengabaikan fakta bahwa statistik</li>
+    <li>Prosedur kerja Bab 12 (B): Periksa apakah $x \le y$: untuk $x \le y$, $P(X_{(1)} \gt x, X_{(n)} \le y) = [F(y) - F(x)]^n$, bukan $[1-F(x)]^n</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menerapkan aturan perkalian $P(A \cap B) = P(A)P(B)$ pada dua peringkat urutan berbeda); perhatikan batas (Kesalahan serupa muncul ketika menghitung $\mathrm{Var}(R)$ dengan menjumlahkan varian tanpa)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2371,13 +2371,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep audit konstanta multinomial pada densitas secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Lupa mengalikan koefisien banyak susunan</em> pada Bab 12: hitung selalu jumlah pangkat + koefisien lewat uji substitusi $u = F(x)$ pada $(0,1)$ untuk memastikan luas total. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5, k=3$: menulis $[F(x)]^2[1-F(x)]^2 f(x)$ tanpa koefisien $\frac{5!}{2!2!} = 30$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi audit konstanta multinomial pada densitas dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Lupa mengalikan koefisien banyak susunan</em>: Pada perhitungan $f_{X_{(k)}}(x)$ maupun $f_{X_{(i)}, X_{(j)}}(x,y)$, melupakan koefisien multinomial menghasilkan</li>
+    <li>Prosedur kerja Bab 12 (C): Hitung selalu jumlah pangkat + koefisien lewat uji substitusi $u = F(x)$ pada $(0,1)$ untuk memastikan luas total</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira koefisien hanya bernilai $n$ untuk semua $k$ seperti pada kasus minimum dan maksimum); perhatikan batas (Tidak mencakup kasus khusus berurutan diskrit dengan peluang ikatan positif)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2408,13 +2408,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep alur audit mandiri cepat secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Protokol perbaikan tiga langkah sebelum mengumpulkan jawaban</em> pada Bab 12: jalankan berurutan: (1) uji domain dan urutan CDF $F_{X_{(1)}} \ge F_{X_{(k)}} \ge F_{X_{(n)}}$; (2) uji. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: jika pada $U(0,1), n=5$ seseorang memperoleh $E[U_{(1)}]=0{,}2, E[U_{(5)}]=0{,}9$, uji simetri.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi alur audit mandiri cepat dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Protokol perbaikan tiga langkah sebelum mengumpulkan jawaban</em>: Protokol perbaikan sistematis menangkap $95\%$ kesalahan umum pada statistik urutan sebelum jawaban akhir</li>
+    <li>Prosedur kerja Bab 12 (D): Jalankan berurutan: (1) uji domain dan urutan CDF $F_{X_{(1)}} \ge F_{X_{(k)}} \ge F_{X_{(n)}}$; (2) uji</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Melompati pemeriksaan kewajaran saat waktu ujian sempit sehingga kesalahan tanda lolos); perhatikan batas (Merupakan daftar periksa verifikasi cepat, bukan pengganti pembuktian formal)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2445,13 +2445,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep log diagnostik untuk persiapan produksi dan latihan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Mencatat katalog kesalahan pribadi dan pola pemicunya</em> pada Bab 12: gunakan tabel log 4 kolom: Subbab/Soal, Jenis Galat (Konsep/Aljabar/Aritmetika), Gejala yang Terlihat, Aturan. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: contoh entri log: Soal Rentang Seragam (Bab 9.B / Bab 11.D) — Jenis: Konsep — Gejala:.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi log diagnostik untuk persiapan produksi dan latihan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Mencatat katalog kesalahan pribadi dan pola pemicunya</em>: Mencatat kesalahan yang pernah terjadi beserta koreksinya membantu memisahkan galat konsep (misal tertukar rumus)</li>
+    <li>Prosedur kerja Bab 12 (E): Gunakan tabel log 4 kolom: Subbab/Soal, Jenis Galat (Konsep/Aljabar/Aritmetika), Gejala yang Terlihat, Aturan</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Hanya menulis ulang jawaban benar tanpa mencatat mengapa jawaban awal salah); perhatikan batas (Format pencatatan bersifat fleksibel sesuai kebutuhan belajar pembaca)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2461,7 +2461,7 @@
   <p>Gunakan tabel log 4 kolom: Subbab/Soal, Jenis Galat (Konsep/Aljabar/Aritmetika), Gejala yang Terlihat, Aturan Pencegah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh entri log: Soal $H$ vs $U$ — Jenis: Konsep — Gejala: $\mathrm{Var}(R) \gt \mathrm{Var}(U_{(1)}) + \mathrm{Var}(U_{(n)})$ — Pencegah: cek tanda $-2\mathrm{Cov}$. Latihan: isi dua entri log dari latihan Bab 2–11 Anda sendiri.</p>
+  <p>Contoh entri log: Soal Rentang Seragam (Bab 9.B / Bab 11.D) — Jenis: Konsep — Gejala: $\mathrm{Var}(R) \gt \mathrm{Var}(U_{(1)}) + \mathrm{Var}(U_{(n)})$ — Pencegah: cek tanda $-2\mathrm{Cov}$. Latihan: isi dua entri log dari latihan Bab 2–11 Anda sendiri.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Format pencatatan bersifat fleksibel sesuai kebutuhan belajar pembaca.</p>
@@ -2491,13 +2491,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan minimum dan maksimum $\mathrm{Uniform}(0,1)$ dan $\mathrm{Uniform}(a,b)$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Soal terukur pada sebaran seragam</em> pada Bab 13: gunakan $F_{X_{(1)}}(x)=1-(1-u)^n$, $F_{X_{(n)}}(x)=u^n$ dengan $u=(x-a)/(b-a)$, serta $E[X_{(k)}]=a+(b-a)k/(n+1)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: soal: $X_1,\dots,X_4 \stackrel{\text{i.i.d.}}{\sim} \mathrm{Uniform}(0,10)$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan minimum dan maksimum $\mathrm{Uniform}(0,1)$ dan $\mathrm{Uniform}(a,b)$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Soal terukur pada sebaran seragam</em>: Paket latihan ini menguji perhitungan CDF, peluang selang, dan momen ekstrem pada sampel seragam berukuran kecil</li>
+    <li>Prosedur kerja Bab 13 (A): Gunakan $F_{X_{(1)}}(x)=1-(1-u)^n$, $F_{X_{(n)}}(x)=u^n$ dengan $u=(x-a)/(b-a)$, serta $E[X_{(k)}]=a+(b-a)k/(n+1)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa menormalkan $x$ ke $u=(x-a)/(b-a)$ sebelum memangkatkan $n$); perhatikan batas (Tidak mencakup kasus batas acak atau tak diketahui (ranah inferensi statistika))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2528,13 +2528,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan umur seri dan paralel $\mathrm{Exp}(\lambda)$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Soal terukur pada sebaran eksponensial</em> pada Bab 13: seri: $X_{(1)} \sim \mathrm{Exp}(n\lambda)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: soal: $3$ baterai i.i.d. berumur $\mathrm{Exp}(\lambda=0{,}1\text{/jam})$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan umur seri dan paralel $\mathrm{Exp}(\lambda)$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Soal terukur pada sebaran eksponensial</em>: Latihan ini memantapkan konversi waktu ke laju $\lambda$ dan pemilihan rumus seri vs paralel</li>
+    <li>Prosedur kerja Bab 13 (B): Seri: $X_{(1)} \sim \mathrm{Exp}(n\lambda)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menggunakan rumus paralel untuk sistem seri atau memakai $n/\lambda$ untuk $E[X_{(n)}]$); perhatikan batas (Semua baterai dianggap bekerja aktif sejak $t=0$ (active redundancy, bukan cold standby))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2565,13 +2565,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan umum di luar Seragam dan Eksponensial secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Soal campuran dengan PDF polinomial dan kuantil</em> pada Bab 13: langkah wajib: (1) turunkan $F(x)$; (2) tulis $F_{X_{(1)}}(x)$ dan $F_{X_{(n)}}(x)$; (3) hitung peluang dan cek. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: soal: $f(x)=2x$ pada $(0,1)$, maka $F(x)=x^2$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan umum di luar Seragam dan Eksponensial dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Soal campuran dengan PDF polinomial dan kuantil</em>: Menguji kemampuan pembaca memakai rumus umum $F_{X_{(1)}}$ dan $F_{X_{(n)}}$ pada fungsi densitas baru seperti</li>
+    <li>Prosedur kerja Bab 13 (C): Langkah wajib: (1) turunkan $F(x)$; (2) tulis $F_{X_{(1)}}(x)$ dan $F_{X_{(n)}}(x)$; (3) hitung peluang dan cek</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengintegralkan $f(x)=2x$ dengan salah menjadi $x^2/2$ dan lupa faktor $2$); perhatikan batas (PDF selalu dinyatakan eksplisit dengan domain terbatas agar integrasi tetap ringkas)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2602,13 +2602,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep rubrik koreksi langkah demi langkah secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Pembahasan terstruktur dan cek silang jawaban</em> pada Bab 13: format 4 baris per soal: (1) Model dan parameter; (2) Peristiwa dan rumus CDF; (3) Substitusi numerik 4 desimal;. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: verifikasi Subbab A: $0 \lt 0{,}5904 \lt 1$ dan $E[R]=6$ sesuai $(3/5)\times 10$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi rubrik koreksi langkah demi langkah dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Pembahasan terstruktur dan cek silang jawaban</em>: Menunjukkan format penyelesaian standar agar pembaca dapat menilai pekerjaannya sendiri secara objektif dari</li>
+    <li>Prosedur kerja Bab 13 (D): Format 4 baris per soal: (1) Model dan parameter; (2) Peristiwa dan rumus CDF; (3) Substitusi numerik 4 desimal;</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menulis hanya angka akhir tanpa menampilkan persamaan CDF dan substitusi awal); perhatikan batas (Menekankan ketepatan penalaran dan angka, bukan variasi gaya penulisan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2639,13 +2639,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan pemodelan blok keandalan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Merancang soal variasi untuk sistem paralel-seri sederhana</em> pada Bab 13: hitung dulu reliabilitas satu jalur seri $R_{\text{jalur}}(t) = [1-F(t)]^2$, lalu terapkan rumus paralel pada dua. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: jika tiap komponen memiliki $F(t)=0{,}2$ ($S=0{,}8$): reliabilitas tiap jalur seri $= 0{,}8^2.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan pemodelan blok keandalan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Merancang soal variasi untuk sistem paralel-seri sederhana</em>: Sistem gabungan dua jalur paralel yang masing-masing terdiri dari dua komponen seri menguji pemakaian rumus</li>
+    <li>Prosedur kerja Bab 13 (E): Hitung dulu reliabilitas satu jalur seri $R_{\text{jalur}}(t) = [1-F(t)]^2$, lalu terapkan rumus paralel pada dua</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menukar urutan evaluasi seri-paralel tanpa mengikuti struktur topologi blok); perhatikan batas (Tidak membahas jaringan graf umum atau teknik cut-set lanjutan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2676,13 +2676,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemeriksaan urutan CDF pada nilai uji bersama secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Audit kumulatif seluruh jawaban Bab 13</em> pada Bab 13: bandingkan nilai $F_{X_{(1)}}(t)$, $F(t)$, dan $F_{X_{(n)}}(t)$ pada satu titik $t$ yang sama dari masing-masing. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada soal Subbab B di $t=10$ ($F(10)=0{,}6321$): $F_{X_{(1)}}(10) = 1-e^{-3} = 0{,}9502 \gt.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemeriksaan urutan CDF pada nilai uji bersama dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Audit kumulatif seluruh jawaban Bab 13</em>: Memastikan seluruh jawaban numerik pada latihan minimum dan maksimum lulus uji batas $0 \le F \le 1$ dan urutan</li>
+    <li>Prosedur kerja Bab 13 (F): Bandingkan nilai $F_{X_{(1)}}(t)$, $F(t)$, dan $F_{X_{(n)}}(t)$ pada satu titik $t$ yang sama dari masing-masing</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mencampurkan nilai $t$ yang berbeda saat membandingkan $F_{\min}$ dan $F_{\max}$); perhatikan batas (Uji berlaku bagi semua distribusi kontinu i.i.d)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2722,13 +2722,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep perhitungan penuh $X_{(2)}$ untuk $n=3$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Soal urutan kedua dari tiga pengamatan</em> pada Bab 14: gunakan $F_{X_{(2)}}(x) = 3[F(x)]^2 - 2[F(x)]^3$ dan $f_{X_{(2)}}(x) = 6F(x)[1-F(x)]f(x)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: soal: $X_1, X_2, X_3 \stackrel{\text{i.i.d.}}{\sim} \mathrm{Uniform}(0,1)$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi perhitungan penuh $X_{(2)}$ untuk $n=3$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Soal urutan kedua dari tiga pengamatan</em>: Sampel $n=3$ dengan target $X_{(2)}$ merupakan kasus paling ringkas dari urutan interior (sekaligus median contoh)</li>
+    <li>Prosedur kerja Bab 14 (A): Gunakan $F_{X_{(2)}}(x) = 3[F(x)]^2 - 2[F(x)]^3$ dan $f_{X_{(2)}}(x) = 6F(x)[1-F(x)]f(x)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa bahwa $3p^2 - 2p^3$ berasal dari $\binom{3}{2}p^2(1-p) + p^3 = 3p^2 - 3p^3 + p^3$); perhatikan batas (Tidak membahas sampel tak bebas)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2759,13 +2759,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep evaluasi CDF Binomial dan momen $X_{(3)}$ pada $n=5$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Soal urutan ketiga dari lima pengamatan</em> pada Bab 14: $F_{X_{(3)}}(x) = \sum_{j=3}^5 \binom{5}{j} [F(x)]^j [1-F(x)]^{5-j}$ dan $f_{X_{(3)}}(x) = 30 [F(x)]^2 [1-F(x)]^2. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: soal: pada $n=5$, hitung $F_{X_{(3)}}(x)$ bila $F(x)=0{,}4$ ($0{,}3174$) dan bila $F(x)=0{,}6$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi evaluasi CDF Binomial dan momen $X_{(3)}$ pada $n=5$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Soal urutan ketiga dari lima pengamatan</em>: Menguji kelancaran menjumlahkan ekor Binomial tiga suku serta mengenali parameter $\mathrm{Beta}(3,3)$ pada seragam</li>
+    <li>Prosedur kerja Bab 14 (B): $F_{X_{(3)}}(x) = \sum_{j=3}^5 \binom{5}{j} [F(x)]^j [1-F(x)]^{5-j}$ dan $f_{X_{(3)}}(x) = 30 [F(x)]^2 [1-F(x)]^2</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menghitung $\binom{5}{3}$ sebagai $6$ alih-alih $10$); perhatikan batas (Jika $n$ lebih besar dari $10$, disarankan memakai pendekatan Normal atau perangkat lunak (di)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2796,13 +2796,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penerjemahan cerita ke indeks peringkat tepat secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Soal campuran urutan ke-$k$ pada sistem $k$-dari-$n$</em> pada Bab 14: terjemahkan dulu ke jumlah kegagalan yang menghentikan sistem: $k = n - m + 1$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: soal: sistem $2$-dari-$4$ (butuh minimal $2$ dari $4$ unit hidup) gagal saat unit ke-$3$ gagal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penerjemahan cerita ke indeks peringkat tepat dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Soal campuran urutan ke-$k$ pada sistem $k$-dari-$n$</em>: Menguji kemampuan menerjemahkan kalimat 'sistem tetap beroperasi selama minimal $m$ dari $n$ unit hidup' ke peubah</li>
+    <li>Prosedur kerja Bab 14 (C): Terjemahkan dulu ke jumlah kegagalan yang menghentikan sistem: $k = n - m + 1$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Langsung memakai $k=m$ (misal $k=2$) pada sistem $2$-dari-$4$ tanpa mengonversi ke jumlah kegagalan); perhatikan batas (Mengasumsikan tidak ada pemeliharaan ulang selama misi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2833,13 +2833,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep verifikasi numerik atas jawaban A–C secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Pembahasan lengkap dan pengecekan simetri komplemen</em> pada Bab 14: cek identitas: $P(\mathrm{Bin}(n, p) \ge k) + P(\mathrm{Bin}(n, 1-p) \ge n-k+1) = 1$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: dari Subbab B: $P(\mathrm{Bin}(5;0{,}4)\ge 3) + P(\mathrm{Bin}(5;0{,}6)\ge 3) = 0{,}3174 +.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi verifikasi numerik atas jawaban A–C dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Pembahasan lengkap dan pengecekan simetri komplemen</em>: Pembahasan menyoroti bagaimana dua pendekatan (Binomial vs Beta) harus memberi hasil identik sampai empat desimal</li>
+    <li>Prosedur kerja Bab 14 (D): Cek identitas: $P(\mathrm{Bin}(n, p) \ge k) + P(\mathrm{Bin}(n, 1-p) \ge n-k+1) = 1$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengabaikan perbedaan pembulatan 1 digit terakhir saat menjumlahkan peluang); perhatikan batas (Penyimpangan lebih dari $0{,}0002$ mengindikasikan kesalahan aritmetika, bukan pembulatan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2870,13 +2870,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep cek posisi $F_{X_{(k)}}$ di antara $F_{X_{(1)}}$ dan $F_{X_{(n)}}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Audit kumulatif peringkat tengah terhadap minimum dan maksimum</em> pada Bab 14: tulis dan periksa ketaksamaan: $F_{X_{(n)}}(x) \le F_{X_{(k)}}(x) \le F_{X_{(1)}}(x)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=4, p=0{,}3$: $F_{X_{(4)}}=0{,}0081 \lt F_{X_{(3)}}=0{,}0837 \lt F_{X_{(2)}}=0{,}3483.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi cek posisi $F_{X_{(k)}}$ di antara $F_{X_{(1)}}$ dan $F_{X_{(n)}}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Audit kumulatif peringkat tengah terhadap minimum dan maksimum</em>: Untuk setiap soal urutan ke-$k$ ($1 \lt k \lt n$), nilai CDF-nya wajib terjepit ketat di antara CDF minimum dan</li>
+    <li>Prosedur kerja Bab 14 (E): Tulis dan periksa ketaksamaan: $F_{X_{(n)}}(x) \le F_{X_{(k)}}(x) \le F_{X_{(1)}}(x)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Salah menuliskan urutan dari terkecil ke terbesar sehingga memicu kebingungan tanda); perhatikan batas (Selalu terpenuhi tanpa syarat bentuk distribusi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2916,13 +2916,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep identifikasi asumsi i.i.d. dan satuan waktu secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Membaca data lima sensor dalam rangkaian seri</em> pada Bab 15: ekstrak parameter: $n=5$, $\mu = 50$ jam $\implies \lambda = 1/50 = 0{,}02\text{/jam}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: jika satuan berubah ke menit, $\mu=3000$ menit dan $\lambda = 1/3000\text{/menit}$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi identifikasi asumsi i.i.d. dan satuan waktu dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Membaca data lima sensor dalam rangkaian seri</em>: Sebuah alat ukur lapangan menggunakan $n=5$ sensor identik yang dipasang seri (alat berhenti begitu satu sensor</li>
+    <li>Prosedur kerja Bab 15 (A): Ekstrak parameter: $n=5$, $\mu = 50$ jam $\implies \lambda = 1/50 = 0{,}02\text{/jam}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menggunakan $\lambda = 50$ alih-alih $\lambda = 1/50 = 0{,}02$); perhatikan batas (Mengabaikan mode gagal akibat lonjakan listrik bersama (common-cause failure))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2953,13 +2953,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penurunan laju gagal total sistem seri secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menyusun model sebaran umur terpendek $X_{(1)}$</em> pada Bab 15: cDF: $F_{X_{(1)}}(t) = 1 - e^{-0{,}10t}$ untuk $t \ge 0$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: rata-rata umur sistem turun drastis dari $50$ jam menjadi $1/0{,}10 = 10$ jam dengan simpangan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penurunan laju gagal total sistem seri dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menyusun model sebaran umur terpendek $X_{(1)}$</em>: Karena alat gagal pada kegagalan pertama $X_{(1)} = \min(X_1,\dots,X_5)$, model yang sah adalah $X_{(1)} \sim</li>
+    <li>Prosedur kerja Bab 15 (B): CDF: $F_{X_{(1)}}(t) = 1 - e^{-0{,}10t}$ untuk $t \ge 0$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira sistem seri berumur rata-rata sama dengan rata-rata satu komponen ($50$ jam)); perhatikan batas (Jika satu sensor bertipe berbeda dengan laju $\lambda_b$, laju total menjadi $4\lambda +)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2990,13 +2990,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep evaluasi risiko kegagalan sebelum batas waktu $t$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menghitung peluang gagal dini dan masa garansi</em> pada Bab 15: hitung peluang di $t=5$ jam, $t=10$ jam, dan tentukan batas waktu maksimum agar peluang gagal $\le 10\%$: $1 -. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: hasil: $P(X_{(1)} \le 5) = 1 - e^{-0{,}5} = 0{,}3935$ ($39{,}35\%$); $P(X_{(1)} \gt 10) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi evaluasi risiko kegagalan sebelum batas waktu $t$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menghitung peluang gagal dini dan masa garansi</em>: Peluang klaim garansi adalah $P(X_{(1)} \le t_{\text{garansi}}) = 1 - e^{-0{,}10 t_{\text{garansi}}}$, sedangkan</li>
+    <li>Prosedur kerja Bab 15 (C): Hitung peluang di $t=5$ jam, $t=10$ jam, dan tentukan batas waktu maksimum agar peluang gagal $\le 10\%$: $1 -</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menganggap peluang gagal pada rata-rata ($t=10$ jam) adalah $50\%$; sebenarnya $1-e^{-1} = 63{,}21\%$!); perhatikan batas (Analisis biaya penggantian berada di luar cakupan buku ini)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3027,13 +3027,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep penerjemahan angka peluang ke jadwal inspeksi secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menyimpulkan rekomendasi teknis dari hasil hitung</em> pada Bab 15: bandingkan target keandalan dengan dua opsi desain: (1) perpendek jadwal ganti; (2) perbaiki mutu sensor. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: jika ingin $P(X_{(1)} \gt 10) \ge 0{,}90$, maka $e^{-5\lambda \cdot 10} \ge 0{,}90 \implies.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi penerjemahan angka peluang ke jadwal inspeksi dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menyimpulkan rekomendasi teknis dari hasil hitung</em>: Angka $t_{0{,}10} = 1{,}05$ jam dan $P(X_{(1)} \le 5) = 39{,}35\%$ menunjukkan bahwa jadwal perawatan atau garansi</li>
+    <li>Prosedur kerja Bab 15 (D): Bandingkan target keandalan dengan dua opsi desain: (1) perpendek jadwal ganti; (2) perbaiki mutu sensor</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menyatakan sistem aman 10 jam hanya karena $E[X_{(1)}] = 10$ jam); perhatikan batas (Hanya mengevaluasi sisi probabilistik; keputusan akhir mempertimbangkan harga komponen)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3064,13 +3064,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep dokumentasi siap rujuk untuk laporan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Mencatat ringkasan angka dan asumsi model</em> pada Bab 15: catat satu baris ringkas: $n$, distribusi komponen, $\lambda_{\min}$, $E[X_{(1)}]$, median, $t_{0{,}10}$, serta. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: ringkasan: $n=5$ seri, $\mathrm{Exp}(0{,}02\text{/jam})$, $\lambda_{\min}=0{,}10\text{/jam}$,.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi dokumentasi siap rujuk untuk laporan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Mencatat ringkasan angka dan asumsi model</em>: Catatan akhir menyimpan seluruh parameter, hasil eksak, dan peringatan asumsi agar tim dapat mereproduksi atau</li>
+    <li>Prosedur kerja Bab 15 (E): Catat satu baris ringkas: $n$, distribusi komponen, $\lambda_{\min}$, $E[X_{(1)}]$, median, $t_{0{,}10}$, serta</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Lupa mencatat asumsi kebebasan komponen sehingga pengguna laporan mengira rumus tahan terhadap lonjakan); perhatikan batas (Format pencatatan tidak menggantikan laporan lengkap seperti pada Bab 18)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3110,13 +3110,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep analisis sensitivitas umur minimum terhadap $n$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Pembanding cepat antara sistem $n=2, 5, 10$ seri</em> pada Bab 16: untuk $\mathrm{Exp}(\lambda)$: $E[X_{(1)}] = \frac{1}{n\lambda}$ dan $t_{0{,}10} = \frac{-\ln 0{,}9}{n\lambda}. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: dengan $\mu=50$ jam ($\lambda=0{,}02$): $n=2 \implies E=25$ jam, $t_{0{,}10}=2{,}63$ jam; $n=5.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi analisis sensitivitas umur minimum terhadap $n$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Pembanding cepat antara sistem $n=2, 5, 10$ seri</em>: Membandingkan beberapa ukuran rangkaian $n$ membantu membangun intuisi seberapa tajam penurunan umur terpendek</li>
+    <li>Prosedur kerja Bab 16 (A): Untuk $\mathrm{Exp}(\lambda)$: $E[X_{(1)}] = \frac{1}{n\lambda}$ dan $t_{0{,}10} = \frac{-\ln 0{,}9}{n\lambda}</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengira umur turun hanya sebanding dengan $1/\sqrt{n}$); perhatikan batas (Berlaku pada keluarga eksponensial; pada distribusi Weibull dengan parameter bentuk $\beta \gt)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3147,13 +3147,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep uji cepat tanpa kalkulator secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Memeriksa kewajaran taksiran lewat batas atas $E[X_{(1)}] \le E[X]$</em> pada Bab 16: periksa tiga pagar pengaman: (1) $0 \le E[X_{(1)}] \le E[X]$; (2) $E[X_{(1)}]$ menurun saat $n$ naik; (3) rasio. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=5, \lambda=0{,}02$: $10/6{,}93 = 1{,}4430 \approx 1{,}4427$ (lulus!).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi uji cepat tanpa kalkulator dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Memeriksa kewajaran taksiran lewat batas atas $E[X_{(1)}] \le E[X]$</em>: Untuk distribusi apa pun, taksiran umur terpendek tidak boleh melebihi rata-rata satu komponen, dan untuk $n$</li>
+    <li>Prosedur kerja Bab 16 (B): Periksa tiga pagar pengaman: (1) $0 \le E[X_{(1)}] \le E[X]$; (2) $E[X_{(1)}]$ menurun saat $n$ naik; (3) rasio</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menerima keluaran simulasi atau kalkulator tanpa mengecek rasio rata-rata terhadap median); perhatikan batas (Rasio $1{,}4427$ hanya berlaku untuk eksponensial, tidak untuk seragam atau normal)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3184,13 +3184,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep rumus cepat $1 - e^{-n\lambda t} \approx n\lambda t$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menaksir $P(X_{(1)} \le t)$ dengan aproksimasi linear saat $t$ kecil</em> pada Bab 16: gunakan batas galat: aproksimasi $n\lambda t$ selalu sedikit lebih besar (conservative / overestimate) daripada. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=5, \lambda=0{,}02, t=0{,}5$ jam: $n\lambda t = 0{,}0500$, nilai eksak $1 - e^{-0{,}05}.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi rumus cepat $1 - e^{-n\lambda t} \approx n\lambda t$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menaksir $P(X_{(1)} \le t)$ dengan aproksimasi linear saat $t$ kecil</em>: Ketika produk $n\lambda t \ll 1$ (misal $\le 0{,}1$), deret Taylor orde pertama memberi taksiran sangat rapat:</li>
+    <li>Prosedur kerja Bab 16 (C): Gunakan batas galat: aproksimasi $n\lambda t$ selalu sedikit lebih besar (conservative / overestimate) daripada</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menggunakan aproksimasi $n\lambda t$ hingga menghasilkan peluang lebih dari $1$ saat $t$ besar); perhatikan batas (Jangan pernah memakai aproksimasi linear saat $n\lambda t \gt 0{,}15$)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3221,13 +3221,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pengaruh bentuk ekor kiri terhadap $X_{(1)}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Membandingkan taksiran umur terpendek Seragam vs Eksponensial</em> pada Bab 16: samakan rata-rata komponen $\mu=1$: bandingkan $\mathrm{Exp}(1)$ dengan $\mathrm{Uniform}(0,2)$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=1$: keduanya $1{,}00$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pengaruh bentuk ekor kiri terhadap $X_{(1)}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Membandingkan taksiran umur terpendek Seragam vs Eksponensial</em>: Meskipun memiliki rata-rata tunggal sama, distribusi dengan massa di dekat nol (Eksponensial) dan distribusi rata</li>
+    <li>Prosedur kerja Bab 16 (D): Samakan rata-rata komponen $\mu=1$: bandingkan $\mathrm{Exp}(1)$ dengan $\mathrm{Uniform}(0,2)$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menganggap hanya rata-rata tunggal yang menentukan umur sistem seri); perhatikan batas (Untuk $\mathrm{Uniform}(a, b)$ dengan $a \gt 0$, umur minimum bahkan tidak pernah turun di)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3258,13 +3258,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep latihan melaporkan selang prediksi bagi $X_{(1)}$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menyusun rentang aman taksiran berbasis kuantil 10% dan 90%</em> pada Bab 16: pada $\mathrm{Exp}(n\lambda)$: $t_{0{,}10} = \frac{-\ln 0{,}90}{n\lambda}$ dan $t_{0{,}90} = \frac{-\ln. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $n=5, \lambda=0{,}02$ ($\lambda_{\min}=0{,}10$): $t_{0{,}10} = 1{,}05$ jam dan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi latihan melaporkan selang prediksi bagi $X_{(1)}$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menyusun rentang aman taksiran berbasis kuantil 10% dan 90%</em>: Alih-alih memberikan satu angka titik $E[X_{(1)}]$, pelaporan rentang $[t_{0{,}10}, t_{0{,}90}]$ memberi gambaran</li>
+    <li>Prosedur kerja Bab 16 (E): Pada $\mathrm{Exp}(n\lambda)$: $t_{0{,}10} = \frac{-\ln 0{,}90}{n\lambda}$ dan $t_{0{,}90} = \frac{-\ln</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Melaporkan $E[X_{(1)}] \pm \mathrm{SD}$ pada eksponensial sehingga batas bawah menjadi $10 - 10 = 0$); perhatikan batas (Rentang prediksi ini mengasumsikan parameter $\lambda$ diketahui pasti tanpa galat estimasi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3295,13 +3295,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep audit tabel sensitivitas terhadap nilai eksak secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Verifikasi kumulatif peluang pada seluruh angka pembanding</em> pada Bab 16: cek: (1) $t_{0{,}10} \lt t_{0{,}50} \lt E[X_{(1)}] \lt t_{0{,}90}$; (2) aproksimasi linear $\ge$ nilai eksak; (3). Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada $n=5, \lambda=0{,}02$: $1{,}05 \lt 6{,}93 \lt 10{,}00 \lt 23{,}03$ (lulus!).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi audit tabel sensitivitas terhadap nilai eksak dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Verifikasi kumulatif peluang pada seluruh angka pembanding</em>: Memastikan setiap baris perbandingan (nilai eksak, aproksimasi linear, kuantil) konsisten dan tidak melanggar</li>
+    <li>Prosedur kerja Bab 16 (F): Cek: (1) $t_{0{,}10} \lt t_{0{,}50} \lt E[X_{(1)}] \lt t_{0{,}90}$; (2) aproksimasi linear $\ge$ nilai eksak; (3)</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Melewatkan perbandingan $t_{0{,}50}$ dan $E[X_{(1)}]$ sehingga tak sadar salah memakai $\ln 2$); perhatikan batas (Audit ini fokus pada konsistensi internal sebelum merangkum semuanya dalam tabel Bab 17)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3341,13 +3341,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep struktur kolom referensi cepat secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Kolom identitas peringkat dan syarat distribusi</em> pada Bab 17: definisikan 3 kolom kunci pertama: (1) Statistik/Urutan ($X_{(1)}, X_{(n)}, X_{(k)}, M_n, R, (X_{(i)}, X_{(j)})$);. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: contoh baris pertama: $X_{(1)}$ (Minimum) | i.i.d. kontinu, $n \ge 1$ | $1 - [1-F(x)]^n$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi struktur kolom referensi cepat dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Kolom identitas peringkat dan syarat distribusi</em>: Tabel rangkuman statistik urutan menyatukan seluruh rumus inti dari Bab 2–11 agar mudah dirujuk tanpa</li>
+    <li>Prosedur kerja Bab 17 (A): Definisikan 3 kolom kunci pertama: (1) Statistik/Urutan ($X_{(1)}, X_{(n)}, X_{(k)}, M_n, R, (X_{(i)}, X_{(j)})$);</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Tidak mencantumkan syarat domain ($x \lt y$ atau $r \ge 0$) pada tabel rumus); perhatikan batas (Hanya memuat rumus eksak tertutup untuk sampel i.i.d. kontinu)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3378,13 +3378,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep kelengkapan kolom momen untuk Uniform dan Eksponensial secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Kolom densitas, harapan, dan varian utama</em> pada Bab 17: tambahkan 3 kolom berikut: (4) Densitas $f(\cdot)$; (5) Harapan khusus $\mathrm{Uniform}(0,1)$ dan. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: baris $U_{(k)}$: $f = \mathrm{Beta}(k, n-k+1)$, $E = \frac{k}{n+1}$, $\mathrm{Var} =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi kelengkapan kolom momen untuk Uniform dan Eksponensial dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Kolom densitas, harapan, dan varian utama</em>: Menyandingkan rumus umum dengan dua kasus acuan (Uniform dan Eksponensial) memperlihatkan dengan jelas kapan rumus</li>
+    <li>Prosedur kerja Bab 17 (B): Tambahkan 3 kolom berikut: (4) Densitas $f(\cdot)$; (5) Harapan khusus $\mathrm{Uniform}(0,1)$ dan</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mencampuradukkan rumus $\mathrm{Uniform}(0,1)$ dengan $\mathrm{Uniform}(a,b)$ tanpa tanda skala $(b-a)$); perhatikan batas (Momen umum sebaran Normal atau lainnya tidak memiliki bentuk aljabar sederhana untuk $n$ umum)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3415,13 +3415,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep rekam angka terverifikasi untuk $\mathrm{Uniform}(0,1)$ dan $\mathrm{Exp}(0{,}5)$ secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Contoh pengisian penuh tabel numerik $n=4$</em> pada Bab 17: isi empat baris $k=1,2,3,4$ dan baris total $\sum E[X_{(k)}]$ serta baris rentang $R=X_{(4)}-X_{(1)}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: untuk $\mathrm{Uniform}(0,1), n=4$: $E = (0{,}20;\, 0{,}40;\, 0{,}60;\, 0{,}80)$ (jumlah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi rekam angka terverifikasi untuk $\mathrm{Uniform}(0,1)$ dan $\mathrm{Exp}(0{,}5)$ dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Contoh pengisian penuh tabel numerik $n=4$</em>: Mengisi tabel untuk satu ukuran sampel acuan ($n=4$) memungkinkan pembaca melihat langsung pola kenaikan harapan</li>
+    <li>Prosedur kerja Bab 17 (C): Isi empat baris $k=1,2,3,4$ dan baris total $\sum E[X_{(k)}]$ serta baris rentang $R=X_{(4)}-X_{(1)}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menyalin nilai $\mathrm{Var}(U_{(k)})$ ke kolom $\mathrm{Exp}(0{,}5)$ atau lupa mengalikan faktor); perhatikan batas (Angka dibulatkan 4 desimal; selisih $0{,}0001$ pada jumlah adalah pembulatan semata)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3452,13 +3452,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep audit tiga identitas silang pada tabel penuh secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Memeriksa konsistensi baris dan kolom tabel</em> pada Bab 17: verifikasi: (1) $\sum_{k=1}^n E[X_{(k)}] = n E[X]$; (2) $E[X_{(1)}] \lt \dots \lt E[X_{(n)}]$; (3) $E[R] =. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: pada tabel $\mathrm{Exp}(0{,}5), n=4$: jumlah $8{,}0001 \approx 4 \times 2 = 8{,}0000$; urutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi audit tiga identitas silang pada tabel penuh dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Memeriksa konsistensi baris dan kolom tabel</em>: Setiap tabel momen statistik urutan yang selesai diisi harus lulus tiga uji: konservasi jumlah harapan,</li>
+    <li>Prosedur kerja Bab 17 (D): Verifikasi: (1) $\sum_{k=1}^n E[X_{(k)}] = n E[X]$; (2) $E[X_{(1)}] \lt \dots \lt E[X_{(n)}]$; (3) $E[R] =</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengabaikan uji jumlah baris karena merasa rumus tiap sel sudah benar); perhatikan batas (Uji pengurangan varian hanya sah untuk Eksponensial, bukan untuk Seragam)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3489,13 +3489,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pengecekan terakhir sebelum dipakai di Bab 18 secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Verifikasi rumus CDF seluruh baris tabel pada titik uji</em> pada Bab 17: substitusi $F(x_0)=0{,}5$ dan $n=4$: $F_{(1)}=0{,}9375$, $F_{(2)}=0{,}6875$, $F_{(3)}=0{,}3125$, $F_{(4)}=0{,}0625$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: cek simetri: $0{,}9375+0{,}0625=1{,}0000$ dan $0{,}6875+0{,}3125=1{,}0000$.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pengecekan terakhir sebelum dipakai di Bab 18 dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Verifikasi rumus CDF seluruh baris tabel pada titik uji</em>: Uji numerik seluruh rumus CDF di tabel referensi pada satu titik $F(x_0)=0{,}5$ menjamin tidak ada kesalahan</li>
+    <li>Prosedur kerja Bab 17 (E): Substitusi $F(x_0)=0{,}5$ dan $n=4$: $F_{(1)}=0{,}9375$, $F_{(2)}=0{,}6875$, $F_{(3)}=0{,}3125$, $F_{(4)}=0{,}0625$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menutup buku dengan tabel ringkasan yang belum pernah diuji numerik); perhatikan batas (Berlaku untuk semua $F$ kontinu pada median populasi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3535,13 +3535,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep perumusan model waktu selesai batch layanan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Membaca data lima loket pemrosesan paralel</em> pada Bab 18: identifikasi: peubah pertama selesai $X_{(1)}$ (meja pertama kosong) dan peubah terakhir selesai $X_{(5)}$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: catat target layanan (SLA): berapa peluang seluruh kelompok selesai dalam $15$ menit, berapa.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi perumusan model waktu selesai batch layanan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Membaca data lima loket pemrosesan paralel</em>: Sebuah pusat layanan memproses satu kelompok berisi $n=5$ berkas secara paralel pada $5$ meja terpisah mulai pukul</li>
+    <li>Prosedur kerja Bab 18 (A): Identifikasi: peubah pertama selesai $X_{(1)}$ (meja pertama kosong) dan peubah terakhir selesai $X_{(5)}$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menggunakan rata-rata tunggal ($5$ menit) sebagai perkiraan selesainya seluruh kelompok $5$ berkas); perhatikan batas (Tidak memodelkan antrean berurutan (teori antrean M/M/c berada di luar cakupan))</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3572,13 +3572,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep evaluasi penuh menggunakan rumus eksponensial secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menghitung $X_{(1)}$, $X_{(5)}$, dan peluang memenuhi SLA 15 menit</em> pada Bab 18: $E[X_{(1)}] = \frac{1}{5(0{,}2)}$, $E[X_{(5)}] = \frac{H_5}{0{,}2}$, $P(X_{(5)} \le t) = (1-e^{-0{,}2t})^5$, dan. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: hasil terhitung: meja pertama kosong rata-rata di $E[X_{(1)}] = 1{,}00$ menit; seluruh.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi evaluasi penuh menggunakan rumus eksponensial dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menghitung $X_{(1)}$, $X_{(5)}$, dan peluang memenuhi SLA 15 menit</em>: Dengan model $\mathrm{Exp}(0{,}2\text{/menit})$ dan $n=5$, seluruh metrik kunci dapat dihitung secara eksak tanpa</li>
+    <li>Prosedur kerja Bab 18 (B): $E[X_{(1)}] = \frac{1}{5(0{,}2)}$, $E[X_{(5)}] = \frac{H_5}{0{,}2}$, $P(X_{(5)} \le t) = (1-e^{-0{,}2t})^5$, dan</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menghitung $(1 - e^{-15})^5$ karena lupa mengalikan $\lambda = 0{,}2$ ke dalam eksponen); perhatikan batas (Perhitungan mengasumsikan seluruh $5$ meja mulai tepat serentak tanpa jeda administrasi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3609,13 +3609,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep analisis $R = X_{(5)} - X_{(1)}$ pada operasional secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menyimpulkan beban ketimpangan dan rentang penyelesaian</em> pada Bab 18: hitung $E[R] = E[X_{(5)}] - E[X_{(1)}] = \frac{H_4}{\lambda}$ dan bandingkan dengan $E[X_{(5)}]$. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: rata-rata waktu tunggu sejak meja pertama kosong hingga terakhir selesai adalah $E[R] =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi analisis $R = X_{(5)} - X_{(1)}$ pada operasional dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menyimpulkan beban ketimpangan dan rentang penyelesaian</em>: Rentang $R = X_{(5)} - X_{(1)}$ mengukur berapa lama meja yang pertama selesai harus menganggur (atau menunggu)</li>
+    <li>Prosedur kerja Bab 18 (C): Hitung $E[R] = E[X_{(5)}] - E[X_{(1)}] = \frac{H_4}{\lambda}$ dan bandingkan dengan $E[X_{(5)}]$</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menyalahkan kinerja rata-rata meja ($5$ menit) padahal keterlambatan kelompok muncul murni dari variasi); perhatikan batas (Jika staf dari meja kosong dapat langsung membantu meja lambat, asumsi kebebasan tidak lagi)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3646,13 +3646,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep struktur laporan teknis siap ambil keputusan secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Menyusun laporan ringkas berbasis angka dan opsi perbaikan</em> pada Bab 18: susun laporan 4 bagian: (1) Ringkasan masalah &amp; asumsi; (2) Tabel metrik utama ($X_{(1)}, X_{(5)}, R$, SLA);. Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: opsi perbaikan kuantitatif: agar SLA $15$ menit tercapai $\ge 90\%$, diperlukan $(1 -.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi struktur laporan teknis siap ambil keputusan dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Menyusun laporan ringkas berbasis angka dan opsi perbaikan</em>: Laporan singkat memadukan angka eksak, uji batas, dan rekomendasi yang dapat langsung dievaluasi secara operasional</li>
+    <li>Prosedur kerja Bab 18 (D): Susun laporan 4 bagian: (1) Ringkasan masalah &amp; asumsi; (2) Tabel metrik utama ($X_{(1)}, X_{(5)}, R$, SLA);</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Menyajikan rekomendasi 'percepat layanan' tanpa angka target menit rata-rata yang terukur); perhatikan batas (Tidak membahas pemodelan biaya staf tambahan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3683,13 +3683,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menerapkan konsep pemeriksaan konsistensi hasil sebelum publikasi secara tepat, memeriksa syarat berlakunya rumus pada data terurut, dan menyajikan verifikasi numerik langkah demi langkah tanpa tertukar antara indeks asli dan peringkat urutan.</p>
+  <p>Menguasai <em>Audit akhir seluruh studi kasus dan catatan penutup seri</em> pada Bab 18: periksa: (1) $E[X_{(1)}] \lt E[X] \lt E[X_{(5)}]$; (2) $E[R] = E[X_{(5)}] - E[X_{(1)}]$; (3) $0 \le P(\text{SLA}). Keberhasilan diukur dari ketepatan penerapan pada kasus seperti: cek: $1{,}00 \lt 5{,}00 \lt 11{,}4167$; $10{,}4167 = 11{,}4167 - 1{,}00$; $P(\text{SLA}) =.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Formulasi pemeriksaan konsistensi hasil sebelum publikasi dari sampel acak i.i.d. berukuran $n$</li>
-    <li>Pemeriksaan syarat domain, monotonicitas CDF, dan normalisasi peluang</li>
-    <li>Interpretasi praktis serta batas penerapan hasil pada konteks masalah</li>
+    <li>Inti konsep <em>Audit akhir seluruh studi kasus dan catatan penutup seri</em>: Verifikasi akhir memastikan seluruh angka pada kajian kasus lulus identitas konservasi, batas peluang, dan siap</li>
+    <li>Prosedur kerja Bab 18 (E): Periksa: (1) $E[X_{(1)}] \lt E[X] \lt E[X_{(5)}]$; (2) $E[R] = E[X_{(5)}] - E[X_{(1)}]$; (3) $0 \le P(\text{SLA})</li>
+    <li>Waspada &amp; batas cakupan: hindari kekeliruan (Mengabaikan pemeriksaan batas satuan saat memindahkan angka ke ringkasan eksekutif); perhatikan batas (Menutup seluruh rangkaian Buku 14 tanpa mengulang materi transformasi Jacobian Buku 15)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
