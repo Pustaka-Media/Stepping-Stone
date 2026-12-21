@@ -12,6 +12,8 @@
   <details>
   <summary><h3>A. Merumuskan klaim rata-rata dan varians sebagai hipotesis parametrik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah merumuskan klaim rata-rata dan varians sebagai hipotesis parametrik.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -47,6 +49,8 @@
 
   <details>
   <summary><h3>B. Menakar jarak antara statistik sampel dan nilai acuan melalui galat baku</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menakar jarak antara statistik sampel dan nilai acuan melalui galat baku.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -84,6 +88,8 @@
   <details>
   <summary><h3>C. Mengenali peran sebaran acuan Normal, t Student, khi-kuadrat, dan F</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengenali peran sebaran acuan Normal, t Student, khi-kuadrat, dan F.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -120,6 +126,8 @@
   <details>
   <summary><h3>D. Menafsirkan nilai-p dan selang kepercayaan secara berdampingan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menafsirkan nilai-p dan selang kepercayaan secara berdampingan.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -134,7 +142,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>p = P(T lebih ekstrem dari t_hitung | H₀ dan asumsi model benar). Selang kepercayaan (1−α) memuat semua nilai parameter μ₀ yang gagal ditolak pada uji dua sisi taraf α — rujukan utama: (Student, 1908).</p>
+  <p>p = P(T lebih ekstrem dari t_hitung | H₀ dan asumsi model benar). Selang kepercayaan (1−α) memuat semua nilai parameter μ₀ yang gagal ditolak pada uji dua sisi taraf α — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung statistik uji dan nilai-p eksak (hindari menulis sekadar p &lt; 0,05). 2. Hitung selang kepercayaan (1−α) untuk parameter target. 3. Evaluasi lebar selang dan apakah batas praktis penting tercakup di dalamnya. 4. Nyatakan simpulan kontekstual dengan menyebut asumsi utama.</p>
@@ -156,6 +164,8 @@
   <details>
   <summary><h3>E. Merencanakan pemeriksaan asumsi independensi dan normalitas awal</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah merencanakan pemeriksaan asumsi independensi dan normalitas awal.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -170,7 +180,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Statistik Shapiro-Wilk: W = (∑ aᵢ x_{(i)})² / ∑(xᵢ − x̄)², di mana x_{(i)} adalah statistik urutan ke-i dan aᵢ konstanta terboboti dari vektor nilai harapan serta matriks kovarians statistik urutan normal standar — rujukan utama: (Student, 1908).</p>
+  <p>Statistik Shapiro-Wilk: W = (∑ aᵢ x_{(i)})² / ∑(xᵢ − x̄)², di mana x_{(i)} adalah statistik urutan ke-i dan aᵢ konstanta terboboti dari vektor nilai harapan serta matriks kovarians statistik urutan normal standar — rujukan utama: (Shapiro &amp; Wilk, 1965).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tinjau desain pengumpulan data untuk memastikan pengamatan saling bebas (bukan deret waktu berautokorelasi atau pasangan). 2. Gambar plot Q-Q normal dan boxplot guna mendeteksi kemencengan dan pencilan. 3. Jalankan uji Shapiro-Wilk bila perlu, sembari menimbang ukuran sampel. 4. Tentukan apakah uji parametrik layak atau perlu transformasi/alternatif.</p>
@@ -192,6 +202,8 @@
   <details>
   <summary><h3>F. Menyusun daftar periksa spesifikasi desain sebelum analisis data</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun daftar periksa spesifikasi desain sebelum analisis data.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -206,7 +218,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Variabel kunci desain: tipe rancangan ∈ {1-sampel, 2-bebas, berpasangan}; status varians σ ∈ {diketahui, tak diketahui tetapi setara, tak diketahui dan tidak setara}; arah H₁ ∈ {≠, &lt;, &gt;}; taraf nyata α — rujukan utama: (Student, 1908).</p>
+  <p>Variabel kunci desain: tipe rancangan ∈ {1-sampel, 2-bebas, berpasangan}; status varians σ ∈ {diketahui, tak diketahui tetapi setara, tak diketahui dan tidak setara}; arah H₁ ∈ {≠, &lt;, &gt;}; taraf nyata α — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tulis ulang unit analisis terkecil. 2. Hitung ukuran sampel aktual (dan jumlah data hilang). 3. Catat apakah dua kelompok berbagi subjek atau berpasangan alami. 4. Tetapkan statistik uji rencana utama (mis. Welch t alih-alih Student t untuk dua kelompok bebas).</p>
@@ -235,6 +247,8 @@
   <details>
   <summary><h3>A. Syarat berlakunya uji Z dan situasi realistis diketahuinya σ</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah syarat berlakunya uji Z dan situasi realistis diketahuinya σ.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -249,7 +263,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>X₁, …, Xₙ i.i.d. dengan E(Xᵢ) = μ dan Var(Xᵢ) = σ² (diketahui). Untuk Xᵢ ~ N(μ, σ²), Z = (x̄ − μ₀)/(σ/√n) mengikuti N(0,1) secara eksak bagi semua n ≥ 1 — rujukan utama: (Student, 1908).</p>
+  <p>X₁, …, Xₙ i.i.d. dengan E(Xᵢ) = μ dan Var(Xᵢ) = σ² (diketahui). Untuk Xᵢ ~ N(μ, σ²), Z = (x̄ − μ₀)/(σ/√n) mengikuti N(0,1) secara eksak bagi semua n ≥ 1 — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Periksa sumber angka σ (manual alat, spesifikasi kontrol panjang, atau bukan dari sampel yang sama). 2. Periksa normalitas populasi bila n &lt; 30. 3. Pastikan tidak ada autokorelasi urutan pengambilan sampel. 4. Bila σ berasal dari sampel ini sendiri, alihkan ke uji t (Bab 3).</p>
@@ -270,6 +284,8 @@
 
   <details>
   <summary><h3>B. Konstruksi statistik uji Z dan penentuan daerah kritis baku</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konstruksi statistik uji Z dan penentuan daerah kritis baku.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -307,6 +323,8 @@
   <details>
   <summary><h3>C. Perhitungan nilai-p eksak untuk uji Z satu sisi dan dua sisi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah perhitungan nilai-p eksak untuk uji Z satu sisi dan dua sisi.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -343,6 +361,8 @@
   <details>
   <summary><h3>D. Selang kepercayaan Z (1−α) dan batas keputusan praktis</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang kepercayaan Z (1−α) dan batas keputusan praktis.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -378,6 +398,8 @@
 
   <details>
   <summary><h3>E. Evaluasi sensitivitas asumsi dan batas penerapan uji Z</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah evaluasi sensitivitas asumsi dan batas penerapan uji Z.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -422,6 +444,8 @@
   <details>
   <summary><h3>A. Motivasi historis distribusi t Student ketika σ tidak diketahui</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah motivasi historis distribusi t Student ketika σ tidak diketahui.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -457,6 +481,8 @@
 
   <details>
   <summary><h3>B. Langkah perhitungan t hitung, nilai-p, dan daerah kritis</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah langkah perhitungan t hitung, nilai-p, dan daerah kritis.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -494,6 +520,8 @@
   <details>
   <summary><h3>C. Konstruksi selang kepercayaan t dan interpretasi ukuran efek Cohen's d</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konstruksi selang kepercayaan t dan interpretasi ukuran efek Cohen's d.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -530,6 +558,8 @@
   <details>
   <summary><h3>D. Diagnostik normalitas, pencilan, dan ketegaran uji t satu sampel</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah diagnostik normalitas, pencilan, dan ketegaran uji t satu sampel.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -565,6 +595,8 @@
 
   <details>
   <summary><h3>E. Studi perbandingan keputusan uji t versus uji Z pada sampel kecil</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah studi perbandingan keputusan uji t versus uji Z pada sampel kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -609,6 +641,8 @@
   <details>
   <summary><h3>A. Desain dua sampel independen dan perumusan hipotesis selisih μ₁ − μ₂</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah desain dua sampel independen dan perumusan hipotesis selisih μ₁ − μ₂.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -644,6 +678,8 @@
 
   <details>
   <summary><h3>B. Uji t gabungan (pooled) ketika varians populasi diasumsikan sama</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji t gabungan (pooled) ketika varians populasi diasumsikan sama.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -681,6 +717,8 @@
   <details>
   <summary><h3>C. Uji t Welch dengan hampiran derajat kebebasan Satterthwaite</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji t Welch dengan hampiran derajat kebebasan Satterthwaite.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -716,6 +754,8 @@
 
   <details>
   <summary><h3>D. Selang kepercayaan selisih dua rerata μ₁ − μ₂</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang kepercayaan selisih dua rerata μ₁ − μ₂.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -753,6 +793,8 @@
   <details>
   <summary><h3>E. Ukuran efek Cohen's d, koreksi Hedges' g, dan Glass's Δ</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah ukuran efek Cohen's d, koreksi Hedges' g, dan Glass's Δ.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -788,6 +830,8 @@
 
   <details>
   <summary><h3>F. Pemeriksaan asumsi dan dampak ketidakseimbangan ukuran sampel</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pemeriksaan asumsi dan dampak ketidakseimbangan ukuran sampel.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -832,6 +876,8 @@
   <details>
   <summary><h3>A. Arti homoskedastisitas dan konsekuensi pelanggarannya pada uji t</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah arti homoskedastisitas dan konsekuensi pelanggarannya pada uji t.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -867,6 +913,8 @@
 
   <details>
   <summary><h3>B. Uji Levene berbasis rerata dan uji Brown-Forsythe berbasis median</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji Levene berbasis rerata dan uji Brown-Forsythe berbasis median.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -904,6 +952,8 @@
   <details>
   <summary><h3>C. Mengapa uji F dan Bartlett sangat rapuh terhadap non-normalitas</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengapa uji F dan Bartlett sangat rapuh terhadap non-normalitas.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -940,6 +990,8 @@
   <details>
   <summary><h3>D. Kelemahan prosedur dua tahap (prauji varians lalu pilih t)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kelemahan prosedur dua tahap (prauji varians lalu pilih t).</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -975,6 +1027,8 @@
 
   <details>
   <summary><h3>E. Membaca plot sebaran dan rasio varians dalam pelaporan diagnostik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membaca plot sebaran dan rasio varians dalam pelaporan diagnostik.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1019,6 +1073,8 @@
   <details>
   <summary><h3>A. Identifikasi struktur pasangan alami dan korelasi antar-pengamatan</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah identifikasi struktur pasangan alami dan korelasi antar-pengamatan.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1054,6 +1110,8 @@
 
   <details>
   <summary><h3>B. Konstruksi statistik uji t berpasangan dan langkah komputasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konstruksi statistik uji t berpasangan dan langkah komputasi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1091,6 +1149,8 @@
   <details>
   <summary><h3>C. Selang kepercayaan selisih berpasangan dan ukuran efek Cohen's d_z</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang kepercayaan selisih berpasangan dan ukuran efek Cohen's d_z.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1127,6 +1187,8 @@
   <details>
   <summary><h3>D. Diagnostik normalitas pada selisih dᵢ, bukan pada X dan Y mentah</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah diagnostik normalitas pada selisih dᵢ, bukan pada X dan Y mentah.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1162,6 +1224,8 @@
 
   <details>
   <summary><h3>E. Efisiensi relatif desain berpasangan versus desain dua sampel bebas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah efisiensi relatif desain berpasangan versus desain dua sampel bebas.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1206,6 +1270,8 @@
   <details>
   <summary><h3>A. Konsep pengujian konsistensi proses dan hipotesis σ² versus σ₀²</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konsep pengujian konsistensi proses dan hipotesis σ² versus σ₀².</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1242,6 +1308,8 @@
   <details>
   <summary><h3>B. Statistik uji χ² = (n−1)s²/σ₀² dan sifat ketaksimetrisan distribusi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah statistik uji χ² = (n−1)s²/σ₀² dan sifat ketaksimetrisan distribusi.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1256,7 +1324,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>χ² = (n − 1)S² / σ₀² ~ χ²_{n−1} bila X₁, …, Xₙ i.i.d. N(μ, σ₀²). Uji dua sisi menolak H₀ bila χ² ≤ χ²_{1−α/2, n−1} atau χ² ≥ χ²_{α/2, n−1} — rujukan utama: (Student, 1908).</p>
+  <p>χ² = (n − 1)S² / σ₀² ~ χ²_{n−1} bila X₁, …, Xₙ i.i.d. N(μ, σ₀²). Uji dua sisi menolak H₀ bila χ² ≤ χ²_{1−α/2, n−1} atau χ² ≥ χ²_{α/2, n−1} — rujukan utama: (Box, 1953).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung varians sampel s² (pembagi n−1). 2. Substitusi ke χ² = (n−1)s²/σ₀². 3. Tetapkan ν = n − 1. 4. Ambil nilai kritis dari tabel χ² dengan memperhatikan arah ekor (kiri memakai 1−α, kanan memakai α).</p>
@@ -1278,6 +1346,8 @@
   <details>
   <summary><h3>C. Menghitung nilai-p uji varians satu sisi dan dua sisi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung nilai-p uji varians satu sisi dan dua sisi.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1292,7 +1362,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Sisi kanan: p = 1 − F_{χ²_ν}(χ²). Sisi kiri: p = F_{χ²_ν}(χ²). Dua sisi (equal-tailed): p = 2·min{F_{χ²_ν}(χ²), 1 − F_{χ²_ν}(χ²)} — rujukan utama: (Student, 1908).</p>
+  <p>Sisi kanan: p = 1 − F_{χ²_ν}(χ²). Sisi kiri: p = F_{χ²_ν}(χ²). Dua sisi (equal-tailed): p = 2·min{F_{χ²_ν}(χ²), 1 − F_{χ²_ν}(χ²)} — rujukan utama: (Box, 1953).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung kedua luas ekor: p_kiri = P(χ²_ν ≤ χ²_hitung) dan p_kanan = P(χ²_ν ≥ χ²_hitung). 2. Untuk uji satu sisi, pilih ekor sesuai H₁. 3. Untuk dua sisi, gandakan ekor yang lebih kecil (dibatasi maksimum 1,0). 4. Laporkan χ²(ν), nilai-p, dan metode ekor.</p>
@@ -1313,6 +1383,8 @@
 
   <details>
   <summary><h3>D. Selang kepercayaan untuk varians σ² dan simpangan baku σ</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang kepercayaan untuk varians σ² dan simpangan baku σ.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1350,6 +1422,8 @@
   <details>
   <summary><h3>E. Kerentanan kritis uji χ² terhadap non-normalitas dan alternatifnya</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kerentanan kritis uji χ² terhadap non-normalitas dan alternatifnya.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1385,6 +1459,8 @@
 
   <details>
   <summary><h3>F. Aplikasi kendali toleransi dimensi pada rekayasa dan laboratorium</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aplikasi kendali toleransi dimensi pada rekayasa dan laboratorium.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1429,6 +1505,8 @@
   <details>
   <summary><h3>A. Merumuskan hipotesis rasio varians σ₁²/σ₂² dan statistik uji F</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah merumuskan hipotesis rasio varians σ₁²/σ₂² dan statistik uji F.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1464,6 +1542,8 @@
 
   <details>
   <summary><h3>B. Menentukan daerah kritis dan nilai-p dua sisi maupun satu sisi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan daerah kritis dan nilai-p dua sisi maupun satu sisi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1501,6 +1581,8 @@
   <details>
   <summary><h3>C. Selang kepercayaan untuk rasio varians σ₁²/σ₂² dan rasio σ₁/σ₂</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang kepercayaan untuk rasio varians σ₁²/σ₂² dan rasio σ₁/σ₂.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1537,6 +1619,8 @@
   <details>
   <summary><h3>D. Perbandingan uji F klasik versus Brown-Forsythe pada data nyata</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah perbandingan uji F klasik versus Brown-Forsythe pada data nyata.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1572,6 +1656,8 @@
 
   <details>
   <summary><h3>E. Kapan perbandingan dua varians tidak boleh dijadikan gerbang uji t</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kapan perbandingan dua varians tidak boleh dijadikan gerbang uji t.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1616,6 +1702,8 @@
   <details>
   <summary><h3>A. Pohon keputusan berdasarkan jumlah sampel dan ketergantungan unit</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pohon keputusan berdasarkan jumlah sampel dan ketergantungan unit.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1651,6 +1739,8 @@
 
   <details>
   <summary><h3>B. Menentukan uji berdasarkan pengetahuan σ dan kondisi varians</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan uji berdasarkan pengetahuan σ dan kondisi varians.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1688,6 +1778,8 @@
   <details>
   <summary><h3>C. Mengenali kata kunci redaksional soal dan terjemahan ke model formal</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengenali kata kunci redaksional soal dan terjemahan ke model formal.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1724,6 +1816,8 @@
   <details>
   <summary><h3>D. Menilai kesesuaian asumsi sebelum mengeksekusi pilihan uji</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menilai kesesuaian asumsi sebelum mengeksekusi pilihan uji.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1759,6 +1853,8 @@
 
   <details>
   <summary><h3>E. Latihan diagnostik pemilihan uji dari delapan skenario lintas disiplin</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan diagnostik pemilihan uji dari delapan skenario lintas disiplin.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1803,6 +1899,8 @@
   <details>
   <summary><h3>A. Pengorganisasian tabel hitung antara untuk data mentah dan ringkas</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pengorganisasian tabel hitung antara untuk data mentah dan ringkas.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1817,7 +1915,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>S² = [∑(xᵢ − x̄)²] / (n − 1). Bila xᵢ bernilai besar seperti 100001, 100002, 100003, menggeser asal yᵢ = xᵢ − 100000 menjaga ketelitian angka penting — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
+  <p>S² = [∑(xᵢ − x̄)²] / (n − 1). Bila xᵢ bernilai besar seperti 100001, 100002, 100003, menggeser asal yᵢ = xᵢ − 100000 menjaga ketelitian angka penting — penekanan stabilitas hitung numerik; pelaporan hasil akhir mengikuti (Wasserstein &amp; Lazar, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tulis data terurut atau berkolom beserta indeks i. 2. Geser konstanta bila angka awal sangat besar. 3. Hitung x̄ dan deviasi (xᵢ − x̄), cek bahwa jumlah deviasi = 0. 4. Kuadratkan deviasi dan jumlahkan untuk mendapat s².</p>
@@ -1839,6 +1937,8 @@
   <details>
   <summary><h3>B. Menaksir orde besaran galat baku dan statistik uji tanpa kalkulator</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menaksir orde besaran galat baku dan statistik uji tanpa kalkulator.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1853,7 +1953,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Taksiran kasar: s ≈ (x_maks − x_min)/4 (untuk n ≈ 15–50 normal); SE ≈ s/√n; t ≈ (x̄ − μ₀)/SE — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
+  <p>Taksiran kasar: s ≈ (x_maks − x_min)/4 (untuk n ≈ 15–50 normal); SE ≈ s/√n; t ≈ (x̄ − μ₀)/SE — rujukan kontekstual pelaporan kewajaran angka: (Wasserstein &amp; Lazar, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Taksir s dari seperempat rentang data. 2. Bagi s dengan √n yang dibulatkan terdekat. 3. Bagi selisih rerata dengan SE taksiran. 4. Bila hasil software berbeda lebih dari faktor 2–3, curigai salah input atau salah uji.</p>
@@ -1874,6 +1974,8 @@
 
   <details>
   <summary><h3>C. Membaca tabel kritis Z, t, χ², dan F dengan interpolasi aman</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membaca tabel kritis Z, t, χ², dan F dengan interpolasi aman.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -1911,6 +2013,8 @@
   <details>
   <summary><h3>D. Aturan pembulatan akhir dan pelaporan angka bermakna</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aturan pembulatan akhir dan pelaporan angka bermakna.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1947,6 +2051,8 @@
   <details>
   <summary><h3>E. Memeriksa ulang keluaran perangkat lunak statistik melalui uji silang</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memeriksa ulang keluaran perangkat lunak statistik melalui uji silang.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1982,6 +2088,8 @@
 
   <details>
   <summary><h3>F. Membangun lembar verifikasi audit hitung lima langkah</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membangun lembar verifikasi audit hitung lima langkah.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2027,6 +2135,8 @@
   <details>
   <summary><h3>A. Matriks spesifikasi keadaan desain dan parameter target</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah matriks spesifikasi keadaan desain dan parameter target.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2041,7 +2151,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Kolom inti matriks: [Kode Uji] | [Desain] | [Parameter] | [Statistik Uji] | [Sebaran &amp; ν] | [Asumsi Utama] — rujukan utama: (Delacre et al., 2017).</p>
+  <p>Kolom inti matriks: [Kode Uji] | [Desain] | [Parameter] | [Statistik Uji] | [Sebaran &amp; ν] | [Asumsi Utama] — rujukan utama: (Welch, 1947; Student, 1908).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Tetapkan baris matriks yang sesuai parameter target. 2. Verifikasi setiap prasyarat pada kolom desain sebelum melanjutkan ke kolom kanan. 3. Catat bila terdapat kondisi batas yang mengalihkan baris (mis. σ tak diketahui).</p>
@@ -2063,6 +2173,8 @@
   <details>
   <summary><h3>B. Matriks pasangan rumus statistik, derajat kebebasan, dan sebaran</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah matriks pasangan rumus statistik, derajat kebebasan, dan sebaran.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2077,7 +2189,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ringkasan ν: Z (∞); t 1-sampel (n−1); t berpasangan (n−1); t pooled (n₁+n₂−2); t Welch (min(n₁−1,n₂−1) ≤ ν_W ≤ n₁+n₂−2); χ² (n−1); F (n₁−1, n₂−1) — rujukan utama: (Delacre et al., 2017).</p>
+  <p>Ringkasan ν: Z (∞); t 1-sampel (n−1); t berpasangan (n−1); t pooled (n₁+n₂−2); t Welch (min(n₁−1,n₂−1) ≤ ν_W ≤ n₁+n₂−2); χ² (n−1); F (n₁−1, n₂−1) — rujukan utama: (Satterthwaite, 1946; Welch, 1947).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan setiap statistik uji di matriks disertai rumus ν eksplisit. 2. Gunakan batas rentang ν_W sebagai pemeriksa cepat saat menghitung Welch. 3. Cek kesesuaian domain statistik terhadap daerah kritis.</p>
@@ -2099,6 +2211,8 @@
   <details>
   <summary><h3>C. Matriks selang kepercayaan dan ukuran efek yang bersesuaian</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah matriks selang kepercayaan dan ukuran efek yang bersesuaian.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2113,7 +2227,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk dua sampel bebas, laporkan selisih mentah (x̄₁ − x̄₂), 95% CI, dan Hedges' g; untuk varians, laporkan rasio s₁/s₂ dan 95% CI(σ₁²/σ₂²) — rujukan utama: (Delacre et al., 2017).</p>
+  <p>Untuk dua sampel bebas, laporkan selisih mentah (x̄₁ − x̄₂), 95% CI, dan Hedges' g; untuk varians, laporkan rasio s₁/s₂ dan 95% CI(σ₁²/σ₂²) — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ambil baris uji yang telah dipilih di Subbab 11.A. 2. Pasangkan langsung dengan kolom CI dan ukuran efek di sebelahnya. 3. Pastikan satuan asli tercantum pada CI, sementara ukuran efek terstandar bersifat bebas satuan.</p>
@@ -2135,6 +2249,8 @@
   <details>
   <summary><h3>D. Contoh pengisian penuh matriks pada tiga kasus berbeda</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah contoh pengisian penuh matriks pada tiga kasus berbeda.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2149,13 +2265,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Konsistensi wajib: tanda selisih pada x̄ − μ₀ = tanda t_hitung = arah efek pada d — rujukan utama: (Delacre et al., 2017).</p>
+  <p>Konsistensi wajib: tanda selisih pada x̄ − μ₀ = tanda t_hitung = arah efek pada d — rujukan utama: (Student, 1908; Welch, 1947).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ambil satu kasus nyata dari Bab 3, Bab 4, dan Bab 7. 2. Isi seluruh kolom matriks dari kiri ke kanan. 3. Periksa silang tanda, nilai-p, dan cakupan CI. 4. Tulis kalimat simpulan akhir yang langsung menjawab pertanyaan bisnis/riset.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh baris lengkap Baterai Litium: [t-1] | [n=16, x̄=11,45, s=1,08, μ₀=12,0] | [t(15)=−2,037] | [p=0,0597 dua sisi] | [95% CI: 10,87–12,03 jam] | [d=−0,51] | [Gagal tolak H₀ dua sisi]. Latihan: isi baris serupa untuk kasus Katalis X vs Y.</p>
+  <p>Contoh baris lengkap Tegangan Kawat Baja: [t-1] | [n=10, x̄=412,5 MPa, s=6,8 MPa, μ₀=410,0 MPa] | [t(9)=1,163] | [p=0,275 dua sisi] | [95% CI: 407,6–417,4 MPa] | [d=0,37] | [Gagal tolak H₀ dua sisi]. Latihan: isi baris serupa untuk kasus Katalis X vs Y.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya tiga contoh pengisian; dua puluh kasus latihan lanjutan ada di Bab 13–14.</p>
@@ -2171,6 +2287,8 @@
   <details>
   <summary><h3>E. Daftar periksa keterbatasan matriks dan rujukan lintas buku</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah daftar periksa keterbatasan matriks dan rujukan lintas buku.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2185,7 +2303,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan pengalihan: bila jumlah kelompok k ≥ 3, jangan melakukan banyak uji t berpasangan tanpa koreksi karena inflasi kesalahan tipe I 1 − (1 − α)^m — rujukan utama: (Delacre et al., 2017).</p>
+  <p>Aturan pengalihan: bila jumlah kelompok k ≥ 3, jangan melakukan banyak uji t berpasangan tanpa koreksi karena inflasi kesalahan tipe I 1 − (1 − α)^m — rujukan utama: (Box, 1953; Delacre et al., 2017).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Cocokkan masalah dengan batas cakupan Buku 16. 2. Bila jumlah kelompok k ≥ 3 atau parameter berupa proporsi/korelasi, tandai rujukan keluar. 3. Jelaskan mengapa memaksakan matriks ini akan merusak validitas kesimpulan.</p>
@@ -2213,6 +2331,8 @@
 
   <details>
   <summary><h3>A. Memakai uji Z saat σ tak diketahui dan ukuran sampel kecil</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memakai uji Z saat σ tak diketahui dan ukuran sampel kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2250,6 +2370,8 @@
   <details>
   <summary><h3>B. Mengabaikan sifat berpasangan atau memaksakan pasangan palsu</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengabaikan sifat berpasangan atau memaksakan pasangan palsu.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2264,13 +2386,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada dua sampel independen palsu dari data sebelum-sesudah dengan korelasi r = 0,85, varians galat membengkak hingga kira-kira 1/(1−0,85) = 6,7 kali lipat — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
+  <p>Pada dua sampel independen palsu dari data sebelum-sesudah dengan korelasi r = 0,85, varians galat membengkak hingga kira-kira 1/(1−0,85) = 6,7 kali lipat — rujukan utama: (Student, 1908).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Cek ID subjek di kedua kelompok. 2. Bila ID sama, ubah segera ke uji t berpasangan atas dᵢ. 3. Sebaliknya, bila ID berbeda dan tidak ada relasi, jangan mengurutkan baris lalu mengurangkan. 4. Bandingkan hasil sebelum dan sesudah perbaikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada data tekanan darah (Subbab 6.B), bila diuji keliru sebagai dua sampel bebas (x̄₁ = 150,5, s₁ = 6,29; x̄₂ = 144,1, s₂ = 4,36), diperoleh SE_W = 2,42 dan t = 2,64 (p = 0,018) dibandingkan uji berpasangan yang tepat t = 8,085 (p &lt; 0,001). Daya uji runtuh drastis. Latihan: jelaskan bahaya mengurutkan dua kolom bebas dari kecil ke besar lalu memakai paired t.</p>
+  <p>Pada data tekanan darah (Subbab 6.B), bila diuji keliru sebagai dua sampel bebas (x̄₁ = 150,2, s₁ = 6,27; x̄₂ = 143,8, s₂ = 4,16), diperoleh SE_W = 2,38 dan t = 2,69 (ν_W = 15,64; p = 0,016) dibandingkan uji berpasangan yang tepat t = 8,085 (p &lt; 0,001). Daya uji runtuh drastis. Latihan: jelaskan bahaya mengurutkan dua kolom bebas dari kecil ke besar lalu memakai paired t.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas model campuran linier (linear mixed models) untuk data berpasangan tidak lengkap.</p>
@@ -2286,6 +2408,8 @@
   <details>
   <summary><h3>C. Salah menghitung derajat kebebasan pada pooled, Welch, χ², dan F</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah salah menghitung derajat kebebasan pada pooled, Welch, χ², dan F.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2300,7 +2424,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Cek cepat: setiap kali satu rerata sampel x̄ diduga dari data untuk menghitung s², satu derajat kebebasan hilang — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
+  <p>Cek cepat: setiap kali satu rerata sampel x̄ diduga dari data untuk menghitung s², satu derajat kebebasan hilang — rujukan utama: (Satterthwaite, 1946; Welch, 1947).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung jumlah observasi independen awal. 2. Kurangi jumlah rerata sampel yang diduga. 3. Untuk Welch, jalankan formula Satterthwaite eksplisit. 4. Untuk F, tulis ν₁ di sisi pembilang dan ν₂ di sisi penyebut sebelum membuka tabel.</p>
@@ -2321,6 +2445,8 @@
 
   <details>
   <summary><h3>D. Kekeliruan arah sisi uji dan interpretasi nilai-p</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kekeliruan arah sisi uji dan interpretasi nilai-p.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2357,6 +2483,8 @@
 
   <details>
   <summary><h3>E. Protokol koreksi terstruktur dan dokumentasi revisi hasil uji</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah protokol koreksi terstruktur dan dokumentasi revisi hasil uji.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2401,6 +2529,8 @@
   <details>
   <summary><h3>A. Paket soal uji Z satu sampel berbasis standar industri</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah paket soal uji Z satu sampel berbasis standar industri.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2437,6 +2567,8 @@
   <details>
   <summary><h3>B. Paket soal uji t satu sampel dari data mentah dan ringkas</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah paket soal uji t satu sampel dari data mentah dan ringkas.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2457,7 +2589,7 @@
   <p>1. Hitung x̄ dan s dengan pembagi n−1 dari data mentah. 2. Rumuskan H₀ dan H₁. 3. Hitung t, ν, nilai-p, dan 95% CI. 4. Hitung Cohen's d dan bandingkan arti statistik dengan arti praktis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Soal contoh: delapan sampel kekuatan tekan beton (MPa) = [31,2; 29,8; 30,5; 32,0; 29,4; 30,1; 31,5; 29,9] diuji terhadap standar μ₀ = 30,0 MPa. Didapat x̄ = 30,55, s = 0,926, t(7) = 1,680, p_dua_sisi = 0,137 (gagal tolak H₀). Latihan: hitung 95% CI dan jelaskan apakah standar 30 MPa dapat dinyatakan terlampaui.</p>
+  <p>Soal contoh: delapan sampel kekuatan tekan beton (MPa) = [31,2; 29,8; 30,5; 32,0; 29,4; 30,1; 31,5; 29,9] diuji terhadap standar μ₀ = 30,0 MPa. Didapat x̄ = 30,55, s = 0,921, t(7) = 1,689, p_dua_sisi = 0,135 (gagal tolak H₀). Latihan: hitung 95% CI dan jelaskan apakah standar 30 MPa dapat dinyatakan terlampaui.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Data sampel berpasangan disimpan khusus pada Bab 14.</p>
@@ -2472,6 +2604,8 @@
 
   <details>
   <summary><h3>C. Paket soal uji χ² varians satu sampel dan batas toleransi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah paket soal uji χ² varians satu sampel dan batas toleransi.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2509,6 +2643,8 @@
   <details>
   <summary><h3>D. Soal campuran satu sampel tanpa petunjuk nama uji</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah soal campuran satu sampel tanpa petunjuk nama uji.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2545,6 +2681,8 @@
   <details>
   <summary><h3>E. Pembahasan langkah-demi-langkah dan rubrik koreksi mandiri</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembahasan langkah-demi-langkah dan rubrik koreksi mandiri.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2580,6 +2718,8 @@
 
   <details>
   <summary><h3>F. Verifikasi asumsi dan penulisan catatan keterbatasan pada soal satu sampel</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah verifikasi asumsi dan penulisan catatan keterbatasan pada soal satu sampel.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2624,6 +2764,8 @@
   <details>
   <summary><h3>A. Paket soal dua sampel bebas dengan penekanan uji t Welch</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah paket soal dua sampel bebas dengan penekanan uji t Welch.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2644,7 +2786,7 @@
   <p>1. Pastikan dua kelompok independen. 2. Hitung v₁, v₂, SE_W, dan t_W. 3. Hitung ν_W dan cek batas min(n₁−1,n₂−1) ≤ ν_W ≤ n₁+n₂−2. 4. Hitung 95% CI, Hedges' g, dan simpulan kontekstual.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Soal contoh: waktu pengeringan cat A (n₁ = 10, x̄₁ = 42,5 menit, s₁ = 2,4) vs cat B (n₂ = 18, x̄₂ = 39,8 menit, s₂ = 5,1). v₁ = 0,576, v₂ = 1,445, SE_W = 1,422, t_W = 1,899, ν_W = 25,22, p_dua_sisi = 0,069. Latihan: hitung ulang memakai Student pooled dan amati bagaimana α aktual bisa terdistorsi karena n lebih kecil justru memiliki s lebih kecil.</p>
+  <p>Soal contoh: waktu pengeringan cat A (n₁ = 10, x̄₁ = 42,5 menit, s₁ = 2,4) vs cat B (n₂ = 18, x̄₂ = 39,8 menit, s₂ = 5,1). v₁ = 0,576, v₂ = 1,445, SE_W = 1,422, t_W = 1,899, ν_W = 25,58, p_dua_sisi = 0,069. Latihan: hitung ulang memakai Student pooled dan amati bagaimana α aktual bisa terdistorsi karena n lebih kecil justru memiliki s lebih kecil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas perbandingan proporsi dua sampel (Buku 17).</p>
@@ -2659,6 +2801,8 @@
 
   <details>
   <summary><h3>B. Paket soal uji t berpasangan dengan variasi rancangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah paket soal uji t berpasangan dengan variasi rancangan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2696,6 +2840,8 @@
   <details>
   <summary><h3>C. Paket soal uji dua varians (F dan rasio simpangan baku)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah paket soal uji dua varians (F dan rasio simpangan baku).</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2732,6 +2878,8 @@
   <details>
   <summary><h3>D. Soal campuran dua sampel untuk menguji ketepatan klasifikasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah soal campuran dua sampel untuk menguji ketepatan klasifikasi.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2767,6 +2915,8 @@
 
   <details>
   <summary><h3>E. Audit asumsi silang dan perbandingan sensitivitas antar-pilihan uji</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah audit asumsi silang dan perbandingan sensitivitas antar-pilihan uji.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2811,6 +2961,8 @@
   <details>
   <summary><h3>A. Membaca data mentah waktu siklus dan eksplorasi deskriptif awal</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membaca data mentah waktu siklus dan eksplorasi deskriptif awal.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2846,6 +2998,8 @@
 
   <details>
   <summary><h3>B. Memilih strategi uji ganda: rerata (Welch) dan keragaman</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memilih strategi uji ganda: rerata (Welch) dan keragaman.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2883,6 +3037,8 @@
   <details>
   <summary><h3>C. Eksekusi perhitungan terverifikasi Welch t dan perbandingan varians</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah eksekusi perhitungan terverifikasi Welch t dan perbandingan varians.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2919,6 +3075,8 @@
   <details>
   <summary><h3>D. Menarik simpulan teknis dan menerjemahkannya ke kapasitas lini</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menarik simpulan teknis dan menerjemahkannya ke kapasitas lini.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2954,6 +3112,8 @@
 
   <details>
   <summary><h3>E. Menyusun lembar ringkasan teknis satu halaman yang siap diaudit</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun lembar ringkasan teknis satu halaman yang siap diaudit.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -2998,6 +3158,8 @@
   <details>
   <summary><h3>A. Membandingkan pengujian hipotesis nol dengan penaksiran selisih</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan pengujian hipotesis nol dengan penaksiran selisih.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3033,6 +3195,8 @@
 
   <details>
   <summary><h3>B. Menilai kewajaran lebar selang kepercayaan dan margin galat E</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menilai kewajaran lebar selang kepercayaan dan margin galat E.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3070,6 +3234,8 @@
   <details>
   <summary><h3>C. Selang kepercayaan satu sisi (batas bawah atau batas atas selisih)</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang kepercayaan satu sisi (batas bawah atau batas atas selisih).</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3105,6 +3271,8 @@
 
   <details>
   <summary><h3>D. Menaksir rasio atau selisih relatif (persentase perubahan) secara hati-hati</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menaksir rasio atau selisih relatif (persentase perubahan) secara hati-hati.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3142,6 +3310,8 @@
   <details>
   <summary><h3>E. Visualisasi perbandingan beberapa selang kepercayaan selisih</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah visualisasi perbandingan beberapa selang kepercayaan selisih.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3177,6 +3347,8 @@
 
   <details>
   <summary><h3>F. Audit kelayakan asumsi sebelum menerbitkan selang kepercayaan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah audit kelayakan asumsi sebelum menerbitkan selang kepercayaan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3221,6 +3393,8 @@
   <details>
   <summary><h3>A. Penerimaan lot material dan pemisahan uji pusat versus dispersi</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penerimaan lot material dan pemisahan uji pusat versus dispersi.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3256,6 +3430,8 @@
 
   <details>
   <summary><h3>B. Verifikasi bias dan presisi sensor melalui rancangan berpasangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah verifikasi bias dan presisi sensor melalui rancangan berpasangan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3293,6 +3469,8 @@
   <details>
   <summary><h3>C. Menilai trade-off risiko kesalahan tipe I vs tipe II pada keputusan teknik</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menilai trade-off risiko kesalahan tipe I vs tipe II pada keputusan teknik.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3329,6 +3507,8 @@
   <details>
   <summary><h3>D. Menyusun catatan verifikasi eksperimen rekayasa yang tahan audit</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun catatan verifikasi eksperimen rekayasa yang tahan audit.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3343,7 +3523,7 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap angka uji yang dilaporkan wajib merujuk kembali ke himpunan data mentah bertanggal dan prosedur uji bernomor versi — rujukan utama: (Box, 1953).</p>
+  <p>Setiap angka uji yang dilaporkan wajib merujuk kembali ke himpunan data mentah bertanggal dan prosedur uji bernomor versi — rujukan utama: (Wasserstein &amp; Lazar, 2016).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Catat identitas alat ukur dan kondisi lingkungan saat pengujian. 2. Lampirkan ringkasan statistik, plot asumsi, dan keluaran uji. 3. Tuliskan justifikasi tertulis bila ada spesimen rusak yang dikecualikan. 4. Sahkan keputusan teknis sesuai batas toleransi.</p>
@@ -3364,6 +3544,8 @@
 
   <details>
   <summary><h3>E. Daftar periksa integritas asumsi untuk keputusan lapangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah daftar periksa integritas asumsi untuk keputusan lapangan.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3408,6 +3590,8 @@
   <details>
   <summary><h3>A. Membaca data skor ujian dua kelas dan pemeriksaan konteks desain</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membaca data skor ujian dua kelas dan pemeriksaan konteks desain.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3443,6 +3627,8 @@
 
   <details>
   <summary><h3>B. Menjalankan uji t Welch, selang kepercayaan, dan ukuran efek</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menjalankan uji t Welch, selang kepercayaan, dan ukuran efek.</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3480,6 +3666,8 @@
   <details>
   <summary><h3>C. Menafsirkan makna edukatif dan batas generalisasi hasil</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menafsirkan makna edukatif dan batas generalisasi hasil.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3516,6 +3704,8 @@
   <details>
   <summary><h3>D. Menyusun laporan penelitian ringkas sesuai kaidah pelaporan ilmiah</h3></summary>
 
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun laporan penelitian ringkas sesuai kaidah pelaporan ilmiah.</p>
+
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3551,6 +3741,8 @@
 
   <details>
   <summary><h3>E. Evaluasi penutup buku dan transisi ke perbandingan proporsi (Buku 17)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah evaluasi penutup buku dan transisi ke perbandingan proporsi (Buku 17).</p>
 
   <p><strong>Brief:</strong></p>
 
@@ -3591,7 +3783,7 @@
 <summary><h2>Daftar Pustaka</h2></summary>
 <ul>
   <li>Box, G. E. P. (1953). Non-Normality and Tests on Variances. <em>Biometrika</em>, 40(3–4), 318–335. https://doi.org/10.1093/biomet/40.3-4.318</li>
-  <li>Brown, M. B., &amp; Forsythe, A. B. (1974). Robust Tests for the Equality of Variances. <em>Journal of the American Statistical Association</em>, 69(346), 364–367.</li>
+  <li>Brown, M. B., &amp; Forsythe, A. B. (1974). Robust Tests for the Equality of Variances. <em>Journal of the American Statistical Association</em>, 69(346), 364–367. https://doi.org/10.1080/01621459.1974.10482955</li>
   <li>Delacre, M., Lakens, D., &amp; Leys, C. (2017). Why Psychologists Should by Default Use Welch's t-test Instead of Student's t-test. <em>International Review of Social Psychology</em>, 30(1), 92–101. https://doi.org/10.31219/osf.io/sbp6k</li>
   <li>Satterthwaite, F. E. (1946). An Approximate Distribution of Estimates of Variance Components. <em>Biometrics Bulletin</em>, 2(6), 110–114. https://doi.org/10.2307/3002019</li>
   <li>Shapiro, S. S., &amp; Wilk, M. B. (1965). An Analysis of Variance Test for Normality (Complete Samples). <em>Biometrika</em>, 52(3–4), 591–611. https://doi.org/10.1093/biomet/52.3-4.591</li>
