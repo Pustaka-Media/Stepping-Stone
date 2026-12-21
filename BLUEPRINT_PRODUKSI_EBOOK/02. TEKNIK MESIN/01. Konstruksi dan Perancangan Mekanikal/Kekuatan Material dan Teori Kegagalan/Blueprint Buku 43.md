@@ -186,7 +186,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Penalti massa (%): selisih relatif massa batang hasil desain Soderberg terhadap Goodman pada beban identik.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk dua desain poros lentur dengan panjang dan material sama, rasio massa m_Soderberg/m_Goodman = (d_Soderberg/d_Goodman)^2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan Se = 220 MPa, Sy = 350 MPa, Sut = 580 MPa, sigma_a = 80 MPa, sigma_m = 140 MPa, rasio beban Soderberg = 0,7636 dan Goodman = 0,6050. Rasio d^3 = 1,262, sehingga rasio massa poros bulat = 1,168 (+16,8% lebih berat). Latihan: bandingkan penalti massa untuk sigma_m = 40 MPa (kunci: sekitar +5,4%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan Se = 220 MPa, Sy = 350 MPa, Sut = 580 MPa, sigma_a = 80 MPa, sigma_m = 140 MPa, rasio beban Soderberg = 0,7636 dan Goodman = 0,6050. Rasio d^3 = 1,262, sehingga rasio massa poros bulat = 1,168 (+16,8% lebih berat). Latihan: bandingkan penalti massa untuk sigma_m = 40 MPa (kunci: sekitar +6,9%).</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup optimasi biaya siklus hidup atau analisis keandalan probabilistik penuh.</p>
   <h4>Keterkaitan</h4><p>Menutup kajian Soderberg dan membuka pembahasan Goodman pada Bab 3. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
@@ -309,7 +309,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>n_f (-): faktor keamanan Gerber; koefisien kuadrat B = sigma_a/Se dan A = (sigma_m/Sut)^2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Persamaan kuadrat: (sigma_m/Sut)^2 * n_f^2 + (sigma_a/Se) * n_f - 1 = 0. Solusi positif: n_f = 0,5 * (Sut/sigma_m)^2 * (sigma_a/Se) * [ -1 + sqrt(1 + (2*sigma_m*Se/(Sut*sigma_a))^2) ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Sut = 600 MPa, Se = 240 MPa) memikul sigma_a = 100 MPa dan sigma_m = 120 MPa. Diperoleh A = (120/600)^2 = 0,0400, B = 100/240 = 0,4167. Akar positif 0,04*n^2 + 0,4167*n - 1 = 0 adalah n_f = 2,012. Bandingkan dengan Goodman: 1,622. Latihan: hitung n_f Gerber bila sigma_m = 180 MPa (kunci: n_f = 1,722).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (Sut = 600 MPa, Se = 240 MPa) memikul sigma_a = 100 MPa dan sigma_m = 120 MPa. Diperoleh A = (120/600)^2 = 0,0400, B = 100/240 = 0,4167. Akar positif 0,04*n^2 + 0,4167*n - 1 = 0 adalah n_f = 2,012. Bandingkan dengan Goodman: 1,622. Latihan: hitung n_f Gerber bila sigma_m = 180 MPa (kunci: n_f = 1,743).</p>
   <h4>Batas Cakupan</h4><p>Valid pada sigma_m >= 0; karena suku sigma_m dikuadratkan, jangan langsung memasukkan sigma_m negatif tanpa kajian Bab 8.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan pembanding dari Modified Goodman Bab 3 ke kurva non-linear. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
@@ -357,7 +357,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>C_a = 32*n_f*M_a / (pi*Se) dan C_m = 32*n_f*M_m / (pi*Sut).</p>
   <h4>Rumus &amp; prosedur</h4><p>Persamaan menjadi (C_m/d^3)^2 + (C_a/d^3) = 1. Tetapkan Z = d^3, maka Z = 0,5*(C_a + sqrt(C_a^2 + 4*C_m^2)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: M_a = 150 N.m, M_m = 250 N.m, Se = 230 MPa, Sut = 620 MPa, n_f = 1,8. Diperoleh C_a = 11.957,4 mm^3 dan C_m = 7.393,0 mm^3. Maka Z = 15.486,6 mm^3, sehingga d_min = 24,93 mm. Latihan: bandingkan dengan d_min Goodman Bab 3C (kunci: Gerber lebih ramping sekitar 1,6 mm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: M_a = 150 N.m, M_m = 250 N.m, Se = 230 MPa, Sut = 620 MPa, n_f = 1,8. Diperoleh C_a = 11.957,4 mm^3 dan C_m = 7.393,0 mm^3. Maka Z = 15.486,6 mm^3, sehingga d_min = 24,93 mm. Latihan: bandingkan dengan d_min Goodman Bab 3C (kunci: Gerber lebih ramping sekitar 1,92 mm).</p>
   <h4>Batas Cakupan</h4><p>Untuk desain industri umum tanpa uji komponen khusus, pastikan n_f Gerber lebih tinggi daripada n_f Goodman untuk mengimbangi sifat mediannya.</p>
   <h4>Keterkaitan</h4><p>Melengkapi rumus desain penampang dari Bab 2C dan 3C. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-11 s.d. 6-17), McGraw-Hill.</p>
   </details>
@@ -903,7 +903,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Kf,bahu dan Kf,pasak: faktor konsentrasi tegangan lelah yang dievaluasi pada dua penampang berbeda.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung n_f terpisah pada setiap lokasi kritis (bahu dan alur pasak) dengan diameter lokal masing-masing, lalu ambil nilai minimumnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bahu poros d = 30 mm (Kf = 1,65, M_a = 120 N.m, M_m = 150 N.m) dan alur pasak d = 34 mm (Kf = 2,14, M_a = 100 N.m, M_m = 120 N.m). Tegangan nominal bahu: sigma_a = 45,3 MPa (lokal 74,7 MPa). Nominal pasak: sigma_a = 25,9 MPa (lokal 55,5 MPa). Bahu poros lebih kritis! Latihan: hitung ulang jika jari-jari bahu diperbesar sehingga Kf turun ke 1,35 (kunci: alur pasak menjadi penentu).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bahu poros d = 30 mm (Kf = 1,65, M_a = 120 N.m, M_m = 150 N.m) dan alur pasak d = 34 mm (Kf = 2,14, M_a = 100 N.m, M_m = 120 N.m). Tegangan nominal bahu: sigma_a = 45,3 MPa (lokal 74,7 MPa). Nominal pasak: sigma_a = 25,9 MPa (lokal 55,5 MPa). Bahu poros lebih kritis! Latihan: hitung ulang jika jari-jari bahu diperbesar sehingga Kf turun ke 1,35 (kunci: bahu poros masih sedikit lebih kritis dengan sigma_a lokal 61,1 MPa).</p>
   <h4>Batas Cakupan</h4><p>Jika dua takik sangat berdekatan (jarak < 1 kali kedalaman takik), gunakan simulasi elemen hingga (FEA).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan geometri poros ke keputusan revisi fillet pada Bab 19. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   <h4>Kesalahan umum</h4><p>Mengambil Kf tertinggi dari satu titik dan menggabungkannya dengan momen lentur tertinggi dari titik poros yang berbeda.</p>
@@ -1128,7 +1128,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>d (mm): diameter poros; M_a (N.mm): momen lentur amplitudo; T_m (N.mm): torsi rata-rata konstan.</p>
   <h4>Rumus &amp; prosedur</h4><p>1/n_f = (16/(pi*d^3)) * [ (2*Kf*M_a)/Se + sqrt(3)*(Kfs*T_m)/Sut ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: poros (d = 35 mm, Se = 210 MPa, Sut = 620 MPa, Kf = 1,6, Kfs = 1,4) memikul M_a = 200 N.m dan T_m = 300 N.m. Nilai 16/(pi*35^3) = 0,0001188. Suku dalam kurung = 2*1,6*200000/210 + 1,732*1,4*300000/620 = 4.220,9 mm^3. Maka 1/n_f = 0,5014, memberi n_f = 1,994. Latihan: hitung diameter minimum untuk target n_f = 2,0 (kunci: 36,9 mm, pilih 38 mm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: poros (d = 35 mm, Se = 210 MPa, Sut = 620 MPa, Kf = 1,6, Kfs = 1,4) memikul M_a = 200 N.m dan T_m = 300 N.m. Nilai 16/(pi*35^3) = 0,0001188. Suku dalam kurung = 2*1,6*200000/210 + 1,732*1,4*300000/620 = 4.220,9 mm^3. Maka 1/n_f = 0,5014, memberi n_f = 1,994. Latihan: hitung diameter minimum untuk target n_f = 2,0 (kunci: 35,03 mm, pilih 36 mm atau 38 mm sesuai ukuran standar).</p>
   <h4>Batas Cakupan</h4><p>Wajib tetap memeriksa luluh statik siklus pertama DE-Langer.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Modified Goodman Bab 3 pada poros transmisi nyata. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-12 s.d. 6-16), McGraw-Hill.</p>
   </details>
@@ -1230,7 +1230,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>S_p (MPa): kekuatan bukti (proof strength) baut; n_p (-): faktor keamanan terhadap beban bukti.</p>
   <h4>Rumus &amp; prosedur</h4><p>n_f = Se*(Sut - sigma_i) / [ sigma_a*(Sut + Se) ]; n_p = S_p / (sigma_i + 2*sigma_a).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutkan data Subbab 14A (Sut = 800, Sp = 600, Se = 129, sigma_i = 450,8, sigma_a = 29,7 MPa). Diperoleh n_f = 129*(800-450,8) / [29,7*(800+129)] = 1,633. Cek beban bukti: n_p = 600 / (450,8 + 59,4) = 1,176. Latihan: hitung n_f jika Se turun menjadi 100 MPa (kunci: n_f = 1,297).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutkan data Subbab 14A (Sut = 800, Sp = 600, Se = 129, sigma_i = 450,8, sigma_a = 29,7 MPa). Diperoleh n_f = 129*(800-450,8) / [29,7*(800+129)] = 1,633. Cek beban bukti: n_p = 600 / (450,8 + 59,4) = 1,176. Latihan: hitung n_f jika Se turun menjadi 100 MPa (kunci: n_f = 1,306).</p>
   <h4>Batas Cakupan</h4><p>Nilai Se baut sangat dipengaruhi metode pembuatan ulir (rolled vs cut thread) dan telah memasukkan Kf ulir.</p>
   <h4>Keterkaitan</h4><p>Mengevaluasi dua batas paralel sebagaimana ditekankan pada Bab 6. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
   </details>
@@ -1318,7 +1318,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Jika sigma_ar,i <= Se (baja, model Miner standar), maka d_i = 0. Jika sigma_ar,i > Se, gunakan N_i = (sigma_ar,i/a)^(1/b).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: baja (a = 1458 MPa, b = -0,14379, Se = 200 MPa, Sut = 600 MPa). Blok 1: 10.000 siklus pada sigma_a = 190, sigma_m = 200 MPa -> sigma_ar,1 = 285,0 MPa -> N_1 = 85.152 siklus -> d_1 = 0,117. Blok 2: 500.000 siklus pada sigma_a = 140, sigma_m = 150 MPa -> sigma_ar,2 = 186,7 MPa (< 200 MPa) -> d_2 = 0. Total D = 0,117. Latihan: apakah Blok 2 benar-benar tidak merusak jika retak sudah mulai dari Blok 1? (kunci: lihat Subbab 15E).</p>
   <h4>Batas Cakupan</h4><p>Konservatif terhadap beban puncak jarang tetap perlu dicermati bila muncul LCF.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan langsung Bab 11 (Basquin) dan Bab 15A (Miner). <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung Bab 11 (Basquin) dan Bab 15A (Miner). <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17) dan Bab 7 (Desain Poros), McGraw-Hill.</p>
   </details>
   <details>
   <summary><h3>C. Menghitung Jumlah Pengulangan Blok (Repetisi B) hingga Gagal</h3></summary>
@@ -1366,7 +1366,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Setelah n_1 siklus pada tingkat 1 (S_1, N_1), sisa kapasitas N_2_sisa dapat didekati lewat kurva S-N baru yang menghubungkan titik (n_1_sisa, S_1) dengan batas lelah yang telah terdegradasi.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: komponen mengalami beban tinggi 70% dari umurnya (n_1/N_1 = 0,70). Menurut aturan Miner, sisa fraksi di tingkat kedua tinggal 0,30. Bila tingkat kedua semula berumur N_2 = 300.000 siklus, sisa umurnya adalah 90.000 siklus. Latihan: hitung ulang sisa umur bila beban awal ternyata menghabiskan 85% umur (kunci: 45.000 siklus).</p>
   <h4>Batas Cakupan</h4><p>Metode grafis Shigley bersifat heuristik; verifikasi uji sangat disarankan untuk komponen keselamatan kritis.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pengantar langsung ke pembahasan efek urutan beban di Bab 17. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pengantar langsung ke pembahasan efek urutan beban di Bab 17. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17) dan Bab 7 (Desain Poros), McGraw-Hill.</p>
   </details>
   <details>
   <summary><h3>F. Kesalahan Umum: Menggunakan Tegangan Maksimum Tunggal Menggantikan Tabel Miner</h3></summary>
@@ -1402,7 +1402,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>alpha_i (-): fraksi jumlah siklus pada tingkat tegangan i terhadap total siklus (sum(alpha_i) = 1).</p>
   <h4>Rumus &amp; prosedur</h4><p>N_total = 1 / sum(alpha_i / N_i). Pastikan alpha_i adalah fraksi siklus, bukan semata fraksi waktu bila frekuensi tiap mode berubah!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin beroperasi pada 20% siklus tegangan tinggi (N_1 = 5x10^4), 30% sedang (N_2 = 5x10^5), dan 50% rendah (N_3 = 5x10^6). Nilai sum(alpha_i/N_i) = 0,00000470. Maka N_total = 212.766 siklus! Perhatikan bahwa 20% beban tinggi menyumbang 85,1% dari total kerusakan. Latihan: hitung ulang N_total jika beban tinggi dikurangi menjadi 10% dan dipindah ke beban rendah (kunci: 370.370 siklus).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: mesin beroperasi pada 20% siklus tegangan tinggi (N_1 = 5x10^4), 30% sedang (N_2 = 5x10^5), dan 50% rendah (N_3 = 5x10^6). Nilai sum(alpha_i/N_i) = 0,00000470. Maka N_total = 212.766 siklus! Perhatikan bahwa 20% beban tinggi menyumbang 85,1% dari total kerusakan. Latihan: hitung ulang N_total jika beban tinggi dikurangi menjadi 10% dan dipindah ke beban rendah (kunci: 367.647 siklus).</p>
   <h4>Batas Cakupan</h4><p>Pengolahan sinyal acak mentah menjadi histogram (rainflow counting) berada di luar cakupan inti buku ini.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 15C ke bentuk data industri yang paling umum. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 9-10, Pearson.</p>
   </details>
@@ -1436,7 +1436,7 @@
   <h4>Rumus &amp; prosedur</h4><p>c_i = [ (n_i / N_i) / sum(n_j / N_j) ] * 100%.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: dari Subbab 16A, Blok 1 (d_1/alpha = 4,0e-6), Blok 2 (6,0e-7), Blok 3 (1,0e-7). Total = 4,7e-6. Kontribusi: Blok 1 = 85,1%, Blok 2 = 12,8%, Blok 3 = 2,1%. Artinya memperkecil beban puncak pada Blok 1 memberi peningkatan umur jauh lebih besar daripada menghilangkan Blok 3! Latihan: hitung ulang N_total jika Blok 1 saja yang umurnya digandakan menjadi 10^5 siklus (kunci: 370.370 siklus, naik 74%).</p>
   <h4>Batas Cakupan</h4><p>Analisis Pareto berlaku untuk ranking proporsional; tidak menggantikan pemeriksaan luluh statik.</p>
-  <h4>Keterkaitan</h4><p>Menjadi alat diagnostik utama untuk Bab 19. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
+  <h4>Keterkaitan</h4><p>Menjadi alat diagnostik utama untuk Bab 19. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17) dan Bab 7 (Desain Poros), McGraw-Hill.</p>
   </details>
   <details>
   <summary><h3>D. Analisis Sensitivitas Umur Total terhadap Variasi 10% Amplitudo Beban</h3></summary>
@@ -1589,7 +1589,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Rasio umur blok R_N = N_1 / N_2 (-).</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi D_total = x + (1 - x^(R_N^0,4)) pada x = n_1/N_1 = 0,50 untuk variasi R_N.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada x = 0,50: bila R_N = 1,0 maka D = 1,000; bila R_N = 0,1 maka p = 0,398, D = 0,741; bila R_N = 0,01 maka D = 0,604; bila R_N = 0,001 maka p = 0,063, D = 0,543. Latihan: pada R_N berapa D_total mulai turun di bawah 0,70? (kunci: sekitar R_N <= 0,02).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada x = 0,50: bila R_N = 1,0 maka D = 1,000; bila R_N = 0,1 maka p = 0,398, D = 0,741; bila R_N = 0,01 maka D = 0,604; bila R_N = 0,001 maka p = 0,063, D = 0,543. Latihan: pada R_N berapa D_total mulai turun di bawah 0,70? (kunci: sekitar R_N < 0,059).</p>
   <h4>Batas Cakupan</h4><p>Jangan menerapkan persamaan H-L jika blok pertama hanya terdiri dari beberapa siklus luluh statik.</p>
   <h4>Keterkaitan</h4><p>Memperkuat dasar keputusan apakah cukup memakai Miner di Bab 17E. <strong>Sumber:</strong> Manson, S. S., & Halford, G. R. (1981), Practical Implementation of the Double Linear Damage Rule and Damage Curve Approach for Treating Cumulative Fatigue Damage, International Journal of Fracture, 17(2), 169-192.</p>
   </details>
@@ -1660,7 +1660,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung sigma_a_prime dan sigma_m_prime tiap blok, cek n_y puncak, ubah ke sigma_ar via Goodman, lalu hitung D untuk target 10^7 siklus.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: poros d = 36 mm (Se = 210 MPa, Sut = 620 MPa, Sy = 420 MPa, Kf = 1,70, Kfs = 1,40). Blok normal: M_a = 310 N.m, T_m = 400 N.m memberi sigma_a_prime = 115,1 MPa, sigma_m_prime = 105,9 MPa, sehingga n_f = 1,391 (aman). Blok berat (+50%): M_a = 465 N.m, T_m = 600 N.m memberi sigma_a_prime = 172,6 MPa, sigma_m_prime = 158,8 MPa, sehingga n_f turun menjadi 0,928 (gagal lelah; umur terbatas). Latihan: hitung n_y pada blok berat (kunci: n_y = 420 / (172,6 + 158,8) = 1,27, tidak luluh statik namun patah lelah).</p>
   <h4>Batas Cakupan</h4><p>Menjadi data dasar yang akan dioptimalkan melalui tiga opsi pada Subbab 19B hingga 19D.</p>
-  <h4>Keterkaitan</h4><p>Menggabungkan seluruh alat dari Bab 3, Bab 6, Bab 10, Bab 13, dan Bab 15. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan seluruh alat dari Bab 3, Bab 6, Bab 10, Bab 13, dan Bab 15. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17) dan Bab 7 (Desain Poros), McGraw-Hill.</p>
   </details>
   <details>
   <summary><h3>B. Opsi 1: Memperbesar Jari-Jari Fillet untuk Menurunkan Kf</h3></summary>
@@ -1676,7 +1676,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung ulang nilai DE-Goodman menggunakan nilai Kf dan Kfs baru tanpa mengubah diameter d = 36 mm.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada blok berat Subbab 19A (M_a = 465 N.m, T_m = 600 N.m, d = 36 mm), jika Kf turun 1,70 menjadi 1,30 dan Kfs turun 1,40 menjadi 1,18, maka sigma_a_prime turun ke 132,0 MPa dan sigma_m_prime turun ke 133,9 MPa. Faktor keamanan blok berat naik dari 0,928 menjadi 1,184 (lulus &gt; 1,15). Latihan: apakah perubahan fillet juga memperpanjang umur Miner menjadi tak terbatas? (kunci: ya, karena n_f &gt; 1,0).</p>
   <h4>Batas Cakupan</h4><p>Perbesar fillet hanya jika masih cukup bidang sandar bagi ring dalam bantalan.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan hubungan geometri-takik dari Buku 39 dan Bab 10. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan hubungan geometri-takik dari Buku 39 dan Bab 10. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17) dan Bab 7 (Desain Poros), McGraw-Hill.</p>
   </details>
   <details>
   <summary><h3>C. Opsi 2: Memperbesar Diameter Poros vs Pengaruh Berat dan Bantalan</h3></summary>
@@ -1692,7 +1692,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Pilih diameter standar lebih besar (misal 40 mm), perbarui faktor k_b, lalu hitung ulang n_f blok berat.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: memperbesar poros Subbab 19A dari 36 mm ke 40 mm mengurangi tegangan sebesar 27,1% dan menaikkan n_f blok berat dari 0,928 menjadi 1,273 (sebelum koreksi ulang k_b). Penalti massa poros adalah +23,5%, namun juga memaksa penggantian bantalan ukuran lebih besar. Latihan: cek persentase penurunan k_b dari d = 36 mm ke d = 40 mm (kunci: -1,1%).</p>
   <h4>Batas Cakupan</h4><p>Pilihan tepat bila modifikasi fillet tidak memungkinkan atau beban masa depan diprediksi masih naik.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan iterasi faktor ukuran dari Subbab 13E. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan iterasi faktor ukuran dari Subbab 13E. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17) dan Bab 7 (Desain Poros), McGraw-Hill.</p>
   </details>
   <details>
   <summary><h3>D. Opsi 3: Peningkatan Mutu Material atau Shot Peening Permukaan</h3></summary>
@@ -1724,7 +1724,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Urutkan opsi dari biaya terendah dengan dampak kenaikan n_f tertinggi yang masih memenuhi batas ruang dan keandalan proyek.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada poros mixer Subbab 19A, Opsi 1 (revisi fillet ke jari-jari lebih besar) dipilih sebagai solusi nomor satu karena mengangkat n_f blok berat dari 0,928 menjadi 1,184 dengan biaya permesinan minimal dan nol tambahan massa. Jika ruang bantalan tak mengizinkan, Opsi 3 (AISI 4140 QT, n_f = 1,312) dipilih. Latihan: buat justifikasi satu kalimat kapan buku lanjutan tentang mekanika retakan (Buku 46) wajib digunakan (kunci: ketika komponen sudah terdeteksi memiliki retak awal atau cacat las melalui NDT).</p>
   <h4>Batas Cakupan</h4><p>Penutup resmi Buku 43; seluruh analisis kelelahan beban acak spektrum penuh dan mekanika retak (LEFM, Paris Law) diteruskan ke buku seri selanjutnya.</p>
-  <h4>Keterkaitan</h4><p>Menyatukan benang merah dari Bab 1 hingga Bab 19 dan mengarahkan pembaca ke kelanjutan seri di Pustaka-Media/Stepping-Stone. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17), Bab 8 & Bab 10, McGraw-Hill.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan benang merah dari Bab 1 hingga Bab 19 dan mengarahkan pembaca ke kelanjutan seri di Pustaka-Media/Stepping-Stone. <strong>Sumber:</strong> Budynas & Nisbett (2020), Shigley's Mechanical Engineering Design, ed. ke-11, Bab 6 (Bagian 6-17) dan Bab 7 (Desain Poros), McGraw-Hill.</p>
   </details>
 </details>
 
