@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Perancangan tata letak (<em>layout</em>) PCB untuk sinyal analog dan digital frekuensi rendah hingga menengah (&lt;100 MHz); pemilihan <em>stackup</em> 2–4 lapis; lebar jalur IPC-2221B/C; jarak <em>clearance/creepage</em> Tabel 6-1; perancangan <em>ground plane</em> dan jalur <em>return current</em>; penempatan kapasitor <em>decoupling</em>; pengurangan <em>crosstalk</em> (aturan 3W); dasar EMI/EMC (FCC Part 15 Subpart B), filter ferit/CMC, <em>shielding</em>, dan pengukuran <em>pre-compliance</em>. <strong>Pengecualian tegas:</strong> Desain <em>high-speed</em> PCB (&gt;100 MHz, simulasi <em>differential pair</em> GHz, <em>DDR length matching</em>) dirujuk ke Buku 27 (Simulasi PCB).</p>
 
-<p><strong>Rujukan Utama:</strong> IPC-2221B/C (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">Kalkulator Lebar Jalur DigiKey</a>; <a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IndiPCB Tabel 6-1 Clearance</a>; <a href="https://resources.altium.com/p/using-an-ipc-2221-calculator-for-high-voltage-design">Altium HV IPC-2221</a>); Grounding &amp; Arus Balik (<a href="https://www.analog.com/en/resources/technical-articles/successful-pcb-grounding-with-mixedsignal-chips--follow-the-path-of-least-impedance.html">Analog Devices Mixed-Signal Grounding</a>; <a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512</a>; <a href="https://jlcpcb.com/blog/understanding-star-grounding-pcb-design-ultimate-guide">JLCPCB Star Grounding</a>); Decoupling (<a href="https://www.pcbway.com/blog/PCB_Design_Layout/Why_Should_a_Decoupling_Capacitor_Be_Placed_Close_to_the_IC_c7de9a08.html">PCBWay Decoupling</a>); Crosstalk &amp; EMI (<a href="https://resources.altium.com/p/introduction-high-speed-pcb-designing-how-eliminate-crosstalk">Altium Crosstalk 3W</a>; <a href="https://article.murata.com/en-global/article/basics-of-noise-countermeasures-lesson-4">Murata Chip Ferrite Beads</a>; <a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B">FCC 47 CFR Part 15 Subpart B</a>); serta Alur CAD (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">KiCad 9.0 Docs</a>).</p>
+<p><strong>Rujukan Utama:</strong> IPC-2221B/C (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">Kalkulator Lebar Jalur DigiKey</a>; <a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IndiPCB Tabel 6-1 Clearance</a>; <a href="https://resources.altium.com/p/using-an-ipc-2221-calculator-for-high-voltage-design">Altium HV IPC-2221</a>); Grounding &amp; Arus Balik (<a href="https://www.analog.com/en/resources/technical-articles/successful-pcb-grounding-with-mixedsignal-chips--follow-the-path-of-least-impedance.html">Analog Devices Mixed-Signal Grounding</a>; <a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512</a>; <a href="https://jlcpcb.com/blog/understanding-star-grounding-pcb-design-ultimate-guide">JLCPCB Star Grounding</a>); Decoupling (<a href="https://www.pcbway.com/blog/PCB_Design_Layout/Why_Should_a_Decoupling_Capacitor_Be_Placed_Close_to_the_IC_c7de9a08.html">PCBWay Decoupling</a>); Crosstalk &amp; EMI (<a href="https://resources.altium.com/p/introduction-high-speed-pcb-designing-how-eliminate-crosstalk">Altium Crosstalk 3W</a>; <a href="https://article.murata.com/en-global/article/basics-of-noise-countermeasures-lesson-4">Murata Chip Ferrite Beads</a>; <a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B">FCC 47 CFR Part 15 Subpart B</a>); serta Alur CAD (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">KiCad 9.0 Docs</a>). Standar tambahan yang dirujuk sesuai subbab: IPC-7351 (<em>footprint</em>), IEC 60384-14 (kapasitor X/Y), dan IEC 61000-4-2/4/5 (imunitas).</p>
 
 <details>
 <summary><h2>Bab 1: Peta Desain PCB, Alur Kerja, dan Batas Cakupan</h2></summary>
@@ -14,7 +14,7 @@
 
   <details>
   <summary><h3>A. Dari Skematik ke Berkas Gerber dan BOM Produksi</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Tahap 1: Penangkapan skematik (netlist, nilai komponen, anotasi referensi R/C/U). Menjadi kompas alur kerja seluruh buku dari Bab 2 hingga Bab 18.</p>
+  <p><strong>Catatan:</strong> Tahap 1: Penangkapan skematik (netlist, nilai komponen, anotasi referensi R/C/U). Menjadi kompas alur kerja seluruh buku dari Bab 2 hingga Bab 18.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -27,14 +27,14 @@
     <li>Tahap 3: Penentuan outline mekanik, lubang baut, penempatan konektor dan komponen kritis.</li>
     <li>Tahap 4: Perutean jalur daya, <em>ground plane</em>, dan sinyal, lalu Design Rule Check (DRC).</li>
     <li>Tahap 5: Ekspor berkas Gerber RS-274X, drill file Excellon, BOM, dan pick-and-place.</li>
-    <li>Sumber: Standar industri IPC-2221 dan praktik alur kerja CAD PCB modern (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Standar industri IPC-2221 dan praktik alur kerja CAD PCB modern (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gerber adalah format vektor standar yang menggambarkan setiap lapisan tembaga, <em>solder mask</em>, dan <em>silkscreen</em> ke pabrik PCB; DRC memeriksa pelanggaran jarak dan lebar jalur secara otomatis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Dari Skematik ke Berkas Gerber dan BOM Produksi</em> sebelum memulai verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan.</li><li>Terapkan aspek operasional kunci: Tahap 2: Pemilihan footprint akurat serta penetapan design rules (lebar jalur, <em>clearance</em>, via).</li><li>Pastikan keputusan tetap berada dalam batas desain (Tidak membahas pengoperasian tombol spesifik satu perangkat lunak CAD (konsep berlaku lintas alat seperti KiCad, Altium, atau Eagle)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan pada objek <em>Dari Skematik ke Berkas Gerber dan BOM Produksi</em> dengan fokus: Tahap 1: Penangkapan skematik (netlist, nilai komponen, anotasi referensi R/C/U).</li><li>Laksanakan kendali desain: Tahap 2: Pemilihan footprint akurat serta penetapan design rules (lebar jalur, <em>clearance</em>, via).</li><li>Jaga kepatuhan terhadap batas desain: Tidak membahas pengoperasian tombol spesifik satu perangkat lunak CAD (konsep berlaku lintas alat seperti KiCad, Altium, atau Eagle).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan kontrol motor 24 V memiliki 45 komponen; setelah netlist lolos Electrical Rule Check (ERC), designer membuat outline 80×60 mm, membagi zona daya dan logika, lalu mengekspor 7 berkas Gerber + 1 berkas bor sebelum memesan prototipe. Latihan: (1) Apa perbedaan ERC dan DRC? [Jawaban: ERC mengecek logika sambungan pada skematik; DRC mengecek geometri fisik pada layout PCB]. (2) Sebutkan 3 berkas wajib saat memesan fabrikasi PCB polos [Jawaban: Gerber tembaga/mask/<em>silkscreen</em>, file outline/edge cuts, dan file bor Excellon].</p>
@@ -52,7 +52,7 @@
 
   <details>
   <summary><h3>B. Batas Frekuensi dan Pembedaan Desain PCB &lt;100 MHz vs High-Speed</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Kriteria praktis jalur pendek vs jalur transmisi: perbandingan panjang jalur terhadap waktu naik (<em>rise time</em>) sinyal. Memperjelas batas antara Buku 35 ini dengan buku simulasi elektromagnetik lanjut.</p>
+  <p><strong>Catatan:</strong> Kriteria praktis jalur pendek vs jalur transmisi: perbandingan panjang jalur terhadap waktu naik (<em>rise time</em>) sinyal. Memperjelas batas antara Buku 35 ini dengan buku simulasi elektromagnetik lanjut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -64,14 +64,14 @@
     <li>Pada sinyal digital di bawah 100 MHz dengan <em>rise time</em> lambat (&gt;3–5 ns), fokus utama adalah arus balik, <em>ground plane</em>, dan EMI.</li>
     <li>Topik yang TIDAK dibahas mendalam: simulasi differential pair GHz, length matching DDR, dan full-wave 3D EM solver.</li>
     <li>Mengapa kenaikan frekuensi harmonisa dari tepi sinyal tajam tetap bisa memicu radiasi EMI di atas 100 MHz.</li>
-    <li>Sumber: Batas cakupan Buku 35 dan rujukan lanjutan Buku 27 (Simulasi PCB) (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Batas cakupan Buku 35 dan rujukan lanjutan Buku 27 (Simulasi PCB) (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bukan hanya frekuensi clock fundamental yang menentukan EMI, melainkan waktu naik (<em>rise time</em>, tr) sinyal; perkiraan bandwidth lutut sekitar f_knee ≈ 0,5 / tr.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>f_knee ≈ 0,5 / tr</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Pada sinyal digital di bawah 100 MHz dengan <em>rise time</em> lambat (&gt;3–5 ns), fokus utama adalah arus balik, <em>ground plane</em>, dan EMI.</li><li>Pastikan keputusan tetap berada dalam batas desain (<em>High-speed</em> PCB (&gt;100 MHz) tidak dibahas lebih jauh di sini dan dirujuk ke Buku 27 (Simulasi PCB)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan pada objek <em>Batas Frekuensi dan Pembedaan Desain PCB &lt;100 MHz vs High-Speed</em> dengan fokus: Kriteria praktis jalur pendek vs jalur transmisi: perbandingan panjang jalur terhadap waktu naik (<em>rise time</em>) sinyal.</li><li>Laksanakan kendali desain: Pada sinyal digital di bawah 100 MHz dengan <em>rise time</em> lambat (&gt;3–5 ns), fokus utama adalah arus balik, <em>ground plane</em>, dan EMI.</li><li>Jaga kepatuhan terhadap batas desain: <em>High-speed</em> PCB (&gt;100 MHz) tidak dibahas lebih jauh di sini dan dirujuk ke Buku 27 (Simulasi PCB).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal clock mikrokontroler hanya 16 MHz, namun bila tepi naiknya tr = 2 ns, harmonisa signifikan dapat mencapai ~0,5 / 2 ns = 250 MHz sehingga berisiko melanggar batas radiasi FCC 30–960 MHz. Latihan: (1) Hitung f_knee untuk sinyal dengan tr = 5 ns [Jawaban: 0,5 / 5 ns = 100 MHz]. (2) Mengapa sinyal 10 MHz tetap butuh <em>ground plane</em> rapi? [Jawaban: karena tepi sinyal tajam mengandung harmonisa berfrekuensi jauh lebih tinggi].</p>
@@ -89,7 +89,7 @@
 
   <details>
   <summary><h3>C. Membaca Spesifikasi Dasar Pabrik PCB</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Parameter umum prototipe ekonomis: lebar/jarak jalur minimum 5–6 mil (0,127–0,15 mm) untuk papan 2 lapis 1 oz. Menghubungkan aturan teori Bab 1 dengan realitas manufaktur.</p>
+  <p><strong>Catatan:</strong> Parameter umum prototipe ekonomis: lebar/jarak jalur minimum 5–6 mil (0,127–0,15 mm) untuk papan 2 lapis 1 oz. Menghubungkan aturan teori Bab 1 dengan realitas manufaktur.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -101,14 +101,14 @@
     <li>Ukuran lubang bor minimum via mekanik standar (0,2–0,3 mm) dan lebar cincin tembaga (<em>annular ring</em>).</li>
     <li>Toleransi registrasi <em>solder mask</em>, ketebalan papan standar 1,6 mm, dan jenis finishing permukaan (HASL, ENIG).</li>
     <li>Cara memilih batas desain yang aman (mis. 0,2 mm bila fab mendukung 0,15 mm) untuk menaikkan yield.</li>
-    <li>Sumber: Dokumentasi kapabilitas standar manufaktur rigid PCB (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Dokumentasi kapabilitas standar manufaktur rigid PCB (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Trace/space adalah lebar minimum jalur tembaga dan celah minimum di antara dua jalur yang mampu dietsa pabrik tanpa putus atau hubung singkat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Membaca Spesifikasi Dasar Pabrik PCB</em> sebelum memulai verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan.</li><li>Terapkan aspek operasional kunci: Ukuran lubang bor minimum via mekanik standar (0,2–0,3 mm) dan lebar cincin tembaga (<em>annular ring</em>).</li><li>Pastikan keputusan tetap berada dalam batas desain (Hanya membahas rigid FR-4 standar; flex PCB dan rigid-flex berada di luar fokus utama buku ini).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan pada objek <em>Membaca Spesifikasi Dasar Pabrik PCB</em> dengan fokus: Parameter umum prototipe ekonomis: lebar/jarak jalur minimum 5–6 mil (0,127–0,15 mm) untuk papan 2 lapis 1 oz.</li><li>Laksanakan kendali desain: Ukuran lubang bor minimum via mekanik standar (0,2–0,3 mm) dan lebar cincin tembaga (<em>annular ring</em>).</li><li>Jaga kepatuhan terhadap batas desain: Hanya membahas rigid FR-4 standar; flex PCB dan rigid-flex berada di luar fokus utama buku ini.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika pabrik menetapkan batas minimum 0,15 mm/0,15 mm (6 mil/6 mil) untuk 1 oz, menggunakan jalur sinyal 0,25 mm dan celah 0,20 mm memberi margin aman terhadap variasi etsa tanpa menambah biaya. Latihan: (1) Konversi 10 mil ke milimeter [Jawaban: 0,254 mm]. (2) Mengapa papan 2 oz biasanya menuntut celah jalur lebih lebar dari 1 oz? [Jawaban: tembaga lebih tebal lebih sulit dietsa lurus tanpa undercut].</p>
@@ -126,7 +126,7 @@
 
   <details>
   <summary><h3>D. Keseimbangan Kinerja Listrik, Termal, Mekanik, dan Biaya</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Trade-off biaya 2 lapis vs 4 lapis: papan 4 lapis lebih mahal namun sering memangkas ukuran board dan lolos uji EMI lebih cepat. Memberi kerangka keputusan sebelum masuk ke aturan detail Bab 3–18.</p>
+  <p><strong>Catatan:</strong> Trade-off biaya 2 lapis vs 4 lapis: papan 4 lapis lebih mahal namun sering memangkas ukuran board dan lolos uji EMI lebih cepat. Memberi kerangka keputusan sebelum masuk ke aturan detail Bab 3–18.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -138,14 +138,14 @@
     <li>Pertimbangan suhu: disipasi komponen daya dan kapasitas arus tembaga (IPC-2221).</li>
     <li>Kendala mekanik: posisi port eksternal, tombol, layar, dan jarak aman komponen ke tepi papan.</li>
     <li>Kemudahan perakitan dan perbaikan (test point, <em>silkscreen</em> polaritas, jarak pin).</li>
-    <li>Sumber: Prinsip DFM/DFT (Design for Manufacturing and Testing) IPC-2221 (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">IPC-2221B/C §6.2 &amp; Kalkulator Lebar Jalur DigiKey</a>).</li>
+    <li>Sumber: Prinsip DFM/DFT (Design for Manufacturing and Testing) IPC-2221 (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>DFM memastikan papan mudah diproduksi dengan sedikit cacat; DFT memastikan titik uji (test point) mudah dijangkau probe saat inspeksi dan debugging.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Keseimbangan Kinerja Listrik, Termal, Mekanik, dan Biaya</em> sebelum memulai verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan.</li><li>Terapkan aspek operasional kunci: Pertimbangan suhu: disipasi komponen daya dan kapasitas arus tembaga (IPC-2221).</li><li>Pastikan keputusan tetap berada dalam batas desain (Berlaku untuk produk hobi serius hingga produk komersial skala kecil-menengah).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan pada objek <em>Keseimbangan Kinerja Listrik, Termal, Mekanik, dan Biaya</em> dengan fokus: Trade-off biaya 2 lapis vs 4 lapis: papan 4 lapis lebih mahal namun sering memangkas ukuran board dan lolos uji EMI lebih cepat.</li><li>Laksanakan kendali desain: Pertimbangan suhu: disipasi komponen daya dan kapasitas arus tembaga (IPC-2221).</li><li>Jaga kepatuhan terhadap batas desain: Berlaku untuk produk hobi serius hingga produk komersial skala kecil-menengah.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada proyek produk konsumen dengan mikrokontroler dan radio, beralih dari 2 lapis sempit ke 4 lapis dengan <em>ground plane</em> utuh memang menaikkan biaya papan polos sedikit, tetapi menghemat berminggu-minggu revisi akibat gagal uji emisi EMI. Latihan: (1) Sebutkan 2 manfaat menambah test point pada jalur daya utama [Jawaban: memudahkan pengukuran tegangan saat produksi dan mempercepat pelacakan gangguan]. (2) Mengapa komponen berat tidak boleh diletakkan terlalu dekat tepi papan tipis? [Jawaban: rentan retak solder saat papan melentur].</p>
@@ -163,7 +163,7 @@
 
   <details>
   <summary><h3>E. Daftar Kesalahan Klasik Pemula pada Desain PCB Pertama</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Jalur daya dan ground dibuat sama tipisnya dengan jalur sinyal (0,25 mm) untuk arus &gt;1 A. Berfungsi sebagai jangkar pencegahan sebelum mempelajari rincian teknis di bab-bab berikutnya.</p>
+  <p><strong>Catatan:</strong> Jalur daya dan ground dibuat sama tipisnya dengan jalur sinyal (0,25 mm) untuk arus &gt;1 A. Berfungsi sebagai jangkar pencegahan sebelum mempelajari rincian teknis di bab-bab berikutnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -176,14 +176,14 @@
     <li>Kapasitor <em>decoupling</em> diletakkan jauh di sudut papan, bukan tepat di dekat pin VCC IC.</li>
     <li>Tidak memberi ruang jarak aman tegangan tinggi sesuai IPC-2221 (terutama pada input AC 230 V).</li>
     <li>Label <em>silkscreen</em> menimpa pad solder atau terpotong tepi komponen setelah disolder.</li>
-    <li>Sumber: Ringkasan prinsip dasar IPC-2221 dan kontrol EMI (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Ringkasan prinsip dasar IPC-2221 dan kontrol EMI (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian besar kegagalan prototipe PCB pertama berasal dari tata letak daya, arus balik ground, atau kesalahan footprint mekanik—bukan kesalahan teori skematik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Daftar Kesalahan Klasik Pemula pada Desain PCB Pertama</em> sebelum memulai verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan.</li><li>Terapkan aspek operasional kunci: <em>Ground plane</em> terpotong-potong menjadi pulau-pulau sempit tanpa penghubung via.</li><li>Pastikan keputusan tetap berada dalam batas desain (Berlaku sebagai pengantar umum sebelum uraian mendalam tiap topik).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah verifikasi tahapan alur skematik-ke-Gerber dan batas frekuensi kerja papan pada objek <em>Daftar Kesalahan Klasik Pemula pada Desain PCB Pertama</em> dengan fokus: Jalur daya dan ground dibuat sama tipisnya dengan jalur sinyal (0,25 mm) untuk arus &gt;1 A.</li><li>Laksanakan kendali desain: <em>Ground plane</em> terpotong-potong menjadi pulau-pulau sempit tanpa penghubung via.</li><li>Jaga kepatuhan terhadap batas desain: Berlaku sebagai pengantar umum sebelum uraian mendalam tiap topik.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan Arduino kustom sering mengalami reset acak ketika relay menyala karena jalur ground relay menyatu tipis dengan ground mikrokontroler. Solusi langsungnya adalah memperlebar jalur arus besar dan memakai bidang ground terpadu. Latihan: (1) Mengapa <em>silkscreen</em> di atas pad tembaga terbuka berbahaya? [Jawaban: cat silkscreen menghambat pembasahan timah saat penyolderan]. (2) Sebutkan gejala khas <em>decoupling</em> yang terlalu jauh [Jawaban: noise catu daya meningkat atau IC reset mendadak saat beban beralih].</p>
@@ -210,7 +210,7 @@
 
   <details>
   <summary><h3>A. Karakteristik Material FR-4, Konstanta Dielektrik, dan Tg</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: FR-4 adalah komposit serat kaca tenun dengan resin epoksi tahan api. Menjadi fondasi bagi perhitungan termal dan jarak isolasi pada Bab 4–5.</p>
+  <p><strong>Catatan:</strong> FR-4 adalah komposit serat kaca tenun dengan resin epoksi tahan api. Menjadi fondasi bagi perhitungan termal dan jarak isolasi pada Bab 4–5.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -222,14 +222,14 @@
     <li>Konstanta dielektrik (Dk/εr) tipikal berkisar 4,2–4,7 pada frekuensi rendah hingga menengah.</li>
     <li>Suhu transisi kaca (Tg): FR-4 standar (~130–140 °C) vs high-Tg (~170 °C) untuk suhu kerja atau solder tinggi.</li>
     <li>Ketebalan papan jadi paling umum: 1,6 mm (opsi lain 0,8 mm, 1,0 mm, 2,0 mm).</li>
-    <li>Sumber: Klasifikasi material rigid laminate IPC-4101 dan IPC-2221 (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">IPC-2221B/C §6.2 &amp; Kalkulator Lebar Jalur DigiKey</a>).</li>
+    <li>Sumber: Klasifikasi material rigid laminate IPC-4101 dan IPC-2221 (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tg (Glass Transition Temperature) adalah suhu saat resin epoksi mulai melunak dari keadaan kaku menuju kenyal, memicu ekspansi sumbu-Z yang dapat merusak barrel via.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Karakteristik Material FR-4, Konstanta Dielektrik, dan Tg</em> sebelum memulai penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga.</li><li>Terapkan aspek operasional kunci: Konstanta dielektrik (Dk/εr) tipikal berkisar 4,2–4,7 pada frekuensi rendah hingga menengah.</li><li>Pastikan keputusan tetap berada dalam batas desain (Substrat keramik, Rogers frekuensi gelombang mikro, dan IMS aluminium tidak dibahas rinci).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga pada objek <em>Karakteristik Material FR-4, Konstanta Dielektrik, dan Tg</em> dengan fokus: FR-4 adalah komposit serat kaca tenun dengan resin epoksi tahan api.</li><li>Laksanakan kendali desain: Konstanta dielektrik (Dk/εr) tipikal berkisar 4,2–4,7 pada frekuensi rendah hingga menengah.</li><li>Jaga kepatuhan terhadap batas desain: Substrat keramik, Rogers frekuensi gelombang mikro, dan IMS aluminium tidak dibahas rinci.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan kontrol lampu LED ruangan biasa cukup memakai FR-4 standar 1,6 mm Tg 135 °C. Papan penggerak motor di dekat mesin bersuhu tinggi lebih aman memakai high-Tg 170 °C. Latihan: (1) Apa arti angka 1,6 mm pada spesifikasi papan? [Jawaban: ketebalan total jadi papan PCB]. (2) Mengapa FR-4 memiliki ketahanan api? [Jawaban: FR berarti Flame Retardant].</p>
@@ -247,7 +247,7 @@
 
   <details>
   <summary><h3>B. Arsitektur PCB 2 Lapis: Keunggulan, Keterbatasan, dan Strategi Ground</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Strategi utama 2 lapis: lapisan atas (Top) untuk komponen & sinyal, lapisan bawah (Bottom) dipertahankan seutuh mungkin sebagai <em>ground plane</em>. Menjadi solusi praktis sebelum memilih naik ke 4 lapis pada subbab berikutnya.</p>
+  <p><strong>Catatan:</strong> Strategi utama 2 lapis: lapisan atas (Top) untuk komponen & sinyal, lapisan bawah (Bottom) dipertahankan seutuh mungkin sebagai <em>ground plane</em>. Menjadi solusi praktis sebelum memilih naik ke 4 lapis pada subbab berikutnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -259,14 +259,14 @@
     <li>Batasi jumper pendek di lapisan bawah agar tidak membelah jalur arus balik menjadi celah panjang.</li>
     <li>Gunakan copper <em>pour</em> di area kosong lapisan atas yang dihubungkan ke <em>ground plane</em> bawah melalui <em>stitching via</em>.</li>
     <li>Keterbatasan utama: ruang sempit pada IC padat mudah memaksa terlalu banyak pemotongan ground.</li>
-    <li>Sumber: Pedoman desain PCB 2 lapis untuk minimasi loop EMI (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Pedoman desain PCB 2 lapis untuk minimasi loop EMI (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Stitching via</em> adalah lubang tembaga kecil yang menyambungkan bidang ground di lapisan atas dan bawah untuk menyamakan potensial dan memperkecil loop arus balik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Arsitektur PCB 2 Lapis: Keunggulan, Keterbatasan, dan Strategi Ground</em> sebelum memulai penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga.</li><li>Terapkan aspek operasional kunci: Batasi jumper pendek di lapisan bawah agar tidak membelah jalur arus balik menjadi celah panjang.</li><li>Pastikan keputusan tetap berada dalam batas desain (Cocok untuk rangkaian sederhana, sensor analog kecepatan rendah, dan prototipe biaya hemat).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga pada objek <em>Arsitektur PCB 2 Lapis: Keunggulan, Keterbatasan, dan Strategi Ground</em> dengan fokus: Strategi utama 2 lapis: lapisan atas (Top) untuk komponen & sinyal, lapisan bawah (Bottom) dipertahankan seutuh mungkin sebagai <em>ground plane</em>.</li><li>Laksanakan kendali desain: Batasi jumper pendek di lapisan bawah agar tidak membelah jalur arus balik menjadi celah panjang.</li><li>Jaga kepatuhan terhadap batas desain: Cocok untuk rangkaian sederhana, sensor analog kecepatan rendah, dan prototipe biaya hemat.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika satu jalur sinyal terpaksa turun ke lapisan bawah sepanjang 15 mm untuk melompati jalur lain, usahakan melewati area yang tidak berada di bawah sinyal clock utama dan segera kembali ke atas. Latihan: (1) Pada PCB 2 lapis, lapisan mana sebaiknya diprioritaskan menjadi <em>ground plane</em>? [Jawaban: satu lapisan penuh, umumnya lapisan bawah]. (2) Mengapa celah panjang pada ground plane merugikan? [Jawaban: memaksa arus balik memutar sehingga memperbesar luas loop dan radiasi EMI].</p>
@@ -284,7 +284,7 @@
 
   <details>
   <summary><h3>C. Arsitektur PCB 4 Lapis: Konfigurasi SIG–GND–PWR–SIG</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Susunan klasik: L1 (Signal/Component), L2 (<em>Ground Plane</em> utuh), L3 (Power Plane/Routing), L4 (Signal). Memperluas opsi stackup dari 2 lapis untuk papan mikrokontroler dan catu daya switching.</p>
+  <p><strong>Catatan:</strong> Susunan klasik: L1 (Signal/Component), L2 (<em>Ground Plane</em> utuh), L3 (Power Plane/Routing), L4 (Signal). Memperluas opsi stackup dari 2 lapis untuk papan mikrokontroler dan catu daya switching.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -296,14 +296,14 @@
     <li>Jarak dielektrik tipis antara L1 dan L2 (umumnya ~0,1–0,2 mm) mengunci medan elektromagnetik erat ke ground.</li>
     <li>Keuntungan EMI: pengurangan radiasi umum secara drastis dibanding papan 2 lapis dengan layout serupa.</li>
     <li>Keuntungan kapasitansi antar-bidang (interplane capacitance) kecil antara L2 GND dan L3 PWR.</li>
-    <li>Sumber: Praktik stackup EMC industri untuk papan 4 lapis (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Praktik stackup EMC industri untuk papan 4 lapis (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kapasitansi bidang (interplane capacitance) terbentuk alami di antara dua bidang tembaga sejajar (GND dan VCC) yang dipisahkan prepreg tipis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Arsitektur PCB 4 Lapis: Konfigurasi SIG–GND–PWR–SIG</em> sebelum memulai penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga.</li><li>Terapkan aspek operasional kunci: Jarak dielektrik tipis antara L1 dan L2 (umumnya ~0,1–0,2 mm) mengunci medan elektromagnetik erat ke ground.</li><li>Pastikan keputusan tetap berada dalam batas desain (Fokus pada 4 lapis klasik; stackup 6–12 lapis untuk CPU/FPGA dibahas hanya sepintas sebagai gambaran).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga pada objek <em>Arsitektur PCB 4 Lapis: Konfigurasi SIG–GND–PWR–SIG</em> dengan fokus: Susunan klasik: L1 (Signal/Component), L2 (<em>Ground Plane</em> utuh), L3 (Power Plane/Routing), L4 (Signal).</li><li>Laksanakan kendali desain: Jarak dielektrik tipis antara L1 dan L2 (umumnya ~0,1–0,2 mm) mengunci medan elektromagnetik erat ke ground.</li><li>Jaga kepatuhan terhadap batas desain: Fokus pada 4 lapis klasik; stackup 6–12 lapis untuk CPU/FPGA dibahas hanya sepintas sebagai gambaran.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada stackup 4 lapis dengan prepreg 0,2 mm antara L1 dan L2, setiap sinyal di L1 langsung menemukan arus baliknya tepat di bawah jalur pada L2, menghasilkan luas loop yang sangat kecil. Latihan: (1) Lapisan mana yang paling penting dipertahankan utuh tanpa potongan pada stackup SIG–GND–PWR–SIG? [Jawaban: lapisan L2 <em>Ground Plane</em>]. (2) Mengapa L1 dan L2 sengaja dipisahkan prepreg tipis? [Jawaban: mempererat kopling elektromagnetik dan menekan radiasi/crosstalk].</p>
@@ -321,7 +321,7 @@
 
   <details>
   <summary><h3>D. Bobot dan Ketebalan Tembaga: 0,5 oz, 1 oz, dan 2 oz</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: 1 oz/ft² tembaga setara kira-kira 35 µm (1,38 mil) tebal. Menjadi data masukan wajib untuk rumus IPC-2221 pada Bab 4.</p>
+  <p><strong>Catatan:</strong> 1 oz/ft² tembaga setara kira-kira 35 µm (1,38 mil) tebal. Menjadi data masukan wajib untuk rumus IPC-2221 pada Bab 4.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -340,7 +340,7 @@
   <p>Satuan oz (ons per kaki persegi) menyatakan massa tembaga yang diratakan seragam di atas area 1 ft²; nilai 1 oz menghasilkan tebal nominal ≈ 35 µm (1,378 mil).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>nominal ≈ 35 µm (1,378 mil)</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: 0,5 oz ≈ 17,5 µm (0,69 mil); 2 oz ≈ 70 µm (2,76 mil).</li><li>Pastikan keputusan tetap berada dalam batas desain (Untuk arus ekstrem (&gt;20–30 A), biasanya dikombinasikan copper <em>pour</em> lebar, papan 2–3 oz, atau penguatan busbar/timah).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga berikutnya.</li></ol>
+  <ol><li>Hitung luas penampang jalur dengan <code>A = W × t</code>, dengan ketebalan tembaga <code>t ≈ 35 µm × (bobot oz)</code> (1 oz ≈ 35 µm, 2 oz ≈ 70 µm). Pilih bobot tembaga dan periksa kenaikan suhu terhadap batas laminat FR-4 sebelum mengunci <em>stackup</em>.</li><li>Laksanakan kendali desain: 0,5 oz ≈ 17,5 µm (0,69 mil); 2 oz ≈ 70 µm (2,76 mil).</li><li>Jaga kepatuhan terhadap batas desain: Untuk arus ekstrem (&gt;20–30 A), biasanya dikombinasikan copper <em>pour</em> lebar, papan 2–3 oz, atau penguatan busbar/timah.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur catu daya 5 A di lapisan luar pada ΔT 10 °C membutuhkan sekitar 2,77 mm jika memakai 1 oz. Bila beralih ke 2 oz, lebar minimumnya turun menjadi sekitar 1,39 mm. Latihan: (1) Berapa ketebalan tembaga 2 oz dalam mil dan mikrometer? [Jawaban: ≈ 2,76 mil atau 70 µm]. (2) Mengapa papan 2 oz lebih mahal? [Jawaban: butuh bahan tembaga lebih banyak dan waktu etsa lebih lama].</p>
@@ -358,7 +358,7 @@
 
   <details>
   <summary><h3>E. Perbedaan Core dan Prepreg serta Simetri Stackup</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Core adalah laminat FR-4 yang sudah mengeras lengkap dengan lapisan tembaga di kedua sisinya. Melengkapi pemahaman struktur fisik papan 4 lapis.</p>
+  <p><strong>Catatan:</strong> Core adalah laminat FR-4 yang sudah mengeras lengkap dengan lapisan tembaga di kedua sisinya. Melengkapi pemahaman struktur fisik papan 4 lapis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -370,14 +370,14 @@
     <li>Prepreg (pre-impregnated) adalah serat kaca berresin setengah jadi yang meleleh dan merekatkan lapisan saat pengepresan panas.</li>
     <li>Prinsip simetri: ketebalan tembaga dan dielektrik atas-bawah harus seimbang (L1≈L4, L2≈L3) guna mencegah papan melengkung.</li>
     <li>Penggunaan copper thieving (pola titik tembaga kosong) pada sisi yang terlalu jarang tembaganya.</li>
-    <li>Sumber: Pedoman konstruksi papan multilayer IPC-2221 (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">IPC-2221B/C §6.2 &amp; Kalkulator Lebar Jalur DigiKey</a>).</li>
+    <li>Sumber: Pedoman konstruksi papan multilayer IPC-2221 (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Stackup seimbang memastikan koefisien muai termal atas dan bawah papan setara saat melewati suhu solder &gt;200 °C.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Perbedaan Core dan Prepreg serta Simetri Stackup</em> sebelum memulai penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga.</li><li>Terapkan aspek operasional kunci: Prepreg (pre-impregnated) adalah serat kaca berresin setengah jadi yang meleleh dan merekatkan lapisan saat pengepresan panas.</li><li>Pastikan keputusan tetap berada dalam batas desain (Perhitungan detail impedansi terkendali memerlukan kalkulator stackup dari pabrik PCB).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penentuan stackup lapisan, ketebalan dielektrik FR-4, dan anggaran ketebalan tembaga pada objek <em>Perbedaan Core dan Prepreg serta Simetri Stackup</em> dengan fokus: Core adalah laminat FR-4 yang sudah mengeras lengkap dengan lapisan tembaga di kedua sisinya.</li><li>Laksanakan kendali desain: Prepreg (pre-impregnated) adalah serat kaca berresin setengah jadi yang meleleh dan merekatkan lapisan saat pengepresan panas.</li><li>Jaga kepatuhan terhadap batas desain: Perhitungan detail impedansi terkendali memerlukan kalkulator stackup dari pabrik PCB.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan 4 lapis 1,6 mm umumnya memakai satu core tengah tebal ~1,0–1,2 mm (antara L2 dan L3) serta dua lapisan prepreg tipis (~0,2 mm) di sisi atas dan bawahnya. Latihan: (1) Apa risiko menaruh tembaga penuh hanya di L1 sementara L4 hampir kosong? [Jawaban: papan melengkung/bowing saat dipanaskan]. (2) Mana yang lebih tipis pada stackup 4 lapis standar, prepreg luar atau core tengah? [Jawaban: prepreg luar lebih tipis].</p>
@@ -404,7 +404,7 @@
 
   <details>
   <summary><h3>A. Floorplanning dan Partisi Zona Fungsional</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Kelompokkan blok berdasarkan fungsi: catu daya/switching, mikrokontroler digital, front-end analog, dan antarmuka luar. Menjadi langkah terpenting sebelum satu jalur pun mulai dirutekan.</p>
+  <p><strong>Catatan:</strong> Kelompokkan blok berdasarkan fungsi: catu daya/switching, mikrokontroler digital, front-end analog, dan antarmuka luar. Menjadi langkah terpenting sebelum satu jalur pun mulai dirutekan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -416,14 +416,14 @@
     <li>Jauhkan node switching arus tinggi (induktor buck, MOSFET, dioda) dari penguat analog atau sensor mikrovolt.</li>
     <li>Letakkan konektor eksternal di tepi papan sesuai posisi lubang casing.</li>
     <li>Posisikan komponen pembangkit panas di area berventilasi atau dekat tepi pendinginan.</li>
-    <li>Sumber: Praktik lantai desain PCB (floorplanning) dan kontrol EMC (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">IPC-2221B/C §6.2 &amp; Kalkulator Lebar Jalur DigiKey</a>).</li>
+    <li>Sumber: Praktik lantai desain PCB (floorplanning) dan kontrol EMC (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Floorplanning adalah pemetaan awal posisi blok rangkaian pada outline papan sebelum perutean untuk memperpendek jalur kritis dan memisahkan sumber bising dari sirkuit sensitif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Floorplanning dan Partisi Zona Fungsional</em> sebelum memulai zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi.</li><li>Terapkan aspek operasional kunci: Jauhkan node switching arus tinggi (induktor buck, MOSFET, dioda) dari penguat analog atau sensor mikrovolt.</li><li>Pastikan keputusan tetap berada dalam batas desain (Menjadi dasar sebelum aturan rute daya dan <em>ground plane</em> pada Bab 7–8).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi berikutnya.</li></ol>
+  <ol><li>Terapkan langkah zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi pada objek <em>Floorplanning dan Partisi Zona Fungsional</em> dengan fokus: Kelompokkan blok berdasarkan fungsi: catu daya/switching, mikrokontroler digital, front-end analog, dan antarmuka luar.</li><li>Laksanakan kendali desain: Jauhkan node switching arus tinggi (induktor buck, MOSFET, dioda) dari penguat analog atau sensor mikrovolt.</li><li>Jaga kepatuhan terhadap batas desain: Menjadi dasar sebelum aturan rute daya dan <em>ground plane</em> pada Bab 7–8.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada papan pemantau suhu industri, regulator buck 24 V→5 V diletakkan di kiri atas dekat jack daya; mikrokontroler berada di tengah; penguat RTD sensitif ditempatkan di kanan jauh dari induktor switching. Latihan: (1) Mengapa konektor eksternal diletakkan di tepi papan? [Jawaban: memudahkan akses kabel dan menjaga panjang jalur I/O berpotensi noise tetap pendek]. (2) Komponen mana yang sebaiknya diberi jarak paling jauh dari sensor analog? [Jawaban: induktor switching, relay, atau driver motor].</p>
@@ -441,7 +441,7 @@
 
   <details>
   <summary><h3>B. Urutan Prioritas Penempatan Komponen</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Urutan 1: Konektor mekanik, lubang baut, layar, LED indikator, dan sakelar. Menerjemahkan floorplanning subbab A menjadi urutan kerja praktis.</p>
+  <p><strong>Catatan:</strong> Urutan 1: Konektor mekanik, lubang baut, layar, LED indikator, dan sakelar. Menerjemahkan floorplanning subbab A menjadi urutan kerja praktis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -460,7 +460,7 @@
   <p>Locking komponen mekanik memastikan bagian yang berinteraksi dengan pengguna atau casing tidak bergeser saat perutean padat berlangsung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Urutan Prioritas Penempatan Komponen</em> sebelum memulai zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi.</li><li>Terapkan aspek operasional kunci: Urutan 2: IC utama (MCU/prosesor/op-amp) di pusat aliran sinyal.</li><li>Pastikan keputusan tetap berada dalam batas desain (Cocok untuk papan manual maupun kolaborasi mekanik-elektrik).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi berikutnya.</li></ol>
+  <ol><li>Terapkan langkah zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi pada objek <em>Urutan Prioritas Penempatan Komponen</em> dengan fokus: Urutan 1: Konektor mekanik, lubang baut, layar, LED indikator, dan sakelar.</li><li>Laksanakan kendali desain: Urutan 2: IC utama (MCU/prosesor/op-amp) di pusat aliran sinyal.</li><li>Jaga kepatuhan terhadap batas desain: Cocok untuk papan manual maupun kolaborasi mekanik-elektrik.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kunci terlebih dahulu port USB-C dan empat lubang baut M3. Setelah itu taruh MCU dengan orientasi pin menghadap arah konektor, lalu langsung tempelkan kapasitor 100 nF tepat di samping setiap pin VDD. Latihan: (1) Mengapa kristal osilator masuk prioritas tinggi sebelum resistor pull-up? [Jawaban: jalurnya harus sangat pendek dan bebas gangguan untuk mencegah kegagalan osilasi/EMI]. (2) Kapan waktu terbaik menempatkan kapasitor <em>decoupling</em>? [Jawaban: langsung setelah IC utamanya diletakkan, sebelum merutekan sinyal].</p>
@@ -478,7 +478,7 @@
 
   <details>
   <summary><h3>C. Jarak Bersih Komponen, Silkscreen, dan Zona Keep-Out</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Zona keep-out sekitar lubang baut (umumnya radius ≥ kepala baut + washer + margin 0,5–1 mm). Melindungi proses perakitan solder tangan maupun mesin reflow dari cacat fisik.</p>
+  <p><strong>Catatan:</strong> Zona keep-out sekitar lubang baut (umumnya radius ≥ kepala baut + washer + margin 0,5–1 mm). Melindungi proses perakitan solder tangan maupun mesin reflow dari cacat fisik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -497,7 +497,7 @@
   <p>Courtyard adalah garis batas mekanik terbesar di sekeliling komponen (termasuk badan dan ruang gerak alat) agar dua komponen tidak saling bertabrakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Jarak Bersih Komponen, Silkscreen, dan Zona Keep-Out</em> sebelum memulai zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi.</li><li>Terapkan aspek operasional kunci: Jarak tepi papan (board edge <em>clearance</em>) ≥ 0,5–1 mm untuk jalur tembaga dan ≥ 2–3 mm bila papan melalui rail conveyor perakitan.</li><li>Pastikan keputusan tetap berada dalam batas desain (Ukuran tepi khusus panelisasi pabrik dapat lebih besar (mis).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi berikutnya.</li></ol>
+  <ol><li>Terapkan langkah zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi pada objek <em>Jarak Bersih Komponen, Silkscreen, dan Zona Keep-Out</em> dengan fokus: Zona keep-out sekitar lubang baut (umumnya radius ≥ kepala baut + washer + margin 0,5–1 mm).</li><li>Laksanakan kendali desain: Jarak tepi papan (board edge <em>clearance</em>) ≥ 0,5–1 mm untuk jalur tembaga dan ≥ 2–3 mm bila papan melalui rail conveyor perakitan.</li><li>Jaga kepatuhan terhadap batas desain: Ukuran tepi khusus panelisasi pabrik dapat lebih besar (mis. 5 mm breakaway tab).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Baut M3 memiliki diameter kepala ~5,5 mm; membuat lingkaran keep-out tembaga dan komponen berdiameter minimal 6,5 mm mencegah baut menggores <em>solder mask</em> dan memicu hubung singkat ke jalur bawahnya. Latihan: (1) Apa akibat meletakkan jalur tembaga tipis hanya 0,1 mm dari tepi potongan V-score? [Jawaban: tembaga rentan terkelupas atau putus saat panel dipatahkan]. (2) Mengapa tanda pin 1 sebaiknya berada di luar bodi IC? [Jawaban: agar tetap terlihat jelas saat inspeksi setelah IC tersolder].</p>
@@ -515,7 +515,7 @@
 
   <details>
   <summary><h3>D. Orientasi Komponen, Aliran Sinyal Lurus, dan Kemudahan Debugging</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Gunakan satu orientasi seragam untuk resistor/kapasitor SMD sejajar (mempercepat inspeksi dan solder). Mengurangi jumlah via dan panjang jalur sejak awal.</p>
+  <p><strong>Catatan:</strong> Gunakan satu orientasi seragam untuk resistor/kapasitor SMD sejajar (mempercepat inspeksi dan solder). Mengurangi jumlah via dan panjang jalur sejak awal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -534,7 +534,7 @@
   <p>Ratsnest (garis udara sementara di CAD) membantu mengevaluasi kualitas penempatan: semakin sedikit garis menyilang, semakin bersih perutean nantinya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Orientasi Komponen, Aliran Sinyal Lurus, dan Kemudahan Debugging</em> sebelum memulai zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi.</li><li>Terapkan aspek operasional kunci: Putar IC agar mayoritas jalur dari sumber ke tujuan mengalir lurus tanpa menyeberang.</li><li>Pastikan keputusan tetap berada dalam batas desain (Tidak memaksakan orientasi seragam bila memaksa jalur kritis (mis).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi berikutnya.</li></ol>
+  <ol><li>Terapkan langkah zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi pada objek <em>Orientasi Komponen, Aliran Sinyal Lurus, dan Kemudahan Debugging</em> dengan fokus: Gunakan satu orientasi seragam untuk resistor/kapasitor SMD sejajar (mempercepat inspeksi dan solder).</li><li>Laksanakan kendali desain: Putar IC agar mayoritas jalur dari sumber ke tujuan mengalir lurus tanpa menyeberang.</li><li>Jaga kepatuhan terhadap batas desain: Tidak memaksakan orientasi seragam bila memaksa jalur kritis (mis. loop <em>decoupling</em>/kristal) menjadi jauh.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat memutar MCU 45° atau 90° di CAD, jumlah persilangan ratsnest ke konektor LCD bisa turun separuh, menghilangkan belasan via yang tidak perlu. Latihan: (1) Indikator visual cepat bahwa penempatan komponen sudah cukup rapi di layar CAD? [Jawaban: garis ratsnest tampak pendek dan sedikit bersilangan]. (2) Sebutkan 3 test point minimal untuk board mikrokontroler [Jawaban: GND clip point, rel daya 3,3 V/5 V, dan pin komunikasi debug/UART].</p>
@@ -552,7 +552,7 @@
 
   <details>
   <summary><h3>E. Penempatan Kristal Osilator dan Komponen Sensitif Waktu</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Jarak ideal kristal ke pin OSC_IN/OSC_OUT IC sependek mungkin (praktis &lt;5–10 mm). Menjadi jembatan penting menuju bahasan EMI di Bab 11–14.</p>
+  <p><strong>Catatan:</strong> Jarak ideal kristal ke pin OSC_IN/OSC_OUT IC sependek mungkin (praktis &lt;5–10 mm). Menjadi jembatan penting menuju bahasan EMI di Bab 11–14.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -564,14 +564,14 @@
     <li>Kapasitor beban (C1, C2) diletakkan langsung antara pin kristal dan <em>ground plane</em> lokal yang tenang.</li>
     <li>Hindari menjalankan jalur sinyal switching, I2C, atau daya bising melintas tepat di bawah kristal.</li>
     <li>Pertahankan <em>ground plane</em> utuh di lapisan tepat bawah rangkaian kristal.</li>
-    <li>Sumber: Catatan aplikasi EMC mikrokontroler dan desain osilator kristal (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Catatan aplikasi EMC mikrokontroler dan desain osilator kristal (<a href="https://www.pcbway.com/blog/PCB_Design_Layout/Why_Should_a_Decoupling_Capacitor_Be_Placed_Close_to_the_IC_c7de9a08.html">PCBWay <em>Decoupling</em> Capacitor Placement</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jalur kristal merupakan simpul berimpedansi tinggi yang sangat peka terhadap kapasitansi parasitik dan mudah bertindak sebagai antena kecil bila terlalu panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Penempatan Kristal Osilator dan Komponen Sensitif Waktu</em> sebelum memulai zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi.</li><li>Terapkan aspek operasional kunci: Kapasitor beban (C1, C2) diletakkan langsung antara pin kristal dan <em>ground plane</em> lokal yang tenang.</li><li>Pastikan keputusan tetap berada dalam batas desain (Nilai kapasitor beban dihitung terpisah berdasarkan spesifikasi CL kristal dan kapasitansi pin IC).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi berikutnya.</li></ol>
+  <ol><li>Terapkan langkah zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi pada objek <em>Penempatan Kristal Osilator dan Komponen Sensitif Waktu</em> dengan fokus: Jarak ideal kristal ke pin OSC_IN/OSC_OUT IC sependek mungkin (praktis &lt;5–10 mm).</li><li>Laksanakan kendali desain: Kapasitor beban (C1, C2) diletakkan langsung antara pin kristal dan <em>ground plane</em> lokal yang tenang.</li><li>Jaga kepatuhan terhadap batas desain: Nilai kapasitor beban dihitung terpisah berdasarkan spesifikasi CL kristal dan kapasitansi pin IC.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menaruh kristal 8 MHz berjarak 3 cm dari MCU menambah kapasitansi liar beberapa pikofarad dan membentuk antena loop 3 cm; memindahkannya menjadi 4 mm langsung dari pin menghilangkan derau harmonisa clock yang terdeteksi di dekat board. Latihan: (1) Mengapa tidak boleh merutekan jalur PWM tepat di bawah bodi kristal? [Jawaban: kopling kapasitif/induktif menyuntikkan jitter dan noise ke clock sistem]. (2) Ke mana kapasitor beban kristal terhubung? [Jawaban: langsung ke <em>ground plane</em> tenang di dekat pin ground IC].</p>
@@ -589,7 +589,7 @@
 
   <details>
   <summary><h3>F. Pembagian Jalur Daya, Sinyal Analog, dan Sinyal Digital</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Jalankan jalur daya tebal lebih awal sebelum sinyal logika memadati ruang. Menyempurnakan disiplin lantai Bab 3 sebelum menghitung ukuran jalur pada Bab 4.</p>
+  <p><strong>Catatan:</strong> Jalankan jalur daya tebal lebih awal sebelum sinyal logika memadati ruang. Menyempurnakan disiplin lantai Bab 3 sebelum menghitung ukuran jalur pada Bab 4.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -601,14 +601,14 @@
     <li>Berikan ruang kosong tambahan (prinsip 3W) antara jalur clock/switching dengan jalur analog berimpedansi tinggi.</li>
     <li>Hindari perutean paralel panjang antara kabel input sensor dan output relay/motor.</li>
     <li>Gunakan sudut belok 45° atau melengkung halus daripada sudut 90° tajam yang tidak perlu.</li>
-    <li>Sumber: Pedoman perutean EMC dan IPC-2221 (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Pedoman perutean EMC dan IPC-2221 (<a href="https://resources.altium.com/p/introduction-high-speed-pcb-designing-how-eliminate-crosstalk">Altium <em>High-Speed</em> PCB Designing: Eliminating Crosstalk</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan 3W menyarankan jarak pusat-ke-pusat antar dua jalur paralel sensitif minimal tiga kali lebar jalur (celah kosong ≥ 2W) untuk menekan crosstalk.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>kosong ≥ 2W) untuk menekan crosstalk</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Berikan ruang kosong tambahan (prinsip 3W) antara jalur clock/switching dengan jalur analog berimpedansi tinggi.</li><li>Pastikan keputusan tetap berada dalam batas desain (Untuk frekuensi &lt;100 MHz, sudut 90° tidak menyebabkan masalah refleksi besar, tetapi 45° tetap jadi kebiasaan rapi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap zonasi blok fungsional (daya, analog, digital, I/O) dan penempatan konektor tepi berikutnya.</li></ol>
+  <ol><li>Terapkan aturan 3W untuk memisahkan jalur sinyal analog dan digital berdampingan: jarak pusat-ke-pusat <code>S ≥ 3W</code> (celah tepi-ke-tepi kosong <code>≥ 2W</code>). Tambahkan margin <code>5W</code> untuk sinyal sensor berimpedansi tinggi di dekat jalur <em>clock</em>.</li><li>Laksanakan kendali desain: Berikan ruang kosong tambahan (prinsip 3W) antara jalur clock/switching dengan jalur analog berimpedansi tinggi.</li><li>Jaga kepatuhan terhadap batas desain: Untuk frekuensi &lt;100 MHz, sudut 90° tidak menyebabkan masalah refleksi besar, tetapi 45° tetap jadi kebiasaan rapi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Bila lebar jalur sinyal 0,25 mm, menjaga jarak tepi-ke-tepi minimal 0,5 mm (pusat-ke-pusat 0,75 mm) dari jalur SPI/PWM ke jalur input ADC secara nyata menurunkan derau kopling silang. Latihan: (1) Pada aturan 3W dengan jalur selebar 0,3 mm, berapa jarak minimum pusat-ke-pusat? [Jawaban: 0,9 mm]. (2) Mengapa sudut 45° lebih disukai dari 90° dalam tata letak umum? [Jawaban: lebih rapi secara manufaktur/etsa dan menghindari sudut tajam penumpuk asam etsa].</p>
@@ -635,7 +635,7 @@
 
   <details>
   <summary><h3>A. Persamaan Dasar IPC-2221: Hubungan Arus, ΔT, dan Luas Penampang</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Rumus: I = k × ΔT^0,44 × A^0,725 (I dalam Ampere, ΔT dalam °C, A dalam mil²). Menjadi landasan kuantitatif utama desain jalur daya pada papan PCB.</p>
+  <p><strong>Catatan:</strong> Rumus: I = k × ΔT^0,44 × A^0,725 (I dalam Ampere, ΔT dalam °C, A dalam mil²). Menjadi landasan kuantitatif utama desain jalur daya pada papan PCB.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -654,7 +654,7 @@
   <p>ΔT adalah kenaikan suhu jalur di atas suhu lingkungan sekitar (bukan suhu akhir absolut). Suhu akhir jalur = T_amb + ΔT.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>jalur = T_amb + ΔT</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Konstanta kurva IPC-2221: k = 0,048 untuk lapisan luar (external), k = 0,024 untuk lapisan dalam (internal).</li><li>Pastikan keputusan tetap berada dalam batas desain (Rumus IPC-2221 berlaku praktis untuk rentang ~0,5–3 oz, arus hingga ~35 A, dan ΔT 10–100 °C).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan berikutnya.</li></ol>
+  <ol><li>Gunakan persamaan IPC-2221B/C: <code>I = k · ΔT<sup>0,44</sup> · A<sup>0,725</sup></code>, <code>A = [I / (k · ΔT<sup>0,44</sup>)]<sup>1/0,725</sup></code>, dan <code>T<sub>akhir</sub> = T<sub>amb</sub> + ΔT</code> (<code>k = 0,048</code> lapis luar, <code>k = 0,024</code> lapis dalam; <code>A</code> dalam mil²).</li><li>Laksanakan kendali desain: Konstanta kurva IPC-2221: k = 0,048 untuk lapisan luar (external), k = 0,024 untuk lapisan dalam (internal).</li><li>Jaga kepatuhan terhadap batas desain: Rumus IPC-2221 berlaku praktis untuk rentang ~0,5–3 oz, arus hingga ~35 A, dan ΔT 10–100 °C.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk 1 A pada lapisan luar (k = 0,048), ΔT = 10 °C, dan tembaga 1 oz (1,38 mil): A = (1 / (0,048 × 10^0,44))^(1/0,725) ≈ 16,3 mil², sehingga lebar W ≈ 16,3 / 1,38 ≈ 11,8 mil (0,30 mm). Latihan: (1) Hitung suhu akhir jalur jika T_amb = 45 °C dan ΔT = 20 °C [Jawaban: 65 °C]. (2) Berapa konstanta k untuk lapisan dalam? [Jawaban: 0,024].</p>
@@ -672,7 +672,7 @@
 
   <details>
   <summary><h3>B. Mengapa Jalur Lapisan Dalam Harus ~2,6× Lebih Lebar</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Jalur luar dapat membuang panas lewat konveksi udara sekitar dan radiasi langsung. Menjelaskan dampak konstanta k = 0,024 vs 0,048 dari subbab A.</p>
+  <p><strong>Catatan:</strong> Jalur luar dapat membuang panas lewat konveksi udara sekitar dan radiasi langsung. Menjelaskan dampak konstanta k = 0,024 vs 0,048 dari subbab A.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -691,7 +691,7 @@
   <p>Faktor 2,6× muncul langsung dari sifat aljabar eksponen 0,725 pada persamaan empiris IPC-2221: 2^(1/0,725) ≈ 2,60.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Mengapa Jalur Lapisan Dalam Harus ~2,6× Lebih Lebar</em> sebelum memulai perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan.</li><li>Terapkan aspek operasional kunci: Jalur dalam terbungkus laminat FR-4 yang bersifat isolator termal buruk (~0,3 W/m·K).</li><li>Pastikan keputusan tetap berada dalam batas desain (Standar lebih baru IPC-2152 memperhitungkan pengaruh <em>ground plane</em> di dekat jalur untuk hasil termal yang lebih presisi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan pada objek <em>Mengapa Jalur Lapisan Dalam Harus ~2,6× Lebih Lebar</em> dengan fokus: Jalur luar dapat membuang panas lewat konveksi udara sekitar dan radiasi langsung.</li><li>Laksanakan kendali desain: Jalur dalam terbungkus laminat FR-4 yang bersifat isolator termal buruk (~0,3 W/m·K).</li><li>Jaga kepatuhan terhadap batas desain: Standar lebih baru IPC-2152 memperhitungkan pengaruh <em>ground plane</em> di dekat jalur untuk hasil termal yang lebih presisi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur daya 2 A di lapisan dalam pada 1 oz dan ΔT 10 °C membutuhkan lebar sekitar 2,03 mm (80 mil), jauh lebih lebar daripada jalur luar yang hanya membutuhkan sekitar 0,78 mm (31 mil). Latihan: (1) Hitung kira-kira lebar jalur dalam bila jalur luar untuk beban yang sama adalah 1,0 mm [Jawaban: ≈ 2,6 mm]. (2) Mengapa tembaga lapisan dalam membuang panas lebih lambat? [Jawaban: terbungkus isolator resin FR-4 tanpa kontak udara bebas].</p>
@@ -709,7 +709,7 @@
 
   <details>
   <summary><h3>C. Tabel Praktis Lebar Jalur vs Arus (1 oz, ΔT 10 °C dan 20 °C)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Kapasitas arus lapisan luar 1 oz (ΔT = 10 °C): 15 mil (0,38 mm) ≈ 1,19 A; 20 mil (0,51 mm) ≈ 1,46 A; 25 mil (0,64 mm) ≈ 1,72 A; 30 mil (0,76 mm) ≈ 1,96 A. Menerjemahkan rumus subbab A menjadi angka kerja cepat.</p>
+  <p><strong>Catatan:</strong> Kapasitas arus lapisan luar 1 oz (ΔT = 10 °C): 15 mil (0,38 mm) ≈ 1,19 A; 20 mil (0,51 mm) ≈ 1,46 A; 25 mil (0,64 mm) ≈ 1,72 A; 30 mil (0,76 mm) ≈ 1,96 A. Menerjemahkan rumus subbab A menjadi angka kerja cepat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -728,7 +728,7 @@
   <p>Konservatif ΔT = 10 °C menjaga umur laminat FR-4 serta mencegah panas lokal memanaskan komponen analog atau sensor suhu di dekat jalur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>ΔT = 10 °C menjaga umur laminat FR-4 serta mencegah panas lokal memana</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Kebutuhan lebar untuk 5 A pada 1 oz luar (ΔT 10 °C) ≈ 2,77 mm; untuk 10 A ≈ 7,19 mm.</li><li>Pastikan keputusan tetap berada dalam batas desain (Nilai tabel adalah batas minimum termal; bukan batas penurunan tegangan (IR drop)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan berikutnya.</li></ol>
+  <ol><li>Tetapkan arus desain puncak dan margin kenaikan suhu (umumnya <code>ΔT = 10 °C</code> pada FR-4), lalu baca lebar jalur minimum lapis luar 1 oz dari grafik atau persamaan IPC-2221B/C §6.2. Bandingkan nilai hitung terhadap batas minimum pabrikan (misalnya 0,15–0,25 mm) dan pilih yang lebih besar.</li><li>Laksanakan kendali desain: Kebutuhan lebar untuk 5 A pada 1 oz luar (ΔT 10 °C) ≈ 2,77 mm; untuk 10 A ≈ 7,19 mm.</li><li>Jaga kepatuhan terhadap batas desain: Nilai tabel adalah batas minimum termal; bukan batas penurunan tegangan (IR drop).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur suplai 5 V arus 1,5 A pada 1 oz luar cukup dengan lebar 0,51 mm secara teori, namun perancang biasanya membulatkan ke 0,8–1,0 mm bila ruang mencukupi guna menurunkan rugi tegangan (IR drop). Latihan: (1) Kira-kira berapa arus maksimum jalur 20 mil (0,51 mm) di lapisan luar 1 oz pada ΔT 10 °C? [Jawaban: ≈ 1,46 A]. (2) Berapa kapasitas jalur yang sama jika berada di lapisan dalam? [Jawaban: ≈ 0,73 A].</p>
@@ -746,7 +746,7 @@
 
   <details>
   <summary><h3>D. Resistansi Jalur, Penurunan Tegangan (IR Drop), dan Disipasi Daya</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Rumus hambatan: R = ρ × (L / A), dengan resistivitas tembaga ρ ≈ 1,72×10⁻⁸ Ω·m pada 20 °C (naik sekitar 0,39%/°C). Melengkapi batas termal subbab A–C dengan batas elektrik tegangan.</p>
+  <p><strong>Catatan:</strong> Rumus hambatan: R = ρ × (L / A), dengan resistivitas tembaga ρ ≈ 1,72×10⁻⁸ Ω·m pada 20 °C (naik sekitar 0,39%/°C). Melengkapi batas termal subbab A–C dengan batas elektrik tegangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -765,7 +765,7 @@
   <p>Jalur daya dapat lolos syarat suhu IPC-2221 namun tetap gagal bekerja bila panjangnya terlalu jauh sehingga tegangan di kaki IC jatuh di bawah ambang operasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>A = 1,75×10⁻⁸ m², sehingga R ≈ 1,72×10⁻⁸ × (0,1 / 1,75×10⁻⁸) ≈ 0,098</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Penurunan tegangan: V_drop = I × R (pastikan tetap dalam toleransi suplai IC, mis. &lt;2–5%).</li><li>Pastikan keputusan tetap berada dalam batas desain (Perhitungan sederhana mengabaikan sedikit kenaikan resistansi karena suhu operasi (tambahkan margin ~10–15% pada suhu panas)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan berikutnya.</li></ol>
+  <ol><li>Hitung resistansi jalur DC dengan <code>R = ρ · (L / A)</code> (<code>ρ<sub>Cu</sub> ≈ 1,75×10<sup>-8</sup> Ω·m</code> pada 25 °C), rugi tegangan <code>V<sub>drop</sub> = I · R</code>, dan disipasi daya <code>P<sub>loss</sub> = I² · R</code>. Perbesar lebar jalur atau tambahkan <em>polygon pour</em> bila rugi tegangan melebihi anggaran catu daya.</li><li>Laksanakan kendali desain: Penurunan tegangan: V_drop = I × R (pastikan tetap dalam toleransi suplai IC, mis. &lt;2–5%).</li><li>Jaga kepatuhan terhadap batas desain: Perhitungan sederhana mengabaikan sedikit kenaikan resistansi karena suhu operasi (tambahkan margin ~10–15% pada suhu panas).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur tembaga 1 oz (35 µm) selebar 0,5 mm dan panjang 100 mm memiliki luas A = 1,75×10⁻⁸ m², sehingga R ≈ 1,72×10⁻⁸ × (0,1 / 1,75×10⁻⁸) ≈ 0,098 Ω. Pada arus 1,5 A, V_drop ≈ 0,147 V (hampir 3% dari rel 5 V) dan pulang-pergi menjadi 0,29 V. Latihan: (1) Hitung daya panas pada jalur R = 0,1 Ω saat arus 2 A [Jawaban: P = 2² × 0,1 = 0,4 W]. (2) Bagaimana cara memangkas R sebesar separuh tanpa memperpendek jalur? [Jawaban: gandakan lebar atau tebal tembaga].</p>
@@ -783,7 +783,7 @@
 
   <details>
   <summary><h3>E. Copper Pour, Penguatan Jalur, dan Gambaran Singkat IPC-2152</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Untuk arus ≥ 3–5 A, polygon <em>pour</em> jauh lebih efektif daripada jalur garis tipis karena hambatan dan induktansi lebih rendah. Menutup Bab 4 dengan praktik nyata menangani arus tinggi.</p>
+  <p><strong>Catatan:</strong> Untuk arus ≥ 3–5 A, polygon <em>pour</em> jauh lebih efektif daripada jalur garis tipis karena hambatan dan induktansi lebih rendah. Menutup Bab 4 dengan praktik nyata menangani arus tinggi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -802,7 +802,7 @@
   <p>Bottleneck termal adalah titik sempit sesaat pada jalur lebar yang berubah menjadi titik panas lokal layaknya sekering bila arus berlebih melintas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Copper Pour, Penguatan Jalur, dan Gambaran Singkat IPC-2152</em> sebelum memulai perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan.</li><li>Terapkan aspek operasional kunci: Jaga kesinambungan lebar di leher penyempitan (bottleneck) dekat pad konektor atau deretan via.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pemanasan ekstrem &gt;10 A jangka panjang sebaiknya diuji langsung dengan kamera termal saat prototipe).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perhitungan lebar jalur berdasarkan arus puncak, kenaikan suhu ΔT, dan rugi tegangan pada objek <em>Copper Pour, Penguatan Jalur, dan Gambaran Singkat IPC-2152</em> dengan fokus: Untuk arus ≥ 3–5 A, polygon <em>pour</em> jauh lebih efektif daripada jalur garis tipis karena hambatan dan induktansi lebih rendah.</li><li>Laksanakan kendali desain: Jaga kesinambungan lebar di leher penyempitan (bottleneck) dekat pad konektor atau deretan via.</li><li>Jaga kepatuhan terhadap batas desain: Pemanasan ekstrem &gt;10 A jangka panjang sebaiknya diuji langsung dengan kamera termal saat prototipe.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur baterai 4 A pindah dari L1 ke L4; menempatkan hanya 1 via tunggal 0,3 mm menciptakan titik panas. Menggunakan susunan 4–6 via paralel membagi arus merata dan menurunkan induktansi perpindahan. Latihan: (1) Apa kerugian membuat leher jalur sempit saat mendekati pin resistor shunt? [Jawaban: menimbulkan panas lokal dan error resistansi tambahan]. (2) Mengapa IPC-2221 masih banyak dipakai? [Jawaban: rumusnya sederhana dan cenderung memberi hasil konservatif yang aman].</p>
@@ -829,7 +829,7 @@
 
   <details>
   <summary><h3>A. Perbedaan Mendasar Clearance dan Creepage</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: <em>Clearance</em>: jarak terpendek melalui udara bebas di antara dua konduktor berbeda tegangan. Menjadi fondasi wajib sebelum membaca Tabel 6-1 IPC-2221.</p>
+  <p><strong>Catatan:</strong> <em>Clearance</em>: jarak terpendek melalui udara bebas di antara dua konduktor berbeda tegangan. Menjadi fondasi wajib sebelum membaca Tabel 6-1 IPC-2221.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -841,14 +841,14 @@
     <li><em>Creepage</em>: jarak terpendek mengikuti kontur permukaan bahan isolator (FR-4) di antara dua konduktor.</li>
     <li>Pada papan datar polos tanpa celah, <em>clearance</em> dan <em>creepage</em> bernilai sama.</li>
     <li>Memotong celah udara (routed slot) memperpanjang jalur <em>creepage</em> secara drastis tanpa menggeser komponen jauh.</li>
-    <li>Sumber: Penjelasan IPC-2221B/C dan standar keselamatan listrik (INDiPCB / Altium) (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Penjelasan IPC-2221B/C dan standar keselamatan listrik (INDiPCB / Altium) (<a href="https://resources.altium.com/p/using-an-ipc-2221-calculator-for-high-voltage-design">Altium IPC-2221 High-Voltage Design</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Busur listrik udara dipicu tegangan puncak (<em>clearance</em>), sedangkan pelacakan arus bocor permukaan dipicu debu, lembap, dan kontaminasi seiring waktu (<em>creepage</em>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Perbedaan Mendasar Clearance dan Creepage</em> sebelum memulai penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan.</li><li>Terapkan aspek operasional kunci: <em>Creepage</em>: jarak terpendek mengikuti kontur permukaan bahan isolator (FR-4) di antara dua konduktor.</li><li>Pastikan keputusan tetap berada dalam batas desain (IPC-2221 menetapkan acuan jarak minimum umum; sertifikasi produk listrik jala-jala wajib mengikuti standar keselamatan seperti IEC 62368-1).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan pada objek <em>Perbedaan Mendasar Clearance dan Creepage</em> dengan fokus: <em>Clearance</em>: jarak terpendek melalui udara bebas di antara dua konduktor berbeda tegangan.</li><li>Laksanakan kendali desain: <em>Creepage</em>: jarak terpendek mengikuti kontur permukaan bahan isolator (FR-4) di antara dua konduktor.</li><li>Jaga kepatuhan terhadap batas desain: IPC-2221 menetapkan acuan jarak minimum umum; sertifikasi produk listrik jala-jala wajib mengikuti standar keselamatan seperti IEC 62368-1.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada catu daya AC-DC terisolasi, sisi primer 230 V AC dipisahkan dari sisi sekunder 5 V DC menggunakan slot berongga 2 mm; udara lurus tidak banyak berubah namun jalur permukaan memutar jauh mengelilingi slot tersebut. Latihan: (1) Mana yang diperpanjang oleh pembuatan slot isolasi FR-4? [Jawaban: jarak <em>creepage</em>/rambat permukaan]. (2) Apa risiko debu lembap pada jarak creepage sempit? [Jawaban: memicu karbonisasi/tracking yang akhirnya menimbulkan hubung singkat].</p>
@@ -866,7 +866,7 @@
 
   <details>
   <summary><h3>B. Membaca Tabel 6-1 IPC-2221 Berdasarkan Tegangan Puncak</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: 0–15 V & 16–30 V: B1 = 0,05 mm; B2 = 0,10 mm; B4 = 0,05 mm. Menjadi tabel referensi numerik utama Bab 5.</p>
+  <p><strong>Catatan:</strong> 0–15 V & 16–30 V: B1 = 0,05 mm; B2 = 0,10 mm; B4 = 0,05 mm. Menjadi tabel referensi numerik utama Bab 5.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -886,7 +886,7 @@
   <p>Gunakan selalu beda tegangan PUNCAK antar dua jalur yang berdampingan — bukan tegangan RMS dan bukan selalu tegangan tertinggi terhadap ground.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Membaca Tabel 6-1 IPC-2221 Berdasarkan Tegangan Puncak</em> sebelum memulai penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan.</li><li>Terapkan aspek operasional kunci: 31–50 V & 51–100 V: B1 = 0,10 mm; B2 = 0,60 mm; B4 = 0,13 mm.</li><li>Pastikan keputusan tetap berada dalam batas desain (Nilai di bawah 30 V umumnya kalah besar oleh batas kemampuan etsa pabrik (~0,15 mm)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan pada objek <em>Membaca Tabel 6-1 IPC-2221 Berdasarkan Tegangan Puncak</em> dengan fokus: 0–15 V & 16–30 V: B1 = 0,05 mm; B2 = 0,10 mm; B4 = 0,05 mm.</li><li>Laksanakan kendali desain: 31–50 V & 51–100 V: B1 = 0,10 mm; B2 = 0,60 mm; B4 = 0,13 mm.</li><li>Jaga kepatuhan terhadap batas desain: Nilai di bawah 30 V umumnya kalah besar oleh batas kemampuan etsa pabrik (~0,15 mm).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Tegangan listrik 230 V AC RMS memiliki puncak 230 × √2 ≈ 325 V, sehingga masuk baris 301–500 V dan menuntut 2,50 mm untuk tembaga luar terbuka (B2). Untuk 1.000 V DC pada B2: 2,50 + (500 × 0,005) = 5,00 mm. Latihan: (1) Berapa jarak B2 minimum untuk 48 V DC? [Jawaban: 0,60 mm (baris 31–50 V)]. (2) Mengapa dua jalur di tegangan 240 V dan 235 V tidak membutuhkan jarak 1,25 mm satu sama lain? [Jawaban: beda potensial di antara keduanya hanya 5 V].</p>
@@ -904,7 +904,7 @@
 
   <details>
   <summary><h3>C. Batas Efektivitas Solder Mask vs Conformal Coating</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: <em>Solder mask</em> tipis dirancang untuk mencegah jembatan timah saat penyolderan, bukan isolator keselamatan utama. Mencegah salah pilih kolom B2 vs B4 pada Tabel 6-1.</p>
+  <p><strong>Catatan:</strong> <em>Solder mask</em> tipis dirancang untuk mencegah jembatan timah saat penyolderan, bukan isolator keselamatan utama. Mencegah salah pilih kolom B2 vs B4 pada Tabel 6-1.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -916,14 +916,14 @@
     <li>Lubang pad, via yang tidak tertutup penuh, atau goresan mekanik langsung menurunkan celah kembali ke kelas B2 terbuka.</li>
     <li>Kolom B4 pada panduan ketat umumnya berlaku untuk lapisan polimer permanen terkualifikasi (conformal coating) merata.</li>
     <li>Pada titik sambungan kaki komponen yang terbuka ke udara, selalu pakai kolom B2 atau standar keselamatan produk.</li>
-    <li>Sumber: Interpretasi kolom B2/B4 IPC-2221 (PCBEditor / Altium) (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
+    <li>Sumber: Interpretasi kolom B2/B4 IPC-2221 (PCBEditor / Altium) (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Conformal coating adalah lapisan pelindung dielektrik tipis (akrilik, silikon, atau uretana) yang disemprotkan setelah seluruh komponen tersolder untuk melindungi dari lembap dan debu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Batas Efektivitas Solder Mask vs Conformal Coating</em> sebelum memulai penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan.</li><li>Terapkan aspek operasional kunci: Lubang pad, via yang tidak tertutup penuh, atau goresan mekanik langsung menurunkan celah kembali ke kelas B2 terbuka.</li><li>Pastikan keputusan tetap berada dalam batas desain (Keputusan sertifikasi tetap mengacu ke uji hipot (hi-pot) dan standar keselamatan resmi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan pada objek <em>Batas Efektivitas Solder Mask vs Conformal Coating</em> dengan fokus: <em>Solder mask</em> tipis dirancang untuk mencegah jembatan timah saat penyolderan, bukan isolator keselamatan utama.</li><li>Laksanakan kendali desain: Lubang pad, via yang tidak tertutup penuh, atau goresan mekanik langsung menurunkan celah kembali ke kelas B2 terbuka.</li><li>Jaga kepatuhan terhadap batas desain: Keputusan sertifikasi tetap mengacu ke uji hipot (hi-pot) dan standar keselamatan resmi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada tegangan 300 V, jarak B4 adalah 0,40 mm sedangkan B2 terbuka adalah 1,25 mm (selisih &gt;3×). Untuk menjaga keandalan di lingkungan bengkel berdebu, tetap gunakan B2 ≥ 1,25 mm meski papan memakai <em>solder mask</em> hijau. Latihan: (1) Apa yang terjadi bila satu via di dekat jalur 300 V tergores maskernya? [Jawaban: isolasi kembali ke kelas udara terbuka B2 sehingga rentan loncatan api]. (2) Mengapa lapisan dalam (B1) boleh jauh lebih rapat dari B2? [Jawaban: terenkapsulasi penuh dalam resin FR-4 bebas debu/udara].</p>
@@ -941,7 +941,7 @@
 
   <details>
   <summary><h3>D. Merancang Slot Isolasi (Air Gap) dan Penghalang Primer–Sekunder</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Lebar praktis slot milling standar pabrik umumnya 1,5–2,5 mm. Mewujudkan konsep <em>creepage</em> subbab A ke bentuk geometri CAD nyata.</p>
+  <p><strong>Catatan:</strong> Lebar praktis slot milling standar pabrik umumnya 1,5–2,5 mm. Mewujudkan konsep <em>creepage</em> subbab A ke bentuk geometri CAD nyata.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -960,7 +960,7 @@
   <p>Batas isolasi galvanik adalah koridor bebas tembaga melintang papan yang memisahkan potensial berbahaya (primer AC) dari potensial aman disentuh (sekunder SELV).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Merancang Slot Isolasi (Air Gap) dan Penghalang Primer–Sekunder</em> sebelum memulai penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan.</li><li>Terapkan aspek operasional kunci: Ujung slot harus diberi kelengkungan melingkar sesuai diameter mata bor router CNC.</li><li>Pastikan keputusan tetap berada dalam batas desain (Untuk standar IEC 62368-1, jarak isolasi diperkuat (reinforced) bisa mencapai 6–8 mm tergantung derajat polusi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan pada objek <em>Merancang Slot Isolasi (Air Gap) dan Penghalang Primer–Sekunder</em> dengan fokus: Lebar praktis slot milling standar pabrik umumnya 1,5–2,5 mm.</li><li>Laksanakan kendali desain: Ujung slot harus diberi kelengkungan melingkar sesuai diameter mata bor router CNC.</li><li>Jaga kepatuhan terhadap batas desain: Untuk standar IEC 62368-1, jarak isolasi diperkuat (reinforced) bisa mencapai 6–8 mm tergantung derajat polusi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di bawah optocoupler DIP-4 pada papan sakelar AC 230 V, perancang memotong slot selebar 2 mm memanjang di antara deretan kaki primer dan sekunder, memaksa jarak rambat permukaan memutar di luar tepi komponen. Latihan: (1) Sebutkan 2 komponen yang lazim menjembatani celah isolasi primer-sekunder [Jawaban: optocoupler dan transformator/kapasitor kelas Y1]. (2) Mengapa dilarang meletakkan <em>ground plane</em> sekunder meluas di bawah komponen sisi primer? [Jawaban: menghancurkan isolasi galvanik dan berisiko menyetrum pengguna].</p>
@@ -978,7 +978,7 @@
 
   <details>
   <summary><h3>E. Audit Jarak Aman pada Papan Tegangan Campuran (Low + High Voltage)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Buat Net Class terpisah di CAD: mis. LV_Logic (<em>clearance</em> 0,2 mm), Power_48V (0,6 mm), HV_Mains (≥ 2,5–4,0 mm). Menjadikan aturan Tabel 6-1 otomatis terverifikasi sebelum ekspor Gerber.</p>
+  <p><strong>Catatan:</strong> Buat Net Class terpisah di CAD: mis. LV_Logic (<em>clearance</em> 0,2 mm), Power_48V (0,6 mm), HV_Mains (≥ 2,5–4,0 mm). Menjadikan aturan Tabel 6-1 otomatis terverifikasi sebelum ekspor Gerber.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -997,7 +997,7 @@
   <p>Net Class adalah pengelompokan jalur di perangkat lunak CAD berdasarkan fungsi atau tegangan sehingga aturan lebar dan <em>clearance</em> diterapkan otomatis per kelompok.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Audit Jarak Aman pada Papan Tegangan Campuran (Low + High Voltage)</em> sebelum memulai penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan.</li><li>Terapkan aspek operasional kunci: Definisikan matriks aturan (<em>Clearance</em> Matrix) antar kelas: HV_Mains ke LV_Logic wajib jarak terbesar.</li><li>Pastikan keputusan tetap berada dalam batas desain (Periksa ulang setiap peringatan (warning) dan pengecualian DRC secara manual sebelum memesan pabrik).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penetapan jarak <em>clearance</em> dan <em>creepage</em> sesuai tegangan kerja puncak dan kondisi lapisan pada objek <em>Audit Jarak Aman pada Papan Tegangan Campuran (Low + High Voltage)</em> dengan fokus: Buat Net Class terpisah di CAD: mis. LV_Logic (<em>clearance</em> 0,2 mm), Power_48V (0,6 mm), HV_Mains (≥ 2,5–4,0 mm).</li><li>Laksanakan kendali desain: Definisikan matriks aturan (<em>Clearance</em> Matrix) antar kelas: HV_Mains ke LV_Logic wajib jarak terbesar.</li><li>Jaga kepatuhan terhadap batas desain: Periksa ulang setiap peringatan (warning) dan pengecualian DRC secara manual sebelum memesan pabrik.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada pengendali motor 48 V DC dengan MCU 3,3 V, membuat Net Class `Motor_48V` dengan jarak minimum 0,6 mm memungkinkan jalur digital di sekitar MCU tetap rapat 0,2 mm, sementara jalur motor otomatis dijauhkan oleh DRC. Latihan: (1) Keuntungan utama Net Class dibandingkan mengatur seluruh papan pada <em>clearance</em> 2,5 mm? [Jawaban: jalur tegangan rendah tetap ringkas/padat sementara jalur berbahaya tetap terproteksi aman]. (2) Area mana pada input AC yang paling sering terlewat dari aturan jarak? [Jawaban: celah di sekitar sekering atau kaki trafo].</p>
@@ -1024,7 +1024,7 @@
 
   <details>
   <summary><h3>A. Anatomi Via: Ukuran Bor, Annular Ring, dan Aspect Ratio</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Ukuran via sinyal serbaguna standar: diameter lubang bor 0,3 mm, diameter pad luar 0,6 mm (<em>annular ring</em> 0,15 mm). Menjadi acuan pembuatan koneksi vertikal antar lapisan papan.</p>
+  <p><strong>Catatan:</strong> Ukuran via sinyal serbaguna standar: diameter lubang bor 0,3 mm, diameter pad luar 0,6 mm (<em>annular ring</em> 0,15 mm). Menjadi acuan pembuatan koneksi vertikal antar lapisan papan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1043,7 +1043,7 @@
   <p><em>Annular ring</em> adalah cincin tembaga yang tersisa mengelilingi lubang bor; bila terlalu tipis, sedikit pergeseran bor CNC (drill wander) dapat memutus koneksi tembaga ke jalur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Anatomi Via: Ukuran Bor, Annular Ring, dan Aspect Ratio</em> sebelum memulai penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam.</li><li>Terapkan aspek operasional kunci: <em>Annular ring</em> = (Diameter pad luar − Diameter lubang bor) / 2.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pabrik kelas ekonomis dapat memiliki minimum <em>annular ring</em> 0,125–0,15 mm).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam pada objek <em>Anatomi Via: Ukuran Bor, Annular Ring, dan Aspect Ratio</em> dengan fokus: Ukuran via sinyal serbaguna standar: diameter lubang bor 0,3 mm, diameter pad luar 0,6 mm (<em>annular ring</em> 0,15 mm).</li><li>Laksanakan kendali desain: <em>Annular ring</em> = (Diameter pad luar − Diameter lubang bor) / 2.</li><li>Jaga kepatuhan terhadap batas desain: Pabrik kelas ekonomis dapat memiliki minimum <em>annular ring</em> 0,125–0,15 mm.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada papan tebal 1,6 mm dengan lubang via 0,3 mm, <em>aspect ratio</em> adalah 1,6 / 0,3 ≈ 5,3:1 (sangat aman untuk plating standar). Bila memakai lubang 0,15 mm, rasio melonjak ke 10,7:1 dan menuntut proses khusus mahal. Latihan: (1) Hitung <em>annular ring</em> via berpad 0,6 mm dan bor 0,3 mm [Jawaban: (0,6 − 0,3)/2 = 0,15 mm]. (2) Mengapa blind/buried via jarang diperlukan untuk PCB &lt;100 MHz? [Jawaban: menaikkan biaya fabrikasi signifikan sementara papan 4 lapis biasa sudah memadai].</p>
@@ -1061,7 +1061,7 @@
 
   <details>
   <summary><h3>B. Thermal Relief vs Sambungan Solid pada Pad Plane</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: <em>Thermal relief</em> memakai 4 jari tembaga tipis (spoke) yang membatasi laju kaburnya panas saat penyolderan. Mencegah kegagalan cold solder joint saat menyolder papan ber-<em>ground plane</em> luas.</p>
+  <p><strong>Catatan:</strong> <em>Thermal relief</em> memakai 4 jari tembaga tipis (spoke) yang membatasi laju kaburnya panas saat penyolderan. Mencegah kegagalan cold solder joint saat menyolder papan ber-<em>ground plane</em> luas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1073,14 +1073,14 @@
     <li>Wajib diterapkan pada pad through-hole maupun pad SMD besar yang disambung ke <em>ground plane</em> agar mudah disolder dan diperbaiki.</li>
     <li>Sambungan solid penuh dipakai pada via stitching dan pad komponen arus sangat tinggi yang disolder oven dengan profil termal terkalibrasi.</li>
     <li>Periksa lebar total jari thermal agar tetap mampu membawa arus yang mengalir masuk/keluar pin.</li>
-    <li>Sumber: Praktik DFM perakitan dan IPC-2221 (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Praktik DFM perakitan dan IPC-2221 (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Thermal relief</em> (panas lepas terkendali) memisahkan panas soldering iron dari kapasitas serap panas masif <em>ground plane</em> tanpa meningkatkan hambatan listrik secara signifikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Thermal Relief vs Sambungan Solid pada Pad Plane</em> sebelum memulai penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam.</li><li>Terapkan aspek operasional kunci: Wajib diterapkan pada pad through-hole maupun pad SMD besar yang disambung ke <em>ground plane</em> agar mudah disolder dan diperbaiki.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pengaturan spoke otomatis tersedia pada properti polygon <em>pour</em> di hampir semua CAD).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam pada objek <em>Thermal Relief vs Sambungan Solid pada Pad Plane</em> dengan fokus: <em>Thermal relief</em> memakai 4 jari tembaga tipis (spoke) yang membatasi laju kaburnya panas saat penyolderan.</li><li>Laksanakan kendali desain: Wajib diterapkan pada pad through-hole maupun pad SMD besar yang disambung ke <em>ground plane</em> agar mudah disolder dan diperbaiki.</li><li>Jaga kepatuhan terhadap batas desain: Pengaturan spoke otomatis tersedia pada properti polygon <em>pour</em> di hampir semua CAD.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menyolder kaki ground kapasitor elektrolit pada bidang tembaga 2 oz bersambungan solid sering gagal meleleh sempurna walau tip dipanaskan ke 350 °C. Mengaktifkan 4 spoke selebar 0,4 mm membuat timah mengalir mulus dalam 3 detik. Latihan: (1) Mengapa via stitching sebaiknya memakai sambungan solid? [Jawaban: via tidak disolder secara manual sehingga koneksi solid memaksimalkan konduktivitas dan pembuangan panas]. (2) Apa risiko memakai spoke terlalu tipis pada pin ground catu daya 3 A? [Jawaban: spoke bisa memanas atau putus layaknya sekering].</p>
@@ -1098,7 +1098,7 @@
 
   <details>
   <summary><h3>C. Verifikasi Footprint 1:1 dan Pemetaan Pinout</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Selalu cek ulang ukuran pitch (jarak pusat antar kaki), ukuran pad, dan nomor pin langsung terhadap datasheet produsen. Menghubungkan gambar skematik dengan bentuk fisik komponen di dunia nyata.</p>
+  <p><strong>Catatan:</strong> Selalu cek ulang ukuran pitch (jarak pusat antar kaki), ukuran pad, dan nomor pin langsung terhadap datasheet produsen. Menghubungkan gambar skematik dengan bentuk fisik komponen di dunia nyata.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1110,20 +1110,20 @@
     <li>Hati-hati pada komponen dengan banyak varian bodi (mis. SOIC-8 vs MSOP-8 vs TSSOP-8; SOT-23 pinout 1-2-3).</li>
     <li>Cetak layout 1:1 di atas kertas biasa lalu tempelkan komponen asli di atasnya untuk memastikan kesesuaian fisik.</li>
     <li>Periksa ukuran lubang bor through-hole agar sedikit lebih besar dari kaki komponen (umumnya +0,2–0,3 mm).</li>
-    <li>Sumber: Panduan pola land IPC-7351 untuk perakitan permukaan (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Panduan pola land IPC-7351 untuk perakitan permukaan (<a href="https://www.protoexpress.com/blog/ipc-2221-circuit-board-design/">Sierra Circuits IPC-2221 PCB Design Standards</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Footprint (land pattern) adalah kumpulan pad tembaga, lubang bor, dan tanda orientasi pada PCB yang menjadi tempat melekatnya satu komponen fisik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Verifikasi Footprint 1:1 dan Pemetaan Pinout</em> sebelum memulai penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam.</li><li>Terapkan aspek operasional kunci: Hati-hati pada komponen dengan banyak varian bodi (mis. SOIC-8 vs MSOP-8 vs TSSOP-8; SOT-23 pinout 1-2-3).</li><li>Pastikan keputusan tetap berada dalam batas desain (Jangan mengandalkan 100% pustaka komunitas daring tanpa verifikasi datasheet resmi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam pada objek <em>Verifikasi Footprint 1:1 dan Pemetaan Pinout</em> dengan fokus: Selalu cek ulang ukuran pitch (jarak pusat antar kaki), ukuran pad, dan nomor pin langsung terhadap datasheet produsen.</li><li>Laksanakan kendali desain: Hati-hati pada komponen dengan banyak varian bodi (mis. SOIC-8 vs MSOP-8 vs TSSOP-8; SOT-23 pinout 1-2-3).</li><li>Jaga kepatuhan terhadap batas desain: Jangan mengandalkan 100% pustaka komunitas daring tanpa verifikasi datasheet resmi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dua regulator LDO sama-sama berbungkus SOT-223 tetapi pabrikan berbeda dapat menukar posisi pin IN/OUT/GND; memeriksa tabel pinout datasheet secara eksplisit sebelum mengunci Gerber mencegah revisi papan penuh. Latihan: (1) Bagaimana cara murah memverifikasi footprint konektor asing sebelum pesan pabrik? [Jawaban: cetak skala 1:1 di kertas dan cocokkan komponen asli secara fisik]. (2) Mengapa lubang bor through-hole dibuat lebih besar ~0,2 mm dari diameter kaki? [Jawaban: memberi celah masuk komponen dan ruang aliran timah kapiler].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Jangan mengandalkan 100% pustaka komunitas daring tanpa verifikasi datasheet resmi.</p>
+  <p>Jangan mengandalkan 100% pustaka komunitas daring tanpa verifikasi datasheet resmi. Standar acuan geometri land pattern/footprint: IPC-7351 (verifikasi ukuran pad terhadap lembar data komponen).</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan gambar skematik dengan bentuk fisik komponen di dunia nyata. Berlanjut ke manajemen <em>solder mask</em> dan pasta solder.</p>
@@ -1135,7 +1135,7 @@
 
   <details>
   <summary><h3>D. Solder Mask, Solder Mask Dam, dan Paste Stencil</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: <em>Solder mask</em> expansion: sedikit jarak bukaan masker di sekitar pad tembaga (umumnya 0,05 mm). Menjamin kualitas penyolderan komponen SMD seperti QFP dan SOIC.</p>
+  <p><strong>Catatan:</strong> <em>Solder mask</em> expansion: sedikit jarak bukaan masker di sekitar pad tembaga (umumnya 0,05 mm). Menjamin kualitas penyolderan komponen SMD seperti QFP dan SOIC.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1147,14 +1147,14 @@
     <li><em>Solder mask</em> dam (sliver): jembatan tipis masker di antara dua pad IC rapat agar timah tidak mudah menyatu.</li>
     <li>Via tenting: menutup permukaan luar via dengan <em>solder mask</em> agar tidak menempel timah liar atau korslet ke bodi komponen.</li>
     <li>Paste layer (stenciling): bukaan lubang stencil untuk mengoleskan krim solder pada pad SMD (bukan untuk lubang through-hole).</li>
-    <li>Sumber: Praktik perakitan SMT dan kapabilitas pabrik PCB (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Praktik perakitan SMT dan kapabilitas pabrik PCB (<a href="https://www.protoexpress.com/blog/ipc-2221-circuit-board-design/">Sierra Circuits IPC-2221 PCB Design Standards</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Solder mask</em> dam minimal membutuhkan lebar sekitar 0,08–0,10 mm (3–4 mil) agar cat masker dapat menempel kokoh di antara dua kaki IC tanpa terkelupas saat proses etsa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Solder Mask, Solder Mask Dam, dan Paste Stencil</em> sebelum memulai penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam.</li><li>Terapkan aspek operasional kunci: <em>Solder mask</em> dam (sliver): jembatan tipis masker di antara dua pad IC rapat agar timah tidak mudah menyatu.</li><li>Pastikan keputusan tetap berada dalam batas desain (Komponen BGA sangat rapat memiliki aturan via/mask khusus di luar bahasan buku ini).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam pada objek <em>Solder Mask, Solder Mask Dam, dan Paste Stencil</em> dengan fokus: <em>Solder mask</em> expansion: sedikit jarak bukaan masker di sekitar pad tembaga (umumnya 0,05 mm).</li><li>Laksanakan kendali desain: <em>Solder mask</em> dam (sliver): jembatan tipis masker di antara dua pad IC rapat agar timah tidak mudah menyatu.</li><li>Jaga kepatuhan terhadap batas desain: Komponen BGA sangat rapat memiliki aturan via/mask khusus di luar bahasan buku ini.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada IC QFP pitch 0,5 mm dengan lebar pad 0,25 mm, sisa celah antar pad adalah 0,25 mm; jika <em>solder mask</em> expansion disetel terlalu besar (0,08 mm per sisi), masker di tengah tinggal 0,09 mm atau habis sehingga risiko bridging timah melonjak. Latihan: (1) Apa keuntungan via tenting di dekat area solder? [Jawaban: mencegah timah liar dan korsleting tidak sengaja pada lubang via]. (2) Apakah via biasanya diberi bukaan paste layer? [Jawaban: tidak, hanya pad komponen SMD].</p>
@@ -1172,7 +1172,7 @@
 
   <details>
   <summary><h3>E. Inspeksi Berkas Gerber dan Checklist DFM Sebelum Pemesanan</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Buka seluruh berkas Gerber + file bor menggunakan viewer independen (bukan hanya melihat layar desain CAD). Menjadi gerbang kontrol kualitas terakhir sebelum keluar biaya fabrikasi.</p>
+  <p><strong>Catatan:</strong> Buka seluruh berkas Gerber + file bor menggunakan viewer independen (bukan hanya melihat layar desain CAD). Menjadi gerbang kontrol kualitas terakhir sebelum keluar biaya fabrikasi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1191,7 +1191,7 @@
   <p>Gerber viewer independen membaca berkas persis sebagaimana mesin fotoplotter pabrik membacanya, menangkap kesalahan ekspor seperti lapisan yang lupa dicentang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Inspeksi Berkas Gerber dan Checklist DFM Sebelum Pemesanan</em> sebelum memulai penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam.</li><li>Terapkan aspek operasional kunci: Periksa kesesuaian layer edge cuts (outline tertutup rapat tanpa celah atau garis ganda).</li><li>Pastikan keputusan tetap berada dalam batas desain (Memeriksa Gerber hanya memakan 10 menit tetapi menghemat berminggu-minggu revisi fisik).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penyesuaian geometri pad, via, <em>annular ring</em>, <em>aspect ratio</em>, dan <em>solder mask</em> dam pada objek <em>Inspeksi Berkas Gerber dan Checklist DFM Sebelum Pemesanan</em> dengan fokus: Buka seluruh berkas Gerber + file bor menggunakan viewer independen (bukan hanya melihat layar desain CAD).</li><li>Laksanakan kendali desain: Periksa kesesuaian layer edge cuts (outline tertutup rapat tanpa celah atau garis ganda).</li><li>Jaga kepatuhan terhadap batas desain: Memeriksa Gerber hanya memakan 10 menit tetapi menghemat berminggu-minggu revisi fisik.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Designer menyadari tepat waktu saat membuka Gerber viewer bahwa layer teks bawah ikut tercetak terbalik dan file bor lupa menyertakan lubang baut M3 — menghemat waktu tunggu pengiriman 1 minggu dan biaya ulang. Latihan: (1) Mengapa tidak cukup mengecek layout hanya di dalam jendela editor CAD? [Jawaban: kesalahan opsi ekspor seperti mirror/skala/lapisan hilang hanya terlihat di file Gerber hasil ekspor]. (2) Apa akibat outline board memiliki satu celah garis terbuka? [Jawaban: sistem CAM pabrik gagal mengenali batas luar papan].</p>
@@ -1218,7 +1218,7 @@
 
   <details>
   <summary><h3>A. Fungsi Ganda Ground Plane: Referensi Tegangan dan Perisai Medan</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Peran 1: Menyediakan jalur resistansi dan induktansi serendah mungkin untuk arus balik seluruh rangkaian. Menjadi inti konseptual dari blok <em>Ground Plane</em> (Bab 7–8).</p>
+  <p><strong>Catatan:</strong> Peran 1: Menyediakan jalur resistansi dan induktansi serendah mungkin untuk arus balik seluruh rangkaian. Menjadi inti konseptual dari blok <em>Ground Plane</em> (Bab 7–8).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1230,14 +1230,14 @@
     <li>Peran 2: Menjadi bidang referensi tegangan 0 V yang seragam di seluruh permukaan papan.</li>
     <li>Peran 3: Menekan kopling medan magnetik (crosstalk) antar jalur sinyal yang melintas di atasnya.</li>
     <li>Peran 4: Membantu penyebaran panas (heat spreader) dari regulator dan IC daya.</li>
-    <li>Sumber: Prinsip dasar integritas sinyal dan EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Prinsip dasar integritas sinyal dan EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Ground plane</em> bekerja efektif karena arus frekuensi menengah-tinggi dapat tersebar rapat tepat di bawah jalur sinyalnya sehingga menurunkan induktansi loop secara drastis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Fungsi Ganda Ground Plane: Referensi Tegangan dan Perisai Medan</em> sebelum memulai perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em>.</li><li>Terapkan aspek operasional kunci: Peran 2: Menjadi bidang referensi tegangan 0 V yang seragam di seluruh permukaan papan.</li><li>Pastikan keputusan tetap berada dalam batas desain (Tidak semua rangkaian analog audio ultra-presisi murni memakai strategi yang persis sama tanpa partisi arus; dibahas pada subbab D).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> pada objek <em>Fungsi Ganda Ground Plane: Referensi Tegangan dan Perisai Medan</em> dengan fokus: Peran 1: Menyediakan jalur resistansi dan induktansi serendah mungkin untuk arus balik seluruh rangkaian.</li><li>Laksanakan kendali desain: Peran 2: Menjadi bidang referensi tegangan 0 V yang seragam di seluruh permukaan papan.</li><li>Jaga kepatuhan terhadap batas desain: Tidak semua rangkaian analog audio ultra-presisi murni memakai strategi yang persis sama tanpa partisi arus; dibahas pada subbab D.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebatang jalur ground sepanjang 50 mm selebar 0,5 mm memiliki induktansi sekitar puluhan nanohenry; menggantinya dengan bidang tembaga utuh memangkas impedansi jalur balik berkali-kali lipat terutama pada frekuensi MHz. Latihan: (1) Sebutkan 3 manfaat utama memakai <em>ground plane</em> utuh [Jawaban: impedansi/induktansi rendah, referensi tegangan seragam, serta peredam EMI/crosstalk]. (2) Mengapa hambatan DC saja tidak cukup menjelaskan kualitas ground digital? [Jawaban: pada tepi sinyal cepat, reaktansi induktif ωL jauh lebih dominan daripada resistansi R].</p>
@@ -1255,7 +1255,7 @@
 
   <details>
   <summary><h3>B. Ground Bounce dan Induktansi Bersama (Common Impedance Coupling)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Rumus tegangan induktansi: V_bounce = L_gnd × (di/dt). Menjelaskan penyebab gangguan reset acak dan noise analog pada papan tanpa bidang ground baik.</p>
+  <p><strong>Catatan:</strong> Rumus tegangan induktansi: V_bounce = L_gnd × (di/dt). Menjelaskan penyebab gangguan reset acak dan noise analog pada papan tanpa bidang ground baik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1267,14 +1267,14 @@
     <li>Arus transient besar dari switching output digital (mis. 8 pin bus beralih bersamaan) mengalir melalui induktansi ground bersama.</li>
     <li>Akibatnya, potensial ground IC lain ikut bergeser sesaat, berisiko terbaca sebagai perubahan logika palsu atau masuk ke input analog.</li>
     <li>Pencegahan: perpendek koneksi ke plane, perbanyak via ground, dan pisahkan zona arus besar dari sensor sensitif.</li>
-    <li>Sumber: Prinsip dasar common impedance coupling dan desain EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Prinsip dasar common impedance coupling dan desain EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Common impedance coupling terjadi saat dua rangkaian berbagi satu jalur balik yang sama; perubahan arus pada rangkaian bising langsung memicu jatuh tegangan di rangkaian sensitif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>ΔI = 200 mA dalam waktu Δt = 4 ns melalui jalur induktansi L = 10 nH,</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Arus transient besar dari switching output digital (mis. 8 pin bus beralih bersamaan) mengalir melalui induktansi ground bersama.</li><li>Pastikan keputusan tetap berada dalam batas desain (Model perhitungan mengasumsikan pulsa linier untuk memberikan intuisi besaran gangguan).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> berikutnya.</li></ol>
+  <ol><li>Estimasi lonjakan tegangan tanah menggunakan <code>V<sub>bounce</sub> = L<sub>gnd</sub> · (di/dt)</code>, dengan <code>L<sub>gnd</sub></code> adalah induktansi total jalur balik dan via ke bidang referensi. Pendekkan panjang jalur balik, perlebar tembaga, atau paralelkan via untuk menekan nilai <code>L<sub>gnd</sub></code>.</li><li>Laksanakan kendali desain: Arus transient besar dari switching output digital (mis. 8 pin bus beralih bersamaan) mengalir melalui induktansi ground bersama.</li><li>Jaga kepatuhan terhadap batas desain: Model perhitungan mengasumsikan pulsa linier untuk memberikan intuisi besaran gangguan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika pin ground sebuah driver menarik ΔI = 200 mA dalam waktu Δt = 4 ns melalui jalur induktansi L = 10 nH, maka lonjakan sesaat V = 10×10⁻⁹ × (0,2 / 4×10⁻⁹) = 0,5 V — cukup tinggi untuk mengganggu referensi logika 1,8 V atau 3,3 V! Latihan: (1) Hitung V_bounce bila L = 5 nH, ΔI = 100 mA, dan Δt = 2 ns [Jawaban: 0,25 V]. (2) Langkah fisik paling ampuh memangkas L_gnd? [Jawaban: langsung hubungkan ke bidang <em>ground plane</em> utuh via lubang pendek].</p>
@@ -1292,7 +1292,7 @@
 
   <details>
   <summary><h3>C. Perbandingan Solid Ground Plane vs Star Ground</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Solid <em>ground plane</em> tunggal yang dipartisi lewat PENEMPATAN komponen adalah pilihan terbaik untuk sebagian besar PCB modern. Menghilangkan kebingungan umum saat merancang papan sinyal campuran (mixed-signal).</p>
+  <p><strong>Catatan:</strong> Solid <em>ground plane</em> tunggal yang dipartisi lewat PENEMPATAN komponen adalah pilihan terbaik untuk sebagian besar PCB modern. Menghilangkan kebingungan umum saat merancang papan sinyal campuran (mixed-signal).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1311,7 +1311,7 @@
   <p>Partisi fisik menempatkan komponen analog di zona A dan digital di zona D di atas satu bidang ground utuh, sehingga arus balik masing-masing mengalir terpisah tanpa perlu memotong tembaga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Perbandingan Solid Ground Plane vs Star Ground</em> sebelum memulai perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em>.</li><li>Terapkan aspek operasional kunci: Star ground (satu titik temu) efektif pada frekuensi audio/rendah (&lt;100 kHz), tetapi sulit bekerja di frekuensi MHz karena kabel panjang menambah induktansi.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pada aplikasi medis atau isolasi tegangan tinggi, isolasi galvanik penuh tetap memakai ground terpisah).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> pada objek <em>Perbandingan Solid Ground Plane vs Star Ground</em> dengan fokus: Solid <em>ground plane</em> tunggal yang dipartisi lewat PENEMPATAN komponen adalah pilihan terbaik untuk sebagian besar PCB modern.</li><li>Laksanakan kendali desain: Star ground (satu titik temu) efektif pada frekuensi audio/rendah (&lt;100 kHz), tetapi sulit bekerja di frekuensi MHz karena kabel panjang menambah induktansi.</li><li>Jaga kepatuhan terhadap batas desain: Pada aplikasi medis atau isolasi tegangan tinggi, isolasi galvanik penuh tetap memakai ground terpisah.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada board dengan mikrokontroler dan ADC 16-bit, meletakkan ADC di perbatasan zona analog-digital di atas satu <em>ground plane</em> utuh menghasilkan noise lantai lebih rendah daripada memotong papan menjadi dua pulau ground yang dihubungkan kabel tipis. Latihan: (1) Mengapa memotong ground plane menjadi dua pulau terpisah berisiko menaikkan EMI? [Jawaban: jalur sinyal yang melintasi celah terpaksa membuat loop arus balik besar]. (2) Bagaimana cara memisahkan arus bising digital dari analog tanpa memotong plane? [Jawaban: dengan memisahkan posisi penempatan blok komponen].</p>
@@ -1329,7 +1329,7 @@
 
   <details>
   <summary><h3>D. Menghilangkan Dead Copper (Pulau Tembaga Mengambang)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Copper <em>pour</em> sering terpecah meninggalkan potongan pulau kecil tanpa sambungan net (floating copper). Merapikan kualitas copper pour sebelum tahap perutean akhir.</p>
+  <p><strong>Catatan:</strong> Copper <em>pour</em> sering terpecah meninggalkan potongan pulau kecil tanpa sambungan net (floating copper). Merapikan kualitas copper pour sebelum tahap perutean akhir.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1341,14 +1341,14 @@
     <li>Pulau logam mengambang dapat menerima energi RF dan memancarkannya kembali sebagai derau EMI.</li>
     <li>Tindakan 1: Hapus potongan pulau kecil yang tidak perlu (opsi 'Remove Islands' di CAD).</li>
     <li>Tindakan 2: Jika pulau cukup besar, ikat ke <em>ground plane</em> sisi berlawanan menggunakan <em>stitching via</em>.</li>
-    <li>Sumber: Praktik kontrol EMI pada pengisian polygon <em>pour</em> (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Praktik kontrol EMI pada pengisian polygon <em>pour</em> (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Dead copper</em> adalah area tembaga hasil copper <em>pour</em> yang terputus total dari seluruh jaringan kelistrikan karena terhalang jalur sinyal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Menghilangkan Dead Copper (Pulau Tembaga Mengambang)</em> sebelum memulai perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em>.</li><li>Terapkan aspek operasional kunci: Pulau logam mengambang dapat menerima energi RF dan memancarkannya kembali sebagai derau EMI.</li><li>Pastikan keputusan tetap berada dalam batas desain (Hampir semua software CAD memiliki pengaturan otomatis untuk menghapus island di bawah ukuran tertentu).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> pada objek <em>Menghilangkan Dead Copper (Pulau Tembaga Mengambang)</em> dengan fokus: Copper <em>pour</em> sering terpecah meninggalkan potongan pulau kecil tanpa sambungan net (floating copper).</li><li>Laksanakan kendali desain: Pulau logam mengambang dapat menerima energi RF dan memancarkannya kembali sebagai derau EMI.</li><li>Jaga kepatuhan terhadap batas desain: Hampir semua software CAD memiliki pengaturan otomatis untuk menghapus island di bawah ukuran tertentu.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di antara empat jalur sejajar dan konektor tepi, tersisa segitiga tembaga sepanjang 12 mm yang tidak terhubung ke mana pun; menghapus segitiga tersebut menghilangkan potensi kapasitansi liar dan resonansi parasitik. Latihan: (1) Apa dua pilihan benar saat melihat potongan tembaga mengambang? [Jawaban: hapus seluruhnya atau sambungkan ke ground memakai via]. (2) Mengapa tembaga mengambang tidak baik untuk EMI? [Jawaban: bertindak seperti elemen antena parasitik yang tidak ter-ground].</p>
@@ -1366,7 +1366,7 @@
 
   <details>
   <summary><h3>E. Stitching Via dan Pagar Via (Via Fence)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: <em>Stitching via</em> menyatukan potensial bidang ground atas dan bawah agar bekerja sebagai satu kesatuan. Menutup pembahasan teknis fisik <em>ground plane</em> sebelum masuk ke teori arus balik Bab 8.</p>
+  <p><strong>Catatan:</strong> <em>Stitching via</em> menyatukan potensial bidang ground atas dan bawah agar bekerja sebagai satu kesatuan. Menutup pembahasan teknis fisik <em>ground plane</em> sebelum masuk ke teori arus balik Bab 8.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1378,14 +1378,14 @@
     <li>Setiap kali jalur sinyal berpindah lapisan via sebuah signal via, sediakan ground <em>stitching via</em> di dekatnya (biasanya 1–3 mm).</li>
     <li>Pagar via (<em>via fence</em>) di sekeliling tepi papan membantu meredam radiasi tepi papan (edge radiation) pada proyek radio/digital padat.</li>
     <li>Jarak praktis pagar via untuk aplikasi hingga ratusan MHz: umumnya ≤ λ/20 atau setiap 5–10 mm pada desain umum.</li>
-    <li>Sumber: Pedoman desain <em>stitching via</em> dan perisai EMI (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Pedoman desain <em>stitching via</em> dan perisai EMI (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Via stitching berfungsi sebagai jembatan vertikal berimpedansi rendah yang mencegah beda tegangan antara sisi atas dan bawah bidang referensi ground.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>εr ≈ 4,4, kecepatan rambat ≈ c/√4,4 ≈ 143 mm/ns, λ ≈ 476 mm), jarak λ/</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Setiap kali jalur sinyal berpindah lapisan via sebuah signal via, sediakan ground <em>stitching via</em> di dekatnya (biasanya 1–3 mm).</li><li>Pastikan keputusan tetap berada dalam batas desain (Jangan menumpuk terlalu banyak via di area sempit hingga memutus kekuatan mekanik papan FR-4).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> berikutnya.</li></ol>
+  <ol><li>Hitung kecepatan rambat sinyal pada dielektrik FR-4: <code>v = c / √ε<sub>r</sub></code>, panjang gelombang <code>λ = v / f</code>, dan batas jarak antar-via pada <em>via fence</em> <code>d<sub>via</sub> ≤ λ / 20</code> pada frekuensi harmonisa tertinggi yang dikendalikan.</li><li>Laksanakan kendali desain: Setiap kali jalur sinyal berpindah lapisan via sebuah signal via, sediakan ground <em>stitching via</em> di dekatnya (biasanya 1–3 mm).</li><li>Jaga kepatuhan terhadap batas desain: Jangan menumpuk terlalu banyak via di area sempit hingga memutus kekuatan mekanik papan FR-4.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk menekan potensi harmonisa 300 MHz di dalam FR-4 (εr ≈ 4,4, kecepatan rambat ≈ c/√4,4 ≈ 143 mm/ns, λ ≈ 476 mm), jarak λ/20 ≈ 24 mm — memasang via tepi setiap 10 mm sudah memberikan perlindungan sangat lega. Latihan: (1) Mengapa sebaiknya menaruh ground via dekat signal via saat jalur berpindah dari L1 ke L4? [Jawaban: memberi jalur balik terdekat antar bidang referensi agar loop tidak melebar]. (2) Apa akibat tidak memberi <em>stitching via</em> pada copper <em>pour</em> atas papan 2 lapis? [Jawaban: pour atas menjadi tambalan panjang yang kurang efektif meredam noise].</p>
@@ -1403,7 +1403,7 @@
 
   <details>
   <summary><h3>F. Kesalahan Umum Penataan Ground Plane pada Papan 2 Lapis dan 4 Lapis</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Jalur terlalu rapat memakan seluruh tembaga ground di antara pin konektor atau kaki IC (starvation). Menyelesaikan Bab 7 sebagai daftar periksa pra-Bab 8.</p>
+  <p><strong>Catatan:</strong> Jalur terlalu rapat memakan seluruh tembaga ground di antara pin konektor atau kaki IC (starvation). Menyelesaikan Bab 7 sebagai daftar periksa pra-Bab 8.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1415,14 +1415,14 @@
     <li>Menghubungkan seluruh beban berat lewat satu leher sempit selebar 0,5 mm menuju <em>ground plane</em> utama.</li>
     <li>Memotong <em>ground plane</em> tepat di bawah kristal, ADC, atau jalur clock utama.</li>
     <li>Menyambung sasis logam ke ground sinyal secara acak tanpa mempertimbangkan ESD/loop arus.</li>
-    <li>Sumber: Daftar periksa review layout EMC industri (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Daftar periksa review layout EMC industri (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Plane starvation terjadi ketika deretan lubang via atau pad through-hole terlalu berdempetan sehingga memutus kesinambungan tembaga ground seperti garis sobekan kertas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Kesalahan Umum Penataan Ground Plane pada Papan 2 Lapis dan 4 Lapis</em> sebelum memulai perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em>.</li><li>Terapkan aspek operasional kunci: Menghubungkan seluruh beban berat lewat satu leher sempit selebar 0,5 mm menuju <em>ground plane</em> utama.</li><li>Pastikan keputusan tetap berada dalam batas desain (Terapkan inspeksi visual khusus hanya dengan menampilkan layer ground saja di CAD).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan <em>ground plane</em> utuh, pencegahan <em>dead copper</em>, dan penempatan <em>stitching via</em> pada objek <em>Kesalahan Umum Penataan Ground Plane pada Papan 2 Lapis dan 4 Lapis</em> dengan fokus: Jalur terlalu rapat memakan seluruh tembaga ground di antara pin konektor atau kaki IC (starvation).</li><li>Laksanakan kendali desain: Menghubungkan seluruh beban berat lewat satu leher sempit selebar 0,5 mm menuju <em>ground plane</em> utama.</li><li>Jaga kepatuhan terhadap batas desain: Terapkan inspeksi visual khusus hanya dengan menampilkan layer ground saja di CAD.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Deretan 12 pin konektor header berjarak 2,54 mm dengan pad berdiameter 1,8 mm menyisakan celah tembaga sangat tipis di antaranya; merapatkan ulang letak via atau memperkecil sedikit pad mengembalikan jalur lebar <em>ground plane</em>. Latihan: (1) Apa gejala fisik dari plane starvation? [Jawaban: deretan lubang via membentuk garis putus yang menyempitkan bidang tembaga]. (2) Mengapa leher ground sempit berbahaya untuk arus besar? [Jawaban: menaikkan impedansi dan memicu <em>ground bounce</em>].</p>
@@ -1449,7 +1449,7 @@
 
   <details>
   <summary><h3>A. Jalur Hambatan Terkecil (DC) vs Jalur Induktansi Terkecil (AC/Digital)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Pada DC dan frekuensi sangat rendah (&lt; beberapa kHz), arus memilih lintasan dengan resistansi R terendah (garis terpendek). Menjadi aturan emas yang menjelaskan mengapa split plane sangat berbahaya.</p>
+  <p><strong>Catatan:</strong> Pada DC dan frekuensi sangat rendah (&lt; beberapa kHz), arus memilih lintasan dengan resistansi R terendah (garis terpendek). Menjadi aturan emas yang menjelaskan mengapa split plane sangat berbahaya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1461,14 +1461,14 @@
     <li>Pada frekuensi tinggi dan tepi naik sinyal digital cepat, arus memilih lintasan dengan induktansi loop L terkecil.</li>
     <li>Lintasan induktansi terkecil terletak tepat di bawah jalur sinyal pada <em>ground plane</em> terdekat.</li>
     <li>Semakin dekat jarak dielektrik antara sinyal dan plane, semakin rapat kepadatan arus balik mengumpul di bawah jalur.</li>
-    <li>Sumber: Teori elektromagnetik arus balik dan literatur EMC (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B">FCC 47 CFR Part 15 Subpart B (§15.107 &amp; §15.109)</a>).</li>
+    <li>Sumber: Teori elektromagnetik arus balik dan literatur EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Arus dan arus balik selalu membentuk lintasan tertutup (loop); semakin kecil luas area loop A, semakin kecil induktansi dan semakin rendah emisi radiasi magnetik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Jalur Hambatan Terkecil (DC) vs Jalur Induktansi Terkecil (AC/Digital)</em> sebelum memulai pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching.</li><li>Terapkan aspek operasional kunci: Pada frekuensi tinggi dan tepi naik sinyal digital cepat, arus memilih lintasan dengan induktansi loop L terkecil.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pemahaman ini berlaku mulai dari puluhan kHz hingga ratusan MHz dan seterusnya).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching pada objek <em>Jalur Hambatan Terkecil (DC) vs Jalur Induktansi Terkecil (AC/Digital)</em> dengan fokus: Pada DC dan frekuensi sangat rendah (&lt; beberapa kHz), arus memilih lintasan dengan resistansi R terendah (garis terpendek).</li><li>Laksanakan kendali desain: Pada frekuensi tinggi dan tepi naik sinyal digital cepat, arus memilih lintasan dengan induktansi loop L terkecil.</li><li>Jaga kepatuhan terhadap batas desain: Pemahaman ini berlaku mulai dari puluhan kHz hingga ratusan MHz dan seterusnya.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal jam 10 MHz berbentuk persegi melintasi rute berbelok bentuk huruf U di L1; komponen DC arus kembali lurus melintasi papan, tetapi komponen harmonisa tepi naik mengalir berbelok bentuk huruf U persis di bawah jalur tersebut pada L2. Latihan: (1) Di mana letak arus balik sinyal digital pada papan 4 lapis SIG–GND–PWR–SIG? [Jawaban: tepat di bawah jalur sinyal pada lapisan L2 <em>Ground Plane</em>]. (2) Mengapa arus frekuensi tinggi memilih berada di bawah jalur asalnya? [Jawaban: meminimalkan luas loop dan induktansi total].</p>
@@ -1486,7 +1486,7 @@
 
   <details>
   <summary><h3>B. Bahaya Sinyal Melintasi Celah Ground Plane (Slot Crossing)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Saat sinyal melintasi celah/slot di <em>ground plane</em>, arus balik terhadang dan dipaksa memutar ke ujung celah. Membuktikan secara praktis mengapa split plane sering gagal saat uji EMC.</p>
+  <p><strong>Catatan:</strong> Saat sinyal melintasi celah/slot di <em>ground plane</em>, arus balik terhadang dan dipaksa memutar ke ujung celah. Membuktikan secara praktis mengapa split plane sering gagal saat uji EMC.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1498,14 +1498,14 @@
     <li>Perputaran arus membentuk antena loop besar yang sangat efisien memancarkan energi elektromagnetik.</li>
     <li>Radiasi loop berbanding lurus dengan luas loop (E ∝ f² × I × A).</li>
     <li>Crosstalk meningkat tajam bila beberapa jalur paralel sama-sama memutar lewat ujung celah sempit yang sama.</li>
-    <li>Sumber: Analisis emisi slot crossing pada pedoman EMC industri (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Analisis emisi slot crossing pada pedoman EMC industri (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Celah sekecil 0,2 mm yang memotong panjang 30 mm di bawah jalur sinyal sudah cukup menghancurkan kontinuitas arus balik karena arus tidak bisa melompati celah dielektrik udara/FR-4.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Bahaya Sinyal Melintasi Celah Ground Plane (Slot Crossing)</em> sebelum memulai pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching.</li><li>Terapkan aspek operasional kunci: Perputaran arus membentuk antena loop besar yang sangat efisien memancarkan energi elektromagnetik.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pada papan tegangan terisolasi, tidak boleh ada jalur sinyal tembaga langsung yang melintas slot isolasi (harus memakai optocoupler/trafo)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching pada objek <em>Bahaya Sinyal Melintasi Celah Ground Plane (Slot Crossing)</em> dengan fokus: Saat sinyal melintasi celah/slot di <em>ground plane</em>, arus balik terhadang dan dipaksa memutar ke ujung celah.</li><li>Laksanakan kendali desain: Perputaran arus membentuk antena loop besar yang sangat efisien memancarkan energi elektromagnetik.</li><li>Jaga kepatuhan terhadap batas desain: Pada papan tegangan terisolasi, tidak boleh ada jalur sinyal tembaga langsung yang melintas slot isolasi (harus memakai optocoupler/trafo).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal clock 25 MHz melewati potongan jalur daya selebar 1 mm yang membelah <em>ground plane</em> sejauh 40 mm. Arus balik memutar 40 mm membentuk antena loop raksasa dan sering mendorong lonjakan emisi melewati batas FCC Part 15 Class B pada rentang 30–216 MHz. Latihan: (1) Sebutkan 2 akibat negatif sinyal melintasi celah ground plane [Jawaban: lonjakan radiasi EMI dan naiknya induktansi/crosstalk]. (2) Apa solusi terbaik jika tidak sengaja ada jalur menyeberangi slot? [Jawaban: hilangkan slotnya atau pindahkan rute jalur agar tidak melewati celah].</p>
@@ -1523,7 +1523,7 @@
 
   <details>
   <summary><h3>C. Transisi Arus Balik Saat Jalur Berpindah Lapisan</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Jika sinyal berpindah dari L1 (berreferensi L2 GND) ke L4 (berreferensi L3 PWR), arus balik juga harus melompat dari L2 ke L3. Menghubungkan aturan via stitching Bab 7 dengan teori arus balik Bab 8.</p>
+  <p><strong>Catatan:</strong> Jika sinyal berpindah dari L1 (berreferensi L2 GND) ke L4 (berreferensi L3 PWR), arus balik juga harus melompat dari L2 ke L3. Menghubungkan aturan via stitching Bab 7 dengan teori arus balik Bab 8.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1542,7 +1542,7 @@
   <p>Pergantian bidang referensi tanpa jalur balik vertikal memaksa arus balik mencari kapasitansi parasitik atau kapasitor <em>decoupling</em> terjauh di papan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Transisi Arus Balik Saat Jalur Berpindah Lapisan</em> sebelum memulai pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching.</li><li>Terapkan aspek operasional kunci: Jika L2 dan L3 keduanya GND: taruh ground <em>stitching via</em> tepat di sebelah signal via.</li><li>Pastikan keputusan tetap berada dalam batas desain (Untuk sinyal lambat/DC murni (mis).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching pada objek <em>Transisi Arus Balik Saat Jalur Berpindah Lapisan</em> dengan fokus: Jika sinyal berpindah dari L1 (berreferensi L2 GND) ke L4 (berreferensi L3 PWR), arus balik juga harus melompat dari L2 ke L3.</li><li>Laksanakan kendali desain: Jika L2 dan L3 keduanya GND: taruh ground <em>stitching via</em> tepat di sebelah signal via.</li><li>Jaga kepatuhan terhadap batas desain: Untuk sinyal lambat/DC murni (mis. sinyal LED indikator/tombol tekan), kebutuhan ini sangat longgar.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat bus data penting pindah dari L1 ke L4 pada papan SIG–GND–PWR–SIG, menempatkan satu kapasitor 100 nF antara L2 (GND) dan L3 (PWR) di dekat gugus via tersebut menyempitkan lompatan arus balik secara drastis. Latihan: (1) Komponen apa yang menjembatani arus balik AC saat sinyal melompat antara bidang referensi GND dan VCC? [Jawaban: kapasitor <em>decoupling</em> yang dipasang dekat via transisi]. (2) Mengapa lebih mudah jika L1 dan L4 sama-sama bersebelahan dengan bidang GND? [Jawaban: cukup memakai <em>stitching via</em> biasa tanpa kapasitor tambahan].</p>
@@ -1560,7 +1560,7 @@
 
   <details>
   <summary><h3>D. Isolasi Loop Arus Tinggi pada Rangkaian Switching (Buck/Boost)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: <em>Hot loop</em> pada buck converter: kapasitor input → MOSFET atas → MOSFET bawah/dioda → kembali ke ground kapasitor input. Menjadi studi kasus paling penting penerapan arus balik di dunia nyata.</p>
+  <p><strong>Catatan:</strong> <em>Hot loop</em> pada buck converter: kapasitor input → MOSFET atas → MOSFET bawah/dioda → kembali ke ground kapasitor input. Menjadi studi kasus paling penting penerapan arus balik di dunia nyata.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1572,14 +1572,14 @@
     <li>Perubahan arus (di/dt) di <em>hot loop</em> sangat besar karena arus berpindah dari 0 ke arus puncak dalam hitungan nanodetik.</li>
     <li>Rapatkan seluruh komponen <em>hot loop</em> pada satu sisi papan dengan jalur lebar pendek di atas <em>ground plane</em> utuh.</li>
     <li>Node SW (switch node antara MOSFET dan induktor) dijaga sekecil dan sesingkat mungkin (cukup lebar untuk arus, tidak terlalu luas agar tidak menjadi antena medan listrik).</li>
-    <li>Sumber: Catatan aplikasi tata letak SMPS buck converter (praktik EMC industri) (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Catatan aplikasi tata letak SMPS buck converter (praktik EMC industri) (<a href="https://www.analog.com/en/resources/technical-articles/successful-pcb-grounding-with-mixedsignal-chips--follow-the-path-of-least-impedance.html">Analog Devices Mixed-Signal PCB Grounding</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Hot loop</em> adalah lintasan arus pulsa dengan laju perubahan arus di/dt tertinggi di dalam konverter switching; luasnya harus ditekan sekecil mungkin untuk lulus uji EMI.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Isolasi Loop Arus Tinggi pada Rangkaian Switching (Buck/Boost)</em> sebelum memulai pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching.</li><li>Terapkan aspek operasional kunci: Perubahan arus (di/dt) di <em>hot loop</em> sangat besar karena arus berpindah dari 0 ke arus puncak dalam hitungan nanodetik.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pengaturan detail loop umpan balik kompensasi juga dijaga jauh dari medan magnet induktor).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching pada objek <em>Isolasi Loop Arus Tinggi pada Rangkaian Switching (Buck/Boost)</em> dengan fokus: <em>Hot loop</em> pada buck converter: kapasitor input → MOSFET atas → MOSFET bawah/dioda → kembali ke ground kapasitor input.</li><li>Laksanakan kendali desain: Perubahan arus (di/dt) di <em>hot loop</em> sangat besar karena arus berpindah dari 0 ke arus puncak dalam hitungan nanodetik.</li><li>Jaga kepatuhan terhadap batas desain: Pengaturan detail loop umpan balik kompensasi juga dijaga jauh dari medan magnet induktor.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memisahkan kapasitor input C_in sejauh 2 cm dari pin VIN dan GND IC buck membuat loop switching membesar 5× sehingga menimbulkan lonjakan tegangan ringing &gt;10 V dan memancarkan emisi di pita FM (88–108 MHz). Menempelkannya berjarak 2 mm langsung meredam masalah tersebut. Latihan: (1) Apa yang terjadi bila bidang tembaga node SW dibuat sangat luas? [Jawaban: bertindak sebagai antena medan listrik/kapasitif yang memancarkan EMI]. (2) Komponen mana yang paling wajib menempel rapat di pin VIN/GND IC buck? [Jawaban: kapasitor keramik input C_in].</p>
@@ -1597,7 +1597,7 @@
 
   <details>
   <summary><h3>E. Cara Memeriksa Kontinuitas Arus Balik Secara Visual di CAD</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Langkah 1: Identifikasi 5–10 jalur paling kritis (clock, SW node, USB/UART cepat, output PWM, input sensor sensitif). Menjadikan teori Bab 8 langsung dapat dipraktikkan oleh pembaca.</p>
+  <p><strong>Catatan:</strong> Langkah 1: Identifikasi 5–10 jalur paling kritis (clock, SW node, USB/UART cepat, output PWM, input sensor sensitif). Menjadikan teori Bab 8 langsung dapat dipraktikkan oleh pembaca.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1609,14 +1609,14 @@
     <li>Langkah 2: Tampilkan hanya layer jalur kritis tersebut dan layer referensi tepat di bawahnya.</li>
     <li>Langkah 3: Telusuri dari ujung sumber ke beban; pastikan tidak ada satu pun celah, slot, atau via besar yang memotong di bawahnya.</li>
     <li>Langkah 4: Pastikan tersedia return via/<em>decoupling</em> jika jalur kritis pindah lapisan.</li>
-    <li>Sumber: Daftar periksa review EMC pra-produksi (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Daftar periksa review EMC pra-produksi (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pemeriksaan siluet (overlay hanya 2 layer) langsung memperlihatkan adanya slot crossing yang nyaris mustahil terlihat saat semua 8–10 lapisan dinyalakan serentak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Cara Memeriksa Kontinuitas Arus Balik Secara Visual di CAD</em> sebelum memulai pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching.</li><li>Terapkan aspek operasional kunci: Langkah 2: Tampilkan hanya layer jalur kritis tersebut dan layer referensi tepat di bawahnya.</li><li>Pastikan keputusan tetap berada dalam batas desain (Lakukan pemeriksaan ini setiap kali selesai memodifikasi tata letak jalur daya atau ground).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pelacakan jalur arus balik frekuensi tinggi dan pemendekan area <em>hot loop</em> switching pada objek <em>Cara Memeriksa Kontinuitas Arus Balik Secara Visual di CAD</em> dengan fokus: Langkah 1: Identifikasi 5–10 jalur paling kritis (clock, SW node, USB/UART cepat, output PWM, input sensor sensitif).</li><li>Laksanakan kendali desain: Langkah 2: Tampilkan hanya layer jalur kritis tersebut dan layer referensi tepat di bawahnya.</li><li>Jaga kepatuhan terhadap batas desain: Lakukan pemeriksaan ini setiap kali selesai memodifikasi tata letak jalur daya atau ground.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dalam 3 menit memeriksa overlay L1+L2, perancang menemukan jalur clock 16 MHz menumpang di atas satu garis kosong tempat jalur reset memotong L2; menggeser jalur reset ke atas atau memindahkannya 3 mm langsung menutup celah tersebut. Latihan: (1) Layer apa saja yang wajib ditampilkan saat mengecek arus balik sinyal di L1? [Jawaban: L1 dan lapisan referensi terdekat tepat di bawahnya, mis. L2 GND]. (2) Sebutkan 3 kategori jalur yang wajib masuk pemeriksaan prioritas [Jawaban: clock/osilator, switch node SMPS, dan sinyal komunikasi cepat/analog peka].</p>
@@ -1643,7 +1643,7 @@
 
   <details>
   <summary><h3>A. Fungsi Kapasitor Decoupling: Sumber Arus Seketika untuk IC</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Saat transistor internal IC beralih logika, IC menyedot pulsa arus cepat dalam hitungan nanodetik. Menjelaskan secara intuitif peran <em>decoupling</em> sebelum masuk ke parameter parasitik.</p>
+  <p><strong>Catatan:</strong> Saat transistor internal IC beralih logika, IC menyedot pulsa arus cepat dalam hitungan nanodetik. Menjelaskan secara intuitif peran <em>decoupling</em> sebelum masuk ke parameter parasitik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1662,7 +1662,7 @@
   <p><em>Decoupling</em> memisahkan (decouple) lonjakan arus frekuensi tinggi IC dari jaringan distribusi daya utama papan agar noise tidak menyebar ke IC lain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Fungsi Kapasitor Decoupling: Sumber Arus Seketika untuk IC</em> sebelum memulai penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF).</li><li>Terapkan aspek operasional kunci: Jalur panjang dari regulator jauh memiliki induktansi parasitik yang menghalangi pasokan arus mendadak.</li><li>Pastikan keputusan tetap berada dalam batas desain (Berlaku untuk seluruh IC aktif dari op-amp hingga mikrokontroler).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) pada objek <em>Fungsi Kapasitor Decoupling: Sumber Arus Seketika untuk IC</em> dengan fokus: Saat transistor internal IC beralih logika, IC menyedot pulsa arus cepat dalam hitungan nanodetik.</li><li>Laksanakan kendali desain: Jalur panjang dari regulator jauh memiliki induktansi parasitik yang menghalangi pasokan arus mendadak.</li><li>Jaga kepatuhan terhadap batas desain: Berlaku untuk seluruh IC aktif dari op-amp hingga mikrokontroler.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mikrokontroler 3,3 V saat menukar kondisi 16 pin I/O serentak membutuhkan lonjakan arus seketika; kapasitor 100 nF berjarak 2 mm memasok pulsa tersebut secara lokal tanpa menjatuhkan tegangan rel daya papan utama. Latihan: (1) Apa perbedaan istilah umum bulk capacitor vs <em>bypass</em>/<em>decoupling</em> capacitor? [Jawaban: bulk (10–100 µF) menopang perubahan beban lambat; decoupling (10–100 nF) memasok pulsa transien cepat dekat pin IC]. (2) Apa gejala utama kekurangan decoupling dekat pin IC digital? [Jawaban: ripple catu daya tinggi, jitter, atau reset mendadak].</p>
@@ -1680,7 +1680,7 @@
 
   <details>
   <summary><h3>B. Model Nyata Kapasitor: ESR, ESL, dan Frekuensi Resonansi Mandiri (SRF)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Model kapasitor nyata: C seri dengan ESR (Equivalent Series Resistance) dan ESL (Equivalent Series Inductance). Memberi dasar kuantitatif mengapa ukuran paket kecil dan jalur pendek sangat menentukan.</p>
+  <p><strong>Catatan:</strong> Model kapasitor nyata: C seri dengan ESR (Equivalent Series Resistance) dan ESL (Equivalent Series Inductance). Memberi dasar kuantitatif mengapa ukuran paket kecil dan jalur pendek sangat menentukan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1699,7 +1699,7 @@
   <p>ESL terdiri dari induktansi internal badan kapasitor ditambah induktansi jalur/pad/via tempat kapasitor dipasang (induktansi loop total = ESL + L_trace + L_via).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>total = ESL + L_trace + L_via)</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Impedansi mencapai titik minimum (Z = ESR) tepat pada Frekuensi Resonansi Mandiri (SRF = 1 / (2π√(L·C))).</li><li>Pastikan keputusan tetap berada dalam batas desain (Untuk papan &lt;100 MHz, paket 0603 atau 0402 sudah sangat baik; 0201 jarang perlu bila tidak sangat sempit).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) berikutnya.</li></ol>
+  <ol><li>Jumlahkan induktansi loop <em>decoupling</em> dengan <code>L<sub>total</sub> = ESL + L<sub>trace</sub> + L<sub>via</sub></code>, lalu tentukan frekuensi resonansi sendiri kapasitor: <code>SRF = 1 / (2π√(L<sub>total</sub> · C))</code>. Tempatkan kapasitor sedekat mungkin dengan pin VCC/GND untuk meminimalkan <code>L<sub>trace</sub></code> dan <code>L<sub>via</sub></code>.</li><li>Laksanakan kendali desain: Impedansi mencapai titik minimum (Z = ESR) tepat pada Frekuensi Resonansi Mandiri (SRF = 1 / (2π√(L·C))).</li><li>Jaga kepatuhan terhadap batas desain: Untuk papan &lt;100 MHz, paket 0603 atau 0402 sudah sangat baik; 0201 jarang perlu bila tidak sangat sempit.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kapasitor 100 nF dengan total induktansi loop 2 nH memiliki SRF = 1 / (2π√(2×10⁻⁹ × 100×10⁻⁹)) ≈ 11,25 MHz. Jika jalur pemasangan panjang menambah L menjadi 8 nH, SRF langsung jatuh separuhnya menjadi ≈ 5,6 MHz sehingga gagal meredam harmonisa puluhan MHz. Latihan: (1) Hitung SRF jika C = 10 nF dan L_total = 2,5 nH [Jawaban: ≈ 31,8 MHz]. (2) Apa sifat impedansi kapasitor jauh di atas nilai SRF-nya? [Jawaban: bersifat induktif, impedansi naik seiring frekuensi].</p>
@@ -1717,7 +1717,7 @@
 
   <details>
   <summary><h3>C. Aturan Penempatan Fisik: Dekat Pin IC dan Induktansi Loop Minimal</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Letakkan kapasitor sedekat mungkin ke pasangan pin VCC dan GND setiap IC. Menerapkan temuan model subbab B langsung ke layar layout.</p>
+  <p><strong>Catatan:</strong> Letakkan kapasitor sedekat mungkin ke pasangan pin VCC dan GND setiap IC. Menerapkan temuan model subbab B langsung ke layar layout.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1736,7 +1736,7 @@
   <p>L_wire (induktansi jalur) antara kapasitor dan IC langsung ditambahkan ke ESL kapasitor; setiap milimeter jalur tambahan melemahkan kinerja <em>decoupling</em> pada frekuensi tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Aturan Penempatan Fisik: Dekat Pin IC dan Induktansi Loop Minimal</em> sebelum memulai penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF).</li><li>Terapkan aspek operasional kunci: Gunakan urutan rute ideal: jalur dari power plane/rail masuk ke pad kapasitor DULU, lalu langsung keluar pendek ke pin IC.</li><li>Pastikan keputusan tetap berada dalam batas desain (Bila komponen padat di sisi atas, kapasitor <em>decoupling</em> dapat diletakkan di sisi bawah papan tepat di belakang pin IC).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) pada objek <em>Aturan Penempatan Fisik: Dekat Pin IC dan Induktansi Loop Minimal</em> dengan fokus: Letakkan kapasitor sedekat mungkin ke pasangan pin VCC dan GND setiap IC.</li><li>Laksanakan kendali desain: Gunakan urutan rute ideal: jalur dari power plane/rail masuk ke pad kapasitor DULU, lalu langsung keluar pendek ke pin IC.</li><li>Jaga kepatuhan terhadap batas desain: Bila komponen padat di sisi atas, kapasitor <em>decoupling</em> dapat diletakkan di sisi bawah papan tepat di belakang pin IC.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memindahkan kapasitor 100 nF dari jarak 15 mm menjadi 2 mm dari pin VDD MCU dengan satu via ground pendek langsung memangkas sebagian besar induktansi loop seri dan menekan lonjakan ripple suplai. Latihan: (1) Mengapa jalur daya sebaiknya melewati pad kapasitor terlebih dahulu sebelum menuju pin IC? [Jawaban: agar lonjakan arus disaring oleh kapasitor terlebih dahulu]. (2) Di mana lokasi terbaik menaruh via ground kapasitor <em>decoupling</em>? [Jawaban: tepat bersebelahan dengan pad ground kapasitor dengan jalur selebar dan sependek mungkin].</p>
@@ -1754,7 +1754,7 @@
 
   <details>
   <summary><h3>D. Strategi Kombinasi Kapasitor: Bulk, Decoupling, dan Anti-Resonansi</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Pola standar papan: 1 bulk (10–47 µF) per blok/papan + 1 keramik 100 nF per pasangan pin VCC/GND IC. Melengkapi pemilihan nilai kapasitor agar merata dari kHz hingga puluhan MHz.</p>
+  <p><strong>Catatan:</strong> Pola standar papan: 1 bulk (10–47 µF) per blok/papan + 1 keramik 100 nF per pasangan pin VCC/GND IC. Melengkapi pemilihan nilai kapasitor agar merata dari kHz hingga puluhan MHz.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1773,7 +1773,7 @@
   <p>Anti-resonansi paralel muncul saat kapasitor bernilai besar sudah bersifat induktif sedangkan kapasitor kecil masih bersifat kapasitif, membentuk rangkaian tangki LC paralel berimpedansi tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Strategi Kombinasi Kapasitor: Bulk, Decoupling, dan Anti-Resonansi</em> sebelum memulai penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF).</li><li>Terapkan aspek operasional kunci: Kapasitor paralel berbeda nilai (mis. 10 µF + 100 nF) dapat menciptakan puncak anti-resonansi paralel pada frekuensi di antara kedua SRF.</li><li>Pastikan keputusan tetap berada dalam batas desain (Kapasitor keramik kelas 1 (C0G/NP0) bebas efek DC bias namun biasanya hanya tersedia hingga puluhan nanofarad).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) pada objek <em>Strategi Kombinasi Kapasitor: Bulk, Decoupling, dan Anti-Resonansi</em> dengan fokus: Pola standar papan: 1 bulk (10–47 µF) per blok/papan + 1 keramik 100 nF per pasangan pin VCC/GND IC.</li><li>Laksanakan kendali desain: Kapasitor paralel berbeda nilai (mis. 10 µF + 100 nF) dapat menciptakan puncak anti-resonansi paralel pada frekuensi di antara kedua SRF.</li><li>Jaga kepatuhan terhadap batas desain: Kapasitor keramik kelas 1 (C0G/NP0) bebas efek DC bias namun biasanya hanya tersedia hingga puluhan nanofarad.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memasang 4 buah kapasitor 100 nF 0603 identik pada 4 sisi MCU jauh lebih mudah dikelola dan sering bekerja lebih mulus daripada mencampur nilai acak 100 nF + 10 nF + 1 nF tanpa simulasi kurva impedansi. Latihan: (1) Mengapa kapasitor keramik kelas X5R/X7R dapat memiliki kapasitansi nyata lebih kecil dari labelnya? [Jawaban: pengaruh DC bias saat diberi tegangan kerja]. (2) Apa manfaat ESR sedikit tinggi pada bulk elektrolit di dekat keramik? [Jawaban: meredam puncak resonansi paralel].</p>
@@ -1791,7 +1791,7 @@
 
   <details>
   <summary><h3>E. Daftar Periksa Cepat Decoupling untuk Proyek Mikrokontroler</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Setiap pasangan pin VDD/VSS digital: minimal 1× 100 nF X7R dekat pin. Merangkum seluruh kaidah Bab 9 menjadi checklist verifikasi cepat.</p>
+  <p><strong>Catatan:</strong> Setiap pasangan pin VDD/VSS digital: minimal 1× 100 nF X7R dekat pin. Merangkum seluruh kaidah Bab 9 menjadi checklist verifikasi cepat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1810,7 +1810,7 @@
   <p>Checklist pin-demi-pin mencegah kasus klasik satu pin VDD di sudut IC yang tidak mendapat kapasitor lokal saat semua pin lainnya sudah lengkap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Daftar Periksa Cepat Decoupling untuk Proyek Mikrokontroler</em> sebelum memulai penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF).</li><li>Terapkan aspek operasional kunci: Pin daya analog khusus (VDDA/VREF): 1× 100 nF + 1× 1–10 µF (opsional filter bead ferit).</li><li>Pastikan keputusan tetap berada dalam batas desain (Selalu dahulukan panduan tata letak resmi di datasheet IC jika terdapat angka jarak/nilai spesifik).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penempatan kapasitor <em>decoupling</em>/<em>bypass</em> dan pengendalian frekuensi resonansi sendiri (SRF) pada objek <em>Daftar Periksa Cepat Decoupling untuk Proyek Mikrokontroler</em> dengan fokus: Setiap pasangan pin VDD/VSS digital: minimal 1× 100 nF X7R dekat pin.</li><li>Laksanakan kendali desain: Pin daya analog khusus (VDDA/VREF): 1× 100 nF + 1× 1–10 µF (opsional filter bead ferit).</li><li>Jaga kepatuhan terhadap batas desain: Selalu dahulukan panduan tata letak resmi di datasheet IC jika terdapat angka jarak/nilai spesifik.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada MCU paket LQFP-48 dengan 3 pasang VDD/VSS dan 1 pasang VDDA/VSSA, perancang langsung menyiapkan 3× 100 nF + (1× 100 nF & 1× 1 µF untuk VDDA) + 1× 10 µF bulk di dekat jalur masuk daya IC. Latihan: (1) Mengapa pin VDDA sering ditambah filter ferit bead kecil? [Jawaban: meredam derau frekuensi tinggi dari rel digital sebelum masuk ke ADC]. (2) Hal wajib apa yang harus dicek di datasheet saat memilih kapasitor keluaran LDO? [Jawaban: rentang kapasitansi dan batas ESR untuk kestabilan loop regulator].</p>
@@ -1837,7 +1837,7 @@
 
   <details>
   <summary><h3>A. Mekanisme Crosstalk: Medan Listrik (Kapasitif) dan Medan Magnet (Induktif)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Kopling kapasitif (medan listrik): sebanding dengan tegangan dan laju dv/dt jalur agresor melalui kapasitansi timbal-balik C_m. Menjembatani bahasan <em>Return Current</em> Bab 8 menuju strategi EMI Bab 11–14.</p>
+  <p><strong>Catatan:</strong> Kopling kapasitif (medan listrik): sebanding dengan tegangan dan laju dv/dt jalur agresor melalui kapasitansi timbal-balik C_m. Menjembatani bahasan <em>Return Current</em> Bab 8 menuju strategi EMI Bab 11–14.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1856,7 +1856,7 @@
   <p>Crosstalk adalah perpindahan energi sinyal yang tidak diinginkan dari satu jalur (agresor) ke jalur tetangga (korban) tanpa adanya sambungan listrik langsung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>V = I·Z yang besar]</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Kopling induktif (medan magnet): sebanding dengan arus dan laju di/dt melalui induktansi timbal-balik L_m.</li><li>Pastikan keputusan tetap berada dalam batas desain (Fokus pada peredaman geometris &lt;100 MHz tanpa persamaan matriks transmisi panjang).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk berikutnya.</li></ol>
+  <ol><li>Petakan pasangan jalur <em>aggressor–victim</em> pada skematik dan tata letak, lalu evaluasi tegangan gangguan dengan hubungan <code>V<sub>noise</sub> = I<sub>kopling</sub> · Z<sub>victim</sub></code>. Kurangi panjang lari paralel dan impedansi simpul korban untuk menekan perpindahan derau.</li><li>Laksanakan kendali desain: Kopling induktif (medan magnet): sebanding dengan arus dan laju di/dt melalui induktansi timbal-balik L_m.</li><li>Jaga kepatuhan terhadap batas desain: Fokus pada peredaman geometris &lt;100 MHz tanpa persamaan matriks transmisi panjang.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur PWM 5 V motor berjalan sejajar rapat (jarak 0,15 mm) sepanjang 60 mm dengan jalur keluaran sensor suhu termistor berimpedansi 10 kΩ. Saat PWM beralih, lonjakan paku (glitch) langsung muncul di pembacaan ADC. Latihan: (1) Apa faktor geometri utama yang menaikkan crosstalk? [Jawaban: celah sempit, bentang paralel panjang, dan jauhnya jarak ke <em>ground plane</em>]. (2) Mengapa jalur berimpedansi tinggi lebih rentan menjadi korban crosstalk? [Jawaban: arus kopling kecil sudah menimbulkan tegangan gangguan V = I·Z yang besar].</p>
@@ -1874,7 +1874,7 @@
 
   <details>
   <summary><h3>B. Aturan 3W dan Peran Kedekatan Ground Plane</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Aturan 3W: jarak pusat-ke-pusat antar dua jalur paralel ≥ 3× lebar jalur W (celah kosong ≥ 2W). Menjadi aturan desain terukur untuk mengurangi C_m dan L_m subbab A.</p>
+  <p><strong>Catatan:</strong> Aturan 3W: jarak pusat-ke-pusat antar dua jalur paralel ≥ 3× lebar jalur W (celah kosong ≥ 2W). Menjadi aturan desain terukur untuk mengurangi C_m dan L_m subbab A.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1886,14 +1886,14 @@
     <li>Menurunkan tinggi dielektrik H antara jalur dan <em>ground plane</em> (mis. dari 1,6 mm pada 2 lapis ke 0,2 mm pada 4 lapis) langsung menekan medan menyebar ke jalur tetangga.</li>
     <li>Untuk sinyal sangat peka (analog mikrovolt atau clock utama), naikkan jarak ke 5W bila ruang tersedia.</li>
     <li>Perpendek panjang segmen yang berjalan sejajar atau silangkan di lapisan berbeda secara tegak lurus (90°).</li>
-    <li>Sumber: Pedoman perutean EMC dan IPC-2221 (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Pedoman perutean EMC dan IPC-2221 (<a href="https://resources.altium.com/p/introduction-high-speed-pcb-designing-how-eliminate-crosstalk">Altium <em>High-Speed</em> PCB Designing: Eliminating Crosstalk</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Ground plane</em> yang dekat bertindak sebagai 'penyedot' medan listrik dan magnet, mengunci sebagian besar garis medan langsung ke bawah jalur agresor alih-alih menyebar ke samping.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>H ≈ 1,5 mm) ke papan 4 lapis dengan prepreg 0,2 mm menurunkan kopling</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Menurunkan tinggi dielektrik H antara jalur dan <em>ground plane</em> (mis. dari 1,6 mm pada 2 lapis ke 0,2 mm pada 4 lapis) langsung menekan medan menyebar ke jalur tetangga.</li><li>Pastikan keputusan tetap berada dalam batas desain (Aturan 3W adalah heuristik praktis; untuk jarak sangat ketat tetap perlu verifikasi margin atau simulasi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk berikutnya.</li></ol>
+  <ol><li>Terapkan pemisahan pusat-ke-pusat <code>S ≥ 3W</code> (atau <code>S ≥ 5W</code> untuk sinyal analog peka) dan perbandingan tinggi dielektrik <code>H</code> ke <em>ground plane</em>. Memperkecil <code>H</code> dari papan 2 lapis (<code>≈ 1,5 mm</code>) ke prepreg 4 lapis (<code>≈ 0,2 mm</code>) menurunkan kopling magnetik maupun kapasitif secara signifikan.</li><li>Laksanakan kendali desain: Menurunkan tinggi dielektrik H antara jalur dan <em>ground plane</em> (mis. dari 1,6 mm pada 2 lapis ke 0,2 mm pada 4 lapis) langsung menekan medan menyebar ke jalur tetangga.</li><li>Jaga kepatuhan terhadap batas desain: Aturan 3W adalah heuristik praktis; untuk jarak sangat ketat tetap perlu verifikasi margin atau simulasi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memindahkan desain dari papan 2 lapis (H ≈ 1,5 mm) ke papan 4 lapis dengan prepreg 0,2 mm menurunkan kopling silang secara drastis pada jarak tepi-ke-tepi yang sama. Latihan: (1) Bila lebar jalur 0,2 mm, berapa celah tepi-ke-tepi sesuai aturan 3W? [Jawaban: 0,4 mm (pusat-ke-pusat 0,6 mm)]. (2) Mengapa menyilangkan jalur di dua lapisan berbeda secara tegak lurus lebih aman? [Jawaban: meminimalkan luas kopling paralel].</p>
@@ -1911,7 +1911,7 @@
 
   <details>
   <summary><h3>C. Guard Trace dan Guard Ring: Kapan Efektif dan Kapan Merugikan</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Guard ring efektif untuk memblokir arus bocor permukaan DC (leakage current) di sekitar pin input op-amp berimpedansi megaohm/gigaohm. Memberi solusi khusus bagi input op-amp/sensor presisi dan kristal.</p>
+  <p><strong>Catatan:</strong> Guard ring efektif untuk memblokir arus bocor permukaan DC (leakage current) di sekitar pin input op-amp berimpedansi megaohm/gigaohm. Memberi solusi khusus bagi input op-amp/sensor presisi dan kristal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1930,7 +1930,7 @@
   <p>Guard ring untuk arus bocor DC justru dapat didorong ke tegangan yang sama dengan input op-amp (bootstrap guard), bukan selalu ke ground.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Guard Trace dan Guard Ring: Kapan Efektif dan Kapan Merugikan</em> sebelum memulai pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk.</li><li>Terapkan aspek operasional kunci: Pada guard trace AC/RF: wajib dihubungkan ke <em>ground plane</em> memakai banyak via stitching sepanjang jalurnya.</li><li>Pastikan keputusan tetap berada dalam batas desain (Penggunaan guard trace hanya disarankan bila jarak ruang benar-benar terbatas atau untuk input arus bocor ultra-rendah).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk pada objek <em>Guard Trace dan Guard Ring: Kapan Efektif dan Kapan Merugikan</em> dengan fokus: Guard ring efektif untuk memblokir arus bocor permukaan DC (leakage current) di sekitar pin input op-amp berimpedansi megaohm/gigaohm.</li><li>Laksanakan kendali desain: Pada guard trace AC/RF: wajib dihubungkan ke <em>ground plane</em> memakai banyak via stitching sepanjang jalurnya.</li><li>Jaga kepatuhan terhadap batas desain: Penggunaan guard trace hanya disarankan bila jarak ruang benar-benar terbatas atau untuk input arus bocor ultra-rendah.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada sensor pH berimpedansi sangat tinggi, cincin tembaga tanpa <em>solder mask</em> mengelilingi pin input memotong jalur arus bocor lembap di permukaan FR-4 sebelum mencapai pin penguat. Latihan: (1) Apa syarat wajib bila memasang jalur guard trace ground untuk meredam sinyal AC? [Jawaban: wajib ditancapkan ke <em>ground plane</em> melalui banyak via berkala]. (2) Apa bahaya memasang guard trace mengambang? [Jawaban: dapat menyalurkan/meradiasikan ulang gangguan ke jalur sebelah].</p>
@@ -1948,7 +1948,7 @@
 
   <details>
   <summary><h3>D. Perlindungan Jalur Reset, Interrupt, dan Input Tombol</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Jalur RESET dan interrupt eksternal bersifat sensitif terhadap pulsa glitch berdurasi nanodetik. Mengaitkan pencegahan crosstalk dengan ketahanan operasi di lapangan.</p>
+  <p><strong>Catatan:</strong> Jalur RESET dan interrupt eksternal bersifat sensitif terhadap pulsa glitch berdurasi nanodetik. Mengaitkan pencegahan crosstalk dengan ketahanan operasi di lapangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -1967,7 +1967,7 @@
   <p>Jalur eksternal bertindak seperti antena penerima saat terkena medan gangguan; memberi resistor seri dan kapasitor ke ground langsung memangkas energi pulsa liar sebelum masuk ke die IC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Perlindungan Jalur Reset, Interrupt, dan Input Tombol</em> sebelum memulai pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk.</li><li>Terapkan aspek operasional kunci: Tambahkan filter RC kecil (mis. 1–10 kΩ + 100 nF) dekat pin IC untuk memperlambat tepi gangguan.</li><li>Pastikan keputusan tetap berada dalam batas desain (Resistor seri (source termination) jangan terlalu besar hingga merusak ambang waktu naik yang dibutuhkan protokol).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk pada objek <em>Perlindungan Jalur Reset, Interrupt, dan Input Tombol</em> dengan fokus: Jalur RESET dan interrupt eksternal bersifat sensitif terhadap pulsa glitch berdurasi nanodetik.</li><li>Laksanakan kendali desain: Tambahkan filter RC kecil (mis. 1–10 kΩ + 100 nF) dekat pin IC untuk memperlambat tepi gangguan.</li><li>Jaga kepatuhan terhadap batas desain: Resistor seri (source termination) jangan terlalu besar hingga merusak ambang waktu naik yang dibutuhkan protokol.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan mesin kopi sering me-reset dirinya saat kompresor/pemanas dimatikan; menambahkan kapasitor 100 nF langsung di pin RESET dan menjauhkan jalurnya dari relay langsung menghentikan gejala reset palsu. Latihan: (1) Mengapa kapasitor filter RC tombol harus diletakkan dekat pin MCU atau konektor? [Jawaban: agar noise masuk segera dibuang ke <em>ground plane</em> di titik masuk/dekat pin IC]. (2) Apa fungsi resistor seri 100–330 Ω pada jalur output SPI/I2C cepat? [Jawaban: meredam ringing tepi sinyal dan menurunkan laju dv/dt sumber EMI].</p>
@@ -1985,7 +1985,7 @@
 
   <details>
   <summary><h3>E. Slew Rate Control dan Resistor Seri Redaman (Source Damping)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Banyak sinyal digital (UART 9600 bps, sinyal kontrol LED, relay) tidak membutuhkan tepi naik 1 ns. Menjadi jembatan mulus menuju pembahasan lengkap EMI/EMC pada Bab 11.</p>
+  <p><strong>Catatan:</strong> Banyak sinyal digital (UART 9600 bps, sinyal kontrol LED, relay) tidak membutuhkan tepi naik 1 ns. Menjadi jembatan mulus menuju pembahasan lengkap EMI/EMC pada Bab 11.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2004,7 +2004,7 @@
   <p>Source damping memotong osilasi ringing dan membatasi energi harmonisa f_knee ≈ 0,5 / tr langsung di kaki pin driver sebelum gelombang merambat ke jalur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>f_knee ≈ 0,5 / tr langsung di kaki pin driver sebelum gelombang merambat k</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Resistor seri kecil (22–100 Ω) tepat di dekat pin keluaran pengirim membentuk filter RC dengan kapasitansi beban, melunakkan tepi naik.</li><li>Pastikan keputusan tetap berada dalam batas desain (Gunakan resistor terlalu besar hanya bila yakin periode bit masih memiliki margin timing lega).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemisahan jalur sinyal paralel (aturan 3W), pengendalian slew rate, dan pengurangan crosstalk berikutnya.</li></ol>
+  <ol><li>Hitung frekuensi sudut (<em>knee frequency</em>) tepi pulsa: <code>f<sub>knee</sub> ≈ 0,5 / t<sub>r</sub></code>. Pasang resistor seri redaman (umumnya <code>22–100 Ω</code>) sedekat mungkin dengan pin pengirim untuk memperlambat laju tepi berlebih dan menekan dering tanpa merusak margin waktu.</li><li>Laksanakan kendali desain: Resistor seri kecil (22–100 Ω) tepat di dekat pin keluaran pengirim membentuk filter RC dengan kapasitansi beban, melunakkan tepi naik.</li><li>Jaga kepatuhan terhadap batas desain: Gunakan resistor terlalu besar hanya bila yakin periode bit masih memiliki margin timing lega.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal clock SPI 8 MHz di jalur sepanjang 8 cm mengalami overshoot +1,2 V; menyisipkan resistor seri 33 Ω tepat di pin SCK pengirim langsung meredam overshoot dan menurunkan emisi harmonisa pada spektrum MHz. Latihan: (1) Di ujung mana resistor seri redaman (source damping) paling tepat dipasang? [Jawaban: sedekat mungkin dengan pin keluaran driver/pengirim]. (2) Pengaturan software apa pada MCU modern yang membantu menekan EMI pin I/O? [Jawaban: menurunkan slew rate / drive strength pin].</p>
@@ -2031,7 +2031,7 @@
 
   <details>
   <summary><h3>A. Tiga Unsur EMI: Sumber, Jalur Kopling, dan Korban</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Sumber (Source): tepi naik sinyal digital cepat, switching MOSFET/SMPS, busur kontak relay, motor sikat. Menjadi kerangka pikir utama seluruh blok EMC (Bab 11–14).</p>
+  <p><strong>Catatan:</strong> Sumber (Source): tepi naik sinyal digital cepat, switching MOSFET/SMPS, busur kontak relay, motor sikat. Menjadi kerangka pikir utama seluruh blok EMC (Bab 11–14).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2043,14 +2043,14 @@
     <li>Jalur Kopling (Coupling Path): konduksi lewat kabel daya/data, radiasi medan listrik/magnet di udara, atau kopling impedansi bersama.</li>
     <li>Korban (Victim): penerima radio, sensor analog, layar sentuh, atau produk elektronik lain di sekitar.</li>
     <li>EMC tercapai bila produk tidak memancarkan gangguan berlebih (Emission) sekaligus kebal terhadap gangguan luar (Immunity/Susceptibility).</li>
-    <li>Sumber: Konsep klasik segitiga EMC dalam rekayasa elektronika (<a href="https://resources.altium.com/p/introduction-high-speed-pcb-designing-how-eliminate-crosstalk">Altium <em>High-Speed</em> PCB Designing: Eliminating Crosstalk</a>).</li>
+    <li>Sumber: Konsep klasik segitiga EMC dalam rekayasa elektronika (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B">FCC 47 CFR Part 15 Subpart B (§15.107 &amp; §15.109)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>EMI adalah energi listrik tak diinginkan yang mengganggu perangkat; EMC adalah kemampuan perangkat bekerja berdampingan dengan aman tanpa saling mengganggu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Tiga Unsur EMI: Sumber, Jalur Kopling, dan Korban</em> sebelum memulai pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B.</li><li>Terapkan aspek operasional kunci: Jalur Kopling (Coupling Path): konduksi lewat kabel daya/data, radiasi medan listrik/magnet di udara, atau kopling impedansi bersama.</li><li>Pastikan keputusan tetap berada dalam batas desain (Menjadi dasar sebelum membahas batas regulasi FCC Part 15 Class B).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B pada objek <em>Tiga Unsur EMI: Sumber, Jalur Kopling, dan Korban</em> dengan fokus: Sumber (Source): tepi naik sinyal digital cepat, switching MOSFET/SMPS, busur kontak relay, motor sikat.</li><li>Laksanakan kendali desain: Jalur Kopling (Coupling Path): konduksi lewat kabel daya/data, radiasi medan listrik/magnet di udara, atau kopling impedansi bersama.</li><li>Jaga kepatuhan terhadap batas desain: Menjadi dasar sebelum membahas batas regulasi FCC Part 15 Class B.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat regulator buck mengganggu sinyal radio FM terdekat, sumbernya adalah tepi switching MOSFET, jalur koplingnya adalah kabel adaptor yang bertindak seperti antena, dan korbannya adalah tuner FM. Memutus salah satu dari tiga unsur sudah cukup menyelesaikan masalah. Latihan: (1) Sebutkan 2 sisi utama standar EMC [Jawaban: Emisi (tidak mengganggu alat lain) dan Imunitas (tahan terhadap gangguan luar)]. (2) Sebutkan 3 contoh sumber EMI umum di papan PCB [Jawaban: clock digital tajam, konverter SMPS, dan kumparan/relay].</p>
@@ -2068,7 +2068,7 @@
 
   <details>
   <summary><h3>B. Emisi Konduksi (Conducted) vs Emisi Radiasi (Radiated)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Emisi konduksi: gangguan listrik berfrekuensi relatif rendah (umumnya 150 kHz – 30 MHz pada FCC § 15.107) yang merambat keluar lewat kabel daya AC/DC. Menjelaskan mengapa uji sertifikasi selalu menguji dua kategori terpisah ini.</p>
+  <p><strong>Catatan:</strong> Emisi konduksi: gangguan listrik berfrekuensi relatif rendah (umumnya 150 kHz – 30 MHz pada FCC § 15.107) yang merambat keluar lewat kabel daya AC/DC. Menjelaskan mengapa uji sertifikasi selalu menguji dua kategori terpisah ini.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2080,14 +2080,14 @@
     <li>Emisi radiasi: gelombang elektromagnetik di udara (umumnya 30 MHz – 960 MHz dan di atasnya pada FCC § 15.109).</li>
     <li>Catatan penting: kabel eksternal panjang sering menerima noise internal lalu bertindak sebagai antena utama pemancar radiasi 30–300 MHz.</li>
     <li>Differential-mode noise vs common-mode noise: arus common-mode sekecil mikroampere pun dapat memicu gagal uji radiasi!</li>
-    <li>Sumber: 47 CFR Part 15 Subpart B — eCFR (https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B) (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B">FCC 47 CFR Part 15 Subpart B (§15.107 &amp; §15.109)</a>).</li>
+    <li>Sumber: 47 CFR Part 15 Subpart B — eCFR (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B">FCC 47 CFR Part 15 Subpart B (§15.107 &amp; §15.109)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Arus common-mode mengalir searah pada kedua kawat kabel (daya dan ground bersama) lalu kembali lewat kapasitansi liar lingkungan, menciptakan loop antena raksasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Emisi Konduksi (Conducted) vs Emisi Radiasi (Radiated)</em> sebelum memulai pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B.</li><li>Terapkan aspek operasional kunci: Emisi radiasi: gelombang elektromagnetik di udara (umumnya 30 MHz – 960 MHz dan di atasnya pada FCC § 15.109).</li><li>Pastikan keputusan tetap berada dalam batas desain (Rentang uji atas (di atas 960 MHz) bertambah tergantung frekuensi clock tertinggi di dalam produk).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B pada objek <em>Emisi Konduksi (Conducted) vs Emisi Radiasi (Radiated)</em> dengan fokus: Emisi konduksi: gangguan listrik berfrekuensi relatif rendah (umumnya 150 kHz – 30 MHz pada FCC § 15.107) yang merambat keluar lewat kabel daya AC/DC.</li><li>Laksanakan kendali desain: Emisi radiasi: gelombang elektromagnetik di udara (umumnya 30 MHz – 960 MHz dan di atasnya pada FCC § 15.109).</li><li>Jaga kepatuhan terhadap batas desain: Rentang uji atas (di atas 960 MHz) bertambah tergantung frekuensi clock tertinggi di dalam produk.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Adaptor dinding sering gagal uji konduksi 150 kHz–5 MHz akibat switching SMPS tanpa filter EMI, sedangkan papan Mikrokontroler+USB sering gagal radiasi di 60–240 MHz akibat kabel USB memancarkan arus common-mode. Latihan: (1) Rentang frekuensi standar uji emisi konduksi FCC Part 15 [Jawaban: 0,15 MHz (150 kHz) sampai 30 MHz]. (2) Mengapa arus common-mode jauh lebih berbahaya bagi uji radiasi daripada differential-mode? [Jawaban: medan magnet kedua kawat saling menguatkan bukannya saling meniadakan].</p>
@@ -2105,7 +2105,7 @@
 
   <details>
   <summary><h3>C. Batas Standar FCC Part 15 Subpart B (Class B vs Class A)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Class B (lingkungan rumah/konsumen): lebih ketat daripada Class A (lingkungan komersial/industri). Memberi acuan angka resmi regulasi bagi perancang produk komersial.</p>
+  <p><strong>Catatan:</strong> Class B (lingkungan rumah/konsumen): lebih ketat daripada Class A (lingkungan komersial/industri). Memberi acuan angka resmi regulasi bagi perancang produk komersial.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2124,7 +2124,7 @@
   <p>Satuan dBμV adalah skala logaritmik tegangan terhadap 1 mikrovolt: dBμV = 20·log10(V / 1 μV). Batas Quasi-Peak (QP) sedikit lebih longgar dari Average (Avg).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>V = 20·log10(V / 1 μV)</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Batas Konduksi Class B (§ 15.107): 0,15–0,5 MHz = 66→56 dBμV (QP) / 56→46 dBμV (Avg); 0,5–5 MHz = 56 (QP) / 46 (Avg); 5–30 MHz = 60 (QP) / 50 (Avg).</li><li>Pastikan keputusan tetap berada dalam batas desain (Catatan: Tabel § 15).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B berikutnya.</li></ol>
+  <ol><li>Konversikan kuat medan atau tegangan emisi dari satuan linear ke logaritmik dengan <code>dBμV = 20 · log<sub>10</sub>(V / 1 μV)</code> (atau <code>dBμV/m</code> untuk kuat medan). Bandingkan hasil ukur terhadap ambang batas FCC 47 CFR Part 15 Subpart B §15.107 dan §15.109 sesuai kelas perangkat.</li><li>Laksanakan kendali desain: Batas Konduksi Class B (§ 15.107): 0,15–0,5 MHz = 66→56 dBμV (QP) / 56→46 dBμV (Avg); 0,5–5 MHz = 56 (QP) / 46 (Avg); 5–30 MHz = 60 (QP) / 50 (Avg).</li><li>Jaga kepatuhan terhadap batas desain: Catatan: Tabel § 15.109 memiliki nilai berbeda untuk jarak 10 m Class A (90/150/210/300 μV/m) vs jarak 3 m Class B (100/150/200/500 μV/m).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada pita 0,5–5 MHz batas konduksi Quasi-Peak FCC Class B adalah 56 dBμV; pada uji radiasi 3 m di frekuensi 100 MHz (pita 88–216 MHz), kuat medan harus ≤ 150 μV/m. Latihan: (1) Mana yang memiliki batas emisi lebih ketat, Class A atau Class B? [Jawaban: Class B untuk lingkungan hunian/konsumen]. (2) Berapa batas radiasi 3 meter Class B pada rentang 30–88 MHz? [Jawaban: 100 μV/m].</p>
@@ -2142,7 +2142,7 @@
 
   <details>
   <summary><h3>D. Dua Model Antena Tak Sengaja di PCB: Loop dan Monopol</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Antena Loop (Differential-mode): terbentuk dari jalur sinyal/daya + jalur baliknya. Kuat medan E ∝ f² × I × A (luas loop). Menghubungkan geometri fisik papan dengan angka kuat medan EMI.</p>
+  <p><strong>Catatan:</strong> Antena Loop (Differential-mode): terbentuk dari jalur sinyal/daya + jalur baliknya. Kuat medan E ∝ f² × I × A (luas loop). Menghubungkan geometri fisik papan dengan angka kuat medan EMI.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2161,7 +2161,7 @@
   <p>Memotong luas area loop separuh langsung menurunkan emisi magnetiknya sekitar 6 dB — penghematan besar tanpa menambah satu komponen filter pun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Dua Model Antena Tak Sengaja di PCB: Loop dan Monopol</em> sebelum memulai pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B.</li><li>Terapkan aspek operasional kunci: Antena Monopol/Dipol (Common-mode): terbentuk dari kabel eksternal panjang atau tepi papan saat terdorong noise ground.</li><li>Pastikan keputusan tetap berada dalam batas desain (Untuk pendekatan akurat tetap diperlukan pengujian <em>pre-compliance</em> di lab atau near-field probe).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B pada objek <em>Dua Model Antena Tak Sengaja di PCB: Loop dan Monopol</em> dengan fokus: Antena Loop (Differential-mode): terbentuk dari jalur sinyal/daya + jalur baliknya. Kuat medan E ∝ f² × I × A (luas loop).</li><li>Laksanakan kendali desain: Antena Monopol/Dipol (Common-mode): terbentuk dari kabel eksternal panjang atau tepi papan saat terdorong noise ground.</li><li>Jaga kepatuhan terhadap batas desain: Untuk pendekatan akurat tetap diperlukan pengujian <em>pre-compliance</em> di lab atau near-field probe.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika regulator buck dan kapasitor input diletakkan terpisah membentuk loop 4 cm², merapatkannya menjadi 0,5 cm² menurunkan luas loop 8× (kira-kira −18 dB radiasi dari loop tersebut). Latihan: (1) Sebutkan 3 variabel penentu radiasi antena loop kecil [Jawaban: kuadrat frekuensi f², arus I, dan luas area loop A]. (2) Bagian mana dari produk elektronik yang biasanya paling kuat memancarkan radiasi common-mode? [Jawaban: kabel daya dan kabel data eksternal].</p>
@@ -2179,7 +2179,7 @@
 
   <details>
   <summary><h3>E. Sekilas Imunitas: ESD, EFT, dan Surge pada Papan Antarmuka</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: ESD (Electrostatic Discharge): lonjakan pulsa kilovolt berdurasi nanodetik dari sentuhan tangan pengguna ke konektor/tombol. Melengkapi sisi imunitas EMC setelah emisi pada subbab B–D.</p>
+  <p><strong>Catatan:</strong> ESD (Electrostatic Discharge): lonjakan pulsa kilovolt berdurasi nanodetik dari sentuhan tangan pengguna ke konektor/tombol. Melengkapi sisi imunitas EMC setelah emisi pada subbab B–D.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2191,20 +2191,20 @@
     <li>EFT (Electrical Fast Transient): rentetan pulsa cepat yang masuk lewat kabel listrik akibat beban induktif sakelar/relay di gedung.</li>
     <li>Surge: lonjakan energi tinggi berdurasi mikrodetik akibat petir jauh atau pensaklaran jaringan listrik.</li>
     <li>Garis pertahanan utama: dioda TVS tepat di kaki konektor luar, jalur ground pendek ke plane/sasis, dan jarak aman memadai.</li>
-    <li>Sumber: Standar dasar imunitas IEC 61000-4-2 (ESD), 4-4 (EFT), dan 4-5 (Surge) (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
+    <li>Sumber: Standar dasar imunitas IEC 61000-4-2 (ESD), 4-4 (EFT), dan 4-5 (Surge) (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B">FCC 47 CFR Part 15 Subpart B (§15.107 &amp; §15.109)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kunci sukses perlindungan TVS ESD adalah menempatkan dioda TVS persis di titik masuk konektor sebelum sinyal masuk ke IC — bukan di sisi jauh dekat IC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Sekilas Imunitas: ESD, EFT, dan Surge pada Papan Antarmuka</em> sebelum memulai pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B.</li><li>Terapkan aspek operasional kunci: EFT (Electrical Fast Transient): rentetan pulsa cepat yang masuk lewat kabel listrik akibat beban induktif sakelar/relay di gedung.</li><li>Pastikan keputusan tetap berada dalam batas desain (Perlindungan surge energi tinggi memerlukan varistor (MOV) atau GDT khusus di luar fokus PCB sinyal kecil).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemetaan jalur emisi konduksi/radiasi serta kepatuhan ambang FCC Part 15 Subpart B pada objek <em>Sekilas Imunitas: ESD, EFT, dan Surge pada Papan Antarmuka</em> dengan fokus: ESD (Electrostatic Discharge): lonjakan pulsa kilovolt berdurasi nanodetik dari sentuhan tangan pengguna ke konektor/tombol.</li><li>Laksanakan kendali desain: EFT (Electrical Fast Transient): rentetan pulsa cepat yang masuk lewat kabel listrik akibat beban induktif sakelar/relay di gedung.</li><li>Jaga kepatuhan terhadap batas desain: Perlindungan surge energi tinggi memerlukan varistor (MOV) atau GDT khusus di luar fokus PCB sinyal kecil.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Port USB-C dilingkupi array dioda TVS berkapasitansi rendah tepat di belakang konektor dengan jalur ground sangat pendek ke bidang ground utama, membuang lonjakan statik tangan sebelum menyentuh IC USB. Latihan: (1) Di mana posisi ideal pemasangan dioda TVS pelindung port eksternal? [Jawaban: langsung di titik masuk konektor eksternal dengan jalur pendek ke ground]. (2) Apa arti kepanjangan ESD? [Jawaban: Electrostatic Discharge].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Perlindungan surge energi tinggi memerlukan varistor (MOV) atau GDT khusus di luar fokus PCB sinyal kecil.</p>
+  <p>Perlindungan surge energi tinggi memerlukan varistor (MOV) atau GDT khusus di luar fokus PCB sinyal kecil. Klasifikasi uji imunitas (ESD/EFT/Surge) merujuk pada keluarga standar IEC 61000-4-2, IEC 61000-4-4, dan IEC 61000-4-5.</p>
 
   <h4>Keterkaitan</h4>
   <p>Melengkapi sisi imunitas EMC setelah emisi pada subbab B–D. Melangkah ke teknik praktis penyaringan EMI pada Bab 12.</p>
@@ -2225,7 +2225,7 @@
 
   <details>
   <summary><h3>A. Ferit Bead: Impedansi Frekuensi Tinggi dan Batas Arus DC</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Ferit bead berperilaku seperti resistor rendah pada DC, tetapi bersifat resistif-lossy (membuang energi sebagai panas kecil) di pita puluhan–ratusan MHz. Menjadi komponen penyaring termudah untuk jalur suplai daya digital-ke-analog.</p>
+  <p><strong>Catatan:</strong> Ferit bead berperilaku seperti resistor rendah pada DC, tetapi bersifat resistif-lossy (membuang energi sebagai panas kecil) di pita puluhan–ratusan MHz. Menjadi komponen penyaring termudah untuk jalur suplai daya digital-ke-analog.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2244,7 +2244,7 @@
   <p>Komponen lossy seperti ferit bead lebih aman daripada induktor murni karena cenderung meredam energi noise ketimbang beresonansi memantulkannya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Ferit Bead: Impedansi Frekuensi Tinggi dan Batas Arus DC</em> sebelum memulai pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y.</li><li>Terapkan aspek operasional kunci: Jangan hanya melihat angka '600 Ω @ 100 MHz'; periksa kurva R, X, dan Z terhadap frekuensi.</li><li>Pastikan keputusan tetap berada dalam batas desain (Hindari memasang ferit bead tanpa kapasitor <em>bypass</em> di sisi hilirnya).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y pada objek <em>Ferit Bead: Impedansi Frekuensi Tinggi dan Batas Arus DC</em> dengan fokus: Ferit bead berperilaku seperti resistor rendah pada DC, tetapi bersifat resistif-lossy (membuang energi sebagai panas kecil) di pita puluhan–ratusan MHz.</li><li>Laksanakan kendali desain: Jangan hanya melihat angka '600 Ω @ 100 MHz'; periksa kurva R, X, dan Z terhadap frekuensi.</li><li>Jaga kepatuhan terhadap batas desain: Hindari memasang ferit bead tanpa kapasitor <em>bypass</em> di sisi hilirnya.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur suplai VDDA analog menarik arus 40 mA; memilih ferit bead berating 500 mA (bukan 100 mA) menjaga impedansi peredaman pada 100 MHz tetap mendekati nilai katalognya. Latihan: (1) Mengapa ferit bead disebut 'lossy' pada frekuensi tinggi? [Jawaban: komponen resistifnya mengubah energi RF menjadi panas sangat kecil sehingga tidak mudah beresonansi]. (2) Apa risiko memakai ferit bead 100 mA untuk beban 90 mA? [Jawaban: inti ferit jenuh (saturasi) sehingga kemampuannya menyaring noise hilang].</p>
@@ -2262,7 +2262,7 @@
 
   <details>
   <summary><h3>B. Common-Mode Choke (CMC) pada Jalur Daya dan Data</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: CMC terdiri dari dua lilitan pada satu inti magnetik: arus differential saling meniadakan fluks sehingga lewat mulus. Menjadi senjata utama menekan radiasi kabel eksternal dari Bab 11.</p>
+  <p><strong>Catatan:</strong> CMC terdiri dari dua lilitan pada satu inti magnetik: arus differential saling meniadakan fluks sehingga lewat mulus. Menjadi senjata utama menekan radiasi kabel eksternal dari Bab 11.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2281,7 +2281,7 @@
   <p>Satu jalur ground yang tidak sengaja lewat tepat di bawah CMC membuat kapasitansi liar yang menjadi jalan pintas bagi noise frekuensi tinggi melompati choke.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Common-Mode Choke (CMC) pada Jalur Daya dan Data</em> sebelum memulai pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y.</li><li>Terapkan aspek operasional kunci: Arus common-mode saling menguatkan fluks magnetik sehingga menghadapi impedansi sangat tinggi dan terblokir.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pastikan impedansi dan rating arus CMC cocok dengan kecepatan antarmuka (mis).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y pada objek <em>Common-Mode Choke (CMC) pada Jalur Daya dan Data</em> dengan fokus: CMC terdiri dari dua lilitan pada satu inti magnetik: arus differential saling meniadakan fluks sehingga lewat mulus.</li><li>Laksanakan kendali desain: Arus common-mode saling menguatkan fluks magnetik sehingga menghadapi impedansi sangat tinggi dan terblokir.</li><li>Jaga kepatuhan terhadap batas desain: Pastikan impedansi dan rating arus CMC cocok dengan kecepatan antarmuka (mis. CMC USB khusus data).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada port daya DC 12 V yang masuk ke panel kontrol berisik, memasang CMC tepat di samping jack DC diikuti kapasitor keramik ke ground secara nyata memangkas emisi radiasi 30–150 MHz di sepanjang kabel adaptor. Latihan: (1) Mengapa sinyal diferensial USB tetap dapat melewati CMC dengan aman? [Jawaban: medan magnet arus maju dan pulang saling meniadakan di dalam inti]. (2) Mengapa sebaiknya tidak menarik jalur sinyal lain melintas tepat di bawah CMC? [Jawaban: mencegah kopling kapasitif memintas/membypass fungsi filter].</p>
@@ -2299,7 +2299,7 @@
 
   <details>
   <summary><h3>C. Filter Pi (C–L–C) untuk Menekan Ripple Konverter Switching</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Konfigurasi filter Pi: kapasitor C1 ke ground → ferit bead/induktor seri → kapasitor C2 ke ground. Melengkapi proteksi konduksi di pita 150 kHz – 30 MHz.</p>
+  <p><strong>Catatan:</strong> Konfigurasi filter Pi: kapasitor C1 ke ground → ferit bead/induktor seri → kapasitor C2 ke ground. Melengkapi proteksi konduksi di pita 150 kHz – 30 MHz.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2318,7 +2318,7 @@
   <p>Partisi fisik 'kotor vs bersih' sangat krusial: bila komponen keluaran bersih diletakkan berdempetan dengan input kotor, radiasi langsung melompat di udara melintasi filter.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Filter Pi (C–L–C) untuk Menekan Ripple Konverter Switching</em> sebelum memulai pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y.</li><li>Terapkan aspek operasional kunci: Pisahkan secara fisik area input kotor (sebelum choke/ferit) dari area bersih (sesudah filter).</li><li>Pastikan keputusan tetap berada dalam batas desain (Hindari memakai nilai induktansi berlebih tanpa cek jatuh tegangan IR drop).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y pada objek <em>Filter Pi (C–L–C) untuk Menekan Ripple Konverter Switching</em> dengan fokus: Konfigurasi filter Pi: kapasitor C1 ke ground → ferit bead/induktor seri → kapasitor C2 ke ground.</li><li>Laksanakan kendali desain: Pisahkan secara fisik area input kotor (sebelum choke/ferit) dari area bersih (sesudah filter).</li><li>Jaga kepatuhan terhadap batas desain: Hindari memakai nilai induktansi berlebih tanpa cek jatuh tegangan IR drop.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Regulator buck 24 V memiliki filter Pi di inputnya (4,7 µF + ferit/induktor 4,7 µH + 4,7 µF); menaruh kapasitor input kotor jauh dari induktor filter dan mengarahkannya lurus dari terminal blok menjaga pelemahan &gt;20 dB tetap tercapai. Latihan: (1) Mengapa tata letak sejajar lebih baik daripada melingkar untuk filter Pi? [Jawaban: mencegah kopling langsung antara sisi kotor dan sisi bersih]. (2) Risiko resonansi apa yang perlu diwaspadai pada filter LC input SMPS? [Jawaban: osilasi tegangan bila filter tidak memiliki redaman ESR cukup].</p>
@@ -2336,7 +2336,7 @@
 
   <details>
   <summary><h3>D. Kapasitor X dan Y pada Input Catu Daya AC</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Kapasitor X dipasang melintasi Line ke Neutral untuk meredam gangguan differential-mode. Memberi wawasan dasar keselamatan saat berhadapan dengan filter daya jala-jala.</p>
+  <p><strong>Catatan:</strong> Kapasitor X dipasang melintasi Line ke Neutral untuk meredam gangguan differential-mode. Memberi wawasan dasar keselamatan saat berhadapan dengan filter daya jala-jala.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2348,20 +2348,20 @@
     <li>Kapasitor Y dipasang antara Line/Neutral ke Protective Earth (PE) untuk meredam gangguan common-mode.</li>
     <li>Kapasitor kelas X/Y dirancang khusus agar gagal secara aman (Y tidak boleh hubung singkat ke sasis yang disentuh manusia).</li>
     <li>Wajib memakai resistor bleed pada kapasitor X besar agar steker tidak menyetrum saat dicabut.</li>
-    <li>Sumber: Standar keselamatan kapasitor IEC 60384-14 dan regulasi catu daya (<a href="https://article.murata.com/en-global/article/basics-of-noise-countermeasures-lesson-4">Murata Basics of Noise Countermeasures: Chip Ferrite Beads</a>).</li>
+    <li>Sumber: Standar keselamatan kapasitor IEC 60384-14 dan regulasi catu daya (<a href="https://resources.altium.com/p/using-an-ipc-2221-calculator-for-high-voltage-design">Altium IPC-2221 High-Voltage Design</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jangan pernah mengganti kapasitor kelas X atau Y dengan kapasitor keramik/film biasa bertegangan kerja seadanya karena membahayakan keselamatan pengguna.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Kapasitor X dan Y pada Input Catu Daya AC</em> sebelum memulai pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y.</li><li>Terapkan aspek operasional kunci: Kapasitor Y dipasang antara Line/Neutral ke Protective Earth (PE) untuk meredam gangguan common-mode.</li><li>Pastikan keputusan tetap berada dalam batas desain (Desain produk listrik AC jala-jala penuh tetap wajib diuji sesuai standar keselamatan listrik resmi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y pada objek <em>Kapasitor X dan Y pada Input Catu Daya AC</em> dengan fokus: Kapasitor X dipasang melintasi Line ke Neutral untuk meredam gangguan differential-mode.</li><li>Laksanakan kendali desain: Kapasitor Y dipasang antara Line/Neutral ke Protective Earth (PE) untuk meredam gangguan common-mode.</li><li>Jaga kepatuhan terhadap batas desain: Desain produk listrik AC jala-jala penuh tetap wajib diuji sesuai standar keselamatan listrik resmi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada modul input AC 230 V, satu kapasitor X2 100 nF 275 VAC dipasang melintasi L–N bersama resistor pelepasan muatan 1 MΩ, serta dua kapasitor Y2 2,2 nF menghubungkan L/N menuju titik PE sasis. Latihan: (1) Mana yang dipasang antara fase dan bumi/sasis, kapasitor X atau Y? [Jawaban: kapasitor kelas Y]. (2) Mengapa kapasitor X besar butuh resistor bleed paralel? [Jawaban: membuang muatan tegangan sisa di steker setelah kabel dicabut].</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Desain produk listrik AC jala-jala penuh tetap wajib diuji sesuai standar keselamatan listrik resmi.</p>
+  <p>Desain produk listrik AC jala-jala penuh tetap wajib diuji sesuai standar keselamatan listrik resmi. Pemilihan kapasitor pengaman lintas-jala kelas X/Y wajib memenuhi sertifikasi IEC 60384-14.</p>
 
   <h4>Keterkaitan</h4>
   <p>Memberi wawasan dasar keselamatan saat berhadapan dengan filter daya jala-jala. Menutup Bab 12 dengan aturan pemasangan filter tepat di titik masuk.</p>
@@ -2373,7 +2373,7 @@
 
   <details>
   <summary><h3>E. Prinsip Zonasi Filter: Semua Filter di Gerbang Masuk (Connector Boundary)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Semua kabel keluar-masuk (daya, USB, tombol, sensor jauh) adalah pintu dua arah bagi EMI (keluar sebagai emisi, masuk sebagai imunitas). Merangkum strategi proteksi port I/O dan daya sebelum masuk ke teknik perisai Bab 13.</p>
+  <p><strong>Catatan:</strong> Semua kabel keluar-masuk (daya, USB, tombol, sensor jauh) adalah pintu dua arah bagi EMI (keluar sebagai emisi, masuk sebagai imunitas). Merangkum strategi proteksi port I/O dan daya sebelum masuk ke teknik perisai Bab 13.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2392,7 +2392,7 @@
   <p>Memasang filter di batas konektor menciptakan 'pulau tenang' di bagian dalam PCB sehingga sisa rangkaian tidak perlu dilindungi satu per satu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Prinsip Zonasi Filter: Semua Filter di Gerbang Masuk (Connector Boundary)</em> sebelum memulai pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y.</li><li>Terapkan aspek operasional kunci: Urutan ideal dari konektor ke dalam papan: Konektor → Proteksi ESD/TVS → Filter EMI (CMC/ferit/RC) → IC Internal.</li><li>Pastikan keputusan tetap berada dalam batas desain (Gunakan tata letak serupa pada semua konektor berpotensi keluar dari casing).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemilihan ferit bead, common-mode choke, filter Pi, dan kapasitor pengaman X/Y pada objek <em>Prinsip Zonasi Filter: Semua Filter di Gerbang Masuk (Connector Boundary)</em> dengan fokus: Semua kabel keluar-masuk (daya, USB, tombol, sensor jauh) adalah pintu dua arah bagi EMI (keluar sebagai emisi, masuk sebagai imunitas).</li><li>Laksanakan kendali desain: Urutan ideal dari konektor ke dalam papan: Konektor → Proteksi ESD/TVS → Filter EMI (CMC/ferit/RC) → IC Internal.</li><li>Jaga kepatuhan terhadap batas desain: Gunakan tata letak serupa pada semua konektor berpotensi keluar dari casing.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kabel sensor sepanjang 2 meter masuk ke board kontrol; di belakang terminal blok diletakkan langsung dioda TVS lalu filter RC 100 Ω + 10 nF ke <em>ground plane</em>, mencegah noise industri masuk ke pin ADC MCU. Latihan: (1) Sebutkan urutan ideal komponen perlindungan di belakang konektor eksternal [Jawaban: Konektor → TVS/ESD → Filter EMI → IC]. (2) Mengapa tidak boleh menaruh filter jauh di tengah papan? [Jawaban: jalur panjang dari konektor ke filter akan memancarkan atau menangkap noise lebih dulu].</p>
@@ -2419,7 +2419,7 @@
 
   <details>
   <summary><h3>A. Perbedaan Signal Ground, Earth Ground, dan Chassis Ground</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Signal Ground (GND): referensi potensial 0 V bagi rangkaian di dalam PCB. Menjadi landasan strategi penyambungan sasis di subbab B.</p>
+  <p><strong>Catatan:</strong> Signal Ground (GND): referensi potensial 0 V bagi rangkaian di dalam PCB. Menjadi landasan strategi penyambungan sasis di subbab B.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2438,7 +2438,7 @@
   <p>Signal ground tidak sama dengan earth ground; mencampur keduanya secara acak dapat memicu ground loop dengung 50/60 Hz atau lonjakan tegangan lintas perangkat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Perbedaan Signal Ground, Earth Ground, dan Chassis Ground</em> sebelum memulai perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em>.</li><li>Terapkan aspek operasional kunci: Chassis Ground: rangka/kotak logam pelindung luar peralatan.</li><li>Pastikan keputusan tetap berada dalam batas desain (Aturan PE sangat terikat standar keselamatan listrik nasional/internasional).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> pada objek <em>Perbedaan Signal Ground, Earth Ground, dan Chassis Ground</em> dengan fokus: Signal Ground (GND): referensi potensial 0 V bagi rangkaian di dalam PCB.</li><li>Laksanakan kendali desain: Chassis Ground: rangka/kotak logam pelindung luar peralatan.</li><li>Jaga kepatuhan terhadap batas desain: Aturan PE sangat terikat standar keselamatan listrik nasional/internasional.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan catu daya AC-DC terisolasi memiliki PE pada kotak logamnya, sedangkan sisi sekunder 5 V memiliki GND mengambang yang tidak tersambung langsung ke PE untuk menghindari loop audio. Latihan: (1) Mana yang berfungsi utama melindungi pengguna dari setruman ketika isolasi kabel dalam bocor ke kotak logam? [Jawaban: Protective Earth (PE)]. (2) Apa risiko menyambung GND sinyal kedua perangkat audio berbeda lewat kabel tanah terpisah? [Jawaban: ground loop memicu dengung 50/60 Hz].</p>
@@ -2456,7 +2456,7 @@
 
   <details>
   <summary><h3>B. Koneksi Lubang Baut: Hard Connection, Kapasitif, atau Terisolasi</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Opsi 1 (Terisolasi/Non-plated): cocok bila tidak ingin arus luar mengalir lewat PCB atau saat memakai casing plastik. Menerjemahkan teori tiga ground subbab A menjadi geometri pad lubang baut.</p>
+  <p><strong>Catatan:</strong> Opsi 1 (Terisolasi/Non-plated): cocok bila tidak ingin arus luar mengalir lewat PCB atau saat memakai casing plastik. Menerjemahkan teori tiga ground subbab A menjadi geometri pad lubang baut.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2468,14 +2468,14 @@
     <li>Opsi 2 (Hard connection/Plated via ring): menyatukan PCB ke sasis logam pada 1 titik dekat I/O (atau banyak titik untuk produk frekuensi tinggi).</li>
     <li>Opsi 3 (Koneksi RC/kapasitif paralel): memblokir arus DC/50 Hz pemicu dengung sekaligus memberi jalan pintas ke sasis bagi gangguan RF/ESD MHz.</li>
     <li>Gunakan pad lubang baut bertabur via melingkar agar tahan terhadap tekanan kepala sekrup dan korosi.</li>
-    <li>Sumber: Praktik grounding sasis produk elektronik EMC (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Praktik grounding sasis produk elektronik EMC (<a href="https://jlcpcb.com/blog/understanding-star-grounding-pcb-design-ultimate-guide">JLCPCB Star Grounding &amp; <em>Shielding</em> Guide</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Koneksi RC paralel (mis. 1 MΩ paralel dengan 1 nF–10 nF tegangan tinggi) sering menjadi jalan tengah praktis untuk menekan emisi RF sasis sambil mencegah ground loop DC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Koneksi Lubang Baut: Hard Connection, Kapasitif, atau Terisolasi</em> sebelum memulai perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em>.</li><li>Terapkan aspek operasional kunci: Opsi 2 (Hard connection/Plated via ring): menyatukan PCB ke sasis logam pada 1 titik dekat I/O (atau banyak titik untuk produk frekuensi tinggi).</li><li>Pastikan keputusan tetap berada dalam batas desain (Pilihan terbaik selalu diuji ulang saat evaluasi <em>pre-compliance</em> EMC karena bergantung pada struktur mekanik casing).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> pada objek <em>Koneksi Lubang Baut: Hard Connection, Kapasitif, atau Terisolasi</em> dengan fokus: Opsi 1 (Terisolasi/Non-plated): cocok bila tidak ingin arus luar mengalir lewat PCB atau saat memakai casing plastik.</li><li>Laksanakan kendali desain: Opsi 2 (Hard connection/Plated via ring): menyatukan PCB ke sasis logam pada 1 titik dekat I/O (atau banyak titik untuk produk frekuensi tinggi).</li><li>Jaga kepatuhan terhadap batas desain: Pilihan terbaik selalu diuji ulang saat evaluasi <em>pre-compliance</em> EMC karena bergantung pada struktur mekanik casing.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada board audio/kontrol di dalam boks aluminium, lubang baut di sudut konektor I/O dihubungkan langsung ke area sasis ground yang menerima shield kabel, sementara 3 sudut lainnya diisolasi atau lewat kapasitor 1 nF/2 kV. Latihan: (1) Apa manfaat menempatkan kapasitor paralel 1 nF pada koneksi GND-ke-sasis? [Jawaban: menyediakan jalur impedansi rendah bagi RF/ESD sembari memutus loop DC/50 Hz]. (2) Kapan lubang baut cukup memakai opsi terisolasi tanpa tembaga? [Jawaban: pada kotak plastik atau titik yang sengaja diputus dari sasis].</p>
@@ -2493,7 +2493,7 @@
 
   <details>
   <summary><h3>C. Penggunaan Shield Can (Kaleng Perisai RF) di Atas PCB</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Shield can menyelimuti bagian bising (SMPS/oscillator/radio) atau blok sensitif (LNA/RF front-end). Melengkapi perlindungan tata letak saat ruangan sangat sempit.</p>
+  <p><strong>Catatan:</strong> Shield can menyelimuti bagian bising (SMPS/oscillator/radio) atau blok sensitif (LNA/RF front-end). Melengkapi perlindungan tata letak saat ruangan sangat sempit.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2505,14 +2505,14 @@
     <li>Sambungkan tepi shield can ke <em>ground plane</em> utuh melalui pad rangka melingkar bertabur via stitching rapat.</li>
     <li>Bila jalur sinyal harus keluar dari bawah shield can, gunakan lapisan dalam (L3/L4) yang diapit bidang ground — jangan keluar telanjang di L1.</li>
     <li>Perhatikan ruang udara minimum di atas komponen tinggi di dalam kaleng agar tidak terjadi hubung singkat.</li>
-    <li>Sumber: Panduan pemasangan RF shield can standar industri (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Panduan pemasangan RF shield can standar industri (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Efektivitas shield can turun tajam bila ada celah panjang di bawah tepinya atau bila tidak menempel rapat pada <em>ground plane</em> utuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Penggunaan Shield Can (Kaleng Perisai RF) di Atas PCB</em> sebelum memulai perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em>.</li><li>Terapkan aspek operasional kunci: Sambungkan tepi shield can ke <em>ground plane</em> utuh melalui pad rangka melingkar bertabur via stitching rapat.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pertimbangkan kemudahan perbaikan/akses dengan memilih tipe shield can 2-bagian (frame + snap-on lid) saat fase prototipe).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> pada objek <em>Penggunaan Shield Can (Kaleng Perisai RF) di Atas PCB</em> dengan fokus: Shield can menyelimuti bagian bising (SMPS/oscillator/radio) atau blok sensitif (LNA/RF front-end).</li><li>Laksanakan kendali desain: Sambungkan tepi shield can ke <em>ground plane</em> utuh melalui pad rangka melingkar bertabur via stitching rapat.</li><li>Jaga kepatuhan terhadap batas desain: Pertimbangkan kemudahan perbaikan/akses dengan memilih tipe shield can 2-bagian (frame + snap-on lid) saat fase prototipe.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Modul Wi-Fi/BLE terpasang di sudut papan dengan kotak logam shield can ter-solder di sekeliling bingkai ground yang dipenuhi via setiap 3–4 mm, menjaga harmonisa lokal tetap terkurung. Latihan: (1) Lapisan mana sebaiknya dipakai jalur sinyal untuk keluar dari bawah dinding shield can? [Jawaban: lapisan dalam yang terlindung di bawah bidang ground]. (2) Apa akibat memasang shield can hanya disolder pada 2 sudut saja? [Jawaban: tepi terbuka membentuk celah panjang yang membocorkan radiasi RF].</p>
@@ -2530,7 +2530,7 @@
 
   <details>
   <summary><h3>D. Manajemen Kabel Internal, Twisted Pair, dan Kabel Pita</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Lilitan twisted pair (mis. daya + ground, atau sinyal + ground) saling meniadakan medan magnet loop secara efektif. Menangani antena tak sengaja terbesar di dalam banyak perangkat.</p>
+  <p><strong>Catatan:</strong> Lilitan twisted pair (mis. daya + ground, atau sinyal + ground) saling meniadakan medan magnet loop secara efektif. Menangani antena tak sengaja terbesar di dalam banyak perangkat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2549,7 +2549,7 @@
   <p>Satu pasang kabel berpilin (twisted pair) memecah satu loop besar menjadi puluhan loop kecil berpolaritas bolak-balik yang saling membatalkan medan magnet.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Manajemen Kabel Internal, Twisted Pair, dan Kabel Pita</em> sebelum memulai perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em>.</li><li>Terapkan aspek operasional kunci: Jaga panjang kabel internal sependek mungkin dan tempelkan dekat permukaan bidang logam sasis (mengurangi tinggi loop).</li><li>Pastikan keputusan tetap berada dalam batas desain (Pemakaian kabel berpelindung (shielded cable) memerlukan terminasi 360° yang benar pada konektor untuk frekuensi tinggi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> pada objek <em>Manajemen Kabel Internal, Twisted Pair, dan Kabel Pita</em> dengan fokus: Lilitan twisted pair (mis. daya + ground, atau sinyal + ground) saling meniadakan medan magnet loop secara efektif.</li><li>Laksanakan kendali desain: Jaga panjang kabel internal sependek mungkin dan tempelkan dekat permukaan bidang logam sasis (mengurangi tinggi loop).</li><li>Jaga kepatuhan terhadap batas desain: Pemakaian kabel berpelindung (shielded cable) memerlukan terminasi 360° yang benar pada konektor untuk frekuensi tinggi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Kabel daya 12 V sepanjang 30 cm ke kipas DC awalnya dibentangkan terpisah 2 cm dari kabel ground-nya; memilin keduanya menjadi twisted pair langsung menurunkan gangguan magnetik pada sensor terdekat. Latihan: (1) Bagaimana susunan pin ideal pada kabel pita datar untuk menekan crosstalk? [Jawaban: menyisipkan jalur ground di antara jalur sinyal (G–S–G–S)]. (2) Mengapa kabel sensor tidak boleh diikat sejajar satu bundel dengan kabel AC motor? [Jawaban: kopling induktif/kapasitif menyuntikkan lonjakan switching ke sensor].</p>
@@ -2567,7 +2567,7 @@
 
   <details>
   <summary><h3>E. Celah Casing (Aperture) dan Implikasi Penempatan Konektor</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Bukan luas total lubang ventilasi yang menentukan kebocoran utama, melainkan PANJANG maksimum celah tunggal (<em>aperture</em>). Melengkapi pemahaman interaksi PCB dan wadah mekaniknya.</p>
+  <p><strong>Catatan:</strong> Bukan luas total lubang ventilasi yang menentukan kebocoran utama, melainkan PANJANG maksimum celah tunggal (<em>aperture</em>). Melengkapi pemahaman interaksi PCB dan wadah mekaniknya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2578,14 +2578,14 @@
     <li>Bukan luas total lubang ventilasi yang menentukan kebocoran utama, melainkan PANJANG maksimum celah tunggal (<em>aperture</em>).</li>
     <li>Deretan lubang bulat kecil (perforasi sarang lebah) memiliki perisai jauh lebih baik dibanding satu celah memanjang dengan luas sama.</li>
     <li>Kelompokkan semua konektor eksternal pada satu sisi papan untuk memperkecil tegangan beda potensial antar ujung ground (mencegah kabel berperan sebagai dipol).</li>
-    <li>Sumber: Prinsip slot <em>aperture</em> pada teori perisai elektromagnetik (<a href="https://resources.altium.com/p/introduction-high-speed-pcb-designing-how-eliminate-crosstalk">Altium <em>High-Speed</em> PCB Designing: Eliminating Crosstalk</a>).</li>
+    <li>Sumber: Prinsip slot <em>aperture</em> pada teori perisai elektromagnetik (<a href="https://jlcpcb.com/blog/understanding-star-grounding-pcb-design-ultimate-guide">JLCPCB Star Grounding &amp; <em>Shielding</em> Guide</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Celah panjang mulai membocorkan energi elektromagnetik secara efisien saat panjangnya mendekati λ/20 atau lebih dari frekuensi harmonisa gangguan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>f = 3×10^8 / 1,5×10^8 = 2 m sehingga λ/20 = 2/20 = 0,1 m = 10 cm)</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Deretan lubang bulat kecil (perforasi sarang lebah) memiliki perisai jauh lebih baik dibanding satu celah memanjang dengan luas sama.</li><li>Pastikan keputusan tetap berada dalam batas desain (Untuk casing plastik penuh tanpa lapisan logam, seluruh beban kepatuhan EMI sepenuhnya bertumpu pada kualitas layout PCB dan filter konektor).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah perancangan ikatan chassis ground, lubang baut, shield can, dan batas bukaan <em>aperture</em> pada objek <em>Celah Casing (Aperture) dan Implikasi Penempatan Konektor</em> dengan fokus: Bukan luas total lubang ventilasi yang menentukan kebocoran utama, melainkan PANJANG maksimum celah tunggal (<em>aperture</em>).</li><li>Laksanakan kendali desain: Deretan lubang bulat kecil (perforasi sarang lebah) memiliki perisai jauh lebih baik dibanding satu celah memanjang dengan luas sama.</li><li>Jaga kepatuhan terhadap batas desain: Untuk casing plastik penuh tanpa lapisan logam, seluruh beban kepatuhan EMI sepenuhnya bertumpu pada kualitas layout PCB dan filter konektor.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Satu celah panjang 10 cm di kotak logam mudah membocorkan harmonisa di atas ~150 MHz (c/f = 3×10^8 / 1,5×10^8 = 2 m sehingga λ/20 = 2/20 = 0,1 m = 10 cm); menggantinya dengan sepuluh lubang kecil berdiameter 1 cm tetap melewatkan udara pendingin namun jauh menahan kebocoran RF. Latihan: (1) Mengapa menempatkan semua konektor eksternal di satu sisi PCB menguntungkan EMC? [Jawaban: menekan beda tegangan ground antar konektor yang mendorong arus common-mode ke kabel]. (2) Mana lebih baik untuk pendinginan kotak logam ber-EMI tinggi: 1 celah 8 cm atau beberapa lubang bulat kecil 8 mm? [Jawaban: beberapa lubang bulat kecil].</p>
@@ -2612,7 +2612,7 @@
 
   <details>
   <summary><h3>A. Mengapa Pre-Compliance Menghemat Biaya dan Waktu Revisi</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Biaya sewa ruang anechoic lab resmi mahal dan biasanya dihitung per jam/hari. Menghubungkan teori desain Bab 11–13 dengan langkah pembuktian praktis.</p>
+  <p><strong>Catatan:</strong> Biaya sewa ruang anechoic lab resmi mahal dan biasanya dihitung per jam/hari. Menghubungkan teori desain Bab 11–13 dengan langkah pembuktian praktis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2631,7 +2631,7 @@
   <p>Pengujian <em>pre-compliance</em> bersifat relatif (membandingkan perbaikan A terhadap B) untuk mendapatkan margin aman sebelum uji kepatuhan mutlak (compliance).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Mengapa Pre-Compliance Menghemat Biaya dan Waktu Revisi</em> sebelum memulai pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa.</li><li>Terapkan aspek operasional kunci: Uji <em>pre-compliance</em> bertujuan mencari tren puncak frekuensi bermasalah dan membandingkan 'sebelum vs sesudah' perbaikan.</li><li>Pastikan keputusan tetap berada dalam batas desain (Probe near-field buatan sendiri (DIY coax loop) sudah cukup untuk pelacakan lokasi relatif di bengkel).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa pada objek <em>Mengapa Pre-Compliance Menghemat Biaya dan Waktu Revisi</em> dengan fokus: Biaya sewa ruang anechoic lab resmi mahal dan biasanya dihitung per jam/hari.</li><li>Laksanakan kendali desain: Uji <em>pre-compliance</em> bertujuan mencari tren puncak frekuensi bermasalah dan membandingkan 'sebelum vs sesudah' perbaikan.</li><li>Jaga kepatuhan terhadap batas desain: Probe near-field buatan sendiri (DIY coax loop) sudah cukup untuk pelacakan lokasi relatif di bengkel.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setelah memindai papan dengan probe near-field sederhana, teknisi menemukan lonjakan tajam di 120 MHz tepat di dekat pin keluaran SMPS; menambah resistor snubber dan memperpendek jalur sebelum pergi ke lab menghemat biaya uji ulang jutaan rupiah. Latihan: (1) Apa perbedaan tujuan utama <em>pre-compliance</em> vs uji sertifikasi resmi? [Jawaban: pre-compliance untuk mencari sumber & memverifikasi perbaikan; sertifikasi resmi untuk kelulusan hukum absolut]. (2) Mengapa perbandingan sebelum-sesudah sangat berguna? [Jawaban: langsung membuktikan apakah suatu komponen filter benar-benar menurunkan noise].</p>
@@ -2649,7 +2649,7 @@
 
   <details>
   <summary><h3>B. Probe Near-Field: Medan Magnet (H-Field) vs Medan Listrik (E-Field)</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: H-field probe (berbentuk loop kawat): peka terhadap arus berubah cepat (di/dt) seperti <em>hot loop</em> SMPS, induktor, atau arus balik melompati slot. Memberi teknik deteksi spesifik pada meja kerja.</p>
+  <p><strong>Catatan:</strong> H-field probe (berbentuk loop kawat): peka terhadap arus berubah cepat (di/dt) seperti <em>hot loop</em> SMPS, induktor, atau arus balik melompati slot. Memberi teknik deteksi spesifik pada meja kerja.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2661,14 +2661,14 @@
     <li>E-field probe (berbentuk ujung kawat/jarum terbuka): peka terhadap tegangan berubah cepat (dv/dt) seperti node SW, pin kristal, atau antena jalur terbuka.</li>
     <li>Posisikan probe sangat dekat (1–5 mm) di atas papan dan geser perlahan sambil mengamati puncak spektrum.</li>
     <li>Perhatikan orientasi loop H-field: sinyal tertinggi muncul saat bidang loop sejajar dengan jalur arus sumber.</li>
-    <li>Sumber: Catatan aplikasi pemindaian near-field probe EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Catatan aplikasi pemindaian near-field probe EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>H-field probe memetakan di mana ARUS bising mengalir; E-field probe memetakan di mana TEGANGAN bising terkumpul.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Probe Near-Field: Medan Magnet (H-Field) vs Medan Listrik (E-Field)</em> sebelum memulai pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa.</li><li>Terapkan aspek operasional kunci: E-field probe (berbentuk ujung kawat/jarum terbuka): peka terhadap tegangan berubah cepat (dv/dt) seperti node SW, pin kristal, atau antena jalur terbuka.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pastikan ujung probe terisolasi selongsong tipis agar tidak menyebabkan hubung singkat saat menyentuh papan hidup).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa pada objek <em>Probe Near-Field: Medan Magnet (H-Field) vs Medan Listrik (E-Field)</em> dengan fokus: H-field probe (berbentuk loop kawat): peka terhadap arus berubah cepat (di/dt) seperti <em>hot loop</em> SMPS, induktor, atau arus balik melompati slot.</li><li>Laksanakan kendali desain: E-field probe (berbentuk ujung kawat/jarum terbuka): peka terhadap tegangan berubah cepat (dv/dt) seperti node SW, pin kristal, atau antena jalur terbuka.</li><li>Jaga kepatuhan terhadap batas desain: Pastikan ujung probe terisolasi selongsong tipis agar tidak menyebabkan hubung singkat saat menyentuh papan hidup.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat memindai IC buck dengan H-field probe, lonjakan 80 MHz tertinggi muncul tepat di antara kapasitor input dan pin VIN/GND IC, menandakan area <em>hot loop</em> yang perlu dirapatkan. Latihan: (1) Jenis probe near-field apa yang paling tepat untuk menemukan jalur arus balik melintasi celah <em>ground plane</em>? [Jawaban: H-field (loop magnetik) probe]. (2) Jenis probe apa untuk mendeteksi node tegangan tinggi dv/dt terbuka? [Jawaban: E-field probe].</p>
@@ -2686,7 +2686,7 @@
 
   <details>
   <summary><h3>C. Mengukur Arus Common-Mode Kabel dengan Current Probe</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Arus common-mode kecil (puluhan mikroampere) di kabel 1 meter sudah mampu melanggar batas radiasi 30–200 MHz. Menjadi uji cepat terpenting bila papan tampak tenang namun hasil radiasi tetap tinggi.</p>
+  <p><strong>Catatan:</strong> Arus common-mode kecil (puluhan mikroampere) di kabel 1 meter sudah mampu melanggar batas radiasi 30–200 MHz. Menjadi uji cepat terpenting bila papan tampak tenang namun hasil radiasi tetap tinggi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2705,7 +2705,7 @@
   <p>Klip ferit sementara adalah alat diagnosa kilat yang tidak memerlukan perubahan solder apa pun untuk membuktikan kontribusi kabel terhadap radiasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Mengukur Arus Common-Mode Kabel dengan Current Probe</em> sebelum memulai pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa.</li><li>Terapkan aspek operasional kunci: Metode uji cepat di meja: jepitkan clamp ferit sementara di kabel USB/daya dan amati apakah puncak spektrum turun drastis.</li><li>Pastikan keputusan tetap berada dalam batas desain (Pilih material ferit yang sesuai pita frekuensi bermasalah (mis).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa pada objek <em>Mengukur Arus Common-Mode Kabel dengan Current Probe</em> dengan fokus: Arus common-mode kecil (puluhan mikroampere) di kabel 1 meter sudah mampu melanggar batas radiasi 30–200 MHz.</li><li>Laksanakan kendali desain: Metode uji cepat di meja: jepitkan clamp ferit sementara di kabel USB/daya dan amati apakah puncak spektrum turun drastis.</li><li>Jaga kepatuhan terhadap batas desain: Pilih material ferit yang sesuai pita frekuensi bermasalah (mis. pita 30–300 MHz).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat menguji prototipe papan sensor, puncak 144 MHz turun 12 dB begitu satu ferit snap-on dijepitkan tepat di ujung kabel adaptor 12 V dekat jack papan. Itu petunjuk pasti untuk menambah filter common-mode di input DC revisi berikutnya. Latihan: (1) Apa arti bila menjepit ferit pada kabel tidak mengubah puncak EMI sedikit pun? [Jawaban: radiasi berasal langsung dari papan/jalur lain atau kabel berbeda]. (2) Di ujung mana ferit snap-on paling efektif dijepitkan? [Jawaban: sedekat mungkin dengan konektor masuk PCB].</p>
@@ -2723,7 +2723,7 @@
 
   <details>
   <summary><h3>D. Pola Perbaikan Cepat di Meja Kerja untuk Revisi Berikutnya</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Catat nilai puncak awal (baseline) pada setiap frekuensi bermasalah sebelum menyentuh papan. Memastikan revisi PCB kedua langsung lolos tanpa menebak-nebak.</p>
+  <p><strong>Catatan:</strong> Catat nilai puncak awal (baseline) pada setiap frekuensi bermasalah sebelum menyentuh papan. Memastikan revisi PCB kedua langsung lolos tanpa menebak-nebak.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2735,14 +2735,14 @@
     <li>Ubah SATU hal per percobaan (mis. tambah resistor 33 Ω di clock, lalu ukur ulang).</li>
     <li>Gunakan copper tape tipis untuk menambal celah <em>ground plane</em> secara sementara dan buktikan penurunannya.</li>
     <li>Dokumentasikan seluruh perubahan sukses beserta foto guna disalin tepat ke skematik dan layout revisi berikutnya.</li>
-    <li>Sumber: Metodologi debugging sistematis laboratorium EMC (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
+    <li>Sumber: Metodologi debugging sistematis laboratorium EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mengubah tiga komponen sekaligus memang bisa menurunkan noise, tetapi Anda tidak akan pernah tahu komponen mana yang sebenarnya bekerja dan mana yang sia-sia.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Pola Perbaikan Cepat di Meja Kerja untuk Revisi Berikutnya</em> sebelum memulai pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa.</li><li>Terapkan aspek operasional kunci: Ubah SATU hal per percobaan (mis. tambah resistor 33 Ω di clock, lalu ukur ulang).</li><li>Pastikan keputusan tetap berada dalam batas desain (Jangan lupa memeriksa suhu komponen saat menambah resistor seri atau snubber RC baru).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa pada objek <em>Pola Perbaikan Cepat di Meja Kerja untuk Revisi Berikutnya</em> dengan fokus: Catat nilai puncak awal (baseline) pada setiap frekuensi bermasalah sebelum menyentuh papan.</li><li>Laksanakan kendali desain: Ubah SATU hal per percobaan (mis. tambah resistor 33 Ω di clock, lalu ukur ulang).</li><li>Jaga kepatuhan terhadap batas desain: Jangan lupa memeriksa suhu komponen saat menambah resistor seri atau snubber RC baru.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk meredam dering di node SW konverter buck, teknisi menempelkan snubber RC (2,2 Ω + 1 nF) langsung di atas kaki dioda/MOSFET lalu mengukur ulang dengan H-field probe; penurunan 8 dB langsung dicatat sebagai syarat wajib pada revisi PCB v1.1. Latihan: (1) Mengapa sangat penting hanya menguji satu modifikasi tiap kali pengukuran ulang? [Jawaban: agar dampak pasti tiap perbaikan dapat diisolasi dan diketahui]. (2) Bagaimana cara cepat menguji dugaan celah <em>ground plane</em> tanpa memesan PCB baru? [Jawaban: tempelkan jembatan pita tembaga pendek melintasi celah dan ukur ulang].</p>
@@ -2760,7 +2760,7 @@
 
   <details>
   <summary><h3>E. Mengenali Sumber Harmonisa Frekuensi dari Papan Digital</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Gelombang persegi ideal mengandung harmonisa ganjil kuat: 1×f, 3×f, 5×f, 7×f, dst. Membantu pembaca menerjemahkan grafik spektrum ke komponen spesifik di skematik.</p>
+  <p><strong>Catatan:</strong> Gelombang persegi ideal mengandung harmonisa ganjil kuat: 1×f, 3×f, 5×f, 7×f, dst. Membantu pembaca menerjemahkan grafik spektrum ke komponen spesifik di skematik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2779,7 +2779,7 @@
   <p>Spektrum berbentuk sisir teratur (narrowband) menandakan clock digital; spektrum lebar bergelombang (broadband) menandakan transien switching cepat atau busur mekanik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Mengenali Sumber Harmonisa Frekuensi dari Papan Digital</em> sebelum memulai pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa.</li><li>Terapkan aspek operasional kunci: Bila duty cycle tidak tepat 50%, harmonisa genap (2×f, 4×f, dst.) juga muncul nyata.</li><li>Pastikan keputusan tetap berada dalam batas desain (Spread-spectrum clocking (SSC) pada beberapa IC dapat meratakan puncak narrowband beberapa dB).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengukuran <em>pre-compliance</em> menggunakan near-field probe, current probe, dan analisis harmonisa pada objek <em>Mengenali Sumber Harmonisa Frekuensi dari Papan Digital</em> dengan fokus: Gelombang persegi ideal mengandung harmonisa ganjil kuat: 1×f, 3×f, 5×f, 7×f, dst.</li><li>Laksanakan kendali desain: Bila duty cycle tidak tepat 50%, harmonisa genap (2×f, 4×f, dst.) juga muncul nyata.</li><li>Jaga kepatuhan terhadap batas desain: Spread-spectrum clocking (SSC) pada beberapa IC dapat meratakan puncak narrowband beberapa dB.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Terlihat puncak kuat berulang di 24 MHz, 48 MHz, 72 MHz, 96 MHz, dan 120 MHz. Selisih antar puncak tepat 24 MHz sehingga tersangka utamanya adalah osilator atau bus USB/clock 24 MHz. Latihan: (1) Jika spektrum menampilkan deretan puncak di 50 MHz, 100 MHz, 150 MHz, dan 200 MHz, berapa frekuensi fundamental sumbernya? [Jawaban: 50 MHz (atau 25 MHz dengan harmonisa genap kuat)]. (2) Apa ciri khas spektrum yang ditimbulkan oleh percikan relay/motor sikat? [Jawaban: noise pita lebar / broadband].</p>
@@ -2806,7 +2806,7 @@
 
   <details>
   <summary><h3>A. Spesifikasi Proyek dan Penetapan Design Rules</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Outline papan: 70×50 mm, FR-4 1,6 mm, 2 lapis, tembaga 1 oz (35 µm). Menggabungkan aturan Bab 1–6 dalam satu studi kasus nyata.</p>
+  <p><strong>Catatan:</strong> Outline papan: 70×50 mm, FR-4 1,6 mm, 2 lapis, tembaga 1 oz (35 µm). Menggabungkan aturan Bab 1–6 dalam satu studi kasus nyata.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2818,14 +2818,14 @@
     <li>Net class `Signal`: lebar 0,25 mm, <em>clearance</em> 0,20 mm.</li>
     <li>Net class `Power`: lebar 0,60–0,80 mm (cukup untuk ~1,5–2 A pada ΔT 10 °C sesuai IPC-2221).</li>
     <li>Via standar: bor 0,3 mm, pad 0,6 mm. Keep-out lubang baut M3: diameter 6,5 mm.</li>
-    <li>Sumber: IPC-2221 dan kapabilitas standar fab PCB 2 lapis (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: IPC-2221 dan kapabilitas standar fab PCB 2 lapis (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">IPC-2221B/C §6.2 &amp; Kalkulator Lebar Jalur DigiKey</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mengunci Net Class sejak awal memastikan setiap jalur daya dan sinyal langsung tergambar pada ukuran benarnya tanpa perlu dipertebal manual di akhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Spesifikasi Proyek dan Penetapan Design Rules</em> sebelum memulai audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi.</li><li>Terapkan aspek operasional kunci: Net class `Signal`: lebar 0,25 mm, <em>clearance</em> 0,20 mm.</li><li>Pastikan keputusan tetap berada dalam batas desain (Cocok untuk papan 2 lapis berkecepatan rendah hingga sedang (&lt;20 MHz)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi berikutnya.</li></ol>
+  <ol><li>Terapkan langkah audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi pada objek <em>Spesifikasi Proyek dan Penetapan Design Rules</em> dengan fokus: Outline papan: 70×50 mm, FR-4 1,6 mm, 2 lapis, tembaga 1 oz (35 µm).</li><li>Laksanakan kendali desain: Net class `Signal`: lebar 0,25 mm, <em>clearance</em> 0,20 mm.</li><li>Jaga kepatuhan terhadap batas desain: Cocok untuk papan 2 lapis berkecepatan rendah hingga sedang (&lt;20 MHz).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan memiliki rel masukan 12 V (arus maks. 0,8 A) menuju regulator 3,3 V. Menggunakan lebar 0,8 mm pada lapisan luar 1 oz memberikan margin lebih dari 2× terhadap batas IPC-2221 dan menjaga IR drop tetap rendah. Latihan: (1) Mengapa <em>clearance</em> 0,20 mm dipilih alih-alih batas minimum fab 0,127 mm? [Jawaban: memberi margin aman etsa sehingga yield produksi tinggi]. (2) Berapa ukuran via serbaguna yang dipakai? [Jawaban: bor 0,3 mm, pad 0,6 mm].</p>
@@ -2843,7 +2843,7 @@
 
   <details>
   <summary><h3>B. Floorplanning 3 Zona: Daya, Digital, dan Analog</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Zona kiri: konektor daya DC + proteksi TVS + regulator 3,3 V beserta kapasitor input/output. Menerapkan prinsip Bab 3 pada proyek nyata.</p>
+  <p><strong>Catatan:</strong> Zona kiri: konektor daya DC + proteksi TVS + regulator 3,3 V beserta kapasitor input/output. Menerapkan prinsip Bab 3 pada proyek nyata.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2862,7 +2862,7 @@
   <p>Pembagian kiri–tengah–kanan secara alami menjaga arus tinggi regulator tidak pernah melintasi area tanah senyap di bawah sensor analog.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Floorplanning 3 Zona: Daya, Digital, dan Analog</em> sebelum memulai audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi.</li><li>Terapkan aspek operasional kunci: Zona tengah: MCU, kristal 16 MHz, header debug, dan kapasitor <em>decoupling</em> 100 nF per pin VDD.</li><li>Pastikan keputusan tetap berada dalam batas desain (Tidak memerlukan pemotongan celah <em>ground plane</em> bila zonasi sudah rapi).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi berikutnya.</li></ol>
+  <ol><li>Terapkan langkah audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi pada objek <em>Floorplanning 3 Zona: Daya, Digital, dan Analog</em> dengan fokus: Zona kiri: konektor daya DC + proteksi TVS + regulator 3,3 V beserta kapasitor input/output.</li><li>Laksanakan kendali desain: Zona tengah: MCU, kristal 16 MHz, header debug, dan kapasitor <em>decoupling</em> 100 nF per pin VDD.</li><li>Jaga kepatuhan terhadap batas desain: Tidak memerlukan pemotongan celah <em>ground plane</em> bila zonasi sudah rapi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Arus masuk 12 V berputar lokal di sisi kiri papan lalu kembali ke konektor daya; sinyal sensor analog lemah di sisi kanan langsung masuk ke pin ADC di sisi kanan MCU dengan jalur &lt;12 mm. Latihan: (1) Mengapa regulator diletakkan di kiri jauh dari konektor sensor di kanan? [Jawaban: mencegah medan magnet dan ripple arus regulator mencemari jalur analog]. (2) Ke mana arah arus balik analog bergerak? [Jawaban: lokal di sisi kanan <em>ground plane</em> tanpa tercampur pulsa arus daya].</p>
@@ -2880,7 +2880,7 @@
 
   <details>
   <summary><h3>C. Perutean Lapisan Atas dan Menjaga Ground Plane Bawah Utuh</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Fokuskan ≥90% panjang jalur sinyal dan daya di lapisan Top. Mewujudkan teori Bab 2, 7, dan 8 dalam praktik nyata 2 lapis.</p>
+  <p><strong>Catatan:</strong> Fokuskan ≥90% panjang jalur sinyal dan daya di lapisan Top. Mewujudkan teori Bab 2, 7, dan 8 dalam praktik nyata 2 lapis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2892,14 +2892,14 @@
     <li>Jika terpaksa turun ke lapisan Bottom untuk menyeberangi jalur lain, batasi panjang jumper pendek (&lt;5–8 mm) dan segera kembali ke Top.</li>
     <li>Jangan memotong lapisan Bottom dengan jalur panjang sejajar di bawah kristal atau bus SPI.</li>
     <li>Isi area kosong Top dengan polygon ground <em>pour</em> yang dijahit <em>stitching via</em> ke Bottom.</li>
-    <li>Sumber: Strategi optimalisasi referensi ground PCB 2 lapis (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Strategi optimalisasi referensi ground PCB 2 lapis (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Semakin sedikit jumper memotong sisi Bottom, semakin dekat kinerja papan 2 lapis terhadap ketenangan papan 4 lapis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>sekitar ≥90%]</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Jika terpaksa turun ke lapisan Bottom untuk menyeberangi jalur lain, batasi panjang jumper pendek (&lt;5–8 mm) dan segera kembali ke Top.</li><li>Pastikan keputusan tetap berada dalam batas desain (Jika kerumitan jalur membuat terlalu banyak celah di Bottom (&gt;20–30%), beralihlah ke stackup 4 lapis (Bab 16)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi berikutnya.</li></ol>
+  <ol><li>Pisahkan simpul daya <em>switching</em>, kapasitor <em>input/output</em>, dan jalur umpan balik tegangan. Arahkan jalur <em>sense</em> menjauh dari induktor dan simpul <em>switch</em>, lalu verifikasi kelanjutan <em>ground plane</em> tepat di bawah komponen daya sebelum menjalankan DRC.</li><li>Laksanakan kendali desain: Jika terpaksa turun ke lapisan Bottom untuk menyeberangi jalur lain, batasi panjang jumper pendek (&lt;5–8 mm) dan segera kembali ke Top.</li><li>Jaga kepatuhan terhadap batas desain: Jika kerumitan jalur membuat terlalu banyak celah di Bottom (&gt;20–30%), beralihlah ke stackup 4 lapis (Bab 16).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat bus UART dan I2C saling bersilangan, jalur I2C yang lebih lambat dibuat menyelam 3 mm di bawah jalur UART sehingga celah pada <em>ground plane</em> bawah hanya berdimensi 3 mm dan tidak menghalangi sinyal cepat. Latihan: (1) Berapa persentase ideal jalur yang berada di Top pada papan 2 lapis? [Jawaban: mayoritas penuh, sekitar ≥90%]. (2) Mengapa jumper di Bottom sebaiknya dibuat sependek mungkin? [Jawaban: menghindari pembentukan celah panjang pemotong arus balik].</p>
@@ -2917,7 +2917,7 @@
 
   <details>
   <summary><h3>D. Penempatan Decoupling, Kristal, dan Perlindungan Port</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Setiap pin VDD MCU ditempeli kapasitor 100 nF 0603 berjarak ≤3 mm dengan via ground tepat di sebelah pad. Mengintegrasikan aturan Bab 3, 9, dan 12 pada studi kasus 1.</p>
+  <p><strong>Catatan:</strong> Setiap pin VDD MCU ditempeli kapasitor 100 nF 0603 berjarak ≤3 mm dengan via ground tepat di sebelah pad. Mengintegrasikan aturan Bab 3, 9, dan 12 pada studi kasus 1.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2929,14 +2929,14 @@
     <li>Kristal 16 MHz + 2× kapasitor beban 18 pF diletakkan rapat di sisi pin OSC dengan area ground tenang tepat di bawahnya.</li>
     <li>Konektor sensor luar dilengkapi resistor seri 100 Ω + kapasitor 10 nF ke ground + TVS ESD.</li>
     <li>Pin VDDA diberi filter ferit bead + kapasitor 1 µF paralel 100 nF.</li>
-    <li>Sumber: Rangkuman aturan praktis <em>decoupling</em> dan I/O protection (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Rangkuman aturan praktis <em>decoupling</em> dan I/O protection (<a href="https://www.pcbway.com/blog/PCB_Design_Layout/Why_Should_a_Decoupling_Capacitor_Be_Placed_Close_to_the_IC_c7de9a08.html">PCBWay <em>Decoupling</em> Capacitor Placement</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tiga area kecil (<em>decoupling</em>, kristal, konektor I/O) biasanya menyumbang lebih dari 80% keberhasilan atau kegagalan noise pada papan mikrokontroler.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>umumnya ≤3 mm]</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Kristal 16 MHz + 2× kapasitor beban 18 pF diletakkan rapat di sisi pin OSC dengan area ground tenang tepat di bawahnya.</li><li>Pastikan keputusan tetap berada dalam batas desain (Sesuaikan nilai kapasitor beban kristal dengan spesifikasi CL di datasheet kristal).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi berikutnya.</li></ol>
+  <ol><li>Tempatkan kapasitor <em>decoupling</em> tepat di sebelah pin catu IC, kristal beserta kapasitor bebannya sedekat mungkin dengan pin osilator, serta komponen proteksi ESD tepat di belakang konektor I/O. Uji kerapatan jalur menggunakan aturan jarak DRC dan periksa arah arus balik.</li><li>Laksanakan kendali desain: Kristal 16 MHz + 2× kapasitor beban 18 pF diletakkan rapat di sisi pin OSC dengan area ground tenang tepat di bawahnya.</li><li>Jaga kepatuhan terhadap batas desain: Sesuaikan nilai kapasitor beban kristal dengan spesifikasi CL di datasheet kristal.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dengan menempatkan seluruh komponen perlindungan input sensor dalam area 10×10 mm tepat di belakang konektor kanan, jalur menuju pin ADC tetap bersih tanpa membutuhkan perisai kaleng. Latihan: (1) Berapa jarak praktis ideal kapasitor 100 nF ke pin VDD? [Jawaban: sedekat mungkin, umumnya ≤3 mm]. (2) Mengapa ferit bead dipasang khusus sebelum pin VDDA? [Jawaban: menyaring noise switching digital sebelum masuk ke rangkaian analog internal].</p>
@@ -2954,7 +2954,7 @@
 
   <details>
   <summary><h3>E. Audit DRC, Hapus Dead Copper, dan Verifikasi Gerber Akhir</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Pastikan DRC menghasilkan 0 error (dan tinjau manual setiap warning). Mempraktikkan gerbang kontrol kualitas Bab 6 dan Bab 8 pada proyek 2 lapis.</p>
+  <p><strong>Catatan:</strong> Pastikan DRC menghasilkan 0 error (dan tinjau manual setiap warning). Mempraktikkan gerbang kontrol kualitas Bab 6 dan Bab 8 pada proyek 2 lapis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -2966,14 +2966,14 @@
     <li>Aktifkan opsi remove floating islands pada copper <em>pour</em> Top dan Bottom.</li>
     <li>Periksa siluet lapisan Top+Bottom untuk memastikan tidak ada jalur clock/daya memotong celah Bottom.</li>
     <li>Buka ZIP Gerber di viewer eksternal: cek outline, lubang bor, polaritas <em>silkscreen</em>, dan nama pin.</li>
-    <li>Sumber: Prosedur rilis manufaktur PCB standar (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Prosedur rilis manufaktur PCB standar (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Checklist pra-rilis 15 menit menghilangkan hampir semua kesalahan memalukan yang sering membuat prototipe pertama tidak dapat dipakai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Audit DRC, Hapus Dead Copper, dan Verifikasi Gerber Akhir</em> sebelum memulai audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi.</li><li>Terapkan aspek operasional kunci: Aktifkan opsi remove floating islands pada copper <em>pour</em> Top dan Bottom.</li><li>Pastikan keputusan tetap berada dalam batas desain (Simpan salinan file Gerber terverifikasi bersama nomor versi revisi (mis).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi berikutnya.</li></ol>
+  <ol><li>Terapkan langkah audit tata letak praktis papan catu daya, mikrokontroler, dan antarmuka sensor presisi pada objek <em>Audit DRC, Hapus Dead Copper, dan Verifikasi Gerber Akhir</em> dengan fokus: Pastikan DRC menghasilkan 0 error (dan tinjau manual setiap warning).</li><li>Laksanakan kendali desain: Aktifkan opsi remove floating islands pada copper <em>pour</em> Top dan Bottom.</li><li>Jaga kepatuhan terhadap batas desain: Simpan salinan file Gerber terverifikasi bersama nomor versi revisi (mis. `v1.0`).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pemeriksaan visual lapisan <em>silkscreen</em> di viewer menangkap label `+` dan `-` pada terminal daya 12 V terbalik posisi — diperbaiki dalam 1 menit sebelum upload ke pabrik. Latihan: (1) Hal apa yang wajib diperiksa dengan mematikan semua layer kecuali Top dan Bottom GND? [Jawaban: kontinuitas arus balik di bawah jalur kritis]. (2) Mengapa menghapus <em>dead copper</em> penting sebelum ekspor? [Jawaban: menghindari elemen tembaga mengambang berpotensi antena parasitik].</p>
@@ -3000,7 +3000,7 @@
 
   <details>
   <summary><h3>A. Menentukan Stackup 4 Lapis SIG–GND–PWR–SIG</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: L1 (Top): komponen utama, jalur sinyal kritis, dan <em>hot loop</em> buck converter. Menerapkan teori stackup Bab 2 pada papan industri modern.</p>
+  <p><strong>Catatan:</strong> L1 (Top): komponen utama, jalur sinyal kritis, dan <em>hot loop</em> buck converter. Menerapkan teori stackup Bab 2 pada papan industri modern.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3012,14 +3012,14 @@
     <li>L2 (Inner 1): <em>Ground Plane</em> solid 100% utuh tanpa satu pun potongan jalur.</li>
     <li>L3 (Inner 2): Power Plane terbagi rapi (24 V, 5 V, 3,3 V) dan rute minor non-kritis.</li>
     <li>L4 (Bottom): komponen pasif pendukung, test point, dan jalur sinyal sekunder.</li>
-    <li>Sumber: Stackup EMC standar industri 4 lapis (prepreg tipis ~0,2 mm) (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Stackup EMC standar industri 4 lapis (prepreg tipis ~0,2 mm) (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menjaga L2 seratus persen utuh memberi garansi bahwa seluruh komponen di L1 selalu memiliki jalur balik terdekat berimpedansi minimum.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Menentukan Stackup 4 Lapis SIG–GND–PWR–SIG</em> sebelum memulai pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em>.</li><li>Terapkan aspek operasional kunci: L2 (Inner 1): <em>Ground Plane</em> solid 100% utuh tanpa satu pun potongan jalur.</li><li>Pastikan keputusan tetap berada dalam batas desain (Jika banyak jalur berpindah ke L4, pertimbangkan menempatkan kapasitor <em>decoupling</em> dekat via perpindahan antar L2–L3).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> pada objek <em>Menentukan Stackup 4 Lapis SIG–GND–PWR–SIG</em> dengan fokus: L1 (Top): komponen utama, jalur sinyal kritis, dan <em>hot loop</em> buck converter.</li><li>Laksanakan kendali desain: L2 (Inner 1): <em>Ground Plane</em> solid 100% utuh tanpa satu pun potongan jalur.</li><li>Jaga kepatuhan terhadap batas desain: Jika banyak jalur berpindah ke L4, pertimbangkan menempatkan kapasitor <em>decoupling</em> dekat via perpindahan antar L2–L3.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada tebal papan 1,6 mm dengan prepreg 0,2 mm antara L1–L2 dan core 1,1 mm antara L2–L3, seluruh sinyal L1 terikat erat ke L2 sementara power plane L3 bebas didistribusikan ke setiap area beban tanpa bertabrakan. Latihan: (1) Lapisan mana yang dilarang keras dipotong jalur sinyal pada contoh stackup ini? [Jawaban: L2 <em>Ground Plane</em>]. (2) Keuntungan menempatkan 24 V, 5 V, dan 3,3 V sebagai bidang tembaga di L3? [Jawaban: menurunkan resistansi IR drop dan menyederhanakan rute daya ke banyak IC].</p>
@@ -3037,7 +3037,7 @@
 
   <details>
   <summary><h3>B. Tata Letak Hot Loop Buck Converter 24 V → 5 V</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Kapasitor keramik input C_in (10 µF + 100 nF) ditempel tepat di antara pin VIN dan PGND IC buck di L1. Mengaplikasikan ilmu Bab 8 pada konverter daya switching nyata.</p>
+  <p><strong>Catatan:</strong> Kapasitor keramik input C_in (10 µF + 100 nF) ditempel tepat di antara pin VIN dan PGND IC buck di L1. Mengaplikasikan ilmu Bab 8 pada konverter daya switching nyata.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3056,7 +3056,7 @@
   <p>Dalam konverter buck, jalur balik berfrekuensi tinggi mengalir tajam di dalam area input (C_in → MOSFET → PGND → C_in), bukan di induktor keluaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Tata Letak Hot Loop Buck Converter 24 V → 5 V</em> sebelum memulai pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em>.</li><li>Terapkan aspek operasional kunci: Induktor daya diletakkan sedekat mungkin ke pin SW dengan area tembaga SW selebar arus namun sesingkat mungkin.</li><li>Pastikan keputusan tetap berada dalam batas desain (Jangan lupa menjaga jalur ground feedback (FB) tetap tenang dan jauh dari medan induktor).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> pada objek <em>Tata Letak Hot Loop Buck Converter 24 V → 5 V</em> dengan fokus: Kapasitor keramik input C_in (10 µF + 100 nF) ditempel tepat di antara pin VIN dan PGND IC buck di L1.</li><li>Laksanakan kendali desain: Induktor daya diletakkan sedekat mungkin ke pin SW dengan area tembaga SW selebar arus namun sesingkat mungkin.</li><li>Jaga kepatuhan terhadap batas desain: Jangan lupa menjaga jalur ground feedback (FB) tetap tenang dan jauh dari medan induktor.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menaruh C_in 100 nF berjarak 1,5 mm dari pin VIN/PGND serta menjatuhkan 6 via ground langsung di samping pad PGND membentuk luas <em>hot loop</em> di bawah 20 mm², sangat menekan ringing dan emisi harmonisa. Latihan: (1) Mengapa node SW tidak boleh dibuat melebar luas ke seluruh sudut papan? [Jawaban: menjadi antena medan listrik pemancar EMI]. (2) Mengapa pin PGND dihubungkan ke L2 memakai beberapa via paralel? [Jawaban: menurunkan induktansi perpindahan dan membuang panas IC].</p>
@@ -3074,7 +3074,7 @@
 
   <details>
   <summary><h3>C. Mengatur Jalur Feedback, Analog, dan Return Via ke L4</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Ambil sinyal feedback tegangan keluaran SETELAH kapasitor output (di titik beban bersih), bukan dari kaki induktor. Menghubungkan aturan Bab 8–10 pada studi kasus 4 lapis.</p>
+  <p><strong>Catatan:</strong> Ambil sinyal feedback tegangan keluaran SETELAH kapasitor output (di titik beban bersih), bukan dari kaki induktor. Menghubungkan aturan Bab 8–10 pada studi kasus 4 lapis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3093,7 +3093,7 @@
   <p>Resistor pembagi FB diletakkan dekat pin IC memastikan jalur yang panjang justru adalah jalur keluaran DC berimpedansi rendah, bukan node input FB berimpedansi tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Mengatur Jalur Feedback, Analog, dan Return Via ke L4</em> sebelum memulai pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em>.</li><li>Terapkan aspek operasional kunci: Letakkan resistor pembagi feedback tepat di samping pin FB IC (menjaga jalur impedansi tinggi FB sangat pendek).</li><li>Pastikan keputusan tetap berada dalam batas desain (Periksa batas isolasi tegangan bila input melebihi 30 V sesuai Tabel 6-1 IPC-2221 (0,60 mm untuk 31–50 V B2)).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> pada objek <em>Mengatur Jalur Feedback, Analog, dan Return Via ke L4</em> dengan fokus: Ambil sinyal feedback tegangan keluaran SETELAH kapasitor output (di titik beban bersih), bukan dari kaki induktor.</li><li>Laksanakan kendali desain: Letakkan resistor pembagi feedback tepat di samping pin FB IC (menjaga jalur impedansi tinggi FB sangat pendek).</li><li>Jaga kepatuhan terhadap batas desain: Periksa batas isolasi tegangan bila input melebihi 30 V sesuai Tabel 6-1 IPC-2221 (0,60 mm untuk 31–50 V B2).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengambil jejak sensing tegangan 5 V tepat dari terminal keluaran melewati L4 di bawah L3 menuju resistor divider di samping pin FB IC buck menghindari error regulasi akibat drop tegangan maupun gangguan medan SW. Latihan: (1) Di mana letak terbaik memasang resistor divider pin FB? [Jawaban: tepat di dekat pin FB IC buck]. (2) Mengapa sensing FB sebaiknya diambil sesudah kapasitor output? [Jawaban: mendapat sinyal tegangan lebih tenang dan akurat sesuai tegangan beban].</p>
@@ -3111,7 +3111,7 @@
 
   <details>
   <summary><h3>D. Manajemen Termal IC Daya dan Via Termal</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Exposed thermal pad di bawah IC QFN/HTSSOP disolder ke area tembaga luas yang terhubung ke L2 GND. Menjamin keandalan jangka panjang selain kelulusan EMI.</p>
+  <p><strong>Catatan:</strong> Exposed thermal pad di bawah IC QFN/HTSSOP disolder ke area tembaga luas yang terhubung ke L2 GND. Menjamin keandalan jangka panjang selain kelulusan EMI.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3123,14 +3123,14 @@
     <li>Pasang larik via termal (thermal via array) berdiameter bor 0,25–0,3 mm dengan jarak pusat ~1,0–1,2 mm tepat di bawah EP.</li>
     <li>Tutup sisi bawah (L4) atau isi resin bila khawatir timah tersedot keluar saat oven reflow (tenting/mask plug sesuai saran fab).</li>
     <li>Tambahkan bidang tembaga tambahan di L1/L4 untuk membuang panas lewat konveksi udara.</li>
-    <li>Sumber: Panduan desain thermal pad IC daya dan IPC-2221 (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: Panduan desain thermal pad IC daya dan IPC-2221 (<a href="https://www.aivon.com/blog/pcb-design/ipc-2221-standard-pcb-design-rules-and-requirements/">Aivon IPC-2221/IPC-2152 Standard Guide</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tembaga 1 oz tipis di atas papan hanya mampu menyebarkan panas terbatas jika tidak diberi 'tiang' via termal vertikal menuju lapisan <em>ground plane</em> dalam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Manajemen Termal IC Daya dan Via Termal</em> sebelum memulai pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em>.</li><li>Terapkan aspek operasional kunci: Pasang larik via termal (thermal via array) berdiameter bor 0,25–0,3 mm dengan jarak pusat ~1,0–1,2 mm tepat di bawah EP.</li><li>Pastikan keputusan tetap berada dalam batas desain (Hitung estimasi disipasi daya IC terlebih dahulu sebelum menentukan luas tembaga pendingin).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> pada objek <em>Manajemen Termal IC Daya dan Via Termal</em> dengan fokus: Exposed thermal pad di bawah IC QFN/HTSSOP disolder ke area tembaga luas yang terhubung ke L2 GND.</li><li>Laksanakan kendali desain: Pasang larik via termal (thermal via array) berdiameter bor 0,25–0,3 mm dengan jarak pusat ~1,0–1,2 mm tepat di bawah EP.</li><li>Jaga kepatuhan terhadap batas desain: Hitung estimasi disipasi daya IC terlebih dahulu sebelum menentukan luas tembaga pendingin.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Regulator 5 V/2 A pada efisiensi 88% membuang panas sekitar 1,36 W; array 9 buah via termal (3×3) ke L2 GND dan bidang tembaga 2 cm² di L4 membantu menjaga suhu junction jauh di bawah batas 125 °C. Latihan: (1) Apa fungsi utama array via termal di bawah exposed pad IC? [Jawaban: menyalurkan panas vertikal ke bidang tembaga lapisan dalam dan bawah]. (2) Risiko perakitan apa yang harus diwaspadai bila menaruh via terbuka tepat di pad pasta solder? [Jawaban: solder wicking (timah tersedot masuk lubang)].</p>
@@ -3148,7 +3148,7 @@
 
   <details>
   <summary><h3>E. Pagar Via Tepi dan Review Akhir Papan 4 Lapis</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Tambahkan via stitching di sekeliling tepi papan setiap 8–10 mm yang mengikat tepi <em>ground plane</em>. Menyiapkan papan siap uji <em>pre-compliance</em> EMI.</p>
+  <p><strong>Catatan:</strong> Tambahkan via stitching di sekeliling tepi papan setiap 8–10 mm yang mengikat tepi <em>ground plane</em>. Menyiapkan papan siap uji <em>pre-compliance</em> EMI.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3160,14 +3160,14 @@
     <li>Periksa apakah seluruh 4 berkas Gerber tembaga (L1, L2, L3, L4) sesuai urutan stackup pabrik.</li>
     <li>Pastikan tidak ada jalur L1/L4 melebihi tepi atau mengganggu <em>clearance</em> ke lubang baut.</li>
     <li>Sertakan label teks nomor revisi, tanggal, dan urutan lapisan di area tepi papan (fab drawing/notes).</li>
-    <li>Sumber: Daftar periksa rilis manufaktur PCB 4 lapis EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Daftar periksa rilis manufaktur PCB 4 lapis EMC (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Catatan urutan lapisan di berkas fab drawing mencegah pabrik salah menukar posisi lapisan dalam L2 dan L3 saat proses laminasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Pagar Via Tepi dan Review Akhir Papan 4 Lapis</em> sebelum memulai pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em>.</li><li>Terapkan aspek operasional kunci: Periksa apakah seluruh 4 berkas Gerber tembaga (L1, L2, L3, L4) sesuai urutan stackup pabrik.</li><li>Pastikan keputusan tetap berada dalam batas desain (Gunakan kode warna kontras pada dokumen fab drawing agar mudah dibaca insinyur CAM pabrik).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pengujian ulang studi kasus <em>hot loop</em>, pemisahan daya switching, dan penjahitan <em>via fence</em> pada objek <em>Pagar Via Tepi dan Review Akhir Papan 4 Lapis</em> dengan fokus: Tambahkan via stitching di sekeliling tepi papan setiap 8–10 mm yang mengikat tepi <em>ground plane</em>.</li><li>Laksanakan kendali desain: Periksa apakah seluruh 4 berkas Gerber tembaga (L1, L2, L3, L4) sesuai urutan stackup pabrik.</li><li>Jaga kepatuhan terhadap batas desain: Gunakan kode warna kontras pada dokumen fab drawing agar mudah dibaca insinyur CAM pabrik.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menaruh angka `1`, `2`, `3`, `4` kecil berurutan di sudut tepi tiap lapisan tembaga memudahkan pemeriksaan visual cepat bahwa urutan tumpukan L1–L2–L3–L4 pada papan jadi sesuai rancangan. Latihan: (1) Apa guna angka penanda kecil 1–2–3–4 di sudut tepi tiap layer tembaga? [Jawaban: memastikan pabrik melaminasi urutan lapisan dalam secara benar]. (2) Seberapa rapat kira-kira jarak <em>via fence</em> tepi papan untuk aplikasi umum? [Jawaban: sekitar 5–10 mm].</p>
@@ -3194,7 +3194,7 @@
 
   <details>
   <summary><h3>A. Checklist Kelistrikan, Skematik, dan Footprint</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Jalankan ERC skematik: 0 error, semua pin daya tersambung, tidak ada input mengambang. Mencegah kegagalan fungsional total saat papan pertama menyala.</p>
+  <p><strong>Catatan:</strong> Jalankan ERC skematik: 0 error, semua pin daya tersambung, tidak ada input mengambang. Mencegah kegagalan fungsional total saat papan pertama menyala.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3213,7 +3213,7 @@
   <p>Kesalahan footprint atau pinout terbalik adalah kesalahan paling mahal karena papan tidak dapat dihidupkan sama sekali tanpa memotong jalur fisik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Checklist Kelistrikan, Skematik, dan Footprint</em> sebelum memulai pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik.</li><li>Terapkan aspek operasional kunci: Cocokkan pinout seluruh IC, transistor, konektor, dan dioda terhadap datasheet produsen.</li><li>Pastikan keputusan tetap berada dalam batas desain (Selalu libatkan rekan kedua (jika ada) untuk meninjau skematik secara segar).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik pada objek <em>Checklist Kelistrikan, Skematik, dan Footprint</em> dengan fokus: Jalankan ERC skematik: 0 error, semua pin daya tersambung, tidak ada input mengambang.</li><li>Laksanakan kendali desain: Cocokkan pinout seluruh IC, transistor, konektor, dan dioda terhadap datasheet produsen.</li><li>Jaga kepatuhan terhadap batas desain: Selalu libatkan rekan kedua (jika ada) untuk meninjau skematik secara segar.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pengecekan silang daftar BOM dengan rating tegangan menemukan kapasitor filter 16 V terpasang pada rel 15 V (margin terlalu tipis); diganti ke 25 V atau 35 V sebelum produksi. Latihan: (1) Berapa margin praktis tegangan kerja kapasitor elektrolit/keramik yang aman? [Jawaban: minimal 1,5–2× tegangan kerja normal]. (2) Langkah fisik cepat memverifikasi konektor USB/jack? [Jawaban: tempelkan komponen asli di atas hasil cetak kertas 1:1].</p>
@@ -3231,7 +3231,7 @@
 
   <details>
   <summary><h3>B. Checklist Lebar Jalur, Arus, dan Jarak Aman IPC-2221</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Cek ulang lebar jalur arus ≥ 0,5 A memakai rumus IPC-2221 (bedakan k luar 0,048 vs k dalam 0,024). Mencegah bahaya terbakar, panas berlebih, dan busur api listrik.</p>
+  <p><strong>Catatan:</strong> Cek ulang lebar jalur arus ≥ 0,5 A memakai rumus IPC-2221 (bedakan k luar 0,048 vs k dalam 0,024). Mencegah bahaya terbakar, panas berlebih, dan busur api listrik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3243,14 +3243,14 @@
     <li>Periksa IR drop pada jalur panjang daya utama serta kecukupan jumlah via daya paralel.</li>
     <li>Cek jarak aman tegangan puncak (khususnya input AC 230 V → puncak 325 V → B2 ≥ 2,50 mm atau lebih sesuai standar produk).</li>
     <li>Pastikan slot isolasi bebas tembaga, <em>silkscreen</em>, atau sekrup penghubung di seluruh lapisan.</li>
-    <li>Sumber: IPC-2221 rumus lebar jalur dan Table 6-1 (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: IPC-2221 rumus lebar jalur dan Table 6-1 (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">IPC-2221B/C §6.2 &amp; Kalkulator Lebar Jalur DigiKey</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tinjauan tegangan puncak dan batas arus tidak boleh disamaratakan; selalu pisahkan Net Class daya dan tegangan tinggi agar DRC membantu pengawasan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Gunakan acuan kuantitatif <code>puncak ≈ 325 V, bukan 230 V RMS]</code> dengan satuan konsisten (mm/mil, A, V, Ω, atau Hz) sesuai kondisi lapisan dan beban terburuk.</li><li>Terapkan aspek operasional kunci: Periksa IR drop pada jalur panjang daya utama serta kecukupan jumlah via daya paralel.</li><li>Pastikan keputusan tetap berada dalam batas desain (Untuk alat medis atau tersambung listrik jala-jala, lanjutkan tinjauan terhadap standar keselamatan resmi terkait).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik berikutnya.</li></ol>
+  <ol><li>Verifikasi setiap kelas jaring (<em>net class</em>) pada pengaturan DRC: lebar jalur minimum/daya, jarak <em>clearance</em> tegangan kerja puncak (contoh tegangan puncak AC 230 V RMS ≈ <code>325 V</code>), dan ukuran lubang via sebelum mengekspor berkas manufaktur.</li><li>Laksanakan kendali desain: Periksa IR drop pada jalur panjang daya utama serta kecukupan jumlah via daya paralel.</li><li>Jaga kepatuhan terhadap batas desain: Untuk alat medis atau tersambung listrik jala-jala, lanjutkan tinjauan terhadap standar keselamatan resmi terkait.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada audit akhir papan 24 V/4 A, ditemukan satu segmen jalur keluar konektor yang menyempit menjadi 0,4 mm sepanjang 6 mm karena menghindari lubang baut — langsung diperlebar menjadi 2,2 mm untuk menghilangkan titik panas. Latihan: (1) Mengapa segmen sempit sepanjang 5 mm pada jalur 4 A tetap berbahaya? [Jawaban: menciptakan bottleneck panas lokal]. (2) Angka berapa yang dipakai di Tabel 6-1 untuk tegangan 230 V AC? [Jawaban: puncak ≈ 325 V, bukan 230 V RMS].</p>
@@ -3268,7 +3268,7 @@
 
   <details>
   <summary><h3>C. Checklist EMI, Ground Plane, dan Decoupling</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: <em>Ground plane</em> kontinu dan bebas dari <em>dead copper</em>/pulau mengambang. Merangkum seluruh kaidah inti Bab 7–14 dalam 5 butir tinjauan cepat.</p>
+  <p><strong>Catatan:</strong> <em>Ground plane</em> kontinu dan bebas dari <em>dead copper</em>/pulau mengambang. Merangkum seluruh kaidah inti Bab 7–14 dalam 5 butir tinjauan cepat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3288,7 +3288,7 @@
   <p>Jika lima butir di atas terpenuhi penuh, peluang papan lolos uji EMI atau mudah di-debug pada percobaan pertama meningkat sangat tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Checklist EMI, Ground Plane, dan Decoupling</em> sebelum memulai pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik.</li><li>Terapkan aspek operasional kunci: Tidak ada sinyal cepat, clock, atau SW node melintasi celah/slot di <em>ground plane</em>.</li><li>Pastikan keputusan tetap berada dalam batas desain (Tidak menggantikan kebutuhan uji fisik di laboratorium bagi produk komersial bersertifikat).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik pada objek <em>Checklist EMI, Ground Plane, dan Decoupling</em> dengan fokus: <em>Ground plane</em> kontinu dan bebas dari <em>dead copper</em>/pulau mengambang.</li><li>Laksanakan kendali desain: Tidak ada sinyal cepat, clock, atau SW node melintasi celah/slot di <em>ground plane</em>.</li><li>Jaga kepatuhan terhadap batas desain: Tidak menggantikan kebutuhan uji fisik di laboratorium bagi produk komersial bersertifikat.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Review 10 menit menangkap dua jalur PWM motor memotong celah tanah di bawah MCU dan satu kapasitor <em>decoupling</em> tertinggal di sisi bawah tanpa via ground — diperbaiki seketika sebelum pemesanan. Latihan: (1) Sebutkan 2 tanda bahaya EMI paling mudah dilihat di tampilan 2-layer? [Jawaban: sinyal melintasi celah <em>ground plane</em> dan kapasitor decoupling jauh dari IC]. (2) Mengapa semua filter port luar diletakkan di tepi konektor? [Jawaban: menghalau noise keluar/masuk sebelum menyebar ke papan].</p>
@@ -3306,7 +3306,7 @@
 
   <details>
   <summary><h3>D. Checklist DFM, Silkscreen, dan Kelengkapan Berkas Manufaktur</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Cek DRC 0 error, <em>solder mask</em> dam cukup di antara kaki IC rapat, tidak ada <em>silkscreen</em> menimpa pad terbuka. Mencegah penundaan produksi akibat kesalahan teknis ekspor file.</p>
+  <p><strong>Catatan:</strong> Cek DRC 0 error, <em>solder mask</em> dam cukup di antara kaki IC rapat, tidak ada <em>silkscreen</em> menimpa pad terbuka. Mencegah penundaan produksi akibat kesalahan teknis ekspor file.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3325,7 +3325,7 @@
   <p>Satu engineering query dari pabrik PCB akibat celah outline terbuka atau format bor hilang dapat menunda pengiriman hingga berhari-hari.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Checklist DFM, Silkscreen, dan Kelengkapan Berkas Manufaktur</em> sebelum memulai pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik.</li><li>Terapkan aspek operasional kunci: Buka seluruh file Gerber + Excellon drill file di Gerber viewer terpisah.</li><li>Pastikan keputusan tetap berada dalam batas desain (Periksa konvensi ekstensi file yang diminta pabrik pilihan Anda (beberapa fab memakai `).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik pada objek <em>Checklist DFM, Silkscreen, dan Kelengkapan Berkas Manufaktur</em> dengan fokus: Cek DRC 0 error, <em>solder mask</em> dam cukup di antara kaki IC rapat, tidak ada <em>silkscreen</em> menimpa pad terbuka.</li><li>Laksanakan kendali desain: Buka seluruh file Gerber + Excellon drill file di Gerber viewer terpisah.</li><li>Jaga kepatuhan terhadap batas desain: Periksa konvensi ekstensi file yang diminta pabrik pilihan Anda (beberapa fab memakai `.GBR`, yang lain `.GTL/.GBL`).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Paket ZIP `PapanKontrol_v1.0_Gerber.zip` berisi tepat 8 berkas (GTL, GBL, GTS, GBS, GTO, GBO, GKO, DRL) yang semuanya sudah dibuka dan diverifikasi sejajar di viewer independen. Latihan: (1) Mengapa sebaiknya menyertakan kode MPN pada file BOM perakitan? [Jawaban: menghindari salah pasang varian komponen berbeda spesifikasi/pinout]. (2) Apa akibat <em>silkscreen</em> melintasi pad SMD? [Jawaban: mengganggu daya rekat timah solder].</p>
@@ -3343,7 +3343,7 @@
 
   <details>
   <summary><h3>E. Ringkasan Metrik Evaluasi Kualitas Desain PCB</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Ukur metrik desain: jumlah pelanggaran DRC (target: 0), jumlah via total, dan panjang rata-rata jalur kritis. Memberi penutup terukur bagi proses review Bab 17.</p>
+  <p><strong>Catatan:</strong> Ukur metrik desain: jumlah pelanggaran DRC (target: 0), jumlah via total, dan panjang rata-rata jalur kritis. Memberi penutup terukur bagi proses review Bab 17.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3355,14 +3355,14 @@
     <li>Lacak persentase keutuhan <em>ground plane</em> (ideal mendekati 100% di L2 papan 4 lapis).</li>
     <li>Dokumentasikan jarak maksimum kapasitor <em>decoupling</em> ke pin VDD IC (target: &lt;3–5 mm).</li>
     <li>Simpan catatan hasil uji suhu/ripple/EMI prototipe untuk jadi pembanding di revisi berikutnya.</li>
-    <li>Sumber: Praktik peningkatan berkelanjutan rekayasa perangkat keras (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLTY512 Grounding in Mixed-Signal Systems</a>).</li>
+    <li>Sumber: Praktik peningkatan berkelanjutan rekayasa perangkat keras (<a href="https://www.ti.com/lit/pdf/slyt512">TI SLYT512 Grounding in Mixed-Signal Systems</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Metrik numerik membantu tim menghindari perdebatan selera pribadi saat menilai apakah tata letak baru benar-benar lebih baik dari tata letak lama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Ringkasan Metrik Evaluasi Kualitas Desain PCB</em> sebelum memulai pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik.</li><li>Terapkan aspek operasional kunci: Lacak persentase keutuhan <em>ground plane</em> (ideal mendekati 100% di L2 papan 4 lapis).</li><li>Pastikan keputusan tetap berada dalam batas desain (Jangan mengejar pengurangan jumlah via berlebihan bila justru mengorbankan return via atau stitching ground).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik berikutnya.</li></ol>
+  <ol><li>Terapkan langkah pemeriksaan akhir DRC/ERC, kelengkapan Gerber/Excellon/BOM, dan ulasan DFM pabrik pada objek <em>Ringkasan Metrik Evaluasi Kualitas Desain PCB</em> dengan fokus: Ukur metrik desain: jumlah pelanggaran DRC (target: 0), jumlah via total, dan panjang rata-rata jalur kritis.</li><li>Laksanakan kendali desain: Lacak persentase keutuhan <em>ground plane</em> (ideal mendekati 100% di L2 papan 4 lapis).</li><li>Jaga kepatuhan terhadap batas desain: Jangan mengejar pengurangan jumlah via berlebihan bila justru mengorbankan return via atau stitching ground.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Revisi v1.1 memangkas jarak <em>decoupling</em> terjauh dari 11 mm ke 2,8 mm, menurunkan jumlah slot crossing dari 3 ke 0, dan mengurangi jumlah via 18%. Latihan: (1) Sebutkan 3 metrik sederhana yang bisa dibandingkan antara dua revisi layout [Jawaban: jarak decoupling terjauh, jumlah slot crossing ground, dan jumlah error DRC/via]. (2) Mengapa mencatat hasil pengujian v1.0 sangat penting? [Jawaban: menjadi tolok ukur objektif perbaikan revisi v1.1].</p>
@@ -3389,7 +3389,7 @@
 
   <details>
   <summary><h3>A. Inspeksi Visual dan Uji Hubung Singkat Sebelum Diberi Daya</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Periksa visual di bawah kaca pembesar/mikroskop: jembatan timah antar kaki IC, polaritas dioda/kapasitor, dan tanda pin 1. Menjadi prosedur keselamatan wajib sebelum menyalakan PCB baru.</p>
+  <p><strong>Catatan:</strong> Periksa visual di bawah kaca pembesar/mikroskop: jembatan timah antar kaki IC, polaritas dioda/kapasitor, dan tanda pin 1. Menjadi prosedur keselamatan wajib sebelum menyalakan PCB baru.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3408,7 +3408,7 @@
   <p>Memeriksa hubung singkat dengan ohmmeter selama 60 detik dapat menyelamatkan seluruh IC mahal dari terbakar seketika pada detik pertama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Inspeksi Visual dan Uji Hubung Singkat Sebelum Diberi Daya</em> sebelum memulai penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan.</li><li>Terapkan aspek operasional kunci: Ukur resistansi antara setiap rel daya (VCC/3,3 V/5 V/12 V) terhadap GND memakai multimeter mode ohm/kontinuitas.</li><li>Pastikan keputusan tetap berada dalam batas desain (Beberapa rel inti prosesor berdaya besar memiliki resistansi alami sangat rendah (beberapa ohm), jadi bandingkan terhadap catatan datasheet).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan pada objek <em>Inspeksi Visual dan Uji Hubung Singkat Sebelum Diberi Daya</em> dengan fokus: Periksa visual di bawah kaca pembesar/mikroskop: jembatan timah antar kaki IC, polaritas dioda/kapasitor, dan tanda pin 1.</li><li>Laksanakan kendali desain: Ukur resistansi antara setiap rel daya (VCC/3,3 V/5 V/12 V) terhadap GND memakai multimeter mode ohm/kontinuitas.</li><li>Jaga kepatuhan terhadap batas desain: Beberapa rel inti prosesor berdaya besar memiliki resistansi alami sangat rendah (beberapa ohm), jadi bandingkan terhadap catatan datasheet.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebelum memberi daya 24 V pada prototipe baru, ohmmeter menunjukkan 0,4 Ω antara rel 3,3 V dan GND; inspeksi cepat menemukan satu jembatan timah kecil di kaki 11–12 MCU yang langsung dibersihkan dalam 30 detik. Latihan: (1) Apa arti pembacaan ohmmeter yang sempat rendah lalu merangkak naik saat mengukur rel daya ke GND? [Jawaban: proses pengisian kapasitor bulk/<em>decoupling</em> — normal bukan hubung singkat]. (2) Komponen apa yang paling wajib diperiksa arahnya sebelum power-on? [Jawaban: IC pin 1, dioda, dan kapasitor elektrolit/tantalum].</p>
@@ -3426,7 +3426,7 @@
 
   <details>
   <summary><h3>B. Penyalaan Pertama Menggunakan Power Supply Pembatas Arus</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Atur tegangan sesuai desain, lalu setel pembatas arus (current limit) rendah sedikit di atas arus diam perkiraan (mis. 50–150 mA). Melengkapi langkah aman subbab A saat arus mulai mengalir.</p>
+  <p><strong>Catatan:</strong> Atur tegangan sesuai desain, lalu setel pembatas arus (current limit) rendah sedikit di atas arus diam perkiraan (mis. 50–150 mA). Melengkapi langkah aman subbab A saat arus mulai mengalir.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3438,14 +3438,14 @@
     <li>Nyalakan daya sambil memantau arus: bila langsung mentok di batas arus dan tegangan drop, segera matikan dan cari sumber panas.</li>
     <li>Periksa tegangan semua rel daya (12 V, 5 V, 3,3 V, VREF) satu per satu dan ukur ripple kasar dengan osiloskop.</li>
     <li>Raba singkat atau pindai dengan kamera termal apakah ada komponen panas tidak wajar.</li>
-    <li>Sumber: Praktik aman bring-up papan elektronika (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">IPC-2221B/C §6.2 &amp; Kalkulator Lebar Jalur DigiKey</a>).</li>
+    <li>Sumber: Praktik aman bring-up papan elektronika (<a href="https://www.aivon.com/blog/pcb-design/ipc-2221-standard-pcb-design-rules-and-requirements/">Aivon IPC-2221/IPC-2152 Standard Guide</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pembatas arus bekerja sebagai sekering elektronik cepat yang mencegah jalur tembaga terbakar atau IC meletup saat ada cacat perakitan tak terduga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Penyalaan Pertama Menggunakan Power Supply Pembatas Arus</em> sebelum memulai penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan.</li><li>Terapkan aspek operasional kunci: Nyalakan daya sambil memantau arus: bila langsung mentok di batas arus dan tegangan drop, segera matikan dan cari sumber panas.</li><li>Pastikan keputusan tetap berada dalam batas desain (Naikkan batas arus bertahap saat mulai menguji beban penuh seperti motor atau pemancar radio).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan pada objek <em>Penyalaan Pertama Menggunakan Power Supply Pembatas Arus</em> dengan fokus: Atur tegangan sesuai desain, lalu setel pembatas arus (current limit) rendah sedikit di atas arus diam perkiraan (mis. 50–150 mA).</li><li>Laksanakan kendali desain: Nyalakan daya sambil memantau arus: bila langsung mentok di batas arus dan tegangan drop, segera matikan dan cari sumber panas.</li><li>Jaga kepatuhan terhadap batas desain: Naikkan batas arus bertahap saat mulai menguji beban penuh seperti motor atau pemancar radio.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat papan dinyalakan di 5 V dengan batas 100 mA, arus tertahan di 100 mA dan tegangan turun ke 1,2 V; kamera termal langsung menyorot satu kapasitor tantalum yang terpasang terbalik. Latihan: (1) Mengapa tidak disarankan langsung memakai baterai Li-Ion penuh untuk uji pertama? [Jawaban: baterai mampu memasok arus hubung singkat puluhan ampere seketika]. (2) Apa tanda positif saat uji tegangan rel daya pertama? [Jawaban: arus diam sesuai perkiraan dan seluruh tegangan rel stabil pada nilai nominalnya].</p>
@@ -3463,7 +3463,7 @@
 
   <details>
   <summary><h3>C. Teknik Modifikasi Darurat: Potong Jalur dan Bodge Wire</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Potong jalur salah dengan pisau presisi tajam, lalu pastikan terputus total dengan ohmmeter. Menghemat waktu agar pengujian fungsional tetap berjalan sebelum mencetak revisi baru.</p>
+  <p><strong>Catatan:</strong> Potong jalur salah dengan pisau presisi tajam, lalu pastikan terputus total dengan ohmmeter. Menghemat waktu agar pengujian fungsional tetap berjalan sebelum mencetak revisi baru.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3482,7 +3482,7 @@
   <p><em>Bodge wire</em> yang rapi memungkinkan pengujian fitur perangkat lunak dan sertifikasi awal terus maju sambil menunggu pabrik mencetak PCB revisi berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Teknik Modifikasi Darurat: Potong Jalur dan Bodge Wire</em> sebelum memulai penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan.</li><li>Terapkan aspek operasional kunci: Gunakan kawat enamel tipis (30–34 AWG) untuk menjembatani koneksi baru (<em>bodge wire</em>) dengan rute sependek mungkin.</li><li>Pastikan keputusan tetap berada dalam batas desain (Modifikasi <em>bodge wire</em> panjang tidak disarankan dipakai untuk jalur clock berkecepatan tinggi atau arus daya besar tanpa penguatan khusus).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan pada objek <em>Teknik Modifikasi Darurat: Potong Jalur dan Bodge Wire</em> dengan fokus: Potong jalur salah dengan pisau presisi tajam, lalu pastikan terputus total dengan ohmmeter.</li><li>Laksanakan kendali desain: Gunakan kawat enamel tipis (30–34 AWG) untuk menjembatani koneksi baru (<em>bodge wire</em>) dengan rute sependek mungkin.</li><li>Jaga kepatuhan terhadap batas desain: Modifikasi <em>bodge wire</em> panjang tidak disarankan dipakai untuk jalur clock berkecepatan tinggi atau arus daya besar tanpa penguatan khusus.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pin TX dan RX konektor UART tidak sengaja tertukar; dua sayatan kecil diikuti dua kawat enamel 30 AWG sepanjang 8 mm yang direkatkan pita kapton memungkinkan firmware langsung diuji penuh hari itu juga. Latihan: (1) Jenis pita apa yang cocok menahan <em>bodge wire</em> agar tidak lepas atau tergores? [Jawaban: pita kapton tahan panas]. (2) Langkah wajib setelah memotong jalur tembaga dengan pisau? [Jawaban: verifikasi terputus total memakai ohmmeter].</p>
@@ -3500,7 +3500,7 @@
 
   <details>
   <summary><h3>D. Mengelola Log Bug Perangkat Keras dan Rencana Revisi</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Kelompokkan temuan: Kritis (mengganggu fungsi/keselamatan/EMI), Penting (mempermudah perakitan/suhu), Kosmetik (<em>silkscreen</em>). Menjamin tidak ada satu pun masalah v1.0 yang terlewat saat mendesain v1.1.</p>
+  <p><strong>Catatan:</strong> Kelompokkan temuan: Kritis (mengganggu fungsi/keselamatan/EMI), Penting (mempermudah perakitan/suhu), Kosmetik (<em>silkscreen</em>). Menjamin tidak ada satu pun masalah v1.0 yang terlewat saat mendesain v1.1.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3512,14 +3512,14 @@
     <li>Tautkan setiap item log dengan foto bukti, lokasi komponen (mis. R12, U3), dan solusi pasti.</li>
     <li>Perbarui skematik terlebih dahulu, baru sinkronkan ke PCB (hindari mengubah layout diam-diam tanpa mengubah skematik).</li>
     <li>Naikkan nomor versi revisi (v1.0 → v1.1) di nama file maupun teks tembaga/<em>silkscreen</em> papan.</li>
-    <li>Sumber: Manajemen konfigurasi siklus hidup produk perangkat keras (<a href="https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width">IPC-2221B/C §6.2 &amp; Kalkulator Lebar Jalur DigiKey</a>).</li>
+    <li>Sumber: Manajemen konfigurasi siklus hidup produk perangkat keras (<a href="https://docs.kicad.org/9.0/en/getting_started_in_kicad/getting_started_in_kicad.html">Getting Started in KiCad 9.0</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menjaga skematik dan PCB selalu sinkron (forward/backward annotation) mencegah kesalahan lama muncul kembali di proyek turunan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Mengelola Log Bug Perangkat Keras dan Rencana Revisi</em> sebelum memulai penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan.</li><li>Terapkan aspek operasional kunci: Tautkan setiap item log dengan foto bukti, lokasi komponen (mis. R12, U3), dan solusi pasti.</li><li>Pastikan keputusan tetap berada dalam batas desain (Tunggu seluruh pengujian utama v1).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan pada objek <em>Mengelola Log Bug Perangkat Keras dan Rencana Revisi</em> dengan fokus: Kelompokkan temuan: Kritis (mengganggu fungsi/keselamatan/EMI), Penting (mempermudah perakitan/suhu), Kosmetik (<em>silkscreen</em>).</li><li>Laksanakan kendali desain: Tautkan setiap item log dengan foto bukti, lokasi komponen (mis. R12, U3), dan solusi pasti.</li><li>Jaga kepatuhan terhadap batas desain: Tunggu seluruh pengujian utama v1.0 selesai sebelum memesan papan v1.1 agar tidak keluar biaya kirim berulang.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Dari 9 temuan di v1.0 (2 kritis seperti pertukaran pin TX/RX dan filter input EMI, 4 penting, 3 kosmetik), seluruh 9 item diselesaikan sekaligus dalam satu siklus revisi v1.1 agar hemat biaya pemesanan ulang. Latihan: (1) Mengapa tidak boleh mengubah koneksi di layout PCB tanpa memperbarui skematik? [Jawaban: menyebabkan ketidaksinkronan dan memunculkan bug baru pada update berikutnya]. (2) Di mana saja nomor versi revisi sebaiknya diperbarui? [Jawaban: nama file proyek/Gerber, skematik, dan teks <em>silkscreen</em> pada PCB].</p>
@@ -3537,7 +3537,7 @@
 
   <details>
   <summary><h3>E. Menuju Produksi Massal dan Jembatan ke Topik Lanjutan</h3></summary>
-  <p><strong>Catatan:</strong> Sorotan teknis: Rangkuman perjalanan belajar: stackup & DFM → lebar jalur & <em>clearance</em> IPC-2221 → <em>ground plane</em> & arus balik → <em>decoupling</em> → EMI/EMC → bring-up. Menjadi penutup komprehensif Buku 35 sesuai Batas Cakupan awal.</p>
+  <p><strong>Catatan:</strong> Rangkuman perjalanan belajar: stackup & DFM → lebar jalur & <em>clearance</em> IPC-2221 → <em>ground plane</em> & arus balik → <em>decoupling</em> → EMI/EMC → bring-up. Menjadi penutup komprehensif Buku 35 sesuai Batas Cakupan awal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
@@ -3549,14 +3549,14 @@
     <li>Langkah menuju produksi massal: pembuatan panelisasi V-score/mouse-bites, test jig pogo-pin, dan dokumen inspeksi QA.</li>
     <li>Batas lanjutan: saat desain mulai melewati 100 MHz (DDR, PCIe, USB 3.x, RF GHz), gunakan simulasi impedansi terkendali dan field solver 3D.</li>
     <li>Rujukan lanjutan: Buku 27 (Simulasi PCB, rumpun Simulasi Rangkaian dan Komputasi Elektromagnetik).</li>
-    <li>Sumber: IPC-2221, FCC Part 15 Subpart B, dan praktik manufaktur skala produksi (<a href="https://indipcb.com/blog/ipc-2221-clearance-spacing">IPC-2221B/C Tabel 6-1 <em>Clearance</em> &amp; Spacing (IndiPCB)</a>).</li>
+    <li>Sumber: IPC-2221, FCC Part 15 Subpart B, dan praktik manufaktur skala produksi (<a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-A/part-15/subpart-B">FCC 47 CFR Part 15 Subpart B (§15.107 &amp; §15.109)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Desain PCB yang baik menyatukan logika rangkaian, fisika medan elektromagnetik, dan kenyamanan manufaktur ke dalam satu papan yang tenang, dingin, dan andal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li>Kunci parameter masukan utama untuk <em>Menuju Produksi Massal dan Jembatan ke Topik Lanjutan</em> sebelum memulai penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan.</li><li>Terapkan aspek operasional kunci: Langkah menuju produksi massal: pembuatan panelisasi V-score/mouse-bites, test jig pogo-pin, dan dokumen inspeksi QA.</li><li>Pastikan keputusan tetap berada dalam batas desain (Topik simulasi full-wave 3D dan <em>high-speed</em> &gt;100 MHz dibahas mendalam pada Buku 27).</li><li>Validasi hasil dengan kasus kerja pada bagian Contoh &amp; latihan sebelum melanjutkan ke tahap penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan berikutnya.</li></ol>
+  <ol><li>Terapkan langkah penerapan daftar periksa pra-fabrikasi dan koreksi akhir berdasarkan log revisi papan pada objek <em>Menuju Produksi Massal dan Jembatan ke Topik Lanjutan</em> dengan fokus: Rangkuman perjalanan belajar: stackup & DFM → lebar jalur & <em>clearance</em> IPC-2221 → <em>ground plane</em> & arus balik → <em>decoupling</em> → EMI/EMC → bring-up.</li><li>Laksanakan kendali desain: Langkah menuju produksi massal: pembuatan panelisasi V-score/mouse-bites, test jig pogo-pin, dan dokumen inspeksi QA.</li><li>Jaga kepatuhan terhadap batas desain: Topik simulasi full-wave 3D dan <em>high-speed</em> &gt;100 MHz dibahas mendalam pada Buku 27.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan yang lolos seluruh prinsip buku ini pada versi v1.1 siap dipanelisasi 4×4 untuk perakitan SMT otomatis tanpa perlu mengubah jalur inti daya maupun tata letak EMI-nya. Latihan: (1) Sebutkan 2 kebutuhan tambahan saat beralih dari prototipe tunggal ke produksi massal ratusan unit [Jawaban: panelisasi papan dan test fixture/pogo-pin pengujian]. (2) Ke buku mana pembaca sebaiknya melangkah bila mulai merancang sinyal di atas 100 MHz? [Jawaban: Buku 27 Simulasi PCB].</p>
