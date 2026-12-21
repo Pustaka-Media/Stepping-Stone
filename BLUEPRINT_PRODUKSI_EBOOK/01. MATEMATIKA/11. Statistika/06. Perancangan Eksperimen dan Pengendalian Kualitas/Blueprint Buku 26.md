@@ -2,4397 +2,1368 @@
 
 <h2>Daftar Bab Buku 26</h2>
 
-<p><strong>Batas Cakupan:</strong> ANOVA dua faktor, efek utama, interaksi, dan rancangan ganjil-lengkap secara ringkas. ANOVA satu arah menjadi milik Buku 25, prinsip perancangan menjadi milik Buku 24, rancangan tingkat lanjut tidak dibahas di sini.</p>
+<p><strong>Batas Cakupan:</strong> ANOVA dua faktor, efek utama, efek interaksi, grafik profil, tabel ANOVA seimbang, uji F, dan tindak lanjut efek sederhana secara ringkas. ANOVA satu arah menjadi milik Buku 25, prinsip dasar perancangan menjadi milik Buku 24, dan rancangan tingkat lanjut (pecahan, permukaan respons) tidak dibahas di sini.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan ANOVA dua faktor</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui dua faktor diuji sekaligus; Contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan ANOVA dua faktor sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memperkenalkan rancangan faktorial dua faktor untuk menguji dua peubah bebas sekaligus beserta interaksinya.</p>
 
   <details>
-  <summary><h3>A. Dua faktor diuji sekaligus</h3></summary>
-
+  <summary><h3>A. Keunggulan faktorial dibanding uji satu-per-satu</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua faktor diuji sekaligus secara tepat dalam rangkaian gagasan ANOVA dua faktor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dua faktor diuji sekaligus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua faktor diuji sekaligus dalam gagasan ANOVA dua faktor</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dua faktor diuji sekaligus sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (dua faktor diuji sekaligus) diurai lebih dulu, sebab kekeliruan pada gagasan ANOVA dua faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dua faktor diuji sekaligus diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dua faktor diuji sekaligus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dua faktor diuji sekaligus dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada dua faktor diuji sekaligus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dua faktor diuji sekaligus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dua faktor diuji sekaligus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan ANOVA dua faktor. Ruang subbab berikutnya ("Contoh dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua faktor diuji sekaligus meletakkan bekal bagi seluruh rangkaian gagasan ANOVA dua faktor. Ke depan, hasilnya diteruskan ke "Contoh dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dua faktor diuji sekaligus sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan keunggulan faktorial dibanding uji satu-per-satu dalam konteks gagasan anova dua faktor secara sahih (unit 1.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip keunggulan faktorial dibanding uji satu-per-satu pada gagasan anova dua faktor dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi keunggulan faktorial dibanding uji satu-per-satu dalam gagasan anova dua faktor membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Montgomery, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja keunggulan faktorial dibanding uji satu-per-satu: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1.1: Rancangan 2×2 menguji suhu dan lama proses serentak sehingga efek sinergi langsung terlihat tanpa menambah dua eksperimen terpisah. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Fokus keunggulan faktorial dibanding uji satu-per-satu terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan keunggulan faktorial dibanding uji satu-per-satu menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik keunggulan faktorial dibanding uji satu-per-satu, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh dua faktor</h3></summary>
-
+  <summary><h3>B. Struktur data sel Y_ijk dalam rancangan seimbang</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian gagasan ANOVA dua faktor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua faktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam gagasan ANOVA dua faktor</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua faktor dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — contoh dua faktor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan ANOVA dua faktor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua faktor bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan ANOVA dua faktor diambil kasus yang memuat contoh dua faktor, lalu contoh dua faktor dikerjakan mengikuti pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan ANOVA dua faktor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua faktor diuji sekaligus") dan subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua faktor diuji sekaligus" sebagai bekal masuk; tanpa bekal itu, contoh dua faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan gagasan ANOVA dua faktor dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh dua faktor, kekeliruan khas pembaca adalah tertukar antara contoh dua faktor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan struktur data sel y_ijk dalam rancangan seimbang dalam konteks gagasan anova dua faktor secara sahih (unit 1.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip struktur data sel y_ijk dalam rancangan seimbang pada gagasan anova dua faktor dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi struktur data sel y_ijk dalam rancangan seimbang mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada gagasan anova dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja struktur data sel y_ijk dalam rancangan seimbang: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1.2: Dua suhu (a = 2), dua waktu (b = 2), dan tiga ulangan per sel (n = 3) menghasilkan total N = 12 pengamatan. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Fokus struktur data sel y_ijk dalam rancangan seimbang terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Konsep struktur data sel y_ijk dalam rancangan seimbang memperkuat materi Bab 1 dan langsung dipakai sebagai pijakan pengerjaan Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada struktur data sel y_ijk dalam rancangan seimbang: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>C. Model linear efek tetap dua faktor</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian gagasan ANOVA dua faktor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa efek interaksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam gagasan ANOVA dua faktor</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa efek interaksi, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (memeriksa efek interaksi) diurai lebih dulu, sebab kekeliruan pada gagasan ANOVA dua faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa efek interaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa efek interaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan ANOVA dua faktor yang memuat memeriksa efek interaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada memeriksa efek interaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa efek interaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa efek interaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan ANOVA dua faktor. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan model linear efek tetap dua faktor dalam konteks gagasan anova dua faktor secara sahih (unit 1.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip model linear efek tetap dua faktor pada gagasan anova dua faktor dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi model linear efek tetap dua faktor dalam gagasan anova dua faktor membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Moore et al., 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca model linear efek tetap dua faktor: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan gagasan anova dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1.3: Tulis Y_ijk = μ + α_i + β_j + (αβ)_ij + ε_ijk dengan galat ε_ijk berdistribusi normal homogen bebas. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik model linear efek tetap dua faktor menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Temuan model linear efek tetap dua faktor memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada model linear efek tetap dua faktor: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>D. Tiga hipotesis nol yang diuji bersamaan</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian gagasan ANOVA dua faktor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan pola sel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam gagasan ANOVA dua faktor</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan pola sel, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (menyimpulkan pola sel) diurai lebih dulu, sebab kekeliruan pada gagasan ANOVA dua faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan pola sel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan pola sel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan ANOVA dua faktor yang memuat menyimpulkan pola sel: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada menyimpulkan pola sel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan pola sel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan pola sel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan ANOVA dua faktor. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji tiga hipotesis nol yang diuji bersamaan dalam konteks gagasan anova dua faktor secara sahih (unit 1.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjabarkan prinsip tiga hipotesis nol yang diuji bersamaan pada gagasan anova dua faktor dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis tiga hipotesis nol yang diuji bersamaan menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada gagasan anova dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur tiga hipotesis nol yang diuji bersamaan: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat gagasan anova dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1.4: Uji H₀ untuk efek utama A (semua α_i = 0), efek utama B (semua β_j = 0), dan interaksi AB (semua (αβ)_ij = 0). (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik tiga hipotesis nol yang diuji bersamaan menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Hasil pada tiga hipotesis nol yang diuji bersamaan membantu membedah kesalahan umum faktorial (Bab 12) serta soal latihan Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada tiga hipotesis nol yang diuji bersamaan: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Mengapa replikasi sel mutlak diperlukan</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian gagasan ANOVA dua faktor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun dua faktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam gagasan ANOVA dua faktor</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun dua faktor, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (latihan menyusun dua faktor) diurai lebih dulu, sebab kekeliruan pada gagasan ANOVA dua faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun dua faktor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun dua faktor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan ANOVA dua faktor yang memuat latihan menyusun dua faktor: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada latihan menyusun dua faktor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun dua faktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun dua faktor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan ANOVA dua faktor. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun dua faktor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metode momen lawan MLE maksimumkan L(theta) via log L); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan mengapa replikasi sel mutlak diperlukan dalam konteks gagasan anova dua faktor secara sahih (unit 1.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mengapa replikasi sel mutlak diperlukan pada gagasan anova dua faktor dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja mengapa replikasi sel mutlak diperlukan menekankan pemisahan efek marjinal dan efek sederhana dalam konteks gagasan anova dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung mengapa replikasi sel mutlak diperlukan: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai gagasan anova dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1.5: Dengan n = 1 ulangan per sel, derajat kebebasan galat menjadi nol sehingga interaksi tak terpisah dari galat acak. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat mengapa replikasi sel mutlak diperlukan dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Temuan mengapa replikasi sel mutlak diperlukan memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik mengapa replikasi sel mutlak diperlukan, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>F. Peta pembacaan keluaran ANOVA dua faktor</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian gagasan ANOVA dua faktor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa interaksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam gagasan ANOVA dua faktor</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa interaksi, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan ANOVA dua faktor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa interaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa interaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan ANOVA dua faktor yang memuat memeriksa interaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada memeriksa interaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa interaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa interaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan ANOVA dua faktor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan ANOVA dua faktor untuk dipakai pada bab berikutnya, "Efek utama". Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji peta pembacaan keluaran anova dua faktor dalam konteks gagasan anova dua faktor secara sahih (unit 1.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip peta pembacaan keluaran anova dua faktor pada gagasan anova dua faktor dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja peta pembacaan keluaran anova dua faktor menekankan pemisahan efek marjinal dan efek sederhana dalam konteks gagasan anova dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang peta pembacaan keluaran anova dua faktor: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam gagasan anova dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 1.6: Selalu periksa baris interaksi AB terlebih dahulu sebelum menafsirkan efek utama A atau B. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik peta pembacaan keluaran anova dua faktor menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Temuan peta pembacaan keluaran anova dua faktor memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di peta pembacaan keluaran anova dua faktor.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Efek utama</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan efek utama sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menjelaskan arti dan perhitungan rata-rata marjinal bagi masing-masing faktor A dan B.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Pengertian rata-rata marjinal faktor A</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian efek utama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua faktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam efek utama</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua faktor dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — contoh dua faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam efek utama. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua faktor bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi efek utama diambil kasus yang memuat contoh dua faktor, lalu contoh dua faktor dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam efek utama. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian efek utama. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan efek utama dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan pengertian rata-rata marjinal faktor a dalam konteks efek utama secara sahih (unit 2.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjabarkan prinsip pengertian rata-rata marjinal faktor a pada efek utama dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja pengertian rata-rata marjinal faktor a menekankan pemisahan efek marjinal dan efek sederhana dalam konteks efek utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca pengertian rata-rata marjinal faktor a: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan efek utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 2.1: Pada studi suhu × waktu, rata-rata marjinal suhu rendah 76.0 dan suhu tinggi 86.0 menghasilkan efek utama A = +10.0. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian pengertian rata-rata marjinal faktor a memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Hasil pada pengertian rata-rata marjinal faktor a membantu membedah kesalahan umum faktorial (Bab 12) serta soal latihan Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di pengertian rata-rata marjinal faktor a adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Pengertian rata-rata marjinal faktor B</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian efek utama. Pada akhir subbab, pembaca sanggup membedakan memeriksa efek interaksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam efek utama.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam efek utama</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa efek interaksi dipahami mengikuti pakem cabang Statistika — penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — memeriksa efek interaksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di efek utama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa efek interaksi bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa efek interaksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi efek utama diambil kasus yang memuat memeriksa efek interaksi, lalu memeriksa efek interaksi dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa efek interaksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa efek interaksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam efek utama. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan efek utama dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa efek interaksi, kekeliruan khas pembaca adalah tertukar antara memeriksa efek interaksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi pengertian rata-rata marjinal faktor b dalam konteks efek utama secara sahih (unit 2.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian memperkuat prinsip pengertian rata-rata marjinal faktor b pada efek utama dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis pengertian rata-rata marjinal faktor b menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada efek utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang pengertian rata-rata marjinal faktor b: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam efek utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 2.2: Rata-rata marjinal waktu singkat 74.0 dan waktu lama 88.0 menghasilkan efek utama B = +14.0. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan pengertian rata-rata marjinal faktor b tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan pengertian rata-rata marjinal faktor b menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di pengertian rata-rata marjinal faktor b adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Mengukur perubahan rata-rata ketika interaksi nol</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian efek utama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan pola sel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam efek utama</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan pola sel dipahami mengikuti pakem cabang Statistika — sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan pola sel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di efek utama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan pola sel bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan pola sel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi efek utama diambil kasus yang memuat menyimpulkan pola sel, lalu menyimpulkan pola sel dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan pola sel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan pola sel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam efek utama. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan efek utama dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan mengukur perubahan rata-rata ketika interaksi nol dalam konteks efek utama secara sahih (unit 2.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip mengukur perubahan rata-rata ketika interaksi nol pada efek utama dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis mengukur perubahan rata-rata ketika interaksi nol menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada efek utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur mengukur perubahan rata-rata ketika interaksi nol: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat efek utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 2.3: Bila dua garis profil sejajar sempurna, efek utama A mencerminkan kenaikan seragam di setiap taraf B. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Fokus mengukur perubahan rata-rata ketika interaksi nol terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Temuan mengukur perubahan rata-rata ketika interaksi nol memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di mengukur perubahan rata-rata ketika interaksi nol.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Kapan efek utama menyesatkan untuk dilaporkan sendiri</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian efek utama. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat sel rata-rata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam efek utama</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sel rata-rata, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — mencatat sel rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di efek utama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sel rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sel rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang efek utama yang memuat mencatat sel rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada mencatat sel rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sel rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sel rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam efek utama. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan kapan efek utama menyesatkan untuk dilaporkan sendiri dalam konteks efek utama secara sahih (unit 2.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip kapan efek utama menyesatkan untuk dilaporkan sendiri pada efek utama dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal kapan efek utama menyesatkan untuk dilaporkan sendiri mengacu pada model efek tetap dua faktor seimbang di ruang bahasan efek utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang kapan efek utama menyesatkan untuk dilaporkan sendiri: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam efek utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 2.4: Jika interaksi kuat, angka rata-rata marjinal menyembunyikan lonjakan atau pembalikan arah antar sel. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan kapan efek utama menyesatkan untuk dilaporkan sendiri tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Temuan kapan efek utama menyesatkan untuk dilaporkan sendiri memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada kapan efek utama menyesatkan untuk dilaporkan sendiri: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>E. Syarat jumlah efek utama nol (sum-to-zero)</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian efek utama. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa interaksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam efek utama</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa interaksi dipahami mengikuti pakem cabang Statistika — bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — memeriksa interaksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di efek utama, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa interaksi bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa interaksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi efek utama diambil kasus yang memuat memeriksa interaksi, lalu memeriksa interaksi dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa interaksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa interaksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam efek utama. Ruang subbab sebelumnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal efek utama untuk dipakai pada bab berikutnya, "Efek interaksi". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan efek utama dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa interaksi, kekeliruan khas pembaca adalah tertukar antara memeriksa interaksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi syarat jumlah efek utama nol (sum-to-zero) dalam konteks efek utama secara sahih (unit 2.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip syarat jumlah efek utama nol (sum-to-zero) pada efek utama dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja syarat jumlah efek utama nol (sum-to-zero) menekankan pemisahan efek marjinal dan efek sederhana dalam konteks efek utama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung syarat jumlah efek utama nol (sum-to-zero): periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai efek utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 2.5: Dalam model efek tetap seimbang berlaku Σ α_i = 0 dan Σ β_j = 0 terhadap rata-rata keseluruhan μ. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian syarat jumlah efek utama nol (sum-to-zero) memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis syarat jumlah efek utama nol (sum-to-zero) melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di syarat jumlah efek utama nol (sum-to-zero).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 3: Efek interaksi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan efek interaksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mendefinisikan interaksi sebagai perbedaan dampak satu faktor bergantung pada taraf faktor lainnya.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Makna fisis interaksi sinergis positif</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian efek interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua faktor dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam efek interaksi</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua faktor, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — contoh dua faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam efek interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua faktor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua faktor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang efek interaksi yang memuat contoh dua faktor: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada contoh dua faktor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua faktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua faktor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam efek interaksi. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian efek interaksi. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua faktor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi makna fisis interaksi sinergis positif dalam konteks efek interaksi secara sahih (unit 3.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip makna fisis interaksi sinergis positif pada efek interaksi dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi makna fisis interaksi sinergis positif mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja makna fisis interaksi sinergis positif: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 3.1: Kenaikan waktu menambah rendemen +8 pada suhu rendah (80−72) tetapi +20 pada suhu tinggi (96−76); efek interaksi AB = +6.0. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Fokus makna fisis interaksi sinergis positif terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman makna fisis interaksi sinergis positif mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik makna fisis interaksi sinergis positif, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Interaksi antagonis dan pembalikan arah</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian efek interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa efek interaksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam efek interaksi</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa efek interaksi dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (memeriksa efek interaksi) diurai lebih dulu, sebab kekeliruan pada efek interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa efek interaksi bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa efek interaksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi efek interaksi diambil kasus yang memuat memeriksa efek interaksi, lalu memeriksa efek interaksi dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa efek interaksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa efek interaksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam efek interaksi. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan efek interaksi dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa efek interaksi, kekeliruan khas pembaca adalah tertukar antara memeriksa efek interaksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan interaksi antagonis dan pembalikan arah dalam konteks efek interaksi secara sahih (unit 3.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip interaksi antagonis dan pembalikan arah pada efek interaksi dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis interaksi antagonis dan pembalikan arah menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur interaksi antagonis dan pembalikan arah: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 3.2: Pupuk A dapat unggul pada tanah asam namun kalah dari Pupuk B pada tanah basa sehingga urutan pemenang berbalik. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat interaksi antagonis dan pembalikan arah dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Hasil pada interaksi antagonis dan pembalikan arah membantu membedah kesalahan umum faktorial (Bab 12) serta soal latihan Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada interaksi antagonis dan pembalikan arah: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Rumus komponen interaksi sel (αβ)_ij</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian efek interaksi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan pola sel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam efek interaksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam efek interaksi</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan pola sel dipahami mengikuti pakem cabang Statistika — penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan pola sel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di efek interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan pola sel bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan pola sel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi efek interaksi diambil kasus yang memuat menyimpulkan pola sel, lalu menyimpulkan pola sel dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan pola sel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan pola sel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam efek interaksi. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan efek interaksi dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir rumus komponen interaksi sel (αβ)_ij dalam konteks efek interaksi secara sahih (unit 3.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip rumus komponen interaksi sel (αβ)_ij pada efek interaksi dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal rumus komponen interaksi sel (αβ)_ij mengacu pada model efek tetap dua faktor seimbang di ruang bahasan efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur rumus komponen interaksi sel (αβ)_ij: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 3.3: Pada sel (suhu tinggi, waktu lama): ȳ₁₁ − ȳ₁· − ȳ·₁ + ȳ·· = 96 − 86 − 88 + 81 = +3,0. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik rumus komponen interaksi sel (αβ)_ij menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis rumus komponen interaksi sel (αβ)_ij melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di rumus komponen interaksi sel (αβ)_ij.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Perbedaan aditivitas murni dan non-aditivitas</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian efek interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat sel rata-rata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam efek interaksi</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sel rata-rata, dibaca persis dalam pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Istilah penyusunnya — mencatat sel rata-rata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam efek interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sel rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sel rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang efek interaksi yang memuat mencatat sel rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada mencatat sel rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sel rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sel rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam efek interaksi. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan perbedaan aditivitas murni dan non-aditivitas dalam konteks efek interaksi secara sahih (unit 3.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian memeriksa prinsip perbedaan aditivitas murni dan non-aditivitas pada efek interaksi dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik perbedaan aditivitas murni dan non-aditivitas, validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung perbedaan aditivitas murni dan non-aditivitas: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 3.4: Model bersifat aditif sempurna hanya ketika seluruh komponen (αβ)_ij sama dengan nol. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan perbedaan aditivitas murni dan non-aditivitas tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Konsep perbedaan aditivitas murni dan non-aditivitas memperkuat materi Bab 2 dan langsung dipakai sebagai pijakan pengerjaan Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik perbedaan aditivitas murni dan non-aditivitas, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Peran penting replikasi untuk mendeteksi interaksi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian efek interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun dua faktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam efek interaksi</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun dua faktor dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — latihan menyusun dua faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam efek interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun dua faktor bertumpu pada pakem cabang ini: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun dua faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi efek interaksi diambil kasus yang memuat latihan menyusun dua faktor, lalu latihan menyusun dua faktor dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun dua faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun dua faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam efek interaksi. Ruang subbab sebelumnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal efek interaksi untuk dipakai pada bab berikutnya, "Membaca interaksi pada grafik". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan efek interaksi dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun dua faktor, kekeliruan khas pembaca adalah tertukar antara latihan menyusun dua faktor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan peran penting replikasi untuk mendeteksi interaksi dalam konteks efek interaksi secara sahih (unit 3.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip peran penting replikasi untuk mendeteksi interaksi pada efek interaksi dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi peran penting replikasi untuk mendeteksi interaksi mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja peran penting replikasi untuk mendeteksi interaksi: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 3.5: Tiga ulangan per sel menyediakan MSE = 4,0 sebagai pembanding statistik bagi MSAB = 108,0. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat peran penting replikasi untuk mendeteksi interaksi dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis peran penting replikasi untuk mendeteksi interaksi melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada peran penting replikasi untuk mendeteksi interaksi: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Membaca interaksi pada grafik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membaca interaksi pada grafik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menggunakan diagram interaksi (profile plot) untuk mendiagnosis pola paralel, mengembang, atau bersilang.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Menyusun sumbu grafik profil rata-rata sel</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian membaca interaksi pada grafik. Pada akhir subbab, pembaca sanggup membedakan contoh dua faktor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membaca interaksi pada grafik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam membaca interaksi pada grafik</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua faktor dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (contoh dua faktor) diurai lebih dulu, sebab kekeliruan pada membaca interaksi pada grafik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua faktor bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca interaksi pada grafik diambil kasus yang memuat contoh dua faktor, lalu contoh dua faktor dikerjakan mengikuti pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membaca interaksi pada grafik. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian membaca interaksi pada grafik. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan membaca interaksi pada grafik dengan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan menyusun sumbu grafik profil rata-rata sel dalam konteks membaca interaksi pada grafik secara sahih (unit 4.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip menyusun sumbu grafik profil rata-rata sel pada membaca interaksi pada grafik dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja menyusun sumbu grafik profil rata-rata sel menekankan pemisahan efek marjinal dan efek sederhana dalam konteks membaca interaksi pada grafik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat menyusun sumbu grafik profil rata-rata sel: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada membaca interaksi pada grafik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 4.1: Letakkan taraf waktu pada sumbu mendatar, rata-rata hasil pada sumbu tegak, dan pisahkan garis untuk tiap suhu. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menyusun sumbu grafik profil rata-rata sel tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan menyusun sumbu grafik profil rata-rata sel menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di menyusun sumbu grafik profil rata-rata sel.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Pola garis sejajar tanda tanpa interaksi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian membaca interaksi pada grafik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa efek interaksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam membaca interaksi pada grafik</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa efek interaksi, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (memeriksa efek interaksi) diurai lebih dulu, sebab kekeliruan pada membaca interaksi pada grafik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa efek interaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa efek interaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca interaksi pada grafik yang memuat memeriksa efek interaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada memeriksa efek interaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa efek interaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa efek interaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca interaksi pada grafik. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi pola garis sejajar tanda tanpa interaksi dalam konteks membaca interaksi pada grafik secara sahih (unit 4.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian memeriksa prinsip pola garis sejajar tanda tanpa interaksi pada membaca interaksi pada grafik dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis pola garis sejajar tanda tanpa interaksi menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada membaca interaksi pada grafik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang pola garis sejajar tanda tanpa interaksi: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam membaca interaksi pada grafik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 4.2: Selisih vertikal antara garis suhu tinggi dan suhu rendah tetap sama di seluruh taraf waktu. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan pola garis sejajar tanda tanpa interaksi tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Temuan pola garis sejajar tanda tanpa interaksi memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada pola garis sejajar tanda tanpa interaksi: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Pola garis divergen (mengembang) sinergis</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian membaca interaksi pada grafik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan pola sel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam membaca interaksi pada grafik</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan pola sel, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan pola sel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca interaksi pada grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan pola sel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan pola sel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca interaksi pada grafik yang memuat menyimpulkan pola sel: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada menyimpulkan pola sel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan pola sel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan pola sel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca interaksi pada grafik. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan pola sel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji pola garis divergen (mengembang) sinergis dalam konteks membaca interaksi pada grafik secara sahih (unit 4.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip pola garis divergen (mengembang) sinergis pada membaca interaksi pada grafik dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi pola garis divergen (mengembang) sinergis dalam membaca interaksi pada grafik membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Montgomery, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang pola garis divergen (mengembang) sinergis: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam membaca interaksi pada grafik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 4.3: Jarak vertikal melebar dari 4 satuan (76−72) di waktu singkat menjadi 16 satuan (96−80) di waktu lama. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat pola garis divergen (mengembang) sinergis dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis pola garis divergen (mengembang) sinergis melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada pola garis divergen (mengembang) sinergis: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Pola garis bersilang (crossover interaction)</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian membaca interaksi pada grafik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sel rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam membaca interaksi pada grafik</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sel rata-rata, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — mencatat sel rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membaca interaksi pada grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sel rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sel rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca interaksi pada grafik yang memuat mencatat sel rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada mencatat sel rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sel rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sel rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca interaksi pada grafik. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat sel rata-rata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan pola garis bersilang (crossover interaction) dalam konteks membaca interaksi pada grafik secara sahih (unit 4.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian memeriksa prinsip pola garis bersilang (crossover interaction) pada membaca interaksi pada grafik dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik pola garis bersilang (crossover interaction), validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di membaca interaksi pada grafik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca pola garis bersilang (crossover interaction): bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan membaca interaksi pada grafik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 4.4: Perpotongan kedua garis menandakan pilihan faktor terbaik berganti total bergantung pada taraf faktor pasangan. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat pola garis bersilang (crossover interaction) dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan pola garis bersilang (crossover interaction) menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati dalam pola garis bersilang (crossover interaction), tanpa ulangan sel (n = 1) tidak ada MSE murni untuk menguji signifikansi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Membedakan selisih sampel kecil vs interaksi nyata</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian membaca interaksi pada grafik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun dua faktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam membaca interaksi pada grafik</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun dua faktor dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Istilah penyusunnya — latihan menyusun dua faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca interaksi pada grafik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun dua faktor bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun dua faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membaca interaksi pada grafik diambil kasus yang memuat latihan menyusun dua faktor, lalu latihan menyusun dua faktor dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun dua faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun dua faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membaca interaksi pada grafik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat sel rata-rata") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan membaca interaksi pada grafik dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun dua faktor, kekeliruan khas pembaca adalah tertukar antara latihan menyusun dua faktor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung membedakan selisih sampel kecil vs interaksi nyata dalam konteks membaca interaksi pada grafik secara sahih (unit 4.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian memeriksa prinsip membedakan selisih sampel kecil vs interaksi nyata pada membaca interaksi pada grafik dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja membedakan selisih sampel kecil vs interaksi nyata menekankan pemisahan efek marjinal dan efek sederhana dalam konteks membaca interaksi pada grafik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja membedakan selisih sampel kecil vs interaksi nyata: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 4.5: Garis sedikit tidak sejajar tetap perlu diuji dengan statistik F interaksi agar tidak tertipu fluktuasi acak. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat membedakan selisih sampel kecil vs interaksi nyata dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan membedakan selisih sampel kecil vs interaksi nyata menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada membedakan selisih sampel kecil vs interaksi nyata: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>F. Memeriksa konsistensi pembacaan dua versi grafik</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian membaca interaksi pada grafik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa interaksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam membaca interaksi pada grafik</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa interaksi, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — memeriksa interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membaca interaksi pada grafik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa interaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa interaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membaca interaksi pada grafik yang memuat memeriksa interaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada memeriksa interaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa interaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa interaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membaca interaksi pada grafik. Ruang subbab sebelumnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membaca interaksi pada grafik untuk dipakai pada bab berikutnya, "Menghitung jumlah kuadrat dua faktor". Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan memeriksa konsistensi pembacaan dua versi grafik dalam konteks membaca interaksi pada grafik secara sahih (unit 4.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip memeriksa konsistensi pembacaan dua versi grafik pada membaca interaksi pada grafik dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik memeriksa konsistensi pembacaan dua versi grafik, validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di membaca interaksi pada grafik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur memeriksa konsistensi pembacaan dua versi grafik: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat membaca interaksi pada grafik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 4.6: Menukar faktor pada sumbu mendatar tidak mengubah kesimpulan keberadaan interaksi statistik. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Uraian memeriksa konsistensi pembacaan dua versi grafik memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan memeriksa konsistensi pembacaan dua versi grafik menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada memeriksa konsistensi pembacaan dua versi grafik: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 5: Menghitung jumlah kuadrat dua faktor</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menghitung jumlah kuadrat dua faktor sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memecah variabilitas total SST menjadi SSA, SSB, SSAB, dan galat murni SSE.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Persamaan dekomposisi SST = SSA + SSB + SSAB + SSE</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian menghitung jumlah kuadrat dua faktor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua faktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam menghitung jumlah kuadrat dua faktor</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua faktor sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (contoh dua faktor) diurai lebih dulu, sebab kekeliruan pada menghitung jumlah kuadrat dua faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua faktor diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua faktor dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada contoh dua faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung jumlah kuadrat dua faktor. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian menghitung jumlah kuadrat dua faktor. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua faktor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh dua faktor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menghitung jumlah kuadrat dua faktor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan persamaan dekomposisi sst = ssa + ssb + ssab + sse dalam konteks menghitung jumlah kuadrat dua faktor secara sahih (unit 5.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip persamaan dekomposisi sst = ssa + ssb + ssab + sse pada menghitung jumlah kuadrat dua faktor dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi persamaan dekomposisi sst = ssa + ssb + ssab + sse mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat persamaan dekomposisi sst = ssa + ssb + ssab + sse: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 5.1: Pada contoh 2×2 (N = 12): 300.0 + 588.0 + 108.0 + 32.0 = 1028.0. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian persamaan dekomposisi sst = ssa + ssb + ssab + sse memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Konsep persamaan dekomposisi sst = ssa + ssb + ssab + sse memperkuat materi Bab 4 dan langsung dipakai sebagai pijakan pengerjaan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di persamaan dekomposisi sst = ssa + ssb + ssab + sse.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Menghitung SSA dan SSB dari rata-rata marjinal</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian menghitung jumlah kuadrat dua faktor. Pada akhir subbab, pembaca sanggup membedakan memeriksa efek interaksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menghitung jumlah kuadrat dua faktor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam menghitung jumlah kuadrat dua faktor</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa efek interaksi sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa efek interaksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung jumlah kuadrat dua faktor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa efek interaksi diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa efek interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa efek interaksi dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada memeriksa efek interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa efek interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa efek interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung jumlah kuadrat dua faktor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa efek interaksi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung menghitung ssa dan ssb dari rata-rata marjinal dalam konteks menghitung jumlah kuadrat dua faktor secara sahih (unit 5.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip menghitung ssa dan ssb dari rata-rata marjinal pada menghitung jumlah kuadrat dua faktor dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis menghitung ssa dan ssb dari rata-rata marjinal menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca menghitung ssa dan ssb dari rata-rata marjinal: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 5.2: Dengan grand mean 81.0, diperoleh SSA = 6[(76−81)²+(86−81)²] = 300.0 dan SSB = 6[(74−81)²+(88−81)²] = 588.0. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menghitung ssa dan ssb dari rata-rata marjinal tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis menghitung ssa dan ssb dari rata-rata marjinal melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di menghitung ssa dan ssb dari rata-rata marjinal adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Menghitung SSAB dari sisa sel terhadap model aditif</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian menghitung jumlah kuadrat dua faktor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan pola sel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam menghitung jumlah kuadrat dua faktor</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan pola sel sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (menyimpulkan pola sel) diurai lebih dulu, sebab kekeliruan pada menghitung jumlah kuadrat dua faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan pola sel diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pola sel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan pola sel dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada menyimpulkan pola sel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan pola sel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan pola sel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menghitung jumlah kuadrat dua faktor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan pola sel sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi menghitung ssab dari sisa sel terhadap model aditif dalam konteks menghitung jumlah kuadrat dua faktor secara sahih (unit 5.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip menghitung ssab dari sisa sel terhadap model aditif pada menghitung jumlah kuadrat dua faktor dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja menghitung ssab dari sisa sel terhadap model aditif menekankan pemisahan efek marjinal dan efek sederhana dalam konteks menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang menghitung ssab dari sisa sel terhadap model aditif: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 5.3: Selisih interaksi (±3,0) dikuadratkan dan dikali n = 3 memberi SSAB = 3×4×9 = 108.0. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menghitung ssab dari sisa sel terhadap model aditif tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Konsep menghitung ssab dari sisa sel terhadap model aditif memperkuat materi Bab 4 dan langsung dipakai sebagai pijakan pengerjaan Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada menghitung ssab dari sisa sel terhadap model aditif: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Menghitung SSE dari variasi dalam tiap sel</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian menghitung jumlah kuadrat dua faktor. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sel rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam menghitung jumlah kuadrat dua faktor</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sel rata-rata, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (mencatat sel rata-rata) diurai lebih dulu, sebab kekeliruan pada menghitung jumlah kuadrat dua faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sel rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sel rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menghitung jumlah kuadrat dua faktor yang memuat mencatat sel rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada mencatat sel rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sel rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sel rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung jumlah kuadrat dua faktor. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan menghitung sse dari variasi dalam tiap sel dalam konteks menghitung jumlah kuadrat dua faktor secara sahih (unit 5.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip menghitung sse dari variasi dalam tiap sel pada menghitung jumlah kuadrat dua faktor dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik menghitung sse dari variasi dalam tiap sel, validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat menghitung sse dari variasi dalam tiap sel: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 5.4: Setiap sel berulangan [m−2, m, m+2] menyumbang kuadrat simpangan 8; empat sel memberi SSE = 32.0. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Fokus menghitung sse dari variasi dalam tiap sel terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis menghitung sse dari variasi dalam tiap sel melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada menghitung sse dari variasi dalam tiap sel: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>E. Verifikasi silang SST langsung dari data mentah</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian menghitung jumlah kuadrat dua faktor. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa interaksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam menghitung jumlah kuadrat dua faktor</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa interaksi sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa interaksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menghitung jumlah kuadrat dua faktor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa interaksi diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa interaksi dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada memeriksa interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menghitung jumlah kuadrat dua faktor. Ruang subbab sebelumnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menghitung jumlah kuadrat dua faktor untuk dipakai pada bab berikutnya, "Derajat kebebasan faktorial". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa interaksi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir verifikasi silang sst langsung dari data mentah dalam konteks menghitung jumlah kuadrat dua faktor secara sahih (unit 5.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjabarkan prinsip verifikasi silang sst langsung dari data mentah pada menghitung jumlah kuadrat dua faktor dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal verifikasi silang sst langsung dari data mentah mengacu pada model efek tetap dua faktor seimbang di ruang bahasan menghitung jumlah kuadrat dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja verifikasi silang sst langsung dari data mentah: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 5.5: Menjumlahkan (Y_ijk − 81)² untuk seluruh 12 pengamatan tepat menghasilkan SST = 1028.0. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat verifikasi silang sst langsung dari data mentah dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan verifikasi silang sst langsung dari data mentah menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati dalam verifikasi silang sst langsung dari data mentah, tanpa ulangan sel (n = 1) tidak ada MSE murni untuk menguji signifikansi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Derajat kebebasan faktorial</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan derajat kebebasan faktorial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menentukan derajat kebebasan (df) untuk setiap sumber variasi pada rancangan a×b dengan n ulangan.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Rumus df faktor utama A dan B</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian derajat kebebasan faktorial. Pada akhir subbab, pembaca sanggup membedakan contoh dua faktor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derajat kebebasan faktorial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam derajat kebebasan faktorial</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua faktor sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (contoh dua faktor) diurai lebih dulu, sebab kekeliruan pada derajat kebebasan faktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua faktor diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua faktor dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada contoh dua faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derajat kebebasan faktorial. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian derajat kebebasan faktorial. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua faktor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh dua faktor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derajat kebebasan faktorial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir rumus df faktor utama a dan b dalam konteks derajat kebebasan faktorial secara sahih (unit 6.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjabarkan prinsip rumus df faktor utama a dan b pada derajat kebebasan faktorial dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi rumus df faktor utama a dan b dalam derajat kebebasan faktorial membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Moore et al., 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja rumus df faktor utama a dan b: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 6.1: Pada rancangan 2×2 diperoleh df_A = a − 1 = 1 dan df_B = b − 1 = 1. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat rumus df faktor utama a dan b dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Temuan rumus df faktor utama a dan b memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di rumus df faktor utama a dan b adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Rumus df interaksi AB</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian derajat kebebasan faktorial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa efek interaksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam derajat kebebasan faktorial</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa efek interaksi, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — memeriksa efek interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derajat kebebasan faktorial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa efek interaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa efek interaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang derajat kebebasan faktorial yang memuat memeriksa efek interaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada memeriksa efek interaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa efek interaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa efek interaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam derajat kebebasan faktorial. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa efek interaksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rumus df interaksi ab dalam konteks derajat kebebasan faktorial secara sahih (unit 6.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian memeriksa prinsip rumus df interaksi ab pada derajat kebebasan faktorial dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal rumus df interaksi ab mengacu pada model efek tetap dua faktor seimbang di ruang bahasan derajat kebebasan faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat rumus df interaksi ab: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada derajat kebebasan faktorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 6.2: Interaksi memiliki df_AB = (a − 1)(b − 1) = 1×1 = 1; untuk 2×3 diperoleh df_AB = 2. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Kajian rumus df interaksi ab mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Temuan rumus df interaksi ab memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada rumus df interaksi ab: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Rumus df galat dalam sel</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian derajat kebebasan faktorial. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan pola sel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derajat kebebasan faktorial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam derajat kebebasan faktorial</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan pola sel dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (menyimpulkan pola sel) diurai lebih dulu, sebab kekeliruan pada derajat kebebasan faktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan pola sel bertumpu pada pakem cabang ini: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan pola sel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derajat kebebasan faktorial diambil kasus yang memuat menyimpulkan pola sel, lalu menyimpulkan pola sel dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan pola sel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan pola sel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini derajat kebebasan faktorial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan derajat kebebasan faktorial dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan pola sel, kekeliruan khas pembaca adalah tertukar antara menyimpulkan pola sel dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan rumus df galat dalam sel dalam konteks derajat kebebasan faktorial secara sahih (unit 6.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip rumus df galat dalam sel pada derajat kebebasan faktorial dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik rumus df galat dalam sel, validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di derajat kebebasan faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat rumus df galat dalam sel: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada derajat kebebasan faktorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 6.3: Dengan n = 3 ulangan pada 4 sel, diperoleh df_E = ab(n − 1) = 4×2 = 8. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik rumus df galat dalam sel menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman rumus df galat dalam sel mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik rumus df galat dalam sel, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Pemeriksaan identitas penjumlahan df total</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian derajat kebebasan faktorial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat sel rata-rata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam derajat kebebasan faktorial</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sel rata-rata dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (mencatat sel rata-rata) diurai lebih dulu, sebab kekeliruan pada derajat kebebasan faktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sel rata-rata bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sel rata-rata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi derajat kebebasan faktorial diambil kasus yang memuat mencatat sel rata-rata, lalu mencatat sel rata-rata dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sel rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sel rata-rata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derajat kebebasan faktorial. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan derajat kebebasan faktorial dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung pemeriksaan identitas penjumlahan df total dalam konteks derajat kebebasan faktorial secara sahih (unit 6.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian memperkuat prinsip pemeriksaan identitas penjumlahan df total pada derajat kebebasan faktorial dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja pemeriksaan identitas penjumlahan df total menekankan pemisahan efek marjinal dan efek sederhana dalam konteks derajat kebebasan faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung pemeriksaan identitas penjumlahan df total: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai derajat kebebasan faktorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 6.4: Verifikasi 1 + 1 + 1 + 8 = 11 tepat sama dengan N − 1 = 12 − 1. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan pemeriksaan identitas penjumlahan df total tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman pemeriksaan identitas penjumlahan df total mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik pemeriksaan identitas penjumlahan df total, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Dampak rancangan tanpa replikasi (n = 1)</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian derajat kebebasan faktorial. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun dua faktor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam derajat kebebasan faktorial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam derajat kebebasan faktorial</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun dua faktor sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — latihan menyusun dua faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam derajat kebebasan faktorial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun dua faktor diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun dua faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun dua faktor dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada latihan menyusun dua faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun dua faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun dua faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam derajat kebebasan faktorial. Ruang subbab sebelumnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal derajat kebebasan faktorial untuk dipakai pada bab berikutnya, "Uji F untuk tiap sumber". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun dua faktor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun dua faktor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam derajat kebebasan faktorial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan dampak rancangan tanpa replikasi (n = 1) dalam konteks derajat kebebasan faktorial secara sahih (unit 6.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip dampak rancangan tanpa replikasi (n = 1) pada derajat kebebasan faktorial dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi dampak rancangan tanpa replikasi (n = 1) mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada derajat kebebasan faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung dampak rancangan tanpa replikasi (n = 1): periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai derajat kebebasan faktorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 6.5: Saat n = 1, df_E = ab(0) = 0 sehingga F untuk efek utama maupun interaksi tidak dapat dihitung langsung. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian dampak rancangan tanpa replikasi (n = 1) memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis dampak rancangan tanpa replikasi (n = 1) melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati dalam dampak rancangan tanpa replikasi (n = 1), tanpa ulangan sel (n = 1) tidak ada MSE murni untuk menguji signifikansi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Uji F untuk tiap sumber</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan uji F untuk tiap sumber sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghitung kuadrat tengah (MS) dan rasio F untuk menguji signifikansi A, B, dan AB.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Menghitung MS dari pembagian SS terhadap df</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian uji F untuk tiap sumber. Pada akhir subbab, pembaca sanggup membedakan contoh dua faktor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam uji F untuk tiap sumber.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam uji F untuk tiap sumber</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua faktor dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — contoh dua faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji F untuk tiap sumber. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua faktor bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji F untuk tiap sumber diambil kasus yang memuat contoh dua faktor, lalu contoh dua faktor dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji F untuk tiap sumber dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian uji F untuk tiap sumber. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan uji F untuk tiap sumber dengan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh dua faktor, kekeliruan khas pembaca adalah tertukar antara contoh dua faktor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan menghitung ms dari pembagian ss terhadap df dalam konteks uji f untuk tiap sumber secara sahih (unit 7.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip menghitung ms dari pembagian ss terhadap df pada uji f untuk tiap sumber dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja menghitung ms dari pembagian ss terhadap df menekankan pemisahan efek marjinal dan efek sederhana dalam konteks uji f untuk tiap sumber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang menghitung ms dari pembagian ss terhadap df: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam uji f untuk tiap sumber.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 7.1: Diperoleh MSA = 300.0, MSB = 588.0, MSAB = 108.0, dan MSE = 4.0. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Fokus menghitung ms dari pembagian ss terhadap df terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan menghitung ms dari pembagian ss terhadap df menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di menghitung ms dari pembagian ss terhadap df adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Statistik uji F interaksi AB terlebih dahulu</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian uji F untuk tiap sumber. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa efek interaksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam uji F untuk tiap sumber</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa efek interaksi sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Istilah penyusunnya — memeriksa efek interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji F untuk tiap sumber. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa efek interaksi diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa efek interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa efek interaksi dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada memeriksa efek interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa efek interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa efek interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji F untuk tiap sumber. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa efek interaksi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis statistik uji f interaksi ab terlebih dahulu dalam konteks uji f untuk tiap sumber secara sahih (unit 7.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip statistik uji f interaksi ab terlebih dahulu pada uji f untuk tiap sumber dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja statistik uji f interaksi ab terlebih dahulu menekankan pemisahan efek marjinal dan efek sederhana dalam konteks uji f untuk tiap sumber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung statistik uji f interaksi ab terlebih dahulu: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai uji f untuk tiap sumber.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 7.2: Nilai F_AB = MSAB / MSE = 108.0 / 4.0 = 27.00 jauh melampaui F_kritis(0,05; 1, 8) = 5,32. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik statistik uji f interaksi ab terlebih dahulu menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis statistik uji f interaksi ab terlebih dahulu melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada statistik uji f interaksi ab terlebih dahulu: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Statistik uji F untuk efek utama A dan B</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian uji F untuk tiap sumber. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan pola sel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam uji F untuk tiap sumber</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan pola sel sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — menyimpulkan pola sel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji F untuk tiap sumber. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan pola sel diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pola sel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan pola sel dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada menyimpulkan pola sel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan pola sel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan pola sel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji F untuk tiap sumber. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan pola sel sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan pola sel rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uji F untuk tiap sumber. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan statistik uji f untuk efek utama a dan b dalam konteks uji f untuk tiap sumber secara sahih (unit 7.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian memperkuat prinsip statistik uji f untuk efek utama a dan b pada uji f untuk tiap sumber dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal statistik uji f untuk efek utama a dan b mengacu pada model efek tetap dua faktor seimbang di ruang bahasan uji f untuk tiap sumber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja statistik uji f untuk efek utama a dan b: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 7.3: Diperoleh F_A = 75.00 dan F_B = 147.00 dengan pembagi MSE = 4.0 pada df = (1, 8). (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat statistik uji f untuk efek utama a dan b dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Hasil pada statistik uji f untuk efek utama a dan b membantu membedah kesalahan umum faktorial (Bab 12) serta soal latihan Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati dalam statistik uji f untuk efek utama a dan b, tanpa ulangan sel (n = 1) tidak ada MSE murni untuk menguji signifikansi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Menentukan nilai F kritis dari tabel distribusi F</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian uji F untuk tiap sumber. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sel rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam uji F untuk tiap sumber</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sel rata-rata dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — mencatat sel rata-rata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam uji F untuk tiap sumber. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sel rata-rata bertumpu pada pakem cabang ini: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sel rata-rata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji F untuk tiap sumber diambil kasus yang memuat mencatat sel rata-rata, lalu mencatat sel rata-rata dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sel rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sel rata-rata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini uji F untuk tiap sumber dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan uji F untuk tiap sumber dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat sel rata-rata, kekeliruan khas pembaca adalah tertukar antara mencatat sel rata-rata dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir menentukan nilai f kritis dari tabel distribusi f dalam konteks uji f untuk tiap sumber secara sahih (unit 7.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip menentukan nilai f kritis dari tabel distribusi f pada uji f untuk tiap sumber dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis menentukan nilai f kritis dari tabel distribusi f menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada uji f untuk tiap sumber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja menentukan nilai f kritis dari tabel distribusi f: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 7.4: Pada α = 0,05 dengan df₁ = 1 dan df₂ = 8, batas penolakan H₀ adalah 5,32. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menentukan nilai f kritis dari tabel distribusi f tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Hasil pada menentukan nilai f kritis dari tabel distribusi f membantu membedah kesalahan umum faktorial (Bab 12) serta soal latihan Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada menentukan nilai f kritis dari tabel distribusi f: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Asumsi normalitas dan kehomogenan ragam galat</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian uji F untuk tiap sumber. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun dua faktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam uji F untuk tiap sumber</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun dua faktor dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (latihan menyusun dua faktor) diurai lebih dulu, sebab kekeliruan pada uji F untuk tiap sumber umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun dua faktor bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun dua faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi uji F untuk tiap sumber diambil kasus yang memuat latihan menyusun dua faktor, lalu latihan menyusun dua faktor dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun dua faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun dua faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji F untuk tiap sumber. Ruang subbab sebelumnya ("Mencatat sel rata-rata") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan uji F untuk tiap sumber dengan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun dua faktor, kekeliruan khas pembaca adalah tertukar antara latihan menyusun dua faktor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir asumsi normalitas dan kehomogenan ragam galat dalam konteks uji f untuk tiap sumber secara sahih (unit 7.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip asumsi normalitas dan kehomogenan ragam galat pada uji f untuk tiap sumber dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi asumsi normalitas dan kehomogenan ragam galat dalam uji f untuk tiap sumber membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Moore et al., 2021).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja asumsi normalitas dan kehomogenan ragam galat: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 7.5: Pastikan sisaan antar sel memiliki varians serupa serta kira-kira berdistribusi normal sebelum membaca p-value. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Fokus asumsi normalitas dan kehomogenan ragam galat terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Konsep asumsi normalitas dan kehomogenan ragam galat memperkuat materi Bab 6 dan langsung dipakai sebagai pijakan pengerjaan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati dalam asumsi normalitas dan kehomogenan ragam galat, tanpa ulangan sel (n = 1) tidak ada MSE murni untuk menguji signifikansi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>F. Mengapa MSE menjadi penyebut bersama model tetap</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian uji F untuk tiap sumber. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa interaksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam uji F untuk tiap sumber</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa interaksi sebagaimana dirumuskan pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Unsur istilah yang menyusunnya (memeriksa interaksi) diurai lebih dulu, sebab kekeliruan pada uji F untuk tiap sumber umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa interaksi diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa interaksi dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada memeriksa interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam uji F untuk tiap sumber. Ruang subbab sebelumnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal uji F untuk tiap sumber untuk dipakai pada bab berikutnya, "Tabel ANOVA dua faktor". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa interaksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa interaksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam uji F untuk tiap sumber. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji mengapa mse menjadi penyebut bersama model tetap dalam konteks uji f untuk tiap sumber secara sahih (unit 7.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip mengapa mse menjadi penyebut bersama model tetap pada uji f untuk tiap sumber dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal mengapa mse menjadi penyebut bersama model tetap mengacu pada model efek tetap dua faktor seimbang di ruang bahasan uji f untuk tiap sumber.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur mengapa mse menjadi penyebut bersama model tetap: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat uji f untuk tiap sumber.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 7.6: Pada model efek tetap kedua faktor, harapan kuadrat tengah A, B, dan AB sama-sama berbasis σ² saat H₀ benar. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Uraian mengapa mse menjadi penyebut bersama model tetap memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Konsep mengapa mse menjadi penyebut bersama model tetap memperkuat materi Bab 6 dan langsung dipakai sebagai pijakan pengerjaan Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik mengapa mse menjadi penyebut bersama model tetap, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Tabel ANOVA dua faktor</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel ANOVA dua faktor sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyusun seluruh komponen SS, df, MS, dan F ke dalam tabel ANOVA standar yang rapi.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Urutan baku baris tabel ANOVA faktorial</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian tabel ANOVA dua faktor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua faktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam tabel ANOVA dua faktor</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua faktor sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — contoh dua faktor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel ANOVA dua faktor, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua faktor diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua faktor dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada contoh dua faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ANOVA dua faktor. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian tabel ANOVA dua faktor. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua faktor sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung urutan baku baris tabel anova faktorial dalam konteks tabel anova dua faktor secara sahih (unit 8.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip urutan baku baris tabel anova faktorial pada tabel anova dua faktor dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja urutan baku baris tabel anova faktorial menekankan pemisahan efek marjinal dan efek sederhana dalam konteks tabel anova dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur urutan baku baris tabel anova faktorial: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat tabel anova dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 8.1: Susun baris berturut-turut: Faktor A, Faktor B, Interaksi AB, Galat (Error), dan Total. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian urutan baku baris tabel anova faktorial memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis urutan baku baris tabel anova faktorial melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada urutan baku baris tabel anova faktorial: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Mengisi tabel lengkap kasus suhu × waktu</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian tabel ANOVA dua faktor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa efek interaksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam tabel ANOVA dua faktor</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa efek interaksi sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa efek interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel ANOVA dua faktor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa efek interaksi diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa efek interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa efek interaksi dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada memeriksa efek interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa efek interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa efek interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel ANOVA dua faktor dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa efek interaksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa efek interaksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel ANOVA dua faktor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan mengisi tabel lengkap kasus suhu × waktu dalam konteks tabel anova dua faktor secara sahih (unit 8.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip mengisi tabel lengkap kasus suhu × waktu pada tabel anova dua faktor dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis mengisi tabel lengkap kasus suhu × waktu menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada tabel anova dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung mengisi tabel lengkap kasus suhu × waktu: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai tabel anova dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 8.2: A(SS=300, df=1, F=75.00), B(SS=588, df=1, F=147.00), AB(SS=108, df=1, F=27.00), E(SS=32, df=8, MS=4). (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Fokus mengisi tabel lengkap kasus suhu × waktu terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan mengisi tabel lengkap kasus suhu × waktu menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada mengisi tabel lengkap kasus suhu × waktu: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Mengecek keseimbangan penjumlahan SS dan df</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian tabel ANOVA dua faktor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan pola sel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam tabel ANOVA dua faktor</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan pola sel dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (menyimpulkan pola sel) diurai lebih dulu, sebab kekeliruan pada tabel ANOVA dua faktor umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan pola sel bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan pola sel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel ANOVA dua faktor diambil kasus yang memuat menyimpulkan pola sel, lalu menyimpulkan pola sel dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan pola sel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan pola sel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ANOVA dua faktor. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tabel ANOVA dua faktor dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan mengecek keseimbangan penjumlahan ss dan df dalam konteks tabel anova dua faktor secara sahih (unit 8.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip mengecek keseimbangan penjumlahan ss dan df pada tabel anova dua faktor dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal mengecek keseimbangan penjumlahan ss dan df mengacu pada model efek tetap dua faktor seimbang di ruang bahasan tabel anova dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat mengecek keseimbangan penjumlahan ss dan df: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada tabel anova dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 8.3: Pastikan jumlah seluruh SS sumber + SSE sama dengan SST dan seluruh df sama dengan N − 1. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Kajian mengecek keseimbangan penjumlahan ss dan df mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman mengecek keseimbangan penjumlahan ss dan df mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di mengecek keseimbangan penjumlahan ss dan df.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Membaca kolom p-value dan keputusan α = 0,05</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian tabel ANOVA dua faktor. Pada akhir subbab, pembaca sanggup membedakan mencatat sel rata-rata dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel ANOVA dua faktor.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam tabel ANOVA dua faktor</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sel rata-rata, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — mencatat sel rata-rata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel ANOVA dua faktor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sel rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sel rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel ANOVA dua faktor yang memuat mencatat sel rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada mencatat sel rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sel rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sel rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ANOVA dua faktor. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat sel rata-rata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi membaca kolom p-value dan keputusan α = 0,05 dalam konteks tabel anova dua faktor secara sahih (unit 8.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip membaca kolom p-value dan keputusan α = 0,05 pada tabel anova dua faktor dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi membaca kolom p-value dan keputusan α = 0,05 dalam tabel anova dua faktor membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Walpole et al., 2012).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung membaca kolom p-value dan keputusan α = 0,05: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai tabel anova dua faktor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 8.4: Seluruh F ≥ 75 jauh melampaui 5,32 sehingga p-value seluruh sumber sangat kecil (kurang dari 0,001). (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat membaca kolom p-value dan keputusan α = 0,05 dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman membaca kolom p-value dan keputusan α = 0,05 mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di membaca kolom p-value dan keputusan α = 0,05.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>E. Pelaporan ringkas tabel dalam naskah ilmiah</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian tabel ANOVA dua faktor. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa interaksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam tabel ANOVA dua faktor</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa interaksi sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel ANOVA dua faktor. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa interaksi diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa interaksi dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada memeriksa interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel ANOVA dua faktor. Ruang subbab sebelumnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel ANOVA dua faktor untuk dipakai pada bab berikutnya, "Tafsiran interaksi yang berarti". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa interaksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa interaksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel ANOVA dua faktor. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan pelaporan ringkas tabel dalam naskah ilmiah dalam konteks tabel anova dua faktor secara sahih (unit 8.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip pelaporan ringkas tabel dalam naskah ilmiah pada tabel anova dua faktor dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi pelaporan ringkas tabel dalam naskah ilmiah mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada tabel anova dua faktor.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja pelaporan ringkas tabel dalam naskah ilmiah: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 8.5: Sertakan notasi F(df₁, df₂) bersama ukuran efek atau rata-rata tiap sel pendukung. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Kajian pelaporan ringkas tabel dalam naskah ilmiah mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan pelaporan ringkas tabel dalam naskah ilmiah menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di pelaporan ringkas tabel dalam naskah ilmiah adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 9: Tafsiran interaksi yang berarti</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran interaksi yang berarti sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memaknai hasil uji interaksi signifikan secara statistik sekaligus substantif.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Mengapa interaksi menang atas efek utama</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian tafsiran interaksi yang berarti. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua faktor — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam tafsiran interaksi yang berarti</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua faktor, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — contoh dua faktor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran interaksi yang berarti. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua faktor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua faktor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran interaksi yang berarti yang memuat contoh dua faktor: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada contoh dua faktor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua faktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua faktor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran interaksi yang berarti dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian tafsiran interaksi yang berarti. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua faktor ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan mengapa interaksi menang atas efek utama dalam konteks tafsiran interaksi yang berarti secara sahih (unit 9.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip mengapa interaksi menang atas efek utama pada tafsiran interaksi yang berarti dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja mengapa interaksi menang atas efek utama menekankan pemisahan efek marjinal dan efek sederhana dalam konteks tafsiran interaksi yang berarti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja mengapa interaksi menang atas efek utama: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 9.1: Ketika F_AB signifikan, efek suhu tidak lagi tunggal melainkan wajib dirinci per taraf lama proses. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Fokus mengapa interaksi menang atas efek utama terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman mengapa interaksi menang atas efek utama mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada mengapa interaksi menang atas efek utama: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Membedakan signifikansi statistik dan makna praktis</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian tafsiran interaksi yang berarti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa efek interaksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam tafsiran interaksi yang berarti</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa efek interaksi dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — memeriksa efek interaksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran interaksi yang berarti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa efek interaksi bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa efek interaksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran interaksi yang berarti diambil kasus yang memuat memeriksa efek interaksi, lalu memeriksa efek interaksi dikerjakan mengikuti pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa efek interaksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa efek interaksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran interaksi yang berarti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tafsiran interaksi yang berarti dengan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa efek interaksi, kekeliruan khas pembaca adalah tertukar antara memeriksa efek interaksi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji membedakan signifikansi statistik dan makna praktis dalam konteks tafsiran interaksi yang berarti secara sahih (unit 9.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip membedakan signifikansi statistik dan makna praktis pada tafsiran interaksi yang berarti dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis membedakan signifikansi statistik dan makna praktis menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada tafsiran interaksi yang berarti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang membedakan signifikansi statistik dan makna praktis: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam tafsiran interaksi yang berarti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 9.2: Pada n sangat besar, interaksi kecil 0,1 unit bisa signifikan statistik tetapi tidak berarti secara operasional. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat membedakan signifikansi statistik dan makna praktis dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis membedakan signifikansi statistik dan makna praktis melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di membedakan signifikansi statistik dan makna praktis.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Menafsirkan interaksi tanpa persilangan (ordinal)</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian tafsiran interaksi yang berarti. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan pola sel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran interaksi yang berarti.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam tafsiran interaksi yang berarti</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan pola sel, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — menyimpulkan pola sel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran interaksi yang berarti. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan pola sel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan pola sel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran interaksi yang berarti yang memuat menyimpulkan pola sel: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada menyimpulkan pola sel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan pola sel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan pola sel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran interaksi yang berarti. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji menafsirkan interaksi tanpa persilangan (ordinal) dalam konteks tafsiran interaksi yang berarti secara sahih (unit 9.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip menafsirkan interaksi tanpa persilangan (ordinal) pada tafsiran interaksi yang berarti dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis menafsirkan interaksi tanpa persilangan (ordinal) menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada tafsiran interaksi yang berarti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung menafsirkan interaksi tanpa persilangan (ordinal): periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai tafsiran interaksi yang berarti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 9.3: Suhu tinggi selalu mengalahkan suhu rendah di kedua waktu, namun selisih keunggulannya melonjak empat kali saat waktu lama. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Fokus menafsirkan interaksi tanpa persilangan (ordinal) terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Konsep menafsirkan interaksi tanpa persilangan (ordinal) memperkuat materi Bab 8 dan langsung dipakai sebagai pijakan pengerjaan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di menafsirkan interaksi tanpa persilangan (ordinal).</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Menafsirkan interaksi bersilangan (disordinal)</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian tafsiran interaksi yang berarti. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sel rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam tafsiran interaksi yang berarti</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sel rata-rata sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — mencatat sel rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran interaksi yang berarti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sel rata-rata diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sel rata-rata pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sel rata-rata dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada mencatat sel rata-rata, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sel rata-rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sel rata-rata dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran interaksi yang berarti dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sel rata-rata sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan menafsirkan interaksi bersilangan (disordinal) dalam konteks tafsiran interaksi yang berarti secara sahih (unit 9.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip menafsirkan interaksi bersilangan (disordinal) pada tafsiran interaksi yang berarti dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik menafsirkan interaksi bersilangan (disordinal), validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di tafsiran interaksi yang berarti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja menafsirkan interaksi bersilangan (disordinal): (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 9.4: Rekomendasi terbaik berubah sepenuhnya bergantung pada kondisi faktor pendamping yang dipilih. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Uraian menafsirkan interaksi bersilangan (disordinal) memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Konsep menafsirkan interaksi bersilangan (disordinal) memperkuat materi Bab 8 dan langsung dipakai sebagai pijakan pengerjaan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada menafsirkan interaksi bersilangan (disordinal): mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Komunikasi hasil interaksi kepada pemangku kebijakan</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian tafsiran interaksi yang berarti. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun dua faktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam tafsiran interaksi yang berarti</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun dua faktor sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun dua faktor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran interaksi yang berarti, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun dua faktor diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun dua faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun dua faktor dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada latihan menyusun dua faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun dua faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun dua faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran interaksi yang berarti. Ruang subbab sebelumnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran interaksi yang berarti untuk dipakai pada bab berikutnya, "Tindak lanjut pada interaksi". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun dua faktor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun dua faktor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran interaksi yang berarti. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan komunikasi hasil interaksi kepada pemangku kebijakan dalam konteks tafsiran interaksi yang berarti secara sahih (unit 9.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian memperkuat prinsip komunikasi hasil interaksi kepada pemangku kebijakan pada tafsiran interaksi yang berarti dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis komunikasi hasil interaksi kepada pemangku kebijakan menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada tafsiran interaksi yang berarti.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca komunikasi hasil interaksi kepada pemangku kebijakan: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan tafsiran interaksi yang berarti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 9.5: Tampilkan grafik garis rata-rata sel bersama tabel perbandingan sehingga pesan sinergi mudah dipahami. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan komunikasi hasil interaksi kepada pemangku kebijakan tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Temuan komunikasi hasil interaksi kepada pemangku kebijakan memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik komunikasi hasil interaksi kepada pemangku kebijakan, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Tindak lanjut pada interaksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tindak lanjut pada interaksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menguraikan analisis efek sederhana (simple effects) dan perbandingan sel saat interaksi signifikan.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Pengertian uji efek sederhana pada tiap taraf</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian tindak lanjut pada interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua faktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam tindak lanjut pada interaksi</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua faktor, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (contoh dua faktor) diurai lebih dulu, sebab kekeliruan pada tindak lanjut pada interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua faktor.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua faktor, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tindak lanjut pada interaksi yang memuat contoh dua faktor: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada contoh dua faktor baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua faktor diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua faktor, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tindak lanjut pada interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian tindak lanjut pada interaksi. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis pengertian uji efek sederhana pada tiap taraf dalam konteks tindak lanjut pada interaksi secara sahih (unit 10.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip pengertian uji efek sederhana pada tiap taraf pada tindak lanjut pada interaksi dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi pengertian uji efek sederhana pada tiap taraf dalam tindak lanjut pada interaksi membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Box et al., 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung pengertian uji efek sederhana pada tiap taraf: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai tindak lanjut pada interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 10.1: Hitung efek waktu terpisah di suhu rendah (80−72 = +8) dan di suhu tinggi (96−76 = +20). (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pengertian uji efek sederhana pada tiap taraf terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Temuan pengertian uji efek sederhana pada tiap taraf memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik pengertian uji efek sederhana pada tiap taraf, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Membandingkan kombinasi sel terbaik terhadap lain</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian tindak lanjut pada interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa efek interaksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam tindak lanjut pada interaksi</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa efek interaksi dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa efek interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tindak lanjut pada interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa efek interaksi bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa efek interaksi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tindak lanjut pada interaksi diambil kasus yang memuat memeriksa efek interaksi, lalu memeriksa efek interaksi dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa efek interaksi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa efek interaksi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tindak lanjut pada interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tindak lanjut pada interaksi dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan membandingkan kombinasi sel terbaik terhadap lain dalam konteks tindak lanjut pada interaksi secara sahih (unit 10.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian membandingkan prinsip membandingkan kombinasi sel terbaik terhadap lain pada tindak lanjut pada interaksi dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis membandingkan kombinasi sel terbaik terhadap lain menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada tindak lanjut pada interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang membandingkan kombinasi sel terbaik terhadap lain: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam tindak lanjut pada interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 10.2: Kombinasi (suhu tinggi, waktu lama) mencapai rata-rata 96, unggul 16 poin dari (suhu rendah, waktu lama). (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat membandingkan kombinasi sel terbaik terhadap lain dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Konsep membandingkan kombinasi sel terbaik terhadap lain memperkuat materi Bab 9 dan langsung dipakai sebagai pijakan pengerjaan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati dalam membandingkan kombinasi sel terbaik terhadap lain, tanpa ulangan sel (n = 1) tidak ada MSE murni untuk menguji signifikansi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Mengontrol laju galat keluarga dengan uji Tukey</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian tindak lanjut pada interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan pola sel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam tindak lanjut pada interaksi</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan pola sel dipahami mengikuti pakem cabang Statistika — bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan pola sel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tindak lanjut pada interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan pola sel bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan pola sel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tindak lanjut pada interaksi diambil kasus yang memuat menyimpulkan pola sel, lalu menyimpulkan pola sel dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan pola sel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan pola sel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tindak lanjut pada interaksi. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tindak lanjut pada interaksi dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung mengontrol laju galat keluarga dengan uji tukey dalam konteks tindak lanjut pada interaksi secara sahih (unit 10.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip mengontrol laju galat keluarga dengan uji tukey pada tindak lanjut pada interaksi dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja mengontrol laju galat keluarga dengan uji tukey menekankan pemisahan efek marjinal dan efek sederhana dalam konteks tindak lanjut pada interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat mengontrol laju galat keluarga dengan uji tukey: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada tindak lanjut pada interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 10.3: Saat membandingkan seluruh pasangan sel, pakai penyesuaian Tukey HSD agar peluang salah tolak tidak membengkak. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian mengontrol laju galat keluarga dengan uji tukey memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan mengontrol laju galat keluarga dengan uji tukey menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada mengontrol laju galat keluarga dengan uji tukey: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Tindak lanjut ketika interaksi tidak signifikan</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian tindak lanjut pada interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sel rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam tindak lanjut pada interaksi</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sel rata-rata dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — mencatat sel rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tindak lanjut pada interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sel rata-rata bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sel rata-rata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tindak lanjut pada interaksi diambil kasus yang memuat mencatat sel rata-rata, lalu mencatat sel rata-rata dikerjakan mengikuti pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sel rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sel rata-rata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tindak lanjut pada interaksi. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan tindak lanjut pada interaksi dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir tindak lanjut ketika interaksi tidak signifikan dalam konteks tindak lanjut pada interaksi secara sahih (unit 10.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip tindak lanjut ketika interaksi tidak signifikan pada tindak lanjut pada interaksi dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja tindak lanjut ketika interaksi tidak signifikan menekankan pemisahan efek marjinal dan efek sederhana dalam konteks tindak lanjut pada interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca tindak lanjut ketika interaksi tidak signifikan: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan tindak lanjut pada interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 10.4: Jika H₀ interaksi gagal ditolak, kembali uji dan laporkan perbandingan efek utama A serta B secara langsung. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Kajian tindak lanjut ketika interaksi tidak signifikan mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Temuan tindak lanjut ketika interaksi tidak signifikan memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik tindak lanjut ketika interaksi tidak signifikan, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Menyederhanakan model ke aditif jika pantas</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian tindak lanjut pada interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun dua faktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam tindak lanjut pada interaksi</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun dua faktor sebagaimana dirumuskan pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun dua faktor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tindak lanjut pada interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun dua faktor diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun dua faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun dua faktor dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada latihan menyusun dua faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun dua faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun dua faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tindak lanjut pada interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat sel rata-rata") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun dua faktor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun dua faktor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tindak lanjut pada interaksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung menyederhanakan model ke aditif jika pantas dalam konteks tindak lanjut pada interaksi secara sahih (unit 10.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip menyederhanakan model ke aditif jika pantas pada tindak lanjut pada interaksi dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal menyederhanakan model ke aditif jika pantas mengacu pada model efek tetap dua faktor seimbang di ruang bahasan tindak lanjut pada interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur menyederhanakan model ke aditif jika pantas: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat tindak lanjut pada interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 10.5: Penggabungan SSAB ke galat hanya dipertimbangkan hati-hati bila bukti teoretis dan p-value sangat tinggi mendukung. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menyederhanakan model ke aditif jika pantas mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Konsep menyederhanakan model ke aditif jika pantas memperkuat materi Bab 9 dan langsung dipakai sebagai pijakan pengerjaan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di menyederhanakan model ke aditif jika pantas.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>F. Menentukan rekomendasi setelan optimal kombinasi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian tindak lanjut pada interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa interaksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam tindak lanjut pada interaksi</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa interaksi sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (memeriksa interaksi) diurai lebih dulu, sebab kekeliruan pada tindak lanjut pada interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa interaksi diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa interaksi dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada memeriksa interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tindak lanjut pada interaksi. Ruang subbab sebelumnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tindak lanjut pada interaksi untuk dipakai pada bab berikutnya, "Tabel efek dan interaksi". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa interaksi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis menentukan rekomendasi setelan optimal kombinasi dalam konteks tindak lanjut pada interaksi secara sahih (unit 10.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip menentukan rekomendasi setelan optimal kombinasi pada tindak lanjut pada interaksi dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja menentukan rekomendasi setelan optimal kombinasi menekankan pemisahan efek marjinal dan efek sederhana dalam konteks tindak lanjut pada interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja menentukan rekomendasi setelan optimal kombinasi: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 10.6: Pilih sel dengan rata-rata tertinggi sambil mempertimbangkan biaya energi waktu lama dan suhu tinggi. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik menentukan rekomendasi setelan optimal kombinasi menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Konsep menentukan rekomendasi setelan optimal kombinasi memperkuat materi Bab 9 dan langsung dipakai sebagai pijakan pengerjaan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di menentukan rekomendasi setelan optimal kombinasi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel efek dan interaksi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui kolom sumber; Kolom uji dan tafsiran; Contoh pengisian; Memeriksa efek interaksi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel efek dan interaksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merancang tabel kontras tanda (+/−) untuk menghitung efek utama dan interaksi secara sistematis.</p>
 
   <details>
-  <summary><h3>A. Kolom sumber</h3></summary>
-
+  <summary><h3>A. Matriks tanda (+1/−1) rancangan 2²</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom sumber secara tepat dalam rangkaian tabel efek dan interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom sumber tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom sumber dalam tabel efek dan interaksi</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom sumber sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Pembaca dikenalkan pada kosakata pokoknya — kolom sumber — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel efek dan interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom sumber diringkas oleh pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom sumber pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom sumber dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada kolom sumber, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom sumber yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom sumber dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel efek dan interaksi. Ruang subbab berikutnya ("Kolom uji dan tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom sumber meletakkan bekal bagi seluruh rangkaian tabel efek dan interaksi. Ke depan, hasilnya diteruskan ke "Kolom uji dan tafsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom sumber sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung matriks tanda (+1/−1) rancangan 2² dalam konteks tabel efek dan interaksi secara sahih (unit 11.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip matriks tanda (+1/−1) rancangan 2² pada tabel efek dan interaksi dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi matriks tanda (+1/−1) rancangan 2² mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada tabel efek dan interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang matriks tanda (+1/−1) rancangan 2²: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam tabel efek dan interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 11.1: Tulis empat baris sel (−,−), (+,−), (−,+), (+,+) lengkap dengan kolom perkalian interaksi AB. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik matriks tanda (+1/−1) rancangan 2² menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis matriks tanda (+1/−1) rancangan 2² melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di matriks tanda (+1/−1) rancangan 2² adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom uji dan tafsiran</h3></summary>
-
+  <summary><h3>B. Menghitung efek dari kombinasi linear rata-rata sel</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom uji dan tafsiran secara tepat dalam rangkaian tabel efek dan interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom uji — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom uji dalam tabel efek dan interaksi</li>
-    <li>Pokok tafsiran pada subbab ini</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom uji dan tafsiran, dibaca persis dalam pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — kolom uji; tafsiran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel efek dan interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom uji dan tafsiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom uji dan tafsiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel efek dan interaksi yang memuat kolom uji: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada kolom uji dan tafsiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom uji diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom uji dan tafsiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel efek dan interaksi. Ruang subbab sebelumnya ("Kolom sumber") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom sumber" sebagai bekal masuk; tanpa bekal itu, kolom uji dan tafsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan menghitung efek dari kombinasi linear rata-rata sel dalam konteks tabel efek dan interaksi secara sahih (unit 11.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip menghitung efek dari kombinasi linear rata-rata sel pada tabel efek dan interaksi dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal menghitung efek dari kombinasi linear rata-rata sel mengacu pada model efek tetap dua faktor seimbang di ruang bahasan tabel efek dan interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung menghitung efek dari kombinasi linear rata-rata sel: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai tabel efek dan interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 11.2: Dengan vektor rata-rata [72, 76, 80, 96], efek A = 10.0, efek B = 14.0, dan efek AB = 6.0. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik menghitung efek dari kombinasi linear rata-rata sel menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Temuan menghitung efek dari kombinasi linear rata-rata sel memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada menghitung efek dari kombinasi linear rata-rata sel: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Membaca setengah efek vs efek penuh</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel efek dan interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel efek dan interaksi</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel efek dan interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel efek dan interaksi yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel efek dan interaksi. Ruang subbab sebelumnya ("Kolom uji dan tafsiran") dan subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom uji dan tafsiran" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung membaca setengah efek vs efek penuh dalam konteks tabel efek dan interaksi secara sahih (unit 11.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjabarkan prinsip membaca setengah efek vs efek penuh pada tabel efek dan interaksi dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis membaca setengah efek vs efek penuh menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada tabel efek dan interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja membaca setengah efek vs efek penuh: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 11.3: Literatur Montgomery mendefinisikan efek penuh (selisih rata-rata taraf + dan −), sedangkan parameter model α₁ bernilai setengahnya. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Kajian membaca setengah efek vs efek penuh mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Konsep membaca setengah efek vs efek penuh memperkuat materi Bab 10 dan langsung dipakai sebagai pijakan pengerjaan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik membaca setengah efek vs efek penuh, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>D. Menautkan langsung kuadrat efek dengan SS</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian tabel efek dan interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa efek interaksi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam tabel efek dan interaksi</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa efek interaksi, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — memeriksa efek interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel efek dan interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa efek interaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa efek interaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel efek dan interaksi yang memuat memeriksa efek interaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada memeriksa efek interaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa efek interaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa efek interaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel efek dan interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa efek interaksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji menautkan langsung kuadrat efek dengan ss dalam konteks tabel efek dan interaksi secara sahih (unit 11.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian memperkuat prinsip menautkan langsung kuadrat efek dengan ss pada tabel efek dan interaksi dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi menautkan langsung kuadrat efek dengan ss dalam tabel efek dan interaksi membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Kutner et al., 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang menautkan langsung kuadrat efek dengan ss: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam tabel efek dan interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 11.4: Pada 2² dengan n ulangan, berlaku SS = (n × Efek²); cek AB: 3 × (6)² = 108 tepat. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat menautkan langsung kuadrat efek dengan ss dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Temuan menautkan langsung kuadrat efek dengan ss memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada menautkan langsung kuadrat efek dengan ss: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>E. Audit keortogonalan kolom tabel tanda</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian tabel efek dan interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa interaksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam tabel efek dan interaksi</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa interaksi sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (memeriksa interaksi) diurai lebih dulu, sebab kekeliruan pada tabel efek dan interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa interaksi diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa interaksi dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada memeriksa interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel efek dan interaksi. Ruang subbab sebelumnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel efek dan interaksi untuk dipakai pada bab berikutnya, "Kesalahan umum faktorial". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa interaksi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji audit keortogonalan kolom tabel tanda dalam konteks tabel efek dan interaksi secara sahih (unit 11.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip audit keortogonalan kolom tabel tanda pada tabel efek dan interaksi dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis audit keortogonalan kolom tabel tanda menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada tabel efek dan interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca audit keortogonalan kolom tabel tanda: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan tabel efek dan interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 11.5: Hasil kali titik sebarang dua kolom tanda berbeda selalu bernilai nol sehingga efek terukur saling bebas. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian audit keortogonalan kolom tabel tanda memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Konsep audit keortogonalan kolom tabel tanda memperkuat materi Bab 10 dan langsung dipakai sebagai pijakan pengerjaan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di audit keortogonalan kolom tabel tanda adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum faktorial</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui menafsirkan efek utama saat interaksi kuat; Salah derajat kebebasan interaksi; Melupakan ulangan; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum faktorial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membedah lima kekeliruan tersering saat merancang, menghitung, dan menafsirkan ANOVA dua faktor.</p>
 
   <details>
-  <summary><h3>A. Menafsirkan efek utama saat interaksi kuat</h3></summary>
-
+  <summary><h3>A. Menafsirkan efek utama sambil mengabaikan interaksi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan efek utama saat interaksi kuat secara tepat dalam rangkaian kesalahan umum faktorial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menafsirkan efek utama saat interaksi kuat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menafsirkan efek utama saat interaksi kuat dalam kesalahan umum faktorial</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menafsirkan efek utama saat interaksi kuat, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — menafsirkan efek utama saat interaksi kuat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum faktorial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menafsirkan efek utama saat interaksi kuat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menafsirkan efek utama saat interaksi kuat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum faktorial yang memuat menafsirkan efek utama saat interaksi kuat: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada menafsirkan efek utama saat interaksi kuat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menafsirkan efek utama saat interaksi kuat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menafsirkan efek utama saat interaksi kuat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum faktorial. Ruang subbab berikutnya ("Salah derajat kebebasan interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menafsirkan efek utama saat interaksi kuat meletakkan bekal bagi seluruh rangkaian kesalahan umum faktorial. Ke depan, hasilnya diteruskan ke "Salah derajat kebebasan interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan menafsirkan efek utama sambil mengabaikan interaksi dalam konteks kesalahan umum faktorial secara sahih (unit 12.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip menafsirkan efek utama sambil mengabaikan interaksi pada kesalahan umum faktorial dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal menafsirkan efek utama sambil mengabaikan interaksi mengacu pada model efek tetap dua faktor seimbang di ruang bahasan kesalahan umum faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja menafsirkan efek utama sambil mengabaikan interaksi: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 12.1: Menyebut suhu tinggi selalu naik +10 unit menyesatkan ketika pada waktu lama kenaikannya sebenarnya +16 unit. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian menafsirkan efek utama sambil mengabaikan interaksi memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman menafsirkan efek utama sambil mengabaikan interaksi mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik menafsirkan efek utama sambil mengabaikan interaksi, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Salah derajat kebebasan interaksi</h3></summary>
-
+  <summary><h3>B. Menjalankan faktorial 2×2 tanpa replikasi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah derajat kebebasan interaksi secara tepat dalam rangkaian kesalahan umum faktorial. Pada akhir subbab, pembaca sanggup membedakan salah derajat kebebasan interaksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum faktorial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah derajat kebebasan interaksi dalam kesalahan umum faktorial</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah derajat kebebasan interaksi sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — salah derajat kebebasan interaksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum faktorial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah derajat kebebasan interaksi diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah derajat kebebasan interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah derajat kebebasan interaksi dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada salah derajat kebebasan interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah derajat kebebasan interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah derajat kebebasan interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum faktorial. Ruang subbab sebelumnya ("Menafsirkan efek utama saat interaksi kuat") dan subbab berikutnya ("Melupakan ulangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan efek utama saat interaksi kuat" sebagai bekal masuk; tanpa bekal itu, salah derajat kebebasan interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Melupakan ulangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah derajat kebebasan interaksi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan menjalankan faktorial 2×2 tanpa replikasi dalam konteks kesalahan umum faktorial secara sahih (unit 12.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip menjalankan faktorial 2×2 tanpa replikasi pada kesalahan umum faktorial dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi menjalankan faktorial 2×2 tanpa replikasi mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada kesalahan umum faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca menjalankan faktorial 2×2 tanpa replikasi: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan kesalahan umum faktorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 12.2: Tanpa ulangan sel (n = 1), tak ada estimasi MSE murni untuk menguji signifikansi efek. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat menjalankan faktorial 2×2 tanpa replikasi dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Konsep menjalankan faktorial 2×2 tanpa replikasi memperkuat materi Bab 11 dan langsung dipakai sebagai pijakan pengerjaan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di menjalankan faktorial 2×2 tanpa replikasi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Melupakan ulangan</h3></summary>
-
+  <summary><h3>C. Memakai rumus jumlah kuadrat seimbang pada data takseimbang</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melupakan ulangan secara tepat dalam rangkaian kesalahan umum faktorial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai melupakan ulangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok melupakan ulangan dalam kesalahan umum faktorial</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti melupakan ulangan sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — melupakan ulangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum faktorial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur melupakan ulangan diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi melupakan ulangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus melupakan ulangan dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada melupakan ulangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data melupakan ulangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang melupakan ulangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum faktorial. Ruang subbab sebelumnya ("Salah derajat kebebasan interaksi") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah derajat kebebasan interaksi" sebagai bekal masuk; tanpa bekal itu, melupakan ulangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil melupakan ulangan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan memakai rumus jumlah kuadrat seimbang pada data takseimbang dalam konteks kesalahan umum faktorial secara sahih (unit 12.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip memakai rumus jumlah kuadrat seimbang pada data takseimbang pada kesalahan umum faktorial dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik memakai rumus jumlah kuadrat seimbang pada data takseimbang, validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di kesalahan umum faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja memakai rumus jumlah kuadrat seimbang pada data takseimbang: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 12.3: Bila ukuran sel n_ij berbeda, SS standar tidak lagi ortogonal dan butuh metode regresi (Tipe III). (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Fokus memakai rumus jumlah kuadrat seimbang pada data takseimbang terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Temuan memakai rumus jumlah kuadrat seimbang pada data takseimbang memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di memakai rumus jumlah kuadrat seimbang pada data takseimbang adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Lupa memverifikasi asumsi kesamaan varians sel</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum faktorial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum faktorial</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Statistika — sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum faktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum faktorial diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum faktorial. Ruang subbab sebelumnya ("Melupakan ulangan") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melupakan ulangan" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan umum faktorial dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis lupa memverifikasi asumsi kesamaan varians sel dalam konteks kesalahan umum faktorial secara sahih (unit 12.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip lupa memverifikasi asumsi kesamaan varians sel pada kesalahan umum faktorial dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja lupa memverifikasi asumsi kesamaan varians sel menekankan pemisahan efek marjinal dan efek sederhana dalam konteks kesalahan umum faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat lupa memverifikasi asumsi kesamaan varians sel: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada kesalahan umum faktorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 12.4: Sel bervarians jauh lebih besar dapat memicu rasio F palsu; periksa residual vs nilai prediksi. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat lupa memverifikasi asumsi kesamaan varians sel dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Konsep lupa memverifikasi asumsi kesamaan varians sel memperkuat materi Bab 11 dan langsung dipakai sebagai pijakan pengerjaan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik lupa memverifikasi asumsi kesamaan varians sel, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>E. Menyamakan interaksi statistik kecil dengan ketiadaan sinergi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian kesalahan umum faktorial. Pada akhir subbab, pembaca sanggup membedakan mencatat sel rata-rata dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum faktorial.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam kesalahan umum faktorial</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sel rata-rata dipahami mengikuti pakem cabang Statistika — metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — mencatat sel rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum faktorial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sel rata-rata bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sel rata-rata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum faktorial diambil kasus yang memuat mencatat sel rata-rata, lalu mencatat sel rata-rata dikerjakan mengikuti pakem statistik deskriptif lawan inferensial: generalisasi tak pasti sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sel rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sel rata-rata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum faktorial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum faktorial untuk dipakai pada bab berikutnya, "Latihan dua kali dua". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan umum faktorial dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat sel rata-rata, kekeliruan khas pembaca adalah tertukar antara mencatat sel rata-rata dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan menyamakan interaksi statistik kecil dengan ketiadaan sinergi dalam konteks kesalahan umum faktorial secara sahih (unit 12.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip menyamakan interaksi statistik kecil dengan ketiadaan sinergi pada kesalahan umum faktorial dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis menyamakan interaksi statistik kecil dengan ketiadaan sinergi menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada kesalahan umum faktorial.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca menyamakan interaksi statistik kecil dengan ketiadaan sinergi: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan kesalahan umum faktorial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 12.5: Uji berdaya rendah (n terlalu kecil) sering gagal mendeteksi interaksi penting secara praktis. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan menyamakan interaksi statistik kecil dengan ketiadaan sinergi tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan menyamakan interaksi statistik kecil dengan ketiadaan sinergi menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada menyamakan interaksi statistik kecil dengan ketiadaan sinergi: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan dua kali dua</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui soal sederhana; Soal data sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan dua kali dua sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Paket soal berhitung penuh untuk rancangan faktorial 2² dengan tiga ulangan per sel.</p>
 
   <details>
-  <summary><h3>A. Soal sederhana</h3></summary>
-
+  <summary><h3>A. Soal menghitung rata-rata sel dan marjinal</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sederhana secara tepat dalam rangkaian latihan dua kali dua. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sederhana dalam latihan dua kali dua</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal sederhana dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — soal sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua kali dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal sederhana bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan dua kali dua diambil kasus yang memuat soal sederhana, lalu soal sederhana dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan dua kali dua dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal data sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sederhana meletakkan bekal bagi seluruh rangkaian latihan dua kali dua. Ke depan, hasilnya diteruskan ke "Soal data sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan dua kali dua dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan soal menghitung rata-rata sel dan marjinal dalam konteks latihan dua kali dua secara sahih (unit 13.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjabarkan prinsip soal menghitung rata-rata sel dan marjinal pada latihan dua kali dua dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja soal menghitung rata-rata sel dan marjinal menekankan pemisahan efek marjinal dan efek sederhana dalam konteks latihan dua kali dua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja soal menghitung rata-rata sel dan marjinal: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 13.1: Untuk sel [72, 76, 80, 96], verifikasi grand mean 81,0 serta marjinal A [76, 86] dan B [74, 88]. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan soal menghitung rata-rata sel dan marjinal tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis soal menghitung rata-rata sel dan marjinal melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada soal menghitung rata-rata sel dan marjinal: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal data sedang</h3></summary>
-
+  <summary><h3>B. Soal menghitung efek utama dan interaksi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data sedang secara tepat dalam rangkaian latihan dua kali dua. Pada akhir subbab, pembaca sanggup membedakan soal data sedang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan dua kali dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data sedang dalam latihan dua kali dua</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal data sedang, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — soal data sedang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan dua kali dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal data sedang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal data sedang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan dua kali dua yang memuat soal data sedang: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada soal data sedang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal data sedang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal data sedang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan dua kali dua. Ruang subbab sebelumnya ("Soal sederhana") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sederhana" sebagai bekal masuk; tanpa bekal itu, soal data sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan soal menghitung efek utama dan interaksi dalam konteks latihan dua kali dua secara sahih (unit 13.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjabarkan prinsip soal menghitung efek utama dan interaksi pada latihan dua kali dua dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis soal menghitung efek utama dan interaksi menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada latihan dua kali dua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur soal menghitung efek utama dan interaksi: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat latihan dua kali dua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 13.2: Hitung efek penuh A = 10, B = 14, dan interaksi AB = 6 memakai tabel tanda (+/−). (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Kajian soal menghitung efek utama dan interaksi mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman soal menghitung efek utama dan interaksi mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di soal menghitung efek utama dan interaksi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Soal melengkapi SS, df, dan MS</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan dua kali dua. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan dua kali dua</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan dua kali dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan dua kali dua dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal data sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan dua kali dua. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan soal melengkapi ss, df, dan ms dalam konteks latihan dua kali dua secara sahih (unit 13.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengkritisi prinsip soal melengkapi ss, df, dan ms pada latihan dua kali dua dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik soal melengkapi ss, df, dan ms, validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di latihan dua kali dua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja soal melengkapi ss, df, dan ms: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 13.3: Lengkapi SSA=300, SSB=588, SSAB=108, SSE=32 dengan df [1, 1, 1, 8]. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Fokus soal melengkapi ss, df, dan ms terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Konsep soal melengkapi ss, df, dan ms memperkuat materi Bab 12 dan langsung dipakai sebagai pijakan pengerjaan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik soal melengkapi ss, df, dan ms, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Soal uji F dan putusan pada α = 0,05</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan dua kali dua. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan dua kali dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan dua kali dua</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan dua kali dua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan dua kali dua diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dua kali dua. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan dua kali dua dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis soal uji f dan putusan pada α = 0,05 dalam konteks latihan dua kali dua secara sahih (unit 13.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip soal uji f dan putusan pada α = 0,05 pada latihan dua kali dua dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis soal uji f dan putusan pada α = 0,05 menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada latihan dua kali dua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja soal uji f dan putusan pada α = 0,05: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 13.4: Bandingkan F_A=75, F_B=147, F_AB=27 terhadap F_kritis=5,32 lalu tarik kesimpulan. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat soal uji f dan putusan pada α = 0,05 dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Konsep soal uji f dan putusan pada α = 0,05 memperkuat materi Bab 12 dan langsung dipakai sebagai pijakan pengerjaan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di soal uji f dan putusan pada α = 0,05 adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Soal menggambar dan membaca grafik interaksi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian latihan dua kali dua. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun dua faktor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan dua kali dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam latihan dua kali dua</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun dua faktor sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun dua faktor — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua kali dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun dua faktor diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun dua faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun dua faktor dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada latihan menyusun dua faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun dua faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun dua faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan dua kali dua. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun dua faktor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun dua faktor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan dua kali dua. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan soal menggambar dan membaca grafik interaksi dalam konteks latihan dua kali dua secara sahih (unit 13.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip soal menggambar dan membaca grafik interaksi pada latihan dua kali dua dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis soal menggambar dan membaca grafik interaksi menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada latihan dua kali dua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat soal menggambar dan membaca grafik interaksi: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada latihan dua kali dua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 13.5: Sketsa dua garis dari 72→80 dan 76→96 lalu identifikasi tipe interaksi divergen. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik soal menggambar dan membaca grafik interaksi menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman soal menggambar dan membaca grafik interaksi mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada soal menggambar dan membaca grafik interaksi: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>F. Rubrik pemeriksaan keseimbangan dan tafsir sel</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian latihan dua kali dua. Pada akhir subbab, pembaca sanggup membedakan memeriksa interaksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan dua kali dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam latihan dua kali dua</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa interaksi sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Unsur istilah yang menyusunnya (memeriksa interaksi) diurai lebih dulu, sebab kekeliruan pada latihan dua kali dua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa interaksi diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa interaksi dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada memeriksa interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan dua kali dua. Ruang subbab sebelumnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan dua kali dua untuk dipakai pada bab berikutnya, "Latihan dua kali tiga". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa interaksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa interaksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan dua kali dua. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis rubrik pemeriksaan keseimbangan dan tafsir sel dalam konteks latihan dua kali dua secara sahih (unit 13.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip rubrik pemeriksaan keseimbangan dan tafsir sel pada latihan dua kali dua dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis rubrik pemeriksaan keseimbangan dan tafsir sel menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada latihan dua kali dua.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung rubrik pemeriksaan keseimbangan dan tafsir sel: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai latihan dua kali dua.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 13.6: Pastikan jumlah SS tepat 1.028 dan tafsir menyertakan efek sederhana per taraf. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Kajian rubrik pemeriksaan keseimbangan dan tafsir sel mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Temuan rubrik pemeriksaan keseimbangan dan tafsir sel memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di rubrik pemeriksaan keseimbangan dan tafsir sel adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan dua kali tiga</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui soal sederhana; Soal data sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan dua kali tiga sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan memperluas rumus df, SS, dan pembacaan interaksi pada rancangan 2×3.</p>
 
   <details>
-  <summary><h3>A. Soal sederhana</h3></summary>
-
+  <summary><h3>A. Menentukan df pada rancangan 2×3 (n = 4)</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sederhana secara tepat dalam rangkaian latihan dua kali tiga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal sederhana dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sederhana dalam latihan dua kali tiga</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal sederhana sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — soal sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua kali tiga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal sederhana diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal sederhana pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal sederhana dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada soal sederhana, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal sederhana yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal sederhana dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dua kali tiga. Ruang subbab berikutnya ("Soal data sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sederhana meletakkan bekal bagi seluruh rangkaian latihan dua kali tiga. Ke depan, hasilnya diteruskan ke "Soal data sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal sederhana sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan menentukan df pada rancangan 2×3 (n = 4) dalam konteks latihan dua kali tiga secara sahih (unit 14.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip menentukan df pada rancangan 2×3 (n = 4) pada latihan dua kali tiga dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik menentukan df pada rancangan 2×3 (n = 4), validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di latihan dua kali tiga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat menentukan df pada rancangan 2×3 (n = 4): padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada latihan dua kali tiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 14.1: Dengan a=2, b=3, n=4 (N=24): df_A=1, df_B=2, df_AB=2, df_E=18, dan df_T=23. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menentukan df pada rancangan 2×3 (n = 4) mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Konsep menentukan df pada rancangan 2×3 (n = 4) memperkuat materi Bab 13 dan langsung dipakai sebagai pijakan pengerjaan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di menentukan df pada rancangan 2×3 (n = 4) adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal data sedang</h3></summary>
-
+  <summary><h3>B. Mengidentifikasi perbedaan interaksi 2 df</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data sedang secara tepat dalam rangkaian latihan dua kali tiga. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal data sedang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data sedang dalam latihan dua kali tiga</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal data sedang dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — soal data sedang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan dua kali tiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal data sedang bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal data sedang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan dua kali tiga diambil kasus yang memuat soal data sedang, lalu soal data sedang dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal data sedang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal data sedang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dua kali tiga. Ruang subbab sebelumnya ("Soal sederhana") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sederhana" sebagai bekal masuk; tanpa bekal itu, soal data sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan dua kali tiga dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung mengidentifikasi perbedaan interaksi 2 df dalam konteks latihan dua kali tiga secara sahih (unit 14.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip mengidentifikasi perbedaan interaksi 2 df pada latihan dua kali tiga dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi mengidentifikasi perbedaan interaksi 2 df mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada latihan dua kali tiga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung mengidentifikasi perbedaan interaksi 2 df: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai latihan dua kali tiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 14.2: Interaksi 2 df berarti pola selisih antar dua taraf A diuji di tiga titik taraf B sekaligus. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian mengidentifikasi perbedaan interaksi 2 df memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman mengidentifikasi perbedaan interaksi 2 df mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di mengidentifikasi perbedaan interaksi 2 df adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan perbandingan berpasangan efek sederhana</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan dua kali tiga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan dua kali tiga</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua kali tiga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan dua kali tiga. Ruang subbab sebelumnya ("Soal data sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji latihan perbandingan berpasangan efek sederhana dalam konteks latihan dua kali tiga secara sahih (unit 14.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip latihan perbandingan berpasangan efek sederhana pada latihan dua kali tiga dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis latihan perbandingan berpasangan efek sederhana menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada latihan dua kali tiga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca latihan perbandingan berpasangan efek sederhana: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan latihan dua kali tiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 14.3: Bila F_AB signifikan pada α=0,05, uji selisih taraf A terpisah pada B₁, B₂, dan B₃. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Fokus latihan perbandingan berpasangan efek sederhana terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Konsep latihan perbandingan berpasangan efek sederhana memperkuat materi Bab 13 dan langsung dipakai sebagai pijakan pengerjaan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati dalam latihan perbandingan berpasangan efek sederhana, tanpa ulangan sel (n = 1) tidak ada MSE murni untuk menguji signifikansi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan membaca grafik tiga titik taraf B</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan dua kali tiga. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan dua kali tiga</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dua kali tiga, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan dua kali tiga yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dua kali tiga. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan latihan membaca grafik tiga titik taraf b dalam konteks latihan dua kali tiga secara sahih (unit 14.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip latihan membaca grafik tiga titik taraf b pada latihan dua kali tiga dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja latihan membaca grafik tiga titik taraf b menekankan pemisahan efek marjinal dan efek sederhana dalam konteks latihan dua kali tiga.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang latihan membaca grafik tiga titik taraf b: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam latihan dua kali tiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 14.4: Kenali kemungkinan garis sejajar di B₁–B₂ tetapi menyilang tajam pada titik B₃. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat latihan membaca grafik tiga titik taraf b dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman latihan membaca grafik tiga titik taraf b mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di latihan membaca grafik tiga titik taraf b.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>E. Rubrik konsistensi pembagi n dan b×n</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian latihan dua kali tiga. Pada akhir subbab, pembaca sanggup membedakan memeriksa interaksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan dua kali tiga.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam latihan dua kali tiga</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa interaksi sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — memeriksa interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan dua kali tiga. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa interaksi diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa interaksi dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada memeriksa interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dua kali tiga. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan dua kali tiga untuk dipakai pada bab berikutnya, "Soal cerita dua jenis pupuk dan dua varietas". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa interaksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa interaksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan dua kali tiga. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji rubrik konsistensi pembagi n dan b×n dalam konteks latihan dua kali tiga secara sahih (unit 14.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian memperkuat prinsip rubrik konsistensi pembagi n dan b×n pada latihan dua kali tiga dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi rubrik konsistensi pembagi n dan b×n dalam latihan dua kali tiga membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Montgomery, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung rubrik konsistensi pembagi n dan b×n: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai latihan dua kali tiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 14.5: Pastikan rata-rata marjinal A dibagi 3×4=12 pengamatan sedangkan B dibagi 2×4=8 pengamatan. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Uraian rubrik konsistensi pembagi n dan b×n memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan rubrik konsistensi pembagi n dan b×n menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada rubrik konsistensi pembagi n dan b×n: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita dua jenis pupuk dan dua varietas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan pola sel; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita dua jenis pupuk dan dua varietas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Studi kasus pertanian untuk membandingkan kinerja sinergi pupuk dan varietas tanaman.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Deskripsi data hasil panen (ton/ha)</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita dua jenis pupuk dan dua varietas. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita dua jenis pupuk dan dua varietas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita dua jenis pupuk dan dua varietas</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita dua jenis pupuk dan dua varietas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua jenis pupuk dan dua varietas. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita dua jenis pupuk dan dua varietas. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan deskripsi data hasil panen (ton/ha) dalam konteks soal cerita dua jenis pupuk dan dua varietas secara sahih (unit 15.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip deskripsi data hasil panen (ton/ha) pada soal cerita dua jenis pupuk dan dua varietas dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi deskripsi data hasil panen (ton/ha) mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur deskripsi data hasil panen (ton/ha): susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 15.1: Rata-rata sel: (P1,V1)=4,0; (P1,V2)=5,0; (P2,V1)=4,2; (P2,V2)=6,8 ton/ha. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat deskripsi data hasil panen (ton/ha) dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Temuan deskripsi data hasil panen (ton/ha) memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di deskripsi data hasil panen (ton/ha) adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
+  <summary><h3>B. Menghitung efek utama pupuk dan varietas</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian soal cerita dua jenis pupuk dan dua varietas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menganalisis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam soal cerita dua jenis pupuk dan dua varietas</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menganalisis dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Pembaca dikenalkan pada kosakata pokoknya — menganalisis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita dua jenis pupuk dan dua varietas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menganalisis bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menganalisis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita dua jenis pupuk dan dua varietas diambil kasus yang memuat menganalisis, lalu menganalisis dikerjakan mengikuti pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menganalisis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menganalisis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua jenis pupuk dan dua varietas. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan soal cerita dua jenis pupuk dan dua varietas dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan menghitung efek utama pupuk dan varietas dalam konteks soal cerita dua jenis pupuk dan dua varietas secara sahih (unit 15.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip menghitung efek utama pupuk dan varietas pada soal cerita dua jenis pupuk dan dua varietas dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja menghitung efek utama pupuk dan varietas menekankan pemisahan efek marjinal dan efek sederhana dalam konteks soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat menghitung efek utama pupuk dan varietas: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 15.2: Diperoleh efek utama pupuk = +1.00 ton/ha dan varietas = +1.80 ton/ha. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Fokus menghitung efek utama pupuk dan varietas terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman menghitung efek utama pupuk dan varietas mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik menghitung efek utama pupuk dan varietas, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Menghitung dan menafsirkan efek interaksi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian soal cerita dua jenis pupuk dan dua varietas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan pola sel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam soal cerita dua jenis pupuk dan dua varietas</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan pola sel, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (menyimpulkan pola sel) diurai lebih dulu, sebab kekeliruan pada soal cerita dua jenis pupuk dan dua varietas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan pola sel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan pola sel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita dua jenis pupuk dan dua varietas yang memuat menyimpulkan pola sel: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada menyimpulkan pola sel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan pola sel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan pola sel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita dua jenis pupuk dan dua varietas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan pola sel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan menghitung dan menafsirkan efek interaksi dalam konteks soal cerita dua jenis pupuk dan dua varietas secara sahih (unit 15.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjabarkan prinsip menghitung dan menafsirkan efek interaksi pada soal cerita dua jenis pupuk dan dua varietas dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal menghitung dan menafsirkan efek interaksi mengacu pada model efek tetap dua faktor seimbang di ruang bahasan soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca menghitung dan menafsirkan efek interaksi: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 15.3: Efek interaksi AB = +0.80 ton/ha menunjukkan varietas V2 merespons pupuk P2 jauh lebih kuat. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Kajian menghitung dan menafsirkan efek interaksi mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan menghitung dan menafsirkan efek interaksi menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada menghitung dan menafsirkan efek interaksi: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-
+  <summary><h3>D. Membandingkan kenaikan pada masing-masing varietas</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita dua jenis pupuk dan dua varietas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita dua jenis pupuk dan dua varietas</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita dua jenis pupuk dan dua varietas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita dua jenis pupuk dan dua varietas. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi membandingkan kenaikan pada masing-masing varietas dalam konteks soal cerita dua jenis pupuk dan dua varietas secara sahih (unit 15.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip membandingkan kenaikan pada masing-masing varietas pada soal cerita dua jenis pupuk dan dua varietas dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis membandingkan kenaikan pada masing-masing varietas menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja membandingkan kenaikan pada masing-masing varietas: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 15.4: Pupuk P2 hanya menambah +0,2 ton/ha pada V1 tetapi melonjak +1,8 ton/ha pada V2. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik membandingkan kenaikan pada masing-masing varietas menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Konsep membandingkan kenaikan pada masing-masing varietas memperkuat materi Bab 14 dan langsung dipakai sebagai pijakan pengerjaan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik membandingkan kenaikan pada masing-masing varietas, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>E. Rekomendasi tanam berbasis sinergi dan biaya</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian soal cerita dua jenis pupuk dan dua varietas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat sel rata-rata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam soal cerita dua jenis pupuk dan dua varietas</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sel rata-rata dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — mencatat sel rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita dua jenis pupuk dan dua varietas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sel rata-rata bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sel rata-rata dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita dua jenis pupuk dan dua varietas diambil kasus yang memuat mencatat sel rata-rata, lalu mencatat sel rata-rata dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sel rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sel rata-rata harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita dua jenis pupuk dan dua varietas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita dua jenis pupuk dan dua varietas untuk dipakai pada bab berikutnya, "Menaksir efek interaksi". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan soal cerita dua jenis pupuk dan dua varietas dengan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat sel rata-rata, kekeliruan khas pembaca adalah tertukar antara mencatat sel rata-rata dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan rekomendasi tanam berbasis sinergi dan biaya dalam konteks soal cerita dua jenis pupuk dan dua varietas secara sahih (unit 15.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip rekomendasi tanam berbasis sinergi dan biaya pada soal cerita dua jenis pupuk dan dua varietas dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi rekomendasi tanam berbasis sinergi dan biaya mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung rekomendasi tanam berbasis sinergi dan biaya: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai soal cerita dua jenis pupuk dan dua varietas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 15.5: Jangan buang anggaran pupuk P2 pada varietas V1; pasangkan P2 khusus untuk varietas V2. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Fokus rekomendasi tanam berbasis sinergi dan biaya terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan rekomendasi tanam berbasis sinergi dan biaya menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik rekomendasi tanam berbasis sinergi dan biaya, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir efek interaksi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua susunan sel; Memeriksa kewajaran; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir efek interaksi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Teknik cepat menaksir besaran efek interaksi dan selang kepercayaannya.</p>
 
   <details>
-  <summary><h3>A. Contoh dua susunan sel</h3></summary>
-
+  <summary><h3>A. Rumus selang kepercayaan efek interaksi 2²</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua susunan sel secara tepat dalam rangkaian menaksir efek interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh dua susunan sel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua susunan sel dalam menaksir efek interaksi</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua susunan sel, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — contoh dua susunan sel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir efek interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua susunan sel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua susunan sel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir efek interaksi yang memuat contoh dua susunan sel: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada contoh dua susunan sel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua susunan sel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua susunan sel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir efek interaksi. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua susunan sel meletakkan bekal bagi seluruh rangkaian menaksir efek interaksi. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan rumus selang kepercayaan efek interaksi 2² dalam konteks menaksir efek interaksi secara sahih (unit 16.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip rumus selang kepercayaan efek interaksi 2² pada menaksir efek interaksi dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis rumus selang kepercayaan efek interaksi 2² menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada menaksir efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung rumus selang kepercayaan efek interaksi 2²: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai menaksir efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 16.1: Galat baku efek ialah SE = √(4 MSE / N); untuk MSE=4 dan N=12 didapat SE = √(16/12) ≈ 1,155. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat rumus selang kepercayaan efek interaksi 2² dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman rumus selang kepercayaan efek interaksi 2² mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik rumus selang kepercayaan efek interaksi 2², lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
+  <summary><h3>B. Menentukan selang 95% bagi efek AB</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir efek interaksi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir efek interaksi</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir efek interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir efek interaksi diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir efek interaksi. Ruang subbab sebelumnya ("Contoh dua susunan sel") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua susunan sel" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir efek interaksi dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kewajaran, kekeliruan khas pembaca adalah tertukar antara memeriksa kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan menentukan selang 95% bagi efek ab dalam konteks menaksir efek interaksi secara sahih (unit 16.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip menentukan selang 95% bagi efek ab pada menaksir efek interaksi dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi menentukan selang 95% bagi efek ab mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada menaksir efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur menentukan selang 95% bagi efek ab: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat menaksir efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 16.2: Dengan t(0,025; 8) = 2,306, margin galat ≈ 2,66 sehingga efek AB = 6,0 berada di [3,34; 8,66]. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Uraian menentukan selang 95% bagi efek ab memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Temuan menentukan selang 95% bagi efek ab memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada menentukan selang 95% bagi efek ab: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Arti selang yang tidak memuat angka nol</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian menaksir efek interaksi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan pola sel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam menaksir efek interaksi</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan pola sel, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — menyimpulkan pola sel — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir efek interaksi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan pola sel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan pola sel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir efek interaksi yang memuat menyimpulkan pola sel: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada menyimpulkan pola sel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan pola sel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan pola sel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir efek interaksi. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan pola sel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan arti selang yang tidak memuat angka nol dalam konteks menaksir efek interaksi secara sahih (unit 16.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian memperkuat prinsip arti selang yang tidak memuat angka nol pada menaksir efek interaksi dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada topik arti selang yang tidak memuat angka nol, validitas inferensi menuntut replikasi bebas serta kesamaan varians antar sel di menaksir efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung arti selang yang tidak memuat angka nol: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai menaksir efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 16.3: Selang [3,34; 8,66] seluruhnya positif mengonfirmasi interaksi sinergis signifikan pada α = 0,05. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik arti selang yang tidak memuat angka nol menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman arti selang yang tidak memuat angka nol mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hati-hati dalam arti selang yang tidak memuat angka nol, tanpa ulangan sel (n = 1) tidak ada MSE murni untuk menguji signifikansi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Menaksir kebutuhan jumlah ulangan minimum</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian menaksir efek interaksi. Pada akhir subbab, pembaca sanggup membedakan mencatat sel rata-rata dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir efek interaksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam menaksir efek interaksi</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sel rata-rata, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (mencatat sel rata-rata) diurai lebih dulu, sebab kekeliruan pada menaksir efek interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sel rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sel rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir efek interaksi yang memuat mencatat sel rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada mencatat sel rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sel rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sel rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir efek interaksi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun dua faktor", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat sel rata-rata ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji menaksir kebutuhan jumlah ulangan minimum dalam konteks menaksir efek interaksi secara sahih (unit 16.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip menaksir kebutuhan jumlah ulangan minimum pada menaksir efek interaksi dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi menaksir kebutuhan jumlah ulangan minimum dalam menaksir efek interaksi membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Montgomery, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Metode periksa cepat menaksir kebutuhan jumlah ulangan minimum: padankan tanda positif/negatif matriks kontras dengan selisih rata-rata sel pada menaksir efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 16.4: Memperbesar ulangan dari n=3 ke n=12 memotong setengah galat baku estimasi efek. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Prinsip pengacakan dan pengendalian lingkungan percobaan di balik menaksir kebutuhan jumlah ulangan minimum menjadi milik Buku 24.</p>
+  <h4>Keterkaitan</h4><p>Temuan menaksir kebutuhan jumlah ulangan minimum memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada menaksir kebutuhan jumlah ulangan minimum: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun dua faktor</h3></summary>
-
+  <summary><h3>E. Uji kewajaran ukuran efek terhadap variasi galat</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun dua faktor secara tepat dalam rangkaian menaksir efek interaksi. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun dua faktor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir efek interaksi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun dua faktor dalam menaksir efek interaksi</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun dua faktor dipahami mengikuti pakem cabang Statistika — penduga tak bias, efisien, konsisten, dan cukup. Unsur istilah yang menyusunnya (latihan menyusun dua faktor) diurai lebih dulu, sebab kekeliruan pada menaksir efek interaksi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun dua faktor bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun dua faktor dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir efek interaksi diambil kasus yang memuat latihan menyusun dua faktor, lalu latihan menyusun dua faktor dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun dua faktor dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun dua faktor harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir efek interaksi. Ruang subbab sebelumnya ("Mencatat sel rata-rata") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, latihan menyusun dua faktor kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir efek interaksi dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun dua faktor, kekeliruan khas pembaca adalah tertukar antara latihan menyusun dua faktor dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis uji kewajaran ukuran efek terhadap variasi galat dalam konteks menaksir efek interaksi secara sahih (unit 16.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip uji kewajaran ukuran efek terhadap variasi galat pada menaksir efek interaksi dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal uji kewajaran ukuran efek terhadap variasi galat mengacu pada model efek tetap dua faktor seimbang di ruang bahasan menaksir efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur uji kewajaran ukuran efek terhadap variasi galat: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat menaksir efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 16.5: Efek interaksi 6,0 setara tiga kali simpangan baku galat (√4 = 2,0), tergolong sangat besar. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat uji kewajaran ukuran efek terhadap variasi galat dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Hasil pada uji kewajaran ukuran efek terhadap variasi galat membantu membedah kesalahan umum faktorial (Bab 12) serta soal latihan Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di uji kewajaran ukuran efek terhadap variasi galat.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>F. Format ringkas pelaporan taksiran efek</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian menaksir efek interaksi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa interaksi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam menaksir efek interaksi</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa interaksi sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — memeriksa interaksi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir efek interaksi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa interaksi diringkas oleh pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa interaksi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa interaksi dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada memeriksa interaksi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa interaksi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa interaksi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir efek interaksi. Ruang subbab sebelumnya ("Latihan menyusun dua faktor") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir efek interaksi untuk dipakai pada bab berikutnya, "Faktorial dan keputusan budidaya". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa interaksi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa interaksi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir efek interaksi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir format ringkas pelaporan taksiran efek dalam konteks menaksir efek interaksi secara sahih (unit 16.6).</p>
+  <h4>Poin bahasan</h4><p>Uraian menjelaskan prinsip format ringkas pelaporan taksiran efek pada menaksir efek interaksi dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja format ringkas pelaporan taksiran efek menekankan pemisahan efek marjinal dan efek sederhana dalam konteks menaksir efek interaksi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca format ringkas pelaporan taksiran efek: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan menaksir efek interaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 16.6: Laporkan estimasi titik beserta batas bawah-atas selang kepercayaan 95% dan satuan asli. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat format ringkas pelaporan taksiran efek dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman format ringkas pelaporan taksiran efek mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada format ringkas pelaporan taksiran efek: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Faktorial dan keputusan budidaya</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui contoh dua faktor; Memeriksa efek interaksi; Menyimpulkan pola sel; Mencatat sel rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan faktorial dan keputusan budidaya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menerjemahkan tabel ANOVA faktorial menjadi keputusan operasional berbiaya efisien.</p>
 
   <details>
-  <summary><h3>A. Contoh dua faktor</h3></summary>
-
+  <summary><h3>A. Menimbang keuntungan ekstra vs tambahan biaya</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua faktor secara tepat dalam rangkaian faktorial dan keputusan budidaya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua faktor tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua faktor dalam faktorial dan keputusan budidaya</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua faktor sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (contoh dua faktor) diurai lebih dulu, sebab kekeliruan pada faktorial dan keputusan budidaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua faktor diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua faktor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua faktor dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada contoh dua faktor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua faktor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua faktor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktorial dan keputusan budidaya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa efek interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua faktor meletakkan bekal bagi seluruh rangkaian faktorial dan keputusan budidaya. Ke depan, hasilnya diteruskan ke "Memeriksa efek interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua faktor sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh dua faktor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam faktorial dan keputusan budidaya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan menimbang keuntungan ekstra vs tambahan biaya dalam konteks faktorial dan keputusan budidaya secara sahih (unit 17.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip menimbang keuntungan ekstra vs tambahan biaya pada faktorial dan keputusan budidaya dengan angka terverifikasi (Moore et al., 2021).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja menimbang keuntungan ekstra vs tambahan biaya menekankan pemisahan efek marjinal dan efek sederhana dalam konteks faktorial dan keputusan budidaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Aturan baca menimbang keuntungan ekstra vs tambahan biaya: bandingkan F hitung terhadap nilai F kritis pada α = 0,05 sebelum menarik putusan faktorial dan keputusan budidaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 17.1: Kenaikan +1,8 ton/ha dari pupuk P2 pada V2 menguntungkan bila nilainya melebihi selisih harga pupuk. (Moore et al., 2021).</p>
+  <h4>Batas Cakupan</h4><p>Fokus menimbang keuntungan ekstra vs tambahan biaya terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan menimbang keuntungan ekstra vs tambahan biaya menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik menimbang keuntungan ekstra vs tambahan biaya, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa efek interaksi</h3></summary>
-
+  <summary><h3>B. Strategi menghindari kombinasi sinergi negatif</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa efek interaksi secara tepat dalam rangkaian faktorial dan keputusan budidaya. Pada akhir subbab, pembaca sanggup membedakan memeriksa efek interaksi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam faktorial dan keputusan budidaya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa efek interaksi dalam faktorial dan keputusan budidaya</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa efek interaksi, dibaca persis dalam pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Istilah penyusunnya — memeriksa efek interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktorial dan keputusan budidaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa efek interaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa efek interaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktorial dan keputusan budidaya yang memuat memeriksa efek interaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada memeriksa efek interaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa efek interaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa efek interaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam faktorial dan keputusan budidaya. Ruang subbab sebelumnya ("Contoh dua faktor") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua faktor" sebagai bekal masuk; tanpa bekal itu, memeriksa efek interaksi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa efek interaksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menganalisis strategi menghindari kombinasi sinergi negatif dalam konteks faktorial dan keputusan budidaya secara sahih (unit 17.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip strategi menghindari kombinasi sinergi negatif pada faktorial dan keputusan budidaya dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal strategi menghindari kombinasi sinergi negatif mengacu pada model efek tetap dua faktor seimbang di ruang bahasan faktorial dan keputusan budidaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja strategi menghindari kombinasi sinergi negatif: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 17.2: Data faktorial mencegah pemakaian pasangan perlakuan yang saling melemahkan performa. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Fokus strategi menghindari kombinasi sinergi negatif terbatas pada model efek tetap dua faktor seimbang; rancangan acak dan campuran berada di buku lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis strategi menghindari kombinasi sinergi negatif melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik strategi menghindari kombinasi sinergi negatif, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Menetapkan standar operasi terpisah per kondisi</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian faktorial dan keputusan budidaya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan pola sel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam faktorial dan keputusan budidaya</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan pola sel, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (menyimpulkan pola sel) diurai lebih dulu, sebab kekeliruan pada faktorial dan keputusan budidaya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan pola sel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan pola sel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktorial dan keputusan budidaya yang memuat menyimpulkan pola sel: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada menyimpulkan pola sel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan pola sel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan pola sel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktorial dan keputusan budidaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa efek interaksi") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa efek interaksi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan pola sel ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan menetapkan standar operasi terpisah per kondisi dalam konteks faktorial dan keputusan budidaya secara sahih (unit 17.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian menelaah prinsip menetapkan standar operasi terpisah per kondisi pada faktorial dan keputusan budidaya dengan angka terverifikasi (Montgomery, 2020).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal menetapkan standar operasi terpisah per kondisi mengacu pada model efek tetap dua faktor seimbang di ruang bahasan faktorial dan keputusan budidaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah hitung menetapkan standar operasi terpisah per kondisi: periksa interaksi AB lebih dulu, lalu hitung SS, df, MS, dan rasio F sesuai faktorial dan keputusan budidaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 17.3: Jika interaksi bersilang nyata, buat panduan rekomendasi khusus untuk tiap jenis lahan atau varietas. (Montgomery, 2020).</p>
+  <h4>Batas Cakupan</h4><p>Uraian menetapkan standar operasi terpisah per kondisi memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Temuan menetapkan standar operasi terpisah per kondisi memperjelas hubungan antara efek interaksi dan selang kepercayaan pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Jangan lupa membandingkan nilai efek sederhana dengan biaya operasional sebelum menentukan pilihan terbaik di menetapkan standar operasi terpisah per kondisi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>D. Evaluasi risiko variabilitas antar ulangan</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian faktorial dan keputusan budidaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat sel rata-rata — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam faktorial dan keputusan budidaya</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sel rata-rata, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — mencatat sel rata-rata — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di faktorial dan keputusan budidaya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sel rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sel rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktorial dan keputusan budidaya yang memuat mencatat sel rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label diterapkan pada mencatat sel rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sel rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sel rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam faktorial dan keputusan budidaya. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Memeriksa interaksi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa interaksi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan evaluasi risiko variabilitas antar ulangan dalam konteks faktorial dan keputusan budidaya secara sahih (unit 17.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian memperkuat prinsip evaluasi risiko variabilitas antar ulangan pada faktorial dan keputusan budidaya dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengertian formal evaluasi risiko variabilitas antar ulangan mengacu pada model efek tetap dua faktor seimbang di ruang bahasan faktorial dan keputusan budidaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur evaluasi risiko variabilitas antar ulangan: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat faktorial dan keputusan budidaya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 17.4: Selain rata-rata tertinggi, perhatikan apakah suatu kombinasi menghasilkan variasi panen terlalu lebar. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan evaluasi risiko variabilitas antar ulangan tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis evaluasi risiko variabilitas antar ulangan melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada evaluasi risiko variabilitas antar ulangan: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa interaksi</h3></summary>
-
+  <summary><h3>E. Kapan melakukan eksperimen lanjutan di luar 2²</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa interaksi secara tepat dalam rangkaian faktorial dan keputusan budidaya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa interaksi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa interaksi dalam faktorial dan keputusan budidaya</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa interaksi, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — memeriksa interaksi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam faktorial dan keputusan budidaya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa interaksi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa interaksi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang faktorial dan keputusan budidaya yang memuat memeriksa interaksi: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada memeriksa interaksi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa interaksi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa interaksi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini faktorial dan keputusan budidaya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sel rata-rata" sebagai bekal masuk; tanpa bekal itu, memeriksa interaksi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal faktorial dan keputusan budidaya untuk dipakai pada bab berikutnya, "Kajian kasus dua suhu dan dua lama proses". Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa interaksi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir kapan melakukan eksperimen lanjutan di luar 2² dalam konteks faktorial dan keputusan budidaya secara sahih (unit 17.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengaitkan prinsip kapan melakukan eksperimen lanjutan di luar 2² pada faktorial dan keputusan budidaya dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja kapan melakukan eksperimen lanjutan di luar 2² menekankan pemisahan efek marjinal dan efek sederhana dalam konteks faktorial dan keputusan budidaya.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja kapan melakukan eksperimen lanjutan di luar 2²: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 17.5: Jika efek utama dan interaksi sangat kuat, perluas ke rancangan bertaraf lebih rapat untuk mencari titik puncak. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat kapan melakukan eksperimen lanjutan di luar 2² dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman kapan melakukan eksperimen lanjutan di luar 2² mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada kapan melakukan eksperimen lanjutan di luar 2²: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus dua suhu dan dua lama proses</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "ANOVA Faktorial dan Interaksi" (Bidang Matematika, cabang Statistika, kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan pola sel; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus dua suhu dan dua lama proses sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Sintesis lengkap tabel ANOVA 2×2 untuk optimasi rendemen proses produksi.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Deskripsi data eksperimen rendemen (N = 12)</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus dua suhu dan dua lama proses. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus dua suhu dan dua lama proses</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dua suhu dan dua lama proses, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dua suhu dan dua lama proses yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dua suhu dan dua lama proses dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus dua suhu dan dua lama proses. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memetakan deskripsi data eksperimen rendemen (n = 12) dalam konteks kajian kasus dua suhu dan dua lama proses secara sahih (unit 18.1).</p>
+  <h4>Poin bahasan</h4><p>Uraian mengukur prinsip deskripsi data eksperimen rendemen (n = 12) pada kajian kasus dua suhu dan dua lama proses dengan angka terverifikasi (Walpole et al., 2012).</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisi kerja deskripsi data eksperimen rendemen (n = 12) menekankan pemisahan efek marjinal dan efek sederhana dalam konteks kajian kasus dua suhu dan dua lama proses.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang deskripsi data eksperimen rendemen (n = 12): pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam kajian kasus dua suhu dan dua lama proses.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 18.1: Suhu rendah [70,72,74] dan [78,80,82]; suhu tinggi [74,76,78] dan [94,96,98]. (Walpole et al., 2012).</p>
+  <h4>Batas Cakupan</h4><p>Kajian deskripsi data eksperimen rendemen (n = 12) mengasumsikan sel memiliki ukuran ulangan sama (n_ij = n) agar dekomposisi tetap ortogonal.</p>
+  <h4>Keterkaitan</h4><p>Pemahaman deskripsi data eksperimen rendemen (n = 12) mendukung pengambilan keputusan budidaya dan operasional di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik deskripsi data eksperimen rendemen (n = 12), lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
+  <summary><h3>B. Ringkasan lengkap tabel ANOVA terhitung</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus dua suhu dan dua lama proses. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menganalisis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus dua suhu dan dua lama proses</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganalisis, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (menganalisis) diurai lebih dulu, sebab kekeliruan pada kajian kasus dua suhu dan dua lama proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganalisis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganalisis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dua suhu dan dua lama proses yang memuat menganalisis: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada menganalisis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganalisis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganalisis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dua suhu dan dua lama proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan pola sel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan pola sel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menganalisis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan ringkasan lengkap tabel anova terhitung dalam konteks kajian kasus dua suhu dan dua lama proses secara sahih (unit 18.2).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip ringkasan lengkap tabel anova terhitung pada kajian kasus dua suhu dan dua lama proses dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis ringkasan lengkap tabel anova terhitung menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada kajian kasus dua suhu dan dua lama proses.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang ringkasan lengkap tabel anova terhitung: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam kajian kasus dua suhu dan dua lama proses.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 18.2: SSA=300, SSB=588, SSAB=108, SSE=32, SST=1028; F_AB=27.00 (p kurang dari 0,001). (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>ANOVA satu arah dasar sebagai prasyarat ringkasan lengkap tabel anova terhitung dirujuk kembali ke Buku 25 sebelumnya.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis ringkasan lengkap tabel anova terhitung melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Jebakan umum di ringkasan lengkap tabel anova terhitung adalah memaksakan rumus ANOVA seimbang pada data dengan banyak ulangan sel berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan pola sel</h3></summary>
-
+  <summary><h3>C. Evaluasi asumsi sisaan dan pola grafik profil</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan pola sel secara tepat dalam rangkaian kajian kasus dua suhu dan dua lama proses. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan pola sel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan pola sel dalam kajian kasus dua suhu dan dua lama proses</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan pola sel sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan pola sel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dua suhu dan dua lama proses, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan pola sel diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pola sel pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan pola sel dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada menyimpulkan pola sel, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan pola sel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan pola sel dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dua suhu dan dua lama proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan pola sel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan pola sel sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguraikan evaluasi asumsi sisaan dan pola grafik profil dalam konteks kajian kasus dua suhu dan dua lama proses secara sahih (unit 18.3).</p>
+  <h4>Poin bahasan</h4><p>Uraian memeriksa prinsip evaluasi asumsi sisaan dan pola grafik profil pada kajian kasus dua suhu dan dua lama proses dengan angka terverifikasi (Kutner et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Istilah teknis evaluasi asumsi sisaan dan pola grafik profil menetapkan batas antara variasi akibat perlakuan, interaksi, dan galat acak pada kajian kasus dua suhu dan dua lama proses.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan kerja evaluasi asumsi sisaan dan pola grafik profil: (1) petakan taraf faktor, (2) gambar grafik profil, (3) evaluasi tabel ANOVA, (4) tafsirkan efek.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 18.3: Simpangan dalam setiap sel seragam [−2, 0, +2] dan grafik memperlihatkan sinergi divergen tajam. (Kutner et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian evaluasi asumsi sisaan dan pola grafik profil memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Alur analisis evaluasi asumsi sisaan dan pola grafik profil melengkapi keseluruhan rumpun 06 mengenai perancangan eksperimen dasar.</p>
+  <h4>Kesalahan umum</h4><p>Pada praktik evaluasi asumsi sisaan dan pola grafik profil, lupa memeriksa homogenitas ragam antar sel dapat menghasilkan rasio F menyesatkan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Analisis efek sederhana per tingkat suhu</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus dua suhu dan dua lama proses. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus dua suhu dan dua lama proses</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus dua suhu dan dua lama proses umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dua suhu dan dua lama proses dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan pola sel") dan subbab berikutnya ("Mencatat sel rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan pola sel" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sel rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus dua suhu dan dua lama proses. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menguji analisis efek sederhana per tingkat suhu dalam konteks kajian kasus dua suhu dan dua lama proses secara sahih (unit 18.4).</p>
+  <h4>Poin bahasan</h4><p>Uraian memeriksa prinsip analisis efek sederhana per tingkat suhu pada kajian kasus dua suhu dan dua lama proses dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi analisis efek sederhana per tingkat suhu dalam kajian kasus dua suhu dan dua lama proses membedakan taraf faktor a dan b, jumlah ulangan n, serta rata-rata sel ȳ_ij secara konsisten (Box et al., 2005).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur analisis efek sederhana per tingkat suhu: susun tabel rata-rata sel, hitung rata-rata marjinal, dan verifikasi keseimbangan jumlah kuadrat kajian kasus dua suhu dan dua lama proses.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 18.4: Di suhu rendah, waktu lama menaikkan +8 unit; di suhu tinggi, waktu lama menaikkan +20 unit. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Uraian analisis efek sederhana per tingkat suhu memprioritaskan intuisi grafik dan ketepatan perhitungan tangan transparan.</p>
+  <h4>Keterkaitan</h4><p>Hasil pada analisis efek sederhana per tingkat suhu membantu membedah kesalahan umum faktorial (Bab 12) serta soal latihan Bab 13–14.</p>
+  <h4>Kesalahan umum</h4><p>Kesalahan berulang pada analisis efek sederhana per tingkat suhu: mengira garis sedikit tidak sejajar di grafik otomatis membuktikan interaksi statistik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat sel rata-rata</h3></summary>
-
+  <summary><h3>E. Rekomendasi teknis setelan proses optimal</h3></summary>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sel rata-rata secara tepat dalam rangkaian kajian kasus dua suhu dan dua lama proses. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat sel rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sel rata-rata dalam kajian kasus dua suhu dan dua lama proses</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sel rata-rata sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — mencatat sel rata-rata — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dua suhu dan dua lama proses. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sel rata-rata diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sel rata-rata pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sel rata-rata dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada mencatat sel rata-rata, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sel rata-rata yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sel rata-rata dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dua suhu dan dua lama proses. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat sel rata-rata kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Perancangan Eksperimen dan Pengendalian Kualitas. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sel rata-rata sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung rekomendasi teknis setelan proses optimal dalam konteks kajian kasus dua suhu dan dua lama proses secara sahih (unit 18.5).</p>
+  <h4>Poin bahasan</h4><p>Uraian menyelidiki prinsip rekomendasi teknis setelan proses optimal pada kajian kasus dua suhu dan dua lama proses dengan angka terverifikasi (Box et al., 2005).</p>
+  <h4>Definisi &amp; notasi</h4><p>Lambang matematis bagi rekomendasi teknis setelan proses optimal mengikuti konvensi dekomposisi jumlah kuadrat ANOVA standar pada kajian kasus dua suhu dan dua lama proses.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji silang rekomendasi teknis setelan proses optimal: pastikan SSA + SSB + SSAB + SSE tepat sama dengan SST dalam kajian kasus dua suhu dan dua lama proses.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh 18.5: Tetapkan suhu tinggi dengan waktu lama (rendemen rata-rata 96) sepanjang biaya energi masih layak secara ekonomis. (Box et al., 2005).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan rekomendasi teknis setelan proses optimal tidak mencakup rancangan faktorial pecahan maupun metodologi permukaan respons.</p>
+  <h4>Keterkaitan</h4><p>Keterampilan rekomendasi teknis setelan proses optimal menjadi bekal langsung bagi kasus pupuk-varietas (Bab 15) dan optimasi suhu-waktu (Bab 18).</p>
+  <h4>Kesalahan umum</h4><p>Kekeliruan lazim pada rekomendasi teknis setelan proses optimal: langsung menafsirkan efek utama ketika interaksi AB sangat signifikan.</p>
   </details>
 
 </details>
+
+<h2>Daftar Pustaka Utama</h2><ul>
+<li>Box, G. E. P., Hunter, J. S., &amp; Hunter, W. G. (2005). <em>Statistics for Experimenters: Design, Innovation, and Discovery</em> (Edisi ke-2). Hoboken, NJ: John Wiley &amp; Sons.</li>
+<li>Kutner, M. H., Nachtsheim, C. J., Neter, J., &amp; Li, W. (2005). <em>Applied Linear Statistical Models</em> (Edisi ke-5). Boston, MA: McGraw-Hill Irwin.</li>
+<li>Montgomery, D. C. (2020). <em>Design and Analysis of Experiments</em> (Edisi ke-10). Hoboken, NJ: John Wiley &amp; Sons.</li>
+<li>Moore, D. S., McCabe, G. P., &amp; Craig, B. A. (2021). <em>Introduction to the Practice of Statistics</em> (Edisi ke-10). New York: W. H. Freeman.</li>
+<li>Walpole, R. E., Myers, R. H., Myers, S. L., &amp; Ye, K. (2012). <em>Probability &amp; Statistics for Engineers &amp; Scientists</em> (Edisi ke-9). Boston, MA: Pearson.</li>
+</ul>
