@@ -53,7 +53,7 @@
   <p>Langkah pemodelan fisik ke probabilistik: (1) tetapkan sumbu posisi; (2) catat perpindahan bersih ΔW selama selang Δt sebagai jumlah banyak tumbukan kecil; (3) perlakukan arah dan besarnya sebagai peubah acak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam suspensi cair bersuhu ruang, satu partikel dapat mengalami jutaan tumbukan per detik. Alih-alih menghitung lintasan pasti, kita memodelkan simpangan kumulatif W(t) dengan rata-rata nol dan ragam tumbuh sebanding waktu t. Latihan: tuliskan tiga asumsi penyederhanaan saat menganggap tumbukan dari kiri dan kanan seimbang.</p>
+  <p>Dalam suspensi cair bersuhu ruang, satu partikel dapat mengalami jutaan tumbukan per detik. Alih-alih menghitung lintasan pasti, kita memodelkan simpangan kumulatif W(t) dengan rata-rata nol dan ragam tumbuh sebanding waktu t. Sebagai ilustrasi skala, untuk proses Wiener standar pada t = 1 detik simpangan baku posisi √1 = 1,00 satuan, sedangkan pada t = 4 detik simpangan bakunya √4 = 2,00 satuan (naik dua kali lipat ketika waktu bertambah empat kali). Latihan: tuliskan tiga asumsi penyederhanaan saat menganggap tumbukan dari kiri dan kanan seimbang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menurunkan hukum dinamika fluida Navier-Stokes ataupun mekanika statistik penuh.</p>
@@ -129,7 +129,7 @@
   <p>Untuk memeriksa perbedaan jenis proses: (1) periksa himpunan indeks waktu; (2) periksa ruang keadaan (diskrit atau kontinu); (3) periksa apakah lintasan melompat atau kontinu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Proses Poisson N(t) memiliki waktu kontinu tetapi ruang keadaan diskrit {0,1,2,…} dengan lintasan tangga naik. Sebaliknya, proses Wiener W(t) memiliki waktu kontinu sekaligus ruang keadaan kontinu ℝ dengan lintasan kontinu tak berbatas. Latihan: susun tabel 2×2 yang mengelompokkan rantai Markov diskrit, jalan acak, proses Poisson, dan proses Wiener.</p>
+  <p>Proses Poisson N(t) memiliki waktu kontinu tetapi ruang keadaan diskrit {0,1,2,…} dengan lintasan tangga naik. Sebaliknya, proses Wiener W(t) memiliki waktu kontinu sekaligus ruang keadaan kontinu ℝ dengan lintasan kontinu tak berbatas. Sebagai pembanding numerik pada t = 4 satuan waktu, proses Poisson berparameter λ = 2 memiliki harapan E[N(4)] = 8 dan variansi Var(N(4)) = 8 (lintasan melompat bilangan bulat), sedangkan gerak Brown standar W(4) memiliki harapan E[W(4)] = 0 dan variansi Var(W(4)) = 4 (lintasan kontinu bernilai real). Latihan: susun tabel 2×2 yang mengelompokkan rantai Markov diskrit, jalan acak, proses Poisson, dan proses Wiener.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teori filtrasi dan adaptabilitas umum pada ruang terukur dibahas pada kuliah lanjutan S2.</p>
@@ -2518,13 +2518,13 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk X(t) = μt + σW(t) dengan μ ≠ 0: P(T_a &lt; T_{−b}) = (1 − e^{2μb/σ²}) / (1 − e^{−2μa/σ²}) · e^{−2μa/σ²} (setara (e^{2μb/σ²} − 1)/(e^{2μ(a+b)/σ²} − 1)).</p>
+  <p>Untuk X(t) = μt + σW(t) dengan μ ≠ 0 dan θ = 2μ/σ²: P(T_a &lt; T_{−b}) = (1 − e^{−θb}) / (1 − e^{−θ(a+b)}) (setara dengan e^{θa}(e^{θb} − 1) / (e^{θ(a+b)} − 1)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji rumus dengan kasus b = a dan μ &gt; 0: peluang menang atas selalu &gt; 0,5 dan mendekati 1 saat drift makin kuat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan a = 2, b = 2, σ = 2, dan μ = 0,5: parameter θ = 2μ/σ² = 1/4 = 0,25. Peluang menyentuh +2 dulu = (e^{0,5} − 1) / (e^{1,0} − 1) = 0,3775. Tanpa drift nilainya 0,5000. Latihan: hitung harapan waktu E[T_a] untuk μ = 0,5 dan a = 10.</p>
+  <p>Dengan a = 2, b = 2, σ = 2, dan μ = 0,5: parameter θ = 2μ/σ² = 1/4 = 0,25. Peluang menyentuh +2 lebih dulu = (1 − e^{−0,5}) / (1 − e^{−1,0}) = 0,39347 / 0,63212 = 0,6225 (sedangkan komplemennya 1 − 0,6225 = 0,3775 adalah peluang menyentuh batas bawah −2 lebih dulu). Tanpa drift nilainya 0,5000. Latihan: hitung harapan waktu E[T_a] untuk μ = 0,5 dan a = 10.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penurunan formal rumus melalui martingale eksponensial disimpan untuk S2.</p>
