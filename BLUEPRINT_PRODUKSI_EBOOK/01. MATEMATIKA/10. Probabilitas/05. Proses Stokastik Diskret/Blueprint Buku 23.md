@@ -47,7 +47,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menuliskan himpunan seluruh lintasan mungkin untuk proses pendek $n = 2$ atau $n = 3$ langkah dan menghitung peluang satu lintasan spesifik.</p>
   <h4>Poin bahasan</h4><p>Konsep realisasi tunggal (trajectory); percabangan pohon keputusan waktu; perkalian peluang bersyarat berantai untuk satu lintasan; perbedaan antara distribusi marginal $X_n$ dan distribusi lintasan penuh [S1][S2].</p>
-  <h4>Definisi &amp; notasi</h4><p>Lintasan berhingga sepanjang $n$ langkah adalah tupel terurut $(x_0, x_1, x_2)$ yang muncul dengan peluang $P(X_0=x_0, X_1=x_1, X_2=x_2)$ [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Lintasan berhingga sepanjang $n$ langkah adalah tupel terurut $(x_0, x_1, \dots, x_n)$ yang muncul dengan peluang $P(X_0=x_0, X_1=x_1, \dots, X_n=x_n)$ [S1]; sebagai ilustrasi untuk $n=2$, lintasan ditulis $(x_0, x_1, x_2)$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Aturan rantai umum: $P(X_0=x_0, X_1=x_1, X_2=x_2) = P(X_0=x_0)P(X_1=x_1 \mid X_0=x_0)P(X_2=x_2 \mid X_0=x_0, X_1=x_1)$ [S2].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: bila cuaca memiliki dua keadaan Cerah ($C$) dan Hujan ($H$), untuk $n=2$ terdapat $2^2 = 4$ lintasan mulai dari $C$: $(C,C,C)$, $(C,C,H)$, $(C,H,C)$, $(C,H,H)$. Latihan: hitung banyaknya lintasan 4 langkah pada 3 keadaan jika langkah awal diketahui.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas konstruksi ukuran peluang pada ruang lintasan tak terhingga (teorema ekstensi Kolmogorov).</p>
@@ -283,7 +283,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menafsirkan makna fisis dari baris satuan, matriks identitas, dan matriks permutasi deterministik.</p>
   <h4>Poin bahasan</h4><p>Keadaan serap ($p_{ii} = 1$, sekali masuk tak bisa keluar); matriks identitas $I$ (sistem beku); matriks dengan entri hanya $0$ dan $1$ (evolusi deterministik); baris bernilai sama semua (barisan i.i.d.) [S1][S2].</p>
-  <h4>Definisi &amp; notasi</h4><p>Keadaan $i$ disebut serap sementara (absorbing) apabila $p_{ii} = 1$ sehingga seluruh $p_{ij} = 0$ untuk $j \neq i$ [S1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Keadaan $i$ disebut keadaan serap (absorbing) apabila $p_{ii} = 1$ sehingga seluruh $p_{ij} = 0$ untuk $j \neq i$ [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Ciri baca cepat: jika semua baris $P$ identik ($\mathbf{r}_1 = \mathbf{r}_2$), proses sebenarnya i.i.d.; jika $p_{ii} = 1$, proses berhenti di keadaan $i$ [S2].</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada sistem status akun {Aktif, Ditutup}, akun yang sudah ditutup tidak aktif kembali sehingga baris 2 adalah $(0, 1)$, misal $P = \begin{pmatrix} 0{,}95 & 0{,}05 \\ 0 & 1 \end{pmatrix}$. Latihan: tafsirkan dinamika dari matriks permutasi $P = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 1 & 0 & 0 \end{pmatrix}$.</p>
   <h4>Batas Cakupan</h4><p>Teorema waktu serap rata-rata dan probabilitas penyerapan dibahas secara penuh pada Buku 24.</p>
@@ -648,7 +648,7 @@
   <h4>Poin bahasan</h4><p>Contoh rantai $P = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}$ yang selalu berbalik tiap langkah; contoh ayunan meredam pada matriks dengan $a + b > 1$ (misal $1-a-b \lt  0$); pembedaan osilasi murni vs osilasi meredam [S1][S3].</p>
   <h4>Definisi &amp; notasi</h4><p>Osilasi meredam terjadi pada rantai 2 keadaan bila $a + b > 1$ sehingga faktor $(1 - a - b)^n$ berganti tanda positif-negatif sambil mengecil menuju nol [S3].</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk $a = 0{,}8, b = 0{,}7$: $1 - a - b = -0{,}5$, sehingga tanda penyimpangan dari keseimbangan $(0{,}467; 0{,}533)$ berganti tiap langkah [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $\pi^{(0)} = (1, 0)$ dan $a=0{,}8, b=0{,}7$, urutan $\pi^{(n)}_1$ adalah $1{,}000 \to 0{,}200 \to 0{,}760 \to 0{,}368 \to 0{,}642$ (berayun naik-turun sambil mendekati $7/15 \approx 0{,}467$). Latihan: periksa urutan $\pi^{(0)} \to \pi^{(3)}$ bila $P = \begin{pmatrix} 0{,}1 & 0{,}9 \\ 0{,}8 & 0{,}2 \end{pmatrix}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan $\pi^{(0)} = (1, 0)$ dan $a=0{,}8, b=0{,}7$, urutan $\pi^{(n)}_1$ adalah $1{,}000 \to 0{,}200 \to 0{,}600 \to 0{,}400 \to 0{,}500$ (berayun naik-turun sambil mendekati $7/15 \approx 0{,}467$). Latihan: periksa urutan $\pi^{(0)} \to \pi^{(3)}$ bila $P = \begin{pmatrix} 0{,}1 & 0{,}9 \\ 0{,}8 & 0{,}2 \end{pmatrix}$.</p>
   <h4>Batas Cakupan</h4><p>Pembahasan formal rantai aperiodik dan periodik menjadi topik inti Buku 24.</p>
   <h4>Keterkaitan</h4><p>Melengkapi rumus tertutup $2\times 2$ Bab 7 Subbab C dan mencegah kepanikan saat angka tidak monoton.</p>
   <h4>Kesalahan umum</h4><p>Menganggap angka yang naik lalu turun di tabel $\pi^{(n)}$ pasti akibat salah perkalian matriks.</p>
@@ -1169,7 +1169,7 @@
   <h4>Poin bahasan</h4><p>Jaminan aksioma peluang $0 \le \pi_j^{(n)} \le 1$ dan jumlah $1$; efek peredaman otomatis saat pangsa mendekati keseimbangan; pemisahan mekanisme retensi dan akuisisi [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4><p>Ekstrapolasi linear mengasumsikan perubahan konstan $\pi_j^{(n)} = \pi_j^{(0)} + n \cdot \Delta$, sementara Markov memakai perubahan meluruh proporsional terhadap jarak ke keseimbangan [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Pada rantai 2 keadaan: $\pi_1^{(n)} - \pi_1^* = (1 - a - b)^n (\pi_1^{(0)} - \pi_1^*)$ [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penurunan 100 pelanggan dari bulan 0 ke bulan 1 ($0{,}60 \to 0{,}59$) jika diekstrapolasi lurus menjadi $0{,}54$ di bulan 6; dengan Markov ($a=0{,}15, b=0{,}20$), penurunannya melandai sehingga bulan 6 hanya sekitar $0{,}573$. Latihan: jelaskan situasi di mana ekstrapolasi linear bahkan menghasilkan angka negatif yang mustahil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: penurunan 100 pelanggan dari bulan 0 ke bulan 1 ($0{,}60 \to 0{,}59$) jika diekstrapolasi lurus menjadi $0{,}54$ di bulan 6; dengan Markov ($a=0{,}15, b=0{,}20$), penurunannya melandai sehingga bulan 6 hanya sekitar $0{,}574$. Latihan: jelaskan situasi di mana ekstrapolasi linear bahkan menghasilkan angka negatif yang mustahil.</p>
   <h4>Batas Cakupan</h4><p>Tidak membandingkan secara penuh dengan model ARIMA atau smoothing eksponensial.</p>
   <h4>Keterkaitan</h4><p>Menyambung hasil peramalan Bab 16 dengan keterbatasan asumsi homogenitas di subbab B.</p>
   <h4>Kesalahan umum</h4><p>Menganggap penurunan pangsa bulan pertama akan berulang dengan besar sama persis setiap bulan.</p>
@@ -1252,7 +1252,7 @@
   <h4>Poin bahasan</h4><p>Hasil normalisasi baris: baris A $(0{,}80; 0{,}14; 0{,}06)$, baris B $(0{,}14; 0{,}70; 0{,}16)$, baris C $(0{,}10; 0{,}20; 0{,}70)$; cek setiap baris tepat berjumlah $1{,}00$; pemetaan panah terbesar [S1][S2].</p>
   <h4>Definisi &amp; notasi</h4><p>Matriks kasus $P = \begin{pmatrix} 0{,}80 & 0{,}14 & 0{,}06 \\ 0{,}14 & 0{,}70 & 0{,}16 \\ 0{,}10 & 0{,}20 & 0{,}70 \end{pmatrix}$ [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek baris 1: $0{,}80+0{,}14+0{,}06=1{,}00$; baris 2: $0{,}14+0{,}70+0{,}16=1{,}00$; baris 3: $0{,}10+0{,}20+0{,}70=1{,}00$ [S1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dari diagram, panah lintas merek terbesar adalah B ke C ($0{,}16$? Ya, relatif) dan C ke B ($0{,}20$), menunjukkan persaingan paling sengit terjadi antara merek B dan merek C. Latihan: hitung total bobot panah masuk ke merek A (bukan 1!) dan jelaskan maknanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari diagram, panah lintas merek terbesar secara proporsi adalah C ke B ($0{,}20$) dan B ke C ($0{,}16$), menunjukkan persaingan paling intens terjadi antara merek B dan merek C. Latihan: hitung total bobot panah masuk ke merek A (bukan 1!) dan jelaskan maknanya.</p>
   <h4>Batas Cakupan</h4><p>Seluruh 9 entri positif sehingga diagram cukup padat; fokus pada label panah rapi.</p>
   <h4>Keterkaitan</h4><p>Menerapkan Bab 4 dan Bab 5 pada angka kasus nyata.</p>
   <h4>Kesalahan umum</h4><p>Mengira nilai $p_{32} = 0{,}20$ berarti merek C kehilangan lebih banyak pelanggan secara jumlah absolut dibanding B (cek $0{,}20\times 200 = 40$ vs $0{,}16\times 350 = 56$).</p>
