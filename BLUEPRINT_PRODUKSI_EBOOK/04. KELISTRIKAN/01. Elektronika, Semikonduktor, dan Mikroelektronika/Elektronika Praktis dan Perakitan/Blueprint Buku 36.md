@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> Pelacakan sinyal (<em>signal tracing</em>) dengan osiloskop; teknik <em>probing</em> (khususnya probe pasif 10x, kompensasi kapasitansi, pembebanan sumber, dan pengurangan induktansi kawat <em>ground</em>); <em>debugging</em> pada <em>breadboard</em> tanpa solder; penggunaan <em>logic probe</em> untuk keluarga logika TTL/CMOS; serta indikator LED diagnostik termasuk perhitungan resistor pembatas arus dan keselamatan ukur berdasarkan kategori pengukuran IEC 61010-2-030. <strong>Pengecualian tegas:</strong> Buku ini TIDAK membahas <em>in-circuit emulator</em> (ICE) maupun <em>source-level embedded debugging</em> (dibahas di Bidang 02 TEKNIK MESIN, rumpun Sistem Tertanam dan Mikrokontroler).</p>
 
-<p><strong>Rujukan Utama:</strong> Tektronix, <em>ABCs of Probes Primer</em> (<a href="https://download.tek.com/document/ABCs-of-Probes-Primer-60W-6053-17.pdf">Tektronix 60W-6053-17 PDF</a>; <a href="https://wp.optics.arizona.edu/mnofziger/wp-content/uploads/sites/31/2016/08/probeABC.pdf">salinan Universitas Arizona</a>); Keysight Technologies, <em>Oscilloscope Probes and Accessories</em> (<a href="https://www.keysight.com/us/en/assets/7018-01494/technical-overviews/5989-6162.pdf">Technical Overview 5989-6162</a>; <a href="https://www.keysight.com/blogs/en/tech/educ/oscilloscope-probe">Keysight Probe Selection Guide</a>); IEEE Std 1057-2017 (<a href="https://standards.ieee.org/ieee/1057/5945/">IEEE SA 1057-2017</a>); IEC 61010-2-030:2023 Ed. 3 (<a href="https://cdn.standards.iteh.ai/samples/110856/273a499b97a94de78a7b3356cc03695a/IEC-61010-2-030-2023-ED3.pdf">IEC 61010-2-030:2023 Preview</a>; <a href="https://www.dewetron.com/news/measurement-categories/">Ringkasan Kategori CAT DEWETRON</a>); panduan praktis <em>breadboard</em>, ambang TTL/CMOS, dan resistor LED (<a href="https://www.myrobopath.com/tutorials/electronics/breadboard-mastery-internal-rails-wiring-mistakes">MyRoboPath Breadboard Mastery</a>; <a href="https://www.wavtron.in/blog/breadboard-prototyping-guide">Wavtron Breadboard Guide</a>; <a href="http://www.sfu.ca/phys/430/TTLCMOStips.html">SFU PHYS 430 TTL/CMOS Tips</a>; <a href="https://www.houkem.com.cn/blog-led-current-limiting-resistor-calculation.html">HOUKEM LED Resistor Guide</a>).</p>
+<p><strong>Rujukan Utama:</strong> Tektronix, <em>ABCs of Probes Primer</em> (<a href="https://download.tek.com/document/ABCs-of-Probes-Primer-60W-6053-17.pdf">Tektronix 60W-6053-17 PDF</a>; <a href="https://wp.optics.arizona.edu/mnofziger/wp-content/uploads/sites/31/2016/08/probeABC.pdf">salinan Universitas Arizona</a>); Keysight Technologies, <em>Oscilloscope Probes and Accessories</em> (<a href="https://www.keysight.com/us/en/assets/7018-01494/technical-overviews/5989-6162.pdf">Technical Overview 5989-6162</a>; <a href="https://www.keysight.com/blogs/en/tech/educ/oscilloscope-probe">Keysight Probe Selection Guide</a>); IEEE Std 1057-2017 (<a href="https://standards.ieee.org/ieee/1057/5945/">IEEE SA 1057-2017</a>); IEC 61010-2-030:2023 Ed. 3 (<a href="https://cdn.standards.iteh.ai/samples/110856/273a499b97a94de78a7b3356cc03695a/IEC-61010-2-030-2023-ED3.pdf">IEC 61010-2-030:2023 Preview</a>; <a href="https://www.dewetron.com/news/measurement-categories/">Ringkasan Kategori CAT DEWETRON</a>); panduan praktis <em>breadboard</em>, ambang TTL/CMOS, dan resistor LED (<a href="https://www.myrobopath.com/tutorials/electronics/breadboard-mastery-internal-rails-wiring-mistakes">MyRoboPath Breadboard Mastery</a>; <a href="https://www.wavtron.in/blog/breadboard-prototyping-guide">Wavtron Breadboard Guide</a>; <a href="http://www.sfu.ca/phys/430/TTLCMOStips.html">SFU PHYS 430 TTL/CMOS Tips</a>; <a href="https://www.houkem.com.cn/blog-led-current-limiting-resistor-calculation.html">HOUKEM LED Resistor Guide</a>); standar inspeksi solder &amp; regulator (<a href="https://www.electronics.org/TOC/IPC-A-610G.pdf">IPC-A-610G TOC</a>; <a href="https://www.ti.com/lit/ds/symlink/lm340.pdf">TI LM340/LM7805 Datasheet</a>; <a href="https://hilpcb.com/en/blog/zero-ohm-resistor-pcb-uses/">HILPCB 0 Ω Debug Guide</a>).</p>
 
 <details>
 <summary><h2>Bab 1: Filosofi Debugging Sistematis dan Batas Cakupan</h2></summary>
@@ -33,7 +33,7 @@
   <p><em>Half-splitting</em> adalah teknik isolasi kesalahan dengan mengukur titik tengah jalur sinyal berjenjang untuk langsung menyingkirkan setengah bagian rangkaian yang sehat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> perbedaan debugging acak (ganti komponen sembarangan) dengan isolasi kesalahan berbasis pengukuran.</li><li><strong>Ukur & evaluasi:</strong> metode bagi dua (<em>half-splitting</em>) pada rantai sinyal seri: ukur titik tengah untuk memangkas ruang pencarian 50% per langkah.</li></ol>
+  <ol><li>Catat gejala teramati secara spesifik lalu susun satu hipotesis penyebab paling mungkin sebelum menyentuh papan.</li><li>Uji titik tengah jalur sinyal (<em>half-splitting</em>) untuk memangkas ruang pencarian: N = log₂(K) langkah untuk K blok seri.</li><li>Bandingkan hasil ukur terhadap hipotesis; gugurkan atau konfirmasi, lalu lanjutkan ke blok berikutnya hingga akar masalah terisolasi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada rantai audio 4 tahap (preamp → filter → penguat daya → speaker) tanpa suara, teknisi mengukur keluaran filter (titik tengah). Jika sinyal sinus 1 kHz ada di sana, gangguan pasti berada di tahap penguat daya atau speaker. Latihan: (1) Berapa kali pengukuran maksimal untuk mengisolasi 1 blok rusak dari 8 blok seri dengan <em>half-splitting</em>? [Jawaban: log2(8) = 3 pengukuran]. (2) Mengapa mencatat kondisi beban saat mengukur penting? [Jawaban: gangguan kadang hanya muncul saat rangkaian dibebani arus nyata].</p>
@@ -70,7 +70,7 @@
   <p>Current limiting pada catu daya bangku membatasi arus maksimum I_limit sehingga hubung singkat sementara tidak membakar jalur PCB atau meledakkan kapasitor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> inspeksi visual dengan pembesar: jembatan solder, polaritas elektrolit/dioda/LED terbalik, pin IC terlipat.</li><li><strong>Ukur & evaluasi:</strong> pengukuran resistansi rel VCC ke GND dalam kondisi mati (power-off) untuk mendeteksi hubung singkat.</li></ol>
+  <ol><li>Lakukan inspeksi visual dengan cahaya cukup (komponen terbalik, kaki bengkok, sisa timah) saat daya masih padam.</li><li>Nyalakan suplai berbatas arus, sentuh punggung jari secara aman atau gunakan termometer IR untuk mendeteksi titik panas abnormal.</li><li>Ukur tegangan seluruh rel daya utama (VCC, +3,3 V, +5 V, GND) menggunakan multimeter DC sebelum beralih ke penelusuran sinyal.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Prototipe 5 V yang seharusnya menarik 80 mA diberi batas arus 150 mA; saat dinyalakan tegangan jatuh ke 0,8 V dan mode CC aktif, langsung memberi petunjuk adanya hubung singkat sebelum komponen berasap. Latihan: (1) Mengapa uji resistansi VCC-GND dilakukan saat catu mati? [Jawaban: ohmmeter dapat rusak atau memberi pembacaan salah jika ada tegangan eksternal]. (2) Jika rel 5 V terukur 3,9 V saat normal, apa 2 dugaan awal? [Jawaban: beban berlebih atau dropout/sambungan daya bermasalah].</p>
@@ -100,14 +100,14 @@
 <li>Domain yang dikecualikan: JTAG/SWD breakpoint, register trace, dan <em>in-circuit emulator</em> (ICE).</li>
 <li>Kapan cukup menggunakan probe fisik (misalnya memastikan clock, reset, VCC, dan sinyal bus ada).</li>
 <li>Kapan tim perlu beralih ke debugger internal atau analisis protokol perangkat lunak.</li>
-<li>Sumber: Batas cakupan Buku 36 (Bidang 04 Kelistrikan vs Bidang 02 Teknik Mesin) (<a href="https://download.tek.com/document/ABCs-of-Probes-Primer-60W-6053-17.pdf">Tektronix ABCs of Probes Primer (60W-6053-17)</a>).</li>
+<li>Sumber: Batas cakupan Buku 36 (Bidang 04 Kelistrikan vs Bidang 02 Teknik Mesin) (<a href="https://download.tek.com/document/ABCs-of-Probes-Primer-60W-6053-17.pdf">Tektronix ABCs of Probes Primer (60W-6053-17)</a>; <a href="https://standards.ieee.org/ieee/1057/5945/">IEEE Std 1057-2017</a> (batas domain akuisisi sinyal fisik vs ICE)).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Signal tracing</em> fisik mengamati tegangan dan arus aktual pada pin dan jalur tembaga, sedangkan <em>in-circuit emulator</em> mengintersep eksekusi instruksi di dalam inti prosesor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> domain buku ini: osiloskop, probe 10x, <em>breadboard</em> debugging, <em>logic probe</em>, dan indikator LED.</li><li><strong>Ukur & evaluasi:</strong> domain yang dikecualikan: JTAG/SWD breakpoint, register trace, dan <em>in-circuit emulator</em> (ICE).</li></ol>
+  <ol><li>Pisahkan gejala perangkat keras (tegangan, <em>clock</em>, sinyal fisik) dari dugaan <em>bug</em> logika perangkat lunak.</li><li>Pastikan seluruh prasyarat fisik (rel daya stabil, pin reset dilepas, osilator aktif) lolos uji osiloskop.</li><li>Jika sinyal fisik normal namun keluaran logis tetap keliru, catat bukti gelombang dan eskalasikan ke tahap <em>source-level debugging</em> (di luar cakupan buku ini).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat mikrokontroler tidak merespons, teknisi perangkat keras memverifikasi tegangan VDD = 5,0 V, sinyal reset naik bersih, dan osilasi kristal hadir dengan probe 10x sebelum menyerahkan kasus ke tim firmware. Latihan: (1) Sebutkan 3 pemeriksaan fisik sebelum menyalahkan bug kode! [Jawaban: catu daya/<em>ripple</em>, jalur reset, dan keberadaan clock/kontinuitas I/O]. (2) Mengapa ICE tidak dibahas di buku ini? [Jawaban: berada di cakupan Bidang 02 rumpun Sistem Tertanam dan Mikrokontroler].</p>
@@ -144,7 +144,7 @@
   <p><em>Test point</em> (TP) adalah bantalan tembaga atau simpul khusus yang disiapkan pada titik sinyal kritis untuk memudahkan kontak probe tanpa berisiko memendekkan pin IC rapat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> identifikasi orientasi pin 1 IC (titik cekung, lekukan setengah lingkaran, atau garis silkscreen).</li><li><strong>Ukur & evaluasi:</strong> penandaan node referensi: GND digital, GND analog, VCC, jalur masukan, keluaran, dan umpan balik.</li></ol>
+  <ol><li>Tandai node kritis (VCC, GND, <em>clock</em>, input/output antarblok) pada skematik dan beri nomor urut.</li><li>Temukan pad atau kaki komponen yang sesuai di papan fisik menggunakan referensi pin 1 serta jejak jalur tembaga.</li><li>Dokumentasikan nilai tegangan DC atau bentuk gelombang acuan untuk setiap <em>test point</em> sebelum memulai perubahan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Teknisi memberi penanda TP1 (input sensor), TP2 (output op-amp), dan TP3 (output komparator) pada papan 40×60 mm agar tidak perlu menghitung ulang kaki IC SOIC-8 setiap kali menggeser probe. Latihan: (1) Di mana letak pin 8 pada IC DIP-14 jika dilihat dari atas dengan lekukan di sebelah kiri? [Jawaban: ujung kanan sisi atas, berlawanan arah dari urutan 1–7 di sisi bawah]. (2) Mengapa melompati bodi IC dengan kabel jumper panjang menyulitkan <em>probing</em>? [Jawaban: menutupi label IC dan menghalangi ujung probe].</p>
@@ -181,7 +181,7 @@
   <p>Measurement Category (CAT) mengklasifikasikan kemampuan alat dan probe menahan transien lonjakan tegangan (misalnya CAT II 300 V diuji hingga 2.500 V transien; CAT III 600 V hingga 6.000 V).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> fakta kritis: selubung BNC dan klip ground probe osiloskop standar terhubung langsung ke earth ground listrik.</li><li><strong>Ukur & evaluasi:</strong> definisi kategori pengukuran IEC 61010-2-030:2023: CAT I (sirkuit terisolasi), CAT II (beban colokan), CAT III (instalasi gedung), CAT IV (sumber utilitas).</li></ol>
+  <ol><li>Pastikan peringkat tegangan dan kategori CAT (IEC 61010-2-030) pada osiloskop serta probe melampaui titik ukur tertinggi.</li><li>Periksa keutuhan isolasi kabel probe, konektor BNC, dan pastikan tidak ada kabel terbuka sebelum menyalakan daya.</li><li>Gunakan suplai berisolasi untuk rangkaian daya rendah dan hindari menyentuh sisi primer jala-jala AC dengan probe standar ber-<em>ground</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengukur langsung tegangan jala-jala 220 VAC dengan probe pasif 10x standar tanpa isolasi diferensial akan memicu arus hubung singkat besar saat klip ground mengenai konduktor fasa atau bahkan netral yang bertegangan. Latihan: (1) Apa perbedaan titik uji CAT II dan CAT III menurut IEC 61010-2-030? [Jawaban: CAT II pada peralatan yang dicolok ke stopkontak, CAT III pada instalasi distribusi gedung di belakang stopkontak]. (2) Apa konsekuensi memutus pin ground kabel listrik osiloskop ('cheater plug')? [Jawaban: seluruh sasis logam osiloskop berpotensi menjadi bertegangan mematikan].</p>
@@ -227,7 +227,7 @@
   <p><em>Bandwidth</em> (BW) adalah frekuensi saat amplitudo sinus terukur melemah −3 dB (sekitar 70,7% dari nilai asli); <em>rise time</em> (tr) diukur dari 10% hingga 90% amplitudo puncak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> aturan praktis <em>bandwidth</em> 3–5× frekuensi fundamental maksimum gelombang kotak untuk menangkap harmonisa ke-3 dan ke-5.</li><li><strong>Ukur & evaluasi:</strong> hubungan <em>bandwidth</em> dan waktu naik osiloskop: tr_scope ≈ 0,35 / BW (model respons Gaussian satu kutub).</li></ol>
+  <ol><li>Tentukan waktu naik sinyal tercepat lalu hitung lebar pita efektif: t_r,scope ≈ 0,35 / BW dan t_r,ukur = √(t_r,sinyal² + t_r,scope²).</li><li>Pilih osiloskop dengan <em>bandwidth</em> minimal 3–5× frekuensi harmonik tertinggi atau frekuensi <em>clock</em> utama.</li><li>Pastikan laju cuplik (<em>sample rate</em>) minimal 5× BW agar tepi pulsa terekam halus tanpa <em>aliasing</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Osiloskop 100 MHz memiliki tr_scope ≈ 0,35 / 100 MHz = 3,5 ns. Jika mengukur pulsa 3,5 ns, pembacaan tampil menjadi sqrt(3,5² + 3,5²) ≈ 4,95 ns (galat +41%!). Latihan: (1) Hitung <em>bandwidth</em> minimum osiloskop untuk memeriksa gelombang kotak 20 MHz secara akurat! [Jawaban: 5 × 20 MHz = 100 MHz]. (2) Berapa rasio tr_sinyal/tr_sistem agar galat pengukuran <em>rise time</em> sekitar 2%? [Jawaban: 5:1].</p>
@@ -264,7 +264,7 @@
   <p>AC coupling memungkinkan sensitivitas vertikal diperbesar (misalnya 10 mV/div) untuk melihat <em>ripple</em> 50 mVpp di atas rel DC 12 V tanpa menggeser jejak keluar layar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> mode DC coupling: melewatkan komponen DC dan AC bersama-sama; wajib untuk sinyal logika dan bias analog.</li><li><strong>Ukur & evaluasi:</strong> mode AC coupling: menyisipkan kapasitor seri (filter high-pass ~1–10 Hz) untuk memblokir offset DC.</li></ol>
+  <ol><li>Gunakan kopling GND terlebih dahulu untuk memverifikasi dan menyetel posisi garis 0 V referensi pada layar.</li><li>Alihkan ke kopling DC saat memeriksa level logika, bias penguat, maupun <em>voltage drop</em> catu daya.</li><li>Pilih kopling AC hanya ketika ingin memperbesar <em>ripple</em> kecil atau sinyal lemah yang menumpang di atas tegangan DC tinggi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk mengecek <em>ripple</em> catu daya 5 V, teknisi mengubah kanal ke AC coupling, mengatur skala 20 mV/div, dan membatasi <em>bandwidth</em> (BW limit 20 MHz) agar derau RF sekitar tidak mengaburkan riak switching. Latihan: (1) Mengapa AC coupling tidak cocok untuk mengukur duty cycle sinyal PWM lambat? [Jawaban: kapasitor seri menyebabkan sag/kemiringan dan menghilangkan referensi 0 V asli]. (2) Apa fungsi mode GND pada osiloskop? [Jawaban: menampilkan posisi referensi tegangan nol pada layar tanpa melepas probe].</p>
@@ -301,7 +301,7 @@
   <p><em>Trigger</em> adalah syarat tegangan dan waktu yang memberi tahu osiloskop kapan harus mulai membekukan satu rekaman akuisisi di layar sehingga sinyal periodik tampak diam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> edge <em>trigger</em>: memilih sumber kanal, kemiringan (rising/falling), dan level tegangan ambang di tengah transisi.</li><li><strong>Ukur & evaluasi:</strong> pulse width <em>trigger</em>: menjebak pulsa abnormal yang lebih sempit atau lebih lebar dari spesifikasi normal.</li></ol>
+  <ol><li>Pilih kanal sumber <em>trigger</em> pada sinyal paling stabil (biasanya <em>clock</em> atau pulsa sinkronisasi utama).</li><li>Atur ambang tegangan <em>trigger</em> di tengah rentang logika (sekitar 50% amplitudo) dan pilih tepi naik/turun sesuai kejadian.</li><li>Aktifkan mode Single Shot atau Pulse Width Trigger ketika berburu pulsa sesekali, <em>brown-out</em>, atau <em>glitch</em> langka.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rangkaian reset sesekali aktif sendiri setiap beberapa menit; teknisi mengatur falling-edge <em>trigger</em> pada 2,5 V mode Normal + Single untuk langsung membekukan momen jatuh tegangan beserta 50% riwayat pra-trigger. Latihan: (1) Mengapa mode Auto tidak cocok untuk menangkap glitch sekali seumur hidup? [Jawaban: mode Auto akan menimpa layar secara otomatis bila tidak ada trigger]. (2) Kapan <em>holdoff</em> dibutuhkan? [Jawaban: saat sinyal terdiri dari burst pulsa yang memicu beberapa tepi berturut-turut dalam satu siklus].</p>
@@ -338,7 +338,7 @@
   <p>Pada ADC 8-bit, satu layar terbagi atas 256 langkah kuantisasi; memperbesar sinyal hingga memenuhi ~6 dari 8 divisi meningkatkan ketelitian pembacaan tegangan drastis dibanding sinyal kecil 0,5 divisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> memanfaatkan 60–80% tinggi vertikal layar agar resolusi kuantisasi ADC 8-bit (256 level) tidak terbuang.</li><li><strong>Ukur & evaluasi:</strong> menghindari clipping vertikal (sinyal melewati batas atas/bawah layar yang menjenuhkan penguat masukan).</li></ol>
+  <ol><li>Atur skala vertikal agar sinyal mengisi 6–8 divisi vertikal layar sehingga resolusi ADC termanfaatkan maksimal: LSB = (skala/div × 8 divisi vertikal) / 2ⁿ.</li><li>Sesuaikan skala horizontal (<em>timebase</em>) untuk menampilkan 2–3 periode penuh atau satu tepi transisi bila menguji <em>rise time</em>.</li><li>Aktifkan filter BW Limit 20 MHz saat mengamati sinyal lambat atau <em>ripple</em> agar derau pita lebar tidak menutupi gelombang inti.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal sinus 100 mVpp diukur pada skala 5 V/div akan tampak hampir rata karena 1 LSB ADC setara ~156,25 mV (8 divisi vertikal); setelah skala diturunkan ke 20 mV/div, bentuk gelombang tampak mulus dan akurat. Latihan: (1) Mengapa mode Peak Detect wajib saat memeriksa sinyal reset dengan timebase lambat 100 ms/div? [Jawaban: menangkap lonjakan atau glitch sangat sempit yang bisa terlewat oleh decimation normal]. (2) Kapan Averaging tidak boleh dipakai? [Jawaban: saat mencari anomali acak yang jarang muncul].</p>
@@ -375,7 +375,7 @@
   <p>Propagation delay (t_pd) adalah jeda waktu antara berubahnya sinyal masukan (titik 50%) dan meresponsnya sinyal keluaran (titik 50%) melewati sebuah tahap atau gerbang logika.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> menetapkan kanal 1 sebagai titik referensi waktu (misalnya clock atau input) dan kanal 2 sebagai titik pelacakan berpindah.</li><li><strong>Ukur & evaluasi:</strong> pengukuran tunda propagasi (t_pd) dari 50% tepi naik input ke 50% tepi naik output.</li></ol>
+  <ol><li>Hubungkan CH1 ke titik referensi (<em>clock</em> atau input blok) dan CH2 ke keluaran blok yang sedang diuji.</li><li>Samakan skala vertikal dan sejajarkan posisi nol kedua kanal bila hendak membandingkan penguatan maupun pergeseran fasa.</li><li>Gunakan fungsi Math (CH1 − CH2) untuk mengamati beda tegangan diferensial dua titik tanpa mengapungkan <em>ground</em> osiloskop.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Teknisi mengunci CH1 pada keluaran osilator dan memindahkan CH2 menyusuri gerbang logika; pada gerbang ke-3 tampak tunda 12 ns namun amplitudo turun dari 5 V menjadi 1,8 V—menandakan adanya beban berlebih. Latihan: (1) Mengapa kedua kanal harus memakai jenis probe dan skala atenuasi yang sama saat melakukan CH1 − CH2? [Jawaban: perbedaan gain atau delay fasa merusak penolakan derau mode bersama/CMRR]. (2) Bolehkah melepas kedua klip ground saat mode Math? [Jawaban: tidak; referensi bersama tetap diperlukan untuk tegangan aman dalam batas rating kanal].</p>
@@ -421,7 +421,7 @@
   <p>Probe pasif 10x menggunakan jaringan R-C tanpa komponen aktif sehingga tangguh, ekonomis, tidak memerlukan daya eksternal, dan meredam sinyal dengan faktor tepat 10.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> resistor seri R_p = 9 MΩ dipasangkan dengan resistansi masukan osiloskop R_s = 1 MΩ sehingga total R_in = 10 MΩ.</li><li><strong>Ukur & evaluasi:</strong> rasio atenuasi DC: V_scope / V_in = R_s / (R_p + R_s) = 1 MΩ / 10 MΩ = 0,1 (atenuasi 10x).</li></ol>
+  <ol><li>Identifikasi tiga bagian utama probe 10x: resistor ujung 9 MΩ paralel kapasitor kecil, kabel koaksial rugi-rugi, dan kotak kompensasi BNC.</li><li>Verifikasi rasio pembagi tegangan dengan masukan osiloskop 1 MΩ: V_scope / V_in = 1 MΩ / (9 MΩ + 1 MΩ) = 1/10.</li><li>Pastikan menu atenuasi kanal pada osiloskop ikut disetel ke 10X agar pembacaan volt di layar sesuai nilai asli.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal 10 V yang disentuh probe 10x menghasilkan 1 V di konektor BNC osiloskop; dengan pengaturan menu probe 10x, layar otomatis mengalikannya kembali dan menampilkan 10 V. Latihan: (1) Mengapa tidak boleh mengganti kabel probe 10x dengan kabel koaksial RG-58 biasa? [Jawaban: kehilangan konduktor peredam dan kapasitansi tinggi memicu osilasi/<em>ringing</em> parah]. (2) Berapa nilai tegangan yang diterima BNC jika probe 10x menyentuh rel 33 V? [Jawaban: 3,3 V].</p>
@@ -458,7 +458,7 @@
   <p>Konstanta waktu RC yang setara memastikan faktor pembagian tetap 1/10 pada seluruh rentang frekuensi, bukan hanya di tegangan DC.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> kapasitansi masukan osiloskop C_s (umumnya 10–20 pF) ditambah kapasitansi kabel koaksial C_c (~60–100 pF).</li><li><strong>Ukur & evaluasi:</strong> kapasitor paralel C_p (variabel di kotak kompensasi atau ujung probe) membentuk pembagi kapasitif AC.</li></ol>
+  <ol><li>Catat nilai kapasitansi masukan osiloskop (C_in) dan kapasitansi kabel koaksial (C_k) dari spesifikasi alat.</li><li>Hitung syarat kesetimbangan kompensasi RC: R_p · C_p = R_in · (C_in + C_k), sehingga untuk rasio 10x berlaku C_p = C_tot / 9.</li><li>Periksa rentang trimer kompensasi probe apakah mampu menjangkau total kapasitansi masukan osiloskop Anda.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jika R_p = 9 MΩ, R_s = 1 MΩ, dan total C_s + C_c = 135 pF, maka syarat kompensasi terpenuhi bila C_p = (1 MΩ / 9 MΩ) × 135 pF = 15 pF. Latihan: (1) Hitung nilai C_p ideal bila C_s + C_c = 90 pF! [Jawaban: 90 / 9 = 10 pF]. (2) Mengapa sebuah probe yang sudah dikompensasi pada osiloskop A harus dicek ulang saat dipindah ke osiloskop B? [Jawaban: nilai C_s masukan antar-kanal/merek osiloskop dapat berbeda].</p>
@@ -495,7 +495,7 @@
   <p>Kompensasi frekuensi rendah menyesuaikan trimmer kapasitor menggunakan alat penyetel plastik/keramik non-induktif agar tepi gelombang kotak 1 kHz tepat 90 derajat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> hubungkan ujung probe ke terminal kalibrasi Probe Comp (umumnya gelombang kotak 1 kHz, 1–5 Vpp) dan klip ground ke referensi.</li><li><strong>Ukur & evaluasi:</strong> bentuk ideal (compensated): sudut atas dan bawah gelombang kotak tajam, datar, tanpa lonjakan maupun lengkungan.</li></ol>
+  <ol><li>Jepitkan ujung probe ke terminal kalibrasi gelombang kotak (biasanya 1 kHz, 3–5 Vpp) pada panel depan osiloskop.</li><li>Amati sudut atas pulsa: membulat berarti <em>undercompensated</em>, sedangkan runcing ke atas berarti <em>overcompensated</em>.</li><li>Putar trimer obeng non-induktif perlahan hingga tepi atas gelombang kotak mendatar tegas dengan sudut 90°.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Ketika memindahkan probe dari kanal 1 ke kanal 2, sudut pulsa kalibrasi melengkung turun (undercompensated). Teknisi memutar trimmer perlahan searah/berlawanan jarum jam dengan obeng plastik hingga puncak kotak kembali rata. Latihan: (1) Jika tepi gelombang kotak 1 kHz menonjol ke atas seperti tanduk, apakah probe overcompensated atau undercompensated? [Jawaban: overcompensated]. (2) Alat apa yang dianjurkan untuk memutar trimmer kompensasi? [Jawaban: obeng trim non-logam/plastik].</p>
@@ -532,7 +532,7 @@
   <p>Resistive loading adalah penurunan amplitudo tegangan DC/frekuensi rendah yang terjadi karena resistansi masukan probe menarik arus dari rangkaian uji.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> model sumber Thevenin (V_th, R_th) bertemu resistansi masukan probe R_p membentuk pembagi tegangan.</li><li><strong>Ukur & evaluasi:</strong> galat tegangan: V_ukur = V_th · R_p / (R_th + R_p).</li></ol>
+  <ol><li>Hitung resistansi Thevenin (R_th) titik uji lalu bandingkan dengan resistansi masukan probe (1 MΩ pada 1x vs 10 MΩ pada 10x).</li><li>Gunakan rumus pembagi beban: V_baca = V_asli × R_probe / (R_th + R_probe) untuk memperkirakan penurunan tegangan akibat <em>probing</em>.</li><li>Bila galat melebihi 5%, wajib beralih ke probe 10x (atau probe aktif berimpedansi tinggi) dan catat koreksi pembacaan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pembagi tegangan 10 V dibuat dari dua resistor 1 MΩ (sehingga V_th = 5 V, R_th = 500 kΩ). Disentuh probe 1x (1 MΩ), tegangan anjlok ke 5 × 1/(0,5+1) = 3,33 V; disentuh probe 10x (10 MΩ), terukur 4,76 V. Latihan: (1) Hitung tegangan terukur pada R_th = 100 Ω dengan probe 10 MΩ bila V_th = 100 V! [Jawaban: 99,999 V, galat diabaikan]. (2) Kapan probe 10x pun mulai mengganggu titik kerja DC? [Jawaban: ketika R_th node mencapai ratusan kΩ hingga beberapa MΩ].</p>
@@ -569,7 +569,7 @@
   <p>Capacitive loading adalah pembebanan reaktif oleh kapasitansi ujung probe yang memperlambat tepi sinyal cepat (tr memanjang) dan membebani arus tinggi pada frekuensi tinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> rumus reaktansi kapasitif: X_C = 1 / (2π · f · C_tip).</li><li><strong>Ukur & evaluasi:</strong> probe pasif 10x tipikal memiliki C_tip ≈ 10–15 pF, sedangkan 1x bisa mencapai 60–100+ pF.</li></ol>
+  <ol><li>Tentukan frekuensi kerja tertinggi f sinyal, lalu hitung reaktansi kapasitif ujung probe: X_C = 1 / (2π · f · C_tip).</li><li>Bandingkan X_C terhadap impedansi sumber node uji; bila X_C mendekati atau di bawah R_th, tepi sinyal akan melambat.</li><li>Pilih probe dengan C_tip lebih rendah atau perpendek kontak untuk menjaga keakuratan waktu naik pada frekuensi menengah-tinggi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengukur langsung kaki kristal kuarsa 32,768 kHz berdaya sangat rendah dengan probe 1x (90 pF) dapat langsung mematikan osilator; gunakan probe 10x (atau aktif &lt;2 pF) atau ukur keluaran pin buffered/CLKOUT. Latihan: (1) Hitung X_C probe 10x (C_tip = 15 pF) pada f = 50 MHz! [Jawaban: 1 / (2π × 50e6 × 15e-12) ≈ 212 Ω]. (2) Mengapa probe 1x harus dihindari pada sinyal digital cepat? [Jawaban: kapasitansi 1x jauh lebih besar sehingga merusak tepi naik dan memicu loading berat].</p>
@@ -606,7 +606,7 @@
   <p><em>Noise floor</em> osiloskop tampak 10 kali lebih besar saat memakai probe 10x karena seluruh tegangan derau internal penguat vertikal ikut dikalikan faktor 10 pada tampilan layar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> probe 10x: pilihan baku untuk 95% pekerjaan debugging umum (rentang tegangan tinggi, <em>bandwidth</em> penuh, loading rendah).</li><li><strong>Ukur & evaluasi:</strong> probe 1x: hanya untuk sinyal tegangan sangat rendah (&lt;10 mVpp) dan berfrekuensi rendah (<em>ripple</em> mV atau audio) karena tidak mengalikan derau lantai scope 10×.</li></ol>
+  <ol><li>Gunakan mode 1x hanya untuk sinyal sangat lemah (<50 mV) berfrekuensi rendah (<1 MHz) yang memerlukan lantai derau minimum.</li><li>Jadikan probe tetap 10x sebagai pilihan baku untuk hampir seluruh penelusuran digital, analog, dan catu daya meja kerja.</li><li>Apabila memakai probe bersakelar 1x/10x, selotip sakelar di posisi 10X atau beri label warna tegas sebelum menyentuh node bertegangan tinggi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengukur <em>ripple</em> 2 mVpp pada rel 1,2 V inti analog dengan probe 10x tenggelam dalam <em>noise floor</em> 10 mVpp osiloskop. Dengan beralih sementara ke probe 1x khusus + BW limit 20 MHz, ripple 2 mVpp menjadi terlihat jelas. Latihan: (1) Apa risiko utama memakai probe sakelar 1x/10x saat mengukur 200 V? [Jawaban: jika sakelar tak sengaja berada di 1x, <em>bandwidth</em> turun ke ~10 MHz dan tegangan 200 V berpotensi merusak input scope]. (2) Berapa bandwidth tipikal probe pasif 1x dibanding 10x? [Jawaban: 1x umumnya hanya ~6–35 MHz, sedangkan 10x mencapai 100–500 MHz].</p>
@@ -652,7 +652,7 @@
   <p>Ground lead inductance (L_gnd) adalah induktansi parasitik dari luas loop tertutup yang dibentuk antara ujung jarum probe, bodi sinyal, dan kabel klip ground menuju referensi papan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> estimasi induktansi kawat tunggal lurus: sekitar 8–10 nH per sentimeter (sehingga lead buaya 12 cm ≈ 100–120 nH).</li><li><strong>Ukur & evaluasi:</strong> frekuensi resonansi palsu: f_res = 1 / (2π · sqrt(L_gnd · C_tip)).</li></ol>
+  <ol><li>Perkirakan induktansi kawat klip buaya (L_gnd ≈ 1 nH/mm) dan kapasitansi total ujung probe (C_tip).</li><li>Hitung frekuensi resonansi parasitik: f_res = 1 / (2π · √(L_gnd · C_tip)).</li><li>Jika layar menampilkan dering dekat f_res, anggap sebagian besar <em>overshoot</em> itu berpotensi sebagai artefak probe hingga diuji ulang.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengukur tepi naik 2 ns pada pin PWM dengan klip buaya panjang menampilkan <em>overshoot</em> 45% dan dering 120 MHz. Begitu klip buaya diganti pegas ground pendek, dering langsung lenyap—membuktikan dering sebelumnya hanya artefak <em>probing</em>. Latihan: (1) Hitung f_res bila L_gnd = 100 nH dan C_tip = 15 pF! [Jawaban: ~130 MHz]. (2) Bagaimana uji cepat membedakan dering nyata rangkaian dengan dering kawat ground? [Jawaban: bandingkan tampilan dengan klip panjang vs pegas pendek di pin GND terdekat].</p>
@@ -689,7 +689,7 @@
   <p>Tip-and-barrel <em>probing</em> adalah teknik menyentuhkan ujung sinyal dan laras ground probe secara langsung ke dua titik berdekatan tanpa kabel fleksibel untuk menekan induktansi loop.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> cara memasang pegas ground (tip-and-barrel <em>probing</em>) langsung pada selubung logam ujung probe setelah melepas topi kait.</li><li><strong>Ukur & evaluasi:</strong> pengurangan induktansi dari &gt;100 nH (klip 12 cm) menjadi ~10–15 nH (pegas &lt;1 cm).</li></ol>
+  <ol><li>Lepas klip buaya <em>ground</em> dan pasang pegas <em>ground</em> pendek (<em>ground spring</em>) pada selongsong logam dekat ujung probe.</li><li>Pilih titik <em>ground</em> terdekat dari node sinyal (misalnya pin GND tepat di samping pin VCC/output IC).</li><li>Bandingkan bentuk gelombang sebelum dan sesudah mengganti ke <em>ground spring</em> untuk memisahkan artefak dari dering sejati.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat memeriksa <em>ripple</em> 100 mVpp pada keluaran konverter buck 1 MHz, penggunaan klip buaya menampilkan paku-paku spike 600 mVpp palsu; dengan <em>ground spring</em> tepat pada kedua kaki kapasitor keluaran, ripple asli 45 mVpp terbaca bersih. Latihan: (1) Mengapa luas loop yang kecil juga menekan derau induksi magnetik (EMI)? [Jawaban: tegangan induksi e = −dΦ/dt berbanding lurus dengan luas penampang loop A]. (2) Kapan klip buaya standar masih boleh dipakai? [Jawaban: sinyal lambat seperti audio, tegangan DC, atau logika &lt;1 MHz].</p>
@@ -726,7 +726,7 @@
   <p><em>Ground loop</em> adalah lintasan tertutup antara dua atau lebih titik ground yang memungkinkan arus sirkulasi tak diinginkan mengalir dan menimbulkan tegangan jatuh parasitik (V = I · R + L · dI/dt).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> terbentuknya jalur loop tertutup: stopkontak bumi → DUT → klip ground probe → BNC osiloskop → stopkontak bumi.</li><li><strong>Ukur & evaluasi:</strong> kabel AC panjang menangkap medan magnet 50/60 Hz yang muncul sebagai tegangan hum palsu.</li></ol>
+  <ol><li>Periksa apakah sumber daya papan uji terhubung ke arde bumi (PE) melalui kabel tiga pin yang sama dengan osiloskop.</li><li>Jepit klip <em>ground</em> probe hanya ke node 0 V referensi rangkaian; dilarang menjepitkannya ke jalur sinyal atau tegangan tinggi.</li><li>Bila terpaksa mengukur beda potensial antar dua node melayang, gunakan metode diferensial CH1 − CH2 atau probe diferensial terisolasi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Catu daya komputer desktop berbagi bumi dengan osiloskop; jika klip ground probe tak sengaja dijepit ke kutub +5 V (bukan GND) pada prototipe USB PC, arus besar mengalir dari USB ke bumi osiloskop dan memutus sekring atau merusak port USB. Latihan: (1) Mengapa melepas pin ground kabel AC osiloskop sangat berbahaya? [Jawaban: menghilangkan proteksi kejut listrik pada sasis logam]. (2) Sebutkan dua cara aman mengukur beda tegangan antara dua node yang sama-sama tidak terhubung ke GND! [Jawaban: probe diferensial atau metode Math CH1−CH2 dengan ground tetap di GND referensi].</p>
@@ -763,7 +763,7 @@
   <p>IC insulator sleeve adalah sarung plastik kecil di ujung probe yang menyisakan hanya titik jarum paling depan terbuka sehingga sisi logam samping tidak menyentuh pin tetangga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> penggunaan topi isolasi pengarah (IC insulator sleeve) untuk mencegah ujung probe menggesek dua kaki SMD sekaligus.</li><li><strong>Ukur & evaluasi:</strong> menyolder kawat tembaga tipis pendek (test loop/stub) ke pad komponen atau via untuk titik pengukuran stabil berulang.</li></ol>
+  <ol><li>Pasang selongsong pelindung ujung jarum (<em>probe tip insulator</em>) agar tidak tergelincir dan memendekkan dua kaki IC fine-pitch.</li><li>Gunakan kait mikro (<em>micro-grabber</em>) atau titik uji solder sementara berupa kawat pendek pada pad yang sulit dijangkau.</li><li>Lakukan satu penempatan mantap dengan kedua siku bertumpu di meja sebelum mengamati layar osiloskop.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat menyelidiki regulator BUCK SMD QFN, teknisi menyolder kawat 30 AWG sepanjang 5 mm pada pad keluaran dan ground kapasitor lalu menjepitkan probe mikro di situ dengan stabil tanpa risiko selip merusak IC. Latihan: (1) Apa keuntungan menyambung grabber saat rangkaian mati? [Jawaban: mencegah hubung singkat sesaat akibat tangan gemetar saat daya aktif]. (2) Mengapa probe harus diberi penopang kabel (strain relief)? [Jawaban: beban kabel berat dapat mematahkan kawat uji atau mengangkat pad tembaga PCB].</p>
@@ -800,7 +800,7 @@
   <p>Two-probe loading test memanfaatkan prinsip bahwa menambahkan satu beban probe lagi menggandakan arus/kapasitansi loading sehingga mengungkap sensitivitas titik uji secara langsung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> langkah 1: Pasang Probe A pada titik uji dan rekam amplitudo, frekuensi, serta bentuk gelombang stabil.</li><li><strong>Ukur & evaluasi:</strong> langkah 2: Sentuhkan Probe B (yang identik) ke titik uji yang sama sambil mengamati layar kanal A.</li></ol>
+  <ol><li>Hubungkan CH1 ke node yang diuji dan rekam nilai waktu naik (t_r1) serta amplitudo awal gelombang.</li><li>Sentuhkan ujung probe CH2 (jenis sama) tepat di samping ujung CH1 pada node yang sama lalu rekam ulang (t_r2).</li><li>Jika amplitudo turun atau t_r2 melambat drastis akibat CH2, berarti satu probe sendiri sudah membebani rangkaian secara signifikan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menyentuhkan Probe B pada node feedback op-amp menyebabkan gelombang sinus 5 MHz berubah amplitudo dari 2,0 Vpp menjadi 1,5 Vpp; berarti Probe A sendiri pun sudah cukup membebani node tersebut. Latihan: (1) Jika menambahkan Probe B tidak mengubah layar sama sekali, apa artinya? [Jawaban: impedansi node jauh lebih rendah daripada impedansi probe sehingga pengukuran layak dipercaya]. (2) Di titik mana <em>probing</em> lebih aman daripada pin input sensitif op-amp? [Jawaban: di pin output op-amp yang berimpedansi rendah].</p>
@@ -846,7 +846,7 @@
   <p>Clipping terjadi ketika ayunan sinyal AC menyentuh batas tegangan suplai (rail) atau batas jenuh penguat sehingga puncak gelombang tampak terpotong datar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> langkah 1: Tanpa sinyal input, ukur tegangan DC di basis/gate, kolektor/drain, emitor/source, atau pin output op-amp.</li><li><strong>Ukur & evaluasi:</strong> langkah 2: Suntikkan sinyal uji sinus bersih beramplitudo kecil (misalnya 10–100 mVpp, 1 kHz) dari function generator.</li></ol>
+  <ol><li>Ukur titik bias DC basis/gate/kolektor/emitor tiap tingkat penguat dengan kopling DC dan tanpa sinyal masukan.</li><li>Masukkan sinyal uji sinus kecil (di bawah batas klipping) lalu alihkan ke kopling AC untuk melacak penguatan tiap tahap.</li><li>Hitung rasio V_out / V_in per tingkat; tahap yang mengalami penurunan drastis atau distorsi menandai lokasi kerusakan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Penguat op-amp catu tunggal 5 V memiliki tegangan bias ideal 2,5 V pada output; jika terukur 4,2 V DC tanpa input, puncak positif sinyal 2 Vpp langsung terpotong menjadi rata pada 5 V. Latihan: (1) Jika output op-amp diam di 0 V atau menempel di VCC, apakah rangkaian bekerja di daerah linear? [Jawaban: tidak, op-amp sedang jenuh/saturasi]. (2) Mengapa sinyal uji sinus 1 kHz ideal untuk melacak distorsi? [Jawaban: segala harmonisa/cacat bentuk langsung mudah dilihat dengan mata pada layar].</p>
@@ -883,7 +883,7 @@
   <p>Titik cutoff (−3 dB) adalah frekuensi di mana tegangan keluaran turun menjadi 1/√2 ≈ 0,707 kali tegangan pita lolos (daya turun setengah).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> ukur amplitudo V_out saat frekuensi sangat rendah (untuk low-pass) atau tinggi (untuk high-pass) sebagai referensi 0 dB.</li><li><strong>Ukur & evaluasi:</strong> naikkan/turunkan frekuensi generator hingga V_out turun ke 0,707 × V_ref (−3 dB) dan catat sebagai f_c aktual.</li></ol>
+  <ol><li>Catat amplitudo keluaran referensi pada pita lolos (V_ref) lalu hitung frekuensi potong teoritis: f_c = 1 / (2π · R · C).</li><li>Sapu frekuensi masukan melewati f_c sambil menjaga amplitudo sumber tetap konstan.</li><li>Cari titik di mana keluaran turun ke 0,707 × V_ref (−3 dB); pergeseran f_c menandakan nilai komponen R atau C melenceng.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Filter low-pass RC dengan R = 10 kΩ dan C = 10 nF secara teori memiliki f_c ≈ 1,59 kHz. Jika terukur 15,9 kHz, berarti komponen kapasitor kemungkinan tertukar menjadi 1 nF (salah satu dekade). Latihan: (1) Jika V_ref = 2,0 Vpp, berapa amplitudo pada titik −3 dB? [Jawaban: 1,414 Vpp]. (2) Mengapa uji 1 kHz saja bisa meloloskan filter yang kapasitornya terlepas? [Jawaban: pada LPF, kapasitor terbuka membuat sinyal 1 kHz tetap lolos utuh tanpa atenuasi].</p>
@@ -920,7 +920,7 @@
   <p><em>Sniffer probe</em> (loop kawat koaksial tertutup kecil) menangkap medan magnet liar dari kristal atau induktor tanpa membentuk kontak listrik maupun pembebanan kapasitif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> periksa tegangan bias DC terlebih dahulu pada pin masukan/keluaran osilator untuk memastikan daya sampai.</li><li><strong>Ukur & evaluasi:</strong> gunakan probe 10x berkompensasi (atau probe aktif &lt;2 pF) untuk menyentuh sisi keluaran/buffer (bukan pin feedback sensitif bila ada).</li></ol>
+  <ol><li>Gunakan probe 10x berkompensasi dengan kapasitansi terendah dan sentuh sisi keluaran buffer osilator terlebih dahulu.</li><li>Jika harus mengecek langsung kaki kristal, amati apakah osilasi meredup atau berhenti sesaat setelah probe menempel.</li><li>Verifikasi frekuensi terukur terhadap spesifikasi kristal serta periksa simetri siklus kerja (<em>duty cycle</em>).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah kristal 16 MHz tidak memicu startup sistem; menyentuhkan probe 10x langsung ke XTAL1 menampilkan sinyal lemah yang langsung mati. Menggunakan mode dekat-kontak sniffer menunjukkan kristal sebenarnya diam total karena salah nilai kapasitor beban. Latihan: (1) Apa gejala klasik ketika kapasitor beban kristal terlalu besar? [Jawaban: osilator lambat mulai atau gagal berosilasi]. (2) Mengapa sisi output buffer lebih aman diprobe? [Jawaban: impedansi keluaran jauh lebih rendah dan terisolasi dari loop umpan balik osilator].</p>
@@ -957,7 +957,7 @@
   <p>Osilasi parasitik terjadi ketika pergeseran fasa tambahan pada loop umpan balik negatif mencapai 180° saat penguatan loop masih ≥ 1, mengubah umpan balik negatif menjadi positif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> gejala khas: garis gelombang DC atau sinus lambat tampak 'tebal' atau kabur pada timebase lambat.</li><li><strong>Ukur & evaluasi:</strong> zoom in pada timebase cepat (nanodetik–mikrodetik): jika garis tebal berubah menjadi gelombang sinus/segitiga MHz teratur, itu adalah osilasi liar.</li></ol>
+  <ol><li>Lepas sementara sinyal masukan eksternal dan amati keluaran op-amp dengan <em>timebase</em> cepat untuk mencari osilasi liar MHz.</li><li>Periksa kapasitansi beban di keluaran dan pastikan kapasitor <em>decoupling</em> 100 nF menempel rapat di pin daya op-amp.</li><li>Uji perbaikan kestabilan dengan menyisipkan resistor isolasi seri kecil (22–100 Ω) antara keluaran op-amp dan beban kapasitif.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Regulator linier 3,3 V terukur 3,3 V dengan multimeter, tetapi sistem sering reset; saat diperiksa osiloskop dengan zoom 500 ns/div, tampak osilasi 1,2 MHz sebesar 400 mVpp karena kapasitor keluaran keramik ber-ESR terlalu rendah tanpa resistor redam. Latihan: (1) Mengapa multimeter DC biasa gagal mendeteksi osilasi 1 MHz? [Jawaban: multimeter merata-ratakan nilai AC frekuensi tinggi menjadi nol]. (2) Apa tanda visual awal osilasi liar pada layar osiloskop di timebase lambat? [Jawaban: jejak garis tampak menebal atau berbulu].</p>
@@ -994,7 +994,7 @@
   <p>Loop-back ground check (menjepitkan ujung tip probe ke klip groundnya sendiri di dekat sirkuit) mengungkap apakah derau tertangkap dari udara/EMI lokal, bukan dari tembaga papan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> ukur node sinyal pada CH1 dan rel VCC/GND pada CH2 dengan AC coupling secara bersamaan.</li><li><strong>Ukur & evaluasi:</strong> jika paku spike di CH1 muncul tepat seiring (koheren) dengan spike di rel VCC, sumber masalah ada di catu daya/<em>decoupling</em>.</li></ol>
+  <ol><li>Gunakan CH1 pada rel daya dekat IC dan CH2 pada node sinyal sensitif secara bersamaan.</li><li>Bandingkan waktu kemunculan lonjakan: bila sinkron dengan tepi sinyal tetangga, curigai <em>crosstalk</em>; bila sinkron dengan beban daya, curigai noise rel.</li><li>Turunkan <em>amplitude</em> sumber tetangga atau matikan beban switching sejenak untuk membuktikan sumber gangguan secara kausal.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat sensor analog memperlihatkan spike 200 mVpp setiap 20 µs, CH2 pada rel 5 V menunjukkan spike identik pada waktu yang persis sama—membuktikan masalah bukan dari sensor, melainkan dari konverter buck yang bocor ke rel analog. Latihan: (1) Jika tip probe yang dijepit ke groundnya sendiri masih menampilkan spike besar di layar, dari mana sumber spike itu? [Jawaban: radiasi medan magnet liar/EMI di udara yang tertangkap loop kabel ground]. (2) Bagaimana cara membedakan crosstalk dari noise acak? [Jawaban: crosstalk sinkron dengan tepi peralihan sinyal agresor tetangga].</p>
@@ -1040,7 +1040,7 @@
   <p>Noise margin adalah selisih tegangan aman antara keluaran terburuk pengirim dan ambang masukan terburuk penerima (misalnya NM_H = V_OH(min) − V_IH(min)).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> keluarga TTL (74LS, 5 V): V_IL max = 0,8 V; V_IH min = 2,0 V; transisi aktual sering di sekitar 1,2–1,5 V.</li><li><strong>Ukur & evaluasi:</strong> keluarga CMOS 5 V (74HC): V_IL max ≈ 1,35–1,5 V; V_IH min ≈ 3,5 V (sekitar 0,7 × VCC); titik balik di ~2,5 V.</li></ol>
+  <ol><li>Identifikasi keluarga logika tiap IC yang saling terhubung (misalnya 74LS, 74HC, atau 74HCT) beserta nilai VCC.</li><li>Bandingkan hasil ukur V_OH dan V_OL keluaran terhadap batas V_IH(min) dan V_IL(max) penerima.</li><li>Hitung margin derau: NM_H = V_OH(min) − V_IH(min) dan NM_L = V_IL(max) − V_OL(max); keduanya wajib positif.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Output 74LS menghasilkan HIGH 2,8 V dan dihubungkan ke 74HC (5 V, V_IH min = 3,5 V). Rangkaian kadang bekerja dan kadang gagal karena 2,8 V berada di daerah tidak pasti CMOS; mengganti IC penerima ke 74HCT langsung menuntaskan masalah. Latihan: (1) Berapa nilai tegangan daerah terlarang (tak pasti) pada 74LS? [Jawaban: antara 0,8 V hingga 2,0 V]. (2) Bagaimana uji cepat membedakan IC 74LS asli vs 74HC yang diberi label palsu? [Jawaban: sweeping input 0–5 V untuk melihat titik balik ~1,4 V vs ~2,5 V, atau ukur arus input ke GND (~0,1 mA pada LS vs ~0 pada HC)].</p>
@@ -1077,7 +1077,7 @@
   <p><em>Bus contention</em> adalah kondisi dua gerbang output mendorong satu jalur yang sama ke logika berlawanan secara bersamaan sehingga menciptakan pembagi tegangan rendah-impedansi dan panas berlebih.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> <em>floating input</em> (terutama CMOS): tegangan melayang lambat di tengah rel atau menangkap dengung AC 50/60 Hz ketika tangan mendekat.</li><li><strong>Ukur & evaluasi:</strong> <em>bus contention</em> (dua output aktif saling melawan HIGH vs LOW): muncul level tegangan 'tangga' di tengah (misalnya 1,8–2,5 V) disertai arus berlebih.</li></ol>
+  <ol><li>Atur osiloskop pada kopling DC untuk melihat apakah sinyal menggantung stabil di zona terlarang (~1–3 V) atau berayun acak 50 Hz.</li><li>Sentuh perlahan jalur dengan resistor <em>pull-down</em> 10 kΩ ke GND (saat daya aman); perubahan tajam membuktikan <em>floating input</em>.</li><li>Jika terlihat tangga tegangan menengah yang berulang saat transisi, isolasi satu per satu keluaran <em>bus</em> untuk menemukan <em>bus contention</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur data memperlihatkan gelombang persegi normal 0–5 V namun setiap beberapa pulsa berhenti membentuk undakan 2,3 V selama 2 µs. Ini bukti jelas dua chip mencoba menulis logika berbeda di saat yang sama. Latihan: (1) Apa gejala klasik pin input CMOS yang dibiarkan mengambang? [Jawaban: rangkaian berfungsi tak menentu, peka terhadap sentuhan tangan, dan arus ICC bisa naik]. (2) Apakah output <em>open-drain</em>/open-collector memicu <em>bus contention</em> bila keduanya menarik LOW? [Jawaban: tidak, keduanya hanya menarik ke GND tanpa melawan VCC].</p>
@@ -1114,7 +1114,7 @@
   <p>Infinite persistence menyimpan seluruh jejak gelombang terdahulu di layar sehingga satu glitch yang terjadi sekali dalam 10.000 siklus tetap terlihat jelas sebagai garis menyimpang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> glitch: pulsa transien sangat sempit (biasanya beberapa nanodetik) akibat race condition atau bounce sakelar.</li><li><strong>Ukur & evaluasi:</strong> runt pulse: pulsa yang melompati ambang pertama tetapi gagal mencapai ambang kedua sebelum kembali.</li></ol>
+  <ol><li>Aktifkan mode <em>persistence</em> tak terhingga (<em>infinite persistence</em>) agar anomali sesekali menumpuk terlihat di layar.</li><li>Setel <em>runt trigger</em> atau <em>pulse width trigger</em> lebih sempit dari lebar pulsa sah terpendek (misalnya <10 ns).</li><li>Setelah kejadian tertangkap, perkecil <em>timebase</em> untuk menelusuri pemicunya terhadap tepi <em>clock</em> atau sinyal <em>enable</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah counter digital melompat dari hitungan 3 langsung ke 5 setiap beberapa detik. Mengaktifkan Peak Detect dan infinite persistence pada pin CLOCK memperlihatkan spike pantulan 15 ns akibat sakelar mekanis tanpa debounce. Latihan: (1) Apa bedanya glitch dengan runt pulse? [Jawaban: glitch adalah pulsa sempit yang dapat mencapai penuh HIGH/LOW, runt adalah pulsa terpotong yang gagal mencapai level penuh]. (2) Solusi perangkat keras dasar untuk bounce sakelar? [Jawaban: filter RC dengan Schmitt <em>trigger</em> atau rangkaian latch RS].</p>
@@ -1151,7 +1151,7 @@
   <p><em>Open-drain</em> (open-collector) hanya mampu menarik garis ke LOW (0 V); kenaikan ke HIGH sepenuhnya bergantung pada pengisian kapasitansi bus melalui resistor pull-up eksternal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> uART: cek garis idle selalu HIGH, durasi bit = 1 / baudrate (misalnya 9600 bps ≈ 104,2 µs/bit).</li><li><strong>Ukur & evaluasi:</strong> i2C (SDA/SCL): jalur <em>open-drain</em> wajib resistor pull-up eksternal; cek bentuk tepi naik eksponensial RC (jangan terlalu lambat/membulat).</li></ol>
+  <ol><li>Untuk UART, ukur lebar 1 bit (T_bit = 1 / baudrate) dan pastikan level istirahat berada di HIGH (idle).</li><li>Untuk I2C, periksa kedua jalur SDA dan SCL menggunakan pemicu <em>falling edge</em>; pastikan tepi naik tidak melengkung lambat akibat <em>pull-up</em> terlalu besar.</li><li>Untuk SPI, tampilkan CS, SCK, dan MOSI/MISO bersamaan untuk memvalidasi polaritas <em>clock</em> serta keberadaan respons perangkat.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Komunikasi I2C 400 kHz gagal terus pada kabel 30 cm. Saat diprobe 10x, tepi naik SDA melengkung seperti sirip hiu dengan waktu naik ~1,2 µs (melebihi batas 300 ns Fast Mode) karena pull-up 10 kΩ terlalu lemah; menurunkannya ke 2,2 kΩ membuat bentuk pulsa kembali tajam. Latihan: (1) Jika jalur I2C SDA diam terus di 0 V (stuck LOW), apa dugaan fisik utama? [Jawaban: satu perangkat menahan bus atau pull-up hilang/putus]. (2) Berapa durasi 1 bit pada UART 115200 bps? [Jawaban: 1 / 115200 ≈ 8,68 µs].</p>
@@ -1188,7 +1188,7 @@
   <p><em>Brown-out</em> adalah penurunan tegangan suplai di bawah ambang aman operasi IC sehingga rangkaian pengawas internal (BOD) menahan atau me-reset sistem.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> konfigurasi Single-shot <em>trigger</em> pada sisi naik VCC (CH1) dan pantau pin RESET (CH2) serta osilator/output (CH3).</li><li><strong>Ukur & evaluasi:</strong> periksa apakah terjadi <em>brown-out</em> (penurunan sesaat VCC) tepat ketika beban motor/LED/relay ikut menyala.</li></ol>
+  <ol><li>Setel osiloskop mode Single Shot dengan CH1 di rel VCC dan CH2 di pin RESET aktif-rendah.</li><li>Matikan daya hingga kapasitor benar-benar kosong, lalu nyalakan kembali untuk menangkap kurva kenaikan VCC terhadap pelepasan RESET.</li><li>Pastikan pin RESET bertahan aktif hingga VCC stabil melampaui ambang kerja IC dan tidak berdenyut ulang akibat <em>watchdog</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sistem tampak berjalan normal kecuali setiap kali relay ditarik, mikrokontroler langsung mulai ulang. Rekaman single-shot VCC menunjukkan drop sesaat dari 5,0 V ke 3,4 V selama 120 µs—membuktikan perlunya kapasitor bulk dekat beban induktif. Latihan: (1) Mengapa multimeter tidak melihat <em>brown-out</em> 120 µs? [Jawaban: waktu respons layar multimeter berkisar ratusan milidetik]. (2) Di mana titik <em>trigger</em> terbaik untuk menangkap urutan cold boot? [Jawaban: rising edge rel daya utama pada ~1–2 V].</p>
@@ -1234,7 +1234,7 @@
   <p>Split power rail adalah desain rel daya <em>breadboard</em> yang membagi sisi kiri dan kanan menjadi dua segmen listrik terpisah sehingga tidak menghantarkan daya dari ujung ke ujung tanpa jembatan jumper.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> strip terminal (kolom A–E dan F–J): setiap 5 lubang sejajar horizontal terhubung oleh satu klip pegas.</li><li><strong>Ukur & evaluasi:</strong> parit tengah (DIP ravine 0,3 inci) memisahkan kolom A–E dari F–J sehingga pin IC DIP tidak hubung singkat.</li></ol>
+  <ol><li>Periksa secara visual garis warna merah/biru di sisi rel daya <em>breadboard</em>; garis terputus di tengah menandakan <em>split power rail</em>.</li><li>Pasang jembatan <em>jumper</em> pendek melintasi baris 30 pada kedua rel + dan − sebelum menancapkan IC apa pun.</li><li>Pastikan hanya jalur distribusi pinggir yang dipakai sebagai rel suplai utama agar tidak terjadi salah sambung kolom.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Tiga IC di sisi kiri papan bekerja normal, namun IC ke-4 di sisi kanan mati total padahal kabel daya terhubung di ujung kiri. Pengukuran multimeter menunjukkan 5,0 V di baris 10 tetapi 0,0 V di baris 45 karena rel daya terputus di baris 30. Latihan: (1) Mengapa tidak boleh menancapkan IC DIP melintang sejajar kolom A–E? [Jawaban: seluruh kaki di baris yang sama akan terhubung singkat]. (2) Berapa arus maksimum aman per kontak baris <em>breadboard</em>? [Jawaban: umumnya di bawah 1–1,5 A agar klip tidak panas/meleleh].</p>
@@ -1271,7 +1271,7 @@
   <p>Contact resistance adalah hambatan listrik ekstra yang muncul pada pertemuan permukaan logam kaki komponen dengan klip pegas <em>breadboard</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> kaki komponen melebihi 0,8 mm (~22 AWG) meregangkan pegas logam secara permanen dan memperbesar resistansi kontak.</li><li><strong>Ukur & evaluasi:</strong> resistansi klip baru ~tens mΩ, namun klip aus/berdebu dapat melonjak menjadi beberapa Ω hingga puluhan Ω atau putus total.</li></ol>
+  <ol><li>Cabut daya, lalu uji kontinuitas multimeter dari ujung kiri hingga ujung kanan setiap rel daya serta baris terminal yang dicurigai.</li><li>Rasakan gaya jepit pegas saat memasukkan kaki komponen baru; lubang longgar menandakan klip internal telah melar.</li><li>Tandai kolom aus dengan spidol permanen agar tidak dipakai kembali untuk sinyal kritis.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Arus beban LED dan modul sensor 300 mA melewati dua sambungan jumper longgar dengan resistansi total 3 Ω sehingga timbul jatuh tegangan 0,9 V; modul sensor 5 V hanya menerima 4,1 V dan gagal booting. Latihan: (1) Mengapa harus menyentuhkan jarum multimeter ke kaki IC langsung saat uji kontinuitas? [Jawaban: untuk ikut menguji kualitas kontak klip <em>breadboard</em>, bukan hanya kabelnya]. (2) Apa ukuran kawat solid-core yang ideal untuk breadboard? [Jawaban: 22 AWG (~0,64 mm)].</p>
@@ -1308,7 +1308,7 @@
   <p>Parasitic inductance pada <em>breadboard</em> berasal dari kawat jumper panjang yang melengkung di udara tanpa jalur arus balik ground dekat, menimbulkan <em>ringing</em> dan ground bounce.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> kapasitansi antar-strip sejajar pada jarak 2,54 mm (100 mil) berkisar ~2–5 pF per baris.</li><li><strong>Ukur & evaluasi:</strong> induktansi parasitik jauh lebih dominan pada rangkaian digital cepat: kabel jumper melengkung panjang menciptakan loop besar puluhan–ratusan nH.</li></ol>
+  <ol><li>Perkirakan kapasitansi parasitik antarbaris <em>breadboard</em> (umumnya ~2–5 pF per baris bersebelahan).</li><li>Pisahkan jalur <em>clock</em> atau sinyal tepi cepat sejauh minimal satu kolom kosong dari jalur analog sensitif.</li><li>Bila rangkaian bekerja di atas 10 MHz dan menunjukkan distorsi berat, pindahkan tahap tersebut ke <em>stripboard</em> atau PCB.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rangkaian Schmitt <em>trigger</em> 74HC14 menghasilkan <em>ringing</em> tajam ketika diuji dengan kabel jumper melengkung 15 cm; setelah kabel dipotong pendek menempel rata di papan dan ditambah kapasitor 100 nF tepat di kaki VCC-GND, dering mereda drastis. Latihan: (1) Untuk sinyal analog berimpedansi tinggi vs digital cepat, parasitik mana yang lebih mengganggu masing-masing? [Jawaban: analog berimpedansi tinggi lebih peka kapasitansi parasitik; digital cepat lebih peka induktansi loop]. (2) Berapa perkiraan kapasitansi antar-baris <em>breadboard</em>? [Jawaban: beberapa pF, cukup memengaruhi osilator frekuensi tinggi].</p>
@@ -1345,7 +1345,7 @@
   <p><em>Decoupling</em> lokal adalah kapasitor kecil (umumnya 100 nF keramik X7R/NP0) yang menyimpan muatan sesaat tepat di sebelah IC agar arus lonjakan switching tidak menjalar ke rel daya bersama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> kode warna konsisten: Merah = VCC (+), Hitam/Biru = GND, Kuning/Oranye = sinyal data, Hijau/Putih = jalur kontrol/clock.</li><li><strong>Ukur & evaluasi:</strong> potong kabel solid-core 22 AWG rata menempel plastik papan; hindari melompati bodi atas IC.</li></ol>
+  <ol><li>Terapkan kode warna baku: merah untuk VCC positif, hitam/biru untuk GND, dan warna berbeda untuk <em>clock</em> serta data.</li><li>Potong kabel kawat tunggal datar menempel permukaan papan guna memperkecil induktansi loop dan menghindari belantara kabel.</li><li>Pasang kapasitor keramik <em>decoupling</em> 100 nF sedekat mungkin di antara kaki VCC dan GND setiap IC logika.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebelum dirapikan, empat kabel merah panjang melintasi IC 555 dan menutupi nomor pinnya sehingga probe selip ke pin reset. Setelah diganti kabel rata warna-warni mengelilingi IC, seluruh pin mudah dibaca dan diakses. Latihan: (1) Mengapa kapasitor elektrolit besar tidak menggantikan kapasitor keramik 100 nF di dekat IC? [Jawaban: elektrolit memiliki induktansi/ESR tinggi sehingga kurang efektif meredam pulsa cepat nanodetik]. (2) Apa keuntungan tidak menyilangkan kabel di atas bodi IC? [Jawaban: identifikasi chip mudah dan IC bisa dicabut tanpa membongkar kabel lain].</p>
@@ -1382,7 +1382,7 @@
   <p><em>Wiggle test</em> adalah pemeriksaan mekanis-listrik dengan memberi tekanan ringan berurutan pada titik kontak menggunakan batang plastik/isolator saat rangkaian aktif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> <em>wiggle test</em>: goyangkan/tekan perlahan tiap kabel jumper dan bodi komponen dengan benda non-konduktif sambil memantau output atau LED.</li><li><strong>Ukur & evaluasi:</strong> jika output berkedip/berubah tepat saat satu titik disentuh, segera periksa lubang klip dan panjang kupasan ujung kabel di situ.</li></ol>
+  <ol><li>Saat rangkaian aktif dan diawasi osiloskop/LED, goyang perlahan satu per satu kabel jumper dengan alat isolator plastik.</li><li>Apabila gejala muncul atau hilang saat satu kabel disentuh, cabut dan ganti kabel maupun pindah posisi lubang.</li><li>Lepas hubungan antarmodul satu per satu mulai dari beban akhir hingga gangguan lenyap untuk memastikan blok pemicu.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah jam digital buatan <em>breadboard</em> sesekali mereset saat meja diketuk. <em>Wiggle test</em> menggunakan ujung pulpen plastik mengungkap kaki pin 14 (+5 V) pada IC counter hanya menancap setengah jalan di lubang yang longgar. Latihan: (1) Mengapa wiggle test sebaiknya memakai tongkat plastik dan bukan obeng logam? [Jawaban: menghindari hubung singkat tak sengaja dan injeksi derau dari tangan]. (2) Mengapa menarik kaki IC dengan miring merusak breadboard? [Jawaban: membengkokkan pin IC sekaligus melebarkan klip pegas internal].</p>
@@ -1419,7 +1419,7 @@
   <p>Insertion force adalah rasa tahanan mekanis pegas saat kaki komponen dimasukkan ke lubang <em>breadboard</em>; hilangnya tahanan ini menandakan klip sudah gagal menjepit kontak dengan andal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> cek tegangan di ujung awal dan ujung akhir setiap rel daya dengan multimeter saat beban penuh terpasang.</li><li><strong>Ukur & evaluasi:</strong> cek polaritas dioda, kapasitor elektrolit (garis negatif), dan kaki datar katoda LED sebelum daya dinaikkan.</li></ol>
+  <ol><li>Ukur tegangan keluaran adaptor di luar papan terlebih dahulu dan pastikan polaritas kabel masuk sesuai tanda +/− rel.</li><li>Verifikasi tidak ada hubung singkat antara rel VCC dan GND dengan mode resistansi/bunyi sebelum menyambungkan suplai.</li><li>Setelah sesi selesai, simpan <em>breadboard</em> bebas debu dan hindari memaksakan kaki komponen tebal (>0,8 mm) masuk ke klip.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setelah 3 tahun dipakai praktikum, satu kolom <em>breadboard</em> terasa 'empuk' saat dimasuki kabel jumper dan memicu sambungan terputus-putus. Menandai area itu dengan spidol merah atau mengganti papan langsung menghemat jam debugging. Latihan: (1) Di mana posisi garis putih/strip pada bodi kapasitor elektrolit? [Jawaban: menandai kaki negatif/katoda]. (2) Apa akibat menyimpan breadboard terbuka di meja berdebu? [Jawaban: debu dan kelembapan memicu oksidasi serta kebocoran resistansi tinggi antar-baris].</p>
@@ -1465,7 +1465,7 @@
   <p><em>Logic probe</em> menggunakan komparator jendela (window comparator) yang membandingkan tegangan pin uji terhadap dua ambang baku (V_IL max dan V_IH min) sesuai sakelar keluarga logika.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> koneksi daya: klip merah ke VCC rangkaian uji dan klip hitam ke GND agar ambang komparator tepat mengikuti tegangan kerja.</li><li><strong>Ukur & evaluasi:</strong> tiga status utama: HIGH (biasanya LED merah + nada tinggi), LOW (LED hijau + nada rendah), PULSE (LED kuning berkedip).</li></ol>
+  <ol><li>Hubungkan klip daya merah <em>logic probe</em> ke rel VCC rangkaian dan klip hitam ke GND yang sama.</li><li>Uji fungsi lampu indikator dengan menyentuhkan ujung jarum ke rel VCC (harus menyala HIGH) lalu ke GND (harus menyala LOW).</li><li>Pastikan indikator tidak menyala sama sekali saat ujung jarum dibiarkan menggantung di udara (<em>floating</em>).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat mengetes deretan 10 pin kontrol, teknisi menyentuhkan ujung <em>logic probe</em> bergantian: 9 pin berbunyi tinggi-rendah jelas, sedangkan 1 pin membuat semua LED mati—langsung mengungkap jalur putus atau output high-Z. Latihan: (1) Mengapa klip merah dan hitam logic probe wajib dipasang ke VCC/GND papan yang sama? [Jawaban: agar referensi nol dan ambang CMOS (~30%/70% VCC) akurat]. (2) Apa arti jika LED HIGH dan LOW sama-sama mati? [Jawaban: pin berada di daerah tegangan terlarang atau kondisi high-impedance/floating].</p>
@@ -1502,7 +1502,7 @@
   <p>Ambang proporsional CMOS bergantung langsung pada VCC (misalnya pada VCC = 9 V seri 4000, V_IL ≤ 2,7 V dan V_IH ≥ 6,3 V), berbeda dari ambang tetap TTL.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> mode TTL (baku untuk 5 V): LOW ≤ ~0,8 V, HIGH ≥ ~2,0 V (kadang 2,2 V); zona 0,8–2,0 V dianggap tak pasti.</li><li><strong>Ukur & evaluasi:</strong> mode CMOS (skala terhadap VCC): LOW ≤ ~30% VCC (1,5 V pada 5 V), HIGH ≥ ~70% VCC (3,5 V pada 5 V).</li></ol>
+  <ol><li>Cek label seri IC pada papan uji lalu geser sakelar ambang <em>logic probe</em> ke posisi TTL atau CMOS yang sesuai.</li><li>Jangan pernah membaca output 74LS atau CD4000 saat sakelar masih berada pada mode keluarga sebaliknya.</li><li>Apabila status LED tampak meragukan atau mati pada node aktif, verifikasi level volt aktual menggunakan osiloskop.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Output TTL 2,9 V dikirim ke gerbang CMOS 74HC. Diuji dengan <em>logic probe</em> mode TTL, LED merah menyala terang seakan sehat; digeser ke mode CMOS, LED merah padam—membongkar cacat antarmuka. Latihan: (1) Hitung ambang HIGH (70% VCC) pada mode CMOS jika VCC = 12 V seri CD4000! [Jawaban: 0,7 × 12 = 8,4 V]. (2) Kapan sakelar wajib di posisi TTL? [Jawaban: saat menguji IC seri 74LS, 74F, atau 74HCT pada catu 5 V].</p>
@@ -1539,7 +1539,7 @@
   <p><em>Pulse stretcher</em> adalah rangkaian timer monostabil di dalam <em>logic probe</em> yang memicu pulsa visual tampak (~100 ms) setiap kali mendeteksi transisi cepat yang terlalu singkat untuk dilihat mata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> rangkaian <em>pulse stretcher</em> (one-shot) memperlebar pulsa mikrodetik/nanodetik menjadi kedipan LED kuning ~50–200 ms.</li><li><strong>Ukur & evaluasi:</strong> kemampuan menangkap pulsa tunggal (single-shot) berlebar hingga ~10–50 ns tergantung kelas probe.</li></ol>
+  <ol><li>Aktifkan mode PULSE sebelum menyentuh jalur berdenyut cepat agar pulsa sempit nanodetikan terentang terlihat oleh mata.</li><li>Untuk menangkap satu pulsa langka saat Anda tidak menatap lampu, pindahkan sakelar ke mode MEM (<em>latch</em>) dan tekan reset indikator.</li><li>Lakukan pengujian ulang dari kondisi awal untuk memastikan pulsa terekam memang berasal dari rangkaian, bukan pantulan ujung jarum.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk mengecek apakah tombol reset tak sengaja terpicu saat motor menyala, teknisi mengatur <em>logic probe</em> ke mode MEM lalu menyalakan motor. LED kuning langsung menyala dan terkunci—membuktikan hadirnya spike reset sesaat. Latihan: (1) Mengapa LED biasa tanpa <em>pulse stretcher</em> tak akan tampak menyala oleh pulsa 100 ns? [Jawaban: durasi 100 ns terlalu singkat bagi respons mata manusia]. (2) Apa yang harus dilakukan sebelum pengujian mode MEM berikutnya? [Jawaban: tekan tombol/kembalikan sakelar CLEAR agar latch kembali mati].</p>
@@ -1576,7 +1576,7 @@
   <p>Karena <em>logic probe</em> mendiskritisasi sinyal menjadi hanya tiga kategori kasar (HIGH/LOW/tak pasti), ia menyembunyikan informasi analog seperti kemiringan tepi naik, <em>ringing</em>, dan <em>ripple</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> impedansi masukan <em>logic probe</em> umumnya ~100 kΩ–1 MΩ (jauh lebih rendah daripada probe osiloskop 10 MΩ).</li><li><strong>Ukur & evaluasi:</strong> tidak dapat memperlihatkan bentuk gelombang, <em>overshoot</em>, <em>rise time</em>, noise, maupun level tegangan pasti dalam volt.</li></ol>
+  <ol><li>Baca nilai resistansi masukan <em>logic probe</em> pada spesifikasi alat (umumnya puluhan hingga ratusan kΩ).</li><li>Hindari menggunakan <em>logic probe</em> pada node RC berimpedansi megaohm atau kaki kristal osilator.</li><li>Untuk jalur impedansi tinggi atau pulsa frekuensi sangat tinggi di atas batas spesifikasi probe, beralihlah ke osiloskop dengan probe 10x.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal clock dengan <em>rise time</em> melambat ekstrem dan <em>ringing</em> parah masih dapat membuat LED kuning <em>logic probe</em> berkedip normal seakan sehat, padahal perangkat penerima gagal sinkronisasi; osiloskop mutlak diperlukan untuk melihat cacat itu. Latihan: (1) Berapa perbandingan kasar impedansi masukan logic probe murah (~100 kΩ) dengan probe osiloskop 10x (10 MΩ)? [Jawaban: 100 kali lebih rendah sehingga lebih mudah membebani node berimpedansi tinggi]. (2) Sebutkan 2 masalah digital yang tidak bisa dilihat logic probe! [Jawaban: <em>overshoot</em>/ringing dan pergeseran fasa/delay antar dua sinyal].</p>
@@ -1613,7 +1613,7 @@
   <p>In-circuit truth-table check adalah verifikasi cepat setiap gerbang logika dengan menempelkan <em>logic probe</em> pada pin input lalu membandingkan status pin output langsung di lapangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> mulai dari pin daya tiap IC (pastikan pin VCC = HIGH mantap dan GND = LOW mantap).</li><li><strong>Ukur & evaluasi:</strong> periksa sinyal CLOCK dan RESET sebelum menguji pin output data.</li></ol>
+  <ol><li>Mulai pemeriksaan dari pin daya (VCC/GND) dan pin kontrol penting (RESET, ENABLE, CLOCK) tiap IC.</li><li>Lanjutkan secara berurutan dari pin masukan ke pin keluaran gerbang demi gerbang mengikuti arah aliran logika skematik.</li><li>Catat seluruh pin yang menampilkan status mati, terus-menerus <em>high</em>, atau berdenyut tak wajar ke lembar log.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada gerbang NAND 74LS00, kedua input A=HIGH dan B=HIGH tetapi output Y juga terbaca HIGH (bukan LOW). Setelah dicek tidak ada korsleting ke VCC, IC 74LS00 terbukti rusak secara internal. Latihan: (1) Pada gerbang OR 74HC32, bila A=LOW dan B=HIGH namun Y=LOW, apa kesimpulan sementara? [Jawaban: output mati, jalur ke GND hubung singkat, atau beban luar menarik turun tegangan]. (2) Mengapa pin ENABLE/OE harus dicek lebih dulu? [Jawaban: jika chip dalam keadaan disabled, seluruh output sengaja berada di high-Z].</p>
@@ -1659,7 +1659,7 @@
   <p>Forward voltage (V_f) adalah tegangan jatuh di antara anoda dan katoda ketika LED menghantarkan arus kerja maju nominal (I_f).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> lED adalah dioda pemancar cahaya yang tidak memiliki pembatas arus internal; kenaikan kecil tegangan di atas V_f memicu lonjakan arus besar.</li><li><strong>Ukur & evaluasi:</strong> rentang tipikal tegangan maju (V_f): Merah/Kuning ~1,8–2,2 V; Hijau tua ~2,0–2,2 V; Biru/Putih/Hijau terang ~3,0–3,4 V.</li></ol>
+  <ol><li>Identifikasi polaritas LED: kaki lebih panjang atau sisi cawan kecil adalah anoda (+), sisi datar/cawan lebar adalah katoda (−).</li><li>Catat tegangan maju (V_f) khas sesuai warna LED (sekitar 1,8–2,2 V merah/kuning, 3,0–3,3 V biru/putih).</li><li>Verifikasi kondisi LED di luar rangkaian memakai mode uji dioda multimeter sebelum memasangnya sebagai indikator.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: LED biru dengan V_f = 3,2 V dipasang pada sistem 3,3 V hanya menyisakan selisih headroom 0,1 V sehingga perubahan suhu sedikit saja membuat kecerahan berubah drastis; gunakan LED merah (V_f ≈ 1,9 V) untuk indikator rel 3,3 V yang stabil. Latihan: (1) Mengapa kaki datar pada bodi LED lebih andal sebagai penanda katoda daripada panjang kaki? [Jawaban: kaki LED mungkin sudah pernah dipotong pendek]. (2) Apa warna LED dengan V_f terendah yang paling cocok untuk catu daya 2,5–3,3 V? [Jawaban: merah atau amber/kuning].</p>
@@ -1696,7 +1696,7 @@
   <p>Worst-case analysis memastikan arus LED tidak melewati batas rating dioda pada kondisi paling ekstrem (catu tinggi, V_f rendah, resistor −5%) dan masih terlihat terang pada kondisi sebaliknya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> rumus hukum Ohm nominal: R = (V_S − V_f) / I_f.</li><li><strong>Ukur & evaluasi:</strong> daya disipasi resistor: P_R = I_f² × R = (V_S − V_f) × I_f.</li></ol>
+  <ol><li>Hitung nilai resistor nominal dari target arus I_f: R = (V_CC − V_f) / I_f, lalu bulatkan ke nilai standar seri E12/E24 terdekat.</li><li>Hitung arus terburuk (<em>worst-case</em>) dengan toleransi suplai & resistor: I_f(max) = (V_CC,max − V_f,min) / R_min dan I_f(min) = (V_CC,min − V_f,max) / R_max.</li><li>Pastikan disipasi daya resistor memenuhi batas aman: P_R(max) = I_f(max)² × R_max (sisakan margin minimal 2× dari rating daya resistor).</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada V_S = 5,0 V (±5% → 4,75–5,25 V), LED V_f = 2,0 V (1,8–2,2 V), target I_f = 15 mA: R = (5,0 − 2,0) / 0,015 = 200 Ω (±5% → 190–210 Ω). Arus ekstrem I_f(max) = (5,25 − 1,8) / 190 ≈ 18,2 mA (P_R(max) ≈ 0,063 W, aman dengan resistor 1/4 W); I_f(min) = (4,75 − 2,2) / 210 ≈ 12,1 mA. Latihan: (1) Hitung resistor nominal untuk LED merah (V_f = 2,0 V) pada rel 12 V dengan I_f = 10 mA! [Jawaban: (12 − 2) / 0,010 = 1.000 Ω / 1 kΩ]. (2) Berapa daya yang dibuang resistor 1 kΩ tersebut? [Jawaban: 0,01² × 1000 = 0,1 W, pakai resistor 0,25 W agar dingin].</p>
@@ -1733,7 +1733,7 @@
   <p>Active-low indicator menyala saat sinyal kontrol berlogika LOW (0 V), memanfaatkan kemampuan sink current IC yang biasanya lebih besar daripada source current.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> tTL dan CMOS umumnya lebih kuat menyedot arus (sink) ke GND daripada mengeluarkan arus (source) dari VCC.</li><li><strong>Ukur & evaluasi:</strong> memasang LED efisiensi tinggi dengan resistor 1 kΩ–4,7 kΩ (hanya menarik 0,5–3 mA) mencegah penurunan V_OH di bawah ambang logika.</li></ol>
+  <ol><li>Periksa batas maksimum arus <em>source</em> dan <em>sink</em> pin IC logika pada datasheet (misalnya CMOS 4000 jauh lebih lemah daripada MCU).</li><li>Gunakan LED efisiensi tinggi dengan resistor lebih besar (2,2–4,7 kΩ) agar arus indikator cukup ~0,8–1,5 mA.</li><li>Jika membutuhkan nyala terang pada IC berarus lemah, sisipkan transistor penyangga NPN (seperti 2N3904) dengan resistor basis 10 kΩ.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: LED merah biasa dengan resistor 220 Ω menarik ~13 mA langsung dari pin output gerbang CMOS 4000 (hanya kuat ~1–2 mA), membuat tegangan output anjlok ke 2,1 V dan merusak logika gerbang berikutnya. Menambahkan transistor 2N3904 sebagai buffer atau mengganti LED high-efficiency 1 mA menyelesaikan masalah. Latihan: (1) Mengapa pin TTL/CMOS lebih baik dipakai dalam konfigurasi sink untuk menyalakan LED? [Jawaban: kemampuan sink umumnya lebih besar dengan V_OL tetap rendah]. (2) Berapa resistor seri untuk LED 2 V pada 5 V jika target arus cukup 2 mA? [Jawaban: (5 − 2) / 0,002 = 1,5 kΩ].</p>
@@ -1770,7 +1770,7 @@
   <p>Konfigurasi anti-paralel menghubungkan anoda LED A ke katoda LED B dan sebaliknya sehingga salah satu melindungi LED lainnya dari tegangan balik berlebih (reverse breakdown LED biasanya hanya ~5 V).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> konfigurasi anti-paralel (merah & hijau) dengan resistor pembatas bersama: warna menandakan arah arus/polaritas, kedua LED menyala redup = sinyal AC.</li><li><strong>Ukur & evaluasi:</strong> penambahan pasangan LED dari VCC dan GND (active-high + active-low) untuk membedakan HIGH, LOW, dan high-Z secara langsung.</li></ol>
+  <ol><li>Rangkai dua LED paralel berlawanan arah (atau LED bi-color 3-pin) dengan resistor pembatas seri yang telah dihitung aman.</li><li>Uji respons kedua warna secara terpisah menggunakan tegangan uji DC positif lalu terbalik untuk memastikan arah indikasi akurat.</li><li>Pasang penanda warna pada papan (misalnya hijau = HIGH/normal, merah = LOW/gangguan) agar mudah terbaca saat <em>debugging</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada uji kabel DC bolak-balik 12 V, LED anti-paralel merah/hijau dengan resistor seri 1 kΩ langsung menunjukkan polaritas normal (hijau), terbalik (merah), atau tegangan AC (keduanya tampak menyala bersamaan). Latihan: (1) Mengapa LED tunggal tanpa dioda proteksi tidak boleh dipasang langsung pada sinyal AC 12 V? [Jawaban: tegangan balik maksimum LED umumnya hanya ~5 V sehingga bisa rusak]. (2) Bagaimana cara membaca kondisi garis yang terputus/floating pada indikator LED berimbang? [Jawaban: kedua LED mati atau menyala sangat redup bersama].</p>
@@ -1807,7 +1807,7 @@
   <p>Heartbeat LED adalah indikator berkedip periodik (biasanya 0,5–2 Hz) yang menandakan sistem utama masih aktif berputar dalam siklus normal, bukan macet.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> verifikasi empat titik: tegangan suplai aktual, arus maju terukur (I_f via DMM/shunt), suhu bodi resistor, dan kecerahan di ruang kerja terang.</li><li><strong>Ukur & evaluasi:</strong> pemasangan LED power-good hanya membuktikan daya ada—bukan membuktikan tidak ada <em>ripple</em> besar atau osilasi liar.</li></ol>
+  <ol><li>Ukur tegangan keluaran node uji sebelum LED indikator dipasang dan catat sebagai nilai referensi.</li><li>Pasang indikator LED permanen lalu ukur ulang tegangan node tersebut; pastikan penurunan tegangan tidak melanggar margin V_OH/V_OL.</li><li>Evaluasi tingkat kecerahan pada pencahayaan meja normal tanpa menyilaukan serta periksa suhu resistor setelah menyala beberapa menit.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: LED indikator rel 5 V menyala hijau terang sehingga teknisi mengira catu daya sehat; pengukuran osiloskop kemudian menemukan <em>ripple</em> 1,5 Vpp karena kapasitor filter kering—membuktikan LED tidak boleh dijadikan satu-satunya bukti kesehatan catu daya. Latihan: (1) Sebutkan 3 data minimal yang perlu dicatat saat memvalidasi desain resistor LED! [Jawaban: tegangan suplai/V_f, arus terukur I_f, serta kenaikan suhu/daya resistor]. (2) Mengapa LED berkedip 1 kHz tampak menyala mantap? [Jawaban: melebihi batas flicker fusion mata manusia].</p>
@@ -1853,7 +1853,7 @@
   <p>Pemilihan instrumen berjenjang memprioritaskan pemeriksaan invasif rendah dan berkecepatan tinggi sebelum menyambungkan peralatan pengamatan bentuk gelombang kompleks.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> gejala mati total / korsleting: multimeter (uji kontinuitas & resistansi saat daya mati, lalu tegangan DC).</li><li><strong>Ukur & evaluasi:</strong> gejala <em>ripple</em>, noise, distorsi, atau osilasi liar: osiloskop dengan probe 10x.</li></ol>
+  <ol><li>Klasifikasikan gejala ke salah satu kategori: daya DC mati, transien/noise cepat, logika biner diam/berdenyut, atau indikasi visual.</li><li>Pilih instrumen utama paling cepat sesuai kategori (multimeter untuk DC/kontinuitas, osiloskop untuk gelombang, <em>logic probe</em> untuk status logika).</li><li>Jangan langsung menyalakan alat rumit sebelum pemeriksaan dasar tegangan dan kontinuitas tuntas.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada papan prototipe 12 IC yang tidak menyala, teknisi memeriksa rel 5 V dengan multimeter (3 detik), memeriksa keberadaan clock 16 MHz dengan osiloskop (10 detik), dan memindai jalur chip-select 8 IC dengan <em>logic probe</em> (20 detik). Latihan: (1) Alat apa yang paling tepat untuk memastikan sekring putus? [Jawaban: multimeter mode kontinuitas saat daya mati]. (2) Alat mana yang gagal mendeteksi dering 80 MHz pada tepi clock? [Jawaban: multimeter dan logic probe].</p>
@@ -1890,7 +1890,7 @@
   <p><em>Cross-checking</em> adalah praktik memvalidasi pembacaan satu instrumen dengan instrumen pembanding atau sumber referensi diketahui (seperti terminal kalibrasi 1 kHz).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> bila osiloskop menampilkan tegangan DC berbeda dari multimeter, periksa faktor atenuasi menu probe (1x vs 10x) dan mode kopling (AC vs DC).</li><li><strong>Ukur & evaluasi:</strong> bila <em>logic probe</em> memberi tanda tak pasti sementara osiloskop menunjukkan pulsa tajam, periksa sakelar TTL/CMOS pada logic probe.</li></ol>
+  <ol><li>Saat menemukan angka janggal pada satu alat ukur, ulangi pengukuran di titik yang sama dengan instrumen berbeda (misalnya multimeter vs osiloskop).</li><li>Periksa apakah perbedaan disebabkan oleh cara pengukuran (RMS sejati vs puncak-ke-puncak, bandwidth sempit vs lebar, atau pembebanan probe).</li><li>Ambil kesimpulan teknis hanya setelah kedua bacaan konsisten secara fisis.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Osiloskop menampilkan 0,5 V DC pada rel yang seharusnya 5 V; sebelum membongkar regulator, teknisi mengecek dengan multimeter dan memperoleh 5,02 V—ternyata menu kanal osiloskop tertinggal di setelan 1x padahal probe fisik berada di posisi 10x. Latihan: (1) Jika <em>logic probe</em> diam semua namun osiloskop membaca 3,3 V bersih, apa 2 dugaan penyebab? [Jawaban: klip daya logic probe terlepas atau mode/ambang probe disetel salah]. (2) Kapan kabel probe patut dicurigai rusak? [Jawaban: sinyal kalibrasi 1 kHz tidak muncul atau terputus-putus saat kabel digerakkan].</p>
@@ -1927,7 +1927,7 @@
   <p>Kapasitor kopling seri (DC-blocking capacitor) saat injeksi sinyal analog melindungi sumber generator dan mempertahankan titik bias DC asli dari tahap penguat yang sedang diuji.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> prinsip arah berlawanan: mulai suntikkan sinyal di tahap paling akhir (speaker/driver) lalu mundur ke depan hingga suara/keluaran hilang.</li><li><strong>Ukur & evaluasi:</strong> suntikan analog: gunakan function generator beramplitudo kecil (10–100 mVpp) melalui kapasitor kopling seri (misalnya 100 nF–1 µF) agar tidak merusak bias DC.</li></ol>
+  <ol><li>Pastikan blok penerima aman dari hubung singkat sebelum menyuntikkan sinyal uji dari generator fungsi.</li><li>Mulai dengan amplitudo sangat kecil (misalnya 10–50 mVpp untuk analog atau level aman logika untuk digital) pada blok terakhir menuju keluaran.</li><li>Telusuri mundur satu blok setiap kali sinyal berhasil keluar sampai titik di mana sinyal berhenti melintas.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Amplifier tidak bersuara sama sekali; teknisi menyuntikkan sinus 1 kHz 50 mVpp langsung ke input penguat daya dan mendengar nada jelas di speaker. Saat dimundurkan ke input preamp, nada lenyap—membuktikan kerusakan berada di blok preamp. Latihan: (1) Mengapa menyuntikkan logika VCC langsung ke sebuah jalur dengan kabel telanjang berbahaya? [Jawaban: jika ada output IC aktif mendorong LOW di jalur itu, akan terjadi hubung singkat/<em>bus contention</em>]. (2) Bagaimana cara aman memaksa pin input ke HIGH untuk uji? [Jawaban: lewat resistor seri 1 kΩ atau pastikan output pengirim sudah terisolasi].</p>
@@ -1964,7 +1964,7 @@
   <p><em>Golden board</em> adalah papan sirkuit dengan revisi desain dan komponen identik yang terbukti bekerja sempurna sebagai pembanding cepat terhadap unit bermasalah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> buat tabel dua kolom (Node/Pin, Nilai <em>Golden Board</em>, Nilai Papan Rusak) saat memeriksa 5–10 titik kunci.</li><li><strong>Ukur & evaluasi:</strong> mulai dari pengukuran resistansi daya-mati (power-off impedance) tiap rel dan pin konektor terhadap GND.</li></ol>
+  <ol><li>Siapkan satu papan sehat referensi (<em>golden board</em>) dan samakan kondisi catu daya serta beban dengan papan rusak.</li><li>Ukur resistansi mati (daya padam) atau profil tegangan aktif pada daftar titik uji yang identik di kedua papan.</li><li>Fokuskan investigasi mendalam pada node pertama yang menunjukkan selisih mencolok lebih dari ±10%.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Satu dari dua papan sensor memiliki offset besar; perbandingan tabel menunjukkan pin 3 op-amp pada <em>golden board</em> = 2,50 V sedangkan papan rusak = 0,08 V. Pengecekan resistor pembagi R4 langsung menemukan resistor salah nilai (10 Ω bukan 10 kΩ). Latihan: (1) Kapan metode golden board sangat menghemat waktu? [Jawaban: saat dokumentasi skematik kurang lengkap atau ada banyak unit sejenis]. (2) Apakah kedua papan harus diberi kondisi beban dan input yang sama saat dibandingkan? [Jawaban: ya, agar pembacaan setara].</p>
@@ -2001,7 +2001,7 @@
   <p>Log debugging terstruktur memisahkan fakta terukur dari asumsi sehingga setiap perubahan fisik pada prototipe memiliki alasan teknis yang dapat diaudit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> catat identitas revisi papan, tanggal, suhu lingkungan, instrumen, jenis probe (1x/10x), dan titik referensi ground.</li><li><strong>Ukur & evaluasi:</strong> simpan tangkapan layar osiloskop (PNG/CSV) beserta anotasi nama node dan kondisi beban.</li></ol>
+  <ol><li>Catat tanggal, kondisi daya, hipotesis awal, dan alat ukur yang dipakai sebelum memulai penelusuran.</li><li>Simpan tangkapan layar osiloskop beranotasi skala V/div, time/div, dan posisi titik uji.</li><li>Tutup sesi dengan menuliskan akar masalah pasti, tindakan perbaikan, serta hasil uji ulang pasca-perbaikan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setelah 2 jam memburu noise sensor, teknisi menyimpan dua tangkapan layar: sebelum (spike 350 mVpp dengan ground lead panjang) dan sesudah (40 mVpp dengan <em>ground spring</em>). Dua minggu kemudian ketika rekan tim melihat spike serupa, ia langsung mengenali pola artefak <em>probing</em> tersebut. Latihan: (1) Informasi apa yang wajib menyertai tangkapan layar osiloskop agar mudah dipahami orang lain? [Jawaban: skala V/div, s/div, kopling DC/AC, rasio probe, titik sinyal & GND]. (2) Mengapa menandai jumper modifikasi penting? [Jawaban: agar perbaikan berhasil dimasukkan kembali ke skematik dan PCB revisi berikutnya].</p>
@@ -2047,7 +2047,7 @@
   <p><em>Ripple</em> adalah variasi tegangan AC periodik sisa yang menumpang di atas keluaran DC suatu catu daya atau regulator.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> ubah mode kanal ke AC coupling, aktifkan BW limit 20 MHz, dan atur skala vertikal sensitif (10–50 mV/div).</li><li><strong>Ukur & evaluasi:</strong> sentuhkan tip probe langsung ke terminal positif kapasitor keluaran dan pegas ground ke terminal negatif kapasitor yang sama.</li></ol>
+  <ol><li>Setel osiloskop pada kopling AC, skala vertikal sensitif (20–50 mV/div), dan aktifkan BW Limit 20 MHz.</li><li>Pasang <em>ground spring</em> pendek pada probe 10x (atau probe 1x rendah noise) lalu sentuh langsung kaki kapasitor keluaran.</li><li>Catat nilai <em>ripple</em> puncak-ke-puncak (Vpp) pada kondisi beban ringan dan beban penuh untuk perbandingan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada keluaran buck 5 V/2 A, klip ground buaya menampilkan spike 480 mVpp; menggunakan teknik tip-and-barrel dengan <em>ground spring</em> tepat pada kapasitor keramik keluaran menurunkan pembacaan menjadi <em>ripple</em> sejati 38 mVpp yang aman. Latihan: (1) Mengapa BW limit 20 MHz lazim diaktifkan saat mengukur ripple switching? [Jawaban: agar derau radiasi RF ratusan MHz dari udara tidak mengaburkan riak asli catu daya]. (2) Berapa frekuensi ripple penyearah jembatan penuh pada jala-jala 50 Hz? [Jawaban: 100 Hz].</p>
@@ -2077,14 +2077,14 @@
 <li>Selisih tegangan antara dua titik berurutan mengungkap resistansi parasitik (IR drop) atau dioda bertegangan maju besar.</li>
 <li>Periksa syarat dropout regulator linier: V_in − V_out ≥ V_dropout (misalnya ~2 V pada LM7805, ~0,3–0,5 V pada LDO).</li>
 <li>Evaluasi kemampuan arus sumber saat beban motor/Wi-Fi/relay menyala bersamaan.</li>
-<li>Sumber: Prinsip hukum Ohm dan spesifikasi dropout regulator linier (<a href="https://download.tek.com/document/ABCs-of-Probes-Primer-60W-6053-17.pdf">Tektronix ABCs of Probes Primer (60W-6053-17)</a>).</li>
+<li>Sumber: Prinsip hukum Ohm dan spesifikasi dropout regulator linier (<a href="https://www.ti.com/lit/ds/symlink/lm340.pdf">TI LM340/LM7805 Linear Regulator Datasheet (SNOSBT0L)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dropout voltage adalah selisih minimum antara tegangan masukan dan keluaran yang masih diperlukan regulator agar mampu mempertahankan regulasi yang stabil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> ukur tegangan berturut-turut di: keluaran adaptor → konektor → fuse/dioda proteksi → input regulator → output regulator → pin VCC IC.</li><li><strong>Ukur & evaluasi:</strong> selisih tegangan antara dua titik berurutan mengungkap resistansi parasitik (IR drop) atau dioda bertegangan maju besar.</li></ol>
+  <ol><li>Ukur tegangan masukan (V_in) dan tegangan keluaran (V_out) tepat di kaki regulator saat beban aktif menarik arus penuh.</li><li>Hitung selisih jatuh tegangan (V_in − V_out) lalu bandingkan dengan batas <em>dropout voltage</em> pada datasheet (misalnya ~2 V pada LM7805).</li><li>Periksa suhu bodi regulator; bila terlalu panas, <em>thermal shutdown</em> akan menurunkan tegangan keluaran secara tiba-tiba.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Adaptor 6 V memberi daya ke LM7805 (V_dropout ≈ 2 V). Saat tidak ada beban, output terbaca 4,9 V; saat beban 300 mA menyala, adaptor turun ke 5,4 V sehingga output LM7805 jatuh ke 3,4 V dan mikrokontroler reset. Mengganti ke LDO atau adaptor 9 V menyelesaikan masalah. Latihan: (1) Jika kabel USB panjang memiliki resistansi total 0,8 Ω dan membawa arus 1 A, berapa tegangan yang hilang di kabel? [Jawaban: 0,8 V]. (2) Bagaimana memastikan dioda proteksi polaritas tidak menjatuhkan tegangan terlalu besar? [Jawaban: ukur V_in dan V_out dioda; pertimbangkan dioda Schottky dengan V_f lebih rendah].</p>
@@ -2121,7 +2121,7 @@
   <p>Load transient response adalah penyimpangan tegangan sesaat (<em>undershoot</em> atau <em>overshoot</em>) dan waktu pemulihan regulator ketika arus beban melonjak atau turun mendadak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> pasang <em>trigger</em> falling-edge pada sedikit di bawah tegangan nominal (misalnya 4,6 V untuk rel 5 V) dengan mode Single.</li><li><strong>Ukur & evaluasi:</strong> amati kedalaman <em>undershoot</em> (drop sementara) dan lama waktu pulih kembali ke tegangan nominal.</li></ol>
+  <ol><li>Pasang <em>trigger</em> mode Single Shot pada tepi jatuh sedikit di bawah tegangan normal rel daya (misalnya 4,6 V untuk rel 5 V).</li><li>Aktifkan beban puncak sesaat (seperti motor, relay, atau transmisi radio) guna memicu rekaman transien.</li><li>Ukur kedalaman <em>undershoot</em> serta durasinya untuk memastikan tidak melewati batas reset atau <em>brown-out</em> IC.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada beban diam, rel 3,3 V stabil sempurna; saat modul radio memancar pulsa 350 mA selama 2 ms, osiloskop single-shot menangkap drop ke 2,65 V selama 80 µs—tepat memicu <em>brown-out</em> reset. Menambahkan kapasitor bulk 100 µF di kaki modul menahan drop di atas 3,15 V. Latihan: (1) Mengapa indikator LED power tidak pernah berkedip saat <em>undershoot</em> 80 µs? [Jawaban: durasinya jauh di bawah kepekaan mata manusia]. (2) Apa akibat memasang kapasitor keluaran ber-ESR terlalu tinggi pada beban lonjakan cepat? [Jawaban: drop tegangan instan ΔV ≈ ΔI × ESR membesar].</p>
@@ -2158,7 +2158,7 @@
   <p>Pelacakan penurunan milivolt memanfaatkan fakta bahwa tembaga papan tetap memiliki hambatan beberapa miliohm; arus injeksi kecil menciptakan gradien tegangan yang menunjuk langsung ke komponen korslet.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> lepaskan dulu jumper/resistor 0 Ω atau ferrite bead isolasi per blok jika desain menyediakannya.</li><li><strong>Ukur & evaluasi:</strong> atur catu daya bangku ke tegangan rendah aman (misalnya 0,5–1,0 V) dengan batas arus bertahap (0,2–1 A) agar komponen sehat tidak rusak.</li></ol>
+  <ol><li>Gunakan catu daya meja (<em>bench PSU</em>) berbatas arus rendah (misalnya 100–300 mA) agar jalur PCB tidak terbakar saat mengetes korsleting.</li><li>Amati titik paling cepat hangat menggunakan termometer IR atau penguapan tipis alkohol isopropil (IPA) pada komponen.</li><li>Sebagai alternatif presisi, gunakan multimeter miliohm untuk melacak penurunan tegangan terkecil menuju lokasi hubung singkat.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rel 3,3 V menunjukkan 0,8 Ω terhadap GND di mana ada 14 kapasitor <em>decoupling</em> paralel. Dengan injeksi 1 V dibatasi 0,5 A, seluruh komponen tetap dingin kecuali satu kapasitor keramik C7 yang cepat mengeringkan tetes IPA—langsung ketemu dalam 30 detik. Latihan: (1) Mengapa tidak boleh menyuntikkan 5 V arus tinggi langsung untuk 'membakar' korsleting? [Jawaban: berisiko merusak jalur tembaga tipis PCB atau membakar IC sehat]. (2) Berapa tegangan injeksi aman awal saat melacak korsleting pada papan logika 3,3 V? [Jawaban: ≤1 V dengan batas arus rendah].</p>
@@ -2195,7 +2195,7 @@
   <p>Polyfuse (PTC) adalah sekring pulih sendiri yang resistansinya melonjak tinggi saat panas akibat arus lebih, lalu kembali normal setelah dingin dan beban dilepas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> ukur tegangan di sisi sebelum dan sesudah sekring atau polyfuse (PTC resettable); beda tegangan besar berarti fuse putus/trip.</li><li><strong>Ukur & evaluasi:</strong> periksa dioda TVS (transient voltage suppressor) dengan mode dioda multimeter saat daya mati (TVS yang rusak sering menjadi hubung singkat permanen).</li></ol>
+  <ol><li>Ukur kontinuitas sekring atau polyfuse (PTC) saat daya padam; pastikan resistansi berada mendekati nol.</li><li>Periksa dioda TVS dan dioda proteksi polaritas dengan mode uji dioda guna memastikan tidak mengalami hubung singkat kedua arah.</li><li>Wajib temukan dan bersihkan penyebab arus berlebih sebelum mengganti sekring yang putus.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setelah kabel daya terpasang terbalik sesaat, papan tidak mau menyala. Pengukuran dioda menunjukkan TVS D1 mengalami hubung singkat 0,02 V kedua arah sementara sekring F1 putus—bukti proteksi berhasil mengorbankan dirinya demi melindungi IC utama. Latihan: (1) Apa yang terjadi jika teknisi langsung mengganti sekring putus tanpa mencari sumber hubung singkat? [Jawaban: sekring baru akan langsung putus kembali atau komponen lain terbakar]. (2) Berapa kisaran jatuh tegangan normal dioda proteksi silikon 1N4007? [Jawaban: sekitar 0,6–0,8 V].</p>
@@ -2234,14 +2234,14 @@
 <li>Solder bridge: gumpalan timah tipis yang menghubungkan dua pin IC berdekatan tanpa sengaja.</li>
 <li>Tombstoning dan lifted pad: satu ujung komponen SMD terangkat atau bantalan tembaga terkelupas akibat panas berlebih.</li>
 <li>Uji tekan lembut menggunakan tongkat bambu/plastik saat memantau perubahan kontinuitas atau sinyal.</li>
-<li>Sumber: Praktik perakitan elektronika praktis dan inspeksi visual dasar (<a href="https://www.wavtron.in/blog/breadboard-prototyping-guide">Wavtron <em>Breadboard</em> Prototyping Guide (2026)</a>).</li>
+<li>Sumber: Praktik perakitan elektronika praktis dan inspeksi visual dasar (<a href="https://www.electronics.org/TOC/IPC-A-610G.pdf">IPC-A-610G Acceptability of Electronic Assemblies (Bab 5 Soldering)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Cold solder joint</em> terjadi ketika solder membeku tanpa ikatan metalurgi yang baik akibat suhu ujung besi kurang panas, komponen bergerak saat timah mendingin, atau permukaan teroksidasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> <em>cold solder joint</em>: permukaan kusam, kasar, mengkristal, atau membentuk bola tidak membasahi (non-wetting) pad.</li><li><strong>Ukur & evaluasi:</strong> solder bridge: gumpalan timah tipis yang menghubungkan dua pin IC berdekatan tanpa sengaja.</li></ol>
+  <ol><li>Periksa sambungan solder di bawah kaca pembesar 10× dan cahaya miring; cari permukaan kusam bergranul (<em>cold joint</em>) atau jembatan timah.</li><li>Tekan lembut komponen dengan tongkat isolator plastik sambil memantau stabilitas sinyal guna mengungkap retakan melingkar.</li><li>Reflow sambungan bermasalah menggunakan fluks segar hingga solder membasahi kaki dan pad membentuk cekungan halus.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Rangkaian audio bekerja saat PCB ditekan di sudut kiri tetapi berdengung saat dilepas. Inspeksi lup 10× mengungkap retakan melingkar halus pada kaki potensiometer (ring crack) akibat beban mekanis tanpa penguat casing; penyolderan ulang menuntaskan dengung. Latihan: (1) Bagaimana ciri visual sambungan solder timah-timbal yang sehat? [Jawaban: mengilap, cekung halus seperti kawah kecil, membasahi kaki dan pad penuh]. (2) Mengapa solder bebas-timbal (lead-free) tampak sedikit lebih buram meski sehat? [Jawaban: sifat alami paduan timah-perak-tembaga berbeda dari Sn63/Pb37].</p>
@@ -2271,14 +2271,14 @@
 <li>Cek pencahayaan dari bawah (backlighting) pada PCB FR4 1–2 lapis untuk melihat retakan halus atau goresan pisau.</li>
 <li>Waspadai lubang via yang retak akibat tekanan mekanis atau proses pelapisan tembaga yang kurang sempurna.</li>
 <li>Perbaikan prototipe: sambung silang (<em>bodge wire</em>/kawat enamel 30 AWG) dan beri lem ringan penahan getar.</li>
-<li>Sumber: Praktik perbaikan papan prototipe dan uji kontinuitas Wavtron (2026) (<a href="https://www.wavtron.in/blog/breadboard-prototyping-guide">Wavtron <em>Breadboard</em> Prototyping Guide (2026)</a>).</li>
+<li>Sumber: Praktik perbaikan papan prototipe dan uji kontinuitas Wavtron (2026) (<a href="https://www.electronics.org/TOC/IPC-A-610G.pdf">IPC-A-610G Acceptability of Electronic Assemblies</a>; <a href="https://www.wavtron.in/blog/breadboard-prototyping-guide">Wavtron Prototyping Guide (2026)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p><em>Bodge wire</em> (kawat lompat perbaikan) adalah kawat berisolasi tipis yang disolder langsung antar dua titik pad sehat untuk memintas jalur PCB yang putus atau merevisi skematik prototipe.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> pemeriksaan mode kontinuitas dari kaki komponen A langsung ke kaki komponen B (bukan hanya di ujung jalur solder).</li><li><strong>Ukur & evaluasi:</strong> cek pencahayaan dari bawah (backlighting) pada PCB FR4 1–2 lapis untuk melihat retakan halus atau goresan pisau.</li></ol>
+  <ol><li>Ukur kontinuitas langsung dari ujung kaki komponen A ke ujung kaki komponen B guna mencakup kualitas solder di kedua ujung.</li><li>Sorot cahaya terang dari sisi belakang papan FR4 (<em>backlighting</em>) untuk memvisualisasikan retakan rambut pada jalur tembaga.</li><li>Apabila via atau jalur terbukti putus, pasang kawat lompat perbaikan (<em>bodge wire</em> 30 AWG) antar dua pad sehat terdekat.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Jalur SPI CLK tampak utuh dari atas, namun osiloskop menampilkan sinyal ada di pin MCU tetapi hilang di pin modul SD. Pengukuran ohm menemukan via V12 terputus (resistansi &gt;10 kΩ); menambahkan kawat 30 AWG di antara dua pad terdekat langsung memulihkan komunikasi. Latihan: (1) Mengapa selalu lebih baik mengukur resistansi dari ujung kaki komponen ke kaki komponen? [Jawaban: ikut menguji sambungan solder di kedua ujung, bukan hanya jalur tembaganya]. (2) Bagaimana cara cepat menemukan goresan memutus jalur di PCB 2 lapis? [Jawaban: sorot cahaya terang dari sisi belakang papan sambil mengamati dengan kaca pembesar].</p>
@@ -2308,14 +2308,14 @@
 <li>Lupa memotong jalur di bawah badan IC DIP sehingga kaki berseberangan langsung korsleting.</li>
 <li>Pemetaan tampak atas vs tampak bawah (cermin/mirror) yang membuat pemasangan pin IC terbalik.</li>
 <li>Sisa residu fluks konduktif/higroskopis di sela-sela lubang yang memicu kebocoran arus pada rangkaian sensor impedansi tinggi.</li>
-<li>Sumber: Praktik perakitan elektronika dan panduan kebersihan fluks dasar (<a href="https://www.wavtron.in/blog/breadboard-prototyping-guide">Wavtron <em>Breadboard</em> Prototyping Guide (2026)</a>).</li>
+<li>Sumber: Praktik perakitan elektronika dan panduan kebersihan fluks dasar (<a href="https://www.electronics.org/TOC/IPC-A-610G.pdf">IPC-A-610G Acceptability of Electronic Assemblies (Kebersihan &amp; Perakitan)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Track cut (spot-face cut) adalah pemutusan jalur tembaga paralel pada stripboard menggunakan mata bor atau pemotong khusus agar satu strip bisa membawa dua sinyal berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> pemotongan jalur stripboard yang tidak tuntas meninggalkan 'rambut' tembaga tipis yang tetap menghantarkan arus.</li><li><strong>Ukur & evaluasi:</strong> lupa memotong jalur di bawah badan IC DIP sehingga kaki berseberangan langsung korsleting.</li></ol>
+  <ol><li>Sebelum menancapkan IC, periksa seluruh titik <em>track cut</em> di bawah soket IC dengan lup untuk memastikan tidak ada serpihan tembaga tersisa.</li><li>Uji kontinuitas antar dua strip tembaga bersebelahan guna menangkap jembatan solder tak terlihat.</li><li>Verifikasi orientasi pin 1 dari tampak atas maupun cermin tampak bawah sebelum penyolderan akhir.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Pada rangkaian sensor cahaya op-amp di stripboard, tegangan keluaran melenceng jauh setelah dirakit. Pembersihan sisa fluks lengket menggunakan IPA 99% dan sikat ESD langsung menghilangkan arus bocor mikroampere dan mengembalikan akurasi pembacaan. Latihan: (1) Apa dua kesalahan paling fatal saat menyolder IC di stripboard? [Jawaban: lupa memotong strip tembaga di tengah bawah IC dan membalik orientasi pin saat melihat dari sisi solder]. (2) Mengapa uji kontinuitas antar-strip bersebelahan wajib dilakukan sebelum menancapkan IC? [Jawaban: mendeteksi serpihan tembaga atau jembatan timah sejak awal].</p>
@@ -2352,7 +2352,7 @@
   <p>Flex test adalah pengujian kontinuitas kabel sambil menggoyang dan menekuk perlahan pangkal konektor dan sepanjang badan kabel untuk memicu celah putus mikro menjadi terlihat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> uji kelenturan kabel (flex test) sambil memantau mode kontinuitas multimeter untuk menangkap putus tersembunyi di pangkal konektor.</li><li><strong>Ukur & evaluasi:</strong> periksa pin header betina (female DuPont/<em>breadboard</em> jumper) yang sering melebar sehingga tidak lagi menjepit pin jantan.</li></ol>
+  <ol><li>Pasang multimeter mode kontinuitas pada kedua ujung kabel lalu lakukan <em>flex test</em> di pangkal konektor.</li><li>Periksa kelonggaran soket betina DuPont/header dengan mencoba mencabut-pasang pin jantan tunggal.</li><li>Ukur resistansi kontak sakelar tekan saat diaktifkan; nilai di atas 1 Ω menandakan oksidasi atau keausan internal.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Modul sensor I2C pada kabel jumper DuPont 20 cm gagal terdeteksi hanya saat meja tersenggol. Uji kontinuitas sambil menekuk kabel menemukan kawat merah (VCC) putus di dalam ujung crimp hitam; mengganti satu kabel itu menyelesaikan seluruh gangguan. Latihan: (1) Mengapa kabel jumper DuPont murah sering rusak meski kelihatannya baru? [Jawaban: konduktor alumunium lapis tembaga tipis rapuh di titik jepit crimp]. (2) Mengapa tombol taktil aus bisa tetap gagal walau terdengar 'klik'? [Jawaban: kontak logam internal teroksidasi sehingga resistansi kontaknya tinggi].</p>
@@ -2382,14 +2382,14 @@
 <li>Goyangkan atau tepuk lembut papan (tap test) sambil mengawasi layar osiloskop atau indikator LED.</li>
 <li>Ukur ulang tegangan rel daya dan titik uji kunci untuk memastikan parameter kembali ke kondisi awal yang sehat.</li>
 <li>Verifikasi mekanis: tidak ada bola solder lepas, tidak ada kabel terjepit baut casing.</li>
-<li>Sumber: IEC 61010-2-030:2023 dan prosedur validasi bengkel elektronika (<a href="https://cdn.standards.iteh.ai/samples/110856/273a499b97a94de78a7b3356cc03695a/IEC-61010-2-030-2023-ED3.pdf">IEC 61010-2-030:2023 Ed. 3</a>; <a href="https://www.wavtron.in/blog/breadboard-prototyping-guide">Wavtron <em>Breadboard</em> Prototyping Guide (2026)</a>).</li>
+<li>Sumber: IEC 61010-2-030:2023 dan prosedur validasi bengkel elektronika (<a href="https://www.electronics.org/TOC/IPC-A-610G.pdf">IPC-A-610G Acceptability of Electronic Assemblies (Inspeksi Akhir &amp; Fluks)</a>; <a href="https://cdn.standards.iteh.ai/samples/110856/273a499b97a94de78a7b3356cc03695a/IEC-61010-2-030-2023-ED3.pdf">IEC 61010-2-030:2023 Ed. 3</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tap test adalah pengetukan ringan terkendali pada papan aktif dengan benda isolator untuk mendeteksi apakah masih ada sambungan solder rapuh atau komponen goyang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> bersihkan sisa fluks dengan IPA 99% dan sikat bebas-statis; keringkan sempurna sebelum menyalakan daya.</li><li><strong>Ukur & evaluasi:</strong> goyangkan atau tepuk lembut papan (tap test) sambil mengawasi layar osiloskop atau indikator LED.</li></ol>
+  <ol><li>Bersihkan seluruh sisa residu fluks memakai IPA 99% dan sikat bebas-statis, lalu tunggu hingga benar-benar kering.</li><li>Lakukan <em>tap test</em> terkendali pada papan aktif sambil mengawasi layar osiloskop untuk memastikan tidak ada gangguan tersisa.</li><li>Ulangi pengujian beban kerja penuh dan pastikan tidak ada bola timah lepas sebelum papan dimasukkan ke selungkup.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setelah menyolder <em>bodge wire</em> perbaikan jalur GND, teknisi membersihkan fluks dengan IPA, memastikan tidak ada jembatan ke pin sebelah dengan lup, lalu melakukan tap test dan uji beban penuh 15 menit tanpa satu pun gangguan. Latihan: (1) Mengapa pembersihan fluks dengan air keran tidak dianjurkan? [Jawaban: air mineral meninggalkan ion korosif yang memicu korsleting dan karat]. (2) Mengapa uji beban harus diulang setelah perbaikan selesai? [Jawaban: memastikan panas dan arus kerja nyata tidak kembali memutus perbaikan sementara].</p>
@@ -2435,7 +2435,7 @@
   <p>Common-mode pickup pada kabel sensor adalah tegangan hum AC 50/60 Hz yang diinduksikan secara merata dari instalasi listrik ruangan ke kedua kabel sensor panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> ukur tegangan keluaran sensor langsung di kaki sensor (sebelum masuk kabel panjang) lalu bandingkan dengan di ujung penguat/ADC.</li><li><strong>Ukur & evaluasi:</strong> gunakan probe 10x berkompensasi dengan BW limit 20 MHz pada skala mV/div sensitif.</li></ol>
+  <ol><li>Ukur tegangan keluaran sensor tepat di kaki sensor terlebih dahulu lalu bandingkan dengan bacaan di ujung kabel masukan ADC.</li><li>Aktifkan BW Limit 20 MHz pada skala mV/div sensitif untuk mengenali adanya hum 50/60 Hz pada kabel tak berpelindung.</li><li>Berikan rangsangan fisik nyata (hangatkan, tutupi cahaya, tekan) guna memverifikasi respons sensor proporsional dan stabil.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sensor suhu analog LM35 (10 mV/°C) seharusnya mengeluarkan 280 mV di suhu ruang 28 °C. Pada ujung kabel 2 m terlihat gelombang hum 50 Hz sebesar 120 mVpp yang membuat pembacaan melompat ±6 °C; memasang kabel twisted-pair dan kapasitor RC filter 100 nF + 1 kΩ langsung menstabilkan pembacaan. Latihan: (1) Jika output LM35 terukur 280 mV tepat di kaki sensor tetapi terbaca acak di ujung kabel, di mana letak masalahnya? [Jawaban: kopling derau atau sambungan longgar di sepanjang kabel]. (2) Mengapa probe 10x lebih baik daripada probe murah ~100 kΩ saat mengecek sensor berimpedansi tinggi? [Jawaban: meminimalkan voltage drop akibat pembebanan].</p>
@@ -2472,7 +2472,7 @@
   <p><em>Inductive kickback</em> adalah lonjakan tegangan balik sangat tinggi (V = −L · dI/dt) yang muncul ketika arus melalui kumparan relay atau motor diputus tiba-tiba tanpa jalur sirkulasi dioda <em>flyback</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> cek tegangan kendali di basis/gate transistor lalu ukur tegangan di sisi kumparan relay saat aktif dan saat mati.</li><li><strong>Ukur & evaluasi:</strong> pasang probe 10x (hati-hati rating tegangan!) pada kaki kolektor/drain untuk memverifikasi dioda <em>flyback</em> bekerja menjepit lonjakan.</li></ol>
+  <ol><li>Ukur sinyal pemicu pada basis/gate transistor driver lalu pastikan arus kumparan relay mencukupi tegangan kerjanya.</li><li>Pasang probe 10x di kolektor/drain (perhatikan batas tegangan) dan tangkap tepi mati dengan mode Single Shot.</li><li>Pastikan puncak tegangan terjepit rapi di dekat V_CC + V_f; bila muncul lonjakan puluhan volt, periksa pemasangan dan polaritas dioda <em>flyback</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Transistor 2N2222 penggerak relay 12 V terus mati setelah beberapa belas kali switching. Rekaman single-shot osiloskop pada kolektor memperlihatkan lonjakan +115 V setiap relay dilepas karena solderan dioda 1N4007 terlepas dingin (cold joint). Latihan: (1) Ke mana arah garis katoda dioda <em>flyback</em> dihubungkan pada relay yang salah satu ujung kumparannya ke +12 V? [Jawaban: katoda menghadap +12 V, anoda menghadap kolektor/drain transistor]. (2) Berapa kira-kira tegangan puncak pada kolektor saat relay mati jika dioda flyback berfungsi baik? [Jawaban: V_CC + V_f ≈ 12,7 V].</p>
@@ -2509,7 +2509,7 @@
   <p>Kerugian switching terjadi ketika MOSFET berpindah lambat melewati daerah linear di mana tegangan V_DS dan arus I_D sama-sama besar sehingga menimbulkan panas sesaat (P = V_DS × I_D).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> ukur tegangan V_GS langsung antara kaki Gate dan Source (jangan ke GND jauh jika memakai topologi high-side!).</li><li><strong>Ukur & evaluasi:</strong> pastikan V_GS cukup tinggi untuk menyalakan MOSFET penuh (misalnya MOSFET logic-level untuk drive 3,3–5 V, bukan MOSFET standar V_th 4 V).</li></ol>
+  <ol><li>Ukur tegangan V_GS langsung antara kaki Gate dan Source guna memastikan MOSFET menyala penuh melewati ambang jenuh.</li><li>Amati kemiringan tepi naik/turun gelombang PWM di gate; tepi lambat menandakan resistansi gate terlalu besar sehingga memicu rugi panas.</li><li>Rekam kejatuhan tegangan rel daya saat motor mulai berputar (<em>stall current</em>) agar tidak memicu reset pengendali.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: MOSFET IRF540N digerakkan langsung oleh sinyal PWM 5 V dan mendadak sangat panas saat memutar motor 12 V/2 A. Osiloskop menunjukkan V_DS tidak turun ke ~0 V melainkan menggantung di 2,4 V karena 5 V tidak cukup menjenuhkan gate-nya; mengganti ke MOSFET logic-level IRLZ44N menurunkan panas drastis dan V_DS jatuh ke 0,05 V. Latihan: (1) Apa fungsi resistor pull-down 10 kΩ dari gate ke source MOSFET? [Jawaban: memastikan MOSFET tetap mati saat pin kendali masih floating ketika boot]. (2) Mengapa probe tidak boleh dijepit ke source high-side dengan klip ground bumi biasa? [Jawaban: memendekkan rel beban atau merusak osiloskop akibat tegangan melayang].</p>
@@ -2546,7 +2546,7 @@
   <p>Opto-isolator memindahkan sinyal secara optik (cahaya) melintasi penghalang isolasi sehingga kedua sisi sirkuit tidak berbagi jalur konduktif tembaga maupun referensi ground yang sama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> ukur tegangan dan arus LED internal sisi masukan (pastikan resistor seri memberi I_f ~5–15 mA).</li><li><strong>Ukur & evaluasi:</strong> periksa sisi keluaran kolektor-emitor fototransistor (umumnya memerlukan resistor pull-up eksternal ke rel keluaran).</li></ol>
+  <ol><li>Periksa sisi masukan terlebih dahulu: ukur arus maju LED internal opto-isolator (I_f) agar berada di kisaran aman sesuai CTR.</li><li>Ukur sisi keluaran fototransistor secara terpisah lengkap dengan verifikasi nilai resistor <em>pull-up</em> eksternal.</li><li>Dilarang keras memasang dua klip <em>ground</em> osiloskop standar di sisi primer dan sekunder sekaligus karena membatalkan isolasi galvanik.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Modul input 24 V industri tidak terbaca oleh papan 5 V; pengecekan sisi LED menemukan resistor pembatas 10 kΩ memberi I_f hanya 2,2 mA yang terlalu lemah untuk rasio transfer arus (CTR) opto-isolator. Mengganti ke 2,2 kΩ (I_f ≈ 10 mA) langsung membuat output tertarik rapi ke LOW. Latihan: (1) Mengapa tidak boleh memakai satu probe CH1 di sisi masukan dan CH2 di sisi keluaran dengan kedua klip ground terpasang pada dua sisi terisolasi? [Jawaban: kedua klip ground tersambung di dalam sasis osiloskop sehingga membatalkan isolasi galvanik]. (2) Apa akibat jika resistor pull-up output opto terlalu kecil? [Jawaban: transistor gagal menarik sinyal cukup rendah ke V_OL].</p>
@@ -2583,7 +2583,7 @@
   <p><em>Switch bounce</em> adalah getaran mikroskopis lempeng kontak logam mekanis selama beberapa milidetik ketika tombol ditekan atau dilepas sehingga menghasilkan beberapa pulsa logika palsu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> atur <em>trigger</em> falling-edge Single-shot pada pin tombol dengan timebase 1–5 ms/div.</li><li><strong>Ukur & evaluasi:</strong> amati deretan pantulan cepat selama ~1–20 ms sebelum tegangan mantap di LOW atau HIGH.</li></ol>
+  <ol><li>Setel osiloskop pada mode Single Shot <em>falling edge</em> dengan <em>timebase</em> 1–5 ms/div.</li><li>Tekan tombol beberapa kali untuk merekam jumlah dan durasi pantulan kontak mekanis (<em>switch bounce</em>).</li><li>Verifikasi konstanta waktu filter RC debounce (τ = R × C) diikuti gerbang Schmitt trigger menghasilkan tepat satu transisi bersih.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Counter naik acak 2–4 angka setiap satu kali tombol ditekan. Osiloskop single-shot 2 ms/div merekam 7 kali loncatan 0–5 V dalam rentang 6 ms; menambahkan kapasitor 100 nF paralel tombol + 74HC14 mengubah tepi menjadi satu transisi tajam sempurna. Latihan: (1) Berapa konstanta waktu τ untuk R = 10 kΩ dan C = 220 nF? [Jawaban: τ = R × C = 2,2 ms]. (2) Mengapa gerbang logika biasa tidak disarankan menerima tepi RC yang lambat tanpa Schmitt <em>trigger</em>? [Jawaban: sinyal lambat terlalu lama melintasi daerah ambang tak pasti dan dapat memicu osilasi/arus berlebih].</p>
@@ -2629,7 +2629,7 @@
   <p>Fault tree terpadu menelusuri masalah secara hierarkis dari rel energi → sinyal kendali → jalur beban tanpa langsung melompat ke kesimpulan kode rusak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> gejala awal: LED power hijau menyala tenang, multimeter menunjukkan 5,01 V, tetapi rangkaian reset setiap kali servo bergerak.</li><li><strong>Ukur & evaluasi:</strong> hipotesis: arus puncak servo menarik tegangan turun sesaat di bawah batas BOD (&lt;200 µs).</li></ol>
+  <ol><li>Ukur tegangan rel 5 V dengan multimeter DC untuk mencatat bacaan awal, lalu pasang probe 10x + <em>ground spring</em> di kaki VCC-GND IC.</li><li>Atur Single Shot <em>falling edge</em> pada 4,5 V dan gerakkan beban motor/servo hingga pemicu aktif.</li><li>Evaluasi kedalaman serta durasi <em>brown-out</em>, lalu pisahkan jalur daya beban besar dan tambahkan kapasitor bulk lokal.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh simulasi meja: Hubungkan motor DC kecil dan lampu LED ke adaptor USB 5 V yang sama di <em>breadboard</em> lewat kabel jumper tipis panjang; rekam penurunan tegangan saat motor dinyalakan lalu amati perbaikan setelah menambah kapasitor bulk. Latihan: (1) Mengapa multimeter DC selalu gagal menangkap drop 150 µs? [Jawaban: waktu integrasi layar terlalu lambat sehingga merata-ratakan nilai]. (2) Apa perbaikan fisik terbaik selain menambah kapasitor? [Jawaban: menebalkan/memisahkan jalur daya dan ground beban besar kembali ke sumber (star ground)].</p>
@@ -2646,36 +2646,36 @@
   </details>
 
   <details>
-  <summary><h3>B. Kasus 2: Gerbang 74LS Terhubung ke 74HC Gagal Pada Suhu Ruang</h3></summary>
+  <summary><h3>B. Kasus 2: Antarmuka Multi-Fanout TTL ke CMOS Gagal Saat Adaptor Berubah</h3></summary>
   <p><strong>Catatan:</strong> Tidak membahas perancangan IC CMOS level-shifter bidirectional internal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menangkap pelanggaran ambang tegangan V_IH/V_OH menggunakan osiloskop dan <em>logic probe</em> mode TTL vs CMOS.</p>
+  <p>Mengevaluasi pengaruh beban multi-fanout, resistor pull-up, dan variasi tegangan catu 4,8 V vs 5,2 V terhadap margin derau NM_H dan NM_L.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-<li>Gejala awal: sistem kadang bekerja di satu adaptor (5,2 V) tetapi gagal total di adaptor lain (4,8 V).</li>
-<li>Pengukuran <em>logic probe</em>: mode TTL menunjukkan HIGH mantap, mode CMOS menunjukkan tak pasti.</li>
-<li>Pengukuran osiloskop: V_OH keluaran 74LS hanya ~2,85 V, berada di bawah V_IH min 74HC (~3,5 V pada VCC = 5 V).</li>
-<li>Solusi: ganti penerima menjadi 74HCT (kompatibel ambang TTL) atau sisipkan resistor pull-up eksternal.</li>
+<li>Gejala awal: satu keluaran 74LS04 mencabangkan sinyal ke 4 masukan 74HC dan 1 LED indikator; gagal setiap kali suplai bergeser ke 5,2 V.</li>
+<li>Ukur pada VCC = 4,8 V: V_OH terbebani = 3,05 V (V_IH 74HC = 3,36 V) sehingga NM_H = −0,31 V.</li>
+<li>Ukur pada VCC = 5,2 V: V_IH 74HC naik ke 3,64 V sementara V_OH tetap ~3,10 V (NM_H makin buruk ke −0,54 V).</li>
+<li>Perbaikan dengan pull-up 2,2 kΩ ke VCC: V_OH naik ke 4,95 V (NM_H = +1,31 V) sambil memastikan V_OL tetap aman (NM_L = 1,56 − 0,32 = +1,24 V).</li>
 <li>Sumber: SFU Physics 430 TTL/CMOS Interfacing Tips (<a href="http://www.sfu.ca/phys/430/TTLCMOStips.html">SFU Physics 430 TTL/CMOS Tips</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Ketidakcocokan ambang borderline menjelaskan fenomena klasik 'berfungsi di meja A tetapi rusak di meja B' hanya karena perbedaan kecil 0,2 V pada adaptor daya.</p>
+  <p>Margin derau menyeluruh pada variasi suplai mengharuskan NM_H dan NM_L dihitung positif pada kedua ekstrem VCC terendah maupun tertinggi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> gejala awal: sistem kadang bekerja di satu adaptor (5,2 V) tetapi gagal total di adaptor lain (4,8 V).</li><li><strong>Ukur & evaluasi:</strong> pengukuran <em>logic probe</em>: mode TTL menunjukkan HIGH mantap, mode CMOS menunjukkan tak pasti.</li></ol>
+  <ol><li>Ukur tegangan V_OH dan V_OL keluaran 74LS tanpa beban lalu ulangi saat terhubung ke beban <em>multi-fanout</em> 74HC pada VCC = 4,8 V dan 5,2 V.</li><li>Hitung margin derau lengkap di kedua kondisi catu: NM_H = V_OH − V_IH(min) dan NM_L = V_IL(max) − V_OL.</li><li>Validasi perbaikan dengan memasang resistor <em>pull-up</em> eksternal (atau mengganti penerima ke 74HCT) lalu ukur ulang margin positifnya.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada VCC = 5,0 V, V_IH min 74HC adalah 0,7 × 5 = 3,5 V. Ketika VCC turun ke 4,8 V atau naik ke 5,2 V, perubahan ambang menggeser sinyal lemah 2,85 V keluar-masuk daerah terlarang. Latihan: (1) Mengapa mengganti 74HC dengan 74HCT menyelesaikan masalah permanen? [Jawaban: 74HCT menetapkan ambang input V_IH min = 2,0 V ala TTL]. (2) Berapa margin derau HIGH bila V_OH = 2,8 V dan V_IH = 3,5 V? [Jawaban: −0,7 V (negatif, tidak aman)].</p>
+  <p>Contoh: Dengan pull-up 2,2 kΩ pada VCC = 5,2 V, arus sink saat LOW hanya 5,2 / 2200 ≈ 2,36 mA (aman di bawah batas 8 mA 74LS). Latihan: (1) Hitung NM_L bila VCC = 4,8 V, V_IL(max) = 1,44 V, dan V_OL = 0,28 V! [Jawaban: +1,16 V]. (2) Apa risiko jika pull-up terlalu kecil (misalnya 220 Ω)? [Jawaban: arus sink saat LOW melonjak ~23,6 mA sehingga V_OL naik merusak margin LOW].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perancangan IC CMOS level-shifter bidirectional internal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Membuktikan nilai praktis pemeriksaan ambang datasheet pada antarmuka dua keluarga IC berbeda. Dilanjutkan dengan kasus ketiga tentang artefak dering akibat kawat ground.</p>
+  <p>Melengkapi pemahaman ambang dasar dengan analisis kasus batas beban jamak yang sering terjadi di rakitan nyata. Dilanjutkan dengan kasus ketiga tentang artefak dering akibat kawat ground.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyalahkan cacat produksi papan hanya karena perilaku berubah saat adaptor diganti.</p>
@@ -2683,36 +2683,36 @@
   </details>
 
   <details>
-  <summary><h3>C. Kasus 3: Overshoot Palsu 45% pada Sinyal Clock SPI di Breadboard</h3></summary>
+  <summary><h3>C. Kasus 3: Perbandingan Multi-Titik Dering Clock 25 MHz (Klip, Pegas, Damping)</h3></summary>
   <p><strong>Catatan:</strong> Tidak membahas simulasi transmisi impedance matching PCB.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan antara gangguan <em>ringing</em> sejati rangkaian dan artefak pengukuran dari kawat klip buaya panjang.</p>
+  <p>Membandingkan tiga konfigurasi uji berbeda pada osilator kristal 25 MHz untuk memisahkan artefak probe dari <em>ringing</em> jalur sesungguhnya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-<li>Gejala awal: sinyal SPI 4 MHz di layar osiloskop memperlihatkan lonjakan puncak hingga 7,2 V (44% <em>overshoot</em>) pada tepi naik.</li>
-<li>Uji pembeda: ganti klip ground buaya 12 cm dengan <em>ground spring</em> pendek langsung di kaki IC penerima.</li>
-<li>Hasil evaluasi: lonjakan menyusut menjadi 5,3 V (~6% <em>overshoot</em>)—bukti sebagian besar dering sebelumnya hanya artefak induktansi loop probe.</li>
-<li>Tindakan akhir: perpendek kabel jumper clock di <em>breadboard</em> dan sejajarkan kabel ground balik di dekatnya.</li>
-<li>Sumber: Tektronix ABCs of Probes Primer (ground lead inductance) (<a href="https://www.myrobopath.com/tutorials/electronics/breadboard-mastery-internal-rails-wiring-mistakes">MyRoboPath <em>Breadboard</em> Mastery (2026)</a>; <a href="https://download.tek.com/document/ABCs-of-Probes-Primer-60W-6053-17.pdf">Tektronix ABCs of Probes Primer (60W-6053-17)</a>).</li>
+<li>Titik uji 1 (klip buaya 12 cm, L_gnd ≈ 110 nH, C_tip = 10 pF): f_res ≈ 151,7 MHz dengan <em>overshoot</em> puncak 38% (4,55 V pada logika 3,3 V).</li>
+<li>Titik uji 2 (<em>ground spring</em> pendek): <em>overshoot</em> turun tajam ke 16% (3,83 V)—membuktikan masih ada dering sejati dari jalur jumper 6 cm.</li>
+<li>Titik uji 3 (<em>ground spring</em> + resistor seri damping 33 Ω di sumber): <em>overshoot</em> menyusut hingga &lt;4% (3,42 V) tanpa mengorbankan margin timing.</li>
+<li>Kesimpulan: pengujian berjenjang mencegah pemasangan komponen berlebih maupun pengabaian pantulan jalur nyata.</li>
+<li>Sumber: Tektronix ABCs of Probes Primer (ground lead inductance) (<a href="https://download.tek.com/document/ABCs-of-Probes-Primer-60W-6053-17.pdf">Tektronix ABCs of Probes Primer (60W-6053-17)</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Uji banding klip panjang vs pegas pendek wajib dilakukan setiap kali mengamati <em>overshoot</em> atau dering tajam berfrekuensi &gt;20 MHz.</p>
+  <p>Uji banding tiga tahap (klip → pegas → damping) memberi bukti terukur untuk memisahkan induktansi probe dari ketidakcocokan impedansi jalur.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> gejala awal: sinyal SPI 4 MHz di layar osiloskop memperlihatkan lonjakan puncak hingga 7,2 V (44% <em>overshoot</em>) pada tepi naik.</li><li><strong>Ukur & evaluasi:</strong> uji pembeda: ganti klip ground buaya 12 cm dengan <em>ground spring</em> pendek langsung di kaki IC penerima.</li></ol>
+  <ol><li>Rekam sinyal <em>clock</em> 25 MHz memakai klip buaya 12 cm dan hitung resonansi parasitiknya: f_res = 1 / (2π · √(L_gnd · C_tip)).</li><li>Ulangi pengukuran di titik yang sama dengan <em>ground spring</em> pendek untuk mengisolasi artefak loop probe.</li><li>Tambahkan resistor seri <em>damping</em> (misalnya 33 Ω) bila dering sejati masih melampaui batas toleransi lalu bandingkan ketiga kurva.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada sinyal 5 V dengan <em>rise time</em> 3 ns, kabel buaya 15 cm (~140 nH) beresonansi dengan probe 12 pF pada ~123 MHz menghasilkan <em>overshoot</em> palsu tinggi. Latihan: (1) Apa risiko bila teknisi langsung memasang resistor seri besar untuk 'meredam' overshoot palsu? [Jawaban: memperlambat rise time asli dan merusak waktu komunikasi SPI]. (2) Sebutkan dua langkah mengurangi loop di sisi <em>breadboard</em>! [Jawaban: potong kabel pendek menempel rata dan tambahkan kabel GND paralel dekat sinyal].</p>
+  <p>Contoh: Untuk L_gnd = 110 nH dan C_tip = 10 pF, f_res = 1 / (2π√(110×10⁻⁹ × 10×10⁻¹²)) ≈ 151,7 MHz. Latihan: (1) Mengapa penambahan 33 Ω seri di sisi sumber lebih baik daripada di ujung penerima? [Jawaban: meredam pantulan balik langsung di titik pemancar impedansi rendah]. (2) Kapan resistor 33 Ω dapat merugikan? [Jawaban: bila kapasitansi beban sangat besar sehingga konstanta RC memperlambat tepi clock melewati batas setup].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas simulasi transmisi impedance matching PCB.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melatih insting skeptis sehat sebelum membuang waktu menambahkan komponen peredam yang tidak perlu. Mengarah ke kasus keempat tentang indikator LED yang membebani rangkaian.</p>
+  <p>Menunjukkan keputusan praktis kapan cukup memakai <em>ground spring</em> dan kapan resistor seri damping benar-benar dibutuhkan. Mengarah ke kasus keempat tentang indikator LED yang membebani rangkaian.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengabaikan peran kabel klip buaya dan mempercayai bulat-bulat semua spike tinggi di layar.</p>
@@ -2720,36 +2720,36 @@
   </details>
 
   <details>
-  <summary><h3>D. Kasus 4: Rangkaian Diam Seketika Setelah Indikator LED Debug Dipasang</h3></summary>
+  <summary><h3>D. Kasus 4: Audit Pembebanan Terpadu Indikator LED (Source vs Sink & Daya)</h3></summary>
   <p><strong>Catatan:</strong> Tidak membahas desain driver array LED skala besar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menemukan dan memperbaiki pembebanan berlebih akibat LED debug berarus besar yang dipasang langsung pada jalur sinyal atau sensor.</p>
+  <p>Menjalankan urutan audit penuh sebelum-sesudah pemasangan LED indikator termasuk uji sink vs source dan verifikasi disipasi daya resistor.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-<li>Gejala awal: penghitung biner CD4017 berhenti memicu tahap berikutnya tepat setelah LED merah ditambahkan pada pin keluaran.</li>
-<li>Pengukuran tegangan: tegangan keluaran HIGH anjlok dari 5,0 V menjadi 1,75 V karena LED + R 220 Ω menyedot arus melebihi kemampuan CMOS 4000.</li>
-<li>Solusi 1: naikkan resistor menjadi 3,3 kΩ dengan LED efisiensi tinggi (arus hanya ~0,9 mA).</li>
-<li>Solusi 2: gunakan transistor NPN 2N3904 sebagai penyangga (buffer) agar pin IC hanya memberi arus basis ~0,4 mA.</li>
-<li>Sumber: SFU Physics 430 dan HOUKEM LED Resistor Guide (2026) (<a href="https://www.houkem.com.cn/blog-led-current-limiting-resistor-calculation.html">HOUKEM LED Resistor Design Guide (2026)</a>; <a href="http://www.sfu.ca/phys/430/TTLCMOStips.html">SFU Physics 430 TTL/CMOS Tips</a>).</li>
+<li>Tahap 1 (tanpa LED): ukur V_OH = 4,92 V dan V_OL = 0,08 V pada pin penggerak buffer.</li>
+<li>Tahap 2 (uji source vs sink pada 5 V): saat mode sink (LED ke VCC), V_OL naik ke 0,42 V; saat mode source (LED ke GND), V_OH turun ke 4,15 V.</li>
+<li>Tahap 3 (daya resistor terukur): dengan R = 1 kΩ, arus ≈ 3,0 mA → P_R = I² × R = 9 mW (margin &gt;25× dari rating 0,25 W).</li>
+<li>Tahap 4 (evaluasi ulang): bila margin logika turun di bawah 0,5 V, ubah R ke 3,3 kΩ atau pindahkan indikator ke output penyangga.</li>
+<li>Sumber: HOUKEM LED Resistor Guide (2026) dan SFU Physics 430 (<a href="https://www.houkem.com.cn/blog-led-current-limiting-resistor-calculation.html">HOUKEM LED Resistor Design Guide (2026)</a>; <a href="http://www.sfu.ca/phys/430/TTLCMOStips.html">SFU Physics 430 TTL/CMOS Tips</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Efek pengamat (observer effect) dalam elektronika terjadi ketika perangkat ukur atau indikator visual menarik arus/kapasitansi cukup besar sehingga mengubah fungsi rangkaian yang sedang diamati.</p>
+  <p>Audit terpadu sebelum-sesudah memastikan efek pengamat terkuantifikasi baik dari sisi tegangan logika maupun disipasi termal resistor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> gejala awal: penghitung biner CD4017 berhenti memicu tahap berikutnya tepat setelah LED merah ditambahkan pada pin keluaran.</li><li><strong>Ukur & evaluasi:</strong> pengukuran tegangan: tegangan keluaran HIGH anjlok dari 5,0 V menjadi 1,75 V karena LED + R 220 Ω menyedot arus melebihi kemampuan CMOS 4000.</li></ol>
+  <ol><li>Ukur tegangan keluaran HIGH (V_OH) dan LOW (V_OL) pin logika saat belum ada indikator LED terpasang.</li><li>Pasang LED indikator lalu ukur kembali tegangan node serta periksa selisih arus <em>sink</em> vs <em>source</em> dan disipasi daya resistor (P_R = I² · R).</li><li>Bila margin logika menyusut atau gagal memicu tahap berikut, naikkan nilai resistor atau tambahkan penyangga transistor NPN.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Mengukur V_out sebelum dan sesudah menancapkan LED langsung membuktikan apakah indikator tersebut sedang melumpuhkan sinyal. Latihan: (1) Hitung arus basis pada 5 V melalui R_basis = 10 kΩ menuju transistor NPN (V_BE = 0,7 V)! [Jawaban: (5 − 0,7) / 10 kΩ = 0,43 mA]. (2) Mengapa pin IC 4000 lebih rentan terbebani LED dibanding Arduino Uno (ATmega328P)? [Jawaban: kemampuan arus output seri 4000 jauh lebih kecil (~1–3 mA) daripada pin MCU (~20 mA)].</p>
+  <p>Contoh: Pada LED biru V_f = 3,1 V dengan suplai 5 V dan R = 1 kΩ, arus terukur ~1,9 mA sehingga P_R = 3,6 mW dan V_OH tetap terjaga. Latihan: (1) Jika sebuah LED hijau berarus 15 mA terpasang melalui resistor 150 Ω, berapa daya resistor tersebut? [Jawaban: 0,015² × 150 = 33,8 mW]. (2) Mengapa banyak IC logika lebih kuat menahan mode sink (active-low) dibanding source? [Jawaban: transistor NMOS pull-down internal biasanya memiliki resistansi kanal lebih kecil daripada PMOS pull-up].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas desain driver array LED skala besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Mengingatkan bahwa alat bantu pengamatan (bahkan LED sederhana) selalu ikut berinteraksi dengan rangkaian uji. Ditutup dengan kasus kelima tentang rel <em>breadboard</em> terputus dan klip aus.</p>
+  <p>Memastikan penambahan lampu debug tidak merusak margin logika maupun memanaskan resistor secara tersembunyi. Ditutup dengan kasus kelima tentang rel <em>breadboard</em> terputus dan klip aus.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memasang LED indikator dengan resistor 100–220 Ω di setiap jalur logika tanpa mengecek batas arus output IC.</p>
@@ -2757,36 +2757,36 @@
   </details>
 
   <details>
-  <summary><h3>E. Kasus 5: Kegagalan Total Separuh Rangkaian Akibat Split Power Rail Breadboard</h3></summary>
+  <summary><h3>E. Kasus 5: Multi-Fault Split Power Rail dan Klip GND Beresistansi Tinggi</h3></summary>
   <p><strong>Catatan:</strong> Tidak membahas pembuatan PCB cetak pengganti.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjalankan urutan audit cepat rel daya, uji kontinuitas, dan <em>wiggle test</em> pada papan uji <em>breadboard</em> padat.</p>
+  <p>Mengurai gangguan gabungan dua kerusakan sekaligus—jeda rel daya dan resistansi kontak klip aus pada jalur balik GND.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-<li>Gejala awal: tahap input dan LED indikator sisi kiri hidup normal, tetapi tahap output di sisi kanan tidak bereaksi.</li>
-<li>Pemeriksaan dasar: multimeter di titik VCC sisi kanan membaca 0,04 V (mengambang) padahal sisi kiri 5,02 V.</li>
-<li>Temuan fisik: <em>breadboard</em> memiliki jeda rel daya di baris 30 tanpa jembatan jumper, ditambah satu kabel GND di baris 42 longgar.</li>
-<li>Solusi & pencegahan: pasang jumper merah-biru melintasi jeda baris 30 dan periksa ulang seluruh rel dari ujung ke ujung dengan mode bunyi.</li>
-<li>Sumber: MyRoboPath <em>Breadboard</em> Mastery (2026) dan Wavtron Breadboard Guide (2026) (<a href="https://www.wavtron.in/blog/breadboard-prototyping-guide">Wavtron <em>Breadboard</em> Prototyping Guide (2026)</a>; <a href="https://www.myrobopath.com/tutorials/electronics/breadboard-mastery-internal-rails-wiring-mistakes">MyRoboPath <em>Breadboard</em> Mastery (2026)</a>).</li>
+<li>Gejala awal: blok penguat kanan mati total saat awal, lalu hidup namun berosilasi acak setelah rel VCC dijembatani.</li>
+<li>Temuan 1 (split rail): VCC sisi kanan semula 0,04 V karena jeda baris 30 belum dihubungkan; diperbaiki dengan jumper merah.</li>
+<li>Temuan 2 (kontak aus): pengukuran beda potensial GND kiri vs kanan saat beban 80 mA membaca 1,44 V (R_kontak ≈ 18 Ω!).</li>
+<li>Perbaikan akhir: pindahkan kabel GND ke baris klip sehat dan kencangkan dengan <em>wiggle test</em> hingga beda GND turun ke &lt;0,02 V.</li>
+<li>Sumber: MyRoboPath <em>Breadboard</em> Mastery (2026) dan Hackaday Solderless Breadboard Parasitics (<a href="https://www.myrobopath.com/tutorials/electronics/breadboard-mastery-internal-rails-wiring-mistakes">MyRoboPath <em>Breadboard</em> Mastery (2026)</a>; <a href="https://hackaday.com/2016/01/19/solderless-breadboard-parasitics/">Hackaday Solderless <em>Breadboard</em> Parasitics</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Peta kesalahan berlapis sering membingungkan karena dua kesalahan sederhana yang bersamaan (rel terputus + kabel longgar) dapat tampak seperti kerusakan IC besar.</p>
+  <p>Multi-fault sering menyamarkan kerusakan kedua di balik gejala kerusakan pertama; setiap perbaikan wajib diikuti pengukuran ulang tegangan beban penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> gejala awal: tahap input dan LED indikator sisi kiri hidup normal, tetapi tahap output di sisi kanan tidak bereaksi.</li><li><strong>Ukur & evaluasi:</strong> pemeriksaan dasar: multimeter di titik VCC sisi kanan membaca 0,04 V (mengambang) padahal sisi kiri 5,02 V.</li></ol>
+  <ol><li>Ukur selisih tegangan GND sisi kiri vs sisi kanan <em>breadboard</em> saat beban aktif untuk mendeteksi resistansi kontak parasitik klip aus.</li><li>Periksa kontinuitas rel VCC ujung-ke-ujung guna menemukan jeda <em>split power rail</em> yang tersembunyi.</li><li>Pasang jembatan melintasi celah rel, pindahkan kabel GND ke lubang sehat, lalu verifikasi kestabilan tegangan dengan <em>wiggle test</em>.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Membuat kebiasaan '5 detik pertama': sebelum merakit satu pun IC pada <em>breadboard</em> baru, selalu pasangi 4 jumper jembatan di tengah rel +/− atas dan bawah serta cek kontinuitas ujung-ke-ujung. Latihan: (1) Mengapa pemeriksaan GND di sisi kanan sama pentingnya dengan VCC di sisi kanan? [Jawaban: jika rel GND terputus, seluruh komponen di kanan kehilangan referensi balik]. (2) Bagaimana cara cepat mengidentifikasi lubang breadboard yang sudah melar? [Jawaban: rasakan gaya tahanan pegas saat memasukkan kaki komponen dan uji dengan <em>wiggle test</em>].</p>
+  <p>Contoh: Resistansi kontak klip aus 18 Ω pada arus beban 80 mA memicu lonjakan referensi GND sebesar 1,44 V (V = I × R), cukup untuk merusak ambang logika seluruh IC di sisi kanan. Latihan: (1) Jika beban naik ke 150 mA dengan R_kontak = 18 Ω, berapa jatuh tegangan pada jalur GND? [Jawaban: 2,70 V]. (2) Mengapa beda potensial GND harus diukur saat beban aktif, bukan saat daya padam? [Jawaban: untuk menangkap jatuh tegangan riil akibat arus kerja].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas pembuatan PCB cetak pengganti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kasus penutup yang mengasah refleks pemeriksaan paling mendasar sebelum membedah skema rumit. Menuju Bab 15: Penyelesaian Akhir untuk Masalah Kebisingan, EMI Lokal, dan Artefak Pengukuran.</p>
+  <p>Melatih ketenangan diagnostik saat perbaikan pertama tidak langsung memulihkan sistem sepenuhnya. Menuju Bab 15: Penyelesaian Akhir untuk Masalah Kebisingan, EMI Lokal, dan Artefak Pengukuran.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membongkar habis tiga IC dan menyalahkan skematik buku hanya karena lupa menjembatani rel daya tengah <em>breadboard</em>.</p>
@@ -2823,7 +2823,7 @@
   <p>Noise immunity adalah kemampuan rangkaian dan sistem <em>probing</em> menolak kopling medan listrik maupun magnet dari lingkungan sekitar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> derau 50/60 Hz & harmonisa 100/120 Hz: berasal dari kabel instalasi AC dinding atau trafo terbuka.</li><li><strong>Ukur & evaluasi:</strong> derau pulsa ~30–150 kHz: khas dari adaptor dinding SMPS tanpa filter atau ballast lampu LED/fluorescent.</li></ol>
+  <ol><li>Ukur spektrum atau periode gangguan dominan pada layar osiloskop (20 ms = 50 Hz, 6–30 µs = SMPS, burst periodik = seluler/Wi-Fi).</li><li>Matikan lampu meja LED, adaptor laptop, atau jauhkan ponsel satu per satu sambil mengamati perubahan amplitudo derau.</li><li>Catat sumber gangguan eksternal ruang kerja yang wajib dijauhkan dari papan selama pengujian presisi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal sensor analog dipenuhi paku berulang setiap 12 µs (~83 kHz). Setelah satu per satu alat meja dimatikan, paku langsung hilang tepat ketika adaptor charger laptop murah di sebelah dicabut dari stopkontak. Latihan: (1) Bagaimana membedakan derau 50 Hz dari derau SMPS 100 kHz di osiloskop? [Jawaban: dari periodenya—20 ms untuk 50 Hz vs 10 µs untuk 100 kHz]. (2) Mengapa probe 10x dengan kawat ground panjang lebih rentan menangkap derau ruang? [Jawaban: membentuk antena loop besar].</p>
@@ -2860,7 +2860,7 @@
   <p>H-field near-field probe memanfaatkan hukum Faraday (e = −dΦ/dt) untuk merasakan medan magnet lokal di sekitar jalur berarus switching cepat tanpa menyentuh logam papan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> cara membuat sniffer medan magnet (H-field): tekuk ujung konduktor tengah kabel koaksial menjadi loop kecil (Ø 1–2 cm) dan solder balik ke anyaman pelindung (shield).</li><li><strong>Ukur & evaluasi:</strong> atur osiloskop ke skala mV/div sensitif dan arahkan loop sejajar di atas induktor, IC, atau jalur kabel.</li></ol>
+  <ol><li>Bentuk ujung konduktor tengah kabel koaksial menjadi loop kecil (Ø 1–2 cm), bungkus isolasi <em>heat-shrink</em>, lalu solder balik ke <em>shield</em>.</li><li>Atur osiloskop ke skala mV/div sensitif dan geser loop secara paralel di atas induktor, kabel pita, dan IC switching.</li><li>Tandai lokasi yang menghasilkan pembacaan induksi relatif tertinggi sebagai kandidat utama pemancar EMI.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat menyelidiki kebisingan pada rangkaian audio dekat konverter DC-DC, menggeser loop sniffer Ø 1 cm di atas papan langsung mengungkap medan terkuat memancar tepat di atas induktor terbuka L1—memutar orientasi papan menjauhkan kopling itu. Latihan: (1) Apakah sniffer loop sederhana cocok untuk membaca nilai volt/meter absolut terkalibrasi? [Jawaban: tidak, hanya untuk perbandingan relatif dan lokalisasi titik terpanas]. (2) Mengapa orientasi loop memengaruhi amplitudo pembacaan? [Jawaban: fluks magnet yang tertangkap bergantung pada sudut cos(θ) terhadap bidang loop].</p>
@@ -2897,7 +2897,7 @@
   <p>Averaging mengurangi amplitudo derau acak sebanding dengan 1/√N (di mana N adalah jumlah rekaman yang dirata-ratakan), namun ikut menghapus sinyal tunggal yang tidak berulang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> mode Averaging (rata-rata 4–64 tangkapan): menekan derau acak tidak koheren secara drastis untuk sinyal periodik stabil.</li><li><strong>Ukur & evaluasi:</strong> mode High-Resolution (Hi-Res/boxcar averaging): meningkatkan resolusi vertikal efektif pada timebase lambat dalam satu kali tangkap.</li></ol>
+  <ol><li>Pastikan sinyal bersifat periodik stabil sebelum menyalakan mode Averaging (derau acak turun mengikuti σ_out = σ_in / √N).</li><li>Gunakan mode Hi-Res atau BW Limit 20 MHz pada penangkapan tunggal bila membutuhkan resolusi vertikal lebih tinggi.</li><li>Wajib matikan Averaging segera saat kembali memburu anomali sekali terjadi atau <em>glitch</em> acak.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal sensor 20 mVpp dikaburkan noise acak 15 mVpp. Mengaktifkan Averaging 16 kali menekan noise menjadi ~15/4 ≈ 3,75 mVpp sehingga bentuk gelombang asli terlihat mulus. Latihan: (1) Jika derau acak 20 mVpp dirata-ratakan sebanyak 64 kali, berapa perkiraan sisa derau? [Jawaban: 20 / √64 = 2,5 mVpp]. (2) Mengapa glitch 1 kali dalam 10 detik lenyap di mode Averaging 64? [Jawaban: amplitudonya dibagi 64 sehingga menyatu dengan garis rata-rata].</p>
@@ -2934,7 +2934,7 @@
   <p>Twisting kabel membalik arah loop magnetik setiap setengah lilitan sehingga tegangan derau yang diinduksikan pada dua segmen berdekatan saling meniadakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> melilit kabel sinyal bersama kabel ground baliknya (twisted pair) memperkecil luas loop magnetik sekaligus meniadakan pickup diferensial.</li><li><strong>Ukur & evaluasi:</strong> pelindung foil alumunium sementara (terhubung ke GND di satu titik saja agar tidak membentuk <em>ground loop</em>) menguji efektivitas shielding medan listrik.</li></ol>
+  <ol><li>Lilit kabel sinyal sensitif berpasangan rapat dengan kabel <em>ground</em> baliknya (<em>twisted pair</em>) untuk meniadakan pickup magnetik.</li><li>Jauhkan kabel sensor dari jalur daya switching serta coba pasangkan <em>ferrite core</em> jepit pada kabel daya/USB.</li><li>Bila menguji pelindung alumunium foil sementara, pastikan diisolasi dari logam aktif dan hanya dibumikan pada satu titik.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sinyal PWM motor berjalan sejajar kabel sensor suara sejauh 25 cm dan memicu dengung keras; memisahkan keduanya dan melilit kabel sensor bersama ground baliknya memangkas dengung lebih dari 20 dB. Latihan: (1) Mengapa pelindung foil sementara sebaiknya dibumikan pada satu ujung saja? [Jawaban: mencegah arus sirkulasi <em>ground loop</em> frekuensi rendah]. (2) Di mana ferrite bead jepit efektif? [Jawaban: menahan arus derau common-mode frekuensi tinggi di kabel daya/I/O luar].</p>
@@ -2971,7 +2971,7 @@
   <p><em>Noise floor</em> adalah batas tegangan terkecil yang tetap muncul pada layar osiloskop bahkan ketika tidak ada sinyal masukan sama sekali akibat derau termal penguat dan ADC internal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> lakukan uji lantai derau (<em>noise floor</em>): hubungkan ujung tip probe langsung ke klip groundnya sendiri di udara jauh dari papan; catat Vpp tampil.</li><li><strong>Ukur & evaluasi:</strong> ingat aturan 10x: probe 10x mengalikan derau lantai internal osiloskop 10 kali lebih besar dibanding probe 1x.</li></ol>
+  <ol><li>Jepitkan ujung tip probe langsung ke klip <em>ground</em>-nya sendiri di udara jauh dari sumber EMI, lalu catat amplitudo Vpp lantai derau.</li><li>Biarkan osiloskop melakukan pemanasan ~15 menit sebelum menjalankan fitur <em>Self-Calibration</em> internal.</li><li>Bersihkan jarum dan selongsong kontak probe dengan alkohol tipis agar tidak menimbulkan pembacaan offset melayang.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Osiloskop 8-bit dengan probe 10x pada skala 1 mV/div menampilkan pita derau 1,8 mVpp walau tip dijepit ke ground. Oleh karena itu, mengukur <em>ripple</em> 1 mVpp dengan kombinasi itu tidak akurat; gunakan probe 1x khusus + BW limit 20 MHz. Latihan: (1) Mengapa osiloskop sebaiknya dibiarkan menyala ~15 menit sebelum self-calibration? [Jawaban: agar suhu internal dan offset penguat analog mencapai kestabilan termal]. (2) Apa arti jika <em>noise floor</em> tiba-tiba jauh lebih besar dari biasanya? [Jawaban: kabel/konektor BNC longgar atau penguat kanal terganggu].</p>
@@ -3017,7 +3017,7 @@
   <p>Bus DC hasil penyearahan jala-jala 220 VAC RMS memiliki tegangan puncak sekitar 220 × √2 ≈ 311 VDC—cukup fatal bagi manusia dan mampu meledakkan probe biasa.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> sisi primer (hot): terhubung langsung atau melalui penyearah ke jala-jala listrik AC (~310 VDC pada bus DC 220 VAC!).</li><li><strong>Ukur & evaluasi:</strong> batas isolasi fisik: slot udara/alur di bawah opto-isolator dan trafo serta kapasitor Y berwarna biru bertanda sertifikasi.</li></ol>
+  <ol><li>Dengan daya padam dan kapasitor telah dikosongkan, petakan garis isolasi galvanik PCB (slot udara, trafo, opto-isolator, kapasitor kelas Y).</li><li>Hitung tegangan bus DC penyearah sisi primer: V_DC ≈ √2 × V_AC,rms (misalnya ~311 VDC untuk 220 VAC).</li><li>Tandai area primer (<em>hot</em>) secara visual dan jangan pernah menyentuhnya memakai klip <em>ground</em> probe standar.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebelum memeriksa sinyal kontrol di sekitar IC switching primer, teknisi menandai garis isolasi di papan dengan spidol tebal dan memastikan seluruh <em>probing</em> di sisi primer hanya menggunakan probe diferensial tegangan tinggi terisolasi. Latihan: (1) Berapa perkiraan tegangan puncak DC setelah jembatan dioda 230 VAC? [Jawaban: 230 × √2 ≈ 325 VDC]. (2) Sebutkan 3 komponen penanda batas antara sisi primer dan sekunder pada PCB! [Jawaban: transformator isolasi, opto-isolator, dan kapasitor kelas Y].</p>
@@ -3054,7 +3054,7 @@
   <p>Common-mode voltage (V_cm) adalah tegangan rata-rata kedua ujung masukan probe diferensial terhadap earth ground listrik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> probe diferensial mengukur selisih (V+ − V−) tanpa menghubungkan titik mana pun ke earth ground osiloskop.</li><li><strong>Ukur & evaluasi:</strong> perhatikan dua angka batas terpisah: tegangan diferensial maks (V_diff) dan tegangan mode bersama maks terhadap bumi (V_cm).</li></ol>
+  <ol><li>Verifikasi peringkat tegangan diferensial dan kategori CAT pada probe diferensial terisolasi sebelum pemasangan.</li><li>Atur rasio atenuasi (misalnya 100× atau 1000×) baik pada sakelar badan probe maupun pada kanal osiloskop.</li><li>Lakukan pengujian awal pada tegangan rendah aman untuk memastikan pembacaan akurat dan offset telah dinolkan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Mengukur tegangan V_GS MOSFET sisi atas (high-side) pada jembatan buck 320 VDC: meski V_GS hanya 12 V, kedua pin mengambang hingga +320 V terhadap bumi sehingga wajib memakai probe diferensial dengan rating V_cm ≥ 500–1000 V. Latihan: (1) Mengapa dua buah probe pasif standar + fungsi Math CH1−CH2 tidak boleh menggantikan probe diferensial di tegangan jala-jala? [Jawaban: klip ground probe tetap memendekkan titik ke bumi dan batas isolasi/CMRR-nya tidak dirancang untuk itu]. (2) Apa arti rating '±700 V CAT II' pada probe diferensial? [Jawaban: batas tegangan aman kontinu dan lonjakan transien kategori II].</p>
@@ -3091,7 +3091,7 @@
   <p>Finger guard adalah cincin pelindung melingkar pada gagang probe yang mencegah jari operator tergelincir terlalu maju menyentuh ujung logam uji yang bertegangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> aturan satu tangan (one-hand rule): letakkan tangan yang tidak memegang probe di saku atau menjauh dari permukaan logam.</li><li><strong>Ukur & evaluasi:</strong> lepaskan cincin, jam tangan logam, dan gelang sebelum bekerja dekat rangkaian daya terbuka.</li></ol>
+  <ol><li>Pasang alas kaki isolator, jauhkan perhiasan logam, dan selipkan satu tangan di saku atau belakang tubuh saat mengukur titik bertegangan tinggi.</li><li>Gunakan kait uji terisolasi (<em>test clip</em>) saat daya masih mati, mundurkan tangan, baru nyalakan catu untuk mengamati gelombang.</li><li>Periksa kondisi fisik kabel probe dari sayatan atau isolasi terkelupas setiap kali sebelum digunakan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Setelah mematikan catu daya primer 310 VDC, kapasitor bulk 100 µF tetap menyimpan muatan berbahaya selama puluhan detik. Teknisi menempelkan resistor bleeder 1 kΩ/5 W selama beberapa detik lalu memverifikasi tegangan turun &lt;5 V dengan multimeter sebelum menyentuh papan. Latihan: (1) Mengapa mengosongkan kapasitor besar langsung dengan ujung obeng logam berbahaya? [Jawaban: memicu percikan busur api/arc flash dan dapat merusak kapasitor serta jalur PCB]. (2) Apa ambang umum tegangan sentuh kering mulai berisiko menurut praktik keselamatan IEC? [Jawaban: di atas ~30 VAC RMS / ~60 VDC].</p>
@@ -3128,7 +3128,7 @@
   <p>Voltage derating curve adalah grafik pabrikan yang membatasi tegangan maksimum aman probe sebagai fungsi dari frekuensi sinyal karena rugi-rugi kapasitif dan pemanasan isolasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> pada frekuensi tinggi, reaktansi kapasitif internal probe turun drastis sehingga arus disipasi dan pemanasan dielektrik naik tajam.</li><li><strong>Ukur & evaluasi:</strong> kurva derating datasheet menunjukkan batas tegangan turun cepat setelah ~100 kHz–1 MHz (misalnya dari 300 Vrms di DC turun menjadi hanya &lt;30 Vrms di 50 MHz).</li></ol>
+  <ol><li>Buka grafik <em>voltage derating vs frequency</em> pada buku manual probe 10x/100x yang digunakan.</li><li>Plot kombinasi tegangan maksimum dan frekuensi sinyal uji Anda untuk memastikan titik kerja tetap jauh di bawah kurva batas aman.</li><li>Bila mendekati batas kurva pada frekuensi MHz, beralihlah ke probe tegangan tinggi khusus atau kurangi amplitudo pengujian.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Probe pasif 10x berlabel 300 V CAT II mampu menahan 300 Vrms pada 50 Hz, tetapi pada gelombang sinus pemancar 10 MHz batas amannya bisa merosot ke ~40 Vrms. Melebihi batas itu dapat melelehkan kapasitor kompensasi di dalam kepala probe. Latihan: (1) Mengapa batas tegangan probe turun drastis pada frekuensi MHz? [Jawaban: arus pengisian kapasitansi parasitik I = 2πfCV membesar dan memanaskan bahan dielektrik]. (2) Apa tindakan aman sebelum melepas probe dari area RF berdaya? [Jawaban: matikan sumber daya RF terlebih dahulu].</p>
@@ -3165,7 +3165,7 @@
   <p>High Rupturing Capacity (HRC) fuse adalah sekring khusus berpasir keramik di dalam multimeter yang dirancang memadamkan busur listrik arus hubung singkat tinggi secara aman tanpa meledak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> periksa kondisi jaket kabel (retak, gosong, kaku), konektor BNC (pin tengah bengkok), dan ujung jarum probe.</li><li><strong>Ukur & evaluasi:</strong> pastikan label rating tegangan dan kategori CAT masih terbaca jelas; sisihkan/tandai rusak alat yang gagal inspeksi.</li></ol>
+  <ol><li>Lakukan pemeriksaan rutin konektor BNC, ujung jarum, selongsong karet pelindung, dan kondisi kabel setiap awal bulan.</li><li>Uji ulang kontinuitas kabel pengaman dan pastikan sekring pelindung multimeter masih bertipe HRC asli sesuai spesifikasi pabrik.</li><li>Singkirkan dan beri label rusak pada setiap probe yang isolasinya retak atau menunjukkan gangguan intermiten.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat teknisi tidak sengaja mengukur tegangan 220 VAC pada posisi arus, sekring HRC multimeter putus rapi melindungi tangan. Menggantinya dengan sekring kaca murah dapat menyebabkan meter meledak di tangan pada kesalahan serupa berikutnya. Latihan: (1) Mengapa kabel probe tidak boleh dililit ketat di sekeliling gagang? [Jawaban: mematahkan serat konduktor tengah beresistansi tinggi di dalam kabel]. (2) Tindakan apa yang wajib dilakukan jika menemukan isolasi probe terkelupas? [Jawaban: hentikan pemakaian, beri label rusak, dan ganti unit baru].</p>
@@ -3211,7 +3211,7 @@
   <p><em>Test point</em> loop (kawat lengkung kecil khusus) memberi tempat gantung kokoh bagi kait probe tanpa menggesek kaki IC di dekatnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> sediakan <em>test point</em> berdiameter cukup (~1–1,5 mm atau pin loop) pada: tiap rel daya, GND referensi, clock, reset, keluaran sensor, dan bus komunikasi.</li><li><strong>Ukur & evaluasi:</strong> pasangkan satu pad GND tepat di sebelah setiap <em>test point</em> sinyal cepat agar ujung <em>ground spring</em> bisa langsung mendarat.</li></ol>
+  <ol><li>Tentukan daftar node wajib (semua rel daya, GND referensi, <em>clock</em>, RESET, dan jalur bus utama) pada fase desain skematik.</li><li>Tambahkan simbol <em>test point</em> berbentuk pad bundar/loop yang mudah dijepit kait probe di sisi atas papan.</li><li>Beri label nama sinyal dan arah polaritas dengan huruf <em>silkscreen</em> kontras dan tidak tertutup badan komponen.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Papan revisi 2 menambahkan 6 <em>test point</em> berpasangan dengan GND tepat di tepi papan dan label silkscreen jelas; waktu pengujian awal (bring-up) papan baru turun dari 45 menit menjadi hanya 8 menit. Latihan: (1) Mengapa menyediakan pad GND tepat di dekat test point clock sangat membantu? [Jawaban: meminimalkan luas loop <em>ground spring</em> agar bebas dering artefak]. (2) Berapa jumlah minimal test point daya pada papan dengan rel 12 V, 5 V, dan 3,3 V? [Jawaban: 1 TP per rel + minimal 2 TP GND tersebar].</p>
@@ -3241,14 +3241,14 @@
 <li>Saat bring-up pertama, lepas jumper lalu verifikasi tegangan regulator tanpa beban terlebih dahulu.</li>
 <li>Jika terjadi hubung singkat nanti, membuka jumper langsung membelah masalah menjadi 'sisi regulator' vs 'sisi beban'.</li>
 <li>Manfaatkan resistor 0 Ω sebagai sakelar konfigurasi hemat biaya untuk memilih jalur sinyal cadangan atau mode uji.</li>
-<li>Sumber: Praktik bring-up perangkat keras dan isolasi blok catu daya (<a href="https://download.tek.com/document/ABCs-of-Probes-Primer-60W-6053-17.pdf">Tektronix ABCs of Probes Primer (60W-6053-17)</a>).</li>
+<li>Sumber: Praktik bring-up perangkat keras dan isolasi blok catu daya (<a href="https://hilpcb.com/en/blog/zero-ohm-resistor-pcb-uses/">HILPCB Zero-Ohm Resistor Uses in PCB Design &amp; Debug</a>).</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Solder bridge (jumper solder) adalah dua bantalan tembaga setengah lingkaran yang berdekatan sehingga dapat dihubungkan atau diputus kembali dengan setetes timah solder.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> pasang pin jumper 2-pin atau solder bridge terbuka di keluaran setiap regulator sebelum menuju beban utama.</li><li><strong>Ukur & evaluasi:</strong> saat bring-up pertama, lepas jumper lalu verifikasi tegangan regulator tanpa beban terlebih dahulu.</li></ol>
+  <ol><li>Sisipkan resistor 0 Ω atau <em>jumper</em> header seri di antara keluaran regulator dan blok beban utama pada skematik.</li><li>Saat <em>bring-up</em> awal papan baru, lepas 0 Ω terlebih dahulu untuk memverifikasi kesehatan regulator tanpa risiko membakar blok hilir.</li><li>Gunakan pula celah pad 0 Ω untuk memasang amperemeter guna mengukur arus kerja tiap blok secara terpisah.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat papan baru mengalami korsleting di rel 3,3 V, melepas satu resistor 0 Ω R_PWR langsung membuktikan regulator 3,3 V sehat dan korsleting berada di blok modul sensor. Latihan: (1) Apa keuntungan memakai resistor 0 Ω dibanding langsung menghubungkan jalur tembaga? [Jawaban: memberi titik isolasi fisik cepat dan dapat dipakai untuk menyisipkan arus ukur/ammeter]. (2) Kapankah pin header jumper lebih tepat daripada solder bridge? [Jawaban: pada prototipe yang sering diukur arus atau dilepas-pasang berulang kali].</p>
@@ -3285,7 +3285,7 @@
   <p>LED diagnostik bawaan memberikan umpan balik visual seketika terhadap tiga pertanyaan awal teknisi: 'apakah ada daya?', 'apakah hidup?', dan 'apakah ada gangguan?'</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> lED PWR (hijau): menandakan kehadiran rel daya utama setelah regulator dan sekring.</li><li><strong>Ukur & evaluasi:</strong> lED ACT / Heartbeat (kuning/biru): berkedip periodik sebagai tanda aktivitas clock/siklus utama.</li></ol>
+  <ol><li>Rencanakan penempatan LED daya pada setiap rel tegangan utama serta LED indikator aktivitas/status pada pin kendali.</li><li>Hitung nilai resistor seri agar konsumsi arus hemat (1–3 mA) dan tidak membebani pin atau regulator kecil.</li><li>Kelompokkan indikator di tepi papan yang tetap terlihat saat papan diletakkan berdampingan dengan alat ukur.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Saat papan diletakkan di dalam kotak kontrol, teknisi cukup mengintip jendela kecil: jika PWR hijau nyala namun ACT mati, masalah langsung mengarah ke clock/reset atau startup, bukan ke adaptor. Latihan: (1) Mengapa sebaiknya memakai warna berbeda untuk PWR, ACT, dan FAULT? [Jawaban: memudahkan pembacaan kondisi dalam sekejap dari jarak jauh]. (2) Apakah LED PWR boleh diberi jumper pemutus untuk prototipe tenaga baterai? [Jawaban: ya, agar arus ~1–2 mA tidak menguras baterai saat operasi lapangan].</p>
@@ -3322,7 +3322,7 @@
   <p>Stacking header atau break-out test header memaparkan jalur bus tersembunyi ke sisi papan sehingga pemeriksaan sinyal tetap mungkin dilakukan saat sistem sedang terpasang utuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> gunakan soket DIP pada papan perfboard/PCB prototipe untuk IC yang rawan terbakar atau mahal.</li><li><strong>Ukur & evaluasi:</strong> sisakan ruang bebas di sekitar pin konektor, potensiometer trim, dan sekrup kompensasi agar ujung jari/probe dapat masuk.</li></ol>
+  <ol><li>Gunakan soket IC untuk chip DIP bernilai tinggi atau rentan rusak selama masa pengujian prototipe.</li><li>Sediakan <em>pin header</em> 2,54 mm berlabel untuk sinyal komunikasi (UART, I2C, SPI) guna mempermudah penempelan penganalisis logika maupun kabel uji.</li><li>Sisakan ruang bebas mekanis di sekitar konektor dan titik uji agar jari maupun ujung probe tidak tersangkut komponen tinggi.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Memasang soket DIP-14 pada IC gerbang 74LS00 di perfboard memungkinkan IC yang diduga rusak dicabut dan diganti dalam 5 detik tanpa memanaskan ulang 14 titik solder. Latihan: (1) Apa kerugian soket IC pada rangkaian frekuensi sangat tinggi atau lingkungan bergetar ekstrem? [Jawaban: menambah induktansi/kapasitansi parasitik kecil dan risiko kontak longgar]. (2) Mengapa pin header pengujian I2C sebaiknya berurutan GND–VCC–SDA–SCL dengan label silkscreen? [Jawaban: mencegah salah colok dan mempercepat pemasangan probe].</p>
@@ -3359,7 +3359,7 @@
   <p>Bring-up sheet satu halaman berfungsi sebagai 'paspor kesehatan' prototipe yang menetapkan angka lulus/gagal objektif sejak pengujian pertama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> bagian 1: Tabel tegangan DC nominal tiap rel dan konsumsi arus normal saat idle vs aktif.</li><li><strong>Ukur & evaluasi:</strong> bagian 2: Daftar <em>test point</em> kritis (lokasi fisik, bentuk gelombang normal, frekuensi/amplitudo harapan).</li></ol>
+  <ol><li>Susun satu lembar PDF atau cetakan ringkas berisi diagram blok daya, peta lokasi <em>test point</em>, dan tabel tegangan normal.</li><li>Sertakan contoh tangkapan layar bentuk gelombang sehat pada <em>clock</em> serta jalur komunikasi utama.</li><li>Lampirkan prosedur pemulihan aman dan daftar nomor komponen kritis sebagai pegangan cepat saat perawatan di lapangan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Di lembar bring-up papan catu + sensor tertulis: 'TP1=+5,00±0,15 V (<em>ripple</em> &lt;50 mVpp); I_idle=45±5 mA; TP3=clock 16 MHz 5 Vpp'. Siapa pun dapat memverifikasi kesehatan papan baru dalam 3 menit tanpa bertanya ke perancang asli. Latihan: (1) Mengapa batas toleransi (misalnya ±0,15 V) perlu ditulis alih-alih angka tunggal '5 V'? [Jawaban: agar teknisi tahu batas mana yang masih normal dan mana yang gagal]. (2) Di mana lembar bring-up idealnya disimpan? [Jawaban: bersama file skematik/BOM proyek].</p>
@@ -3405,7 +3405,7 @@
   <p>Pre-flight checklist empat poin mencegah empat kecelakaan termahal dalam elektronika: salah ground bumi, salah rasio 1x/10x, probe tidak terkompensasi, dan menyalakan korsleting tanpa batas arus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> cek kategori keselamatan CAT & rating tegangan probe terhadap sirkuit uji (khususnya area &gt;30 VAC / &gt;60 VDC).</li><li><strong>Ukur & evaluasi:</strong> lakukan kompensasi probe 10x pada keluaran 1 kHz dan pastikan faktor atenuasi menu osiloskop sesuai (10x vs 10x).</li></ol>
+  <ol><li>Lakukan pengecekan visual keselamatan meja kerja, posisi tangan, serta kesesuaian peringkat kategori CAT instrumen.</li><li>Verifikasi kompensasi probe 10x pada keluaran kalibrasi osiloskop dan pastikan setelan atenuasi kanal sudah cocok.</li><li>Catat kondisi awal daya dan siapkan buku catatan/log sebelum menyalakan suplai berbatas arus.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebelum memulai sesi praktikum 2 jam, teknisi meluangkan 45 detik memverifikasi kompensasi gelombang kotak 1 kHz CH1/CH2, mengecek sakelar 10x terkunci, dan memverifikasi batas arus 200 mA pada catu daya bangku. Latihan: (1) Apa konsekuensi terburuk bila melewati cek ground referensi? [Jawaban: hubung singkat lewat earth ground BNC]. (2) Berapa lama kira-kira waktu yang dihemat dengan memeriksa kompensasi 1 kHz selama 10 detik? [Jawaban: mencegah salah diagnosis sinyal selama berjam-jam].</p>
@@ -3442,7 +3442,7 @@
   <p>Urutan berjenjang dari fisika dasar (kontinuitas & daya) menuju dinamika cepat (clock & sinyal) meminimalkan dugaan liar dan memastikan setiap temuan dibangun di atas fondasi yang terverifikasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> langkah 1 (Daya Mati): inspeksi visual, polaritas komponen, jembatan solder, uji resistansi VCC-GND.</li><li><strong>Ukur & evaluasi:</strong> langkah 2 (Daya Nyala Terbatas): ukur tegangan rel VCC/GND dan arus idle; jika drop/panas, isolasi blok.</li></ol>
+  <ol><li>Saat daya mati, periksa kontinuitas hubung singkat VCC–GND dan kondisi visual komponen/solder.</li><li>Nyalakan suplai berbatas arus, ukur seluruh rel tegangan utama dengan multimeter, lalu cek transien dengan osiloskop bila perlu.</li><li>Jika catu daya sehat, ikuti aliran sinyal secara berurutan (<em>clock</em> → RESET → input/output blok → indikator) hingga titik gagal ditemukan.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebuah prototipe counter tiba-tiba diam; mengikuti pohon keputusan, Langkah 1 lulus (tidak korsleting), Langkah 2 lulus (5,0 V, 18 mA), Langkah 3 menemukan pin RESET tertahan LOW karena kabel jumper longgar—selesai dalam 90 detik. Latihan: (1) Mengapa pemeriksaan sinyal clock tidak boleh mendahului pemeriksaan tegangan VCC? [Jawaban: osilator tidak mungkin berjalan bila catu dayanya belum sehat]. (2) Pada langkah mana metode <em>half-splitting</em> paling efektif? [Jawaban: Langkah 4 saat menelusuri rantai beberapa tahap seri].</p>
@@ -3479,7 +3479,7 @@
   <p>Rubrik keterampilan berbasis unjuk kerja menekankan bukti terukur (gelombang bersih, angka tervalidasi, dan keamanan terjaga) daripada sekadar menghafal istilah tombol osiloskop.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> level Dasar: mampu mengukur tegangan DC, memeriksa kontinuitas, menyalakan LED berresistor aman, dan mengecek rel split <em>breadboard</em>.</li><li><strong>Ukur & evaluasi:</strong> level Menengah: mampu mengompensasi probe 10x, menggunakan <em>trigger</em> edge/single-shot, membedakan mode TTL vs CMOS pada <em>logic probe</em>.</li></ol>
+  <ol><li>Susun satu skenario kerusakan buatan (seperti rel daya terputus atau <em>ground</em> longgar) tanpa memberi tahu teknisi yang dinilai.</li><li>Nilai ketepatan alur kerja berdasarkan urutan keselamatan, efisiensi isolasi blok (<em>half-splitting</em>), dan ketepatan bukti gelombang.</li><li>Catat aspek yang masih memicu tebakan tanpa bukti ukur sebagai bahan latihan ulang terfokus.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh latihan sertifikasi meja: Penguji sengaja menanam 3 gangguan pada <em>breadboard</em> (rel daya terputus, resistor LED terlalu kecil, dan input CMOS mengambang). Peserta level menengah harus menemukan dan memperbaiki ketiganya dalam 15 menit menggunakan multimeter, <em>logic probe</em>, dan osiloskop. Latihan: (1) Kemampuan apa yang membedakan pengguna osiloskop dasar dengan mahir saat melihat <em>overshoot</em>? [Jawaban: pengguna mahir langsung menguji apakah overshoot itu artefak kabel ground]. (2) Apa bukti bahwa pembacaan <em>ripple</em> sudah valid? [Jawaban: memakai AC coupling, BW limit, dan <em>ground spring</em>].</p>
@@ -3516,7 +3516,7 @@
   <p>Debug Kit yang tertata baik menghilangkan jeda waktu mencari komponen dasar ketika sedang menguji perbaikan sementara seperti resistor isolasi atau kapasitor <em>decoupling</em> tambahan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> pisahkan kotak penyimpanan jumper sehat dari jumper bermasalah/longgar (langsung buang yang putus).</li><li><strong>Ukur & evaluasi:</strong> sediakan kotak 'Debug Kit': resistor 0 Ω, 220 Ω, 1 kΩ, 10 kΩ, kapasitor 100 nF/100 µF, LED high-efficiency, dan pin header cadangan.</li></ol>
+  <ol><li>Bersihkan meja kerja dari potongan kawat tembaga dan serpihan solder yang berisiko memendekkan PCB uji.</li><li>Gantung kabel probe BNC dengan lengkungan lebar tanpa tekukan tajam di pangkal konektor.</li><li>Perbarui catatan inventaris probe, resistor uji, dan status kalibrasi instrumen setelah setiap proyek berakhir.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Menyimpan klip ground buaya dan pegas ground di kantong berlabel dalam kotak osiloskop memastikan aksesoris penting tersebut tidak hilang saat berpindah meja praktik. Latihan: (1) Apa kerugian menaruh jumper yang sudah putus kembali ke laci bersama jumper sehat? [Jawaban: menciptakan jebakan gangguan palsu pada proyek berikutnya]. (2) Sebutkan 3 nilai resistor paling sering dipakai saat debugging logika dan LED! [Jawaban: 220–330 Ω, 1 kΩ, dan 10 kΩ].</p>
@@ -3553,7 +3553,7 @@
   <p>Siklus pengembangan perangkat keras yang matang selalu berputar: Rancang PCB/Prototipe → Rakit → Debug & Verifikasi Fisik (Buku 36) → Perbaiki & Iterasi (Buku 35/37).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <ol><li><strong>Siapkan & verifikasi:</strong> keterampilan dari Buku 36 yang langsung dipakai di Buku 37: verifikasi rel daya <em>breadboard</em>, pengukuran sinyal pin Arduino, pemantauan LED status, dan pelacakan bug koneksi shield.</li><li><strong>Ukur & evaluasi:</strong> tautan balik ke Buku 35: hasil temuan <em>ringing</em>/EMI di meja uji menjadi masukan perbaikan tata letak ground plane pada revisi PCB berikutnya.</li></ol>
+  <ol><li>Kumpulkan seluruh catatan revisi skematik, <em>bodge wire</em>, serta nilai komponen hasil penalaan selama fase <em>debugging</em>.</li><li>Ubah seluruh perbaikan sementara itu ke dalam diagram dan tata letak resmi sebelum pindah ke tahap perakitan lanjut.</li><li>Lanjutkan pembelajaran merakit papan, perancangan <em>shield</em>, serta integrasi <em>breadboard</em> ke Arduino pada Buku 37.</li></ol>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Sebelum menumpuk dua shield Arduino di Buku 37, pembaca memanfaatkan teknik Buku 36 (cek tegangan rel 5 V/3,3 V, cek pin konflik dengan <em>logic probe</em>, cek noise PWM dengan probe 10x) agar prototipe langsung berfungsi bersih sejak hari pertama. Latihan: (1) Apa hubungan antara DFT (Bab 17) dengan pembuatan prototipe di Buku 37? [Jawaban: menyediakan titik sadap pin dan LED sejak merakit memudahkan debugging saat shield ditumpuk]. (2) Ke bidang mana pembaca dirujuk jika ingin mempelajari <em>in-circuit emulator</em>? [Jawaban: Bidang 02 Teknik Mesin, rumpun Sistem Tertanam dan Mikrokontroler].</p>
