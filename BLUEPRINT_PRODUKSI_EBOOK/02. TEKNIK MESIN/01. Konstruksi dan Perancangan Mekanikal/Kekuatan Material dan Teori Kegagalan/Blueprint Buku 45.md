@@ -221,7 +221,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>A: konstanta pra-eksponensial; Q (J/mol atau kJ/mol): energi aktivasi creep; R = 8,314 J/(mol.K); T (K): suhu absolut.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk tegangan tetap, rasio laju pada dua suhu berbeda: epsilon_dot_2 / epsilon_dot_1 = exp[ (Q/R) * (1/T_1 - 1/T_2) ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja memiliki Q = 280 kJ/mol (280.000 J/mol). Pada T_1 = 550 C (823,15 K) laju creep = 1,0e-6 h^-1. Jika suhu naik ke T_2 = 575 C (848,15 K), nilai (Q/R)*(1/T_1 - 1/T_2) = 1,206. Laju melonjak menjadi exp(1,206) = 3,34 kali lipat! Latihan: hitung pengali laju jika suhu turun dari 550 C ke 525 C (kunci: sekitar 0,27 kali semula).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja memiliki Q = 280 kJ/mol (280.000 J/mol). Pada T_1 = 550 C (823,15 K) laju creep = 1,0e-6 h^-1. Jika suhu naik ke T_2 = 575 C (848,15 K), nilai (Q/R)*(1/T_1 - 1/T_2) = 1,206. Laju melonjak menjadi exp(1,206) = 3,34 kali lipat! Latihan: hitung pengali laju jika suhu turun dari 550 C ke 525 C (kunci: sekitar 0,28 kali semula).</p>
   <h4>Batas Cakupan</h4><p>Nilai Q hanya konstan selama mekanisme difusi tidak berganti.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara matematis dasar fisis parameter Larson-Miller Bab 7. <strong>Sumber:</strong> Callister & Rethwisch (2020), Materials Science and Engineering: An Introduction, ed. ke-10, Bab 8 (Bagian Creep), Wiley.</p>
   </details>
@@ -408,7 +408,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>k (-): eksponen kemiringan kurva stress rupture (t_r sebanding sigma^(-k)).</p>
   <h4>Rumus &amp; prosedur</h4><p>t_r2 / t_r1 = (sigma_1 / sigma_2)^k.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja pada 600 derajat C putus dalam 1.000 jam pada 120 MPa dan dalam 10.000 jam pada 85 MPa. Nilai k = ln(10.000/1.000) / ln(120/85) = 6,68. Jika tegangan diturunkan ke 70 MPa, umur prediksi naik menjadi 10.000 * (85/70)^6,68 = 36.562 jam! Latihan: hitung t_r jika tegangan dinaikkan ke 135 MPa (kunci: sekitar 449 jam).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja pada 600 derajat C putus dalam 1.000 jam pada 120 MPa dan dalam 10.000 jam pada 85 MPa. Nilai k = ln(10.000/1.000) / ln(120/85) = 6,68. Jika tegangan diturunkan ke 70 MPa, umur prediksi naik menjadi 10.000 * (85/70)^6,68 = 36.562 jam! Latihan: hitung t_r jika tegangan dinaikkan ke 135 MPa (kunci: sekitar 455 jam).</p>
   <h4>Batas Cakupan</h4><p>Hanya valid dalam satu rentang kemiringan kurva tanpa break-in-slope.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan dasar bagi faktor keamanan waktu Bab 11. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 15 (Creep and Stress Rupture), Pearson.</p>
   </details>
@@ -611,7 +611,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>T_uji (K): suhu pengujian dipercepat di laboratorium; t_uji (jam): durasi uji lab.</p>
   <h4>Rumus &amp; prosedur</h4><p>T_uji = T_op * [ (C + log10(t_op)) / (C + log10(t_uji)) ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen bekerja 100.000 jam pada 500 C (773,15 K, C = 20) sehingga LMP = 19.329 K. Agar dapat diuji putus dalam 100 jam (log10 = 2) pada tegangan sama, suhu uji lab adalah T_uji = 19.329 / (20 + 2) = 878,6 K (605,4 derajat C!). Latihan: hitung suhu uji lab jika durasi diperpanjang menjadi 1.000 jam (kunci: 567,8 derajat C).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen bekerja 100.000 jam pada 500 C (773,15 K, C = 20) sehingga LMP = 19.329 K. Agar dapat diuji putus dalam 100 jam (log10 = 2) pada tegangan sama, suhu uji lab adalah T_uji = 19.329 / (20 + 2) = 878,6 K (605,4 derajat C!). Latihan: hitung suhu uji lab jika durasi diperpanjang menjadi 1.000 jam (kunci: 567,2 derajat C).</p>
   <h4>Batas Cakupan</h4><p>Waspadai bahwa suhu uji yang dinaikkan terlalu tinggi bisa memicu perubahan fasa logam yang tidak terjadi di suhu operasi.</p>
   <h4>Keterkaitan</h4><p>Menjadi landasan kritik batas ekstrapolasi Bab 10. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 15 (Creep and Stress Rupture), Pearson.</p>
   </details>
@@ -627,7 +627,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Rasio pengurangan umur = t_r,baru / t_r,lama = 10^[ LMP * (1/T_baru - 1/T_lama) ].</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan T dalam Kelvin untuk membandingkan waktu patah sebelum dan sesudah kenaikan suhu.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pipa dirancang LMP = 20.000 K (C = 20) beroperasi pada 527 C (800 K) -> t_r = 10^(25-20) = 100.000 jam. Akibat kerak dalam pipa, suhu logam naik menjadi 557 C (830 K) (+30 C). Umur jatuh ke 10^(20.000/830 - 20) = 12.485 jam (hilang 87,5% umur!). Latihan: hitung sisa umur bila suhu naik hanya +15 C (815 K) (kunci: sekitar 34.614 jam).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pipa dirancang LMP = 20.000 K (C = 20) beroperasi pada 527 C (800 K) -> t_r = 10^(25-20) = 100.000 jam. Akibat kerak dalam pipa, suhu logam naik menjadi 557 C (830 K) (+30 C). Umur jatuh ke 10^(20.000/830 - 20) = 12.485 jam (hilang 87,5% umur!). Latihan: hitung sisa umur bila suhu naik hanya +15 C (815 K) (kunci: sekitar 34.664 jam).</p>
   <h4>Batas Cakupan</h4><p>Perhitungan ini belum memasukkan penipisan dinding akibat oksidasi (dibahas di Bab 18).</p>
   <h4>Keterkaitan</h4><p>Menunjukkan nilai praktis nyata perhitungan LMP untuk operasi pabrik. <strong>Sumber:</strong> Callister & Rethwisch (2020), Materials Science and Engineering: An Introduction, ed. ke-10, Bab 8 (Bagian Creep), Wiley.</p>
   </details>
@@ -910,7 +910,7 @@
 <p><strong>Catatan:</strong> Menguraikan bagaimana kode internasional (ASME BPVC Section II Part D / B31.1) menurunkan tegangan izin S dari data creep.</p>
   <details>
   <summary><h3>A. Tiga Kriteria Creep pada Penetapan Tegangan Izin ASME Section II Part D</h3></summary>
-  <p><strong>Catatan:</strong> Aturan baku yang mengambil nilai paling kecil dari tiga uji jangka panjang.</p>
+  <p><strong>Catatan:</strong> Aturan baku yang mengambil nilai paling kecil dari tiga uji jangka panjang. Rujukan kode: ASME BPVC Section II Part D (2023).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menyebutkan dan menerapkan tiga kriteria penetapan S_allowable ASME.</p>
   <h4>Poin bahasan</h4><ul>
@@ -926,7 +926,7 @@
   </details>
   <details>
   <summary><h3>B. Perhitungan Tebal Dinding Minimum Pipa Uap (ASME B31.1)</h3></summary>
-  <p><strong>Catatan:</strong> Menerapkan tegangan izin creep S_allow ke rumus ketebalan pipa bertekanan tinggi.</p>
+  <p><strong>Catatan:</strong> Menerapkan tegangan izin creep S_allow ke rumus ketebalan pipa bertekanan tinggi. Rujukan kode: ASME B31.1 (2022) &amp; Section II Part D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung tebal minimum t_m pipa uap utama dan membandingkannya dengan kondisi non-creep.</p>
   <h4>Poin bahasan</h4><ul>
@@ -936,7 +936,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>P (MPa): tekanan desain; D_o (mm): diameter luar; E: efisiensi las; W: faktor reduksi las suhu tinggi (ASME B31.1); y: koefisien suhu (0,4 s.d. 0,7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan nilai W digunakan pada lasan baja P91/Cr-Mo karena zona HAZ Tipe IV dapat melemah lebih cepat pada suhu creep!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pipa uap D_o = 323,9 mm, P = 14 MPa, S = 90 MPa, E = 1,0, W = 0,85, y = 0,4, A_corr = 2 mm. Penyebut = 2*(90*1*0,85 + 14*0,4) = 164,2 MPa. Maka t_m = 14*323,9 / 164,2 + 2 = 29,6 mm. Latihan: berapa tebal bila faktor W = 1,0 (diabaikan)? (kunci: 26,4 mm, berbahaya karena kurang 3,2 mm!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pipa uap D_o = 323,9 mm, P = 14 MPa, S = 90 MPa, E = 1,0, W = 0,85, y = 0,4, A_corr = 2 mm. Penyebut = 2*(90*1*0,85 + 14*0,4) = 164,2 MPa. Maka t_m = 14*323,9 / 164,2 + 2 = 29,6 mm. Latihan: berapa tebal bila faktor W = 1,0 (diabaikan)? (kunci: 25,7 mm, berbahaya karena kurang 3,9 mm!).</p>
   <h4>Batas Cakupan</h4><p>Pemilihan jadwal pipa (Schedule 160 / XXS) tetap memperhitungkan toleransi tekuk dan korosi.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan dampak langsung faktor W pada desain pipa uap P91 (Bab 21). <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 15 (Creep and Stress Rupture), Pearson.</p>
   </details>
@@ -958,7 +958,7 @@
   </details>
   <details>
   <summary><h3>D. Faktor Reduksi Kekuatan Las (W / WSRF) dan Retak Tipe IV pada Baja 9Cr</h3></summary>
-  <p><strong>Catatan:</strong> Alasan krusial mengapa sambungan las pipa suhu tinggi hampir selalu gagal lebih dulu dibanding pelat induk.</p>
+  <p><strong>Catatan:</strong> Alasan krusial mengapa sambungan las pipa suhu tinggi hampir selalu gagal lebih dulu dibanding pelat induk. Rujukan kode: ASME B31.1 / B31.3.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan fenomena keretakan Tipe IV di zona ICHAZ dan cara mengantisipasinya.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1144,7 +1144,7 @@
   </details>
   <details>
   <summary><h3>E. Integrasi Aturan Robinson dalam Konsep Fitness-for-Service (API 579 Part 10)</h3></summary>
-  <p><strong>Catatan:</strong> Pengantar singkat bagaimana industri migas mengevaluasi ulang peralatan tua.</p>
+  <p><strong>Catatan:</strong> Pengantar singkat bagaimana industri migas mengevaluasi ulang peralatan tua. Rujukan kode: API 579-1 / ASME FFS-1 Part 10.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memahami tiga tingkat asesmen (Level 1, 2, 3) pada API 579 Part 10.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1175,7 +1175,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>sigma_0 (MPa): tegangan pra-beban awal baut; sigma(t) (MPa): sisa tegangan baut pada waktu t; E (MPa): modulus elastisitas pada suhu operasi.</p>
   <h4>Rumus &amp; prosedur</h4><p>Solusi analitis untuk hukum Norton isothermal (n > 1): sigma(t) = [ sigma_0^(1-n) + (n - 1)*E*B*t ]^( -1/(n-1) ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baut baja suhu tinggi (E = 170.000 MPa, n = 5, B = 1,0e-15 h^-1.MPa^-5) dikencangkan awal ke sigma_0 = 250 MPa. Setelah t = 10.000 jam: sigma_0^(-4) = 0,000000000256; suku 4*E*B*t = 0,000006800000. Hasil sigma(10.000) = (0,000006800256)^(-0,25) = 19,6 MPa! Latihan: hitung tegangan sisa pada t = 30.000 jam (kunci: sekitar 157,8 MPa).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baut baja suhu tinggi (E = 170.000 MPa, n = 5, B = 1,0e-19 h^-1.MPa^-5) dikencangkan awal ke sigma_0 = 250 MPa. Setelah t = 10.000 jam: sigma_0^(-4) = 2.560e-10; suku 4*E*B*t = 6.800e-10. Hasil sigma(10.000) = 180,8 MPa. Latihan: hitung tegangan sisa pada t = 30.000 jam (kunci: sekitar 144,5 MPa).</p>
   <h4>Batas Cakupan</h4><p>Model analitis di atas mengasumsikan flensa kaku sempurna (tanpa creep flensa/gasket).</p>
   <h4>Keterkaitan</h4><p>Melengkapi pemahaman baut suhu ruang Buku 43 Bab 14A. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 15 (Creep and Stress Rupture), Pearson.</p>
   </details>
@@ -1191,7 +1191,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>t_relax (jam): waktu yang dibutuhkan agar tegangan pra-beban baut turun dari sigma_0 ke sigma_min.</p>
   <h4>Rumus &amp; prosedur</h4><p>t_relax = [ sigma_min^(1-n) - sigma_0^(1-n) ] / [ (n - 1)*E*B ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menggunakan data Subbab 14A (E = 170.000 MPa, n = 5, B = 1e-15, sigma_0 = 250 MPa), jika sambungan mulai bocor pada sigma_min = 160 MPa, maka t_relax = (160^-4 - 250^-4) / (4*170.000*1e-15) = 2 jam (~0,0 tahun). Latihan: mengapa menaikkan sigma_0 terlalu tinggi tidak selalu memperpanjang t_relax secara drastis? (kunci: karena laju relaksasi awal melaju sangat cepat pangkat n).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menggunakan data Subbab 14A (E = 170.000 MPa, n = 5, B = 1,0e-19 h^-1.MPa^-5, sigma_0 = 250 MPa), jika sambungan mulai bocor pada sigma_min = 160 MPa, maka t_relax = (160^-4 - 250^-4) / (4*170.000*1,0e-19) = 18.675 jam (~2,1 tahun). Latihan: mengapa menaikkan sigma_0 terlalu tinggi tidak selalu memperpanjang t_relax secara drastis? (kunci: karena laju relaksasi awal melaju sangat cepat pangkat n).</p>
   <h4>Batas Cakupan</h4><p>Sebelum melakukan re-torquing berulang, periksa total regangan permanen baut (batas umumnya 1% hingga 2%).</p>
   <h4>Keterkaitan</h4><p>Langsung terkait dengan kebocoran gasket Bab 15. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 15 (Creep and Stress Rupture), Pearson.</p>
   </details>
@@ -1298,7 +1298,7 @@
   </details>
   <details>
   <summary><h3>D. Prosedur Pengencangan Silang dan Pengawasan Emisi Uap</h3></summary>
-  <p><strong>Catatan:</strong> Praktik pemasangan untuk mencegah kebocoran dini dan kerusakan erosi (wire drawing).</p>
+  <p><strong>Catatan:</strong> Praktik pemasangan untuk mencegah kebocoran dini dan kerusakan erosi (wire drawing). Rujukan kode: ASME PCC-1.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memahami urutan torsi bertahap (30%-60%-100%) dan bahaya kebocoran uap kecil.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1385,7 +1385,7 @@
   </details>
   <details>
   <summary><h3>D. Tabel Pembanding Transisi Rezim: Statik vs Creep pada Baja Karbon & Paduan</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali suhu potong (crossover temperature) tempat kode ASME berpindah dari batas tarik/luluh ke batas creep.</p>
+  <p><strong>Catatan:</strong> Mengenali suhu potong (crossover temperature) tempat kode ASME berpindah dari batas tarik/luluh ke batas creep. Rujukan kode: ASME BPVC Section II Part D.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu membaca suhu transisi tiap kelas baja pada standar.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1438,7 +1438,7 @@
   </details>
   <details>
   <summary><h3>B. Aturan Penjumlahan Kerusakan Linear Creep-Fatigue (ASME NH)</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan fraksi Miner D_f dengan fraksi Robinson D_c dalam satu diagram amplop.</p>
+  <p><strong>Catatan:</strong> Menggabungkan fraksi Miner D_f dengan fraksi Robinson D_c dalam satu diagram amplop. Rujukan kode: ASME BPVC Section III Division 5 (Subsection HB/NH).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menghitung pasangan koordinat (D_f, D_c) dan menilai posisinya terhadap batas amplop.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1565,7 +1565,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Scaling temperature limit: batas atas suhu agar laju oksidasi tetap dapat diterima.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa dua batas sekaligus: (1) batas kekuatan creep (LMP) dan (2) batas ketahanan oksidasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bila gas buang memiliki suhu dinding 660 C, baja P91 (batas oksidasi ~620 C) tidak boleh dipakai tanpa pelapisan karena akan cepat terkikis kerak meski beban tekanannya kecil. Solusinya adalah beralih ke baja tahan karat austenitik. Latihan: unsur apa yang menjadi kunci utama kenaikan batas oksidasi? (kunci: kromium, Cr).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bila gas buang memiliki suhu dinding 660 C, baja P91 (batas oksidasi ~620 C) tidak boleh dipakai tanpa pelapisan karena akan cepat terkikis kerak meski beban tekanannya kecil. Solusinya adalah beralih ke baja tahan karat austenitik. Latihan: unsur paduan apa yang membentuk lapisan pasif Cr2O3 sehingga menaikkan batas suhu oksidasi baja? (kunci: kromium, Cr).</p>
   <h4>Batas Cakupan</h4><p>Lingkungan sulfur atau abu vanadium dapat menurunkan batas suhu tersebut secara drastis.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan batas lingkungan ke studi kasus Bab 21. <strong>Sumber:</strong> Callister & Rethwisch (2020), Materials Science and Engineering: An Introduction, ed. ke-10, Bab 8 & 15, Wiley.</p>
   </details>
@@ -1592,7 +1592,7 @@
 <p><strong>Catatan:</strong> Menguraikan metode inspeksi praktis di lapangan untuk mendeteksi kerusakan creep sebelum komponen pecah.</p>
   <details>
   <summary><h3>A. Klasifikasi Kavitasi Creep Neubauer (Kelas A hingga D)</h3></summary>
-  <p><strong>Catatan:</strong> Skala visual standar replika metalografi untuk menilai kondisi batas butir pipa uap.</p>
+  <p><strong>Catatan:</strong> Skala visual standar replika metalografi untuk menilai kondisi batas butir pipa uap. Rujukan standar: Neubauer &amp; Wedel (1983) / pedoman replika metalografi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu memetakan tingkat kavitasi mikro ke keputusan lanjut/pantau/ganti.</p>
   <h4>Poin bahasan</h4><ul>
@@ -1641,7 +1641,7 @@
   </details>
   <details>
   <summary><h3>D. Inspeksi Ultrasonik Lanjutan (TOFD/PAUT) pada Las Tahan Panas P91</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi retak Tipe IV internal yang tak terlihat dari replika permukaan.</p>
+  <p><strong>Catatan:</strong> Mendeteksi retak Tipe IV internal yang tak terlihat dari replika permukaan. Rujukan standar: ISO 9712 / ASNT SNT-TC-1A.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa replika permukaan saja tidak cukup bagi baja P91.</p>
   <h4>Poin bahasan</h4><ul>
