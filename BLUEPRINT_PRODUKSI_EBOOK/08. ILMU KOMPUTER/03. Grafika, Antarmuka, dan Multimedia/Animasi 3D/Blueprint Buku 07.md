@@ -97,7 +97,7 @@
 <li>Lonjakan dt (frame spike) saat pindah tab atau beban GPU berat perlu dibatasi (clamping) agar tidak melompati event keyframe.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Kanal animasi (channel): lintasan data skalar terpisah untuk lokasi (X, Y, Z), rotasi (Euler/Quaternion), dan skala.</p>
+<p>Delta time (Δt): selang waktu nyata antar-frame yang dipakai untuk menjaga laju animasi independen dari frame-rate (frame-rate independence), dengan waktu ternormalisasi u ∈ [0, 1] dan batas atas Δt_max (clamping) untuk mencegah lonjakan saat jeda frame.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Pembaruan waktu memakai akumulasi t += dt, bukan penambahan tetap t += 1/60.</li>
@@ -1221,9 +1221,9 @@
 <li>Menggunakan FK untuk kaki menapak tanah menyulitkan pencegahan selip kaki (foot sliding) saat pinggul bergerak.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ruang kerja FK/IK: himpunan titik terjangkau end-effector dengan jari-jari maksimum R_max = Σ L_i dan batas minimum R_min = |L_1 - L_2|.</p>
+<p>Kriteria pemilihan FK vs IK: pemetaan mode kinematika berdasarkan apakah ujung rantai (end-effector) harus terkunci pada titik kontak lingkungan (dunia) atau bebas mengayun mengikuti busur rotasi lokal dari pangkal tulang.</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Prosedur uji ruang kerja: (1) ukur panjang L_1 dan L_2, (2) cek jarak target d = ||p_tgt - p_root||, (3) batasi d ∈ [|L_1 - L_2|, L_1 + L_2] agar tidak memicu snap/pop pada batas jangkauan.</p>
+<p>Aturan keputusan produksi: (1) pilih IK bila posisi ujung wajib menempel tetap (kaki di lantai, tangan memegang tuas/dinding, piston mekanis terikat); (2) pilih FK bila gerak didominasi ayunan busur bebas atau overlap berantai (lengan saat berjalan, ekor, antena); (3) terapkan FK/IK switch dengan matching posisi–rotasi sebelum berpindah mode.</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Sebuah adegan iklan menampilkan tangan meraih cangkir di meja, mengangkatnya, lalu mengayun santai di udara. Tahap 1 (meraih &amp; memegang cangkir diam di meja): gunakan IK agar telapak terkunci tepat di gagang walau bahu ikut condong. Tahap 2 (ayunan bebas setelah meletakkan cangkir): beralih ke FK agar bahu bergerak dalam busur mulus. Latihan: pilih FK atau IK beserta alasannya untuk (a) ekskavator menggali tanah, (b) sayap burung mengepak, dan (c) kaki menaiki tangga.</p>
 <h4>Batas Cakupan</h4>
@@ -1555,9 +1555,10 @@
 <h4>Poin bahasan</h4>
 <p>Solusi baku: perkenalkan tulang perantara netral (MCH) sehingga aliran data selalu searah dari input ke output.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Audit log konsol sistem DCC wajib diperiksa setiap kali menambah constraint baru atau driver antar-tulang.</p>
+<p>Dependency cycle (siklus ketergantungan): lintasan tertutup pada graf evaluasi rig (A → B → … → A) yang melanggar sifat graf asiklik berarah (Directed Acyclic Graph / DAG), sehingga urutan evaluasi tulang menjadi tak tentu.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
+<li>Audit log konsol sistem DCC wajib diperiksa setiap kali menambah constraint baru atau driver antar-tulang; putus siklus dengan memindahkan target ke tulang perantara atau lapisan hierarki terpisah (DAG satu arah).</li>
 <li>Dependency cycle muncul ketika tulang A membaca transformasi tulang B, sementara B bergantung kembali pada A (melalui parent atau constraint).</li>
 <li>Gejala di viewport: objek tertinggal 1 frame saat playback, bergetar, atau posisinya berubah saat timeline dihentikan lalu diperbarui.</li>
 </ul>
@@ -1770,7 +1771,7 @@
 <li>Di beberapa engine game, DQS membutuhkan shader khusus sehingga pastikan dukungan platform sebelum menetapkan standar proyek.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Dual Quaternion Linear Blending (DLB): normalisasi hasil kombinasi linier b̂ = Σ w_i q̂_i dibagi ||q_r|| untuk menjaga kekakuan transformasi.</p>
+<p>Artefak joint bulging: penggembungan volume pada sisi luar lipatan sendi tajam dalam Dual Quaternion Skinning (DQS) akibat jalur rotasi busur mempertahankan jarak radial vertex konstan dari pusat sendi, serta keterbatasan DQS murni terhadap skala tak seragam (non-uniform scale).</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Saat siku menekuk tajam (&gt; 90 derajat), DQS mempertahankan radius tetap sehingga sisi luar siku dapat menggelembung menyerupai bantal (bulging).</li>
@@ -1797,7 +1798,7 @@
 <li>Keputusan skinning wajib diuji pada perangkat sasaran sebelum puluhan aset karakter masuk tahap weight painting.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Artefak DQS: penggembungan (bulging) pada lipatan sendi besar karena jalur rotasi busur mempertahankan jarak radial vertex terhadap pusat sendi.</p>
+<p>Hybrid LBS/DQS: strategi skinning campuran v_hyb = (1 - α) v_LBS + α v_DQS berbasis bobot α ∈ [0, 1] per vertex atau per wilayah tulang, dipadukan twist bone untuk menyeimbangkan retensi volume bahu/lengan dan efisiensi runtime.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Film/Iklan (render offline): bebas memakai DQS (Preserve Volume) ditambah corrective shape key padat untuk kualitas siluet maksimal.</li>
@@ -1824,7 +1825,7 @@
 <li>Dalam shader, interpolasi akhir menggunakan DQS kemudian memutar normal dengan q_r agar pencahayaan tetap akurat.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Hybrid LBS/DQS: pencampuran v_hyb = (1 - α) v_LBS + α v_DQS berdasarkan peta faktor α ∈ [0, 1] per vertex atau per wilayah tulang.</p>
+<p>Matriks ortonormal rigid (R ∈ SO(3)): matriks rotasi 3×3 bebas shear dengan determinan det(R) = +1 dan RᵀR = I, sebagai prasyarat sah untuk konversi pasangan (R, t) ke dual quaternion unit (q_r, q_d) dengan q_d = ½ t q_r.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Urutan konversi aman: (1) pastikan skala seragam atau pisahkan skala ke pass terpisah, (2) konversi rotasi 3x3 ke quaternion unit, (3) bangun q_d = 0,5 * t * q_r.</li>
@@ -2119,7 +2120,7 @@
 <h4>Poin bahasan</h4>
 <p>Setelah baking selesai, salin berkas kerja asli terlebih dahulu lalu nonaktifkan/hapus constraint pada versi ekspor (atau ekspor 'Deform Bones Only').</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pastikan rentang baking tepat mencakup frame awal–akhir klip dan aktifkan Visual Keying agar transformasi dunia tersimpan akurat.</p>
+<p>Baking (visual keying): proses mengevaluasi dan merekam transformasi lokal/dunia akhir setiap tulang deformasi (DEF) per frame menjadi keyframe statis, sehingga animasi bebas dari ketergantungan constraint, IK, atau driver spesifik DCC.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Engine game dan format pertukaran (glTF/FBX) tidak menjalankan constraint IK, Damped Track, Child Of, atau driver spesifik DCC.</li>
@@ -2143,7 +2144,7 @@
 <h4>Poin bahasan</h4>
 <p>Format .glb mengemas JSON, buffer biner, dan tekstur ke satu berkas ringkas siap muat web/mobile.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Pilih mode sampler LINEAR untuk hasil baking rapat 30/60 FPS, STEP untuk klip patah/UI, atau CUBICSPLINE untuk keyframe sparse dengan tangen Hermite.</p>
+<p>Sampler animasi glTF 2.0: pasangan array timestamp masukan (input) dan nilai kanal keluaran (output) yang dipadukan dengan mode interpolasi (LINEAR, STEP, atau CUBICSPLINE), serta skin berupa daftar node joint dan inverseBindMatrices.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>glTF 2.0 memakai sumbu +Y atas, satuan meter, dan mendukung animasi kanal translation (vec3), rotation (vec4 quaternion), scale (vec3), dan weights (morph).</li>
@@ -2171,7 +2172,7 @@
 <li>Atur Simplify factor kecil (misalnya 0,0) jika ingin menjaga presisi kontak kaki yang ketat, atau 0,5–1,0 untuk memangkas keyframe redundan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Banyak engine memakai FBX sebagai format pertukaran lintas-DCC (Blender -&gt; Maya/MotionBuilder/Unreal/Unity).</p>
+<p>Leaf bones dan konvensi sumbu FBX: tulang ujung tambahan (leaf bone) yang disisipkan eksportir untuk menandai panjang tulang terakhir, serta pemetaan vektor sumbu depan/atas (mis. +Y up vs +Z up) dan faktor skala satuan saat bertukar aset lintas-DCC.</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Prosedur ekspor FBX: (1) bake semua constraint ke keyframe lokal, (2) atur skala 1,0 &amp; sumbu depan/atas target engine, (3) matikan Add Leaf Bones bila tidak diperlukan, (4) verifikasi ulang file hasil impor.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2192,7 +2193,7 @@
 <h4>Poin bahasan</h4>
 <p>Menyalin pengaturan game ke film membuat deformasi tampak kasar; menyalin pengaturan film ke game menghancurkan performa GPU.</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Film/serial mengutamakan kualitas siluet dan kemudahan revisi animator (24 FPS, DQS + corrective shape key padat, rig kontrol kaya, format Alembic/USD bila perlu).</p>
+<p>Profil pipeline produksi: spesifikasi target teknis (laju frame, anggaran jumlah tulang, metode skinning, serta format ekspor) yang membedakan kebutuhan game real-time, film/serial offline, dan iklan produk presisi tinggi.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Game real-time menuntut frame-rate stabil (30/60/120 FPS), batas tulang ketat (sering 30–120 tulang), LBS/twist bone, siklus loop bersih, dan ukuran file terkompresi.</li>
@@ -2216,7 +2217,7 @@
 <h4>Poin bahasan</h4>
 <p>Catat checksum, FPS, jumlah tulang, dan daftar klip dalam lembar serah terima aset (asset manifest).</p>
 <h4>Definisi &amp; notasi</h4>
-<p>Periksa lima parameter: (1) skala dan orientasi sumbu atas, (2) jumlah tulang tepat sesuai target DEF, (3) panjang frame dan FPS sama, (4) posisi kontak lantai bebas selip, (5) tidak ada vertex tertarik ke (0,0,0).</p>
+<p>Verifikasi round-trip (re-import test): pengujian impor ulang berkas hasil ekspor (glTF/FBX) ke proyek kosong untuk memastikan lima parameter—skala/sumbu, jumlah tulang DEF, panjang frame/FPS, kontak lantai bebas selip, dan integritas bobot vertex—identik dengan adegan sumber.</p>
 <h4>Rumus &amp; prosedur</h4>
 <ul>
 <li>Re-import test selalu dilakukan di berkas kosong baru agar referensi material, constraint, atau cache lama tidak menutupi error.</li>
