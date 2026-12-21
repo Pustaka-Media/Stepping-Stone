@@ -25,14 +25,14 @@
 
 <details>
 <summary><h2>Bab 1: Gagasan jalan acak</h2></summary>
-<p><strong>Catatan:</strong> Bab 1 memperkenalkan jalan acak diskret satu dimensi S_n = S_0 + X_1 + .. + X_n sebagai penjumlahan langkah acak saling bebas bernilai +1 atau -1.</p>
+<p><strong>Catatan:</strong> Bab 1 memperkenalkan jalan acak diskret satu dimensi S_n = S_0 + X_1 + ... + X_n sebagai penjumlahan langkah acak saling bebas bernilai +1 atau -1.</p>
 <details>
 <summary><h3>A. Langkah naik atau turun</h3></summary>
 <p><strong>Catatan:</strong> Memahami definisi langkah Bernoulli tergeser X_i in {+1, -1} dengan P(X_i = +1) = p dan P(X_i = -1) = q = 1 - p.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menuliskan posisi S_n dari urutan langkah X_1 sampai X_n dan memeriksa syarat p + q = 1.</p>
 <h4>Poin bahasan</h4><p>S_n = S_0 + sum_{i=1}^n X_i; X_i i.i.d. dengan P(+1) = p, P(-1) = q = 1 - p.</p>
-<h4>Definisi &amp; notasi</h4><p>Jalan acak bersifat tak bermemori: langkah berikutnya X_{n+1} tidak bergantung pada lintasan masa lalu S_0, .., S_n.</p>
+<h4>Definisi &amp; notasi</h4><p>Jalan acak bersifat tak bermemori: langkah berikutnya X_{n+1} tidak bergantung pada lintasan masa lalu S_0, ..., S_n.</p>
 <h4>Rumus &amp; prosedur</h4><p>Langkah: (1) catat titik awal S_0; (2) tentukan p dan q = 1 - p; (3) jumlahkan k langkah naik (+1) dan (n - k) langkah turun (-1).</p>
 <h4>Contoh &amp; latihan</h4><p>Mulai dari S_0 = 0 dengan urutan langkah (+1, +1, -1, +1, -1): posisi berturut-turut adalah S_1 = 1, S_2 = 2, S_3 = 1, S_4 = 2, S_5 = 1. Terdapat k = 3 naik dan 2 turun, sehingga S_5 = 3 - 2 = 1. Latihan: Jika S_0 = 5 dan dalam 6 langkah terjadi 2 langkah naik dan 4 turun, berapa S_6? Kunci: 5 + (2 - 4) = 3.</p>
 <h4>Batas Cakupan</h4><p>Konstruksi dasar jalan acak 1D.</p>
@@ -70,7 +70,7 @@
 <p><strong>Catatan:</strong> Menyimpulkan dua ciri inti jalan acak sederhana: (1) Markovian (hanya bergantung S_n kini); (2) paritas berganti di tiap langkah (periodik berperiode 2).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca memahami alasan jalan acak tanpa batas tidak pernah berperiode 1.</p>
-<h4>Poin bahasan</h4><p>P(S_{n+1} = j | S_0, .., S_n) = P(S_{n+1} = j | S_n).</p>
+<h4>Poin bahasan</h4><p>P(S_{n+1} = j | S_0, ..., S_n) = P(S_{n+1} = j | S_n).</p>
 <h4>Definisi &amp; notasi</h4><p>Sifat paritas mengakibatkan setiap titik hanya dapat dikunjungi kembali pada jumlah langkah genap.</p>
 <h4>Rumus &amp; prosedur</h4><p>Rangkum sifat domain, paritas, dan independensi langkah dalam tiga poin singkat.</p>
 <h4>Contoh &amp; latihan</h4><p>Posisi S_n bergerak melompat di atas bilangan bulat Z: setiap langkah naik (+1) atau turun (-1) tanpa pilihan diam. Latihan: Jika ditambahkan pilihan 'diam di tempat' dengan peluang r &gt; 0, apakah sifat paritas tetap berlaku? Kunci: Tidak, karena langkah diam tidak mengubah paritas sehingga periode menjadi 1.</p>
@@ -95,7 +95,7 @@
 <summary><h3>F. Memeriksa peluang serapan</h3></summary>
 <p><strong>Catatan:</strong> Memperkenalkan konsep awal batas penghalang (0 dan N) di mana proses berhenti begitu mencapai salah satu ujung.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca memahami perbedaan jalan acak bebas (domain Z) dari jalan acak terbatas (domain {0, 1, .., N}).</p>
+<h4>Tujuan</h4><p>Pembaca memahami perbedaan jalan acak bebas (domain Z) dari jalan acak terbatas (domain {0, 1, ..., N}).</p>
 <h4>Poin bahasan</h4><p>Batas bawah i = 0 (bangkrut/kalah) dan batas atas i = N (menang).</p>
 <h4>Definisi &amp; notasi</h4><p>Di dalam selang 1 &lt;= i &lt;= N - 1, jalan acak bergerak bebas; begitu menyentuh 0 atau N, lintasan berakhir.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tandai titik henti pertama T = min{n &gt;= 0 : S_n = 0 atau S_n = N}.</p>
@@ -116,7 +116,7 @@
 <h4>Tujuan</h4><p>Pembaca mampu menggunakan baris ke-6 segitiga Pascal untuk menyusun distribusi lengkap S_6.</p>
 <h4>Poin bahasan</h4><p>P(S_6 = 2k - 6) = C(6, k) / 2^6 = C(6, k) / 64.</p>
 <h4>Definisi &amp; notasi</h4><p>Total seluruh koefisien binomial baris ke-6 selalu sama dengan 2^6 = 64.</p>
-<h4>Rumus &amp; prosedur</h4><p>Tulis koefisien C(6, 0.6) = [1, 6, 15, 20, 15, 6, 1], lalu bagi 64.</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis koefisien C(6, k) untuk k = 0, 1, ..., 6 = [1, 6, 15, 20, 15, 6, 1], lalu bagi 64.</p>
 <h4>Contoh &amp; latihan</h4><p>S_6 = -6 (1/64), -4 (6/64), -2 (15/64), 0 (20/64 = 0,3125), +2 (15/64), +4 (6/64), +6 (1/64). Posisi paling mungkin adalah kembali ke 0 (31,25%), namun peluang berada jauh di |S_6| &gt;= 4 tetap 14/64 = 21,9%. Latihan: Berapa peluang |S_6| &lt;= 2? Kunci: (15 + 20 + 15) / 64 = 50/64 = 0,78125.</p>
 <h4>Batas Cakupan</h4><p>Distribusi penuh jalan acak simetris n = 6.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 2 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 4.5.</p>
@@ -130,7 +130,7 @@
 <h4>Poin bahasan</h4><p>P(S_n = x) = P(S_n = -x) untuk S_0 = 0.</p>
 <h4>Definisi &amp; notasi</h4><p>Karena setiap lintasan ke +x memiliki cermin unik ke -x berpeluang sama, distribusi selalu seimbang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Pasangkan suku +2 dan -2, +4 dan -4, +6 dan -6 lalu periksa jumlah peluang negatif = peluang positif.</p>
-<h4>Contoh &amp; latihan</h4><p>Pada n = 6: P(S_6 &gt; 0) = (15+6+1)/64 = 22/64; P(S_6 &lt; 0) = 22/64; P(S_6 = 0) = 20/64. Total = 64/64 = 1 (tepat.). Latihan: Berapa P(S_n &gt; 0) secara umum untuk n = 5 (ganjil) dari S_0 = 0? Kunci: Karena P(S_5 = 0) = 0, tepat setengah yaitu 0,50.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada n = 6: P(S_6 &gt; 0) = (15+6+1)/64 = 22/64; P(S_6 &lt; 0) = 22/64; P(S_6 = 0) = 20/64. Total = 64/64 = 1 (tepat). Latihan: Berapa P(S_n &gt; 0) secara umum untuk n = 5 (ganjil) dari S_0 = 0? Kunci: Karena P(S_5 = 0) = 0, tepat setengah yaitu 0,50.</p>
 <h4>Batas Cakupan</h4><p>Uji simetri distribusi jalan acak adil.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Norris (1997), Ch. 1.1.</p>
 <h4>Kesalahan umum</h4><p>Mengira P(S_n &gt; 0) = 0,50 juga berlaku untuk n genap (lupa mengurangi P(S_n = 0).).</p>
@@ -200,7 +200,7 @@
 <h4>Poin bahasan</h4><p>sum_{k=0}^5 C(5, k) (0,7)^k (0,3)^{5-k} = (0,7 + 0,3)^5 = 1.</p>
 <h4>Definisi &amp; notasi</h4><p>Nilai harapan K = n p = 3,5 sehingga k = 3 dan k = 4 (S_5 = +1 dan +3) mendominasi peluang.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung sisa k = 0, 1, 2 lalu jumlahkan dengan hasil Subbab A.</p>
-<h4>Contoh &amp; latihan</h4><p>k=0: 0,00243; k=1: 0,02835; k=2: 0,13230. Jumlah k=0.2 adalah 0,16308. Ditambah k=3 (0,30870) dan k=4.5 (0,52822) = 1,00000 (eksak.). Latihan: Posisi x mana yang memiliki peluang terbesar pada n = 5, p = 0,7? Kunci: x = +3 (k = 4, peluang 0,36015).</p>
+<h4>Contoh &amp; latihan</h4><p>k=0: 0,00243; k=1: 0,02835; k=2: 0,13230. Jumlah k = 0, 1, 2 adalah 0,16308. Ditambah k = 3 (0,30870) dan k = 4, 5 (0,52822) = 1,00000 (eksak). Latihan: Posisi x mana yang memiliki peluang terbesar pada n = 5, p = 0,7? Kunci: x = +3 (k = 4, peluang 0,36015).</p>
 <h4>Batas Cakupan</h4><p>Uji total peluang Binomial pada n = 5.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Menukar pangkat p dan q sehingga peluang tertinggi jatuh di nilai negatif.</p>
@@ -270,7 +270,7 @@
 <h4>Poin bahasan</h4><p>f(p) = 4 p (1 - p) maksimum di p = 0,5 dengan nilai 1.</p>
 <h4>Definisi &amp; notasi</h4><p>Makin condong peluang p ke 0 atau 1, makin pasti arah langkah dan makin kecil variannya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Bandingkan Var(X_i) untuk p = 0,5; 0,8; dan 0,99.</p>
-<h4>Contoh &amp; latihan</h4><p>p=0,5: Var = 1,00. p=0,8: Var = 4(0,16) = 0,64. p=0,99: Var = 4(0,0099) = 0,0396. Saat p = 1, Var = 0 (deterministik.). Latihan: Jika p = 0,2, sama dengan nilai p berapa variannya? Kunci: p = 0,8 (simetri 4pq.).</p>
+<h4>Contoh &amp; latihan</h4><p>p=0,5: Var = 1,00. p=0,8: Var = 4(0,16) = 0,64. p=0,99: Var = 4(0,0099) = 0,0396. Saat p = 1, Var = 0 (deterministik). Latihan: Jika p = 0,2, sama dengan nilai p berapa variannya? Kunci: p = 0,8 (simetri 4pq.).</p>
 <h4>Batas Cakupan</h4><p>Uji maksimum fungsi varians 4pq.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Mengira varians terbesar terjadi saat p = 1.</p>
@@ -349,7 +349,7 @@
 <summary><h3>B. Memeriksa hasil</h3></summary>
 <p><strong>Catatan:</strong> Memverifikasi sifat transien vs rekuren menggunakan jumlah deret peluang P(S_{2m} = 0) = C(2m, m) (pq)^m.</p>
 <p><strong>Brief:</strong></p>
-<h4>Tujuan</h4><p>Pembaca memahami bahwa karena 4pq &lt; 1 untuk p != 0,5, deret jumlah kunjungan ke 0 berhingga (transien.).</p>
+<h4>Tujuan</h4><p>Pembaca memahami bahwa karena 4pq &lt; 1 untuk p != 0,5, deret jumlah kunjungan ke 0 berhingga (transien).</p>
 <h4>Poin bahasan</h4><p>E[banyak kunjungan ke 0] = sum_{m=0}^inf P(S_{2m} = 0) = 1 / |p - q|.</p>
 <h4>Definisi &amp; notasi</h4><p>Hubungan umum rantai Markov: E[kunjungan termasuk t=0] = 1 / (1 - f_0).</p>
 <h4>Rumus &amp; prosedur</h4><p>Cocokkan 1 / (1 - f_0) dengan 1 / |p - q| untuk p = 0,6.</p>
@@ -423,7 +423,7 @@
 <h4>Poin bahasan</h4><p>Uji N = 3, p = 0,6, q = 0,4 -&gt; r = q/p = 2/3.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada N = 3, hanya ada dua persamaan linier (u_1 dan u_2) sehingga sangat cepat dicek langsung.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung u_1 dan u_2 dengan rumus, lalu uji u_1 == 0,6 u_2 + 0,4(1).</p>
-<h4>Contoh &amp; latihan</h4><p>r^3 = 8/27; penyebut = 8/27 - 1 = -19/27. u_1 = (8/27 - 2/3)/(-19/27) = (-10/27)/(-19/27) = 10/19. u_2 = (8/27 - 4/9)/(-19/27) = 4/19. Verifikasi: 0,6(4/19) + 0,4(1) = 2,4/19 + 7,6/19 = 10/19 = u_1 (eksak.). Latihan: Cek juga persamaan untuk u_2. Kunci: 0,6(0) + 0,4(10/19) = 4/19 = u_2 (cocok.).</p>
+<h4>Contoh &amp; latihan</h4><p>r^3 = 8/27; penyebut = 8/27 - 1 = -19/27. u_1 = (8/27 - 2/3)/(-19/27) = (-10/27)/(-19/27) = 10/19. u_2 = (8/27 - 4/9)/(-19/27) = 4/19. Verifikasi: 0,6(4/19) + 0,4(1) = 2,4/19 + 7,6/19 = 10/19 = u_1 (eksak). Latihan: Cek juga persamaan untuk u_2. Kunci: 0,6(0) + 0,4(10/19) = 4/19 = u_2 (cocok).</p>
 <h4>Batas Cakupan</h4><p>Uji substitusi balik persamaan beda.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Memakai r = p / q alih-alih q / p pada rumus bangkrut u_i.</p>
@@ -575,8 +575,8 @@
 <h4>Tujuan</h4><p>Pembaca memastikan m_1, m_2, m_3 memenuhi syarat m_i = 1 + 0,5 m_{i+1} + 0,5 m_{i-1}.</p>
 <h4>Poin bahasan</h4><p>N = 4: m_0 = 0, m_1 = 3, m_2 = 4, m_3 = 3, m_4 = 0.</p>
 <h4>Definisi &amp; notasi</h4><p>Nilai maksimum waktu serapan selalu tercapai tepat di titik tengah i = N/2.</p>
-<h4>Rumus &amp; prosedur</h4><p>Substitusikan m_0.m_4 ke persamaan beda untuk i = 1 dan i = 2.</p>
-<h4>Contoh &amp; latihan</h4><p>i = 1: 1 + 0,5(4) + 0,5(0) = 1 + 2 = 3 = m_1 (cocok.). i = 2: 1 + 0,5(3) + 0,5(3) = 1 + 3 = 4 = m_2 (cocok.). Latihan: Berapa lama rata-rata maksimum pada N = 20 (p = 0,5)? Kunci: m_10 = 10 x 10 = 100 putaran.</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusikan m_0 sampai m_4 ke persamaan beda untuk i = 1 dan i = 2.</p>
+<h4>Contoh &amp; latihan</h4><p>i = 1: 1 + 0,5(4) + 0,5(0) = 1 + 2 = 3 = m_1 (cocok). i = 2: 1 + 0,5(3) + 0,5(3) = 1 + 3 = 4 = m_2 (cocok). Latihan: Berapa lama rata-rata maksimum pada N = 20 (p = 0,5)? Kunci: m_10 = 10 x 10 = 100 putaran.</p>
 <h4>Batas Cakupan</h4><p>Uji balik persamaan beda m_i.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Menyangka waktu serapan tumbuh linier terhadap N pada permainan adil (padahal kuadratik N^2/4.).</p>
@@ -615,7 +615,7 @@
 <h4>Poin bahasan</h4><p>Batas bawah mutlak: m_i &gt;= min(i, N - i).</p>
 <h4>Definisi &amp; notasi</h4><p>Tidak mungkin waktu serapan rata-rata lebih singkat dari jumlah langkah minimum menuju batas terdekat.</p>
 <h4>Rumus &amp; prosedur</h4><p>Cek apakah m_5 = 23,17 &gt;= min(5, 5) = 5.</p>
-<h4>Contoh &amp; latihan</h4><p>Seluruh angka di Subbab D (6,25; 23,11; 25,00) &gt;= 5 -&gt; seluruhnya sah secara fisik. Latihan: Bila seorang siswa mendapat m_3 = 2 pada N = 10, mengapa jawabannya pasti salah? Kunci: Karena dari i = 3 dibutuhkan minimal 3 langkah untuk mencapai 0 dan 7 langkah untuk mencapai 10.</p>
+<h4>Contoh &amp; latihan</h4><p>Seluruh angka di Subbab D (6,25; 23,17; 25,00) &gt;= 5 -&gt; seluruhnya sah secara fisik. Latihan: Bila seorang siswa mendapat m_3 = 2 pada N = 10, mengapa jawabannya pasti salah? Kunci: Karena dari i = 3 dibutuhkan minimal 3 langkah untuk mencapai 0 dan 7 langkah untuk mencapai 10.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 8 menuju jalan acak dengan batas menyerap di Bab 9.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 8 menuju analisis formal rantai Markov berbatas menyerap di Bab 9. Sumber: Norris (1997), Ch. 1.3.</p>
 <h4>Kesalahan umum</h4><p>Tidak memverifikasi batas bawah fisik m_i &gt;= min(i, N - i).</p>
@@ -624,7 +624,7 @@
 
 <details>
 <summary><h2>Bab 9: Jalan acak dengan batas menyerap</h2></summary>
-<p><strong>Catatan:</strong> Bab 9 memandang jalan acak pada {0, 1, .., N} sebagai rantai Markov menyerap lengkap dengan matriks transisi P dan bentuk kanonik (Q, R).</p>
+<p><strong>Catatan:</strong> Bab 9 memandang jalan acak pada {0, 1, ..., N} sebagai rantai Markov menyerap lengkap dengan matriks transisi P dan bentuk kanonik (Q, R).</p>
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
 <p><strong>Catatan:</strong> Menuliskan matriks transisi P untuk N = 3 (status {0, 1, 2, 3}) dengan 0 dan 3 menyerap (P_{00} = P_{33} = 1).</p>
@@ -646,7 +646,7 @@
 <h4>Poin bahasan</h4><p>B = (I - Q)^{-1} R; m = (I - Q)^{-1} [1, 1]^T.</p>
 <h4>Definisi &amp; notasi</h4><p>Elemen M_{ij} menyatakan rata-rata banyaknya kunjungan ke status transien j sebelum terserap bila mulai dari i.</p>
 <h4>Rumus &amp; prosedur</h4><p>Kalikan matriks M dari Subbab A dengan R dan dengan vektor [1, 1]^T.</p>
-<h4>Contoh &amp; latihan</h4><p>B = (1/0,76) [[0,4; 0,36], [0,16; 0,60]] = [[10/19; 9/19], [4/19; 15/19]] (EXACT MATCH dengan Bab 6B: u_1 = 10/19, u_2 = 4/19.). Waktu serapan: m_1 = (1 + 0,6)/0,76 = 1,6/0,76 = 40/19 ≈ 2,11; m_2 = 1,4/0,76 = 35/19 ≈ 1,84. Latihan: Cek m_1 dengan rumus Wald Bab 8C (N P_1 - 1)/(p - q). Kunci: (3(9/19) - 1)/0,2 = (8/19)/0,2 = 40/19 (identik.).</p>
+<h4>Contoh &amp; latihan</h4><p>B = (1/0,76) [[0,4; 0,36], [0,16; 0,60]] = [[10/19; 9/19], [4/19; 15/19]] (EXACT MATCH dengan Bab 6B: u_1 = 10/19, u_2 = 4/19.). Waktu serapan: m_1 = (1 + 0,6)/0,76 = 1,6/0,76 = 40/19 ≈ 2,11; m_2 = 1,4/0,76 = 35/19 ≈ 1,84. Latihan: Cek m_1 dengan rumus Wald Bab 8C (N P_1 - 1)/(p - q). Kunci: (3(9/19) - 1)/0,2 = (8/19)/0,2 = 40/19 (identik).</p>
 <h4>Batas Cakupan</h4><p>Audit silang matriks fundamental vs rumus tertutup.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju kesimpulan di Subbab C. Sumber: Ross (2023), Ch. 4.6.</p>
 <h4>Kesalahan umum</h4><p>Salah tanda saat membalik matriks 2x2 [[1, -p], [-q, 1]].</p>
@@ -694,7 +694,7 @@
 
 <details>
 <summary><h2>Bab 10: Jalan acak dengan batas memantul</h2></summary>
-<p><strong>Catatan:</strong> Bab 10 menganalisis jalan acak pada {0, 1, .., N} ketika satu atau kedua batas bersifat memantul (reflecting barrier), sehingga rantai menjadi tak tereduksi dan memiliki distribusi stasioner pi.</p>
+<p><strong>Catatan:</strong> Bab 10 menganalisis jalan acak pada {0, 1, ..., N} ketika satu atau kedua batas bersifat memantul (reflecting barrier), sehingga rantai menjadi tak tereduksi dan memiliki distribusi stasioner pi.</p>
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
 <p><strong>Catatan:</strong> Menyusun matriks transisi dan distribusi stasioner pi untuk jalan acak dengan dua batas memantul: di 0 pasti ke 1, di N pasti ke N - 1.</p>
@@ -703,7 +703,7 @@
 <h4>Poin bahasan</h4><p>pi_{i+1} = (p / q) pi_i untuk 0 &lt;= i &lt;= N - 1 (untuk batas pantul murni: P_{01} = 1, P_{N,N-1} = 1).</p>
 <h4>Definisi &amp; notasi</h4><p>Berbeda dengan batas menyerap, pada batas memantul tidak ada status akhir sehingga proses terus bergerak selamanya.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tulis semua pi_i dalam kelipatan pi_0 lalu normalkan agar jumlah total = 1.</p>
-<h4>Contoh &amp; latihan</h4><p>Untuk N = 2, p = 0,6, q = 0,4 (status {0, 1, 2}): dari 0 ke 1 (peluang 1), dari 2 ke 1 (peluang 1), dari 1 ke 2 (0,6) dan ke 0 (0,4). Keseimbangan: pi_0(1) = pi_1(0,4) -&gt; pi_0 = 0,4 pi_1; pi_2(1) = pi_1(0,6) -&gt; pi_2 = 0,6 pi_1. Jumlah: (0,4 + 1 + 0,6) pi_1 = 2 pi_1 = 1 -&gt; pi = [0,20; 0,50; 0,30]. Latihan: Cek apakah pi * P = pi. Kunci: Kolom 0: 0,50(0,4)=0,20; Kolom 1: 0,20(1)+0,30(1)=0,50; Kolom 2: 0,50(0,6)=0,30 (eksak.).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk N = 2, p = 0,6, q = 0,4 (status {0, 1, 2}): dari 0 ke 1 (peluang 1), dari 2 ke 1 (peluang 1), dari 1 ke 2 (0,6) dan ke 0 (0,4). Keseimbangan: pi_0(1) = pi_1(0,4) -&gt; pi_0 = 0,4 pi_1; pi_2(1) = pi_1(0,6) -&gt; pi_2 = 0,6 pi_1. Jumlah: (0,4 + 1 + 0,6) pi_1 = 2 pi_1 = 1 -&gt; pi = [0,20; 0,50; 0,30]. Latihan: Cek apakah pi * P = pi. Kunci: Kolom 0: 0,50(0,4)=0,20; Kolom 1: 0,20(1)+0,30(1)=0,50; Kolom 2: 0,50(0,6)=0,30 (eksak).</p>
 <h4>Batas Cakupan</h4><p>Keseimbangan rinci pada dua batas memantul.</p>
 <h4>Keterkaitan</h4><p>Membuka Bab 10 menuju pemeriksaan hasil di Subbab B. Sumber: Ross (2023), Ch. 4.8.</p>
 <h4>Kesalahan umum</h4><p>Lupa memperhitungkan P_{01} = 1 dan P_{N,N-1} = 1 (mengira tetap p dan q).</p>
@@ -713,7 +713,7 @@
 <p><strong>Catatan:</strong> Memverifikasi sifat batas pantul sebagian (di 0 tetap di 0 dengan peluang q, naik ke 1 dengan peluang p).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca membedakan pantul murni (P_{01} = 1) dari pantul tertahan (P_{00} = q, P_{01} = p).</p>
-<h4>Poin bahasan</h4><p>Pada pantul tertahan: pi_{i+1} = (p/q) pi_i berlaku seragam untuk SEMUA i = 0, .., N - 1.</p>
+<h4>Poin bahasan</h4><p>Pada pantul tertahan: pi_{i+1} = (p/q) pi_i berlaku seragam untuk SEMUA i = 0, ..., N - 1.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada pantul tertahan, distribusi stasioner menjadi deret geometri bersih pi_i = pi_0 (p/q)^i.</p>
 <h4>Rumus &amp; prosedur</h4><p>Uji N = 2, p = 0,6, q = 0,4 (p/q = 1,5) dengan pantul tertahan.</p>
 <h4>Contoh &amp; latihan</h4><p>Kelipatan: [1; 1,5; 2,25]. Jumlah = 4,75 = 19/4. Maka pi = [4/19; 6/19; 9/19] ≈ [0,211; 0,316; 0,474]. Latihan: Bandingkan pi_1 pantul murni (0,500) vs pantul tertahan (0,316). Kunci: Lebih kecil pada pantul tertahan karena proses bisa diam di 0 dan 2.</p>
@@ -736,13 +736,13 @@
 </details>
 <details>
 <summary><h3>D. Mencatat hasil</h3></summary>
-<p><strong>Catatan:</strong> Mencatat perbandingan ketiga jenis kondisi batas pada {0, 1, .., N}: dua menyerap, dua memantul, dan campuran.</p>
+<p><strong>Catatan:</strong> Mencatat perbandingan ketiga jenis kondisi batas pada {0, 1, ..., N}: dua menyerap, dua memantul, dan campuran.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca dapat langsung membedakan apakah pertanyaan yang tepat adalah u_i/m_i atau pi.</p>
 <h4>Poin bahasan</h4><p>Dua menyerap -&gt; u_i &amp; m_i. Dua memantul -&gt; distribusi stasioner pi. Campuran -&gt; pasti serap di 0, hitung m_i.</p>
-<h4>Definisi &amp; notasi</h4><p>Konfirmasi bahwa distribusi stasioner pada pantul murni simetris (p = 0,5) adalah [1/(2N), 1/N, .., 1/N, 1/(2N)].</p>
+<h4>Definisi &amp; notasi</h4><p>Konfirmasi bahwa distribusi stasioner pada pantul murni simetris (p = 0,5) adalah [1/(2N), 1/N, ..., 1/N, 1/(2N)].</p>
 <h4>Rumus &amp; prosedur</h4><p>Verifikasi jumlah pi pada N = 3, p = 0,5 (pantul murni).</p>
-<h4>Contoh &amp; latihan</h4><p>pi = [1/6, 1/3, 1/3, 1/6]; jumlah = 1/6 + 2/6 + 2/6 + 1/6 = 1 (tepat.). Latihan: Mengapa status ujung 0 dan N hanya mendapat bobot setengah status dalam? Kunci: Karena dari ujung hanya ada satu jalan masuk (dari tetangga), bukan dua.</p>
+<h4>Contoh &amp; latihan</h4><p>pi = [1/6, 1/3, 1/3, 1/6]; jumlah = 1/6 + 2/6 + 2/6 + 1/6 = 1 (tepat). Latihan: Mengapa status ujung 0 dan N hanya mendapat bobot setengah status dalam? Kunci: Karena dari ujung hanya ada satu jalan masuk (dari tetangga), bukan dua.</p>
 <h4>Batas Cakupan</h4><p>Tabel perbandingan tiga jenis batas jalan acak.</p>
 <h4>Keterkaitan</h4><p>Menyiapkan latihan melangkah acak di Subbab E. Sumber: Ross (2023), Ch. 4.8.</p>
 <h4>Kesalahan umum</h4><p>Menjawab pi seragam [1/4, 1/4, 1/4, 1/4] untuk pantul murni p = 0,5.</p>
@@ -822,7 +822,7 @@
 <p><strong>Catatan:</strong> Mencatat ringkasan ekspansi tiga suku pertama F(s) = 1 - sqrt(1 - 4pqs^2) untuk p = q = 0,5.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca memverifikasi koefisien s^2, s^4, s^6 tepat sama dengan Bab 5D.</p>
-<h4>Poin bahasan</h4><p>1 - sqrt(1 - u) = (1/2) u + (1/8) u^2 + (1/16) u^3 + .. dengan u = 4 p q s^2.</p>
+<h4>Poin bahasan</h4><p>1 - sqrt(1 - u) = (1/2) u + (1/8) u^2 + (1/16) u^3 + ... dengan u = 4 p q s^2.</p>
 <h4>Definisi &amp; notasi</h4><p>Pada p = q = 0,5, u = s^2 sehingga koefisien langsung terbaca sebagai 1/2, 1/8, 1/16.</p>
 <h4>Rumus &amp; prosedur</h4><p>Cocokkan tiga koefisien pertama dengan hasil Bab 5D.</p>
 <h4>Contoh &amp; latihan</h4><p>P(T_0=2) = 1/2; P(T_0=4) = 1/8; P(T_0=6) = 1/16 (IDENTIK 100% dengan Bab 5D.). Latihan: Berapa P(T_0 = 2) bila p = 0,6, q = 0,4? Kunci: (1/2)(4*0,6*0,4) = 2pq = 0,48 (cocok: (+1,-1) atau (-1,+1).).</p>
@@ -962,7 +962,7 @@
 <p><strong>Catatan:</strong> Membahas pembuktian total seluruh peluang S_4 pada Soal 13B (p = 3/4, q = 1/4).</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu memverifikasi ketepatan pecahan dengan penyebut sama 256.</p>
-<h4>Poin bahasan</h4><p>k=0.4 -&gt; penyebut 256.</p>
+<h4>Poin bahasan</h4><p>k = 0, 1, 2, 3, 4 -&gt; penyebut 256.</p>
 <h4>Definisi &amp; notasi</h4><p>Jumlah pembilang harus tepat 256.</p>
 <h4>Rumus &amp; prosedur</h4><p>Tulis kelima suku C(4,k) 3^k / 256.</p>
 <h4>Contoh &amp; latihan</h4><p>k=0: 1; k=1: 12; k=2: 54; k=3: 108; k=4: 81. Cek jumlah: 1 + 12 + 54 + 108 + 81 = 256/256 = 1. Latihan: Cek P(S_4 = 2) = 108/256. Kunci: Disederhanakan bagi 4 menjadi 27/64 (exact match.).</p>
@@ -1048,7 +1048,7 @@
 <h4>Poin bahasan</h4><p>p = 0,4, q = 0,6; cek m_2 = 1 + 0,4 m_3 + 0,6 m_1.</p>
 <h4>Definisi &amp; notasi</h4><p>Karena m_1 = (4 P_1 - 1)/(-0,2) dan m_3 = (4 P_3 - 3)/(-0,2), seluruh nilai saling mengunci.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P_1 = 4/13 * 0,4 = 1,6/13? Hitung langsung via persamaan: P_1 = 0,4 P_2 = 1,6/13; P_3 = 0,4(1) + 0,6 P_2 = 7,6/13.</p>
-<h4>Contoh &amp; latihan</h4><p>Dari P_1 = 1,6/13: m_1 = (6,4/13 - 13/13)/(-0,2) = 33/13. Dari P_3 = 7,6/13: m_3 = (30,4/13 - 39/13)/(-0,2) = 43/13. Cek m_2: 1 + 0,4(43/13) + 0,6(33/13) = 1 + (17,2 + 19,8)/13 = 1 + 37/13 = 50/13 (eksak.). Latihan: Cek P_2 = 0,4 P_3 + 0,6 P_1. Kunci: 0,4(7,6/13) + 0,6(1,6/13) = (3,04 + 0,96)/13 = 4/13 (cocok.).</p>
+<h4>Contoh &amp; latihan</h4><p>Dari P_1 = 1,6/13: m_1 = (6,4/13 - 13/13)/(-0,2) = 33/13. Dari P_3 = 7,6/13: m_3 = (30,4/13 - 39/13)/(-0,2) = 43/13. Cek m_2: 1 + 0,4(43/13) + 0,6(33/13) = 1 + (17,2 + 19,8)/13 = 1 + 37/13 = 50/13 (eksak). Latihan: Cek P_2 = 0,4 P_3 + 0,6 P_1. Kunci: 0,4(7,6/13) + 0,6(1,6/13) = (3,04 + 0,96)/13 = 4/13 (cocok).</p>
 <h4>Batas Cakupan</h4><p>Audit penuh tiga titik persamaan beda.</p>
 <h4>Keterkaitan</h4><p>Menuju pemeriksaan peluang serapan di Subbab E. Sumber: Norris (1997), Ch. 1.3.</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan uji balik persamaan beda pada pecahan bertingkat.</p>
@@ -1061,7 +1061,7 @@
 <h4>Poin bahasan</h4><p>0 = P_0 &lt; P_1 &lt; P_2 &lt; P_3 &lt; P_4 = 1.</p>
 <h4>Definisi &amp; notasi</h4><p>Peluang menang wajib selalu naik seiring bertambahnya modal awal i.</p>
 <h4>Rumus &amp; prosedur</h4><p>Urutkan P_0 sampai P_4 dan cek tanda selisih.</p>
-<h4>Contoh &amp; latihan</h4><p>0 &lt; 1,6/13 &lt; 4/13 &lt; 7,6/13 &lt; 1 (naik monoton.). Dan m_2 = 3,85 &gt;= min(2, 2) = 2 (sah.). Latihan: Mana yang lebih besar antara m_1 = 33/13 dan m_3 = 43/13 pada p = 0,4? Kunci: m_3 (43/13 ≈ 3,31 &gt; 2,54) karena dari modal 3, drift negatif menyeret perlahan ke 0.</p>
+<h4>Contoh &amp; latihan</h4><p>0 &lt; 1,6/13 &lt; 4/13 &lt; 7,6/13 &lt; 1 (naik monoton.). Dan m_2 = 3,85 &gt;= min(2, 2) = 2 (sah). Latihan: Mana yang lebih besar antara m_1 = 33/13 dan m_3 = 43/13 pada p = 0,4? Kunci: m_3 (43/13 ≈ 3,31 &gt; 2,54) karena dari modal 3, drift negatif menyeret perlahan ke 0.</p>
 <h4>Batas Cakupan</h4><p>Penutup Bab 14 menuju soal cerita modal pedagang kecil di Bab 15.</p>
 <h4>Keterkaitan</h4><p>Menutup Bab 14 menuju soal cerita modal pedagang kecil di Bab 15. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Mengira m_1 dan m_3 tetap simetris sama saat p = 0,4.</p>
@@ -1086,13 +1086,13 @@
 </details>
 <details>
 <summary><h3>B. Menyusun jalan acak</h3></summary>
-<p><strong>Catatan:</strong> Menyusun model jalan acak terbatas S_n in {0, 1, .., 8} dengan asumsi hari-hari perdagangan saling bebas.</p>
+<p><strong>Catatan:</strong> Menyusun model jalan acak terbatas S_n in {0, 1, ..., 8} dengan asumsi hari-hari perdagangan saling bebas.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4><p>Pembaca mampu menyebutkan asumsi penyederhanaan (langkah tetap, independensi harian) secara jujur.</p>
 <h4>Poin bahasan</h4><p>S_{n+1} = S_n + X_{n+1}; berhenti jika S_n = 0 atau S_n = 8.</p>
 <h4>Definisi &amp; notasi</h4><p>Mengakui asumsi independensi harian membantu pembaca waspada saat ada musiman panjang (misal hujan 5 hari berturut-turut).</p>
 <h4>Rumus &amp; prosedur</h4><p>Catat domain, titik awal, p, q, dan kedua syarat berhenti.</p>
-<h4>Contoh &amp; latihan</h4><p>Domain: {0, 1, .., 8}, S_0 = 3, p = 0,55, q = 0,45, batas serap di 0 (bangkrut) dan 8 (target dana darurat). Latihan: Apakah model ini mengasumsikan pedagang mengambil uang pribadi dari kas di tengah jalan? Kunci: Tidak; bila ada penarikan tetap, model berubah menjadi drift berbeda.</p>
+<h4>Contoh &amp; latihan</h4><p>Domain: {0, 1, ..., 8}, S_0 = 3, p = 0,55, q = 0,45, batas serap di 0 (bangkrut) dan 8 (target dana darurat). Latihan: Apakah model ini mengasumsikan pedagang mengambil uang pribadi dari kas di tengah jalan? Kunci: Tidak; bila ada penarikan tetap, model berubah menjadi drift berbeda.</p>
 <h4>Batas Cakupan</h4><p>Perumusan asumsi bisnis model jalan acak.</p>
 <h4>Keterkaitan</h4><p>Meneruskan Subbab A menuju perhitungan kuantitatif di Subbab C. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Mengabaikan asumsi independensi harian ketika menerapkan model ke dunia nyata.</p>
@@ -1105,7 +1105,7 @@
 <h4>Poin bahasan</h4><p>r = 9/11 ≈ 0,8182; r^3 ≈ 0,5477; r^8 ≈ 0,2008.</p>
 <h4>Definisi &amp; notasi</h4><p>Gunakan identitas Wald m_3 = (8 P_3 - 3) / (p - q) untuk menghitung waktu rata-rata.</p>
 <h4>Rumus &amp; prosedur</h4><p>Hitung P_3 = (1 - r^3) / (1 - r^8), u_3 = 1 - P_3, dan m_3.</p>
-<h4>Contoh &amp; latihan</h4><p>P_3 = (1 - 0,5477) / (1 - 0,2008) = 0,4523 / 0,7992 = 0,5659 (56,6% mencapai target Rp800k.). Risiko bangkrut u_3 = 43,4%. Rata-rata hari: m_3 = (8*0,5658 - 3) / 0,10 = 1,5264 / 0,10 ≈ 15,3 hari. Latihan: Hitung peluang mencapai target jika modal awal dinaikkan menjadi Rp400.000 (i = 4, r^4 ≈ 0,4481). Kunci: (1 - 0,4481) / 0,7994 = 69,0% (risiko bangkrut turun ke 31,0%.).</p>
+<h4>Contoh &amp; latihan</h4><p>P_3 = (1 - 0,5477) / (1 - 0,2008) = 0,4523 / 0,7992 = 0,5659 (56,6% mencapai target Rp800k.). Risiko bangkrut u_3 = 43,4%. Rata-rata hari: m_3 = (8*0,5659 - 3) / 0,10 = 1,5264 / 0,10 ≈ 15,3 hari. Latihan: Hitung peluang mencapai target jika modal awal dinaikkan menjadi Rp400.000 (i = 4, r^4 ≈ 0,4481). Kunci: (1 - 0,4481) / 0,7992 = 69,1% (risiko bangkrut turun ke 31,0%.).</p>
 <h4>Batas Cakupan</h4><p>Perhitungan utuh risiko bisnis pedagang kecil.</p>
 <h4>Keterkaitan</h4><p>Menuju kesimpulan manajerial di Subbab D. Sumber: Ross (2023), Ch. 4.5.</p>
 <h4>Kesalahan umum</h4><p>Membulatkan r = 0,818 menjadi 0,80 sehingga P_3 melenceng beberapa persen.</p>
@@ -1354,7 +1354,7 @@
 <h4>Poin bahasan</h4><p>Lima rumus inti: E = S_0 + n(p-q); Var = 4npq; P_i = (1-r^i)/(1-r^N); m_i = (NP_i-i)/(p-q); f_0 = 2 min(p,q).</p>
 <h4>Definisi &amp; notasi</h4><p>Buku 25 membahas proses waktu diskret melangkah +/-1; Buku 26 beralih ke waktu kontinu pada proses Poisson dan perpanjangan.</p>
 <h4>Rumus &amp; prosedur</h4><p>Arsipkan kelima rumus beserta syarat khususnya (p = 0,5 vs p != 0,5).</p>
-<h4>Contoh &amp; latihan</h4><p>Ringkasan akhir Buku 25: Seluruh model penghancuran dua batas selesai dengan kepastian 1; di p = 0,5 berlaku P_i = i/N dan m_i = i(N-i); di p != 0,5 berlaku rumus rasio r = q/p dan identitas Wald. Latihan: Sebutkan batas waktu yang membedakan Buku 25 dari Buku 26. Kunci: Buku 25 memakai waktu diskret n = 0, 1, 2, .., sedangkan Buku 26 memakai waktu kontinu t &gt;= 0.</p>
+<h4>Contoh &amp; latihan</h4><p>Ringkasan akhir Buku 25: Seluruh model penghancuran dua batas selesai dengan kepastian 1; di p = 0,5 berlaku P_i = i/N dan m_i = i(N-i); di p != 0,5 berlaku rumus rasio r = q/p dan identitas Wald. Latihan: Sebutkan batas waktu yang membedakan Buku 25 dari Buku 26. Kunci: Buku 25 memakai waktu diskret n = 0, 1, 2, ..., sedangkan Buku 26 memakai waktu kontinu t &gt;= 0.</p>
 <h4>Batas Cakupan</h4><p>Penutup seluruh rangkaian Bab 1 hingga Bab 18 Buku 25.</p>
 <h4>Keterkaitan</h4><p>Menutup Buku 25 dan mengantar ke Buku 26 (Proses Poisson dan Proses Perpanjangan). Sumber: Ross (2023), Ch. 4.5-4.6; Norris (1997), Ch. 1.</p>
 <h4>Kesalahan umum</h4><p>Mencampuradukkan rumus waktu diskret dengan proses Poisson waktu kontinu di Buku 26.</p>
