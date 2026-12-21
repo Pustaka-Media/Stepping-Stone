@@ -222,7 +222,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>A = (USE + LSE)/2 (J); B = (USE - LSE)/2 (J); T_0 = DBTT (derajat C); C (derajat C): parameter kemiringan kurva.</p>
   <h4>Rumus &amp; prosedur</h4><p>KV(T) = (USE + LSE)/2 + (USE - LSE)/2 * tanh((T - T_0)/C). Kebalikannya: T = T_0 + C * atanh( (KV - A)/B ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk USE = 160 J, LSE = 10 J (A = 85 J, B = 75 J), T_0 = -20 derajat C, dan C = 25 derajat C. Pada T = -40 derajat C, KV = 85 + 75*tanh(-20/25) = 35,2 J. Pada T = 0 derajat C, KV = 134,8 J. Latihan: pada suhu berapa KV tepat 27 J? (kunci: -45,2 derajat C).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk USE = 160 J, LSE = 10 J (A = 85 J, B = 75 J), T_0 = -20 derajat C, dan C = 25 derajat C. Pada T = -40 derajat C, KV = 85 + 75*tanh(-20/25) = 35,2 J. Pada T = 0 derajat C, KV = 134,8 J. Latihan: pada suhu berapa KV tepat 27 J? (kunci: -45,7 derajat C).</p>
   <h4>Batas Cakupan</h4><p>Model tanh bersifat simetris; data uji nyata dengan ketidaksimetrisan besar dapat memerlukan regresi Weibull atau 4-parameter.</p>
   <h4>Keterkaitan</h4><p>Memungkinkan latihan penentuan suhu layan minimum secara kuantitatif di Bab 14. <strong>Sumber:</strong> Barsom & Rolfe (1999), Fracture and Fatigue Control in Structures, ed. ke-3, Bab 5-6, ASTM.</p>
   </details>
@@ -238,7 +238,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>FATT50: Fracture Appearance Transition Temperature 50%; NDTT: Nil-Ductility Transition Temperature.</p>
   <h4>Rumus &amp; prosedur</h4><p>Dalam laporan atau spesifikasi desain, selalu cantumkan definisi lengkap (contoh: T_27J = -35 derajat C), jangan sekadar menulis DBTT = -35 derajat C.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kurva Subbab 3B (USE = 160 J, LSE = 10 J, T_0 = -20 derajat C, C = 25 derajat C), nilai T_50 = -20,0 derajat C, sedangkan nilai T_27J = -45,2 derajat C (selisih 25,2 derajat C!). Latihan: mengapa T_27J lebih rendah daripada T_50 pada baja ber-USE tinggi? (kunci: karena 27 J terletak jauh di bawah titik tengah 85 J).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada kurva Subbab 3B (USE = 160 J, LSE = 10 J, T_0 = -20 derajat C, C = 25 derajat C), nilai T_50 = -20,0 derajat C, sedangkan nilai T_27J = -45,7 derajat C (selisih 25,7 derajat C!). Latihan: mengapa T_27J lebih rendah daripada T_50 pada baja ber-USE tinggi? (kunci: karena 27 J terletak jauh di bawah titik tengah 85 J).</p>
   <h4>Batas Cakupan</h4><p>Jangan mencampur T_27J dari satu laporan dengan T_50 dari laporan lain untuk menilai peringkat ketangguhan material.</p>
   <h4>Keterkaitan</h4><p>Mengantar ke detail penampilan patahan pada Bab 4. <strong>Sumber:</strong> Dieter (1986), Mechanical Metallurgy, ed. ke-3, Bab 14 (Brittle Fracture & Impact), McGraw-Hill.</p>
   </details>
@@ -735,7 +735,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>ITT (derajat C): Impact Transition Temperature; Si, N_f (% massa): silikon dan nitrogen bebas; P (%): fraksi perlit; d (mm): diameter butir ferit rata-rata.</p>
   <h4>Rumus &amp; prosedur</h4><p>ITT = -19 + 44*Si + 700*sqrt(N_f) + 2,2*P - 11,5*d^(-1/2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja karbon-mangan dengan Si = 0,30%, N_f = 0,002%, P = 20%, dan d = 0,020 mm (d^(-1/2) = 7,07 mm^(-1/2)). Suku: -19 + 13,2 + 31,3 + 44,0 - 81,3 = -11,8 derajat C. Latihan: hitung penurunan ITT jika N_f diikat habis oleh aluminium (N_f = 0) (kunci: turun 31,3 derajat C menjadi -22,0 derajat C).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja karbon-mangan dengan Si = 0,30%, N_f = 0,002%, P = 20%, dan d = 0,020 mm (d^(-1/2) = 7,07 mm^(-1/2)). Suku: -19 + 13,2 + 31,3 + 44,0 - 81,3 = -11,8 derajat C. Latihan: hitung penurunan ITT jika N_f diikat habis oleh aluminium (N_f = 0) (kunci: turun 31,3 derajat C menjadi -43,1 derajat C).</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk baja feritik-perlitik karbon-mangan; jangan dipakai untuk baja austenitik atau martensit.</p>
   <h4>Keterkaitan</h4><p>Menjadi landasan kuantitatif bagi pengaruh ukuran butir Bab 10. <strong>Sumber:</strong> Pickering & Gladman (1963), Metallurgical Developments in Carbon Steels, ISI Special Report 81, hlm. 10-20.</p>
   </details>
@@ -1449,7 +1449,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Rumus SI: (K_Ic / Sy)^2 = 0,64 * (CVN / Sy - 0,01) dengan K_Ic (MPa.m^(1/2)), Sy (MPa), CVN (J).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung K_Ic = Sy * sqrt( 0,64 * (CVN / Sy - 0,01) ) hanya bila data CVN benar-benar berada pada wilayah upper shelf.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja paduan kuat tinggi pada rak atas memiliki Sy = 850 MPa dan CVN = 65 J. Nilai CVN/Sy - 0,01 = 65/850 - 0,01 = 0,0665. Maka K_Ic ≈ 850 * sqrt(0,64 * 0,0665) = 175,3 MPa.m^(1/2). Latihan: hitung K_Ic bila CVN = 45 J pada Sy sama (kunci: 141,2 MPa.m^(1/2)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja paduan kuat tinggi pada rak atas memiliki Sy = 850 MPa dan CVN = 65 J. Nilai CVN/Sy - 0,01 = 65/850 - 0,01 = 0,0665. Maka K_Ic ≈ 850 * sqrt(0,64 * 0,0665) = 175,3 MPa.m^(1/2). Latihan: hitung K_Ic bila CVN = 45 J pada Sy sama (kunci: 140,9 MPa.m^(1/2)).</p>
   <h4>Batas Cakupan</h4><p>Tidak akurat untuk baja ber-Sy rendah (< 700 MPa) yang lebih cocok dengan korelasi transisi atau J-integral.</p>
   <h4>Keterkaitan</h4><p>Menjadi rujukan angka cepat menuju persamaan retak kritis Buku 46. <strong>Sumber:</strong> Barsom & Rolfe (1999), Fracture and Fatigue Control in Structures, ed. ke-3, Bab 5-6 & 14, ASTM.</p>
   </details>
