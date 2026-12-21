@@ -1667,7 +1667,7 @@
   <h4>Contoh &amp; latihan</h4>
   <ul>
     <li>Contoh: himpunan semigrup yang dibangkitkan oleh $\{2,3\}$ adalah $\{2,3,4,5,6,\dots\}$, sehingga $N_0=2$ dan semua bilangan bulat $n\ge 2$ dapat dibentuk.</li>
-    <li>Latihan: pada rantai dengan siklus $1\to 2\to 1$ dan $1\to 2\to 3\to 1$ ($S=\{1,2,3\}$), apakah $P^2$ sudah seluruhnya positif? (jawaban: belum tentu, karena dari $3$ dalam $2$ langkah baru mencapai $2$ dan $1$? Periksa lintasan: $3\to 1\to 2$ panjang 2, $3\to 1\to 3$ tidak ada sehingga $P_{33}^{(2)}=0$; positifitas penuh muncul di langkah lebih besar).</li>
+    <li>Latihan: pada rantai dengan siklus $1\to 2\to 1$ dan $1\to 2\to 3\to 1$ ($S=\{1,2,3\}$), apakah $P^2$ sudah seluruhnya positif? (jawaban: tidak, karena satu-satunya lintasan berpanjang $2$ dari keadaan $3$ adalah $3\to 1\to 2$, sehingga $P_{31}^{(2)}=0$ dan $P_{33}^{(2)}=0$; seluruh entri $P^n$ baru menjadi positif pada pangkat $n$ yang lebih besar).</li>
   </ul>
 
   <h4>Batas Cakupan</h4>
@@ -2845,7 +2845,7 @@
 
   <h4>Contoh &amp; latihan</h4>
   <ul>
-    <li>Contoh: pada rantai di $\mathbb{Z}_{\ge 0}$ dengan $P_{n,n+1}=p$, $P_{n,n-1}=q$ ($n\ge 1$), dan $P_{0,1}=1$, keseimbangan memberi $\lambda_n=(p/q)^{n-1}(1/q)\lambda_0$; deret konvergen hanya bila $p&lt;q$ (yakni $p&lt;1/2$).</li>
+    <li>Contoh: pada rantai di $\mathbb{Z}_{\ge 0}$ dengan $P_{n,n+1}=p$, $P_{n,n-1}=q$ ($n\ge 1$), dan $P_{0,1}=1$, keseimbangan memberi $\lambda_n=(p/q)^{n-1}(1/q)\lambda_0$ untuk setiap $n\ge 1$; deret konvergen hanya bila $p&lt;q$ (yakni $p&lt;1/2$).</li>
     <li>Latihan: pada contoh tersebut dengan $p=0{,}6$ dan $q=0{,}4$, apakah sebaran stasioner ada? (jawaban: tidak, karena rasio $p/q=1{,}5&gt;1$ sehingga deret $\sum \lambda_n$ divergen).</li>
   </ul>
 
@@ -3694,7 +3694,7 @@
   <ul>
     <li>Sifat Markov kuat menjamin panjang ekskursi antar-kunjungan ke $j$, yaitu $S_1,S_2,\dots$, bersifat i.i.d. dengan rata-rata $m_j$.</li>
     <li>Penerapan hukum bilangan besar kuat (SLLN): $\frac{T_j^{(k)}}{k}=\frac{S_1+\dots+S_k}{k}\to m_j$.</li>
-    <li>Pengapitan $T_j^{(V_j(n))}\le n &lt; T_j^{(V_j(n)+1)}$ untuk memperoleh $\frac{V_j(n)}{n}\to \frac{1}{m_j}$.</li>
+    <li>Dengan menggeser indeks kunjungan bila $X_0=j$ ($T_j^{(0)}=0$), pengapitan $T_j^{(V_j(n)-1)} &lt; n \le T_j^{(V_j(n))}$ konsisten dengan $V_j(n)=\sum_{k=0}^{n-1}\mathbf{1}\{X_k=j\}$ dan menghasilkan $\frac{V_j(n)}{n}\to \frac{1}{m_j}$.</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -3704,7 +3704,7 @@
   <ol>
     <li>Definisikan $T_j^{(k)}$ sebagai waktu kunjungan ke-$k$ ke keadaan $j$.</li>
     <li>Gunakan SLLN pada selisih $S_r=T_j^{(r)}-T_j^{(r-1)}$ untuk menyimpulkan $T_j^{(k)}/k\to m_j$ hampir pasti.</li>
-    <li>Bagi ketidaksamaan $T_j^{(V_j(n))}\le n &lt; T_j^{(V_j(n)+1)}$ dengan $V_j(n)$ lalu ambil kebalikannya saat $n\to\infty$.</li>
+    <li>Bagi ketidaksamaan $T_j^{(V_j(n)-1)} &lt; n \le T_j^{(V_j(n))}$ (untuk $X_0=j$ dan $T_j^{(0)}=0$, sesuai $V_j(n)=\sum_{k=0}^{n-1}\mathbf{1}\{X_k=j\}$) dengan $V_j(n)$, lalu ambil kebalikannya saat $n\to\infty$.</li>
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
@@ -4362,5 +4362,5 @@
   <li>[S1] Norris, J. R. (1998). <em>Markov Chains</em> (Cambridge Series in Statistical and Probabilistic Mathematics, No. 2). Cambridge University Press. Paperback ISBN-13: 978-0-521-63396-3 (eBook 2013: 978-1-107-29920-7). URL: <a href="https://www.cambridge.org/gb/universitypress/subjects/statistics-probability/applied-probability-and-stochastic-networks/markov-chains">https://www.cambridge.org/gb/universitypress/subjects/statistics-probability/applied-probability-and-stochastic-networks/markov-chains</a> (diakses 2026-12-21).</li>
   <li>[S2] Ross, S. M. (2023). <em>Introduction to Probability Models</em> (13th ed.). Academic Press / Elsevier. Paperback ISBN-13: 978-0-443-18761-2 (eBook: 978-0-443-18760-5). URL: <a href="https://shop.elsevier.com/books/introduction-to-probability-models/ross/978-0-443-18761-2">https://shop.elsevier.com/books/introduction-to-probability-models/ross/978-0-443-18761-2</a> (diakses 2026-12-21).</li>
   <li>[S3] Durrett, R. (2016). <em>Essentials of Stochastic Processes</em> (3rd ed.). Springer. Print ISBN-13: 978-3-319-45613-3 (eText: 978-3-319-45614-0). URL: <a href="https://www.vitalsource.com/products/essentials-of-stochastic-processes-richard-durrett-v9783319456140">https://www.vitalsource.com/products/essentials-of-stochastic-processes-richard-durrett-v9783319456140</a> (diakses 2026-12-21).</li>
-  <li>[S4] Levin, D. A., &amp; Peres, Y. (2017). <em>Markov Chains and Mixing Times</em> (2nd ed., with contributions by E. L. Wilmer). American Mathematical Society. ISBN-13: 978-1-4704-2962-1. URL: <a href="https://users.cms.caltech.edu/~schulman/Courses/22cs153/22cs153.html">https://users.cms.caltech.edu/~schulman/Courses/22cs153/22cs153.html</a> (diakses 2026-12-21).</li>
+  <li>[S4] Levin, D. A., &amp; Peres, Y. (2017). <em>Markov Chains and Mixing Times</em> (2nd ed., with contributions by E. L. Wilmer). American Mathematical Society. ISBN-13: 978-1-4704-2962-1. URL: <a href="https://pages.uoregon.edu/dlevin/MARKOV/">https://pages.uoregon.edu/dlevin/MARKOV/</a> (diakses 2026-12-21).</li>
 </ol>
