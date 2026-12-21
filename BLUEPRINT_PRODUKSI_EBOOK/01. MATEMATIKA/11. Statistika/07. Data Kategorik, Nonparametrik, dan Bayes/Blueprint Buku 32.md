@@ -2,4653 +2,3667 @@
 
 <h2>Daftar Bab Buku 32</h2>
 
-<p><strong>Batas Cakupan:</strong> inferensi Bayes tingkat pengantar — pembaruan prior menjadi posterior pada kasus proporsi dan rata-rata, ringkasan posterior, selang kredibel, prediksi Bayes, dan keputusan berbasis posterior. Aturan peluang Bayes, sifat prior, serta penurunan posterior menjadi milik cabang Probabilitas Buku 05, pendugaan klasik menjadi milik Buku 10–13.</p>
+<p><strong>Batas Cakupan:</strong> inferensi Bayes tingkat pengantar — pembaruan prior menjadi posterior pada kasus diskret, proporsi (Beta-Binomial), rata-rata (Normal-Normal dengan ragam diketahui), dan beda dua proporsi (simulasi sampel posterior), dilengkapi ringkasan posterior, selang kredibel (ETI/HPDI), prediksi Bayes, analisis sensitivitas prior, serta keputusan berbasis posterior. Aksioma peluang Bayes dasar menjadi milik cabang Probabilitas, pendugaan klasik menjadi milik Buku 10–13, uji hipotesis klasik menjadi milik Buku 14–18, dan komputasi MCMC maupun model hierarkis berada pada tingkat lanjut.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan inferensi Bayes</h2></summary>
+<summary><h2>Bab 1: Gagasan Inferensi Bayes</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui keyakinan awal diperbarui oleh data; Contoh pembaruan posterior; Memeriksa ringkasan posterior; Menyimpulkan tafsiran posterior. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan inferensi Bayes sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab pembuka membedakan pembaruan keyakinan Bayes dari pendekatan klasik serta memperkenalkan tiga komponen pokok: prior, fungsi kemungkinan, dan posterior (Bayes, 1763).</p>
 
   <details>
-  <summary><h3>A. Keyakinan awal diperbarui oleh data</h3></summary>
+  <summary><h3>A. Parameter sebagai variabel acak yang memiliki sebaran peluang</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah parameter sebagai variabel acak yang memiliki sebaran peluang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keyakinan awal diperbarui oleh data secara tepat dalam rangkaian gagasan inferensi Bayes. Pada akhir subbab, pembaca sanggup membedakan keyakinan awal diperbarui oleh data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan inferensi Bayes.</p>
+  <p>Memahami perubahan cara pandang dari parameter tetap menjadi besaran tak pasti yang dijelaskan lewat sebaran peluang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok keyakinan awal diperbarui oleh data dalam gagasan inferensi Bayes</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbedaan paradigma klasik (frekuentis) dan Bayes</li>
+    <li>Makna epistemik peluang sebagai derajat keyakinan terukur</li>
+    <li>Kapan pemodelan Bayes unggul pada sampel kecil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: keyakinan awal diperbarui oleh data dipahami mengikuti pakem cabang Statistika — data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — keyakinan awal diperbarui oleh data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan inferensi Bayes, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>θ ∈ Θ dipandang sebagai variabel acak; keyakinan awal dirangkum oleh π(θ) dan diperbarui oleh data y menjadi π(θ|y) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada keyakinan awal diperbarui oleh data bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal keyakinan awal diperbarui oleh data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Nyatakan parameter target θ beserta domainnya. 2. Susun sebaran prior π(θ). 3. Amati data y dan hitung likelihood L(θ;y). 4. Normalisasi menjadi posterior π(θ|y).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan inferensi Bayes diambil kasus yang memuat keyakinan awal diperbarui oleh data, lalu keyakinan awal diperbarui oleh data dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data keyakinan awal diperbarui oleh data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga keyakinan awal diperbarui oleh data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tingkat cacat mesin θ ∈ [0,1] awalnya diduga di sekitar 0,10–0,30; setelah 20 unit diuji, sebaran θ menyempit. Latihan: tuliskan domain θ untuk laju kedatangan pasien per jam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan inferensi Bayes. Ruang subbab berikutnya ("Contoh pembaruan posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian aksioma peluang Kolmogorov menjadi cakupan cabang Probabilitas; di sini fokus pada pembaruan parameter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keyakinan awal diperbarui oleh data meletakkan bekal bagi seluruh rangkaian gagasan inferensi Bayes. Ke depan, hasilnya diteruskan ke "Contoh pembaruan posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan gagasan inferensi Bayes dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh pembaruan posterior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembaruan posterior secara tepat dalam rangkaian gagasan inferensi Bayes. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembaruan posterior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembaruan posterior dalam gagasan inferensi Bayes</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembaruan posterior dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — contoh pembaruan posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan inferensi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembaruan posterior bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembaruan posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan inferensi Bayes diambil kasus yang memuat contoh pembaruan posterior, lalu contoh pembaruan posterior dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembaruan posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembaruan posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan inferensi Bayes. Ruang subbab sebelumnya ("Keyakinan awal diperbarui oleh data") dan subbab berikutnya ("Memeriksa ringkasan posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keyakinan awal diperbarui oleh data" sebagai bekal masuk; tanpa bekal itu, contoh pembaruan posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ringkasan posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan gagasan inferensi Bayes dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa ringkasan posterior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ringkasan posterior secara tepat dalam rangkaian gagasan inferensi Bayes. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa ringkasan posterior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ringkasan posterior dalam gagasan inferensi Bayes</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa ringkasan posterior, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — memeriksa ringkasan posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan inferensi Bayes, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa ringkasan posterior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa ringkasan posterior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan inferensi Bayes yang memuat memeriksa ringkasan posterior: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada memeriksa ringkasan posterior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa ringkasan posterior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa ringkasan posterior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan inferensi Bayes. Ruang subbab sebelumnya ("Contoh pembaruan posterior") dan subbab berikutnya ("Menyimpulkan tafsiran posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembaruan posterior" sebagai bekal masuk; tanpa bekal itu, memeriksa ringkasan posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan tafsiran posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi landasan konseptual bagi pemilihan prior di Bab 2 dan fungsi kemungkinan di Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa ringkasan posterior ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira pendekatan Bayes melarang penggunaan data objektif karena memakai istilah keyakinan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan tafsiran posterior</h3></summary>
+  <summary><h3>B. Struktur segitiga prior, kemungkinan, dan posterior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah struktur segitiga prior, kemungkinan, dan posterior.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan tafsiran posterior secara tepat dalam rangkaian gagasan inferensi Bayes. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan tafsiran posterior dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memetakan hubungan perkalian antara prior π(θ) dan kemungkinan p(y|θ) melalui bukti marjinal p(y).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan tafsiran posterior dalam gagasan inferensi Bayes</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Teorema Bayes kontinu dan diskret</li>
+    <li>Peran konstanta normalisasi p(y) = ∫ p(y|θ)π(θ)dθ</li>
+    <li>Bentuk proporsional π(θ|y) ∝ p(y|θ)π(θ)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan tafsiran posterior, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — menyimpulkan tafsiran posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan inferensi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>π(θ|y) = p(y|θ)π(θ) / p(y), dengan p(y) = ∫_Θ p(y|θ)π(θ)dθ agar total luas posterior tepat 1 (Bayes, 1763).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan tafsiran posterior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan tafsiran posterior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tulis fungsi kepadatan prior. 2. Tulis fungsi likelihood dari data independen. 3. Kalikan keduanya (kernel). 4. Cari konstanta agar integral sama dengan satu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan inferensi Bayes yang memuat menyimpulkan tafsiran posterior: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada menyimpulkan tafsiran posterior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan tafsiran posterior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan tafsiran posterior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada kasus koin dengan prior seragam π(θ)=1 dan hasil 3 angka dari 4 lemparan, kernelnya θ³(1−θ), dan normalisasinya Beta(4,2). Latihan: sebutkan mengapa p(y) tidak bergantung pada θ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan inferensi Bayes. Ruang subbab sebelumnya ("Memeriksa ringkasan posterior") dan subbab berikutnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan sifat integral Lebesgue; fokus pada bentuk operasional proporsi dan normalisasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ringkasan posterior" sebagai bekal masuk; tanpa bekal itu, menyimpulkan tafsiran posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun prior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun prior secara tepat dalam rangkaian gagasan inferensi Bayes. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun prior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun prior dalam gagasan inferensi Bayes</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun prior sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — latihan menyusun prior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan inferensi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun prior diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun prior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun prior dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada latihan menyusun prior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun prior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun prior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan inferensi Bayes dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan tafsiran posterior") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan tafsiran posterior" sebagai bekal masuk; tanpa bekal itu, latihan menyusun prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun prior sebagai bahan mentahnya.</p>
+  <p>Dipergunakan ulang pada seluruh model sekawan di Bab 5–7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun prior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan inferensi Bayes. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa membagi kernel dengan p(y) sehingga menyebut nilai kepadatan posterior melebihi 1 sebagai peluang.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa posterior</h3></summary>
+  <summary><h3>C. Pembaruan berurutan: posterior hari ini menjadi prior esok</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembaruan berurutan: posterior hari ini menjadi prior esok.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian gagasan inferensi Bayes. Pada akhir subbab, pembaca sanggup membedakan memeriksa posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan inferensi Bayes.</p>
+  <p>Menunjukkan sifat koherensi pembaruan Bayes saat data masuk secara bertahap per gelombang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam gagasan inferensi Bayes</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sifat asosiatif pengamatan independen</li>
+    <li>Kesetaraan pembaruan batch vs pembaruan daring (online)</li>
+    <li>Ilustrasi akumulasi informasi pada inspeksi mutu</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa posterior sebagaimana dirumuskan pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Istilah penyusunnya — memeriksa posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan inferensi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika y=(y₁,y₂) bersyarat independen diberikan θ, maka π(θ|y₁,y₂) ∝ p(y₂|θ)π(θ|y₁) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa posterior diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung posterior tahap 1 dari prior awal dan data y₁. 2. Gunakan posterior tahap 1 sebagai prior tahap 2. 3. Kalikan dengan likelihood data y₂. 4. Bandingkan dengan perhitungan langsung sekaligus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa posterior dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada memeriksa posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Prior Beta(2,8) mendapat 2 cacat dari 5 unit menjadi Beta(4,11); gelombang kedua 4 cacat dari 15 unit menghasilkan Beta(8,22), identik dengan batch 6 dari 20. Latihan: uji bila urutan gelombang dibalik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan inferensi Bayes. Ruang subbab sebelumnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model deret waktu dinamis di mana θ berubah terhadap waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun prior" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan inferensi Bayes untuk dipakai pada bab berikutnya, "Prior dan pemilihannya". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa posterior sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar operasional untuk keputusan bertahap pada Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa posterior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan inferensi Bayes. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan data y₁ dua kali dalam likelihood sehingga sebaran posterior tampak terlalu sempit.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menghitung contoh diskret lengkap dengan tabel Bayes</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung contoh diskret lengkap dengan tabel Bayes.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih perhitungan tangan pembaruan Bayes untuk himpunan hipotesis diskret berhingga (3–4 nilai θ).</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolom tabel: θ, Prior, Likelihood, Produk, Posterior</li>
+    <li>Pemeriksaan jumlah kolom Posterior = 1,000</li>
+    <li>Pengaruh bukti kuat terhadap pergeseran massa peluang</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk Θ = {θ₁,…,θ_m}: π(θᵢ|y) = [π(θᵢ)p(y|θᵢ)] / ∑ⱼ π(θⱼ)p(y|θⱼ) (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Buat baris untuk setiap nilai kandidat θᵢ. 2. Isi kolom prior dan likelihood. 3. Kalikan baris demi baris menjadi kolom produk. 4. Bagi tiap produk dengan jumlah total kolom produk.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tiga kandidat tingkat cacat {0,1; 0,3; 0,5} berprior {0,5; 0,3; 0,2}. Jika 1 dari 2 unit cacat, likelihood = {0,18; 0,42; 0,50}, produk = {0,090; 0,126; 0,100}, total 0,316 → posterior {0,285; 0,399; 0,316}. Latihan: hitung ulang jika 2 dari 2 unit cacat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Model diskret dipakai untuk intuisi; model kontinu dibahas mendalam di Bab 5–7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani peluang bersyarat dasar menuju hampiran grid kontinu di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan nilai likelihood langsung sebagai posterior tanpa mengalikan dengan prior terlebih dahulu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Posisi Bayes terhadap inferensi klasik pada buku sebelumnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah posisi Bayes terhadap inferensi klasik pada buku sebelumnya.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara adil persamaan, perbedaan interpretasi, dan kapan hasil Bayes maupun klasik saling mendekat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konvergensi asimtotik saat n besar (Bernstein-von Mises secara intuitif)</li>
+    <li>Kelebihan interpretasi langsung peluang parameter P(θ ∈ [a,b]|y)</li>
+    <li>Integrasi informasi historis yang sah secara ilmiah</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saat n membesar dengan prior non-nol di sekitar θ sebenarnya, informasi data mendominasi prior sehingga posterior mendekati normal di sekitar MLE (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan selang kepercayaan 95% klasik dengan selang kredibel 95% Bayes. 2. Cek apakah prior informatif memang berdasar bukti. 3. Laporkan sensitivitas hasil terhadap prior.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan prior datar Beta(1,1) dan k=60 dari n=100, rerata posterior 0,598 sangat dekat dengan MLE klasik 0,600. Latihan: beri satu contoh di mana prior lemah lebih masuk akal daripada MLE mentah 0/5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang rumus uji hipotesis Z/t/χ² klasik yang sudah selesai pada Buku 16.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengikat transisi dari Buku 14–16 menuju pendekatan probabilistik penuh pada Bab 2–19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan satu pendekatan selalu benar untuk semua masalah tanpa menilai kualitas prior dan ukuran sampel.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Prior dan pemilihannya</h2></summary>
+<summary><h2>Bab 2: Prior dan Prinsip Pemilihannya</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui prior informatif dan prior lemah; Contoh memilih prior; Memeriksa kepekaan terhadap prior; Menyimpulkan alasan pemilihan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan prior dan pemilihannya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas jenis-jenis prior (informatif, lemah informatif, tak informatif), cara menerjemahkan pengetahuan pakar menjadi parameter distribusi, serta bahaya prior ekstrem.</p>
 
   <details>
-  <summary><h3>A. Prior informatif dan prior lemah</h3></summary>
+  <summary><h3>A. Prior informatif versus lemah informatif dan tak informatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah prior informatif versus lemah informatif dan tak informatif.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan prior informatif dan prior lemah secara tepat dalam rangkaian prior dan pemilihannya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai prior informatif — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan ketiga kategori prior berdasarkan kekuatan informasi yang disuntikkan ke dalam model.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok prior informatif dalam prior dan pemilihannya</li>
-    <li>Pokok prior lemah pada subbab ini</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Prior datar (flat) dan batas kehati-hatiannya</li>
+    <li>Prior lemah informatif (weakly informative) untuk regularisasi</li>
+    <li>Prior informatif berbasis studi terdahulu atau fisika proses</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: prior informatif dan prior lemah dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Unsur istilah yang menyusunnya (prior informatif; prior lemah) diurai lebih dulu, sebab kekeliruan pada prior dan pemilihannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kekuatan prior pada Beta(α₀,β₀) diukur oleh ukuran sampel ekuivalen n₀ = α₀ + β₀ (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada prior informatif dan prior lemah bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal prior informatif dan prior lemah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Identifikasi rentang nilai parameter yang masuk akal secara fisik. 2. Hindari prior seragam yang memberi bobot tinggi pada nilai mustahil. 3. Tetapkan n₀ proporsional terhadap keyakinan historis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prior dan pemilihannya diambil kasus yang memuat prior informatif, lalu prior informatif dan prior lemah dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data prior informatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga prior informatif dan prior lemah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Beta(1,1) setara n₀=2 lemah; Beta(2,8) setara n₀=10 (berpusat di 0,20); Beta(20,80) setara n₀=100 sangat kuat. Latihan: pilih kategori prior yang sesuai untuk produk baru tanpa riwayat uji.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prior dan pemilihannya. Ruang subbab berikutnya ("Contoh memilih prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas konstruksi formal prior Jeffreys berbasis informasi Fisher secara kalkulus penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, prior informatif dan prior lemah meletakkan bekal bagi seluruh rangkaian prior dan pemilihannya. Ke depan, hasilnya diteruskan ke "Contoh memilih prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan prior dan pemilihannya dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi prasyarat penetapan parameter prior pada Bab 5–7 dan analisis sensitivitas Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada prior informatif dan prior lemah, kekeliruan khas pembaca adalah tertukar antara prior informatif dan prior lemah, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap prior datar seragam pada skala sembarang selalu 'objektif' pada semua transformasi parameter.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh memilih prior</h3></summary>
+  <summary><h3>B. Menerjemahkan rentang keyakinan pakar ke hyperparameter prior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menerjemahkan rentang keyakinan pakar ke hyperparameter prior.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh memilih prior secara tepat dalam rangkaian prior dan pemilihannya. Pada akhir subbab, pembaca sanggup membedakan contoh memilih prior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prior dan pemilihannya.</p>
+  <p>Mengonversi pernyataan kualitatif (rerata dan selang 95%) menjadi nilai parameter (α₀,β₀) atau (μ₀,τ₀).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh memilih prior dalam prior dan pemilihannya</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Metode pencocokan momen (method of moments) untuk Beta</li>
+    <li>Penentuan simpangan baku prior τ₀ dari rentang 95% normal</li>
+    <li>Validasi visual lewat simulasi prediktif prior</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh memilih prior sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (contoh memilih prior) diurai lebih dulu, sebab kekeliruan pada prior dan pemilihannya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk Normal: τ₀ ≈ (batas_atas − batas_bawah)/4. Untuk Beta: jika rerata m₀ dan varians v₀, maka n₀ = m₀(1−m₀)/v₀ − 1, α₀ = m₀·n₀, β₀ = (1−m₀)·n₀ (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh memilih prior diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh memilih prior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Minta kisaran wajar (m₀ dan rentang 95%) sebelum melihat data. 2. Hitung parameter distribusi prior. 3. Plot kepadatan prior untuk memverifikasi apakah ekornya masuk akal. 4. Sesuaikan bila terlalu sempit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh memilih prior dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada contoh memilih prior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh memilih prior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh memilih prior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pakar menyebut rerata tingkat cacat sekitar 0,20 dengan selang wajar [0,05; 0,45] (s ≈ 0,10, v₀=0,01). Diperoleh n₀ ≈ 0,16/0,01 − 1 = 15 → Beta(3,12). Latihan: hitung hyperparameter untuk m₀=0,50, s=0,15.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prior dan pemilihannya. Ruang subbab sebelumnya ("Prior informatif dan prior lemah") dan subbab berikutnya ("Memeriksa kepekaan terhadap prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode elisitasi formal multi-pakar (Delphi/SHELF) berada di luar cakupan pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Prior informatif dan prior lemah" sebagai bekal masuk; tanpa bekal itu, contoh memilih prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan terhadap prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh memilih prior sebagai bahan mentahnya.</p>
+  <p>Menyiapkan input langsung bagi contoh Beta-Binomial (Bab 6) dan Normal-Normal (Bab 7).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menentukan prior setelah mengintip hasil sampel (double dipping) sehingga merusak integritas Bayes.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa kepekaan terhadap prior</h3></summary>
+  <summary><h3>C. Pemeriksaan prediktif prior (prior predictive check)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pemeriksaan prediktif prior (prior predictive check).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan terhadap prior secara tepat dalam rangkaian prior dan pemilihannya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kepekaan terhadap prior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguji apakah prior yang dipilih menghasilkan prediksi data simulasi yang masuk akal secara domain sebelum melihat data aktual.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kepekaan terhadap prior dalam prior dan pemilihannya</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Konsep distribusi prediktif prior p(y) sebelum pengamatan</li>
+    <li>Deteksi prior yang menghasilkan data ekstrem mustahil</li>
+    <li>Penyempurnaan prior lemah informatif berbasis simulasi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan terhadap prior, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — memeriksa kepekaan terhadap prior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prior dan pemilihannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>p(y_sim) = ∫ p(y_sim|θ)π(θ)dθ menunjukkan rentang data yang 'diizinkan' oleh model dan prior (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan terhadap prior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan terhadap prior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tarik θ* dari prior π(θ). 2. Simulasikan data y* dari p(y|θ*). 3. Ulangi ratusan kali dan plot sebarannya. 4. Revisi prior jika sebagian besar y* melampaui batas wajar domain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prior dan pemilihannya yang memuat memeriksa kepekaan terhadap prior: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada memeriksa kepekaan terhadap prior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan terhadap prior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan terhadap prior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Prior N(0, 1000²) untuk tinggi badan manusia (cm) menghasilkan prediksi negatif dan ribuan sentimeter yang mustahil; prior lemah N(165, 25²) jauh lebih masuk akal. Latihan: nilai apakah Beta(0,1; 0,1) masuk akal untuk peluang lulus ujian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prior dan pemilihannya. Ruang subbab sebelumnya ("Contoh memilih prior") dan subbab berikutnya ("Menyimpulkan alasan pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menuliskan kode Stan/PyMC penuh; fokus pada alur logika simulasi prediktif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh memilih prior" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan terhadap prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan alasan pemilihan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem statistik deskriptif lawan inferensial: generalisasi tak pasti dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Berkebalikan arah dengan pemeriksaan prediktif posterior pada Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai prior raksasa (variance 10⁶) semata karena dianggap aman tanpa mengecek implikasinya terhadap data simulasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan alasan pemilihan</h3></summary>
+  <summary><h3>D. Prior tak wajar (improper prior) dan risiko posterior gagal ternormalisasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah prior tak wajar (improper prior) dan risiko posterior gagal ternormalisasi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan alasan pemilihan secara tepat dalam rangkaian prior dan pemilihannya. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan alasan pemilihan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prior dan pemilihannya.</p>
+  <p>Mengenali syarat integrabilitas posterior saat memakai prior yang integralnya tak hingga.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan alasan pemilihan dalam prior dan pemilihannya</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perbedaan prior wajar (∫π=1) dan tak wajar (∫π=∞)</li>
+    <li>Contoh prior datar di ℝ atau Beta(0,0) Haldane</li>
+    <li>Kapan posterior tetap wajar vs menjadi tak wajar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan alasan pemilihan sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Istilah penyusunnya — menyimpulkan alasan pemilihan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prior dan pemilihannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prior Haldane π(θ) ∝ θ⁻¹(1−θ)⁻¹ menghasilkan posterior Beta(k, n−k) yang hanya wajar jika k ≥ 1 dan n−k ≥ 1 (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan alasan pemilihan diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan alasan pemilihan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Cek apakah ∫π(θ)dθ berhingga. 2. Jika tidak, buktikan secara eksplisit bahwa ∫p(y|θ)π(θ)dθ &lt; ∞ untuk data aktual. 3. Jika ragu, ganti dengan prior wajar lemah informatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan alasan pemilihan dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada menyimpulkan alasan pemilihan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan alasan pemilihan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan alasan pemilihan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika k=0 sukses dari n=10 dengan prior Haldane Beta(0,0), posterior menjadi Beta(0,10) yang tidak memiliki integral hingga — tidak sah dipakai. Latihan: cek kewajaran posterior untuk k=0 dengan prior seragam Beta(1,1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prior dan pemilihannya. Ruang subbab sebelumnya ("Memeriksa kepekaan terhadap prior") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori ukuran penuh mengenai invariansi prior Jeffreys tidak dicakup di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kepekaan terhadap prior" sebagai bekal masuk; tanpa bekal itu, menyimpulkan alasan pemilihan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan alasan pemilihan sebagai bahan mentahnya.</p>
+  <p>Menjelaskan mengapa buku ini menyarankan prior wajar lemah seperti Beta(1,1) atau N(μ₀, τ₀²).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap perangkat lunak MCMC selalu mendeteksi dan memperingatkan ketika posterior bersifat improper.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa posterior</h3></summary>
+  <summary><h3>E. Aturan dokumentasi dan transparansi pelaporan prior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aturan dokumentasi dan transparansi pelaporan prior.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian prior dan pemilihannya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa posterior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun catatan justifikasi prior yang dapat diaudit pembaca maupun peninjau sejawat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam prior dan pemilihannya</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tiga informasi wajib: bentuk distribusi, hyperparameter, alasan ilmiah</li>
+    <li>Pemisahan prior berbasis data lampau vs prior konvensional lemah</li>
+    <li>Pengungkapan konflik kepentingan bila prior memengaruhi kesimpulan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa posterior, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — memeriksa posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prior dan pemilihannya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Transparansi prior mencegah tuduhan manipulasi keyakinan awal demi hasil yang diinginkan (Kass &amp; Raftery, 1995).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa posterior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa posterior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Nyatakan rumus dan parameter prior secara eksplisit. 2. Sebutkan sumber (studi lampau, batas fisik, atau lemah informatif). 3. Siapkan minimal satu prior alternatif untuk analisis sensitivitas di Bab 16.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prior dan pemilihannya yang memuat memeriksa posterior: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada memeriksa posterior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa posterior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa posterior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Laporan teladan: 'Kami memakai prior Beta(2,8) karena laju cacat historis tahun lalu berkisar 15–25% dengan ukuran sampel ekuivalen 10 unit, serta menguji sensitivitas terhadap Beta(1,1).' Latihan: sunting kalimat kabur 'kami memakai prior standar'.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prior dan pemilihannya. Ruang subbab sebelumnya ("Menyimpulkan alasan pemilihan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas standar praregistrasi jurnal spesifik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan alasan pemilihan" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prior dan pemilihannya untuk dipakai pada bab berikutnya, "Fungsi kemungkinan". Pada peta cabang Statistika, pokok ini bertumpu pada pakem penduga tak bias, efisien, konsisten, dan cukup dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan kebiasaan pelaporan rapi untuk kajian kasus Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyembunyikan pilihan prior dari badan laporan atau tidak menguji apakah kesimpulan berubah dengan prior datar.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Fungsi kemungkinan</h2></summary>
+<summary><h2>Bab 3: Fungsi Kemungkinan (Likelihood) dalam Kerangka Bayes</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui kemungkinan sebagai fungsi parameter; Contoh kemungkinan binomial; Memeriksa puncak kemungkinan; Menyimpulkan bentuk kemungkinan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan fungsi kemungkinan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas peran fungsi kemungkinan p(y|θ) sebagai pembawa informasi data ke dalam pembaruan Bayes, termasuk sifat log-likelihood dan prinsip kemungkinan.</p>
 
   <details>
-  <summary><h3>A. Kemungkinan sebagai fungsi parameter</h3></summary>
+  <summary><h3>A. Membedakan fungsi peluang data dari fungsi kemungkinan parameter</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membedakan fungsi peluang data dari fungsi kemungkinan parameter.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kemungkinan sebagai fungsi parameter secara tepat dalam rangkaian fungsi kemungkinan. Pada akhir subbab, pembaca sanggup membedakan kemungkinan sebagai fungsi parameter dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam fungsi kemungkinan.</p>
+  <p>Memahami bahwa p(y|θ) dibaca sebagai fungsi dari θ saat data y telah diamati tetap.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kemungkinan sebagai fungsi parameter dalam fungsi kemungkinan</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Variabel bebas θ versus data teramati y</li>
+    <li>Mengapa luas di bawah kurva likelihood terhadap θ tidak harus 1</li>
+    <li>Likelihood bagi pengamatan saling bebas berupa hasil kali</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kemungkinan sebagai fungsi parameter, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — kemungkinan sebagai fungsi parameter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi kemungkinan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>L(θ; y) = ∏ᵢ₌₁ⁿ p(yᵢ|θ) untuk pengamatan i.i.d.; L(θ; y) bukan distribusi peluang atas θ sebelum dinormalisasi oleh π(θ) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kemungkinan sebagai fungsi parameter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kemungkinan sebagai fungsi parameter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tulis distribusi sampling satu observasi p(yᵢ|θ). 2. Kalikan untuk seluruh n data independen. 3. Buang konstanta yang tidak mengandung θ saat bekerja secara proporsional. 4. Cek domain θ yang valid.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fungsi kemungkinan yang memuat kemungkinan sebagai fungsi parameter: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada kemungkinan sebagai fungsi parameter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kemungkinan sebagai fungsi parameter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kemungkinan sebagai fungsi parameter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk k=6 dari n=20 Bernoulli, likelihood L(θ) = C(20,6)θ⁶(1−θ)¹⁴; faktor C(20,6)=38.760 boleh diabaikan saat menghitung kernel posterior karena tidak memuat θ. Latihan: tulis kernel likelihood untuk 3 observasi Poisson {2, 0, 4}.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini fungsi kemungkinan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kemungkinan binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup model data tersensor atau likelihood parsial survival.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kemungkinan sebagai fungsi parameter meletakkan bekal bagi seluruh rangkaian fungsi kemungkinan. Ke depan, hasilnya diteruskan ke "Contoh kemungkinan binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kemungkinan binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kemungkinan binomial secara tepat dalam rangkaian fungsi kemungkinan. Pada akhir subbab, pembaca sanggup membedakan contoh kemungkinan binomial dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam fungsi kemungkinan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kemungkinan binomial dalam fungsi kemungkinan</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kemungkinan binomial sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Unsur istilah yang menyusunnya (contoh kemungkinan binomial) diurai lebih dulu, sebab kekeliruan pada fungsi kemungkinan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kemungkinan binomial diringkas oleh pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kemungkinan binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kemungkinan binomial dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada contoh kemungkinan binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kemungkinan binomial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kemungkinan binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam fungsi kemungkinan. Ruang subbab sebelumnya ("Kemungkinan sebagai fungsi parameter") dan subbab berikutnya ("Memeriksa puncak kemungkinan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kemungkinan sebagai fungsi parameter" sebagai bekal masuk; tanpa bekal itu, contoh kemungkinan binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa puncak kemungkinan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kemungkinan binomial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa puncak kemungkinan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa puncak kemungkinan secara tepat dalam rangkaian fungsi kemungkinan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa puncak kemungkinan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa puncak kemungkinan dalam fungsi kemungkinan</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa puncak kemungkinan, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (memeriksa puncak kemungkinan) diurai lebih dulu, sebab kekeliruan pada fungsi kemungkinan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa puncak kemungkinan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa puncak kemungkinan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang fungsi kemungkinan yang memuat memeriksa puncak kemungkinan: diketahui dan ditanyakan ditulis lebih dulu, pakem statistik deskriptif lawan inferensial: generalisasi tak pasti diterapkan pada memeriksa puncak kemungkinan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa puncak kemungkinan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa puncak kemungkinan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi kemungkinan. Ruang subbab sebelumnya ("Contoh kemungkinan binomial") dan subbab berikutnya ("Menyimpulkan bentuk kemungkinan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kemungkinan binomial" sebagai bekal masuk; tanpa bekal itu, memeriksa puncak kemungkinan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan bentuk kemungkinan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan bentuk kemungkinan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan bentuk kemungkinan secara tepat dalam rangkaian fungsi kemungkinan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan bentuk kemungkinan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan bentuk kemungkinan dalam fungsi kemungkinan</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan bentuk kemungkinan dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (menyimpulkan bentuk kemungkinan) diurai lebih dulu, sebab kekeliruan pada fungsi kemungkinan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bentuk kemungkinan bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan bentuk kemungkinan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi kemungkinan diambil kasus yang memuat menyimpulkan bentuk kemungkinan, lalu menyimpulkan bentuk kemungkinan dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan bentuk kemungkinan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan bentuk kemungkinan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini fungsi kemungkinan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa puncak kemungkinan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa puncak kemungkinan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan bentuk kemungkinan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan fungsi kemungkinan dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian fungsi kemungkinan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam fungsi kemungkinan</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di fungsi kemungkinan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi fungsi kemungkinan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam fungsi kemungkinan. Ruang subbab sebelumnya ("Menyimpulkan bentuk kemungkinan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan bentuk kemungkinan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal fungsi kemungkinan untuk dipakai pada bab berikutnya, "Posterior". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan fungsi kemungkinan dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi komponen tengah rumus Bayes Bab 1 dan pasangan langsung prior Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjumlahkan nilai likelihood pada berbagai θ dan mengharapkan totalnya sama dengan 1.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Stabilitas numerik melalui log-likelihood</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah stabilitas numerik melalui log-likelihood.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan logaritma alami ℓ(θ) = ln L(θ;y) guna mencegah underflow numerik pada ukuran sampel besar.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konversi hasil kali menjadi penjumlahan</li>
+    <li>Pencegahan angka mendekati nol di komputer (underflow)</li>
+    <li>Trik log-sum-exp saat menormalisasi grid posterior</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>ℓ(θ) = ∑ᵢ₌₁ⁿ ln p(yᵢ|θ); saat normalisasi, kurangi nilai maksimum M = max ℓ(θ) terlebih dahulu agar exp(ℓ−M) ≤ 1 (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil logaritma alami tiap faktor peluang. 2. Jumlahkan seluruh data. 3. Tambahkan log-prior untuk mendapat log-posterior tak ternormalisasi. 4. Kurangi konstanta maksimum sebelum dieksponensialkan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk 1.000 data koin dengan p=0,5, L(0,5) ≈ 0,5¹⁰⁰⁰ ≈ 10⁻³⁰¹ (mendekati batas bawah float64), sementara ℓ(0,5) = −693,15 sangat aman dihitung. Latihan: tulis bentuk log-likelihood bagi distribusi Normal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas optimasi numerik Newton-Raphson atau L-BFGS secara kode.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Dipergunakan secara praktis pada hampiran grid posterior Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan ratusan peluang kecil langsung di spreadsheet hingga hasilnya terbulatkan menjadi 0,0000.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Statistik cukup (sufficient statistic) dan penyederhanaan data</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah statistik cukup (sufficient statistic) dan penyederhanaan data.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali ringkasan data minimal yang menyimpan seluruh informasi likelihood mengenai parameter θ.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Binomial: hanya butuh (k, n)</li>
+    <li>Normal σ diketahui: hanya butuh (x̄, n)</li>
+    <li>Mengapa urutan munculnya data i.i.d. tidak mengubah posterior</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika p(y|θ) = g(T(y),θ)h(y), maka π(θ|y) ∝ g(T(y),θ)π(θ) hanya bergantung pada statistik cukup T(y) (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Faktorkan likelihood ke bagian yang memuat θ dan bagian konstan terhadap θ. 2. Identifikasi ringkasan T(y). 3. Periksa apakah data mentah masih diperlukan untuk memeriksa asumsi model (independen/normal).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Data 20 lemparan koin [1,0,0,1,…] selalu memberi posterior identik asalkan k=6 dan n=20; namun urutan tetap penting untuk mengecek apakah lemparan tidak saling bebas. Latihan: sebutkan statistik cukup bagi model Poisson(λ).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teorema faktorisasi Fisher-Neyman lengkap dipelajari pada buku inferensi teoretis lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memudahkan perhitungan langsung pada model sekawan Bab 6 dan Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan pola urutan/pencilan data mentah semata karena posterior hanya memakai statistik cukup.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Hubungan kekuatan likelihood dengan ukuran sampel n</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah hubungan kekuatan likelihood dengan ukuran sampel n.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis bagaimana ketajaman puncak fungsi kemungkinan mengendalikan laju dominasi data terhadap prior.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penyempitan kurva likelihood berbanding 1/√n</li>
+    <li>Komparasi n=5 vs n=50 vs n=500 pada prior yang sama</li>
+    <li>Kapan likelihood datar dan prior mendominasi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada sampel kecil, lebar likelihood sebanding dengan prior sehingga posterior merupakan kompromi; pada n besar, likelihood tajam mendominasi (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung presisi data (mis. n/σ² untuk normal). 2. Bandingkan dengan presisi prior (1/τ₀²). 3. Rasio bobot data adalah (n/σ²) / (n/σ² + 1/τ₀²). 4. Tafsirkan arah tarikan rerata posterior.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan τ₀=4 dan σ=6, presisi prior = 0,0625. Saat n=4, bobot data 64%; saat n=16, bobot data 88%; saat n=100, bobot data 98%. Latihan: cari n agar bobot data tepat 50%.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup informasi Fisher ekspektasi penuh untuk model non-eksponensial.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan intuitif menuju penaksiran pengaruh prior di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira prior selalu merusak hasil penelitian meskipun ukuran sampel data sudah ratusan atau ribuan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kesalahan spesifikasi likelihood dan dampaknya pada posterior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kesalahan spesifikasi likelihood dan dampaknya pada posterior.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mewaspadai asumsi yang melekat dalam likelihood seperti independensi, normalitas, dan tidak adanya overdispersi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Akibat korelasi antar-pengamatan (pseudo-replication)</li>
+    <li>Akibat ekor tebal atau pencilan pada likelihood normal</li>
+    <li>Pemeriksaan kesesuaian model secara jujur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Posterior Bayes bersifat kondisional terhadap model p(y|θ); spesifikasi likelihood yang keliru menghasilkan posterior yang presisi namun meleset (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tinjau kembali mekanisme lahirnya data (hitung, biner, waktu, kontinu). 2. Cek apakah observasi benar-benar independen. 3. Uji apakah varians data sesuai asumsi model (mis. Poisson menuntut rerata = varians).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika 20 pasien sama diukur 5 kali lalu dianggap 100 data independen, likelihood terlalu tajam sehingga selang kredibel menyempit secara semu. Latihan: sebutkan dampak satu pencilan besar terhadap likelihood normal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengembangan model robust Student-t dan model hierarkis berada di luar tingkat pengantar ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga disiplin diagnostik model menuju prediksi posterior di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Terlalu fokus memperdebatkan pilihan prior sambil membiarkan asumsi likelihood yang jelas melanggar struktur data.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Posterior</h2></summary>
+<summary><h2>Bab 4: Membentuk dan Menghitung Distribusi Posterior</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui posterior sebagai hasil pembaruan; Contoh posterior proporsi; Memeriksa sebaran posterior; Menyimpulkan ringkasan posterior. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan posterior sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan cara memperoleh distribusi posterior baik secara eksak analitik (model sederhana) maupun numerik lewat hampiran grid saat solusi tertutup tidak tersedia.</p>
 
   <details>
-  <summary><h3>A. Posterior sebagai hasil pembaruan</h3></summary>
+  <summary><h3>A. Anatomi distribusi posterior sebagai kompromi berbobot</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah anatomi distribusi posterior sebagai kompromi berbobot.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan posterior sebagai hasil pembaruan secara tepat dalam rangkaian posterior. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai posterior sebagai hasil pembaruan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan secara intuitif bagaimana posterior menempatkan pusatnya di antara prior dan bukti sampel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok posterior sebagai hasil pembaruan dalam posterior</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Bobot proporsional terhadap ketepatan (presisi) masing-masing</li>
+    <li>Mengapa posterior selalu lebih sempit daripada prior pada model normal</li>
+    <li>Visualisasi tiga kurva: prior, likelihood terskala, posterior</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah posterior sebagai hasil pembaruan, dibaca persis dalam pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (posterior sebagai hasil pembaruan) diurai lebih dulu, sebab kekeliruan pada posterior umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada model sekawan, rerata posterior = w·estimasi_data + (1−w)·rerata_prior dengan 0 &lt; w &lt; 1 (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks posterior sebagai hasil pembaruan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada posterior sebagai hasil pembaruan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Plot prior dan likelihood pada sumbu parameter θ yang sama. 2. Identifikasi wilayah tumpang tindih keduanya. 3. Periksa apakah pusat posterior berada di antara kedua puncak. 4. Hitung ukuran penyusutan (shrinkage) dari data ke prior.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang posterior yang memuat posterior sebagai hasil pembaruan: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT diterapkan pada posterior sebagai hasil pembaruan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada posterior sebagai hasil pembaruan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada posterior sebagai hasil pembaruan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Prior Beta(2,8) berpusat di 0,20; data 6/20 berpusat di 0,30; posterior Beta(8,22) berpusat di 0,267 — tepat di antara 0,20 dan 0,30. Latihan: hitung bobot w data pada contoh ini (20/(10+20)=0,667).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam posterior. Ruang subbab berikutnya ("Contoh posterior proporsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fenomena multi-modal non-konveks hanya disinggung singkat sebagai motivasi komputasi lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, posterior sebagai hasil pembaruan meletakkan bekal bagi seluruh rangkaian posterior. Ke depan, hasilnya diteruskan ke "Contoh posterior proporsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Bab 2–3 menuju contoh analitik Bab 5–7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada posterior sebagai hasil pembaruan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (galat tipe I alarm palsu, tipe II, dan kuasa 1-beta); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira rerata posterior harus selalu tepat berada di tengah-tengah antara rerata prior dan proporsi sampel.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh posterior proporsi</h3></summary>
+  <summary><h3>B. Metode hampiran grid (grid approximation) satu parameter</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah metode hampiran grid (grid approximation) satu parameter.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh posterior proporsi secara tepat dalam rangkaian posterior. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh posterior proporsi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membangun posterior numerik pada kisi berhingga titik θ untuk prior maupun likelihood sembarang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh posterior proporsi dalam posterior</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Langkah diskretisasi domain θ menjadi G titik</li>
+    <li>Evaluasi prior dan likelihood pada tiap titik kisi</li>
+    <li>Normalisasi jumlah menjadi 1 sehingga mudah dihitung selang</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh posterior proporsi dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — contoh posterior proporsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>π_grid(θ_g|y) = [π(θ_g)p(y|θ_g)] / ∑_{j=1}^G [π(θ_j)p(y|θ_j)] untuk g = 1, …, G (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh posterior proporsi bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh posterior proporsi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tentukan rentang dan kerapatan kisi (mis. G=100 titik pada [0,1]). 2. Hitung prior dan likelihood (atau dalam skala log). 3. Normalisasi hingga jumlah = 1. 4. Gunakan bobot diskret untuk menghitung rerata dan kuantil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi posterior diambil kasus yang memuat contoh posterior proporsi, lalu contoh posterior proporsi dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh posterior proporsi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh posterior proporsi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk k=6, n=20 dengan prior tak sekawan (segitiga atau terpotong [0,05; 0,60]), kisi 100 titik memberi hasil akurat hingga 3 desimal tanpa integral rumit. Latihan: sebutkan batas metode grid saat jumlah parameter d ≥ 4 (kutukan dimensi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam posterior. Ruang subbab sebelumnya ("Posterior sebagai hasil pembaruan") dan subbab berikutnya ("Memeriksa sebaran posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas algoritma MCMC (Metropolis-Hastings/HMC) secara pemrograman.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Posterior sebagai hasil pembaruan" sebagai bekal masuk; tanpa bekal itu, contoh posterior proporsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sebaran posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan posterior dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan alat hitung universal saat prior tidak cocok dengan keluarga sekawan Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kisi terlalu kasar (mis. hanya 5 titik) sehingga memotong puncak posterior yang sempit.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa sebaran posterior</h3></summary>
+  <summary><h3>C. Mengambil sampel acak dari posterior grid untuk meringkas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengambil sampel acak dari posterior grid untuk meringkas.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sebaran posterior secara tepat dalam rangkaian posterior. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sebaran posterior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengubah tabel peluang posterior grid menjadi ribuan sampel simulasi θ^(s) yang mudah dianalisis.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sebaran posterior dalam posterior</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penarikan ulang terbobot sesuai massa peluang posterior</li>
+    <li>Menghitung peluang P(θ &gt; c|y) cukup dengan proporsi sampel</li>
+    <li>Kemudahan meneruskan sampel θ^(s) ke prediksi data baru</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebaran posterior sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sebaran posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di posterior, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>P(θ &gt; c|y) ≈ (1/S) ∑_{s=1}^S I(θ^(s) &gt; c) untuk S sampel besar dari posterior (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sebaran posterior diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sebaran posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Bangkitkan S = 10.000 sampel dari titik kisi berbobot posterior. 2. Hitung proporsi sampel yang memenuhi kondisi (mis. θ &gt; 0,25). 3. Hitung rerata, median, dan kuantil 2,5% serta 97,5% langsung dari sampel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sebaran posterior dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada memeriksa sebaran posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sebaran posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sebaran posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dari Beta(8,22), sekitar 58% massa peluang berada di atas 0,25 dan 95% CrI berada di [0,127; 0,435]. Dengan sampel simulasi, menghitung peluang fungsi rumit seperti θ/(1−θ) (odds) sama mudahnya. Latihan: jelaskan sumber galat Monte Carlo saat S hanya 50.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam posterior. Ruang subbab sebelumnya ("Contoh posterior proporsi") dan subbab berikutnya ("Menyimpulkan ringkasan posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode diagnosa rantai Markov (R-hat, ESS) tidak diperlukan pada sampel independen grid.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh posterior proporsi" sebagai bekal masuk; tanpa bekal itu, memeriksa sebaran posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan ringkasan posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebaran posterior sebagai bahan mentahnya.</p>
+  <p>Melengkapi Bab 8 (ringkasan posterior) dan Bab 10 (simulasi prediktif).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sebaran posterior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam posterior. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengambil sampel tanpa memperhitungkan bobot peluang posterior sehingga hanya meniru rentang kisi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan ringkasan posterior</h3></summary>
+  <summary><h3>D. Verifikasi kewajaran posterior dan konsistensi batas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah verifikasi kewajaran posterior dan konsistensi batas.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan ringkasan posterior secara tepat dalam rangkaian posterior. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan ringkasan posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam posterior.</p>
+  <p>Memastikan distribusi posterior valid (non-negatif, terintegrasi 1, berada di domain parameter sah).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan ringkasan posterior dalam posterior</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pemeriksaan batas domain (mis. p ∈ [0,1], σ &gt; 0)</li>
+    <li>Pengecekan stabilitas numerik terhadap resolusi grid G</li>
+    <li>Perbandingan hasil grid terhadap rumus analitik untuk uji kode</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan ringkasan posterior, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan ringkasan posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di posterior, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Uji resolusi: jika G digandakan dari 100 ke 200, perubahan rerata dan batas 95% CrI harus sangat kecil (&lt; 0,002) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan ringkasan posterior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan ringkasan posterior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Cek jumlah bobot posterior ≈ 1,0000. 2. Cek apakah nilai parameter melanggar domain. 3. Bandingkan dengan rumus Beta-Binomial bila prior sekawan dipakai. 4. Tingkatkan G bila kurva tampak patah-patah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang posterior yang memuat menyimpulkan ringkasan posterior: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada menyimpulkan ringkasan posterior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan ringkasan posterior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan ringkasan posterior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada contoh k=6, n=20 dengan prior Beta(2,8), hasil grid G=200 memberi rerata 0,267 — tepat cocok dengan rumus eksak 8/30. Latihan: deteksi mengapa kisi θ ∈ [0, 1] dengan G=10 gagal pada n=1000, k=500.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam posterior. Ruang subbab sebelumnya ("Memeriksa sebaran posterior") dan subbab berikutnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas pembuktian formal konvergensi kuadratur Gauss.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sebaran posterior" sebagai bekal masuk; tanpa bekal itu, menyimpulkan ringkasan posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi langkah audit hitung sebelum merangkum posterior pada Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ringkasan posterior ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melaporkan hasil grid tanpa pernah mengecek apakah puncak posterior jatuh tepat di ujung batas kisi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun prior</h3></summary>
+  <summary><h3>E. Membandingkan solusi eksak sekawan, grid, dan hampiran normal</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan solusi eksak sekawan, grid, dan hampiran normal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun prior secara tepat dalam rangkaian posterior. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun prior dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memilih metode komputasi posterior paling tepat berdasarkan bentuk model dan ketersediaan waktu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun prior dalam posterior</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Kelebihan solusi tertutup sekawan (cepat, eksak, intuitif)</li>
+    <li>Kelebihan grid (fleksibel untuk 1–2 parameter)</li>
+    <li>Kapan hampiran normal (Laplace) cukup memadai</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun prior sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — latihan menyusun prior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada satu parameter dengan prior datar dan n besar, π(θ|y) ≈ N(θ_MAP, I_obs(θ_MAP)⁻¹) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun prior diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun prior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Cek apakah pasangan prior-likelihood bersifat sekawan (Bab 5). 2. Jika tidak dan parameter ≤ 2, gunakan hampiran grid. 3. Jika n sangat besar dan posterior simetris, hampiran Laplace dapat dipakai. 4. Validasi hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun prior dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada latihan menyusun prior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun prior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun prior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Beta(8,22) masih sedikit miring kanan (rerata 0,267 vs modus 0,250), sehingga solusi eksak atau grid lebih akurat daripada hampiran normal simetris. Latihan: tentukan metode terbaik untuk model dua proporsi independen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini posterior dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan ringkasan posterior") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Variational inference dan HMC tidak dibahas di tingkat pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan ringkasan posterior" sebagai bekal masuk; tanpa bekal itu, latihan menyusun prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun prior sebagai bahan mentahnya.</p>
+  <p>Menyiapkan transisi mulus ke konsep prior sekawan di Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun prior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam posterior. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa posterior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian posterior. Pada akhir subbab, pembaca sanggup membedakan memeriksa posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam posterior.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa posterior dalam posterior</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa posterior, dibaca persis dalam pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Pembaca dikenalkan pada kosakata pokoknya — memeriksa posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di posterior, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa posterior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa posterior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang posterior yang memuat memeriksa posterior: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada memeriksa posterior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa posterior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa posterior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini posterior dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun prior" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal posterior untuk dipakai pada bab berikutnya, "Prior sekawan". Pada peta cabang Statistika, pokok ini bertumpu pada pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa posterior ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai hampiran normal pada data Binomial dengan k=0 sehingga selang kredibel menghasilkan peluang negatif.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Prior sekawan</h2></summary>
+<summary><h2>Bab 5: Prior Sekawan (Conjugate Priors)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui pasangan sebaran sekawan; Contoh prior beta untuk proporsi; Memeriksa bentuk sekawan; Menyimpulkan keuntungan sekawan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan prior sekawan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan konsep keluarga prior sekawan di mana posterior tetap berada pada keluarga distribusi yang sama dengan prior, sehingga pembaruan cukup dilakukan dengan memperbarui hyperparameter.</p>
 
   <details>
-  <summary><h3>A. Pasangan sebaran sekawan</h3></summary>
+  <summary><h3>A. Definisi dan keuntungan matematis keluarga sekawan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah definisi dan keuntungan matematis keluarga sekawan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pasangan sebaran sekawan secara tepat dalam rangkaian prior sekawan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pasangan sebaran sekawan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami mengapa pasangan prior-likelihood tertentu menghasilkan bentuk posterior tertutup yang sederhana.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pasangan sebaran sekawan dalam prior sekawan</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Arti penutupan keluarga distribusi di bawah perkalian likelihood</li>
+    <li>Interpretasi hyperparameter prior sebagai pseudo-data</li>
+    <li>Penghematan komputasi dan kejernihan intuisi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pasangan sebaran sekawan sebagaimana dirumuskan pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (pasangan sebaran sekawan) diurai lebih dulu, sebab kekeliruan pada prior sekawan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Keluarga F sekawan terhadap likelihood L bila π ∈ F ⇒ π(·|y) ∈ F (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pasangan sebaran sekawan diringkas oleh pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pasangan sebaran sekawan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tulis kernel prior dan kernel likelihood. 2. Gabungkan pangkat dan eksponen variabel θ yang sama. 3. Kenali keluarga distribusi yang dihasilkan. 4. Baca aturan pembaruan hyperparameter.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pasangan sebaran sekawan dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada pasangan sebaran sekawan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pasangan sebaran sekawan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pasangan sebaran sekawan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pasangan Beta dan Binomial menghasilkan posterior Beta; pasangan Normal dan Normal (σ diketahui) menghasilkan posterior Normal. Latihan: cek apakah prior Seragam U(0,1) termasuk kasus khusus keluarga Beta.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prior sekawan. Ruang subbab berikutnya ("Contoh prior beta untuk proporsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membuktikan teorema umum keluarga eksponensial (Pitman-Koopman-Darmois).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pasangan sebaran sekawan meletakkan bekal bagi seluruh rangkaian prior sekawan. Ke depan, hasilnya diteruskan ke "Contoh prior beta untuk proporsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pasangan sebaran sekawan sebagai bahan mentahnya.</p>
+  <p>Menjadi payung teori untuk Beta-Binomial (Bab 6) dan Normal-Normal (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pasangan sebaran sekawan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam prior sekawan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira prior sekawan dipilih semata demi kemudahan tanpa peduli apakah bentuknya sesuai pengetahuan domain.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh prior beta untuk proporsi</h3></summary>
+  <summary><h3>B. Katalog empat pasangan sekawan utama tingkat pengantar</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah katalog empat pasangan sekawan utama tingkat pengantar.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh prior beta untuk proporsi secara tepat dalam rangkaian prior sekawan. Pada akhir subbab, pembaca sanggup membedakan contoh prior beta untuk proporsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prior sekawan.</p>
+  <p>Mengenali peta pasangan prior-likelihood-posterior untuk data biner, cacahan, rerata, dan varians.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh prior beta untuk proporsi dalam prior sekawan</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Beta–Binomial untuk proporsi p</li>
+    <li>Gamma–Poisson untuk laju kejadian λ</li>
+    <li>Normal–Normal untuk rerata μ (σ diketahui)</li>
+    <li>Inverse-Gamma–Normal untuk varians σ² (μ diketahui)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh prior beta untuk proporsi sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (contoh prior beta untuk proporsi) diurai lebih dulu, sebab kekeliruan pada prior sekawan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Gamma(α,β) + ∑yᵢ (n data Poisson) → Gamma(α + ∑yᵢ, β + n) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh prior beta untuk proporsi diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh prior beta untuk proporsi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Kenali tipe data pengamatan (biner, hitung, kontinu). 2. Pilih baris katalog sekawan yang cocok. 3. Catat konvensi laju (rate) vs skala (scale) pada Gamma sebelum menghitung. 4. Perbarui hyperparameter.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh prior beta untuk proporsi dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada contoh prior beta untuk proporsi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh prior beta untuk proporsi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh prior beta untuk proporsi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Prior laju keluhan harian λ ~ Gamma(2,1) (rerata 2/hari); selama 5 hari diamati 15 keluhan → posterior Gamma(17, 6) dengan rerata 2,83/hari. Latihan: hitung rerata posterior untuk prior Gamma(4,2) dengan hasil yang sama.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prior sekawan. Ruang subbab sebelumnya ("Pasangan sebaran sekawan") dan subbab berikutnya ("Memeriksa bentuk sekawan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model Dirichlet-Multinomial multivariat tidak dibahas mendalam di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pasangan sebaran sekawan" sebagai bekal masuk; tanpa bekal itu, contoh prior beta untuk proporsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bentuk sekawan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh prior beta untuk proporsi sebagai bahan mentahnya.</p>
+  <p>Memberi gambaran menyeluruh sebelum pendalaman khusus Bab 6 dan Bab 7.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar parameter skala (scale) dan parameter laju (rate) pada distribusi Gamma di perangkat lunak.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa bentuk sekawan</h3></summary>
+  <summary><h3>C. Mengartikan hyperparameter prior sebagai pengamatan semu</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengartikan hyperparameter prior sebagai pengamatan semu.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bentuk sekawan secara tepat dalam rangkaian prior sekawan. Pada akhir subbab, pembaca sanggup membedakan memeriksa bentuk sekawan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prior sekawan.</p>
+  <p>Mengukur besarnya pengaruh prior terhadap posterior dalam satuan jumlah pengamatan equivalen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa bentuk sekawan dalam prior sekawan</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Beta(α,β) setara α−1 sukses dan β−1 gagal (atau α+β total)</li>
+    <li>Gamma(α,β) setara α kejadian dalam β unit waktu</li>
+    <li>Normal(μ₀, τ₀²) setara σ²/τ₀² pengamatan fiktif</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa bentuk sekawan sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bentuk sekawan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prior sekawan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ukuran sampel ekuivalen Normal: n₀ = σ² / τ₀²; jika τ₀ = σ, prior hanya bernilai 1 pengamatan (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa bentuk sekawan diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa bentuk sekawan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung ukuran sampel ekuivalen n₀ dari hyperparameter prior. 2. Bandingkan n₀ dengan ukuran sampel data aktual n. 3. Evaluasi rasio n₀/(n₀+n) untuk mengetahui persentase bobot prior.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa bentuk sekawan dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada memeriksa bentuk sekawan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa bentuk sekawan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa bentuk sekawan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada kasus σ=6 dan τ₀=4, n₀ = 36/16 = 2,25 pengamatan; dengan n=16 data aktual, prior menyumbang 2,25/18,25 = 12,3% bobot. Latihan: cari nilai τ₀ agar n₀ tepat bernilai 9 saat σ=6.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prior sekawan. Ruang subbab sebelumnya ("Contoh prior beta untuk proporsi") dan subbab berikutnya ("Menyimpulkan keuntungan sekawan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Interpretasi ini khusus untuk model sekawan satu parameter.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh prior beta untuk proporsi" sebagai bekal masuk; tanpa bekal itu, memeriksa bentuk sekawan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan keuntungan sekawan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa bentuk sekawan sebagai bahan mentahnya.</p>
+  <p>Membantu pembaca memeriksa kekuatan prior secara kritis di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan prior Beta(50,50) secara ceroboh pada sampel kecil n=10 sehingga prior menguasai 91% keputusan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan keuntungan sekawan</h3></summary>
+  <summary><h3>D. Fleksibilitas keluarga sekawan dan batasnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah fleksibilitas keluarga sekawan dan batasnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan keuntungan sekawan secara tepat dalam rangkaian prior sekawan. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan keuntungan sekawan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prior sekawan.</p>
+  <p>Mengetahui kapan keluarga sekawan terlalu kaku (mis. keyakinan bimodal atau terpotong) sehingga perlu beralih ke grid.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan keuntungan sekawan dalam prior sekawan</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Contoh keyakinan dua puncak (bimodal) yang tidak dapat diwakili satu Beta</li>
+    <li>Penggunaan campuran prior sekawan (mixture of conjugate priors)</li>
+    <li>Peralihan praktis ke grid approximation</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan keuntungan sekawan sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (menyimpulkan keuntungan sekawan) diurai lebih dulu, sebab kekeliruan pada prior sekawan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Campuran ∑ wⱼ πⱼ(θ) dari prior sekawan tetap menghasilkan campuran posterior sekawan dengan bobot yang diperbarui oleh bukti marjinal pⱼ(y) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan keuntungan sekawan diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan keuntungan sekawan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Gambarkan bentuk keyakinan awal yang sesungguhnya. 2. Jika unimodal halus, gunakan sekawan tunggal. 3. Jika bimodal atau berbatas tegas, gunakan campuran atau grid. 4. Bandingkan kedua hasil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan keuntungan sekawan dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada menyimpulkan keuntungan sekawan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan keuntungan sekawan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan keuntungan sekawan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika seorang teknisi yakin mesin berada di kondisi 'prima' (cacat ≈ 2%) atau 'aus' (cacat ≈ 25%), satu kurva Beta tidak memadai — gunakan campuran dua Beta atau grid. Latihan: beri contoh situasi lain yang memunculkan prior bimodal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini prior sekawan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa bentuk sekawan") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menguraikan algoritma EM untuk model campuran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa bentuk sekawan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan keuntungan sekawan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan keuntungan sekawan sebagai bahan mentahnya.</p>
+  <p>Menjaga agar pembaca tidak memaksakan model sekawan secara membabi buta.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memotong kurva prior dengan angka sembarang tanpa menormalisasi ulang bobot peluangnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa posterior</h3></summary>
+  <summary><h3>E. Latihan cepat memodifikasi dan mengenali pasangan sekawan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan cepat memodifikasi dan mengenali pasangan sekawan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian prior sekawan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa posterior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih kecepatan identifikasi aturan pembaruan parameter dari bentuk aljabar kernel posterior.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam prior sekawan</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penyederhanaan kernel Beta(α−1, β−1) × p^k(1−p)^{n−k}</li>
+    <li>Penyederhanaan kernel eksponensial kuadrat Normal</li>
+    <li>Pemeriksaan cepat dimensi satuan parameter</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa posterior dipahami mengikuti pakem cabang Statistika — metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — memeriksa posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prior sekawan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Fokus pada bagian yang memuat θ: untuk p, gabungkan eksponen p dan (1−p); untuk λ, gabungkan eksponen λ dan koefisien −λ (Bayes, 1763).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa posterior bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tulis perkalian kernel prior dan likelihood. 2. Kelompokkan seluruh suku dengan variabel θ. 3. Abaikan konstanta murni. 4. Cocokkan bentuk akhir dengan katalog distribusi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prior sekawan diambil kasus yang memuat memeriksa posterior, lalu memeriksa posterior dikerjakan mengikuti pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Kernel λ^{3}e^{−2λ} dikali λ^{5}e^{−4λ} menjadi λ^{8}e^{−6λ} → Gamma(9, 6) karena pangkat Gamma adalah α−1. Latihan: kenali distribusi posterior untuk prior p⁴(1−p)⁴ dengan 3 sukses dari 10 percobaan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prior sekawan. Ruang subbab sebelumnya ("Menyimpulkan keuntungan sekawan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mencakup satu parameter skalar; prior konjugat multivariat Normal-Wishart berada di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan keuntungan sekawan" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prior sekawan untuk dipakai pada bab berikutnya, "Posterior beta-binomial". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan prior sekawan dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 5 dan mengantar langsung ke pembahasan penuh Beta-Binomial di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambahkan +1 saat membaca parameter α dari pangkat λ^{α−1} pada distribusi Gamma.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Posterior beta-binomial</h2></summary>
+<summary><h2>Bab 6: Model Posterior Beta-Binomial</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui pembaruan dengan pasangan beta-binomial; Contoh hitung posterior beta-binomial; Memeriksa parameter posterior; Menyimpulkan bentuk posterior. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan posterior beta-binomial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas secara mendalam kasus Bayes paling populer bagi proporsi θ ∈ [0,1]: pembaruan prior Beta(α₀,β₀) dengan data Binomial(n,k) menjadi posterior Beta(α₀+k, β₀+n−k).</p>
 
   <details>
-  <summary><h3>A. Pembaruan dengan pasangan beta-binomial</h3></summary>
+  <summary><h3>A. Sifat bentuk, rerata, modus, dan varians distribusi Beta</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah sifat bentuk, rerata, modus, dan varians distribusi Beta.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembaruan dengan pasangan beta-binomial secara tepat dalam rangkaian posterior beta-binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembaruan dengan pasangan beta-binomial — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menguasai karakteristik geometris Beta(α,β) agar dapat memilih prior dan membaca posterior dengan tepat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembaruan dengan pasangan beta-binomial dalam posterior beta-binomial</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rerata α/(α+β) dan modus (α−1)/(α+β−2) untuk α,β &gt; 1</li>
+    <li>Varians αβ / [(α+β)²(α+β+1)]</li>
+    <li>Bentuk khusus: Beta(1,1) seragam, Beta(0,5; 0,5) Jeffreys</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembaruan dengan pasangan beta-binomial sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — pembaruan dengan pasangan beta-binomial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior beta-binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk θ ~ Beta(α,β): E(θ) = α/(α+β); Mode(θ) = (α−1)/(α+β−2) (α,β&gt;1); Var(θ) = αβ/[(α+β)²(α+β+1)] (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembaruan dengan pasangan beta-binomial diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembaruan dengan pasangan beta-binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung jumlah parameter n_eff = α+β. 2. Hitung rerata dan varians. 3. Periksa kemencengan dengan membandingkan rerata terhadap modus. 4. Pastikan kedua parameter bernilai positif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembaruan dengan pasangan beta-binomial dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada pembaruan dengan pasangan beta-binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembaruan dengan pasangan beta-binomial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembaruan dengan pasangan beta-binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Beta(2,8) memiliki E=0,20, Mode=1/8=0,125, dan SD=√(16/(100×11))=0,121 — jelas miring ke kanan. Latihan: hitung E, Mode, dan SD untuk Beta(8,22).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam posterior beta-binomial. Ruang subbab berikutnya ("Contoh hitung posterior beta-binomial") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan fungsi Beta B(α,β) = Γ(α)Γ(β)/Γ(α+β) via integral Euler.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembaruan dengan pasangan beta-binomial meletakkan bekal bagi seluruh rangkaian posterior beta-binomial. Ke depan, hasilnya diteruskan ke "Contoh hitung posterior beta-binomial", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembaruan dengan pasangan beta-binomial sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh hitung posterior beta-binomial</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hitung posterior beta-binomial secara tepat dalam rangkaian posterior beta-binomial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh hitung posterior beta-binomial dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh hitung posterior beta-binomial dalam posterior beta-binomial</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh hitung posterior beta-binomial sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Istilah penyusunnya — contoh hitung posterior beta-binomial — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior beta-binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh hitung posterior beta-binomial diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh hitung posterior beta-binomial pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh hitung posterior beta-binomial dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada contoh hitung posterior beta-binomial, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh hitung posterior beta-binomial yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh hitung posterior beta-binomial dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam posterior beta-binomial. Ruang subbab sebelumnya ("Pembaruan dengan pasangan beta-binomial") dan subbab berikutnya ("Memeriksa parameter posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembaruan dengan pasangan beta-binomial" sebagai bekal masuk; tanpa bekal itu, contoh hitung posterior beta-binomial kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa parameter posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh hitung posterior beta-binomial sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar komputasi seluruh contoh proporsi pada Bab 6, 9, 10, 13, dan 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh hitung posterior beta-binomial rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam posterior beta-binomial. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan rumus modus (α−1)/(α+β−2) ketika α ≤ 1 atau β ≤ 1 (modus justru berada di batas 0 atau 1).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa parameter posterior</h3></summary>
+  <summary><h3>B. Aturan pembaruan Beta(α₀,β₀) + Binomial(n,k) → Beta(α₁,β₁)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aturan pembaruan Beta(α₀,β₀) + Binomial(n,k) → Beta(α₁,β₁).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa parameter posterior secara tepat dalam rangkaian posterior beta-binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa parameter posterior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung parameter posterior eksak untuk proporsi sukses/cacat beserta ringkasan pusat dan sebaran.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa parameter posterior dalam posterior beta-binomial</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>α₁ = α₀ + k (sukses) dan β₁ = β₀ + (n − k) (gagal)</li>
+    <li>Rerata posterior sebagai rata-rata tertimbang prior dan proporsi sampel</li>
+    <li>Penyempitan simpangan baku posterior seiring membesarnya n</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa parameter posterior dipahami mengikuti pakem cabang Statistika — metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — memeriksa parameter posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior beta-binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E(θ|k,n) = [(α₀+β₀)/(α₀+β₀+n)]·m₀ + [n/(α₀+β₀+n)]·(k/n) (Bayes, 1763; Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa parameter posterior bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa parameter posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tetapkan α₀, β₀ dari prior. 2. Hitung k (kejadian target) dan n−k (komplemen). 3. Tambahkan untuk memperoleh α₁ dan β₁. 4. Hitung rerata, modus, simpangan baku, dan 95% selang kredibel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi posterior beta-binomial diambil kasus yang memuat memeriksa parameter posterior, lalu memeriksa parameter posterior dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa parameter posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa parameter posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Prior Beta(2,8) (E=0,20) mendapat data k=6 cacat dari n=20 unit (p̂=0,30). Posterior: Beta(8,22), E=8/30=0,267, Mode=7/28=0,250, 95% CrI [0,127; 0,435]. Latihan: perbarui lagi jika ditemukan 3 cacat dari 10 unit baru.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini posterior beta-binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh hitung posterior beta-binomial") dan subbab berikutnya ("Menyimpulkan bentuk posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya berlaku jika n percobaan saling bebas dengan peluang θ konstan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hitung posterior beta-binomial" sebagai bekal masuk; tanpa bekal itu, memeriksa parameter posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan bentuk posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan posterior beta-binomial dengan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi kasus acuan utama untuk selang kredibel (Bab 9) dan prediksi Beta-Binomial (Bab 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa parameter posterior, kekeliruan khas pembaca adalah tertukar antara memeriksa parameter posterior dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menambahkan total n (bukan n−k) ke parameter β₀ sehingga menghitung gagal dua kali.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan bentuk posterior</h3></summary>
+  <summary><h3>C. Menangani kasus ekstrem nol kejadian (k = 0) atau semua kejadian (k = n)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menangani kasus ekstrem nol kejadian (k = 0) atau semua kejadian (k = n).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan bentuk posterior secara tepat dalam rangkaian posterior beta-binomial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan bentuk posterior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan keunggulan pendekatan Bayes dalam memberi estimasi proporsi halus saat proporsi sampel klasik menjadi 0 atau 1.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan bentuk posterior dalam posterior beta-binomial</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Kegagalan selang Wald klasik saat k=0 (batas [0, 0])</li>
+    <li>Peran Beta(1,1) menghasilkan posterior Beta(1, n+1) — aturan suksesi Laplace</li>
+    <li>Aturan praktis batas atas 95% saat k=0</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan bentuk posterior dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — menyimpulkan bentuk posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior beta-binomial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan prior Beta(1,1) dan k=0 dari n uji: θ|y ~ Beta(1, n+1), sehingga E(θ|y) = 1/(n+2) dan P(θ &gt; c|y) = (1−c)^{n+1} (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bentuk posterior bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan bentuk posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Terapkan prior lemah yang sah (seperti Beta(1,1)). 2. Bentuk posterior Beta(1, n+1). 3. Cari kuantil 95% satu sisi atas U = 1 − 0,05^{1/(n+1)}. 4. Bandingkan dengan pendekatan aturan tiga (3/n).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi posterior beta-binomial diambil kasus yang memuat menyimpulkan bentuk posterior, lalu menyimpulkan bentuk posterior dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan bentuk posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan bentuk posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika 0 cacat ditemukan pada n=20 uji, prior Beta(1,1) memberi posterior Beta(1,21) dengan rerata 0,045 dan batas atas 95% satu sisi 1 − 0,05^{1/21} = 0,133 (≈ 2,7/20). Latihan: hitung batas atas 95% satu sisi bila n=50 dan k=0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini posterior beta-binomial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa parameter posterior") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan eksak dengan selang Clopper-Pearson dibahas ringkas sebagai rujukan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa parameter posterior" sebagai bekal masuk; tanpa bekal itu, menyimpulkan bentuk posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan posterior beta-binomial dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan nilai praktis Bayes dalam uji keandalan dan kontrol kualitas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tingkat cacat populasi 'pasti nol' hanya karena k=0 pada sampel kecil n=20.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung peluang hipotesis arah P(θ &gt; θ₀|y) secara langsung</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung peluang hipotesis arah P(θ &gt; θ₀|y) secara langsung.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian posterior beta-binomial. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan fungsi distribusi kumulatif Beta untuk menjawab pertanyaan keputusan langsung mengenai proporsi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam posterior beta-binomial</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perbedaan antara P(θ &gt; θ₀|y) dan nilai-p klasik</li>
+    <li>Evaluasi batas ambang risiko (mis. laju cacat melampaui 25%)</li>
+    <li>Rasio peluang posterior (posterior odds)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada posterior beta-binomial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(θ &gt; θ₀|y) = 1 − F_{Beta(α₁,β₁)}(θ₀); Odds_post = P(θ&gt;θ₀|y) / P(θ≤θ₀|y) (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan ambang keputusan θ₀ sesuai batas toleransi. 2. Evaluasi luas ekor kanan distribusi Beta posterior di atas θ₀. 3. Hitung pula rasio odds jika dibandingkan dengan prior odds. 4. Laporkan peluang eksaknya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang posterior beta-binomial yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada kasus Beta(8,22), peluang bahwa laju cacat sebenarnya melebihi θ₀=0,30 adalah sekitar 0,324 (32,4%). Bandingkan dengan prior Beta(2,8) yang memiliki P(θ&gt;0,30)≈0,196. Latihan: tafsirkan arti praktis angka 32,4% bagi manajer mutu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam posterior beta-binomial. Ruang subbab sebelumnya ("Menyimpulkan bentuk posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji titik nol presisi H₀: θ = θ₀ membutuhkan Bayes factor (Kass &amp; Raftery, 1995), bukan sekadar ekor Beta.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan bentuk posterior" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal posterior beta-binomial untuk dipakai pada bab berikutnya, "Posterior normal dengan ragam diketahui". Pada peta cabang Statistika, pokok ini bertumpu pada pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan perbandingan tafsiran Bayes vs klasik di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut peluang posterior P(θ &gt; 0,30|y) = 0,324 sebagai nilai-p statistik uji klasik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan perbandingan beberapa prior Beta terhadap satu data</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah ringkasan perbandingan beberapa prior Beta terhadap satu data.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melihat secara langsung dampak pilihan prior seragam, Jeffreys, optimistik, dan pesimistik pada data k=6, n=20.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Beta(1,1) seragam: posterior Beta(7,15), E=0,318</li>
+    <li>Beta(0,5; 0,5) Jeffreys: posterior Beta(6,5; 14,5), E=0,310</li>
+    <li>Beta(2,8) informatif: posterior Beta(8,22), E=0,267</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selisih antar-rerata posterior mengecil cepat begitu n meningkat melampaui ukuran sampel ekuivalen prior (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun tabel 4 baris (Seragam, Jeffreys, Informatif Rendah, Informatif Tinggi). 2. Hitung α₁, β₁, rerata, dan 95% CrI untuk tiap baris. 3. Periksa apakah keputusan operasional tetap konsisten.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada data k=6, n=20, baik prior seragam (E=0,318) maupun Jeffreys (E=0,310) sangat berdekatan; hanya prior pesimistik kuat yang menarik ke bawah. Latihan: ulangi tabel yang sama untuk data lebih besar k=60, n=200.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas hierarki Beta-Binomial multi-pabrik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pembuka konkret analisis sensitivitas prior pada Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah prior di tengah jalan hanya untuk mendapatkan rerata posterior yang sesuai keinginan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Posterior normal dengan ragam diketahui</h2></summary>
+<summary><h2>Bab 7: Model Posterior Normal-Normal (Ragam Diketahui)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui pembaruan rata-rata beragam diketahui; Contoh hitung posterior normal; Memeriksa pengaruh ragam; Menyimpulkan bentuk posterior normal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan posterior normal dengan ragam diketahui sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pembaruan Bayes untuk parameter rerata μ ∈ ℝ ketika simpangan baku data σ diketahui dan prior berdistribusi Normal N(μ₀, τ₀²).</p>
 
   <details>
-  <summary><h3>A. Pembaruan rata-rata beragam diketahui</h3></summary>
+  <summary><h3>A. Aturan pembaruan presisi pada model Normal-Normal</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aturan pembaruan presisi pada model Normal-Normal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembaruan rata-rata beragam diketahui secara tepat dalam rangkaian posterior normal dengan ragam diketahui. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembaruan rata-rata beragam diketahui — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung hyperparameter posterior (μ₁, τ₁²) memakai penjumlahan presisi prior dan presisi data.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembaruan rata-rata beragam diketahui dalam posterior normal dengan ragam diketahui</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi presisi κ = 1/varians</li>
+    <li>Presisi posterior adalah jumlah presisi prior dan presisi data</li>
+    <li>Rerata posterior sebagai rata-rata tertimbang presisi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembaruan rata-rata beragam diketahui, dibaca persis dalam pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (pembaruan rata-rata beragam diketahui) diurai lebih dulu, sebab kekeliruan pada posterior normal dengan ragam diketahui umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>κ₀ = 1/τ₀², κ_d = n/σ², τ₁² = 1/(κ₀ + κ_d), dan μ₁ = (κ₀μ₀ + κ_d x̄)/(κ₀ + κ_d) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembaruan rata-rata beragam diketahui.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembaruan rata-rata beragam diketahui, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung presisi prior κ₀ = 1/τ₀². 2. Hitung presisi data κ_d = n/σ². 3. Jumlahkan untuk memperoleh κ₁ = κ₀ + κ_d dan τ₁ = 1/√κ₁. 4. Hitung μ₁ dan 95% selang kredibel μ₁ ± 1,96τ₁.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang posterior normal dengan ragam diketahui yang memuat pembaruan rata-rata beragam diketahui: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada pembaruan rata-rata beragam diketahui baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembaruan rata-rata beragam diketahui diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembaruan rata-rata beragam diketahui, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Prior N(50; 4²) (κ₀=0,0625), σ=6, n=16, x̄=53,5 (κ_d=16/36=0,4444). Diperoleh κ₁=0,5069, τ₁=1,40, μ₁=53,07, 95% CrI [50,32; 55,82]. Latihan: hitung ulang jika τ₀=2 (prior lebih ketat).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam posterior normal dengan ragam diketahui. Ruang subbab berikutnya ("Contoh hitung posterior normal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kasus ragam σ² tak diketahui (Normal-Inverse-Gamma / Student-t posterior) hanya dicatat sebagai ekstensi lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pembaruan rata-rata beragam diketahui meletakkan bekal bagi seluruh rangkaian posterior normal dengan ragam diketahui. Ke depan, hasilnya diteruskan ke "Contoh hitung posterior normal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi Beta-Binomial (Bab 6) sebagai pilar utama parameter kontinu.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembaruan rata-rata beragam diketahui ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menjumlahkan simpangan baku langsung alih-alih menjumlahkan kebalikan varians (presisi).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh hitung posterior normal</h3></summary>
+  <summary><h3>B. Interpretasi penyusutan (shrinkage) rerata posterior ke prior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah interpretasi penyusutan (shrinkage) rerata posterior ke prior.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hitung posterior normal secara tepat dalam rangkaian posterior normal dengan ragam diketahui. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh hitung posterior normal — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengukur seberapa besar estimasi rerata ditarik dari x̄ menuju μ₀ berdasarkan kekuatan relatif prior dan sampel.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh hitung posterior normal dalam posterior normal dengan ragam diketahui</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Faktor penyusutan B = κ₀/(κ₀ + κ_d)</li>
+    <li>Sifat τ₁ &lt; min(τ₀, σ/√n)</li>
+    <li>Mengapa informasi baru selalu mengurangi ketidakpastian di model normal</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh hitung posterior normal, dibaca persis dalam pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — contoh hitung posterior normal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior normal dengan ragam diketahui. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>μ₁ = (1−B)x̄ + Bμ₀; semakin besar n, B → 0 sehingga μ₁ → x̄ (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh hitung posterior normal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh hitung posterior normal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung faktor penyusutan B. 2. Hitung jarak tarikan B·(μ₀ − x̄). 3. Verifikasi bahwa τ₁ lebih kecil dari τ₀ maupun SE = σ/√n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang posterior normal dengan ragam diketahui yang memuat contoh hitung posterior normal: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada contoh hitung posterior normal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh hitung posterior normal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh hitung posterior normal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada kasus Subbab 7.A, B = 0,0625/0,5069 = 0,123 (penyusutan 12,3% dari 53,5 menuju 50,0 → 53,07). Simpangan baku posterior τ₁=1,40 lebih kecil daripada τ₀=4,0 maupun SE=1,50. Latihan: hitung B bila n=64.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam posterior normal dengan ragam diketahui. Ruang subbab sebelumnya ("Pembaruan rata-rata beragam diketahui") dan subbab berikutnya ("Memeriksa pengaruh ragam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penyusutan pada model multilevel (partial pooling) berada di luar tingkat pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembaruan rata-rata beragam diketahui" sebagai bekal masuk; tanpa bekal itu, contoh hitung posterior normal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pengaruh ragam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan secara analitis fenomena stabilisasi estimasi sampel kecil.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh hitung posterior normal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penduga tak bias, efisien, konsisten, dan cukup); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira penambahan data bisa memperlebar τ₁ pada model Normal-Normal σ diketahui (sebenarnya τ₁ selalu menyusut monoton).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa pengaruh ragam</h3></summary>
+  <summary><h3>C. Selang kredibel Normal dan peluang parameter melewati ambang</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang kredibel Normal dan peluang parameter melewati ambang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pengaruh ragam secara tepat dalam rangkaian posterior normal dengan ragam diketahui. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa pengaruh ragam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung selang kredibel dua sisi, batas satu sisi, dan peluang P(μ &gt; c|y) dari distribusi posterior N(μ₁, τ₁²).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pengaruh ragam dalam posterior normal dengan ragam diketahui</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Selang simetris μ₁ ± z_{α/2}τ₁</li>
+    <li>Konversi peluang ambang melalui pembakuan Z = (c − μ₁)/τ₁</li>
+    <li>Perbandingan dengan selang kepercayaan Z klasik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa pengaruh ragam sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Unsur istilah yang menyusunnya (memeriksa pengaruh ragam) diurai lebih dulu, sebab kekeliruan pada posterior normal dengan ragam diketahui umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(μ &gt; c|y) = 1 − Φ((c − μ₁)/τ₁); 95% CrI = [μ₁ − 1,960τ₁; μ₁ + 1,960τ₁] (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa pengaruh ragam diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pengaruh ragam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tetapkan ambang keputusan c. 2. Hitung z* = (c − μ₁)/τ₁. 3. Cari luas ekor kanan distribusi normal standar. 4. Laporkan peluang beserta selang kredibel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa pengaruh ragam dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada memeriksa pengaruh ragam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa pengaruh ragam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa pengaruh ragam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk N(53,07; 1,40²), peluang μ &gt; 52 adalah 1 − Φ((52−53,07)/1,40) = 1 − Φ(−0,764) = 0,778 (77,8%). Latihan: hitung batas bawah 95% satu sisi untuk μ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam posterior normal dengan ragam diketahui. Ruang subbab sebelumnya ("Contoh hitung posterior normal") dan subbab berikutnya ("Menyimpulkan bentuk posterior normal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak berlaku bila σ diduga dari sampel kecil (ekor menjadi lebih tebal seperti Student-t).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hitung posterior normal" sebagai bekal masuk; tanpa bekal itu, memeriksa pengaruh ragam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan bentuk posterior normal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa pengaruh ragam sebagai bahan mentahnya.</p>
+  <p>Menghubungkan komputasi normal Bab 7 ke penafsiran keputusan Bab 9 dan 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa pengaruh ragam rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam posterior normal dengan ragam diketahui. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membaca nilai z* dari tabel normal secara terbalik sehingga peluang 77,8% dilaporkan sebagai 22,2%.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan bentuk posterior normal</h3></summary>
+  <summary><h3>D. Menangani konflik tajam antara prior dan data</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menangani konflik tajam antara prior dan data.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan bentuk posterior normal secara tepat dalam rangkaian posterior normal dengan ragam diketahui. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan bentuk posterior normal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendiagnosis situasi ketika rerata data x̄ terletak jauh di luar ekor prior N(μ₀, τ₀²) sehingga menimbulkan keraguan model.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan bentuk posterior normal dalam posterior normal dengan ragam diketahui</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Indikator konflik: |x̄ − μ₀| / √(τ₀² + σ²/n) &gt; 3</li>
+    <li>Mengapa posterior berada di tengah kedua puncak yang tak satu pun cocok dengan data</li>
+    <li>Langkah investigasi: cek kesalahan ukur, pergeseran proses, atau prior terlalu sempit</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan bentuk posterior normal, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — menyimpulkan bentuk posterior normal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior normal dengan ragam diketahui. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Distribusi prediktif prior untuk rerata sampel adalah x̄ ~ N(μ₀, τ₀² + σ²/n); z_konflik mengukur kejarangan data di bawah prior (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan bentuk posterior normal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan bentuk posterior normal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung SD prediktif prior √(τ₀² + σ²/n). 2. Hitung z_konflik = (x̄ − μ₀)/SD. 3. Bila |z_konflik| ≥ 3, hentikan interpretasi otomatis dan audit data maupun dasar prior.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang posterior normal dengan ragam diketahui yang memuat menyimpulkan bentuk posterior normal: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada menyimpulkan bentuk posterior normal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan bentuk posterior normal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan bentuk posterior normal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Bila prior N(50; 1²) sangat ketat namun n=16 memberi x̄=58 (σ=4), maka SD prediktif prior = √(1+1)=1,414 dan z_konflik = +5,66 — sinyal kuat adanya salah kalibrasi atau perubahan rezim! Latihan: hitung z_konflik pada contoh 7.A.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam posterior normal dengan ragam diketahui. Ruang subbab sebelumnya ("Memeriksa pengaruh ragam") dan subbab berikutnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Solusi robust Cauchy/Student-t prior berada di luar tingkat pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa pengaruh ragam" sebagai bekal masuk; tanpa bekal itu, menyimpulkan bentuk posterior normal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun prior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun prior secara tepat dalam rangkaian posterior normal dengan ragam diketahui. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun prior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun prior dalam posterior normal dengan ragam diketahui</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun prior, dibaca persis dalam pakem cabang Statistika: statistik deskriptif lawan inferensial: generalisasi tak pasti. Unsur istilah yang menyusunnya (latihan menyusun prior) diurai lebih dulu, sebab kekeliruan pada posterior normal dengan ragam diketahui umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun prior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun prior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang posterior normal dengan ragam diketahui yang memuat latihan menyusun prior: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada latihan menyusun prior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun prior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun prior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam posterior normal dengan ragam diketahui. Ruang subbab sebelumnya ("Menyimpulkan bentuk posterior normal") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan bentuk posterior normal" sebagai bekal masuk; tanpa bekal itu, latihan menyusun prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melatih kewaspadaan kritis agar tidak membutakan diri pada angka posterior.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun prior ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Langsung melaporkan rata-rata kompromi μ₁ = 54 padahal baik prior maupun data sama-sama menolak angka 54.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa posterior</h3></summary>
+  <summary><h3>E. Contoh aplikasi kalibrasi timbangan dan pengukuran laboratorium</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah contoh aplikasi kalibrasi timbangan dan pengukuran laboratorium.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian posterior normal dengan ragam diketahui. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa posterior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan model Normal-Normal pada data pengukuran fisik nyata dengan presisi instrumen terkalibrasi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam posterior normal dengan ragam diketahui</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Sumber nilai σ dari manual kalibrasi independen</li>
+    <li>Integrasi sertifikat kalibrasi terdahulu sebagai prior</li>
+    <li>Pelaporan hasil akhir lengkap dengan satuan fisik</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa posterior dipahami mengikuti pakem cabang Statistika — OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — memeriksa posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam posterior normal dengan ragam diketahui. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Notasi baku: μ|y ~ N(μ₁, τ₁²), dilengkapi satuan ukur asli (g, mL, mm, °C) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa posterior bertumpu pada pakem cabang ini: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Catat σ dari sertifikat alat ukur. 2. Susun prior μ₀ dan τ₀ dari riwayat kontrol. 3. Hitung n pengukuran baru dan x̄. 4. Perbarui menjadi posterior dan evaluasi batas spesifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi posterior normal dengan ragam diketahui diambil kasus yang memuat memeriksa posterior, lalu memeriksa posterior dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Timbangan dengan σ=0,02 g memiliki prior massa standar N(100,00; 0,03²). Setelah 9 pengukuran didapat x̄=100,035 g → κ₀=1.111, κ_d=22.500, τ₁=0,0065 g, μ₁=100,033 g. Latihan: hitung 95% CrI dan nilai risiko bila batas toleransi 100,05 g.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam posterior normal dengan ragam diketahui. Ruang subbab sebelumnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis ketidakpastian gabungan tipe A/B GUM ISO penuh berada di luar lingkup bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun prior" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal posterior normal dengan ragam diketahui untuk dipakai pada bab berikutnya, "Ringkasan posterior". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan posterior normal dengan ragam diketahui dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup Bab 7 dan menjadi dasar latihan Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan satuan saat menghitung varians (mis. mencampur gram dengan miligram).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Ringkasan posterior</h2></summary>
+<summary><h2>Bab 8: Ringkasan Titik dan Sebaran Posterior</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui rata-rata dan selang posterior; Contoh ringkasan posterior; Memeriksa sebaran posterior; Menyimpulkan ukuran ringkasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ringkasan posterior sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pilihan ringkasan numerik tunggal dari posterior yang utuh — rerata, median, modus (MAP), simpangan baku, dan IQR — sesuai bentuk distribusi serta fungsi kerugian keputusan.</p>
 
   <details>
-  <summary><h3>A. Rata-rata dan selang posterior</h3></summary>
+  <summary><h3>A. Membandingkan rerata, median, dan modus posterior (MAP)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membandingkan rerata, median, dan modus posterior (MAP).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rata-rata dan selang posterior secara tepat dalam rangkaian ringkasan posterior. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rata-rata tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memilih ukuran pusat posterior paling tepat ketika distribusi simetris versus menceng kuat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok rata-rata dalam ringkasan posterior</li>
-    <li>Pokok selang posterior pada subbab ini</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Sifat optimal tiap ringkasan di bawah fungsi kerugian (kuadrat, mutlak, 0-1)</li>
+    <li>Mengapa ketiganya identik pada posterior Normal</li>
+    <li>Perbedaan nyata pada Beta miring atau Gamma</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rata-rata dan selang posterior dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — rata-rata; selang posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ringkasan posterior, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rerata meminimalkan risiko kuadrat E[(θ−a)²|y]; median meminimalkan risiko mutlak E[|θ−a||y]; modus (MAP) memaksimalkan kepadatan (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rata-rata dan selang posterior bertumpu pada pakem cabang ini: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rata-rata dan selang posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Cek kemencengan posterior lewat plot. 2. Jika simetris, gunakan rerata. 3. Jika menceng kuat, utamakan median (dan laporkan rentang). 4. Hindari menjadikan MAP satu-satunya ringkasan tanpa ukuran sebaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ringkasan posterior diambil kasus yang memuat rata-rata, lalu rata-rata dan selang posterior dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rata-rata dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rata-rata dan selang posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada Beta(1, 11) (k=0, n=10 dengan prior seragam): Modus=0,000, Median=0,061, Rerata=0,083. Melaporkan hanya modus 0 akan menyesatkan! Latihan: bandingkan ketiga ukuran pada Beta(8,22).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ringkasan posterior. Ruang subbab berikutnya ("Contoh ringkasan posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian kalkulus optimasi fungsi kerugian Bayes tidak diturunkan penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rata-rata dan selang posterior meletakkan bekal bagi seluruh rangkaian ringkasan posterior. Ke depan, hasilnya diteruskan ke "Contoh ringkasan posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan ringkasan posterior dengan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh ringkasan posterior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh ringkasan posterior secara tepat dalam rangkaian ringkasan posterior. Pada akhir subbab, pembaca sanggup membedakan contoh ringkasan posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ringkasan posterior.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh ringkasan posterior dalam ringkasan posterior</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh ringkasan posterior dipahami mengikuti pakem cabang Statistika — bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (contoh ringkasan posterior) diurai lebih dulu, sebab kekeliruan pada ringkasan posterior umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh ringkasan posterior bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh ringkasan posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ringkasan posterior diambil kasus yang memuat contoh ringkasan posterior, lalu contoh ringkasan posterior dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh ringkasan posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh ringkasan posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ringkasan posterior. Ruang subbab sebelumnya ("Rata-rata dan selang posterior") dan subbab berikutnya ("Memeriksa sebaran posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rata-rata dan selang posterior" sebagai bekal masuk; tanpa bekal itu, contoh ringkasan posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sebaran posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan ringkasan posterior dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi Bab 6–7 sebelum memasuki selang kredibel Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh ringkasan posterior, kekeliruan khas pembaca adalah tertukar antara contoh ringkasan posterior dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melaporkan modus MAP = 0 pada distribusi sangat miring sebagai 'estimasi terbaik tanpa keraguan'.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa sebaran posterior</h3></summary>
+  <summary><h3>B. Ukuran ketidakpastian: simpangan baku posterior dan IQR</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah ukuran ketidakpastian: simpangan baku posterior dan IQR.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sebaran posterior secara tepat dalam rangkaian ringkasan posterior. Pada akhir subbab, pembaca sanggup membedakan memeriksa sebaran posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ringkasan posterior.</p>
+  <p>Mengukur lebar sebaran posterior secara konsisten baik dengan SD maupun rentang antarkuartil (IQR).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sebaran posterior dalam ringkasan posterior</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Kapan SD posterior sesuai (bentuk mendekati lonceng)</li>
+    <li>Kapan IQR = Q₃ − Q₁ lebih tahan pada ekor panjang</li>
+    <li>Perbandingan SD posterior terhadap galat baku klasik SE</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sebaran posterior dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sebaran posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ringkasan posterior, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>IQR = F⁻¹(0,75) − F⁻¹(0,25); SD = √Var(θ|y) (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sebaran posterior bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sebaran posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung SD dan IQR dari rumus eksak atau sampel posterior. 2. Bandingkan rasio IQR/SD (mendekati 1,349 bila mendekati normal). 3. Laporkan selalu pasangan pusat + sebaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ringkasan posterior diambil kasus yang memuat memeriksa sebaran posterior, lalu memeriksa sebaran posterior dikerjakan mengikuti pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sebaran posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sebaran posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada distribusi normal posterior N(53,07; 1,40²), SD=1,40 dan IQR=1,349×1,40=1,89. Pada Beta sangat miring, rasio ini dapat menyimpang jauh. Latihan: tafsirkan arti penurunan SD posterior dari 4,0 menjadi 1,40.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ringkasan posterior. Ruang subbab sebelumnya ("Contoh ringkasan posterior") dan subbab berikutnya ("Menyimpulkan ukuran ringkasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Entropi diferensial sebagai ukuran ketidakpastian berada di luar tingkat pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh ringkasan posterior" sebagai bekal masuk; tanpa bekal itu, memeriksa sebaran posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan ukuran ringkasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan ringkasan posterior dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan dasar interpretasi lebar selang pada Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sebaran posterior, kekeliruan khas pembaca adalah tertukar antara memeriksa sebaran posterior dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melaporkan rerata posterior tunggal tanpa pernah mencantumkan SD, IQR, atau selang kredibel.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan ukuran ringkasan</h3></summary>
+  <summary><h3>C. Meringkas posterior dari sampel simulasi (Monte Carlo)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah meringkas posterior dari sampel simulasi (Monte Carlo).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan ukuran ringkasan secara tepat dalam rangkaian ringkasan posterior. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan ukuran ringkasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung seluruh statistik ringkasan termasuk fungsi transformasi g(θ) dari himpunan sampel θ^(1),…,θ^(S).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan ukuran ringkasan dalam ringkasan posterior</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Transformasi langsung: odds, risiko relatif, kapasitas produksi</li>
+    <li>Estimasi galat baku Monte Carlo (MCSE) bagi rerata</li>
+    <li>Jumlah sampel S minimum agar kuantil ekor 2,5%/97,5% stabil</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan ukuran ringkasan, dibaca persis dalam pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — menyimpulkan ukuran ringkasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ringkasan posterior. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>MCSE(rerata) = SD(θ)/√S; untuk ketelitian dua desimal pada ekor 95%, lazim dipakai S ≥ 4.000 sampel independen (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan ukuran ringkasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan ukuran ringkasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Transformasikan tiap sampel θ^(s) menjadi g(θ^(s)). 2. Hitung rerata, median, SD, dan kuantil langsung dari vektor g. 3. Pastikan S cukup besar agar hasil tidak berubah saat seed diganti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ringkasan posterior yang memuat menyimpulkan ukuran ringkasan: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada menyimpulkan ukuran ringkasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan ukuran ringkasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan ukuran ringkasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dari sampel θ Beta(8,22), transformasi odds = θ/(1−θ) langsung menghasilkan sebaran odds posterior lengkap tanpa rumus analitik Jacobian. Latihan: sebutkan mengapa rerata odds ≠ odds dari rerata θ (ketaksamaan Jensen).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ringkasan posterior. Ruang subbab sebelumnya ("Memeriksa sebaran posterior") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas diagnosa ESS efektif untuk rantai berkorelasi MCMC.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sebaran posterior" sebagai bekal masuk; tanpa bekal itu, menyimpulkan ukuran ringkasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempraktikkan pengambilan sampel dari Subbab 4.C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan rerata posterior θ langsung ke rumus nonlinier g(E[θ]) alih-alih menghitung E[g(θ)].</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa posterior</h3></summary>
+  <summary><h3>D. Menghindari jebakan ringkasan tunggal pada posterior bimodal</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghindari jebakan ringkasan tunggal pada posterior bimodal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian ringkasan posterior. Pada akhir subbab, pembaca sanggup membedakan memeriksa posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ringkasan posterior.</p>
+  <p>Mengenali mengapa rerata dan selang ekor-sama dapat jatuh di 'lembah peluang rendah' pada posterior dua puncak.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam ringkasan posterior</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Ilustrasi visual posterior dua puncak terpisah</li>
+    <li>Kegagalan rerata jatuh di daerah tak mungkin</li>
+    <li>Solusi pelaporan bobot mode dan dua interval terpisah</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa posterior sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — memeriksa posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ringkasan posterior. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika θ memiliki 50% massa di N(10,1) dan 50% di N(20,1), rerata = 15 terletak tepat di area kepadatan sangat rendah (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa posterior diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Selalu periksa grafik kepadatan posterior sebelum meringkas. 2. Bila terlihat dua puncak jelas, pisahkan laporan menjadi mode 1 (bobot, pusat, lebar) dan mode 2. 3. Jangan memaksa satu angka rerata.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa posterior dari awal sampai akhir: rumusan soal, penerapan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval pada memeriksa posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Model campuran sensor yang terkadang salah kalibrasi menghasilkan posterior bimodal; melaporkan satu rerata akan menyamarkan dua kondisi fisik berbeda. Latihan: sebutkan mengapa HPDI lebih tepat daripada ETI untuk posterior bimodal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ringkasan posterior dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan ukuran ringkasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma klastering otomatis puncak multivariat tidak dicakup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan ukuran ringkasan" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ringkasan posterior untuk dipakai pada bab berikutnya, "Selang kredibel dan bedanya dengan selang kepercayaan". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa posterior sebagai bahan mentahnya.</p>
+  <p>Menyiapkan perbandingan ETI vs HPDI di Bab 9.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membaca tabel angka keluaran komputer tanpa memeriksa plot kepadatan posterior.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyusun tabel ringkasan posterior standar yang siap publikasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun tabel ringkasan posterior standar yang siap publikasi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum seluruh besaran utama (rerata, median, SD, 95% CrI, P(θ&gt;θ₀), prior) ke satu tabel rapi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolom baku: Parameter, Prior, Rerata, Median, SD, 95% CrI, Peluang Arah</li>
+    <li>Aturan pembulatan konsisten 2–3 angka bermakna</li>
+    <li>Pencatatan satuan dan jumlah observasi n</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap tabel posterior wajib menampilkan spesifikasi prior agar hasil dapat direproduksi (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun satu baris per parameter atau selisih. 2. Masukkan spesifikasi prior secara eksplisit. 3. Isi ukuran pusat, sebaran, dan selang. 4. Tambahkan catatan kaki singkat metode komputasi (analitik/grid/simulasi).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Baris teladan: Proporsi cacat θ | Beta(2,8) | 0,267 | 0,263 | 0,079 | [0,127; 0,435] | P(θ&gt;0,30)=0,324 | n=20, k=6. Latihan: buat baris serupa untuk contoh Normal-Normal Bab 7.A.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Format visual lanjutan paket Bayesplot/ArviZ berada di luar ruang lingkup.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi templat laporan resmi pada kajian kasus Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuang informasi prior dari tabel hasil sehingga pembaca tidak dapat memverifikasi asal angka.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Selang kredibel dan bedanya dengan selang kepercayaan</h2></summary>
+<summary><h2>Bab 9: Selang Kredibel dan Perbedaannya dengan Selang Kepercayaan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui tafsiran selang kredibel; Contoh banding selang kredibel dan kepercayaan; Memeriksa lebar selang kredibel; Menyimpulkan beda tafsiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan selang kredibel dan bedanya dengan selang kepercayaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas dua definisi selang kredibel — Equal-Tailed Interval (ETI) dan Highest Posterior Density Interval (HPDI) — serta menjelaskan perbedaan filosofis dan praktisnya dari selang kepercayaan klasik.</p>
 
   <details>
-  <summary><h3>A. Tafsiran selang kredibel</h3></summary>
+  <summary><h3>A. Selang berekor sama (ETI / Equal-Tailed Interval)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang berekor sama (ETI / Equal-Tailed Interval).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tafsiran selang kredibel secara tepat dalam rangkaian selang kredibel dan bedanya dengan selang kepercayaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tafsiran selang kredibel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung dan menafsirkan selang kredibel (1−α) dengan memotong peluang α/2 di masing-masing ekor posterior.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok tafsiran selang kredibel dalam selang kredibel dan bedanya dengan selang kepercayaan</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Definisi kuantil F⁻¹(α/2) dan F⁻¹(1−α/2)</li>
+    <li>Sifat invarian terhadap transformasi monoton (mis. θ ke log(θ))</li>
+    <li>Kemudahan komputasi baik dari rumus maupun sampel</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah tafsiran selang kredibel, dibaca persis dalam pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Pembaca dikenalkan pada kosakata pokoknya — tafsiran selang kredibel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di selang kredibel dan bedanya dengan selang kepercayaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>ETI_{1−α} = [Q_{α/2}(θ|y), Q_{1−α/2}(θ|y)] sehingga P(Q_{α/2} ≤ θ ≤ Q_{1−α/2}|y) = 1−α (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks tafsiran selang kredibel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada tafsiran selang kredibel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tentukan tingkat kredibilitas (mis. 95% → α = 0,05). 2. Cari kuantil bawah 0,025 dan atas 0,975 dari posterior. 3. Cek bahwa total massa di dalam selang tepat 95%. 4. Tafsirkan langsung sebagai peluang parameter.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang selang kredibel dan bedanya dengan selang kepercayaan yang memuat tafsiran selang kredibel: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada tafsiran selang kredibel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada tafsiran selang kredibel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada tafsiran selang kredibel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada Beta(8,22), 95% ETI adalah [0,127; 0,435]: ada peluang posterior 95% bahwa laju cacat sebenarnya berada antara 12,7% dan 43,5%. Latihan: hitung batas 89% ETI untuk N(53,07; 1,40²).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini selang kredibel dan bedanya dengan selang kepercayaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh banding selang kredibel dan kepercayaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas pemilihan optimal tingkat α berbasis teori keputusan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tafsiran selang kredibel meletakkan bekal bagi seluruh rangkaian selang kredibel dan bedanya dengan selang kepercayaan. Ke depan, hasilnya diteruskan ke "Contoh banding selang kredibel dan kepercayaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh banding selang kredibel dan kepercayaan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh banding selang kredibel dan kepercayaan secara tepat dalam rangkaian selang kredibel dan bedanya dengan selang kepercayaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh banding selang kredibel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh banding selang kredibel dalam selang kredibel dan bedanya dengan selang kepercayaan</li>
-    <li>Pokok kepercayaan pada subbab ini</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh banding selang kredibel dan kepercayaan dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — contoh banding selang kredibel; kepercayaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di selang kredibel dan bedanya dengan selang kepercayaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh banding selang kredibel dan kepercayaan bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh banding selang kredibel dan kepercayaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi selang kredibel dan bedanya dengan selang kepercayaan diambil kasus yang memuat contoh banding selang kredibel, lalu contoh banding selang kredibel dan kepercayaan dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh banding selang kredibel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh banding selang kredibel dan kepercayaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam selang kredibel dan bedanya dengan selang kepercayaan. Ruang subbab sebelumnya ("Tafsiran selang kredibel") dan subbab berikutnya ("Memeriksa lebar selang kredibel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tafsiran selang kredibel" sebagai bekal masuk; tanpa bekal itu, contoh banding selang kredibel dan kepercayaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa lebar selang kredibel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan selang kredibel dan bedanya dengan selang kepercayaan dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa lebar selang kredibel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa lebar selang kredibel secara tepat dalam rangkaian selang kredibel dan bedanya dengan selang kepercayaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa lebar selang kredibel — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa lebar selang kredibel dalam selang kredibel dan bedanya dengan selang kepercayaan</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa lebar selang kredibel dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — memeriksa lebar selang kredibel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di selang kredibel dan bedanya dengan selang kepercayaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa lebar selang kredibel bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa lebar selang kredibel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi selang kredibel dan bedanya dengan selang kepercayaan diambil kasus yang memuat memeriksa lebar selang kredibel, lalu memeriksa lebar selang kredibel dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa lebar selang kredibel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa lebar selang kredibel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini selang kredibel dan bedanya dengan selang kepercayaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh banding selang kredibel dan kepercayaan") dan subbab berikutnya ("Menyimpulkan beda tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh banding selang kredibel dan kepercayaan" sebagai bekal masuk; tanpa bekal itu, memeriksa lebar selang kredibel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan beda tafsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan selang kredibel dan bedanya dengan selang kepercayaan dengan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan beda tafsiran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan beda tafsiran secara tepat dalam rangkaian selang kredibel dan bedanya dengan selang kepercayaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan beda tafsiran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan beda tafsiran dalam selang kredibel dan bedanya dengan selang kepercayaan</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan beda tafsiran, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — menyimpulkan beda tafsiran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam selang kredibel dan bedanya dengan selang kepercayaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan beda tafsiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan beda tafsiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang selang kredibel dan bedanya dengan selang kepercayaan yang memuat menyimpulkan beda tafsiran: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada menyimpulkan beda tafsiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan beda tafsiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan beda tafsiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini selang kredibel dan bedanya dengan selang kepercayaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa lebar selang kredibel") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa lebar selang kredibel" sebagai bekal masuk; tanpa bekal itu, menyimpulkan beda tafsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggunakan kembali posterior Beta-Binomial (Bab 6) dan Normal-Normal (Bab 7).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan beda tafsiran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menyebut selang 95% ETI pada distribusi sangat miring sebagai 'selang terpendek yang mungkin'.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>B. Selang kepadatan posterior tertinggi (HPDI / HPD Interval)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah selang kepadatan posterior tertinggi (HPDI / HPD Interval).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian selang kredibel dan bedanya dengan selang kepercayaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami HPDI sebagai selang terpendek yang memuat (1−α) massa posterior dengan kepadatan di dalam selalu ≥ di luar.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam selang kredibel dan bedanya dengan selang kepercayaan</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Definisi geometris pemotongan garis mendatar pada kurva kepadatan</li>
+    <li>Kesamaan ETI dan HPDI pada distribusi simetris unimodal</li>
+    <li>Keunggulan HPDI pada posterior miring tajam (mis. k=0)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada selang kredibel dan bedanya dengan selang kepercayaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>HPDI_{1−α} = {θ : π(θ|y) ≥ c_α} di mana c_α dipilih agar ∫_{HPDI} π(θ|y)dθ = 1−α (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Gambar kepadatan posterior. 2. Turunkan garis horizontal hingga luas daerah di atas garis mencapai 95%. 3. Untuk posterior miring dengan puncak di batas 0, HPDI selalu dimulai dari 0. 4. Bandingkan lebarnya dengan ETI.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang selang kredibel dan bedanya dengan selang kepercayaan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada Beta(1,21) (k=0, n=20), 95% ETI = [0,0012; 0,161], sedangkan 95% HPDI = [0,000; 0,133] — lebih pendek dan menyertakan nilai paling mungkin (0)! Latihan: jelaskan mengapa HPDI tidak invarian terhadap transformasi nonlinier.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini selang kredibel dan bedanya dengan selang kepercayaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan beda tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Algoritma pencarian numerik HPDI pada distribusi multivariat berada di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan beda tafsiran" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal selang kredibel dan bedanya dengan selang kepercayaan untuk dipakai pada bab berikutnya, "Prediksi Bayes". Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyempurnakan konsep ETI (Subbab 9.A) untuk distribusi miring dan bimodal.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai HPDI secara otomatis untuk laporan transformasi rasio tanpa menyadari batasnya berubah setelah dieksponensialkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mengontraskan selang kredibel Bayes vs selang kepercayaan klasik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengontraskan selang kredibel Bayes vs selang kepercayaan klasik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjelaskan secara jernih mengapa hanya selang kredibel yang sah ditafsirkan sebagai peluang parameter berada di dalam rentang.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan Bayes: parameter acak, data tetap → P(L ≤ θ ≤ U | y) = 0,95</li>
+    <li>Pernyataan klasik: parameter tetap, selang acak → 95% prosedur jangka panjang menangkap θ</li>
+    <li>Kapan angka keduanya kebetulan hampir identik</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Selang kepercayaan 95% tidak berarti P(θ ∈ [L,U]) = 0,95; hanya selang kredibel Bayes yang memberi probabilitas bersyarat langsung pada data yang telah diamati (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi kerangka analisis yang digunakan. 2. Gunakan kalimat interpretasi yang sesuai kerangkanya (jangan dicampur). 3. Bila prior datar dan n besar, jelaskan bahwa kesamaan numerik tidak mengubah arti logis.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Saat menguji rata-rata suhu oven dengan prior datar dan n=100, kedua selang mungkin [178,2; 181,8]°C. Dalam laporan Bayes sah ditulis 'probabilitas posterior 95% bahwa μ berada di rentang itu'. Latihan: perbaiki kalimat klasik yang keliru menafsirkan CI.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas kritik filosofis panjang antar-mazhab statistik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan perbedaan konseptual dari Buku 16 (selang kepercayaan klasik).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis istilah 'selang kepercayaan 95%' ketika sebenarnya memakai prior informatif Beta(2,8).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menggunakan region ekuivalensi praktis (ROPE) bersama selang kredibel</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menggunakan region ekuivalensi praktis (ROPE) bersama selang kredibel.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggabungkan selang kredibel dengan rentang efek praktis dapat diabaikan (ROPE) untuk pengambilan keputusan bermakna.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konsep ROPE [−δ, +δ] di sekitar nilai nol atau target</li>
+    <li>Tiga keputusan: terima praktis (seluruh HPDI di dalam ROPE), tolak (seluruh di luar), belum pasti</li>
+    <li>Menghindari keputusan biner pada efek sangat kecil namun presisi</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika P(θ ∈ ROPE|y) tinggi (mis. &gt; 95%), bukti mendukung ketiadaan perbedaan praktis yang berarti (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan rentang ROPE berdasarkan kriteria teknis/klinis sebelum analisis. 2. Hitung massa posterior yang jatuh di dalam ROPE. 3. Bandingkan 95% HPDI terhadap batas ROPE. 4. Ambil keputusan tiga arah (bukan sekadar ya/tidak).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bila target selisih dua proporsi dianggap setara dalam ROPE [−0,05; +0,05], posterior dengan 95% CrI [−0,061; +0,498] (Bab 19) tidak sepenuhnya berada di dalam maupun di luar ROPE → perlu data tambahan atau pertimbangan risiko. Latihan: tentukan ROPE untuk uji beda waktu siklus mesin.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas uji hipotesis titik presisi dengan Bayes factor secara rinci.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan kerangka keputusan praktis menuju Bab 11 dan Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan batas ROPE terlalu lebar setelah melihat data agar kesimpulan tampak setara.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Memilih tingkat selang (80%, 89%, 95%) tanpa terjebak kebiasaan kaku</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memilih tingkat selang (80%, 89%, 95%) tanpa terjebak kebiasaan kaku.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami bahwa angka 95% merupakan konvensi historis dan mendorong pelaporan beberapa tingkat selang sekaligus.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa McElreath (2020) memopulerkan 89% sebagai pengingat konvensi</li>
+    <li>Visualisasi pita bertingkat (50% dan 95% CrI)</li>
+    <li>Kapan batas 99% dibutuhkan pada keputusan keselamatan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kestabilan numerik kuantil ekor lebih tinggi pada tingkat 80%–90% dibanding 95%–99% ketika memakai sampel simulasi terbatas (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pilih tingkat selang sesuai risiko keputusan (99% untuk keselamatan, 50%+95% untuk eksplorasi). 2. Jelaskan alasan pemilihan secara singkat. 3. Hindari mengubah tingkat selang demi menyembunyikan nilai nol.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Grafik posterior yang menggambar garis tebal 50% CrI di dalam garis tipis 95% CrI memberi gambaran bentuk kepadatan lebih utuh daripada satu rentang 95% saja. Latihan: hitung 50% dan 95% CrI untuk N(53,07; 1,40²).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas kurva fungsi kepercayaan (confidence curves).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 dan mengantar pembaca ke ramalan data baru di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap selang 95% memiliki status hukum ilmiah mutlak dibanding 90% atau 99%.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Prediksi Bayes</h2></summary>
+<summary><h2>Bab 10: Prediksi Bayes (Distribusi Prediktif Posterior)</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui sebaran prediktif; Contoh prediksi satu pengamatan; Memeriksa sebaran prediktif; Menyimpulkan ramalan Bayes. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan prediksi Bayes sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara meramalkan data masa depan ỹ dengan mengintegralkan ketidakpastian parameter θ terhadap distribusi posterior — sehingga prediksi lebih realistis dan jujur daripada sekadar memasukkan estimasi titik.</p>
 
   <details>
-  <summary><h3>A. Sebaran prediktif</h3></summary>
+  <summary><h3>A. Konsep distribusi prediktif posterior p(ỹ|y)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konsep distribusi prediktif posterior p(ỹ|y).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sebaran prediktif secara tepat dalam rangkaian prediksi Bayes. Pada akhir subbab, pembaca sanggup membedakan sebaran prediktif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prediksi Bayes.</p>
+  <p>Memahami mengapa prediksi Bayes lebih lebar daripada prediksi plug-in karena ikut menghitung ketidakpastian parameter.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok sebaran prediktif dalam prediksi Bayes</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Integral rata-rata peluang data baru atas posterior</li>
+    <li>Dua sumber ketidakpastian: acak bawaan (aleatoric) dan ketidakpastian parameter (epistemic)</li>
+    <li>Visualisasi perbedaan plug-in vs prediktif posterior</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sebaran prediktif dipahami mengikuti pakem cabang Statistika — sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Unsur istilah yang menyusunnya (sebaran prediktif) diurai lebih dulu, sebab kekeliruan pada prediksi Bayes umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>p(ỹ|y) = ∫ p(ỹ|θ)π(θ|y)dθ (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sebaran prediktif bertumpu pada pakem cabang ini: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sebaran prediktif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tarik θ^(s) dari posterior π(θ|y). 2. Untuk tiap θ^(s), simulasikan data baru ỹ^(s) dari p(ỹ|θ^(s)). 3. Kumpulkan seluruh ỹ^(s) menjadi distribusi prediktif posterior. 4. Hitung peluang dan selang prediksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prediksi Bayes diambil kasus yang memuat sebaran prediktif, lalu sebaran prediktif dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sebaran prediktif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sebaran prediktif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Prediksi nilai tinggi orang baru memiliki varians total σ² + τ₁², bukan sekadar σ²; semakin kecil n sampel awal, semakin besar tambahan τ₁². Latihan: jelaskan kapan prediksi plug-in mendekati prediksi Bayes.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prediksi Bayes. Ruang subbab berikutnya ("Contoh prediksi satu pengamatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas prediksi deret waktu multi-langkah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sebaran prediktif meletakkan bekal bagi seluruh rangkaian prediksi Bayes. Ke depan, hasilnya diteruskan ke "Contoh prediksi satu pengamatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan prediksi Bayes dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan posterior parameter (Bab 6–7) ke aplikasi ramalan nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada sebaran prediktif, kekeliruan khas pembaca adalah tertukar antara sebaran prediktif dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memasukkan rerata posterior θ̄ langsung ke rumus peluang data baru lalu menyebutnya distribusi prediktif posterior.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh prediksi satu pengamatan</h3></summary>
+  <summary><h3>B. Distribusi prediktif Beta-Binomial untuk batch inspeksi baru</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah distribusi prediktif Beta-Binomial untuk batch inspeksi baru.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh prediksi satu pengamatan secara tepat dalam rangkaian prediksi Bayes. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh prediksi satu pengamatan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung peluang jumlah cacat ỹ pada m unit produksi berikutnya berdasarkan posterior Beta(α₁,β₁).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh prediksi satu pengamatan dalam prediksi Bayes</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rumus eksak Beta-Binomial p(ỹ|m,α₁,β₁)</li>
+    <li>Rerata prediksi m·α₁/(α₁+β₁) dan varians berlebih (overdispersion)</li>
+    <li>Perbandingan dengan Binomial murni menggunakan p̂ tetap</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh prediksi satu pengamatan dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — contoh prediksi satu pengamatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prediksi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>p(ỹ|m,α₁,β₁) = C(m,ỹ) B(α₁+ỹ, β₁+m−ỹ) / B(α₁,β₁); E(ỹ) = m·α₁/(α₁+β₁) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh prediksi satu pengamatan bertumpu pada pakem cabang ini: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh prediksi satu pengamatan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Ambil α₁, β₁ dari posterior Bab 6. 2. Tetapkan ukuran batch baru m. 3. Evaluasi peluang tiap ỹ = 0,…,m (secara eksak atau simulasi). 4. Hitung peluang melampaui batas cacat toleransi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prediksi Bayes diambil kasus yang memuat contoh prediksi satu pengamatan, lalu contoh prediksi satu pengamatan dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh prediksi satu pengamatan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh prediksi satu pengamatan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari posterior Beta(8,22) dan batch baru m=10 unit, rerata cacat prediksi adalah 2,67 unit dan peluang tepat 3 cacat adalah P(ỹ=3) = 0,223. Latihan: bandingkan lebar ekor dengan Binomial(10; 0,267).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini prediksi Bayes dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sebaran prediktif") dan subbab berikutnya ("Memeriksa sebaran prediktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model overdispersi regresi Beta-Binomial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sebaran prediktif" sebagai bekal masuk; tanpa bekal itu, contoh prediksi satu pengamatan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sebaran prediktif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan prediksi Bayes dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar teknis studi kasus pembaruan peluang cacat lini pada Bab 18.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh prediksi satu pengamatan, kekeliruan khas pembaca adalah tertukar antara contoh prediksi satu pengamatan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggunakan distribusi Binomial(m, p̂) yang mengabaikan ketidakpastian p̂ sehingga meremehkan risiko batch buruk.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa sebaran prediktif</h3></summary>
+  <summary><h3>C. Prediksi Normal-Normal untuk satu pengamatan baru</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah prediksi Normal-Normal untuk satu pengamatan baru.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sebaran prediktif secara tepat dalam rangkaian prediksi Bayes. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sebaran prediktif dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung rerata, simpangan baku prediktif, dan selang prediksi 95% bagi pengamatan masa depan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa sebaran prediktif dalam prediksi Bayes</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rerata prediksi tetap μ₁</li>
+    <li>Varians prediksi σ_pred² = σ² + τ₁² (dua komponen terjumlah)</li>
+    <li>Perbandingan selang kredibel rerata μ vs selang prediksi ỹ</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa sebaran prediktif, dibaca persis dalam pakem cabang Statistika: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Istilah penyusunnya — memeriksa sebaran prediktif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prediksi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>ỹ|y ~ N(μ₁, σ² + τ₁²) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa sebaran prediktif.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa sebaran prediktif, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Ambil μ₁ dan τ₁ dari posterior Normal-Normal (Bab 7). 2. Tambahkan varians data σ² dan varians posterior τ₁². 3. Tarik akar kuadrat untuk mendapat σ_pred. 4. Hitung selang prediksi μ₁ ± 1,96σ_pred.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prediksi Bayes yang memuat memeriksa sebaran prediktif: diketahui dan ditanyakan ditulis lebih dulu, pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah diterapkan pada memeriksa sebaran prediktif baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa sebaran prediktif diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa sebaran prediktif, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada kasus Bab 7.A (μ₁=53,07, τ₁=1,40, σ=6,0): σ_pred = √(36 + 1,96) = 6,16, sehingga 95% selang prediksi satu unit baru adalah [41,00; 65,14] — jauh lebih lebar daripada 95% CrI rerata [50,32; 55,82]! Latihan: hitung batas bawah 95% prediksi satu sisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prediksi Bayes. Ruang subbab sebelumnya ("Contoh prediksi satu pengamatan") dan subbab berikutnya ("Menyimpulkan ramalan Bayes") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kasus σ tak diketahui membutuhkan distribusi prediktif Student-t.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh prediksi satu pengamatan" sebagai bekal masuk; tanpa bekal itu, memeriksa sebaran prediktif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan ramalan Bayes", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi Bab 7 dan Bab 9 dengan prediksi individu.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa sebaran prediktif ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melaporkan selang kredibel rerata [50,32; 55,82] sebagai rentang yang akan memuat 95% produk individu.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan ramalan Bayes</h3></summary>
+  <summary><h3>D. Pemeriksaan prediktif posterior (posterior predictive check / PPC)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pemeriksaan prediktif posterior (posterior predictive check / PPC).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan ramalan Bayes secara tepat dalam rangkaian prediksi Bayes. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan ramalan Bayes tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memvalidasi apakah model yang telah diestimasi mampu mereproduksi fitur penting data yang sebenarnya diamati.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan ramalan Bayes dalam prediksi Bayes</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Membandingkan data replikasi y_rep terhadap data aktual y</li>
+    <li>Pemeriksaan rerata, varians, jumlah nol, dan nilai ekstrem</li>
+    <li>Deteksi kegagalan model (mis. overdispersi pada data cacahan)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan ramalan Bayes sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — menyimpulkan ramalan Bayes — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prediksi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Nilai-p prediktif posterior: p_B = P(T(y_rep) ≥ T(y) | y) di sekitar 0,5 menandakan kecocokan fitur statistik T (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan ramalan Bayes diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan ramalan Bayes pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Simulasikan ratusan dataset replikasi y_rep dari p(ỹ|y). 2. Hitung statistik uji diagnostik (mis. maksimum, varians) pada setiap y_rep. 3. Bandingkan nilai aktual T(y) terhadap histogram T(y_rep). 4. Tinjau ulang model bila T(y) jauh di ujung ekor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan ramalan Bayes dari awal sampai akhir: rumusan soal, penerapan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar pada menyimpulkan ramalan Bayes, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan ramalan Bayes yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan ramalan Bayes dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika model Binomial meramalkan varians cacat antar-batch sebesar 2,0 tetapi data aktual memiliki varians 7,5, PPC menandai kegagalan asumsi peluang konstan (overdispersi). Latihan: sebutkan dua statistik T yang cocok untuk memeriksa model Normal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prediksi Bayes. Ruang subbab sebelumnya ("Memeriksa sebaran prediktif") dan subbab berikutnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas skor informasi WAIC atau validasi silang LOO-CV penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sebaran prediktif" sebagai bekal masuk; tanpa bekal itu, menyimpulkan ramalan Bayes kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan ramalan Bayes sebagai bahan mentahnya.</p>
+  <p>Menutup siklus pemodelan Bayes: prior → posterior → prediksi → evaluasi model.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan data yang sama untuk memperkirakan model dan mengklaim model sempurna hanya karena p_B tidak ekstrem.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun prior</h3></summary>
+  <summary><h3>E. Simulasi keputusan operasional berbasis distribusi prediktif</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah simulasi keputusan operasional berbasis distribusi prediktif.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun prior secara tepat dalam rangkaian prediksi Bayes. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun prior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan probabilitas prediktif untuk menghitung stok pengaman, ambang inspeksi, atau ekspektasi kerugian.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menyusun prior dalam prediksi Bayes</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Menghitung peluang jumlah cacat melampaui batas kontrak c</li>
+    <li>Konversi peluang ke ekspektasi biaya penolakan lot</li>
+    <li>Menyusun rekomendasi praktis berbasis risiko prediktif</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun prior sebagaimana dirumuskan pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun prior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prediksi Bayes, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ekspektasi kerugian: E[L(a)] = ∑_{ỹ} L(a, ỹ) p(ỹ|y) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun prior diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun prior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Daftar pilihan tindakan (mis. rilis batch vs inspeksi 100%). 2. Hitung biaya setiap hasil ỹ pada tiap tindakan. 3. Kalikan dengan p(ỹ|y) dan jumlahkan. 4. Pilih tindakan berbiaya ekspektasi terendah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun prior dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada latihan menyusun prior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun prior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun prior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika batch 10 unit ditolak dengan denda bila cacat ≥ 4, peluang prediktif P(ỹ ≥ 4) dari Beta(8,22) dipakai menakar perlu tidaknya inspeksi tambahan. Latihan: uraikan satu contoh keputusan inventori memakai distribusi prediktif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prediksi Bayes. Ruang subbab sebelumnya ("Menyimpulkan ramalan Bayes") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teori utilitas multi-atribut tingkat lanjut tidak dibahas di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan ramalan Bayes" sebagai bekal masuk; tanpa bekal itu, latihan menyusun prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun prior sebagai bahan mentahnya.</p>
+  <p>Menjadi jembatan langsung ke keputusan bertahap Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun prior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam prediksi Bayes. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa posterior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian prediksi Bayes. Pada akhir subbab, pembaca sanggup membedakan memeriksa posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam prediksi Bayes.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa posterior dalam prediksi Bayes</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa posterior sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (memeriksa posterior) diurai lebih dulu, sebab kekeliruan pada prediksi Bayes umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa posterior diringkas oleh pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa posterior dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada memeriksa posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prediksi Bayes. Ruang subbab sebelumnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun prior" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prediksi Bayes untuk dipakai pada bab berikutnya, "Tafsiran hasil Bayes". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa posterior sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa posterior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam prediksi Bayes. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengambil keputusan biner hanya dari rerata prediksi 2,67 tanpa menghitung probabilitas ekor ỹ ≥ 4.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Tafsiran hasil Bayes</h2></summary>
+<summary><h2>Bab 11: Menafsirkan dan Melaporkan Hasil Inferensi Bayes</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui makna peluang subjektif; Contoh tafsir posterior; Memeriksa kepekaan tafsiran; Menyimpulkan batas tafsiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran hasil Bayes sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membantu pembaca mengomunikasikan keluaran Bayes secara jernih kepada audiens akademik maupun non-teknis tanpa mencampuradukkan istilah frekuentis.</p>
 
   <details>
-  <summary><h3>A. Makna peluang subjektif</h3></summary>
+  <summary><h3>A. Bahasa interpretasi tepat bagi posterior dan peluang parameter</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah bahasa interpretasi tepat bagi posterior dan peluang parameter.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan makna peluang subjektif secara tepat dalam rangkaian tafsiran hasil Bayes. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok makna peluang subjektif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun kalimat pelaporan akurat mengenai probabilitas parameter θ setelah data diamati.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok makna peluang subjektif dalam tafsiran hasil Bayes</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pola kalimat: 'Berdasarkan prior X dan data Y, peluang posterior θ berada di...' </li>
+    <li>Menghindari klaim 'probabilitas mutlak di luar asumsi model'</li>
+    <li>Penyebutan kondisi asumsi likelihood secara ringkas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti makna peluang subjektif sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (makna peluang subjektif) diurai lebih dulu, sebab kekeliruan pada tafsiran hasil Bayes umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Semua pernyataan peluang Bayes selalu bersifat bersyarat pada model, prior, dan data: P(A | y, M) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur makna peluang subjektif diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi makna peluang subjektif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Sebutkan spesifikasi prior dan ringkasan data. 2. Laporkan ukuran pusat, SD/IQR, dan 95% CrI. 3. Tuliskan peluang arah sesuai pertanyaan riset. 4. Hindari kata 'nilai-p' untuk peluang ekor posterior.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus makna peluang subjektif dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada makna peluang subjektif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data makna peluang subjektif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang makna peluang subjektif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kalimat teladan: 'Dengan prior Beta(2,8) dan hasil 6/20 cacat, rerata posterior laju cacat adalah 0,267 (95% CrI [0,127; 0,435]), dengan peluang 32,4% melampaui ambang 0,30.' Latihan: koreksi kalimat 'terbukti 100% laju cacat 0,267'.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hasil Bayes. Ruang subbab berikutnya ("Contoh tafsir posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas penulisan naskah lengkap artikel jurnal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, makna peluang subjektif meletakkan bekal bagi seluruh rangkaian tafsiran hasil Bayes. Ke depan, hasilnya diteruskan ke "Contoh tafsir posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil makna peluang subjektif sebagai bahan mentahnya.</p>
+  <p>Menyatukan hasil Bab 6–10 ke dalam standar komunikasi yang konsisten.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada makna peluang subjektif rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran hasil Bayes. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyebut selang kredibel sebagai 'selang kepercayaan' atau mengklaim hasil bebas asumsi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh tafsir posterior</h3></summary>
+  <summary><h3>B. Membedakan bukti rasio odds dan pengantar Bayes factor</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membedakan bukti rasio odds dan pengantar Bayes factor.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tafsir posterior secara tepat dalam rangkaian tafsiran hasil Bayes. Pada akhir subbab, pembaca sanggup membedakan contoh tafsir posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hasil Bayes.</p>
+  <p>Memahami konsep Bayes factor sebagai rasio dukungan relatif data terhadap dua model atau hipotesis bersaing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh tafsir posterior dalam tafsiran hasil Bayes</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Posterior odds = Prior odds × Bayes factor</li>
+    <li>Skala interpretasi bukti Kass &amp; Raftery (1995)</li>
+    <li>Mengapa Bayes factor dapat mendukung H₀ (berbeda dari nilai-p)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh tafsir posterior, dibaca persis dalam pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — contoh tafsir posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran hasil Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>BF₁₀ = p(y|M₁) / p(y|M₀) = [P(M₁|y)/P(M₀|y)] / [P(M₁)/P(M₀)] (Kass &amp; Raftery, 1995).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh tafsir posterior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh tafsir posterior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tetapkan dua model atau hipotesis M₀ dan M₁. 2. Hitung bukti marjinal p(y|M₀) dan p(y|M₁). 3. Bagi keduanya untuk memperoleh BF₁₀. 4. Tafsirkan kekuatan relatif secara bertahap (lemah, positif, kuat, sangat kuat).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hasil Bayes yang memuat contoh tafsir posterior: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada contoh tafsir posterior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh tafsir posterior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh tafsir posterior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada skala Kass &amp; Raftery (1995): BF₁₀ antara 1–3 lemah, 3–20 positif, 20–150 kuat, &gt;150 sangat kuat. Jika BF₁₀ = 0,2, data 5× lebih mendukung M₀! Latihan: hitung posterior odds bila prior odds = 1:3 dan BF₁₀ = 9.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hasil Bayes. Ruang subbab sebelumnya ("Makna peluang subjektif") dan subbab berikutnya ("Memeriksa kepekaan tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas komputasi jembatan sampling (bridge sampling) untuk BF kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Makna peluang subjektif" sebagai bekal masuk; tanpa bekal itu, contoh tafsir posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kepekaan tafsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi evaluasi peluang arah Subbab 6.D dengan perbandingan model.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menafsirkan BF₁₀ = 10 sebagai 'peluang M₁ benar adalah 10 kali lebih besar' tanpa memeriksa prior odds.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa kepekaan tafsiran</h3></summary>
+  <summary><h3>C. Sensitivitas Bayes factor terhadap pilihan prior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah sensitivitas Bayes factor terhadap pilihan prior.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kepekaan tafsiran secara tepat dalam rangkaian tafsiran hasil Bayes. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kepekaan tafsiran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyadari mengapa Bayes factor jauh lebih peka terhadap lebar prior dibandingkan estimasi posterior parameter.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kepekaan tafsiran dalam tafsiran hasil Bayes</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Paradoks Jeffreys-Lindley secara intuitif</li>
+    <li>Mengapa prior terlalu lebar menghukum model alternatif M₁</li>
+    <li>Kewajiban melaporkan rentang BF di beberapa prior</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kepekaan tafsiran, dibaca persis dalam pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Unsur istilah yang menyusunnya (memeriksa kepekaan tafsiran) diurai lebih dulu, sebab kekeliruan pada tafsiran hasil Bayes umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Saat prior M₁ dilebarkan tak hingga, bukti marjinal p(y|M₁) mengecil menuju nol sehingga BF₁₀ → 0 mendukung M₀ (Kass &amp; Raftery, 1995).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kepekaan tafsiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kepekaan tafsiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hindari prior sangat lebar (flat improper) saat menghitung BF. 2. Uji minimal dua skala prior wajar pada M₁. 3. Laporkan apakah kesimpulan arah bukti konsisten. 4. Gunakan estimasi CrI/ROPE bila hanya ingin menaksir besar efek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hasil Bayes yang memuat memeriksa kepekaan tafsiran: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada memeriksa kepekaan tafsiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kepekaan tafsiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kepekaan tafsiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika model M₁ menetapkan μ ~ N(0, 100²) padahal data berada di sekitar 2, sebagian besar massa prior M₁ gagal memprediksi data sehingga M₀ tampak unggul secara artifisial. Latihan: bedakan kepekaan prior pada estimasi μ vs BF₁₀.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil Bayes dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh tafsir posterior") dan subbab berikutnya ("Menyimpulkan batas tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi prior Cauchy-JZS untuk uji t Bayes berada di luar cakupan pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tafsir posterior" sebagai bekal masuk; tanpa bekal itu, memeriksa kepekaan tafsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan batas tafsiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperluas kewaspadaan pemilihan prior Bab 2 ke pengujian model.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerbitkan satu nilai BF tanpa mencantumkan distribusi prior alternatif yang dipakai.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan batas tafsiran</h3></summary>
+  <summary><h3>D. Menyajikan hasil Bayes bagi pembaca non-statistika</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyajikan hasil Bayes bagi pembaca non-statistika.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan batas tafsiran secara tepat dalam rangkaian tafsiran hasil Bayes. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan batas tafsiran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerjemahkan istilah teknis seperti posterior, CrI, dan prediktif ke bahasa keputusan bisnis yang mudah dicerna.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan batas tafsiran dalam tafsiran hasil Bayes</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Mengganti jargon kepadatan peluang dengan 'rentang kemungkinan utama'</li>
+    <li>Menekankan angka peluang aksi (mis. 7 dari 10 batch di bawah target)</li>
+    <li>Menyertakan satu kalimat risiko ketidakpastian</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan batas tafsiran, dibaca persis dalam pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan batas tafsiran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil Bayes, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Fokus komunikasi: (a) angka perkiraan utama, (b) rentang kemungkinan 95%, (c) peluang melanggar ambang kritis (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan batas tafsiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan batas tafsiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Mulai dari jawaban langsung atas pertanyaan bisnis. 2. Terjemahkan peluang ke frekuensi alami (mis. 32 dari 100 kasus). 3. Cantumkan batas data dan asumsi utama di catatan kaki.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hasil Bayes yang memuat menyimpulkan batas tafsiran: diketahui dan ditanyakan ditulis lebih dulu, pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval diterapkan pada menyimpulkan batas tafsiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan batas tafsiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan batas tafsiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Alih-alih menulis 'P(θ &gt; 0,30|y) = 0,324', tulis 'Dari informasi saat ini, terdapat sekitar 1 banding 3 peluang bahwa laju cacat lini melampaui batas toleransi 30%.' Latihan: tulis ulang 95% CrI [0,127; 0,435] untuk rapat manajer pabrik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil Bayes dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kepekaan tafsiran") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas desain infografik korporasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kepekaan tafsiran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan batas tafsiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mendukung pelaporan studi kasus pada Bab 15 dan Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyajikan rumus integral Bayes kepada audiens eksekutif sambil mengaburkan tingkat risiko nyata.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa posterior</h3></summary>
+  <summary><h3>E. Daftar periksa transparansi laporan Bayes (standar WAMBS ringkas)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah daftar periksa transparansi laporan Bayes (standar WAMBS ringkas).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian tafsiran hasil Bayes. Pada akhir subbab, pembaca sanggup membedakan memeriksa posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hasil Bayes.</p>
+  <p>Memverifikasi kelengkapan informasi minimum sebelum mengesahkan laporan inferensi Bayes.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam tafsiran hasil Bayes</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Prior eksplisit dan alasannya</li>
+    <li>Ringkasan data &amp; asumsi likelihood</li>
+    <li>Estimasi pusat, sebaran, CrI, dan prediksi bila relevan</li>
+    <li>Uji sensitivitas prior</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa posterior sebagaimana dirumuskan pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil Bayes, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Laporan Bayes layak terbit bila pembaca lain mampu mereproduksi ulang seluruh angka posterior dari teks yang tertulis (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa posterior diringkas oleh pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Cek keberadaan rumus/parameter prior. 2. Cek kecocokan data/n/k yang dilaporkan. 3. Cek adanya analisis sensitivitas prior. 4. Cek ketiadaan salah tafsir istilah frekuentis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa posterior dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada memeriksa posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Sebuah laporan yang menyebut 'dengan metode Bayes diperoleh rata-rata 0,27' tanpa menyebut Beta(2,8) gagal lulus daftar periksa transparansi. Latihan: audit satu paragraf hasil fiktif memakai 4 butir cek ini.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil Bayes dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan batas tafsiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Daftar periksa diagnostik rantai MCMC lengkap tidak diperlukan pada tingkat pengantar analitik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan batas tafsiran" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran hasil Bayes untuk dipakai pada bab berikutnya, "Kesalahan umum inferensi Bayes". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa posterior sebagai bahan mentahnya.</p>
+  <p>Menutup bagian pelaporan (Bab 11) sebelum mengaudit kesalahan umum (Bab 12).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompati uji sensitivitas prior saat sampel masih kecil (n &lt; 20).</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum inferensi Bayes</h2></summary>
+<summary><h2>Bab 12: Kesalahan Umum dalam Inferensi Bayes</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui memilih prior demi hasil yang diinginkan; Mencampur selang kredibel dan kepercayaan; Lupa menormalkan posterior; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum inferensi Bayes sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah lima jebakan tersering dalam pemodelan Bayes pengantar — mengabaikan base rate, double-dipping prior, mencampuradukkan istilah klasik, mengira prior besar selalu netral, dan mengabaikan prediksi.</p>
 
   <details>
-  <summary><h3>A. Memilih prior demi hasil yang diinginkan</h3></summary>
+  <summary><h3>A. Mengabaikan peluang dasar (base rate fallacy) dalam pembaruan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengabaikan peluang dasar (base rate fallacy) dalam pembaruan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih prior demi hasil yang diinginkan secara tepat dalam rangkaian kesalahan umum inferensi Bayes. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memilih prior demi hasil yang diinginkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengenali dan memperbaiki kesalahan langsung menyamakan P(data|hipotesis) dengan P(hipotesis|data).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih prior demi hasil yang diinginkan dalam kesalahan umum inferensi Bayes</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Transposed conditional: p(y|θ) ≠ p(θ|y)</li>
+    <li>Ilustrasi uji diagnostik penyakit langka (prevalensi 1%)</li>
+    <li>Mengapa sensitivitas 95% tetap menghasilkan banyak positif palsu</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memilih prior demi hasil yang diinginkan dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — memilih prior demi hasil yang diinginkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum inferensi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(H|E) = [P(E|H)P(H)] / [P(E|H)P(H) + P(E|Hᶜ)P(Hᶜ)] (Bayes, 1763).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memilih prior demi hasil yang diinginkan bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memilih prior demi hasil yang diinginkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Selalu catat peluang dasar P(H) sebelum menghitung. 2. Susun pohon frekuensi alami untuk 1.000 kasus. 3. Hitung positif benar dibagi seluruh hasil positif. 4. Bandingkan dengan angka intuisi awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum inferensi Bayes diambil kasus yang memuat memilih prior demi hasil yang diinginkan, lalu memilih prior demi hasil yang diinginkan dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memilih prior demi hasil yang diinginkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memilih prior demi hasil yang diinginkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Prevalensi cacat komponen 1%, detektor akurasi 95% (TP=95%, FP=5%). Dari 1.000 unit: 10 cacat (≈9,5 terdeteksi) + 990 baik (≈49,5 alarm palsu). Peluang benar-benar cacat saat alarm berbunyi hanya 9,5/59 ≈ 16,1%! Latihan: hitung ulang jika prevalensi naik ke 10%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum inferensi Bayes. Ruang subbab berikutnya ("Mencampur selang kredibel dan kepercayaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas meta-analisis tes diagnostik multivariat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih prior demi hasil yang diinginkan meletakkan bekal bagi seluruh rangkaian kesalahan umum inferensi Bayes. Ke depan, hasilnya diteruskan ke "Mencampur selang kredibel dan kepercayaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan umum inferensi Bayes dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan kembali hukum Bayes dasar Bab 1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memilih prior demi hasil yang diinginkan, kekeliruan khas pembaca adalah tertukar antara memilih prior demi hasil yang diinginkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyimpulkan produk '95% pasti cacat' hanya karena alat deteksi berakurasi 95% berbunyi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Mencampur selang kredibel dan kepercayaan</h3></summary>
+  <summary><h3>B. Memakai data yang sama untuk membentuk prior dan likelihood</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memakai data yang sama untuk membentuk prior dan likelihood.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur selang kredibel dan kepercayaan secara tepat dalam rangkaian kesalahan umum inferensi Bayes. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencampur selang kredibel dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendeteksi kesalahan double dipping (menentukan prior dari x̄ atau p̂ sampel kini) yang menciptakan kepastian semu.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencampur selang kredibel dalam kesalahan umum inferensi Bayes</li>
-    <li>Pokok kepercayaan pada subbab ini</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Mengapa informasi sampel tidak boleh dihitung dua kali</li>
+    <li>Efek penyempitan selang kredibel palsu</li>
+    <li>Perbaikan: pisahkan data historis dari data uji kini</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencampur selang kredibel dan kepercayaan sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — mencampur selang kredibel; kepercayaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum inferensi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Memakai π(θ) yang bergantung pada data y melanggar fondasi kondisionalitas Bayes dan menurunkan cakupan selang kredibel aktual (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencampur selang kredibel dan kepercayaan diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencampur selang kredibel dan kepercayaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Audit sumber angka prior (apakah berasal dari periode/batch sebelumnya atau dari dataset yang sama). 2. Jika berasal dari dataset sama, ganti segera dengan prior lemah informatif independen. 3. Hitung ulang posterior.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencampur selang kredibel dari awal sampai akhir: rumusan soal, penerapan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT pada mencampur selang kredibel dan kepercayaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencampur selang kredibel yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencampur selang kredibel dan kepercayaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Peneliti mengambil x̄=53,5 dari 16 data lalu menyusun prior N(53,5; 2²) sebelum memasukkan kembali 16 data yang sama → τ₁ menyusut artifisial! Latihan: identifikasi dua cara benar mengumpulkan informasi prior.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum inferensi Bayes dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memilih prior demi hasil yang diinginkan") dan subbab berikutnya ("Lupa menormalkan posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode Empirical Bayes formal (memperkirakan hyperparameter lintas grup besar) berada di luar lingkup bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih prior demi hasil yang diinginkan" sebagai bekal masuk; tanpa bekal itu, mencampur selang kredibel dan kepercayaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa menormalkan posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencampur selang kredibel dan kepercayaan sebagai bahan mentahnya.</p>
+  <p>Menegakkan etika independensi prior dari Bab 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencampur selang kredibel dan kepercayaan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum inferensi Bayes. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap 'mengintip rata-rata sampel sedikit' tidak berpengaruh pada keabsahan posterior.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Lupa menormalkan posterior</h3></summary>
+  <summary><h3>C. Mengira prior seragam raksasa selalu 'tidak informatif'</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengira prior seragam raksasa selalu 'tidak informatif'.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa menormalkan posterior secara tepat dalam rangkaian kesalahan umum inferensi Bayes. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lupa menormalkan posterior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan kasus di mana prior seragam atau bervarians sangat besar justru menjadi informatif secara ekstrem dan merusak skala.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok lupa menormalkan posterior dalam kesalahan umum inferensi Bayes</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Dampak transformasi nonlinier (seragam pada p ≠ seragam pada log-odds)</li>
+    <li>Masalah prior N(0, 1000²) pada model regresi logistik atau Bayes factor</li>
+    <li>Keunggulan prior lemah informatif berskala wajar</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa menormalkan posterior, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — lupa menormalkan posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum inferensi Bayes. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prior datar pada θ menghasilkan prior tak datar pada g(θ) akibat faktor Jacobian |dθ/dg(θ)| (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa menormalkan posterior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa menormalkan posterior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Periksa skala parameter (linier, log, logit). 2. Hindari memakai varians raksasa secara membabi buta. 3. Lakukan pemeriksaan prediktif prior (Subbab 2.C) pada skala hasil asli.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum inferensi Bayes yang memuat lupa menormalkan posterior: diketahui dan ditanyakan ditulis lebih dulu, pakem metode momen lawan MLE maksimumkan L(theta) via log L diterapkan pada lupa menormalkan posterior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa menormalkan posterior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa menormalkan posterior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Prior N(0, 10²) pada skala log-odds (logit) memusatkan hampir seluruh peluang di dekat 0 atau 1 — ekstrem sekali! Prior N(0, 1,5²) jauh lebih mendekati datar pada skala peluang [0,1]. Latihan: cek bentuk peluang p = 1/(1+e^{−z}) saat z ~ N(0, 10²).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum inferensi Bayes dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencampur selang kredibel dan kepercayaan") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Derivasi Jacobian multivariat dipelajari pada buku lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur selang kredibel dan kepercayaan" sebagai bekal masuk; tanpa bekal itu, lupa menormalkan posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkuat pesan pemeriksaan prediktif Bab 2 dan sensitivitas BF Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kalimat 'prior kami sepenuhnya objektif dan bebas pengaruh' tanpa mengecek implikasi skalanya.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Mencampuradukkan bahasa Bayes dan frekuentis dalam satu simpulan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mencampuradukkan bahasa Bayes dan frekuentis dalam satu simpulan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum inferensi Bayes. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengoreksi kalimat rancu yang menyebut nilai-p sebagai peluang posterior atau memanggil CrI sebagai CI klasik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum inferensi Bayes</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Daftar pasangan istilah yang tidak boleh tertukar</li>
+    <li>Contoh kalimat salah vs kalimat perbaikan yang presisi</li>
+    <li>Mengapa kejelasan terminologi penting bagi reproduktibilitas</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Statistika — galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum inferensi Bayes umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Beda inti: Bayes berbicara P(θ|y); klasik berbicara P(y|θ₀) (Kass &amp; Raftery, 1995).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa seluruh kata 'probabilitas', 'signifikan', 'nilai-p', dan 'selang kepercayaan' di draf. 2. Pastikan setiap istilah selaras dengan kerangka analisis yang digunakan. 3. Sunting kalimat ambigu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum inferensi Bayes diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem metode momen lawan MLE maksimumkan L(theta) via log L sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Salah: 'Posterior menghasilkan p = 0,03 sehingga hipotesis nol ditolak secara Bayes.' Perbaikan: 'Peluang posterior bahwa θ ≤ 0 adalah 0,03 (3%); terdapat bukti 97% bahwa θ &gt; 0.' Latihan: sunting kalimat 'selang kredibel 95% berarti 95 dari 100 sampel acak akan memuat θ'.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum inferensi Bayes dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa menormalkan posterior") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas polemik sejarah antara Fisher dan Jeffreys.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa menormalkan posterior" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan umum inferensi Bayes dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjaga disiplin terminologi lintas Buku 14–16 dan Buku 32.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan label 'signifikan (p&lt;0,05)' ke dalam kolom hasil simulasi posterior.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Daftar perbaikan cepat (troubleshooting) untuk analisis Bayes awal</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah daftar perbaikan cepat (troubleshooting) untuk analisis Bayes awal.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum inferensi Bayes. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyediakan panduan diagnosis ringkas lima gejala cacat umum beserta tindakan perbaikannya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum inferensi Bayes</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Gejala 1: posterior gagal ternormalisasi → cek proper prior</li>
+    <li>Gejala 2: konflik prior-data tajam → audit satuan &amp; kalibrasi</li>
+    <li>Gejala 3: prediksi terlalu sempit → pakai prediktif posterior, bukan plug-in</li>
+    <li>Gejala 4: hasil berubah drastis antar-prior → tambah data / perlebar prior</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum inferensi Bayes, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Prinsip iteratif: setiap gejala kegagalan model adalah sinyal diagnostik untuk memperbaiki desain data atau spesifikasi model (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: penduga tak bias, efisien, konsisten, dan cukup. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Cocokkan gejala pada tabel hasil terhadap keempat pola di atas. 2. Jalankan pemeriksaan akar masalah (data, satuan, prior, atau likelihood). 3. Ulangi perhitungan dan catat revisinya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum inferensi Bayes diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Saat selang prediksi 95% hanya menangkap 60% data baru uji lapangan, periksa apakah varians parameter τ₁² lupa dijumlahkan atau apakah ada overdispersi yang terlewat di PPC (Subbab 10.D). Latihan: tentukan tindakan koreksi untuk posterior Beta(0, 12).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum inferensi Bayes. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnosa divergensi Hamiltonian Monte Carlo berada di luar cakupan pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum inferensi Bayes untuk dipakai pada bab berikutnya, "Latihan posterior proporsi". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kesalahan umum inferensi Bayes dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menutup bagian konseptual (Bab 1–12) sebelum memasuki latihan intensif Bab 13–19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambal hasil yang janggal dengan menaikkan resolusi grid semata padahal akar masalahnya adalah salah spesifikasi likelihood.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan posterior proporsi</h2></summary>
+<summary><h2>Bab 13: Latihan Terpadu Posterior Proporsi (Beta-Binomial)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui soal prior sederhana; Soal data sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan posterior proporsi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memuat serangkaian latihan bertahap untuk mengasah penguasaan pembaruan Beta-Binomial, perhitungan peluang arah, kasus k=0, serta prediksi batch baru.</p>
 
   <details>
-  <summary><h3>A. Soal prior sederhana</h3></summary>
+  <summary><h3>A. Latihan pembaruan satu tahap dengan berbagai prior Beta</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan pembaruan satu tahap dengan berbagai prior Beta.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal prior sederhana secara tepat dalam rangkaian latihan posterior proporsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal prior sederhana tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih kecepatan dan ketepatan menghitung α₁, β₁, rerata, modus, dan SD posterior dari data proporsi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal prior sederhana dalam latihan posterior proporsi</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Tiga kombinasi prior: Beta(1,1), Beta(2,8), dan Beta(5,5)</li>
+    <li>Data tingkat konversi situs, cacat produksi, dan kelulusan uji</li>
+    <li>Verifikasi bahwa rerata posterior selalu terletak antara m₀ dan p̂</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal prior sederhana, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — soal prior sederhana — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan posterior proporsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>α₁ = α₀+k; β₁ = β₀+n−k; E = α₁/(α₁+β₁) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal prior sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal prior sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Catat α₀, β₀, k, dan n−k. 2. Hitung α₁ dan β₁. 3. Hitung rerata, modus, dan simpangan baku. 4. Cek posisi rerata terhadap m₀ dan k/n.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan posterior proporsi yang memuat soal prior sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey diterapkan pada soal prior sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal prior sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal prior sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Soal contoh: prior Beta(5,5) (m₀=0,50), data k=18 sukses dari n=24 (p̂=0,75). Posterior Beta(23,11), E=23/34=0,676, Mode=22/32=0,688, SD=0,079. Latihan: ulangi untuk prior Beta(1,1) dan bandingkan pergeserannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan posterior proporsi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal data sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya satu proporsi tunggal; beda dua proporsi ada pada Bab 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal prior sederhana meletakkan bekal bagi seluruh rangkaian latihan posterior proporsi. Ke depan, hasilnya diteruskan ke "Soal data sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal data sedang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal data sedang secara tepat dalam rangkaian latihan posterior proporsi. Pada akhir subbab, pembaca sanggup membedakan soal data sedang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan posterior proporsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal data sedang dalam latihan posterior proporsi</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal data sedang sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Pembaca dikenalkan pada kosakata pokoknya — soal data sedang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan posterior proporsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal data sedang diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal data sedang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal data sedang dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada soal data sedang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal data sedang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal data sedang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan posterior proporsi. Ruang subbab sebelumnya ("Soal prior sederhana") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal prior sederhana" sebagai bekal masuk; tanpa bekal itu, soal data sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal data sedang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan posterior proporsi. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan posterior proporsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan posterior proporsi</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Statistika: metode momen lawan MLE maksimumkan L(theta) via log L. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan posterior proporsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan posterior proporsi. Ruang subbab sebelumnya ("Soal data sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal data sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Menguji penguasaan teknis Bab 6 secara berulang.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan posterior proporsi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjumlahkan nilai k=18 langsung ke α₀ dan n=24 ke β₀ tanpa mengurangkan k.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>B. Latihan pembaruan berurutan tiga gelombang pengamatan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan pembaruan berurutan tiga gelombang pengamatan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan posterior proporsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan secara numerik kesetaraan pembaruan daring (step-by-step) dan pembaruan gabungan (batch).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan posterior proporsi</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; kerangka kerja terkait: statistik deskriptif lawan inferensial: generalisasi tak pasti</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Gelombang 1 (n=10), Gelombang 2 (n=15), Gelombang 3 (n=25)</li>
+    <li>Pencatatan penyusutan SD posterior per gelombang</li>
+    <li>Pengecekan hasil akhir identik dengan batch total n=50</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan posterior proporsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Beta(α₀,β₀) + (k₁,n₁) + (k₂,n₂) + (k₃,n₃) = Beta(α₀+∑kᵢ, β₀+∑(nᵢ−kᵢ)) (Bayes, 1763).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Perbarui hyperparameter berurutan dari gelombang 1 ke 3. 2. Catat rerata dan SD tiap tahap. 3. Hitung total ∑kᵢ dan ∑nᵢ langsung untuk verifikasi akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan posterior proporsi diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Mulai Beta(1,3): G1 (2/10)→Beta(3,11); G2 (5/15)→Beta(8,21); G3 (6/25)→Beta(14,40). Batch: total 13/50 → Beta(14,40), E=0,259, SD=0,059. Latihan: balik urutan G3–G1–G2 dan buktikan hasilnya sama persis.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan posterior proporsi. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan bobot waktu peluruhan (discounting) bagi data lama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan posterior proporsi dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun prior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun prior secara tepat dalam rangkaian latihan posterior proporsi. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun prior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan posterior proporsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun prior dalam latihan posterior proporsi</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun prior, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun prior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan posterior proporsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun prior.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun prior, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan posterior proporsi yang memuat latihan menyusun prior: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada latihan menyusun prior baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun prior diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun prior, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan posterior proporsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkuat pemahaman sifat koherensi Subbab 1.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun prior ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (data miring ke median-IQR, data simetris ke rata-rata-simpangan baku); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan kembali prior awal Beta(1,3) di tiap gelombang alih-alih posterior gelombang sebelumnya.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa posterior</h3></summary>
+  <summary><h3>C. Latihan perhitungan selang kredibel ETI vs HPDI pada k = 0</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan perhitungan selang kredibel ETI vs HPDI pada k = 0.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian latihan posterior proporsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa posterior dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan perbedaan nyata antara selang ekor-sama dan HPDI saat kejadian target jarang diamati.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam latihan posterior proporsi</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; kerangka kerja terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Skenario 0 cacat dari n=10, 30, dan 60 uji keandalan</li>
+    <li>Perbandingan batas bawah dan batas atas ETI vs HPDI</li>
+    <li>Interpretasi praktis bagi klaim mutu maksimum</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa posterior dipahami mengikuti pakem cabang Statistika — sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Unsur istilah yang menyusunnya (memeriksa posterior) diurai lebih dulu, sebab kekeliruan pada latihan posterior proporsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Prior Beta(1,1) + (0,n) → Beta(1, n+1); batas atas 95% HPDI = 1 − 0,05^{1/(n+1)} (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa posterior bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tulis parameter Beta(1, n+1). 2. Hitung batas atas 95% HPDI memakai rumus pangkat. 3. Hitung rerata 1/(n+2). 4. Evaluasi berapa n diperlukan agar batas atas di bawah 5%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan posterior proporsi diambil kasus yang memuat memeriksa posterior, lalu memeriksa posterior dikerjakan mengikuti pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada n=30 dengan k=0, posterior Beta(1,31): E=0,031, batas atas 95% HPDI = 1 − 0,05^{1/31} = 0,092 (9,2%). Untuk menekan batas atas di bawah 5%, dibutuhkan n ≈ 58 uji tanpa cacat. Latihan: hitung untuk n=60.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan posterior proporsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup uji reliabilitas waktu-ke-gagal eksponensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun prior" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan posterior proporsi untuk dipakai pada bab berikutnya, "Latihan posterior rata-rata". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan posterior proporsi dengan pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melatih penerapan Subbab 6.C dan 9.B pada kasus ekstrem.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan tingkat cacat populasi 'aman di bawah 1%' hanya dari 0 cacat pada 15 sampel.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Latihan prediksi batch baru (Beta-Binomial)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan prediksi batch baru (Beta-Binomial).</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung nilai harapan dan peluang kejadian tertentu untuk pengiriman sampel baru berukuran m.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Menghubungkan posterior Beta(α₁,β₁) ke distribusi Beta-Binomial</li>
+    <li>Menaksir peluang nol cacat pada m unit berikutnya</li>
+    <li>Perbandingan peluang ekstrem dengan Binomial plug-in</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P(ỹ=0|m,α₁,β₁) = B(α₁, β₁+m) / B(α₁,β₁) (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil α₁, β₁ posterior. 2. Tulis ukuran batch baru m. 3. Hitung rerata prediksi m·α₁/(α₁+β₁). 4. Evaluasi peluang ỹ = 0 atau ỹ ≥ c.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk Beta(8,22) dan batch baru m=5: rerata cacat prediksi 1,33; peluang semua baik (ỹ=0) adalah (22×23×24×25×26)/(30×31×32×33×34) = 0,221 (lebih tinggi daripada Binomial (1−0,267)⁵ = 0,212). Latihan: hitung P(ỹ=0) untuk m=3.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyertakan metode aproksimasi Poisson untuk m besar dan p sangat kecil.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 10 pada latihan numerik konkret.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira peluang lima unit berturut-turut baik adalah (1−E[θ])⁵ padahal antar-pengamatan baru terikat ketidakpastian θ bersama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Rubrik pemeriksaan mandiri untuk latihan proporsi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah rubrik pemeriksaan mandiri untuk latihan proporsi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menilai ketuntasan langkah pengerjaan soal Bayes proporsi menggunakan lima kriteria terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Spesifikasi prior + alasan (20)</li>
+    <li>Akurasi parameter α₁,β₁ (20)</li>
+    <li>Ringkasan pusat &amp; SD/CrI (20)</li>
+    <li>Peluang arah atau prediksi (20)</li>
+    <li>Interpretasi Bahasa Indonesia baku (20)</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai akhir ≥ 80 menandakan penguasaan operasional yang siap diterapkan pada studi kasus Bab 18 (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cocokkan tiap jawaban Latihan 13.A–13.D terhadap 5 komponen rubrik. 2. Periksa adanya salah istilah frekuentis. 3. Perbaiki bagian yang kurang lengkap sebelum lanjut ke Bab 14.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jawaban yang hanya menulis 'Beta(23,11)' tanpa rerata, selang kredibel, dan tafsir konteks hanya memperoleh 20/100. Latihan: lengkapi jawaban 13.A agar memenuhi skor penuh 100.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggunakan penilaian otomatis daring.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup latihan proporsi sebelum beralih ke latihan rerata di Bab 14.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pencatatan batas asumsi independensi percobaan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan posterior rata-rata</h2></summary>
+<summary><h2>Bab 14: Latihan Terpadu Posterior Rata-rata (Normal-Normal)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui soal ragam diketahui; Soal ragam tak diketahui; Soal banding prior; Pembahasan posterior rata-rata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan posterior rata-rata sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan latihan berjenjang untuk pembaruan Normal-Normal (σ diketahui), mencakup bobot presisi, selang kredibel, peluang ambang, konflik prior-data, dan selang prediksi.</p>
 
   <details>
-  <summary><h3>A. Soal ragam diketahui</h3></summary>
+  <summary><h3>A. Latihan penjumlahan presisi dan perhitungan μ₁, τ₁</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan penjumlahan presisi dan perhitungan μ₁, τ₁.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal ragam diketahui secara tepat dalam rangkaian latihan posterior rata-rata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal ragam diketahui dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih perhitungan cepat presisi prior κ₀, presisi data κ_d, serta hyperparameter posterior μ₁ dan τ₁.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal ragam diketahui dalam latihan posterior rata-rata</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Variasi ukuran sampel n = 4, 16, dan 64 pada prior tetap</li>
+    <li>Perhitungan faktor penyusutan B dan arah tarikan</li>
+    <li>Pencatatan satuan kuadrat pada varians</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal ragam diketahui, dibaca persis dalam pakem cabang Statistika: penduga tak bias, efisien, konsisten, dan cukup. Unsur istilah yang menyusunnya (soal ragam diketahui) diurai lebih dulu, sebab kekeliruan pada latihan posterior rata-rata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>κ₁ = 1/τ₀² + n/σ²; μ₁ = (κ₀μ₀ + κ_d x̄)/κ₁; τ₁ = 1/√κ₁ (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal ragam diketahui.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal ragam diketahui, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Kuadratkan τ₀ dan σ terlebih dahulu. 2. Hitung kebalikan (presisi). 3. Jumlahkan presisi dan tarik akar kebalikannya untuk τ₁. 4. Hitung μ₁.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan posterior rata-rata yang memuat soal ragam diketahui: diketahui dan ditanyakan ditulis lebih dulu, pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku diterapkan pada soal ragam diketahui baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal ragam diketahui diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal ragam diketahui, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Prior N(100; 5²) (κ₀=0,04), σ=10, n=25, x̄=106 (κ_d=0,25). Didapat κ₁=0,29, τ₁=1,86, μ₁=(4+26,5)/0,29=105,17. Latihan: hitung ulang bila n=4 dan perhatikan besarnya penyusutan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan posterior rata-rata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal ragam tak diketahui") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kasus σ² tidak diketahui berada di luar cakupan pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal ragam diketahui meletakkan bekal bagi seluruh rangkaian latihan posterior rata-rata. Ke depan, hasilnya diteruskan ke "Soal ragam tak diketahui", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguji keterampilan praktis dari Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal ragam diketahui ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membagi n dengan σ (bukan σ²) saat menghitung presisi data.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal ragam tak diketahui</h3></summary>
+  <summary><h3>B. Latihan perhitungan selang kredibel 95% dan peluang melewati target</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan perhitungan selang kredibel 95% dan peluang melewati target.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal ragam tak diketahui secara tepat dalam rangkaian latihan posterior rata-rata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal ragam tak diketahui dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun selang kredibel dua sisi, batas satu sisi, dan peluang P(μ &gt; c|y) dari posterior Normal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal ragam tak diketahui dalam latihan posterior rata-rata</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perbandingan selang kredibel 90%, 95%, dan 99%</li>
+    <li>Evaluasi batas kualitas minimum (μ &gt; target)</li>
+    <li>Interpretasi langsung peluang parameter</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal ragam tak diketahui dipahami mengikuti pakem cabang Statistika — EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — soal ragam tak diketahui — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan posterior rata-rata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(μ &gt; c|y) = 1 − Φ((c − μ₁)/τ₁); CrI_{1−α} = μ₁ ± z_{α/2}τ₁ (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal ragam tak diketahui bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal ragam tak diketahui dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Ambil μ₁ dan τ₁ dari hasil 14.A. 2. Kalikan τ₁ dengan z_{α/2} untuk batas selang. 3. Bakukan nilai ambang c menjadi z* dan baca ekor normal standar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan posterior rata-rata diambil kasus yang memuat soal ragam tak diketahui, lalu soal ragam tak diketahui dikerjakan mengikuti pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal ragam tak diketahui dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal ragam tak diketahui harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari N(105,17; 1,86²): 95% CrI = [101,52; 108,82]; peluang μ &gt; 103 adalah 1 − Φ((103−105,17)/1,86) = 1 − Φ(−1,167) = 0,878 (87,8%). Latihan: hitung batas bawah 95% satu sisi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan posterior rata-rata. Ruang subbab sebelumnya ("Soal ragam diketahui") dan subbab berikutnya ("Soal banding prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencakup uji Bayes factor titik nol H₀: μ = 100.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal ragam diketahui" sebagai bekal masuk; tanpa bekal itu, soal ragam tak diketahui kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal banding prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan posterior rata-rata dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguatkan penguasaan Subbab 7.C dan 9.A.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai z_{0,05}=1,645 untuk selang dua sisi 95%.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal banding prior</h3></summary>
+  <summary><h3>C. Latihan selang prediksi satu unit baru versus selang kredibel rerata</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan selang prediksi satu unit baru versus selang kredibel rerata.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal banding prior secara tepat dalam rangkaian latihan posterior rata-rata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal banding prior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan lebar selang ketidakpastian parameter rerata μ dengan lebar selang pengamatan individu masa depan ỹ.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal banding prior dalam latihan posterior rata-rata</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penjumlahan varians acak σ² dan varians posterior τ₁²</li>
+    <li>Mengapa σ_pred tidak pernah bisa lebih kecil dari σ</li>
+    <li>Contoh komunikasi risiko unit tunggal kepada pelanggan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal banding prior dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (soal banding prior) diurai lebih dulu, sebab kekeliruan pada latihan posterior rata-rata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>σ_pred = √(σ² + τ₁²); 95% PI = μ₁ ± 1,96·σ_pred (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal banding prior bertumpu pada pakem cabang ini: statistik deskriptif lawan inferensial: generalisasi tak pasti. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal banding prior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung σ_pred dari σ dan τ₁. 2. Bentuk selang prediksi 95%. 3. Bandingkan rasionya terhadap lebar 95% CrI. 4. Jelaskan sumber selisih kedua lebar tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan posterior rata-rata diambil kasus yang memuat soal banding prior, lalu soal banding prior dikerjakan mengikuti pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal banding prior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal banding prior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada kasus 14.A (σ=10, τ₁=1,86): σ_pred=√(100+3,46)=10,17; 95% PI [85,24; 125,10], jauh lebih lebar dari 95% CrI [101,52; 108,82]! Latihan: cek apakah menambah n ke 10.000 akan menghilangkan lebar selang prediksi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan posterior rata-rata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal ragam tak diketahui") dan subbab berikutnya ("Pembahasan posterior rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Selang toleransi statistik dua lapis tidak dibahas di sini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal ragam tak diketahui" sebagai bekal masuk; tanpa bekal itu, soal banding prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan posterior rata-rata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan latihan posterior rata-rata dengan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melatih konsep inti Subbab 10.C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ukuran sampel raksasa membuat setiap produk individu selalu berada tepat di rerata μ₁.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan posterior rata-rata</h3></summary>
+  <summary><h3>D. Latihan diagnosis konflik prior-data pada soal rerata</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan diagnosis konflik prior-data pada soal rerata.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan posterior rata-rata secara tepat dalam rangkaian latihan posterior rata-rata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan posterior rata-rata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendeteksi kasus di mana x̄ dan μ₀ bertentangan jauh menggunakan skor baku z_konflik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan posterior rata-rata dalam latihan posterior rata-rata</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perhitungan SD prediktif prior √(τ₀² + σ²/n)</li>
+    <li>Interpretasi ambang peringatan |z_konflik| ≥ 3</li>
+    <li>Langkah evaluasi data dan prior ketika konflik muncul</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan posterior rata-rata, dibaca persis dalam pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Unsur istilah yang menyusunnya (pembahasan posterior rata-rata) diurai lebih dulu, sebab kekeliruan pada latihan posterior rata-rata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>z_konflik = (x̄ − μ₀) / √(τ₀² + σ²/n) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan posterior rata-rata.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan posterior rata-rata, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung varians total τ₀² + σ²/n. 2. Tarik akar kuadrat dan bagi (x̄ − μ₀). 3. Bila |z_konflik| besar, tuliskan peringatan analisis sebelum menyimpulkan posterior.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan posterior rata-rata yang memuat pembahasan posterior rata-rata: diketahui dan ditanyakan ditulis lebih dulu, pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio diterapkan pada pembahasan posterior rata-rata baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan posterior rata-rata diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan posterior rata-rata, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Jika prior N(20; 1²) dan n=16 memberi x̄=26 (σ=2), maka SD = √(1 + 0,25) = 1,118 → z_konflik = +5,37 (konflik sangat tajam!). Latihan: usulkan dua penyebab lapangan selain salah prior.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan posterior rata-rata. Ruang subbab sebelumnya ("Soal banding prior") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas metode model campuran untuk meredam outlier.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal banding prior" sebagai bekal masuk; tanpa bekal itu, pembahasan posterior rata-rata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem metode momen lawan MLE maksimumkan L(theta) via log L dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaplikasikan Subbab 7.D.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima begitu saja angka posterior rata-rata kompromi 21,2 padahal konflik z=5,37 sangat ekstrem.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa posterior</h3></summary>
+  <summary><h3>E. Ringkasan perbandingan hasil Bayes Normal vs uji Z klasik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah ringkasan perbandingan hasil Bayes Normal vs uji Z klasik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian latihan posterior rata-rata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa posterior dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melihat secara langsung kesamaan dan perbedaan antara pendekatan Normal-Normal berprior lemah dan selang Z klasik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam latihan posterior rata-rata</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Bandingkan 95% CrI (prior τ₀=50) vs 95% CI Z klasik</li>
+    <li>Bandingkan τ₁ terhadap SE = σ/√n</li>
+    <li>Kelebihan penafsiran peluang langsung pada Bayes</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa posterior sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — memeriksa posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan posterior rata-rata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Saat τ₀ → ∞ (κ₀ → 0), μ₁ → x̄ dan τ₁ → σ/√n sehingga angka batas selang berimpit dengan Z klasik (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa posterior diringkas oleh pakem cabang berikut: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung selang untuk prior lemah τ₀=50 dan prior informatif τ₀=5. 2. Bandingkan keduanya terhadap selang Z klasik x̄ ± 1,96·(σ/√n). 3. Catat pergeseran dan penyempitan yang terjadi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa posterior dari awal sampai akhir: rumusan soal, penerapan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah pada memeriksa posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada x̄=106, σ=10, n=25: Z klasik [102,08; 109,92] (SE=2,00); Bayes prior lemah τ₀=50 memberi [102,07; 109,91] (τ₁=2,00) — hampir identik! Latihan: jelaskan kapan prior informatif τ₀=5 justru lebih bermanfaat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan posterior rata-rata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan posterior rata-rata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan dengan uji t klasik tidak dibahas karena σ diasumsikan diketahui.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan posterior rata-rata" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan posterior rata-rata untuk dipakai pada bab berikutnya, "Soal cerita pembaruan keyakinan mutu". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa posterior sebagai bahan mentahnya.</p>
+  <p>Menutup latihan Normal-Normal dan menyambung ke soal cerita Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pendekatan Bayes selalu memberi angka jauh berbeda dari statistika klasik bahkan saat prior sangat lemah.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita pembaruan keyakinan mutu</h2></summary>
+<summary><h2>Bab 15: Soal Cerita Pembaruan Keyakinan Mutu</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui membaca data; Menghitung posterior; Menafsirkan; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pembaruan keyakinan mutu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyuguhkan skenario aplikatif manajemen mutu industri — penerimaan lot pemasok, pengawasan proses harian, dan evaluasi perubahan bahan baku — memakai pembaruan Bayes penuh.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Skenario penerimaan lot pemasok baru dengan sampel uji kecil</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah skenario penerimaan lot pemasok baru dengan sampel uji kecil.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita pembaruan keyakinan mutu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan prior historis kategori industri untuk menilai mutu pemasok baru ketika sampel uji awal terbatas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam soal cerita pembaruan keyakinan mutu</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Penetapan prior berdasarkan rata-rata kinerja pemasok sejenis</li>
+    <li>Pembaruan setelah inspeksi awal n=15 unit</li>
+    <li>Evaluasi risiko menerima lot buruk P(θ &gt; θ_batas|y)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita pembaruan keyakinan mutu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keputusan rilis lot menuntut P(θ &gt; θ_batas|y) &lt; p_risiko (mis. 10%) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Rumuskan prior Beta dari data historis pemasok serupa. 2. Perbarui dengan jumlah cacat sampel inspeksi. 3. Hitung peluang laju cacat melebihi batas kontrak. 4. Rekomendasikan rilis atau inspeksi tambahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembaruan keyakinan mutu yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Prior kategori Beta(2,18) (E=0,10); inspeksi 15 unit menemukan 3 cacat → Beta(5,30), E=0,143. Peluang θ &gt; 0,15 adalah sekitar 0,41 — masih terlalu berisiko untuk dirilis tanpa uji lanjut. Latihan: berapa unit baik tambahan diperlukan untuk menurunkan E di bawah 0,10?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita pembaruan keyakinan mutu. Ruang subbab berikutnya ("Menghitung posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tabel rencana sampling MIL-STD-105E klasik tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita pembaruan keyakinan mutu. Ke depan, hasilnya diteruskan ke "Menghitung posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung posterior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung posterior secara tepat dalam rangkaian soal cerita pembaruan keyakinan mutu. Pada akhir subbab, pembaca sanggup membedakan menghitung posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita pembaruan keyakinan mutu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung posterior dalam soal cerita pembaruan keyakinan mutu</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung posterior sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Istilah penyusunnya — menghitung posterior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita pembaruan keyakinan mutu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung posterior diringkas oleh pakem cabang berikut: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung posterior dari awal sampai akhir: rumusan soal, penerapan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey pada menghitung posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita pembaruan keyakinan mutu. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menafsirkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung posterior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menafsirkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung posterior sebagai bahan mentahnya.</p>
+  <p>Mengaplikasikan Bab 6 dalam rantai pasok nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung posterior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita pembaruan keyakinan mutu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menilai pemasok baru hanya dari 3/15=20% mentah tanpa konteks prior atau sebaliknya terlalu percaya pada prior lama.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menafsirkan</h3></summary>
+  <summary><h3>B. Pembaruan bertahap pengawasan proses selama tiga shift</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembaruan bertahap pengawasan proses selama tiga shift.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan secara tepat dalam rangkaian soal cerita pembaruan keyakinan mutu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menafsirkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melacak pergeseran keyakinan tingkat cacat lintas shift kerja menggunakan mekanisme pembaruan berurutan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menafsirkan dalam soal cerita pembaruan keyakinan mutu</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Shift pagi, siang, dan malam sebagai gelombang data terpisah</li>
+    <li>Pencatatan lintasan rerata posterior dan 95% CrI</li>
+    <li>Penandaan waktu yang tepat untuk menghentikan lini produksi</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menafsirkan dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Unsur istilah yang menyusunnya (menafsirkan) diurai lebih dulu, sebab kekeliruan pada soal cerita pembaruan keyakinan mutu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pengawasan daring memperbarui Beta(α_{t−1}, β_{t−1}) menjadi Beta(α_t, β_t) tiap akhir shift (Bayes, 1763).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menafsirkan bertumpu pada pakem cabang ini: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menafsirkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Mulai dengan prior kestabilan proses. 2. Perbarui posterior tiap akhir shift. 3. Cek apakah batas atas ambang risiko terlampaui. 4. Dokumentasikan pemicu tindakan korektif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pembaruan keyakinan mutu diambil kasus yang memuat menafsirkan, lalu menafsirkan dikerjakan mengikuti pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menafsirkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menafsirkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Awal Beta(1,19) (E=5%). Shift 1: 1/20 → Beta(2,38) (5,0%); Shift 2: 4/20 → Beta(6,54) (10,0%); Shift 3: 5/20 → Beta(11,69) (13,8%). Lonjakan di Shift 2–3 menuntut pemeriksaan mesin. Latihan: hitung ulang jika Shift 2 dan 3 masing-masing hanya mencatat 0 cacat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita pembaruan keyakinan mutu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung posterior") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukan pengganti peta kendali EWMA/CUSUM untuk mendeteksi pergeseran mendadak dalam proses non-stasioner.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung posterior" sebagai bekal masuk; tanpa bekal itu, menafsirkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan soal cerita pembaruan keyakinan mutu dengan pakem metode momen lawan MLE maksimumkan L(theta) via log L; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menguji penerapan Subbab 1.C dan 13.B di lingkungan pabrik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menafsirkan, kekeliruan khas pembaca adalah tertukar antara menafsirkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggabungkan data shift yang sedang rusak ke rata-rata tahunan besar sehingga menyamarkan lonjakan cacat terbaru.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Pembandingan keyakinan atas ketebalan lapisan cat baru</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembandingan keyakinan atas ketebalan lapisan cat baru.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita pembaruan keyakinan mutu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan model Normal-Normal untuk memutuskan apakah bahan baku cat baru memenuhi ketebalan target 120 μm.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita pembaruan keyakinan mutu</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; kerangka kerja terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Penetapan σ=8 μm dari catatan kestabilan alat ukur ketebalan</li>
+    <li>Prior lemah N(120; 10²) dari spesifikasi pemasok</li>
+    <li>Perhitungan probabilitas berada dalam zona spesifikasi [115, 125] μm</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita pembaruan keyakinan mutu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>P(115 ≤ μ ≤ 125|y) = Φ((125−μ₁)/τ₁) − Φ((115−μ₁)/τ₁) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung μ₁ dan τ₁ dari n panel uji. 2. Hitung peluang posterior rerata μ jatuh di dalam pita toleransi. 3. Hitung pula peluang prediktif satu panel individu jatuh di dalam pita tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembaruan keyakinan mutu yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem penduga tak bias, efisien, konsisten, dan cukup diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dari n=16 panel didapat x̄=121,8 μm → μ₁=121,73, τ₁=1,96 μm. Peluang rerata μ berada di [115, 125] adalah 95,2%, tetapi peluang satu panel individu di [115, 125] lebih rendah karena σ=8 μm! Latihan: hitung peluang satu panel individu tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita pembaruan keyakinan mutu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menafsirkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Indeks kapabilitas Cpk klasik dibahas di Rumpun 06.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menafsirkan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempraktikkan Bab 7 dan Bab 10 dalam konteks kontrol kualitas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan peluang 95% rerata berada dalam spesifikasi dengan jaminan 95% produk individu lolos spesifikasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung ekspektasi jumlah perbaikan dari batch berikutnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung ekspektasi jumlah perbaikan dari batch berikutnya.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita pembaruan keyakinan mutu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerjemahkan distribusi prediktif Beta-Binomial menjadi estimasi anggaran jam kerja perbaikan teknisi.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam soal cerita pembaruan keyakinan mutu</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dimensi hitung terkait: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Ukuran batch pengiriman berikutnya m = 40 unit</li>
+    <li>Biaya perbaikan per unit cacat (mis. Rp150.000)</li>
+    <li>Perhitungan nilai tengah dan persentil risiko ke-95</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita pembaruan keyakinan mutu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>E[Biaya] = biaya_unit × m × E[θ|y] (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Hitung distribusi prediktif cacat ỹ pada m unit. 2. Kalikan dengan biaya per unit cacat. 3. Laporkan baik anggaran ekspektasi maupun cadangan risiko pada persentil 95%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembaruan keyakinan mutu yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan posterior Beta(5,30) (E=0,143) dan m=40, rerata cacat 5,71 unit → ekspektasi biaya Rp857.143; namun batas risiko 95% perlu disiapkan lebih besar untuk mengantisipasi fluktuasi batch. Latihan: hitung cadangan jika diasumsikan 10 cacat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita pembaruan keyakinan mutu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas optimasi rantai pasok multi-eselon.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita pembaruan keyakinan mutu untuk dipakai pada bab berikutnya, "Menaksir pengaruh prior". Pada peta cabang Statistika, pokok ini bertumpu pada pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyambung logika keputusan Subbab 10.E ke anggaran mutu operasional.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merencanakan kapasitas perbaikan hanya berdasarkan rerata ekspektasi tanpa memperhitungkan ekor atas prediksi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyusun memo keputusan mutu satu paragraf yang tegas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun memo keputusan mutu satu paragraf yang tegas.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum hasil pembaruan keyakinan mutu ke satu memo eksekutif yang memuat estimasi, risiko, dan rekomendasi aksi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan memo: keputusan → angka kunci → batas risiko → tindak lanjut</li>
+    <li>Penggunaan bahasa lugas bebas jargon integral</li>
+    <li>Kejelasan sumber asumsi prior</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memo mutu efektif menjawab 'tindakan apa yang diambil hari ini' berdasarkan probabilitas posterior (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis rekomendasi di kalimat pertama (tahan/rilis/uji ulang). 2. Sertakan rerata posterior dan 95% CrI. 3. Sebutkan peluang melanggar ambang batas. 4. Tentukan jumlah sampel tindak lanjut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Memo teladan: 'Tahan lot pemasok baru untuk inspeksi tambahan 25 unit. Setelah 3/15 cacat awal, perkiraan laju cacat saat ini 14,3% (95% CrI 4,9%–27,4%) dengan peluang 41% melampaui batas kontrak 15%.' Latihan: tulis memo serupa untuk kasus ketebalan cat 15.C.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Format administrasi ISO internal perusahaan tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup latihan soal cerita mutu menuju analisis sensitivitas prior di Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis memo panjang tanpa menyatakan tegas apakah lot ditahan atau dirilis.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Menaksir pengaruh prior</h2></summary>
+<summary><h2>Bab 16: Menaksir Pengaruh Prior dan Analisis Sensitivitas</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui contoh banding dua prior; Memeriksa kewajaran pengaruh prior; Menyimpulkan besar pengaruh prior; Mencatat hasil banding. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir pengaruh prior sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara mengukur seberapa kuat kesimpulan posterior bergantung pada pilihan prior menggunakan perbandingan sejajar, ukuran sampel ekuivalen, dan batas kestabilan keputusan.</p>
 
   <details>
-  <summary><h3>A. Contoh banding dua prior</h3></summary>
+  <summary><h3>A. Merancang kisi uji sensitivitas prior yang adil dan seimbang</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah merancang kisi uji sensitivitas prior yang adil dan seimbang.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh banding dua prior secara tepat dalam rangkaian menaksir pengaruh prior. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh banding dua prior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memilih minimal tiga prior pembanding (pesimistik, netral/lemah, optimistik) untuk menguji kekokohan hasil.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh banding dua prior dalam menaksir pengaruh prior</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Prior utama berdasar bukti terbaik</li>
+    <li>Prior lemah informatif netral sebagai tolok ukur data</li>
+    <li>Prior skeptis/berlawanan arah sebagai uji ketangguhan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh banding dua prior sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — contoh banding dua prior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir pengaruh prior, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kesimpulan disebut kokoh (robust) bila arah dan keputusan praktis tidak berubah di seluruh rentang prior masuk akal (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh banding dua prior diringkas oleh pakem cabang berikut: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh banding dua prior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tetapkan prior utama, prior netral, dan prior skeptis sebelum melihat hasil. 2. Hitung posterior untuk ketiganya dari data yang sama. 3. Bandingkan rerata, 95% CrI, dan peluang keputusan. 4. Laporkan hasilnya dalam satu tabel.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh banding dua prior dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada contoh banding dua prior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh banding dua prior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh banding dua prior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Uji proporsi k=14 dari n=40: Beta(1,1)→E=0,357; Beta(2,8)→E=0,320; Beta(8,2)→E=0,440. Walau angka bergeser, ketiga prior sama-sama mendukung laju cacat &gt; 25%. Latihan: rancang 3 prior Normal untuk kasus suhu 15.C.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir pengaruh prior. Ruang subbab berikutnya ("Memeriksa kewajaran pengaruh prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis sensitivitas prior nonparametrik (ε-contamination class) berada di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh banding dua prior meletakkan bekal bagi seluruh rangkaian menaksir pengaruh prior. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran pengaruh prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh banding dua prior sebagai bahan mentahnya.</p>
+  <p>Mengoperasionalkan rekomendasi pelaporan Subbab 2.E dan 11.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh banding dua prior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir pengaruh prior. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya membandingkan dua prior yang nyaris identik lalu mengklaim kesimpulan sangat tahan prior.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran pengaruh prior</h3></summary>
+  <summary><h3>B. Mengukur porsi bobot prior versus data dalam posterior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengukur porsi bobot prior versus data dalam posterior.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran pengaruh prior secara tepat dalam rangkaian menaksir pengaruh prior. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran pengaruh prior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung persentase eksak kontribusi prior dan kontribusi data pada estimasi titik posterior.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa kewajaran pengaruh prior dalam menaksir pengaruh prior</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Rumus w_data = n / (n + n₀) untuk Beta-Binomial</li>
+    <li>Rumus w_data = (n/σ²) / (n/σ² + 1/τ₀²) untuk Normal-Normal</li>
+    <li>Ambang praktis kapan prior masih terlalu mendominasi (w_prior &gt; 50%)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran pengaruh prior sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Istilah penyusunnya — memeriksa kewajaran pengaruh prior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir pengaruh prior. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>w_prior = n₀ / (n₀ + n); jika w_prior &gt; 0,5, kesimpulan lebih banyak mencerminkan keyakinan awal dibanding data baru (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran pengaruh prior diringkas oleh pakem cabang berikut: statistik deskriptif lawan inferensial: generalisasi tak pasti. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pengaruh prior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Hitung ukuran sampel ekuivalen prior n₀. 2. Hitung rasio w_prior = n₀/(n₀+n). 3. Bila w_prior &gt; 50%, tandai secara eksplisit dalam laporan bahwa data baru masih sangat tipis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran pengaruh prior dari awal sampai akhir: rumusan soal, penerapan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta pada memeriksa kewajaran pengaruh prior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran pengaruh prior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran pengaruh prior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Prior Beta(10,10) (n₀=20) dengan data baru n=8 memiliki w_prior = 71,4% dan w_data = 28,6%. Pembaca wajib diberi tahu bahwa estimasi masih didominasi prior. Latihan: cari n minimum agar w_data mencapai 80%.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir pengaruh prior dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh banding dua prior") dan subbab berikutnya ("Menyimpulkan besar pengaruh prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk model non-sekawan, bobot tidak memiliki rumus rasio tertutup sederhana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh banding dua prior" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran pengaruh prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan besar pengaruh prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran pengaruh prior sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan besar pengaruh prior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan besar pengaruh prior secara tepat dalam rangkaian menaksir pengaruh prior. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan besar pengaruh prior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan besar pengaruh prior dalam menaksir pengaruh prior</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: metode momen lawan MLE maksimumkan L(theta) via log L</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan besar pengaruh prior sebagaimana dirumuskan pakem cabang Statistika: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Istilah penyusunnya — menyimpulkan besar pengaruh prior — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir pengaruh prior. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan besar pengaruh prior diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan besar pengaruh prior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan besar pengaruh prior dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada menyimpulkan besar pengaruh prior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan besar pengaruh prior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan besar pengaruh prior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir pengaruh prior dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran pengaruh prior") dan subbab berikutnya ("Mencatat hasil banding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran pengaruh prior" sebagai bekal masuk; tanpa bekal itu, menyimpulkan besar pengaruh prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil banding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan besar pengaruh prior sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil banding</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil banding secara tepat dalam rangkaian menaksir pengaruh prior. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil banding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil banding dalam menaksir pengaruh prior</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil banding dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Istilah penyusunnya — mencatat hasil banding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir pengaruh prior. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil banding bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil banding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir pengaruh prior diambil kasus yang memuat mencatat hasil banding, lalu mencatat hasil banding dikerjakan mengikuti pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil banding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil banding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir pengaruh prior. Ruang subbab sebelumnya ("Menyimpulkan besar pengaruh prior") dan subbab berikutnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan besar pengaruh prior" sebagai bekal masuk; tanpa bekal itu, mencatat hasil banding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun prior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir pengaruh prior dengan pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun prior</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun prior secara tepat dalam rangkaian menaksir pengaruh prior. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun prior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun prior dalam menaksir pengaruh prior</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; dimensi hitung terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun prior sebagaimana dirumuskan pakem cabang Statistika: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Unsur istilah yang menyusunnya (latihan menyusun prior) diurai lebih dulu, sebab kekeliruan pada menaksir pengaruh prior umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun prior diringkas oleh pakem cabang berikut: metode momen lawan MLE maksimumkan L(theta) via log L. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun prior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun prior dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada latihan menyusun prior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun prior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun prior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir pengaruh prior. Ruang subbab sebelumnya ("Mencatat hasil banding") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil banding" sebagai bekal masuk; tanpa bekal itu, latihan menyusun prior kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun prior sebagai bahan mentahnya.</p>
+  <p>Memakai kembali konsep sampel ekuivalen Subbab 5.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun prior rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir pengaruh prior. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem metode momen lawan MLE maksimumkan L(theta) via log L, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyajikan hasil dengan w_prior = 80% seolah-olah sepenuhnya merupakan temuan dari eksperimen baru.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa posterior</h3></summary>
+  <summary><h3>C. Menghitung ukuran sampel minimum agar pengaruh prior surut</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung ukuran sampel minimum agar pengaruh prior surut.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian menaksir pengaruh prior. Pada akhir subbab, pembaca sanggup membedakan memeriksa posterior dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir pengaruh prior.</p>
+  <p>Menentukan berapa tambahan data yang diperlukan supaya posterior ditentukan terutama oleh bukti empiris.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam menaksir pengaruh prior</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; kerangka kerja terkait: penduga tak bias, efisien, konsisten, dan cukup</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Target rasio dominasi data (mis. w_data ≥ 0,80 → n ≥ 4n₀)</li>
+    <li>Target lebar selang kredibel maksimum E</li>
+    <li>Perencanaan biaya pengambilan sampel lapangan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa posterior dipahami mengikuti pakem cabang Statistika — khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir pengaruh prior, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk Beta-Binomial: w_data ≥ 0,80 ⇔ n ≥ 4·(α₀+β₀). Untuk Normal-Normal: n ≥ 4·(σ²/τ₀²) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa posterior bertumpu pada pakem cabang ini: metode momen lawan MLE maksimumkan L(theta) via log L. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa posterior dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Tetapkan ambang dominasi data yang diinginkan (mis. 80% atau 90%). 2. Hitung n_target = 4n₀ (untuk 80%) atau 9n₀ (untuk 90%). 3. Kurangi dengan sampel awal untuk mengetahui kekurangan data.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir pengaruh prior diambil kasus yang memuat memeriksa posterior, lalu memeriksa posterior dikerjakan mengikuti pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa posterior dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa posterior harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika prior Beta(2,8) (n₀=10) dipakai, dibutuhkan n ≥ 40 data agar bobot data minimal 80% (dan n ≥ 90 agar minimal 90%). Latihan: hitung n untuk bobot data 90% pada model Normal dengan σ=6, τ₀=4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir pengaruh prior dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun prior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan sampel penuh berbasis daya uji Bayes (assurance) berada di luar lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun prior" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir pengaruh prior untuk dipakai pada bab berikutnya, "Bayes dan keputusan bertahap". Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan menaksir pengaruh prior dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan analisis sensitivitas ke perencanaan eksperimen.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira prior kuat Beta(50,50) akan langsung kalah hanya oleh sampel n=30.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menyusun narasi sensitivitas saat keputusan terbalik antar-prior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyusun narasi sensitivitas saat keputusan terbalik antar-prior.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menuliskan kesimpulan jujur dan konstruktif ketika prior skeptis dan prior datar menghasilkan keputusan berbeda.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Mengapa ketidakcocokan antar-prior justru informasi ilmiah berharga</li>
+    <li>Menghindari pemilihan prior pemenang secara sepihak</li>
+    <li>Rekomendasi pengambilan data pembeda</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketidakstabilan keputusan antar-prior wajar menandakan bukti data saat ini belum cukup konklusif (Kass &amp; Raftery, 1995).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tampilkan kedua skenario prior berdampingan tanpa menyembunyikan salah satunya. 2. Jelaskan mengapa masing-masing pihak bisa memegang prior tersebut. 3. Hitung berapa data tambahan yang dibutuhkan untuk menyatukan kedua pandangan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada sampel kecil k=2 dari n=6, prior optimistik Beta(1,9) mendukung cacat &lt; 20% sedangkan prior datar Beta(1,1) ragu-ragu. Simpulan sahih: 'data terlalu sedikit untuk meyakinkan pihak skeptis; diperlukan ≥ 20 sampel lagi.' Latihan: tulis ringkasan serupa untuk beda dua proporsi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konsensus pakar politis atau teori permainan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga integritas ilmiah dalam pelaporan Bayes Bab 11 dan Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyembunyikan baris prior skeptis dari tabel laporan agar rekomendasi tampak pasti.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Visualisasi tumpang tindih kurva posterior lintas prior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah visualisasi tumpang tindih kurva posterior lintas prior.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggambar beberapa kurva kepadatan posterior pada satu sumbu bersama untuk memperlihatkan lebar pengaruh prior secara visual.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Sumbu horizontal identik untuk seluruh kurva prior dan posterior</li>
+    <li>Penggunaan garis solid untuk utama, putus-putus untuk pembanding</li>
+    <li>Penandaan garis vertikal ambang keputusan θ₀</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika ketiga kurva posterior nyaris berimpit, sensitivitas prior rendah; jika terpisah jauh, sensitivitas prior tinggi (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Plot 3 kurva posterior pada satu bidang koordinat. 2. Tandai ambang keputusan θ₀. 3. Amati pergeseran pusat dan proporsi luas di kanan θ₀ antar-kurva. 4. Sertakan keterangan jelas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus n=200, ketiga kurva Beta(1,1), Beta(2,8), dan Beta(8,2) menumpuk hampir satu garis. Pada n=10, ketiganya masih terpencar jelas. Latihan: sketsakan tata letak grafik pembanding sensitivitas untuk kasus 16.A.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memaparkan skrip matplotlib/ggplot baris demi baris.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 dan mengantar ke keputusan bertahap Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan skala sumbu horizontal berbeda antar-grafik sehingga perbedaan posisi kurva tampak tersamarkan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Bayes dan keputusan bertahap</h2></summary>
+<summary><h2>Bab 17: Inferensi Bayes dan Keputusan Bertahap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui keputusan dengan posterior berurutan; Contoh dua tahap pembaruan; Memeriksa keputusan tiap tahap; Menyimpulkan aturan keputusan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bayes dan keputusan bertahap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan pembaruan posterior berurutan dengan kerangka keputusan praktis — memilih kapan berhenti mengumpulkan data, menimbang nilai informasi baru, dan mengelola risiko kesalahan.</p>
 
   <details>
-  <summary><h3>A. Keputusan dengan posterior berurutan</h3></summary>
+  <summary><h3>A. Aturan berhenti berbasis probabilitas posterior vs aturan klasik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aturan berhenti berbasis probabilitas posterior vs aturan klasik.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keputusan dengan posterior berurutan secara tepat dalam rangkaian bayes dan keputusan bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keputusan dengan posterior berurutan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memahami mengapa pemantauan posterior bertahap memiliki logika koheren sekaligus perlunya memikirkan risiko salah ambil keputusan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok keputusan dengan posterior berurutan dalam bayes dan keputusan bertahap</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pemantauan probabilitas P(θ &gt; θ₀|y) seiring masuknya data</li>
+    <li>Mengapa berhenti saat bukti melampaui ambang keyakinan tinggi (mis. 95%)</li>
+    <li>Kewajiban menyertakan simulasi laju keputusan keliru sebelum eksperimen</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keputusan dengan posterior berurutan sebagaimana dirumuskan pakem cabang Statistika: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Istilah penyusunnya — keputusan dengan posterior berurutan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bayes dan keputusan bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Berhenti dini saat P(θ_A &gt; θ_B|y) ≥ 0,98 memberi manfaat etis dan efisiensi, tetapi laju positif palsu tetap perlu dikendalikan melalui ambang ketat atau prior skeptis (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keputusan dengan posterior berurutan diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keputusan dengan posterior berurutan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Tetapkan ambang keputusan p_stop dan batas maksimum sampel N_maks sebelum uji dimulai. 2. Perbarui posterior tiap batch. 3. Hentikan bila p_stop tercapai atau N_maks habis. 4. Evaluasi efek bias jika berhenti sangat dini.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keputusan dengan posterior berurutan dari awal sampai akhir: rumusan soal, penerapan pakem metode momen lawan MLE maksimumkan L(theta) via log L pada keputusan dengan posterior berurutan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keputusan dengan posterior berurutan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keputusan dengan posterior berurutan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Uji dua versi halaman web dapat menghentikan percobaan lebih awal bila peluang posterior versi B unggul melampaui 98% setelah minimal n=100 kunjungan per versi. Latihan: jelaskan bahaya berhenti tepat pada n=5 karena lonjakan kebetulan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bayes dan keputusan bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh dua tahap pembaruan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas algoritma Multi-Armed Bandit Thompson Sampling secara kode penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keputusan dengan posterior berurutan meletakkan bekal bagi seluruh rangkaian bayes dan keputusan bertahap. Ke depan, hasilnya diteruskan ke "Contoh dua tahap pembaruan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keputusan dengan posterior berurutan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh dua tahap pembaruan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua tahap pembaruan secara tepat dalam rangkaian bayes dan keputusan bertahap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua tahap pembaruan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua tahap pembaruan dalam bayes dan keputusan bertahap</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; kerangka kerja terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua tahap pembaruan sebagaimana dirumuskan pakem cabang Statistika: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Istilah penyusunnya — contoh dua tahap pembaruan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bayes dan keputusan bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua tahap pembaruan diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua tahap pembaruan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua tahap pembaruan dari awal sampai akhir: rumusan soal, penerapan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio pada contoh dua tahap pembaruan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua tahap pembaruan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua tahap pembaruan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bayes dan keputusan bertahap. Ruang subbab sebelumnya ("Keputusan dengan posterior berurutan") dan subbab berikutnya ("Memeriksa keputusan tiap tahap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keputusan dengan posterior berurutan" sebagai bekal masuk; tanpa bekal itu, contoh dua tahap pembaruan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa keputusan tiap tahap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua tahap pembaruan sebagai bahan mentahnya.</p>
+  <p>Menerapkan sifat pembaruan berurutan Subbab 1.C dan Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh dua tahap pembaruan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bayes dan keputusan bertahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengintip hasil tiap 2 pengunjung baru dan langsung berhenti begitu melihat 95% tanpa batas sampel minimum.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa keputusan tiap tahap</h3></summary>
+  <summary><h3>B. Menimbang biaya pengumpulan data terhadap nilai informasi baru</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menimbang biaya pengumpulan data terhadap nilai informasi baru.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa keputusan tiap tahap secara tepat dalam rangkaian bayes dan keputusan bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa keputusan tiap tahap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjelaskan konsep nilai informasi sampel (EVSI) secara intuitif untuk memutuskan apakah perlu mengambil data tambahan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa keputusan tiap tahap dalam bayes dan keputusan bertahap</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dimensi hitung terkait: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Trade-off biaya uji tambahan vs penurunan ekspektasi kerugian keputusan</li>
+    <li>Kapan keputusan saat ini sudah cukup baik tanpa data baru</li>
+    <li>Kapan ketidakpastian terlalu mahal sehingga wajib uji lanjut</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa keputusan tiap tahap dipahami mengikuti pakem cabang Statistika — statistik deskriptif lawan inferensial: generalisasi tak pasti. Istilah penyusunnya — memeriksa keputusan tiap tahap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bayes dan keputusan bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tambah data jika penurunan risiko keputusan yang diharapkan (EVSI) melebihi biaya langsung pengambilan sampel (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa keputusan tiap tahap bertumpu pada pakem cabang ini: bootstrap ambil ulang dengan pengembalian dan uji permutasi label. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa keputusan tiap tahap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Hitung ekspektasi kerugian keputusan terbaik saat ini. 2. Estimasikan seberapa besar ketidakpastian menyusut bila n ditambah. 3. Bandingkan penghematan risiko dengan biaya uji. 4. Ambil keputusan berhenti atau lanjut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bayes dan keputusan bertahap diambil kasus yang memuat memeriksa keputusan tiap tahap, lalu memeriksa keputusan tiap tahap dikerjakan mengikuti pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa keputusan tiap tahap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa keputusan tiap tahap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jika pengujian merusak 1 komponen bernilai Rp2 juta/unit, tetapi selisih risiko keputusan terbaik vs alternatif hanya Rp5 juta, mengambil 10 sampel destruktif baru tidak ekonomis. Latihan: beri satu contoh situasi kebalikan di bidang kesehatan atau teknik sipil.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayes dan keputusan bertahap. Ruang subbab sebelumnya ("Contoh dua tahap pembaruan") dan subbab berikutnya ("Menyimpulkan aturan keputusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan analitik eksak integral EVSI tidak diulas di tingkat pengantar ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua tahap pembaruan" sebagai bekal masuk; tanpa bekal itu, memeriksa keputusan tiap tahap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan aturan keputusan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan bayes dan keputusan bertahap dengan pakem ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan aturan keputusan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan aturan keputusan secara tepat dalam rangkaian bayes dan keputusan bertahap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan aturan keputusan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan aturan keputusan dalam bayes dan keputusan bertahap</li>
-    <li>Kerangka: bootstrap ambil ulang dengan pengembalian dan uji permutasi label; kerangka kerja terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan aturan keputusan dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — menyimpulkan aturan keputusan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bayes dan keputusan bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan aturan keputusan bertumpu pada pakem cabang ini: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan aturan keputusan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bayes dan keputusan bertahap diambil kasus yang memuat menyimpulkan aturan keputusan, lalu menyimpulkan aturan keputusan dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan aturan keputusan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan aturan keputusan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayes dan keputusan bertahap. Ruang subbab sebelumnya ("Memeriksa keputusan tiap tahap") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa keputusan tiap tahap" sebagai bekal masuk; tanpa bekal itu, menyimpulkan aturan keputusan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan bayes dan keputusan bertahap dengan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas pengambilan keputusan berbasis kerugian Subbab 10.E.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan aturan keputusan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan aturan keputusan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Selalu menyarankan 'perlu sampel lebih besar' pada setiap laporan tanpa membandingkan manfaat vs biaya pengujian.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa posterior</h3></summary>
+  <summary><h3>C. Mengelola asimetri biaya antara salah rilis dan salah tahan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengelola asimetri biaya antara salah rilis dan salah tahan.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian bayes dan keputusan bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa posterior — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan ambang probabilitas posterior yang berbeda saat konsekuensi dua jenis kesalahan tidak seimbang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam bayes dan keputusan bertahap</li>
-    <li>Kerangka: statistik deskriptif lawan inferensial: generalisasi tak pasti; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Penurunan ambang keputusan asimetris p* = C_FP / (C_FP + C_FN)</li>
+    <li>Mengapa komponen keselamatan tidak boleh memakai ambang simetris 50%</li>
+    <li>Penerapan langsung pada inspeksi farmasi dan rekayasa</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa posterior sebagaimana dirumuskan pakem cabang Statistika: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Pembaca dikenalkan pada kosakata pokoknya — memeriksa posterior — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bayes dan keputusan bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tindakan menolak/menahan optimal bila P(buruk|y) ≥ C_salah_tahan / (C_salah_tahan + C_salah_rilis) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa posterior diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Taksir biaya relatif salah rilis (meloloskan produk cacat) vs salah tahan (menolak produk baik). 2. Hitung rasio ambang keputusan p*. 3. Bandingkan peluang posterior P(buruk|y) terhadap p*. 4. Dokumentasikan rasionalisasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa posterior dari awal sampai akhir: rumusan soal, penerapan pakem statistik deskriptif lawan inferensial: generalisasi tak pasti pada memeriksa posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Jika biaya salah rilis Rp90 juta dan biaya salah tahan Rp10 juta, ambang p* = 10/(10+90) = 0,10 (10%). Begitu peluang cacat melebihi 10%, tahan lot segera! Latihan: hitung p* jika kedua biaya sama besar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayes dan keputusan bertahap. Ruang subbab sebelumnya ("Menyimpulkan aturan keputusan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas model utilitas nonlinier penolakan risiko (risk aversion).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan aturan keputusan" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bayes dan keputusan bertahap untuk dipakai pada bab berikutnya, "Kajian kasus pembaruan peluang cacat lini". Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa posterior sebagai bahan mentahnya.</p>
+  <p>Menghubungkan keputusan berbasis posterior ke standar keselamatan teknik.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ambang keputusan otomatis 50% atau 95% tanpa menimbang rasio biaya kesalahan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Dokumentasi rantai keputusan untuk audit proyek</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah dokumentasi rantai keputusan untuk audit proyek.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyimpan jejak kronologis prior, gelombang data, posterior, ambang, dan keputusan tiap tahap secara transparan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kolom log: Tahap, Prior, Data baru, Posterior, P(risiko), Ambang p*, Keputusan</li>
+    <li>Pencegahan bias ingatan pasca-kejadian (hindsight bias)</li>
+    <li>Ketertelusuran alasan perubahan kebijakan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keputusan rasional dinilai dari kualitas proses berbasis informasi pada saat keputusan diambil, bukan semata hasil acak tunggal (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Buat tabel log bertanggal untuk tiap tahap pembaruan. 2. Kunci angka prior sebelum data tahap baru masuk. 3. Catat aksi nyata dan penanggung jawabnya. 4. Tinjau ulang ketepatan asumsi di akhir proyek.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Log mutu: Tahap 1 | Beta(2,18) | 3/15 | Beta(5,30) | P(&gt;0,15)=0,41 | p*=0,10 | Tahan &amp; uji 25 unit. Tahap 2 | Beta(5,30) | 1/25 | Beta(6,54) | P(&gt;0,15)=0,08 | p*=0,10 | Rilis lot. Latihan: susun satu baris Tahap 3 jika Tahap 2 menemukan 6/25 cacat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Integrasi otomatis dengan sistem ERP pabrik tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan disiplin audit untuk kajian kasus penuh Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus log tahap awal setelah keputusan akhir diambil sehingga sejarah pembaruan keyakinan hilang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Transisi dari parameter tunggal ke perbandingan bertahap</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah transisi dari parameter tunggal ke perbandingan bertahap.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyadari bahwa keputusan nyata sering membandingkan dua alternatif sekaligus (A vs B) dan menyiapkan jembatan ke Bab 19.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembaruan paralel dua posterior terpisah</li>
+    <li>Pertanyaan kunci P(θ_B &gt; θ_A | data)</li>
+    <li>Menghindari asumsi dua kelompok memiliki varians/prior sama tanpa alasan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peluang keunggulan relatif P(θ_B &gt; θ_A|y) lebih bermakna bagi keputusan produk dibanding mengecek apakah dua CrI saling tumpang tindih (Gelman et al., 2013).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Perbarui posterior A dan B masing-masing secara independen. 2. Hitung perbedaan Δ = θ_B − θ_A lewat simulasi sampel. 3. Evaluasi P(Δ &gt; 0|y) dan selang kredibel Δ. 4. Bandingkan dengan margin praktis ROPE.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menjelang penutupan buku, contoh Bab 18 memadukan satu lini cacat sementara Bab 19 memperluas ke dua proporsi independen A vs B. Latihan: tuliskan pertanyaan keputusan praktis dua alternatif di bidang Anda.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Detail komputasi penuh selisih dua Beta ditempatkan pada Bab 19.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 dan mengantar ke dua bab penutup (Bab 18 dan Bab 19).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan B pasti lebih unggul hanya karena titik tengah B lebih besar daripada A tanpa mengecek lebar tumpang tindih posterior.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus pembaruan peluang cacat lini</h2></summary>
+<summary><h2>Bab 18: Kajian Kasus — Pembaruan Peluang Cacat Lini Produksi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui membaca data; Menghitung; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pembaruan peluang cacat lini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menuntun satu kajian kasus lengkap pengendalian kualitas elektronik dari awal hingga akhir: penetapan prior historis, pembaruan tiga gelombang data cacat, prediksi batch pengiriman, uji sensitivitas prior, dan rekomendasi keputusan.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Merumuskan masalah lini produksi dan menyusun prior historis</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah merumuskan masalah lini produksi dan menyusun prior historis.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus pembaruan peluang cacat lini. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pembaruan peluang cacat lini.</p>
+  <p>Mengubah catatan historis pabrik tahun sebelumnya menjadi distribusi prior Beta(α₀,β₀) yang transparan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca data dalam kajian kasus pembaruan peluang cacat lini</li>
-    <li>Kerangka: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku; dimensi hitung terkait: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Konteks: lini perakitan modul daya dengan target cacat maksimum 15%</li>
+    <li>Riwayat tahun lalu: laju cacat berkisar 8%–22%</li>
+    <li>Penerjemahan ke prior Beta(2,8) (E=0,20, lemah moderat) vs Beta(3,17) (E=0,15)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembaruan peluang cacat lini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Target kontrak: θ_batas = 0,15. Prior utama ditetapkan Beta(2,8) dengan n₀ = 10 sebagai prior konservatif ringan (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Kumpulkan ringkasan kinerja historis lini. 2. Tentukan rerata dan sebaran prior yang wajar. 3. Cek implikasi prediktif prior (Subbab 2.C). 4. Tetapkan ambang keputusan rilis P(θ &gt; 0,15|y) &lt; 0,10.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Dengan Beta(2,8), peluang awal bahwa lini melebihi batas 15% adalah 62,3% — mencerminkan ketidakpastian tinggi sebelum inspeksi baru dijalankan. Latihan: jelaskan alasan memilih n₀=10 alih-alih n₀=100.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembaruan peluang cacat lini. Ruang subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya memodelkan satu lini tunggal; perbandingan dua lini dibahas pada Bab 19.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus pembaruan peluang cacat lini. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
+  <p>Menerapkan seluruh prosedur Bab 2 dalam kasus industri utuh.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih prior optimistik Beta(1,99) tanpa bukti kuat sehingga menutupi masalah nyata di lini.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menghitung</h3></summary>
+  <summary><h3>B. Pembaruan posterior terhadap data inspeksi baru (k = 6, n = 20)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembaruan posterior terhadap data inspeksi baru (k = 6, n = 20).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian kajian kasus pembaruan peluang cacat lini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung distribusi posterior eksak, ringkasan pusat/sebaran, 95% CrI, dan peluang melanggar batas 15%.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung dalam kajian kasus pembaruan peluang cacat lini</li>
-    <li>Kerangka: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Input inspeksi acak minggu ini: k = 6 cacat dari n = 20 unit</li>
+    <li>Posterior eksak Beta(8,22)</li>
+    <li>Perhitungan rerata, modus, SD, dan 95% CrI</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Statistika — SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Istilah penyusunnya — menghitung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembaruan peluang cacat lini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Beta(2+6, 8+14) = Beta(8,22): E=0,267, Mode=0,250, SD=0,079, 95% CrI [0,127; 0,435] (Bayes, 1763).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Periksa independensi 20 unit sampel lintas shift. 2. Perbarui parameter α₁ dan β₁. 3. Hitung seluruh statistik ringkasan. 4. Evaluasi peluang P(θ &gt; 0,15|y).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembaruan peluang cacat lini diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem penduga tak bias, efisien, konsisten, dan cukup sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Setelah 6 cacat dari 20 unit, peluang bahwa laju cacat sebenarnya melebihi batas 15% melonjak tajam menjadi sekitar 93,8% (dan P(θ&gt;0,30)=32,4%). Latihan: hitung ulang jika data hanya menemukan 2 cacat dari 20 unit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembaruan peluang cacat lini. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas koreksi jika cacat berkelompok dalam satu jam (overdispersi).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan kajian kasus pembaruan peluang cacat lini dengan pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi kelanjutan angka terverifikasi dari Bab 6 dan Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyimpulkan 'masih aman' hanya karena batas bawah 95% CrI (0,127) sedikit di bawah target 0,15.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Prediksi jumlah cacat untuk pengiriman batch berikutnya (m = 10)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah prediksi jumlah cacat untuk pengiriman batch berikutnya (m = 10).</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus pembaruan peluang cacat lini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan distribusi prediktif Beta-Binomial untuk menaksir risiko cacat pengiriman pelanggan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus pembaruan peluang cacat lini</li>
-    <li>Kerangka: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT; dimensi hitung terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perhitungan rerata prediksi cacat pada 10 unit berikutnya</li>
+    <li>Peluang tepat 3 cacat dan peluang ≥ 4 cacat</li>
+    <li>Implikasi langsung terhadap kebijakan penahanan lot</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembaruan peluang cacat lini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada m=10 dengan posterior Beta(8,22): E[ỹ] = 2,67 unit; P(ỹ=3) = 0,223 (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Masukkan α₁=8, β₁=22, m=10 ke rumus Beta-Binomial. 2. Hitung peluang tiap ỹ dari 0 hingga 10. 3. Jumlahkan ekor risiko ỹ ≥ 4. 4. Terjemahkan ke jumlah unit cadangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembaruan peluang cacat lini yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Diperoleh ekspektasi 2–3 unit cacat dari setiap 10 unit yang dikirim tanpa sortir — risiko garansi dan reputasi terlalu tinggi untuk dirilis. Latihan: hitung berapa unit baik minimal jika inspeksi 100% tidak dilakukan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembaruan peluang cacat lini. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan biaya pengembalian produk lengkap tidak dimodelkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempraktikkan Subbab 10.B pada data studi kasus nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghitung peluang cacat batch baru hanya dengan Binomial(10; 0,267) tanpa memperhitungkan ketidakpastian θ.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Analisis sensitivitas prior pada tiga skenario pembanding</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah analisis sensitivitas prior pada tiga skenario pembanding.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus pembaruan peluang cacat lini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memastikan rekomendasi 'tahan lot dan investigasi lini' tidak berubah meski prior diganti menjadi datar atau optimistik.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus pembaruan peluang cacat lini</li>
-    <li>Kerangka: sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio; kerangka kerja terkait: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Skenario 1: utama Beta(2,8) → Beta(8,22), E=0,267</li>
+    <li>Skenario 2: seragam Beta(1,1) → Beta(7,15), E=0,318</li>
+    <li>Skenario 3: optimistik Beta(1,9) → Beta(7,23), E=0,233</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembaruan peluang cacat lini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Di ketiga skenario (bahkan prior optimistik 10%), P(θ &gt; 0,15|y) tetap sangat tinggi (&gt; 85%) (Kass &amp; Raftery, 1995).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Susun tabel perbandingan 3 baris prior. 2. Hitung E, 95% CrI, dan P(θ&gt;0,15|y) tiap baris. 3. Verifikasi konsistensi keputusan akhir. 4. Laporkan bobot data w_data = 20/(10+20) = 66,7%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Bahkan dengan prior optimistik Beta(1,9) (rerata awal 10%), 6 cacat dari 20 unit menggeser rerata posterior ke 23,3% dan mendukung kuat penghentian rilis. Latihan: uji satu prior sangat optimistik Beta(2,18) dan catat perubahannya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembaruan peluang cacat lini. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus hanya pada keluarga prior Beta.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
+  <p>Mengaplikasikan Subbab 16.A secara utuh.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pembaruan peluang cacat lini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Tidak memeriksa apakah kesimpulan tetap bertahan di bawah prior datar Beta(1,1).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Laporan eksekutif penutup studi kasus lini produksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah laporan eksekutif penutup studi kasus lini produksi.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus pembaruan peluang cacat lini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun ringkasan satu halaman yang menyatukan prior, posterior, prediksi, sensitivitas, dan rencana perbaikan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus pembaruan peluang cacat lini</li>
-    <li>Kerangka: metode momen lawan MLE maksimumkan L(theta) via log L; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Tabel ringkas metrik utama tiga prior</li>
+    <li>Paragraf rekomendasi tegas berbasis probabilitas</li>
+    <li>Rencana sampel verifikasi pasca-kalibrasi mesin</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Statistika: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembaruan peluang cacat lini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rekomendasi final: tahan lot, lakukan inspeksi 100%, audit penyebab cacat, lalu verifikasi ulang dengan minimal n=30 unit baru (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>1. Tuliskan keputusan di awal laporan. 2. Lampirkan tabel posterior dan sensitivitas. 3. Cantumkan prediksi batch 10 unit. 4. Tetapkan target verifikasi ulang pasca-perbaikan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembaruan peluang cacat lini yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Ringkasan teladan: 'Tahan lot pengiriman. Data 6/20 cacat menaikkan perkiraan laju cacat menjadi 26,7% (95% CrI 12,7%–43,5%), dengan peluang &gt; 85% melebihi batas kontrak 15% pada ketiga skenario prior.' Latihan: tulis catatan kaki keterbatasan studi kasus ini.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembaruan peluang cacat lini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengulas metode root-cause analysis teknik manufaktur (5 Whys/Fishbone).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kajian kasus pembaruan peluang cacat lini untuk dipakai pada bab berikutnya, "Bayes untuk beda dua proporsi". Pada peta cabang Statistika, pokok ini bertumpu pada pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup studi kasus satu proporsi sebelum melangkah ke dua proporsi pada Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sebaran sampling: galat baku sigma/akar n dan aproksimasi CLT); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengakhiri laporan di angka posterior tanpa merumuskan rencana verifikasi pasca-tindakan.</p>
 
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Bayes untuk beda dua proporsi</h2></summary>
+<summary><h2>Bab 19: Inferensi Bayes untuk Beda Dua Proporsi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Inferensi Bayes: Pengantar" (Bidang Matematika, cabang Statistika, kelompok 07. Data Kategorik, Nonparametrik, dan Bayes). Isi bab bergerak melalui beda dua proporsi; Contoh posterior beda; Memeriksa selang beda; Menyimpulkan perbandingan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bayes untuk beda dua proporsi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup memperluas pembaruan Beta-Binomial ke perbandingan dua kelompok independen (θ_A dan θ_B) menggunakan simulasi sampel posterior untuk menghitung sebaran selisih Δ = θ_A − θ_B dan peluang keunggulan langsung.</p>
 
   <details>
-  <summary><h3>A. Beda dua proporsi</h3></summary>
+  <summary><h3>A. Pemodelan dua proporsi independen θ_A dan θ_B</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pemodelan dua proporsi independen θ_A dan θ_B.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan beda dua proporsi secara tepat dalam rangkaian bayes untuk beda dua proporsi. Pada akhir subbab, pembaca sanggup membedakan beda dua proporsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bayes untuk beda dua proporsi.</p>
+  <p>Membangun dua model posterior Beta terpisah ketika dua perlakuan atau lini produksi diamati secara saling bebas.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok beda dua proporsi dalam bayes untuk beda dua proporsi</li>
-    <li>Kerangka: penduga tak bias, efisien, konsisten, dan cukup; dimensi hitung terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Spesifikasi prior Beta terpisah untuk kelompok A dan B</li>
+    <li>Contoh kasus uji A/B halaman daftar produk (n_A=20, k_A=12 vs n_B=20, k_B=7)</li>
+    <li>Syarat independensi antar-kelompok dan antar-pengamatan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti beda dua proporsi sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — beda dua proporsi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bayes untuk beda dua proporsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>θ_A|y_A ~ Beta(1+12, 1+8) = Beta(13,9); θ_B|y_B ~ Beta(1+7, 1+13) = Beta(8,14) dengan prior datar Beta(1,1) (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur beda dua proporsi diringkas oleh pakem cabang berikut: penduga tak bias, efisien, konsisten, dan cukup. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi beda dua proporsi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Pastikan dua kelompok tidak berbagi subjek yang sama. 2. Tetapkan prior untuk masing-masing kelompok. 3. Perbarui menjadi dua posterior Beta terpisah. 4. Pastikan urutan pengurangan Δ = θ_A − θ_B konsisten.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus beda dua proporsi dari awal sampai akhir: rumusan soal, penerapan pakem data miring ke median-IQR, data simetris ke rata-rata-simpangan baku pada beda dua proporsi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data beda dua proporsi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang beda dua proporsi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Kelompok A (desain baru): 12/20 konversi → Beta(13,9) (E=0,591). Kelompok B (desain lama): 7/20 konversi → Beta(8,14) (E=0,364). Selisih rerata titik = +0,227 (+22,7 poin persen). Latihan: hitung ulang jika dipakai prior Beta(2,2) bagi keduanya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayes untuk beda dua proporsi. Ruang subbab berikutnya ("Contoh posterior beda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perbandingan dua proporsi berpasangan (versi Bayes McNemar) berada di luar lingkup bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, beda dua proporsi meletakkan bekal bagi seluruh rangkaian bayes untuk beda dua proporsi. Ke depan, hasilnya diteruskan ke "Contoh posterior beda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem metode momen lawan MLE maksimumkan L(theta) via log L; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil beda dua proporsi sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh posterior beda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh posterior beda secara tepat dalam rangkaian bayes untuk beda dua proporsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh posterior beda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh posterior beda dalam bayes untuk beda dua proporsi</li>
-    <li>Kerangka: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval; kerangka kerja terkait: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh posterior beda sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — contoh posterior beda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bayes untuk beda dua proporsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh posterior beda diringkas oleh pakem cabang berikut: EDA Tukey: distribusi, data hilang, pencilan boxplot, dan pencar. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh posterior beda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh posterior beda dari awal sampai akhir: rumusan soal, penerapan pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label pada contoh posterior beda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh posterior beda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh posterior beda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bayes untuk beda dua proporsi. Ruang subbab sebelumnya ("Beda dua proporsi") dan subbab berikutnya ("Memeriksa selang beda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Beda dua proporsi" sebagai bekal masuk; tanpa bekal itu, contoh posterior beda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selang beda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem penduga tak bias, efisien, konsisten, dan cukup; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh posterior beda sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa selang beda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selang beda secara tepat dalam rangkaian bayes untuk beda dua proporsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa selang beda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selang beda dalam bayes untuk beda dua proporsi</li>
-    <li>Kerangka: galat tipe I alarm palsu, tipe II, dan kuasa 1-beta; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa selang beda dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Pembaca dikenalkan pada kosakata pokoknya — memeriksa selang beda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bayes untuk beda dua proporsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa selang beda bertumpu pada pakem cabang ini: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa selang beda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bayes untuk beda dua proporsi diambil kasus yang memuat memeriksa selang beda, lalu memeriksa selang beda dikerjakan mengikuti pakem galat tipe I alarm palsu, tipe II, dan kuasa 1-beta sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa selang beda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa selang beda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini bayes untuk beda dua proporsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh posterior beda") dan subbab berikutnya ("Menyimpulkan perbandingan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh posterior beda" sebagai bekal masuk; tanpa bekal itu, memeriksa selang beda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan perbandingan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan bayes untuk beda dua proporsi dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan perbandingan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan perbandingan secara tepat dalam rangkaian bayes untuk beda dua proporsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan perbandingan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan perbandingan dalam bayes untuk beda dua proporsi</li>
-    <li>Kerangka: OLS minim jumlah kuadrat residu; VIF di atas 10 bermasalah; kerangka kerja terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan perbandingan sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (menyimpulkan perbandingan) diurai lebih dulu, sebab kekeliruan pada bayes untuk beda dua proporsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan perbandingan diringkas oleh pakem cabang berikut: SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan perbandingan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan perbandingan dari awal sampai akhir: rumusan soal, penerapan pakem khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio pada menyimpulkan perbandingan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan perbandingan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan perbandingan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bayes untuk beda dua proporsi. Ruang subbab sebelumnya ("Memeriksa selang beda") dan subbab berikutnya ("Mencatat ringkasan beda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selang beda" sebagai bekal masuk; tanpa bekal itu, menyimpulkan perbandingan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat ringkasan beda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan perbandingan sebagai bahan mentahnya.</p>
+  <p>Memperluas model satu proporsi Bab 6 ke dua populasi independen.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan perbandingan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bayes untuk beda dua proporsi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SK 95 persen = kinerja prosedur jangka panjang, bukan peluang interval, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira tumpang tindih dua selang 95% CrI individu berarti selisih Δ pasti tidak signifikan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat ringkasan beda</h3></summary>
+  <summary><h3>B. Menghitung sebaran selisih Δ = θ_A − θ_B dengan simulasi posterior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung sebaran selisih Δ = θ_A − θ_B dengan simulasi posterior.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat ringkasan beda secara tepat dalam rangkaian bayes untuk beda dua proporsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat ringkasan beda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengambil sampel simulasi besar dari masing-masing posterior Beta untuk membentuk distribusi posterior Δ secara akurat.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat ringkasan beda dalam bayes untuk beda dua proporsi</li>
-    <li>Kerangka: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey; dimensi hitung terkait: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Penarikan S = 200.000 sampel independen θ_A^(s) dan θ_B^(s)</li>
+    <li>Pembentukan vektor selisih Δ^(s) = θ_A^(s) − θ_B^(s)</li>
+    <li>Perhitungan rerata, 95% CrI, dan P(θ_A &gt; θ_B|y)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat ringkasan beda dipahami mengikuti pakem cabang Statistika — ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Istilah penyusunnya — mencatat ringkasan beda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bayes untuk beda dua proporsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>P(θ_A &gt; θ_B|y) ≈ (1/S) ∑ I(θ_A^(s) &gt; θ_B^(s)); tidak memerlukan rumus integral selisih dua Beta yang rumit (McElreath, 2020).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat ringkasan beda bertumpu pada pakem cabang ini: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat ringkasan beda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>1. Bangkitkan S sampel acak dari Beta(α_A, β_A) dan S sampel dari Beta(α_B, β_B). 2. Kurangkan elemen per elemen menjadi Δ^(s). 3. Hitung proporsi Δ^(s) &gt; 0. 4. Ambil kuantil 2,5% dan 97,5%.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bayes untuk beda dua proporsi diambil kasus yang memuat mencatat ringkasan beda, lalu mencatat ringkasan beda dikerjakan mengikuti pakem sebaran t Gosset 1908, khi-kuadrat (n-1)S2/sigma2, dan F rasio sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat ringkasan beda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat ringkasan beda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hasil simulasi terverifikasi (seed 42, S=200.000): E[θ_A − θ_B] = +0,228, P(θ_A &gt; θ_B|y) = 0,939 (93,9%), dan 95% CrI = [−0,061; +0,498]. Desain A sangat menjanjikan namun 0 masih sedikit tercakup. Latihan: tafsirkan mengapa 93,9% bukan jaminan pasti.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini bayes untuk beda dua proporsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan perbandingan") dan subbab berikutnya ("Memeriksa posterior") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menurunkan rumus eksak integrasi fungsi hipergeometrik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan perbandingan" sebagai bekal masuk; tanpa bekal itu, mencatat ringkasan beda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa posterior", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Statistika, subbab ini menempati simpul yang menghubungkan bayes untuk beda dua proporsi dengan pakem penduga tak bias, efisien, konsisten, dan cukup; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menerapkan prinsip simulasi sampel dari Subbab 4.C dan 8.C.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menggunakan S=100 sampel simulasi sehingga nilai peluang berubah beberapa persen setiap kali dijalankan ulang.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa posterior</h3></summary>
+  <summary><h3>C. Menghitung risiko relatif (RR) dan rasio odds (OR) posterior</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung risiko relatif (RR) dan rasio odds (OR) posterior.</p>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa posterior secara tepat dalam rangkaian bayes untuk beda dua proporsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa posterior tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memanfaatkan sampel posterior yang sama untuk merangkum ukuran efek relatif RR = θ_A/θ_B dan OR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa posterior dalam bayes untuk beda dua proporsi</li>
-    <li>Kerangka: khi-kuadrat independensi derajat bebas (b-1)(k-1) dan logistik odds ratio; kerangka kerja terkait: bootstrap ambil ulang dengan pengembalian dan uji permutasi label</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Transformasi langsung tiap pasangan sampel (θ_A^(s), θ_B^(s))</li>
+    <li>Mengapa median dan HPDI lebih stabil untuk RR/OR yang menceng kanan</li>
+    <li>Kewajiban tetap melaporkan selisih absolut Δ berdampingan</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa posterior sebagaimana dirumuskan pakem cabang Statistika: ANOVA hanya menyatakan ada beda: lanjutkan post hoc Tukey. Unsur istilah yang menyusunnya (memeriksa posterior) diurai lebih dulu, sebab kekeliruan pada bayes untuk beda dua proporsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>RR^(s) = θ_A^(s) / θ_B^(s); OR^(s) = [θ_A^(s)/(1−θ_A^(s))] / [θ_B^(s)/(1−θ_B^(s))] (Gelman et al., 2013).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa posterior diringkas oleh pakem cabang berikut: data miring ke median-IQR, data simetris ke rata-rata-simpangan baku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa posterior pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>1. Gunakan vektor θ_A^(s) dan θ_B^(s) dari Subbab 19.B. 2. Hitung RR^(s) dan OR^(s) untuk tiap baris simulasi. 3. Ringkas dengan median dan 95% CrI. 4. Bandingkan dengan angka absolut Δ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa posterior dari awal sampai akhir: rumusan soal, penerapan pakem penduga tak bias, efisien, konsisten, dan cukup pada memeriksa posterior, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa posterior yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa posterior dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Melaporkan 'konversi meningkat 62% secara relatif' (rasio 0,591/0,364) terdengar berbeda daripada 'naik 22,8 poin persen secara absolut'. Menyajikan keduanya mencegah salah tafsir. Latihan: cek risiko penyebut mendekati nol saat k_B = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bayes untuk beda dua proporsi. Ruang subbab sebelumnya ("Mencatat ringkasan beda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model regresi logistik Bayesian dengan kovariat berada di luar tingkat pengantar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat ringkasan beda" sebagai bekal masuk; tanpa bekal itu, memeriksa posterior kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 07. Data Kategorik, Nonparametrik, dan Bayes. Kedudukan subbab ini pada cabang Statistika ditopang oleh pakem bootstrap ambil ulang dengan pengembalian dan uji permutasi label; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa posterior sebagai bahan mentahnya.</p>
+  <p>Melengkapi ukuran selisih absolut Δ dari Subbab 19.B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil rasio rerata E[θ_A]/E[θ_B] lalu mengira hasilnya tepat sama dengan E[θ_A/θ_B].</p>
 
   </details>
 
+  <details>
+  <summary><h3>D. Evaluasi keputusan dengan margin ROPE dan nilai kerugian</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah evaluasi keputusan dengan margin ROPE dan nilai kerugian.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggabungkan sebaran selisih Δ dengan margin praktis minimum δ (mis. +5%) guna memutuskan peluncuran desain A.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perhitungan P(Δ &gt; 0,05|y) (keunggulan praktis bermakna)</li>
+    <li>Perhitungan P(Δ &lt; 0|y) (risiko desain A justru lebih buruk)</li>
+    <li>Keputusan: luncurkan, tahan untuk eksperimen lanjutan, atau batalkan</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Evaluasi praktis menilai tiga wilayah: Δ &lt; 0 (kerugian), 0 ≤ Δ ≤ δ (trivial), dan Δ &gt; δ (keunggulan bermakna) (McElreath, 2020).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan margin keunggulan minimum δ sebelum analisis. 2. Hitung proporsi sampel Δ^(s) di ketiga wilayah. 3. Timbang biaya perubahan desain terhadap risiko kerugian. 4. Ambil keputusan transparan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada kasus Subbab 19.B (n=20 per versi), P(Δ &gt; 0) = 93,9% tetapi risiko kerugian P(Δ &lt; 0) masih 6,1% dan 95% CrI [−0,061; +0,498] sangat lebar — bijak menambah sampel sebelum peluncuran penuh. Latihan: bandingkan keputusan jika δ = 0,10.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas desain adaptif multi-lengan (A/B/C/D).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengoperasionalkan konsep ROPE Bab 9 dan keputusan Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap P(Δ &gt; 0) = 93,9% selalu mewajibkan peluncuran meski biaya salah pilih sangat tinggi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan penutup buku dan perbandingan dengan uji proporsi klasik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah ringkasan penutup buku dan perbandingan dengan uji proporsi klasik.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melihat keseluruhan pencapaian Buku 32 sekaligus mengaitkannya dengan uji beda dua proporsi klasik pada Buku 17.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ringkasan peta belajar Buku 32: prior → likelihood → posterior → prediksi → keputusan</li>
+    <li>Perbandingan konseptual hasil 93,9% vs uji Z dua proporsi klasik Buku 17</li>
+    <li>Rekomendasi langkah belajar lanjut: MCMC (Stan/PyMC) dan model hierarkis</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada n=20 per grup, p_dua_sisi klasik ≈ 0,114 (gagal tolak H₀ pada α=0,05); Bayes tetap memberi informasi kontinu P(θ_A&gt;θ_B)=93,9% tanpa membuang bukti (Kass &amp; Raftery, 1995).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan kejelasan keputusan biner klasik vs sebaran peluang Bayes. 2. Tinjau ulang daftar periksa Bab 11.E pada kasus 19.B. 3. Identifikasi topik lanjutan yang siap dipelajari di luar buku pengantar ini.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Mengetahui bahwa bukti saat ini memberi peluang 93,9% keunggulan (belum cukup untuk kepastian 99%, tetapi jauh dari 'tidak ada beda') membantu tim merencanakan ukuran sampel lanjutan lebih realistis. Latihan: sebutkan satu keunggulan dan satu keterbatasan inferensi Bayes.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menutup keseluruhan Buku 32; pemodelan multivariat, regresi Bayes, dan MCMC berada pada buku lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan kembali Buku 32 dengan rumpun Uji Hipotesis (Buku 17) dan cabang Probabilitas.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih metode klasik atau Bayes setelah melihat hasil mana yang tampak paling mendukung klaim.</p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Daftar Pustaka</h2></summary>
+<ul>
+  <li>Bayes, T. (1763). LII. An Essay Towards Solving a Problem in the Doctrine of Chances. <em>Philosophical Transactions of the Royal Society of London</em>, 53, 370–418. https://doi.org/10.1098/rstl.1763.0053</li>
+  <li>Gelman, A., Carlin, J. B., Stern, H. S., Dunson, D. B., Vehtari, A., &amp; Rubin, D. B. (2013). <em>Bayesian Data Analysis</em> (3rd ed.). Chapman &amp; Hall/CRC. ISBN 9781439840955.</li>
+  <li>Kass, R. E., &amp; Raftery, A. E. (1995). Bayes Factors. <em>Journal of the American Statistical Association</em>, 90(430), 773–795. https://doi.org/10.1080/01621459.1995.10476572</li>
+  <li>McElreath, R. (2020). <em>Statistical Rethinking: A Bayesian Course with Examples in R and Stan</em> (2nd ed.). Chapman &amp; Hall/CRC. ISBN 9780367139919.</li>
+</ul>
 </details>
