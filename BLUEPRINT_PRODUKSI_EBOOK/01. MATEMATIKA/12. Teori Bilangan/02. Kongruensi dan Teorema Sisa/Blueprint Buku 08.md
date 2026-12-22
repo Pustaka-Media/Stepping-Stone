@@ -128,7 +128,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pelajari bukti dan rumus konstruksi (Bab 2–3). 2. Kuasai uji konsistensi umum (Bab 6–7). 3. Terapkan pada soal cerita dan kalender (Bab 15–18).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pemecahan 100 mod 100 pada bilangan raksasa mudah dipecah menjadi mod 4 dan mod 25 melalui CRT. Latihan: sebutkan dua contoh penerapan nyata CRT dalam kehidupan sehari-hari.</p>
+  <p>Pemecahan perhitungan bilangan berpangkat besar mod 100 mudah dilakukan dengan memecahnya ke mod 4 dan mod 25 melalui CRT (misalnya mencari dua digit terakhir 7^100). Latihan: sebutkan dua contoh penerapan nyata CRT dalam kehidupan sehari-hari.</p>
   <h4>Batas Cakupan</h4>
   <p>Teorema isomorfisme gelanggang ℤ/Mℤ ≅ ∏ ℤ/m_iℤ disebut singkat di Bab 4.</p>
   <h4>Keterkaitan</h4>
@@ -623,7 +623,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Ubah baris 1, 2, 3 menjadi x ≡ r_i (mod m_i'). 2. Cek apakah m_i' saling prima. 3. Selesaikan dengan CRT atau substitusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 2x ≡ 1 (mod 3), 3x ≡ 2 (mod 5), 4x ≡ 5 (mod 7): reduksi memberi x ≡ 2 (mod 3), x ≡ 4 (mod 5), x ≡ 3 (mod 7) → x ≡ 164? Cek: 70(2)+21(4)+15(3)=140+84+45=269 ≡ 59 (mod 105)! Cek: 2(59)=118≡1 mod 3, 3(59)=177≡2 mod 5, 4(59)=236≡5 mod 7. Latihan: selesaikan 2x ≡ 1 (mod 5), 3x ≡ 1 (mod 7), 5x ≡ 1 (mod 8).</p>
+  <p>Pada 2x ≡ 1 (mod 3), 3x ≡ 2 (mod 5), 4x ≡ 5 (mod 7): reduksi memberi x ≡ 2 (mod 3), x ≡ 4 (mod 5), x ≡ 3 (mod 7) → x ≡ 70(2)+21(4)+15(3) = 269 ≡ 59 (mod 105). Cek: 2(59)=118≡1 (mod 3), 3(59)=177≡2 (mod 5), 4(59)=236≡5 (mod 7). Latihan: selesaikan 2x ≡ 1 (mod 5), 3x ≡ 1 (mod 7), 5x ≡ 1 (mod 8).</p>
   <h4>Batas Cakupan</h4>
   <p>Jika ada satu baris tanpa solusi, hentikan segera.</p>
   <h4>Keterkaitan</h4>
@@ -1353,7 +1353,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Standarkan tiap baris. 2. Cek apakah pairwise coprime. 3. Jika ya, pakai bobot e_i atau substitusi; jika tidak, uji konsistensi dulu lalu pakai prime splitting/substitusi. 4. Sesuaikan rentang. 5. Substitusikan balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Gunakan diagram ini saat mengerjakan Bab 13–14 agar tidak ada satu langkah pun yang terlewat. Latihan: telusuri jalur alur untuk sistem {6, 10, 15}.</p>
+  <p>Penelusuran alur untuk x ≡ 1 (mod 6), x ≡ 3 (mod 10), x ≡ 7 (mod 9): modulus tidak saling prima → uji konsistensi (gcd(6,10)=2 dengan 1≡3; gcd(6,9)=3 dengan 1≡7) → pecah ke faktor prima (mod 2: 1, mod 5: 3, mod 9: 7) → solusi unik x ≡ 43 (mod 90). Latihan: telusuri jalur alur yang sama untuk sistem {6, 10, 15} dengan sisa (1, 1, 1).</p>
   <h4>Batas Cakupan</h4>
   <p>Untuk sistem &gt; 5 baris, gunakan skrip Python/kalkulator.</p>
   <h4>Keterkaitan</h4>
@@ -1371,7 +1371,7 @@
   <ul>
     <li>{3, 5, 7} → M = 105, e = (70, 21, 15)</li>
     <li>{3, 4, 5} → M = 60, e = (40, 45, 36)</li>
-    <li>{5, 7, 8} → M = 280, e = (56·4, 40·3, 35·3) = (56, 120, 105)? Verifikasi!</li>
+    <li>{5, 7, 8} → M = 280, e = (56·1, 40·3, 35·3) = (56, 120, 105).</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap baris tabel selalu memenuhi Σ e_i ≡ 1 (mod M), e_i ≡ 1 (mod m_i), dan e_i ≡ 0 (mod m_j) (Burton, 2011).</p>
@@ -2288,7 +2288,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Dari x = 12k + 5 ≡ 1 (mod 7): 5k ≡ 3 ⇒ k ≡ 2 (mod 7) ⇒ x = 84t + 29. 2. Substitusi ke mod 5: 4t + 4 ≡ 1 ⇒ 4t ≡ 2 ⇒ t ≡ 3 (mod 5). 3. Hitung x = 84(3) + 29 = 281.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji balik: 281 = 40×7 + 1? Tunggu — cek: 281 mod 7 = 1, 281 mod 12 = 5, dan 281 mod 5 = 1 — seluruh baris cocok!</p>
+  <p>Uji balik: 281 = 40×7 + 1 ≡ 1 (mod 7), 281 = 23×12 + 5 ≡ 5 (mod 12), dan 281 = 56×5 + 1 ≡ 1 (mod 5). Latihan: bila sisa pertama diubah menjadi 2 (mod 7), tentukan solusi baru modulo 420 (kunci cek: 401 mod 420).</p>
   <h4>Batas Cakupan</h4>
   <p>Wajib memverifikasi tiap baris substitusi.</p>
   <h4>Keterkaitan</h4>
@@ -2338,7 +2338,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung gcd(12, 10) = 2. 2. Cek apakah a_2 ≡ a_3 (mod 2). 3. Bila cocok, selesaikan dengan prime splitting (mod 7, 4, 3, 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena 5 dan 1 keduanya ganjil, sistem x ≡ 2 (mod 7), 5 (mod 12), 1 (mod 10) tetap konsisten dan memiliki solusi yang sama: x ≡ 281 (mod 420)! Latihan: apa yang terjadi bila siklus 10 hari dimulai pada sisa 2?</p>
+  <p>Karena 5 dan 1 keduanya ganjil, sistem x ≡ 1 (mod 7), 5 (mod 12), 1 (mod 10) tetap konsisten dan memiliki solusi yang sama: x ≡ 281 (mod 420). Latihan: apa yang terjadi bila siklus 10 hari dimulai pada sisa 2?</p>
   <h4>Batas Cakupan</h4>
   <p>Jika sisa berubah menjadi genap, pertemuan langsung mustahil.</p>
   <h4>Keterkaitan</h4>
