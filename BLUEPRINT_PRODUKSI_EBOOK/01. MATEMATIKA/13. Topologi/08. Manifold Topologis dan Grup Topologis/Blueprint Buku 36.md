@@ -284,7 +284,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Ikuti keliling batas poligon berlawanan arah jarum jam dan catat urutan serta arah panah setiap rusuk.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pita Möbius memiliki struktur CW sederhana berupa 2 buah 0-sel (v_1, v_2), 3 buah 1-sel (dua tepi a, b dan satu garis sambung c), serta 1 buah 2-sel dengan kata abac (a dari v_1 ke v_2, c dari v_2 ke v_1 pada sisi kedua terbalik). Latihan: tuliskan kata penempelan bagi botol Klein (aba^{-1}b).</p>
+  <p>Contoh: pita Möbius memiliki struktur CW sederhana berupa 2 buah 0-sel (v_1, v_2), 3 buah 1-sel (dua tepi a, b dan satu garis sambung c), serta 1 buah 2-sel dengan kata acbc (a tepi bawah v_1 → v_2, c garis sambung kanan v_2 → v_1, b tepi atas v_1 → v_2, c garis sambung kiri v_2 → v_1). Latihan: tuliskan kata penempelan bagi botol Klein (aba^{-1}b).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas perhitungan grup fundamental π_1 lewat kata tersebut (Buku 24).</p>
   <h4>Keterkaitan</h4>
@@ -519,7 +519,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan S^∞ bertopologi CW dari bola satuan ruang Hilbert S(ℓ^2).</p>
   <h4>Poin bahasan</h4>
-  <p>Ambil barisan x_n = (1 − 1/n)e_1 + (1/n)e_n pada S^∞; di ℓ^2 jaraknya ke e_1 adalah √((1/n)^2 + (1/n)^2) = √2/n → 0, sedangkan di S^∞ (CW), himpunan {x_n : n ≥ 1} memotong tiap S^N pada berhingga titik sehingga tertutup dan tidak memuat e_1.</p>
+  <p>Ambil barisan x_n = √(1 − 1/n^2) e_1 + (1/n) e_n pada S^∞ (∥x_n∥ = 1); di ℓ^2 jaraknya ke e_1 adalah √((√(1 − 1/n^2) − 1)^2 + 1/n^2) → 0, sedangkan di S^∞ (CW), himpunan {x_n : n ≥ 1} memotong tiap S^N pada berhingga titik sehingga tertutup dan tidak memuat e_1.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Topologi lemah CW lebih halus (strictly finer) daripada topologi subruang ℓ^2.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1011,7 +1011,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas algoritma komputasi mesh.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup Bab 9 sebelum praktek perakitan Bab 10. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 11.</p>
+  <p>Menutup Bab 9 sebelum praktek perakitan Bab 10. Sumber: Munkres, J. R. (1984), Elements of Algebraic Topology, Bab 1.</p>
   <h4>Kesalahan umum</h4>
   <p>Menganggap struktur simplicial sudah usang dan tidak berguna sama sekali.</p>
   </details>
@@ -1771,7 +1771,7 @@
   <h4>Tujuan</h4>
   <p>Menyusun tabel perbandingan ringkas jumlah sel minimum pada lima ruang utama.</p>
   <h4>Poin bahasan</h4>
-  <p>S^1: 2 vs 6. S^2: 2 vs 14. T^2: 4 vs 42. RP^2: 3 vs 31. CP^2: 3 vs jauh lebih besar (triangulasi minimum CP^2 oleh Kühnel memakai 9 simpul dan total 156 simpleks!).</p>
+  <p>S^1: 2 vs 6. S^2: 2 vs 14. T^2: 4 vs 42. RP^2: 3 vs 31. CP^2: 3 vs jauh lebih besar (triangulasi minimum CP^2 oleh Kühnel–Banchoff memakai 9 simpul dan total 255 simpleks (9 simpul, 36 rusuk, 84 segitiga, 90 tetrahedra, dan 36 4-simpleks)!).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>CW selalu memenuhi sel_min(CW) ≤ sel_min(Simplicial).</p>
   <h4>Rumus &amp; prosedur</h4>
