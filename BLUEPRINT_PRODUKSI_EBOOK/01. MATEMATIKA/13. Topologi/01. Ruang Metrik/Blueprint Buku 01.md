@@ -1,4295 +1,2034 @@
 <h1>Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks</h1>
 
-<h2>Daftar Bab Buku 01</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. Matematika | Cabang 13. Topologi | Rumpun 01. Ruang Metrik | Buku 01.</p>
 
-<p><strong>Batas Cakupan:</strong> definisi jarak, ruang metrik konkret, bola-terbuka, persekitaran, dan topologi yang terinduksi dari suatu metrik; aksioma himpunan serta teori fungsi dasar menjadi milik cabang Logika Matematika Buku 19–31, dan konstruksi bilangan real beserta limit epsilon-delta menjadi milik cabang Calculus Buku 39.</p>
+<p><strong>Batas Cakupan:</strong> definisi dan aksioma ruang metrik, contoh ruang metrik klasik dan non-geometris (Euclid, Manhattan, Chebyshev, diskret, Hamming, produk, dan ruang fungsi C[a, b] serta ℓ^∞), bola terbuka, bola tertutup, sfera, persekitaran titik, sifat Hausdorff, konstruksi topologi terinduksi T_d, ekuivalensi topologis metrik, serta jarak titik ke himpunan dan pengantar Hausdorff. Pembahasan rinci operasi himpunan terbuka/tertutup, interior, penutup, titik batas, dan himpunan padat menjadi milik Buku 02; konvergensi barisan, kekompakan, dan kelengkapan menjadi milik Buku 03–05; ruang topologi umum tanpa metrik menjadi milik Rumpun 02.</p>
+
+<h2>Daftar Bab Buku 01</h2>
+<ol>
+  <li>Bab 1: Gagasan jarak abstrak</li>
+  <li>Bab 2: Aksioma metrik</li>
+  <li>Bab 3: Contoh ruang metrik</li>
+  <li>Bab 4: Metrik pada ruang fungsi</li>
+  <li>Bab 5: Bola terbuka</li>
+  <li>Bab 6: Bola tertutup dan sfera</li>
+  <li>Bab 7: Persekitaran titik</li>
+  <li>Bab 8: Topologi yang terinduksi metrik</li>
+  <li>Bab 9: Memeriksa aksioma topologi pada metrik</li>
+  <li>Bab 10: Metrik dan jarak antarhimpunan</li>
+  <li>Bab 11: Tabel contoh ruang metrik</li>
+  <li>Bab 12: Kesalahan umum ruang metrik</li>
+  <li>Bab 13: Latihan aksioma metrik</li>
+  <li>Bab 14: Latihan bola dan persekitaran</li>
+  <li>Bab 15: Soal cerita jarak pada jaringan kota</li>
+  <li>Bab 16: Menaksir bentuk bola</li>
+  <li>Bab 17: Metrik dan topologi</li>
+  <li>Bab 18: Kajian kasus metrik kota dan bolanya</li>
+</ol>
 
 <details>
 <summary><h2>Bab 1: Gagasan jarak abstrak</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui ukuran kedekatan tanpa koordinat; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan jarak abstrak sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membangun jembatan intuisi dari jarak garis lurus di R^2 menuju konsep abstrak metrik pada sembarang himpunan.</p>
   <details>
-  <summary><h3>A. Ukuran kedekatan tanpa koordinat</h3></summary>
-
+  <summary><h3>A. Dari jarak Euclid ke fungsi jarak umum</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa kata 'jarak' dapat diterapkan pada grid kota, kata biner, dan grafik fungsi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ukuran kedekatan tanpa koordinat secara tepat dalam rangkaian gagasan jarak abstrak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ukuran kedekatan tanpa koordinat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menjelaskan kebutuhan mengabstraksikan jarak |x - y| ke pasangan titik sembarang x, y ∈ X.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ukuran kedekatan tanpa koordinat dalam gagasan jarak abstrak</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Keterbatasan jarak garis lurus di jalan raya grid; contoh jarak pengeditan/Hamming pada untai biner; jarak antar fungsi kontinu.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ukuran kedekatan tanpa koordinat sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — ukuran kedekatan tanpa koordinat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan jarak abstrak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Fungsi jarak d memetakan pasangan (x, y) ∈ X × X ke bilangan riil tak negatif R_{≥0}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ukuran kedekatan tanpa koordinat diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ukuran kedekatan tanpa koordinat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Identifikasi himpunan objek X; tentukan ukuran ketidakmiripan dua objek; uji apakah nilai jarak masuk akal (nol bila sama, simetris, tak memotong jalur secara curang).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ukuran kedekatan tanpa koordinat dari awal sampai akhir: rumusan soal, penerapan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan pada ukuran kedekatan tanpa koordinat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ukuran kedekatan tanpa koordinat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ukuran kedekatan tanpa koordinat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: jarak antara P = (0, 0) dan Q = (3, 4) bernilai 5 pada bidang Euclid, tetapi 7 pada grid kota Manhattan dan 4 pada gerakan catur raja. Latihan: bandingkan jarak Euclid dan jarak Manhattan antara (1, 2) dan (5, 5).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan jarak abstrak. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aksioma topologi umum tanpa metrik (ditangani di Rumpun 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ukuran kedekatan tanpa koordinat meletakkan bekal bagi seluruh rangkaian gagasan jarak abstrak. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ukuran kedekatan tanpa koordinat sebagai bahan mentahnya.</p>
-
+  <p>Membuka landasan seluruh buku menuju aksioma formal pada Bab 2. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira satu himpunan X hanya dapat diberi tepat satu fungsi jarak.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Empat sifat intuitif jarak yang wajar</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan ekspektasi alami sebelum menguncinya ke aksioma matematis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan jarak abstrak. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan jarak abstrak.</p>
-
+  <p>Menghubungkan sifat tak negatif, identitas, simetri, dan ketidaksamaan segitiga ke pengalaman nyata.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan jarak abstrak</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Mengapa jarak tak boleh negatif; jarak ke diri sendiri nol; jarak A ke B sama dengan B ke A; rute memutar tidak lebih pendek dari rute langsung.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan jarak abstrak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Empat syarat intuitif: (M1) tak negatif, (M2) d(x, y) = 0 ⇔ x = y, (M3) simetri, (M4) segitiga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk setiap kandidat fungsi jarak d, beri satu contoh konkret yang menguji keempat sifat tersebut satu per satu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: biaya parkir satu arah atau waktu tempuh jalan satu arah dapat melanggar simetri (d(A, B) ≠ d(B, A)) sehingga bukan metrik. Latihan: periksa sifat intuitif mana yang dilanggar oleh d(x, y) = (x - y)^2 pada R.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan jarak abstrak. Ruang subbab sebelumnya ("Ukuran kedekatan tanpa koordinat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas quasi-metrik atau pseudometrik secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ukuran kedekatan tanpa koordinat" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Mempersiapkan perumusan formal aksioma metrik pada Subbab 2.A. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap 'semakin mirip' sama dengan 'jarak semakin besar'.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Objek bukan geometri sebagai titik ruang</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas imajinasi pembaca agar fungsi, barisan, dan kode biner diperlakukan sebagai titik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan jarak abstrak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menunjukkan contoh ruang himpunan X yang anggotanya bukan pasangan koordinat (x, y).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan jarak abstrak</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Untai biner panjang n; polinomial berderajat ≤ 2; fungsi kontinu pada [0, 1]; barisan terbatas ℓ^∞.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan jarak abstrak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Titik x ∈ X dapat berupa objek abstrak seperti x = "10110" ∈ {0, 1}^5 atau x = f ∈ C[0, 1].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tetapkan dulu anggota ruang X; definisikan aturan membandingkan dua anggota; verifikasi keluaran berupa bilangan riil tunggal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan jarak abstrak diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jarak Hamming antara x = "10110" dan y = "11010" adalah 2 (berbeda di posisi ke-2 dan ke-3). Latihan: hitung jarak Hamming antara "0000" dan "1010".</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan jarak abstrak. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori pengkodean koreksi galat (cabang Ilmu Komputer).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan jarak abstrak dengan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan ruang fungsi pada Bab 4 dan ruang diskret pada Bab 3. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Tetap membayangkan setiap titik ruang metrik wajib mempunyai koordinat kartesius.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Perbedaan metrik dan norma</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan bahwa ruang bernorma selalu menghasilkan metrik, tetapi tidak sebaliknya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan jarak abstrak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan struktur aljabar ruang bernorma (X, ∥·∥) dari struktur jarak murni (X, d).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan jarak abstrak</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Metrik terinduksi d(x, y) = ∥x - y∥; contoh metrik yang tidak berasal dari norma (metrik diskret dan metrik terbatas d/(1 + d)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan jarak abstrak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Ruang metrik tidak memerlukan operasi penjumlahan x + y atau perkalian skalar αx.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji apakah X punya operasi vektor; bila tidak, hanya konsep metrik d(x, y) yang berlaku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan jarak abstrak diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: metrik diskret d(x, y) = 1 untuk x ≠ y melanggar homogenitas d(2x, 2y) = 2d(x, y), sehingga tidak berasal dari norma mana pun. Latihan: periksa apakah d(x, y) = min(|x - y|, 1) berasal dari suatu norma di R.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan jarak abstrak. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas ruang Banach atau ruang Hilbert secara menyeluruh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa aksioma jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan jarak abstrak dengan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mencegah pencampuran dengan cabang Aljabar Linier dan Analisis Fungsional. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis d(x, y) = d(x - y, 0) pada ruang metrik umum tanpa struktur vektor.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa aksioma jarak</h3></summary>
-
+  <summary><h3>E. Peta isi Buku 01 terhadap Rumpun 01 Ruang Metrik</h3></summary>
+  <p><strong>Catatan:</strong> Menempatkan batas materi Buku 01 agar tidak bertumpuk dengan Buku 02–05.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa aksioma jarak secara tepat dalam rangkaian gagasan jarak abstrak. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa aksioma jarak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan jarak abstrak.</p>
-
+  <p>Membedakan fokus Buku 01 (aksioma metrik, bola, persekitaran, topologi induksi) dari Buku 02 (himpunan terbuka/tertutup, batas, penutup).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa aksioma jarak dalam gagasan jarak abstrak</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Cakupan Buku 01: aksioma, contoh, bola, persekitaran, topologi induksi; Buku 02: operasi himpunan terbuka/tertutup, interior, penutup, batas, padat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa aksioma jarak sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (latihan memeriksa aksioma jarak) diurai lebih dulu, sebab kekeliruan pada gagasan jarak abstrak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Urutan Rumpun 01: Buku 01 (metrik &amp; bola) → Buku 02 (terbuka/tertutup) → Buku 03–05 (konvergensi, kekompakan, kelengkapan).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa aksioma jarak diringkas oleh pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa aksioma jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan batas ini untuk menahan pembahasan penutup Ā dan titik batas ∂A hingga Buku 02.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa aksioma jarak dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada latihan memeriksa aksioma jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa aksioma jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa aksioma jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: Buku 01 memperkenalkan bola terbuka B(x, r) dan membuktikan keluarga semua bola terbuka membentuk basis topologi; pembahasan himpunan padat ditunda ke Buku 02. Latihan: kelompokkan topik 'bola tertutup', 'titik batas', 'metrik sup', dan 'metrik Hamming' ke Buku 01 atau 02.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan jarak abstrak. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas barisan Cauchy atau ruang lengkap (ditunda ke buku kelengkapan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa aksioma jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa aksioma jarak sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 1 dan mengantar ke aksioma formal Bab 2. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membahas kekompakan dan kelengkapan sebelum menguasai bola terbuka dan basis topologi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa bola</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian gagasan jarak abstrak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa bola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam gagasan jarak abstrak</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa bola dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — memeriksa bola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan jarak abstrak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bola bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan jarak abstrak diambil kasus yang memuat memeriksa bola, lalu memeriksa bola dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan jarak abstrak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa aksioma jarak" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan jarak abstrak untuk dipakai pada bab berikutnya, "Aksioma metrik". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan jarak abstrak dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Aksioma metrik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui ketaknegatifan; Ketaksamaan segitiga; Contoh pemeriksaan; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aksioma metrik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini merumuskan definisi formal ruang metrik (X, d), menurunkan sifat akibatnya, serta menunjukkan kemandirian aksioma.</p>
   <details>
-  <summary><h3>A. Ketaknegatifan</h3></summary>
-
+  <summary><h3>A. Definisi formal ruang metrik (X, d)</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan empat aksioma metrik dalam bentuk logika presisi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaknegatifan secara tepat dalam rangkaian aksioma metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ketaknegatifan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menuliskan kembali keempat aksioma metrik beserta kuantifier universalnya dengan tepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ketaknegatifan dalam aksioma metrik</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Fungsi d: X × X → R; (M1) d(x, y) ≥ 0; (M2) d(x, y) = 0 ⇔ x = y; (M3) d(x, y) = d(y, x); (M4) d(x, z) ≤ d(x, y) + d(y, z).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketaknegatifan sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (ketaknegatifan) diurai lebih dulu, sebab kekeliruan pada aksioma metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pasangan (X, d) disebut ruang metrik bila X ≠ ∅ (atau himpunan sembarang) dan d memenuhi (M1)–(M4).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketaknegatifan diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketaknegatifan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk membuktikan (X, d) ruang metrik, verifikasi keempat aksioma secara berurutan bagi sembarang x, y, z ∈ X.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketaknegatifan dari awal sampai akhir: rumusan soal, penerapan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien pada ketaknegatifan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketaknegatifan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketaknegatifan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada R, d(x, y) = |x - y| memenuhi keempat aksioma lewat sifat nilai mutlak. Latihan: tulis secara eksplisit dua arah implikasi (⇒ dan ⇐) pada aksioma (M2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aksioma metrik. Ruang subbab berikutnya ("Ketaksamaan segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang metrik diperluas (mengizinkan nilai ∞).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ketaknegatifan meletakkan bekal bagi seluruh rangkaian aksioma metrik. Ke depan, hasilnya diteruskan ke "Ketaksamaan segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketaknegatifan sebagai bahan mentahnya.</p>
-
+  <p>Acuan utama untuk seluruh pembuktian pada Bab 3, 4, dan 13. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan x = y ⇒ d(x, y) = 0 pada (M2) dan melupakan arah sebaliknya d(x, y) = 0 ⇒ x = y.</p>
   </details>
-
   <details>
-  <summary><h3>B. Ketaksamaan segitiga</h3></summary>
-
+  <summary><h3>B. Menurunkan tak negatif dari (M2)–(M4)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa aksioma (M1) sebenarnya merupakan akibat dari tiga aksioma lainnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ketaksamaan segitiga secara tepat dalam rangkaian aksioma metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ketaksamaan segitiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan d(x, y) ≥ 0 menggunakan substitusi z = x pada ketidaksamaan segitiga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ketaksamaan segitiga dalam aksioma metrik</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Substitusi z = x pada (M4): d(x, x) ≤ d(x, y) + d(y, x); pakai (M2) dan (M3) untuk memperoleh 0 ≤ 2d(x, y).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ketaksamaan segitiga sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — ketaksamaan segitiga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aksioma metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Teorema reduksi aksioma: (M2) + (M3) + (M4) ⇒ (M1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ketaksamaan segitiga diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ketaksamaan segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis 0 = d(x, x) ≤ d(x, y) + d(y, x) = 2d(x, y), lalu bagi 2 untuk menyimpulkan d(x, y) ≥ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ketaksamaan segitiga dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada ketaksamaan segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ketaksamaan segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ketaksamaan segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: inilah alasan beberapa buku teks seperti Munkres merangkum aksioma metrik menjadi hanya tiga butir. Latihan: periksa apakah langkah pembagian 2 sah bila (M3) dihapus.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini aksioma metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ketaknegatifan") dan subbab berikutnya ("Contoh pemeriksaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas varian aksioma metrik non-standar seperti ultrametrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketaknegatifan" sebagai bekal masuk; tanpa bekal itu, ketaksamaan segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pemeriksaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ketaksamaan segitiga sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan formulasi 4-aksioma Kreyszig dengan formulasi 3-aksioma Munkres. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap (M1) bebas secara logis dari (M2)–(M4).</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pemeriksaan</h3></summary>
-
+  <summary><h3>C. Ketidaksamaan segitiga terbalik |d(x, z) - d(y, z)| ≤ d(x, y)</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan ketimpangan penting yang dipakai untuk menguji kekontinuan fungsi jarak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pemeriksaan secara tepat dalam rangkaian aksioma metrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pemeriksaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan |d(x, z) - d(y, z)| ≤ d(x, y) untuk semua x, y, z ∈ X.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pemeriksaan dalam aksioma metrik</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Dua kali pemakaian (M4): d(x, z) ≤ d(x, y) + d(y, z) dan d(y, z) ≤ d(y, x) + d(x, z); penggabungan memakai (M3).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pemeriksaan sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — contoh pemeriksaan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aksioma metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk semua x, y, z ∈ X: |d(x, z) - d(y, z)| ≤ d(x, y).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pemeriksaan diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pemeriksaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pindahkan d(y, z) ke kiri; lakukan hal sama dengan x dan y ditukar; terapkan d(y, x) = d(x, y) dan gabungkan menjadi nilai mutlak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pemeriksaan dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada contoh pemeriksaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pemeriksaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pemeriksaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di R^2 dengan x = (0, 0), y = (3, 0), z = (3, 4), diperoleh |5 - 4| = 1 ≤ 3 = d(x, y). Latihan: uji ketimpangan segitiga terbalik untuk metrik Manhattan pada tiga titik yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam aksioma metrik. Ruang subbab sebelumnya ("Ketaksamaan segitiga") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat Lipschitz umum untuk fungsi antara dua ruang metrik berbeda.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ketaksamaan segitiga" sebagai bekal masuk; tanpa bekal itu, contoh pemeriksaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pemeriksaan sebagai bahan mentahnya.</p>
-
+  <p>Digunakan kembali pada Bab 10 (jarak titik ke himpunan). Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menukar peran x dan y sehingga hanya membuktikan d(x, z) - d(y, z) ≤ d(x, y) tanpa tanda nilai mutlak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Ketidaksamaan segi-banyak (segitiga diperluas)</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas (M4) ke rantai berhingga n titik menggunakan induksi matematika.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian aksioma metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan d(x_1, x_n) ≤ ∑_{i=1}^{n-1} d(x_i, x_{i+1}) untuk semua n ≥ 2.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam aksioma metrik</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Langkah basis n = 2 dan n = 3; langkah induksi memisahkan titik x_n dari rantai x_1, ..., x_{n-1}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aksioma metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk sebarang barisan hingga x_1, ..., x_n ∈ X: d(x_1, x_n) ≤ d(x_1, x_2) + ... + d(x_{n-1}, x_n).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan (M4) sebagai d(x_1, x_n) ≤ d(x_1, x_{n-1}) + d(x_{n-1}, x_n) lalu terapkan hipotesis induksi pada suku pertama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aksioma metrik yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: rute (0, 0) → (1, 0) → (1, 2) → (3, 4) di R^2 memberi jarak langsung 5 ≤ 1 + 2 + √8 ≈ 5,83. Latihan: buktikan kasus n = 4 secara eksplisit tanpa menyebut induksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini aksioma metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pemeriksaan") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas panjang kurva tak hingga (rektifiabilitas).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pemeriksaan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mendasari konsep jarak lintasan terpendek pada jaringan kota di Bab 15. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai d(x_1, x_n) ≤ d(x_1, x_2) + ... tanpa menyatakan secara jelas arah ketimpangan ≤.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa bola</h3></summary>
-
+  <summary><h3>E. Pseudometrik, semimetrik, dan contoh kegagalan aksioma</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan dampak menghapus satu per satu aksioma (M2), (M3), atau (M4).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian aksioma metrik. Pada akhir subbab, pembaca sanggup membedakan memeriksa bola dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aksioma metrik.</p>
-
+  <p>Mengklasifikasikan fungsi yang gagal memenuhi tepat satu aksioma metrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam aksioma metrik</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pseudometrik (gagal d(x, y) = 0 ⇒ x = y); semimetrik (gagal segitiga); kuasimetrik (gagal simetri).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa bola dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bola — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aksioma metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>d(x, y) = |x_1 - y_1| pada R^2 adalah pseudometrik; d(x, y) = (x - y)^2 pada R gagal (M4).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bola bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membuktikan d bukan metrik, cukup sajikan satu contoh tandingan eksplisit (x, y, z) yang melanggar salah satu aksioma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi aksioma metrik diambil kasus yang memuat memeriksa bola, lalu memeriksa bola dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk d(x, y) = (x - y)^2 di R, pilih x = 0, y = 1, z = 2: d(0, 2) = 4 > 1 + 1 = d(0, 1) + d(1, 2) ⇒ gagal (M4). Latihan: berikan contoh tandingan yang membuktikan d(x, y) = |x_1 - y_1| gagal (M2) di R^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini aksioma metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konstruksi hasil bagi pseudometrik menjadi metrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aksioma metrik untuk dipakai pada bab berikutnya, "Contoh ruang metrik". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan aksioma metrik dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melatih keterampilan audit aksioma sebelum Bab 12 dan Bab 13. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menolak (M4) tanpa menuliskan tiga titik konkret beserta hitungan kedua ruas.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Metrik terinduksi subruang dan metrik terbatas standar</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan dua cara cepat menghasilkan metrik baru dari metrik lama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan pembatasan d pada A × A dan d̄(x, y) = min(d(x, y), 1) keduanya merupakan metrik.</p>
+  <h4>Poin bahasan</h4>
+  <p>Subruang metrik (A, d|_{A×A}); metrik terbatas standar d̄(x, y) = min(d(x, y), 1); varian halus d*(x, y) = d(x, y)/(1 + d(x, y)).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>d̄(x, y) = min(d(x, y), 1) memenuhi (M1)–(M4) dan selalu bernilai di [0, 1].</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk (M4) pada d̄: bagi kasus apakah salah satu d(x, y) ≥ 1 atau d(y, z) ≥ 1 (ruas kanan ≥ 1 ≥ d̄(x, z)), atau keduanya < 1 (pakai (M4) dari d).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada R, d̄(0, 5) = 1 dan d̄(0, 0,4) = 0,4; semua jarak di atas 1 dipangkas rata ke 1. Latihan: buktikan f(t) = t/(1 + t) bersifat naik dan subaditif f(a + b) ≤ f(a) + f(b) untuk a, b ≥ 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membuktikan bahwa d dan d̄ menginduksi topologi yang sama sampai Bab 8.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan penting ke perbandingan metrik topologis di Bab 8. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira d(x, y) = min(d(x, y), 1) mengubah urutan kedekatan di sekitar titik (padahal untuk r < 1, bola keduanya identik!).</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Contoh ruang metrik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui garis bilangan; Ruang Euclidean; Metrik diskret; Contoh kasus. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh ruang metrik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membangun katalog ruang metrik baku yang menjadi rujukan visual dan analitik di seluruh cabang Topologi.</p>
   <details>
-  <summary><h3>A. Garis bilangan</h3></summary>
-
+  <summary><h3>A. Ruang Euclid (R^n, d_2)</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi metrik jarak garis lurus paling standar menggunakan ketidaksamaan Cauchy–Schwarz.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis bilangan secara tepat dalam rangkaian contoh ruang metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis bilangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan d_2(x, y) = √(∑ (x_i - y_i)^2) memenuhi ketidaksamaan segitiga di R^n.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok garis bilangan dalam contoh ruang metrik</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Ketidaksamaan Cauchy–Schwarz (∑ a_i b_i)^2 ≤ (∑ a_i^2)(∑ b_i^2); penurunan Minkowski untuk p = 2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: garis bilangan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — garis bilangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>d_2(x, y) = (∑_{i=1}^n (x_i - y_i)^2)^{1/2} untuk x, y ∈ R^n.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada garis bilangan bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal garis bilangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis u = x - y dan v = y - z; kuadratkan ∥u + v∥_2^2 = ∥u∥_2^2 + 2 u·v + ∥v∥_2^2; terapkan u·v ≤ ∥u∥_2 ∥v∥_2; tarik akar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh ruang metrik diambil kasus yang memuat garis bilangan, lalu garis bilangan dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data garis bilangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga garis bilangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: antara (0, 0) dan (3, 4), d_2 = √(9 + 16) = 5. Latihan: verifikasi Cauchy–Schwarz dan ketidaksamaan segitiga pada u = (1, 2), v = (2, -1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang metrik. Ruang subbab berikutnya ("Ruang Euclidean") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan kasus umum ketidaksamaan Minkowski untuk p ∈ (1, ∞) selain p = 2.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis bilangan meletakkan bekal bagi seluruh rangkaian contoh ruang metrik. Ke depan, hasilnya diteruskan ke "Ruang Euclidean", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh ruang metrik dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Tolok ukur pembanding bagi seluruh metrik lain pada Bab 3. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menarik akar per suku √(a^2 + b^2) = |a| + |b| saat menyederhanakan d_2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Ruang Euclidean</h3></summary>
-
+  <summary><h3>B. Metrik Manhattan (d_1) dan metrik maksimum/Chebyshev (d_∞)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan dua metrik grid paling penting di R^n.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ruang Euclidean secara tepat dalam rangkaian contoh ruang metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ruang Euclidean — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan (M1)–(M4) bagi d_1 dan d_∞ serta membandingkan nilainya terhadap d_2.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ruang Euclidean dalam contoh ruang metrik</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>d_1(x, y) = ∑ |x_i - y_i|; d_∞(x, y) = max_i |x_i - y_i|; ketimpangan d_∞ ≤ d_2 ≤ d_1 ≤ n · d_∞.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: ruang Euclidean dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — ruang Euclidean — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh ruang metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk R^2: d_∞(x, y) ≤ d_2(x, y) ≤ d_1(x, y) ≤ 2 d_∞(x, y) dan d_2(x, y) ≤ √2 d_∞(x, y).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada ruang Euclidean bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal ruang Euclidean dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bukti (M4) pada d_1: pakai |a + b| ≤ |a| + |b| tiap koordinat lalu jumlahkan; pada d_∞: pakai |x_i - z_i| ≤ d_∞(x, y) + d_∞(y, z) lalu ambil maksimum atas i.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh ruang metrik diambil kasus yang memuat ruang Euclidean, lalu ruang Euclidean dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data ruang Euclidean dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga ruang Euclidean harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada (0, 0) dan (3, 4): d_∞ = 4 ≤ d_2 = 5 ≤ d_1 = 7 ≤ 2(4) = 8. Latihan: uji rantai ketimpangan yang sama untuk (1, -2) dan (5, 3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh ruang metrik. Ruang subbab sebelumnya ("Garis bilangan") dan subbab berikutnya ("Metrik diskret") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat norm ℓ_p pada dimensi tak hingga (Rumpun 05).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis bilangan" sebagai bekal masuk; tanpa bekal itu, ruang Euclidean kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Metrik diskret", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh ruang metrik dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi contoh inti studi kasus kota pada Bab 18 dan bentuk bola pada Bab 5. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis max(a_i + b_i) = max(a_i) + max(b_i) padahal yang benar adalah ≤.</p>
   </details>
-
   <details>
-  <summary><h3>C. Metrik diskret</h3></summary>
-
+  <summary><h3>C. Ruang metrik diskret</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan metrik paling ekstrem di mana setiap dua titik berbeda berjarak tepat 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu metrik diskret secara tepat dalam rangkaian contoh ruang metrik. Pada akhir subbab, pembaca sanggup membedakan metrik diskret dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh ruang metrik.</p>
-
+  <p>Membuktikan d_diskret memenuhi (M1)–(M4) pada sembarang himpunan tak kosong X.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok metrik diskret dalam contoh ruang metrik</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Definisi 0 bila x = y, 1 bila x ≠ y; verifikasi (M4) lewat pemisahan kasus x = z versus x ≠ z.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti metrik diskret sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — metrik diskret — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh ruang metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>d_diskret(x, y) = 0 jika x = y, dan 1 jika x ≠ y.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur metrik diskret diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi metrik diskret pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk (M4): jika x = z maka ruas kiri 0 ≤ ruas kanan; jika x ≠ z maka minimal salah satu y ≠ x atau y ≠ z sehingga ruas kanan ≥ 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus metrik diskret dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada metrik diskret, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data metrik diskret yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang metrik diskret dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada X = {a, b, c}, d(a, b) = d(b, c) = d(a, c) = 1. Latihan: buktikan kasus x = z dan x ≠ z secara lengkap tanpa melompati kemungkinan x = y = z.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh ruang metrik. Ruang subbab sebelumnya ("Ruang Euclidean") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas sifat himpunan terbuka/tertutup ruang diskret secara penuh (ditangani Buku 02 Bab 18).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ruang Euclidean" sebagai bekal masuk; tanpa bekal itu, metrik diskret kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil metrik diskret sebagai bahan mentahnya.</p>
-
+  <p>Contoh tandingan utama untuk hampir semua intuisi geometris di R^n. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pada ruang diskret bola berjari-jari 1 memuat seluruh ruang (padahal B(x, 1) = {x}!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Contoh kasus</h3></summary>
-
+  <summary><h3>D. Metrik Hamming pada himpunan untai biner {0, 1}^n</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan aplikasi konkret teori ruang metrik pada ilmu komputer dan komunikasi data.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian contoh ruang metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan jarak Hamming memenuhi (M1)–(M4) pada {0, 1}^n.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam contoh ruang metrik</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pencacahan posisi berbeda; pembuktian (M4) memakai fakta bahwa jika s_i ≠ u_i maka s_i ≠ t_i atau t_i ≠ u_i.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>d_H(s, t) = |{i ∈ {1, ..., n} : s_i ≠ t_i}|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan indikator δ(s_i, t_i) = 0 jika sama, 1 jika beda; perhatikan d_H adalah jumlah n metrik diskret satu dimensi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh ruang metrik diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: d_H("10110", "11010") = 2 dan d_H("000", "111") = 3. Latihan: hitung d_H("10101", "01100") dan cek ketidaksamaan segitiga dengan "11100".</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh ruang metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Metrik diskret") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kode koreksi galat BCH atau Reed–Solomon.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Metrik diskret" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh ruang metrik dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan contoh non-geometris Bab 1.C dengan struktur formal Bab 2. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung selisih nilai biner (seperti |5 - 3|) alih-alih banyaknya posisi bit yang berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Metrik hasil kali pada X × Y</h3></summary>
+  <p><strong>Catatan:</strong> Membangun ruang metrik pada produk Kartesius dua ruang metrik (X, d_X) dan (Y, d_Y).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian contoh ruang metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membuktikan d_max((x_1, y_1), (x_2, y_2)) = max(d_X(x_1, x_2), d_Y(y_1, y_2)) merupakan metrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam contoh ruang metrik</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tiga pilihan baku: d_1 = d_X + d_Y, d_2 = √(d_X^2 + d_Y^2), dan d_max = max(d_X, d_Y).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>d_max(p, q) = max(d_X(p_1, q_1), d_Y(p_2, q_2)) untuk p = (p_1, p_2), q = (q_1, q_2) ∈ X × Y.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Terapkan (M4) pada d_X dan d_Y masing-masing; pakai fakta max(a + b, c + d) ≤ max(a, c) + max(b, d).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh ruang metrik yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jika X = R (metrik biasa) dan Y = {0, 1} (metrik diskret), jarak antara (2, 0) dan (2, 1) pada d_max adalah max(0, 1) = 1. Latihan: hitung jarak d_1 dan d_max antara (1, 0) dan (4, 1) pada contoh tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh ruang metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas topologi produk tak hingga (Rumpun 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh ruang metrik untuk dipakai pada bab berikutnya, "Metrik pada ruang fungsi". Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyatukan konstruksi d_1, d_2, d_∞ dari Subbab 3.A–3.B. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membedakan metrik produk dari metrik yang hanya mengambil satu koordinat (pseudometrik).</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Metrik pada ruang fungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui jarak maksimum; Jarak integral; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan metrik pada ruang fungsi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperluas konsep ruang metrik ke himpunan fungsi kontinu C[a, b] dan ruang barisan.</p>
   <details>
-  <summary><h3>A. Jarak maksimum</h3></summary>
-
+  <summary><h3>A. Ruang fungsi kontinu C[a, b] dan metrik sup (d_∞)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan jarak keseragaman antar dua grafik fungsi kontinu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak maksimum secara tepat dalam rangkaian metrik pada ruang fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jarak maksimum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan d_∞(f, g) = max_{t∈[a,b]} |f(t) - g(t)| memenuhi (M1)–(M4) pada C[a, b].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jarak maksimum dalam metrik pada ruang fungsi</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Peran Teorema Nilai Ekstrem agar nilai maksimum tercapai; makna geometris 'pita vertikal tersempit'; verifikasi (M1)–(M4).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jarak maksimum sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (jarak maksimum) diurai lebih dulu, sebab kekeliruan pada metrik pada ruang fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>d_∞(f, g) = max_{t ∈ [a, b]} |f(t) - g(t)| untuk f, g ∈ C[a, b].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jarak maksimum diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jarak maksimum pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis h(t) = |f(t) - g(t)|; maksimum ada karena h kontinu pada [a, b] kompak; untuk (M4), ambil max sesudah memakai |f(t) - k(t)| ≤ |f(t) - g(t)| + |g(t) - k(t)|.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jarak maksimum dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada jarak maksimum, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jarak maksimum yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jarak maksimum dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada C[0, 1], untuk f(t) = t dan g(t) = t^2, selisih |t - t^2| mencapai maksimum di t = 1/2 bernilai 1/4, jadi d_∞(f, g) = 0,25. Latihan: hitung d_∞(f, g) pada C[0, 1] untuk f(t) = 2t dan g(t) = t + 1/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metrik pada ruang fungsi. Ruang subbab berikutnya ("Jarak integral") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kelengkapan C[a, b] terhadap konvergensi seragam (Buku 05).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jarak maksimum meletakkan bekal bagi seluruh rangkaian metrik pada ruang fungsi. Ke depan, hasilnya diteruskan ke "Jarak integral", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jarak maksimum sebagai bahan mentahnya.</p>
-
+  <p>Menghubungkan konsep fungsi kalkulus dengan geometri abstrak Bab 1–3. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan 'max' pada interval terbuka (0, 1) tanpa syarat 'sup' (maksimum bisa tak tercapai pada C(0, 1)).</p>
   </details>
-
   <details>
-  <summary><h3>B. Jarak integral</h3></summary>
-
+  <summary><h3>B. Metrik integral (d_1) pada C[a, b]</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan ukuran jarak berbasis luas daerah di antara dua kurva.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak integral secara tepat dalam rangkaian metrik pada ruang fungsi. Pada akhir subbab, pembaca sanggup membedakan jarak integral dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam metrik pada ruang fungsi.</p>
-
+  <p>Membuktikan d_1(f, g) = ∫_a^b |f(t) - g(t)| dt memenuhi (M1)–(M4) pada C[a, b].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jarak integral dalam metrik pada ruang fungsi</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Peran kekontinuan untuk membuktikan ∫_a^b |f - g| = 0 ⇒ f = g; kelinearan dan monotonisitas integral.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak integral dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — jarak integral — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metrik pada ruang fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>d_1(f, g) = ∫_a^b |f(t) - g(t)| dt untuk f, g ∈ C[a, b].</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak integral bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jarak integral dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk (M2) arah balik: andaikan ∃ t_0 dengan |f(t_0) - g(t_0)| = ε > 0; pakai kekontinuan untuk mendapat interval kecil bernilai ≥ ε/2 sehingga integral > 0 (kontradiksi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metrik pada ruang fungsi diambil kasus yang memuat jarak integral, lalu jarak integral dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak integral dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak integral harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada C[0, 1], untuk f(t) = t dan g(t) = t^2, diperoleh d_1(f, g) = ∫_0^1 (t - t^2) dt = 1/2 - 1/3 = 1/6 ≈ 0,1667 (< 0,25 = d_∞). Latihan: hitung d_1(f, g) untuk f(t) = t dan g(t) = 1 - t pada [0, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini metrik pada ruang fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jarak maksimum") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang L^1 berbasis integral Lebesgue.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak maksimum" sebagai bekal masuk; tanpa bekal itu, jarak integral kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan metrik pada ruang fungsi dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kontras langsung terhadap d_∞ pada Subbab 4.A. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ∫_a^b |f - g| dt = 0 ⇒ f = g juga berlaku untuk fungsi tak kontinu (gagal bila berbeda di satu titik saja).</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
-
+  <summary><h3>C. Ketimpangan d_1(f, g) ≤ (b - a) d_∞(f, g) dan ketidaksetaraan arah balik</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kedua metrik pada C[0, 1] untuk melihat mana yang lebih ketat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian metrik pada ruang fungsi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam metrik pada ruang fungsi.</p>
-
+  <p>Membuktikan d_1 ≤ (b - a) d_∞ serta membuat contoh fungsi segitiga runcing yang mematahkan d_∞ ≤ C · d_1.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam metrik pada ruang fungsi</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Fungsi tenda segitiga tinggi 1 dan alas 2/n: d_∞(f_n, 0) = 1 tetapi d_1(f_n, 0) = 1/n → 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metrik pada ruang fungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada C[0, 1]: d_1(f, g) ≤ d_∞(f, g), tetapi tidak ada konstanta C > 0 dengan d_∞(f, g) ≤ C · d_1(f, g).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Integralkan |f(t) - g(t)| ≤ d_∞(f, g) untuk arah pertama; bangun fungsi segitiga tinggi 1 dan lebar alas kecil ε untuk membantah arah balik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metrik pada ruang fungsi diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: fungsi tenda tinggi 1 di t = 1/n dan 0 di t ≥ 2/n memberi d_∞ = 1 namun luas segitiga d_1 = 1/n. Latihan: cek d_∞ dan d_1 untuk f_n(t) = t^n terhadap g(t) = 0 pada [0, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini metrik pada ruang fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jarak integral") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konsep ekuivalensi metrik di luar bola dasar hingga Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak integral" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan metrik pada ruang fungsi dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Contoh kunci mengapa metrik di dimensi tak hingga tidak selalu ekuivalen seperti di R^n. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan 'karena semua norma di R^n ekuivalen, d_1 dan d_∞ di C[0, 1] juga pasti ekuivalen'.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Ruang barisan terbatas ℓ^∞</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan metrik sup pada barisan tak hingga bilangan riil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian metrik pada ruang fungsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan ℓ^∞ = {(x_n) : sup_n |x_n| < ∞} dengan d_∞(x, y) = sup_n |x_n - y_n| adalah ruang metrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam metrik pada ruang fungsi</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Mengapa batas terbatas (bounded) diperlukan agar d_∞(x, y) < ∞; perbedaan sup dari max.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada metrik pada ruang fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>d_∞(x, y) = sup_{n ≥ 1} |x_n - y_n| untuk x, y ∈ ℓ^∞.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pastikan |x_n - y_n| ≤ |x_n| + |y_n| ≤ M_x + M_y sehingga sup berhingga; bukti (M4) lewat sup sesudah ketidaksamaan segitiga per suku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metrik pada ruang fungsi yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: barisan x = (1, 1/2, 1/3, ...) dan y = (0, 0, ...) di ℓ^∞ berjarak d_∞(x, y) = 1. Untuk x = (1 - 1/n) dan y = (0), sup = 1 meski tak ada suku yang mencapai 1. Latihan: hitung d_∞(((-1)^n), (0)) di ℓ^∞.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metrik pada ruang fungsi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang Hilbert ℓ^2 secara penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa aksioma jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi Subbab 4.A ke domain diskret tak hingga. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan max alih-alih sup pada barisan tak hingga seperti (1 - 1/n).</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa aksioma jarak</h3></summary>
-
+  <summary><h3>E. Mengapa C[a, b] tidak sama dengan C(a, b) bagi d_∞</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan peran penting titik ujung dan kekompakan domain.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa aksioma jarak secara tepat dalam rangkaian metrik pada ruang fungsi. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa aksioma jarak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam metrik pada ruang fungsi.</p>
-
+  <p>Menunjukkan fungsi f(t) = 1/t ∈ C(0, 1) yang merusak keberhinggaan metrik sup.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa aksioma jarak dalam metrik pada ruang fungsi</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada interval terbuka (0, 1), fungsi kontinu tidak wajib terbatas; solusinya adalah membatasi ke ruang fungsi kontinu terbatas C_b(0, 1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa aksioma jarak dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (latihan memeriksa aksioma jarak) diurai lebih dulu, sebab kekeliruan pada metrik pada ruang fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>f(t) = 1/t kontinu pada (0, 1) namun sup_{t ∈ (0, 1)} |f(t)| = ∞.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa aksioma jarak bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa aksioma jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji keterbatasan selisih |f(t) - g(t)| sebelum mendefinisikan d_∞ pada domain tak kompak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metrik pada ruang fungsi diambil kasus yang memuat latihan memeriksa aksioma jarak, lalu latihan memeriksa aksioma jarak dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa aksioma jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa aksioma jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: d_∞(1/t, 0) = ∞ pada C(0, 1) sehingga melanggar syarat keluaran bilangan riil. Latihan: periksa apakah f(t) = sin(1/t) terbatas pada (0, 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini metrik pada ruang fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas compact-open topology umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa aksioma jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan metrik pada ruang fungsi dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 4 menuju geometri bola di Bab 5. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis d_∞(f, g) = max |f - g| pada ruang semua fungsi kontinu di R.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa bola</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian metrik pada ruang fungsi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa bola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam metrik pada ruang fungsi</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa bola sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — memeriksa bola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metrik pada ruang fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa bola diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa bola pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa bola dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada memeriksa bola, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa bola yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa bola dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metrik pada ruang fungsi. Ruang subbab sebelumnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa aksioma jarak" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal metrik pada ruang fungsi untuk dipakai pada bab berikutnya, "Bola terbuka". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa bola sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Bola terbuka</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui definisi; Contoh pada garis; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bola terbuka sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menerjemahkan konsep 'lingkungan sekitar titik' ke dalam himpunan bola terbuka B(x, r).</p>
   <details>
-  <summary><h3>A. Definisi</h3></summary>
-
+  <summary><h3>A. Definisi formal bola terbuka B(x, r)</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan bola terbuka sebagai himpunan titik berjarak ketat kurang dari r.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definisi secara tepat dalam rangkaian bola terbuka. Pada akhir subbab, pembaca sanggup membedakan definisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bola terbuka.</p>
-
+  <p>Menuliskan dan menafsirkan B_d(x, r) = {y ∈ X : d(x, y) < r} untuk r > 0.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok definisi dalam bola terbuka</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Syarat jari-jari r > 0; fakta pusat x ∈ B(x, r); penggunaan ketimpangan ketat (<) bukan (≤).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definisi sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (definisi) diurai lebih dulu, sebab kekeliruan pada bola terbuka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>B_d(x, r) = {y ∈ X : d(x, y) < r}, dengan x ∈ X (pusat) dan r > 0 (jari-jari).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definisi diringkas oleh pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi definisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menguji y ∈ B(x, r), hitung d(x, y) dan periksa apakah nilainya < r secara ketat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definisi dari awal sampai akhir: rumusan soal, penerapan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien pada definisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di (R, d_2), B(3, 2) = (1, 5); titik batas 1 dan 5 tidak termasuk. Latihan: tentukan anggota B(0, 1) pada (R, d_2) versus pada (Z, d_2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bola terbuka. Ruang subbab berikutnya ("Contoh pada garis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat keterbukaan himpunan secara umum (Buku 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definisi meletakkan bekal bagi seluruh rangkaian bola terbuka. Ke depan, hasilnya diteruskan ke "Contoh pada garis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definisi sebagai bahan mentahnya.</p>
-
+  <p>Fondasi menuju sifat basis topologi di Bab 8 dan Bab 9. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada definisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bola terbuka. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan titik berjarak tepat r ke dalam bola terbuka B(x, r).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh pada garis</h3></summary>
-
+  <summary><h3>B. Bentuk bola terbuka di R^2 untuk d_1, d_2, dan d_∞</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan secara visual tiga geometri bola satuan di sekitar titik asal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pada garis secara tepat dalam rangkaian bola terbuka. Pada akhir subbab, pembaca sanggup membedakan contoh pada garis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bola terbuka.</p>
-
+  <p>Menggambar dan menentukan pertidaksamaan batas serta luas B_1(0, 1), B_2(0, 1), dan B_∞(0, 1) di R^2.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pada garis dalam bola terbuka</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>d_1: belah ketupat (luas 2); d_2: cakram lingkaran (luas π); d_∞: persegi sisi 2 (luas 4); inklusi B_1 ⊂ B_2 ⊂ B_∞.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pada garis, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — contoh pada garis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bola terbuka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Di R^2: B_1(0, 1) = {(x, y) : |x| + |y| < 1}; B_∞(0, 1) = (-1, 1) × (-1, 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pada garis.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pada garis, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Substitusikan rumus d(0, (x, y)) < 1; tandai titik potong sumbu dan sudut; hitung luas daerah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bola terbuka yang memuat contoh pada garis: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada contoh pada garis baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pada garis diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pada garis, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: perbandingan luas di R^2 memenuhi 2 < π ≈ 3,1416 < 4, sejalan dengan inklusi B_1(0, 1) ⊂ B_2(0, 1) ⊂ B_∞(0, 1). Latihan: periksa apakah titik (0,6, 0,6) berada di dalam B_1, B_2, atau B_∞ satuan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bola terbuka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Definisi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas bola satuan untuk norma L_p dengan p < 1 (bukan cembung).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Definisi" sebagai bekal masuk; tanpa bekal itu, contoh pada garis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 3.B ke perbandingan inklusi bola di Bab 8. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pada garis ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira setiap 'bola' dalam ruang metrik harus berbentuk bundar seperti lingkaran.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Bola terbuka pada ruang diskret dan ruang Hamming</h3></summary>
+  <p><strong>Catatan:</strong> Melihat perilaku mengejutkan bola ketika r melewati ambang 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bola terbuka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan anggota B(x, r) pada ruang diskret untuk r ≤ 1 versus r > 1 serta bola Hamming kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bola terbuka</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Diskret: B(x, r) = {x} untuk 0 < r ≤ 1, dan B(x, r) = X untuk r > 1; Hamming: cacah titik dalam bola = ∑_{k=0}^{⌊r⌋} C(n, k).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada bola terbuka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada (X, d_diskret): r = 1 ⇒ B(x, 1) = {x}; r = 1,01 ⇒ B(x, 1,01) = X.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji nilai r terhadap 1 pada ruang diskret; pada Hamming, cacah string yang berbeda tepat k bit dari x untuk setiap k < r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bola terbuka diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada {0, 1}^3, B_H("000", 1,5) memuat "000" dan ketiga string berbeda 1 bit ("100", "010", "001"), total 4 titik. Latihan: tentukan anggota B_diskret(a, 0,5), B_diskret(a, 1), dan B_diskret(a, 2) pada X = {a, b, c}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bola terbuka. Ruang subbab sebelumnya ("Contoh pada garis") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas batas pengepakan bola Hamming (Hamming bound).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pada garis" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan bola terbuka dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menunjukkan kekhasan ruang non-Euclid sebelum Bab 6 dan Bab 18. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis B_diskret(x, 1) = X karena mengira r = 1 sudah mencakup jarak 1.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Bola terbuka sebagai pita pada ruang fungsi C[a, b]</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan bola B_∞(f, ε) sebagai tabung vertikal selebar 2ε di sekitar kurva f.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bola terbuka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menafsirkan syarat g ∈ B_∞(f, ε) sebagai f(t) - ε < g(t) < f(t) + ε untuk semua t ∈ [a, b].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bola terbuka</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Konsep kedekatan seragam; pita ε-tabung; perbandingan terhadap bola d_1 yang mengizinkan lonjakan lokal tinggi.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bola terbuka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>B_∞(f, ε) = {g ∈ C[a, b] : ∀ t ∈ [a, b], |g(t) - f(t)| < ε}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gambar grafik f(t) + ε dan f(t) - ε; periksa apakah seluruh kurva g(t) berada ketat di antara kedua kurva batas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bola terbuka yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: fungsi g(t) = t^2 tidak berada di B_∞(t, 0,2) pada [0, 1] karena |0,5 - 0,25| = 0,25 ≥ 0,2, tetapi berada di B_∞(t, 0,3). Latihan: uji apakah g(t) = t + 0,1 sin(10t) berada di B_∞(t, 0,2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam bola terbuka. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas konvergensi seragam barisan fungsi (Buku 03).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 4.A ke konsep kedekatan topologis. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyamakan bola B_∞(f, ε) dengan syarat luas ∫ |f - g| < ε.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa bola</h3></summary>
-
+  <summary><h3>E. Sifat inklusi bola kecil di dalam bola besar</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan sifat kunci yang membuat bola terbuka membentuk basis topologi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian bola terbuka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa bola tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan jika y ∈ B(x, r), maka ∃ δ > 0 sehingga B(y, δ) ⊆ B(x, r).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam bola terbuka</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pemilihan δ = r - d(x, y) > 0; pembuktian memakai ketidaksamaan segitiga (M4).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa bola, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bola — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bola terbuka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>∀ y ∈ B(x, r), ambil δ = r - d(x, y) > 0 ⇒ B(y, δ) ⊆ B(x, r).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa bola.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa bola, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil sebarang z ∈ B(y, δ); pakai d(x, z) ≤ d(x, y) + d(y, z) < d(x, y) + (r - d(x, y)) = r ⇒ z ∈ B(x, r).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bola terbuka yang memuat memeriksa bola: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada memeriksa bola baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa bola diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa bola, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: di R^2, x = (0, 0), r = 5, y = (3, 0) memberi δ = 5 - 3 = 2; setiap titik berjarak < 2 dari (3, 0) dijamin berjarak < 5 dari (0, 0). Latihan: tentukan nilai δ terbesar bagi y = (1, 1) di dalam B_1((0, 0), 4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bola terbuka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas sifat umum basis ruang topologi abstrak (dibahas di Bab 9).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bola terbuka untuk dipakai pada bab berikutnya, "Bola tertutup dan sfera". Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kunci utama pembuktian pada Bab 8 dan Bab 9. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa bola ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memilih δ = r alih-alih δ = r - d(x, y) sehingga bola baru bisa meluap keluar dari B(x, r).</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Bola tertutup dan sfera</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan bola tertutup dan sfera sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membedakan bola terbuka, bola tertutup, dan sfera serta mewaspadai keanehan di ruang non-Euclid.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Definisi bola tertutup B̄(x, r) dan sfera S(x, r)</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan pertidaksamaan ≤ r dan persamaan = r dalam ruang metrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian bola tertutup dan sfera. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan notasi dan keanggotaan B(x, r), B̄(x, r), dan S(x, r).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam bola tertutup dan sfera</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>B̄(x, r) = {y : d(x, y) ≤ r}; S(x, r) = {y : d(x, y) = r}; partisi disjoin B̄(x, r) = B(x, r) ∪ S(x, r).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada bola tertutup dan sfera umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>B̄_d(x, r) = {y ∈ X : d(x, y) ≤ r}; S_d(x, r) = {y ∈ X : d(x, y) = r} untuk r > 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji d(x, y) terhadap r: < r (hanya bola terbuka dan tertutup), = r (sfera dan bola tertutup), > r (di luar).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bola tertutup dan sfera diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di (R, d_2), B(3, 2) = (1, 5), B̄(3, 2) = [1, 5], dan S(3, 2) = {1, 5}. Latihan: tentukan S_1((0, 0), 1) dan S_∞((0, 0), 1) di R^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bola tertutup dan sfera dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penutup himpunan umum cl(B(x, r)) sebagai konsep topologis (Buku 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian bola tertutup dan sfera. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan bola tertutup dan sfera dengan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi Bab 5 dan menyiapkan peringatan anomali pada Subbab 6.C. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis B(x, r) ∪ S(x, r) tanpa memisahkan ketimpangan < dan =.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Anomali ruang diskret: B̄(x, 1) = X tetapi B(x, 1) = {x}</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan contoh paling tajam bahwa penutup bola terbuka tidak selalu sama dengan bola tertutup.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian bola tertutup dan sfera. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memverifikasi bahwa pada (X, d_diskret), B(x, 1) = {x}, S(x, 1) = X \ {x}, dan B̄(x, 1) = X.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam bola tertutup dan sfera</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Sfera satuan memuat seluruh titik lain; bola terbuka satuan hanya memuat pusat; perbedaan antara 'penutup' dan 'bola tertutup'.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bola tertutup dan sfera, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Jika |X| ≥ 2 dan d diskret: B(x, 1) = {x}, S(x, 1) = X \ {x}, B̄(x, 1) = X.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Substitusikan r = 1 ke definisi < 1, = 1, dan ≤ 1 pada fungsi d_diskret.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bola tertutup dan sfera diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada X = {a, b, c}, B(a, 1) = {a} sedangkan B̄(a, 1) = {a, b, c} dan S(a, 1) = {b, c}. Latihan: tentukan B(a, 0,5), B̄(a, 0,5), dan S(a, 0,5) pada ruang yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bola tertutup dan sfera. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan kekompakan himpunan diskret.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan bola tertutup dan sfera dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mengingatkan pembaca agar tidak membawa intuisi R^n secara buta ke ruang metrik. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan B̄(x, r) selalu sama dengan penutup himpunan B(x, r) di semua ruang metrik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Keunikan bola dan ketidakunikan pusat/jari-jari</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa dua bola dengan pusat dan jari-jari berbeda dapat menjadi himpunan yang sama persis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian bola tertutup dan sfera. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memberikan contoh di ruang diskret di mana B(x, 2) = B(y, 3) = X meski x ≠ y dan 2 ≠ 3.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam bola tertutup dan sfera</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Di ruang metrik umum, B(x, r_1) = B(y, r_2) tidak memaksa x = y maupun r_1 = r_2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bola tertutup dan sfera. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada (X, d_diskret): ∀ x, y ∈ X dan ∀ r_1, r_2 > 1, B(x, r_1) = B(y, r_2) = X.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Cek keanggotaan dua himpunan, bukan sekadar membandingkan parameter (x, r) secara sintaksis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi bola tertutup dan sfera diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di ruang diskret beranggota {a, b}, B(a, 2) = {a, b} = B(b, 5). Bahkan bola berjari-jari lebih besar B(a, 0,8) = {a} bisa sama dengan B(a, 0,2) = {a}. Latihan: cari dua bola di (Z, d_2) berjari-jari berbeda yang sama sebagai himpunan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bola tertutup dan sfera dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat geodesik ruang metrik panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan bola tertutup dan sfera dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menajamkan ketelitian definisi himpunan sebelum Bab 8. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira B(x, r_1) ⊂ B(x, r_2) selalu menjadi inklusi ketat bila r_1 < r_2.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Diameter himpunan dan himpunan terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan ukuran rentang suatu himpunan bagian A ⊆ X.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian bola tertutup dan sfera. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung diam(A) = sup{d(x, y) : x, y ∈ A} serta memeriksa keterbatasan bola.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam bola tertutup dan sfera</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Definisi terbatas: diam(A) < ∞ (ekuivalen A ⊆ B(x_0, R)); ketimpangan diam(B(x, r)) ≤ 2r.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada bola tertutup dan sfera umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>diam(A) = sup{d(x, y) : x, y ∈ A}; untuk bola terbuka berlaku diam(B(x, r)) ≤ 2r.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk membuktikan diam(B(x, r)) ≤ 2r, ambil y, z ∈ B(x, r) lalu gunakan d(y, z) ≤ d(y, x) + d(x, z) < r + r = 2r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bola tertutup dan sfera yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: di R^2, diam(B_2(0, 3)) = 6 = 2r; pada ruang diskret (|X| ≥ 2), diam(B(x, 1)) = 0 < 2 dan diam(X) = 1. Latihan: hitung diam(B_∞(0, 1)) di R^2 memakai metrik d_2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bola tertutup dan sfera dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema irisan bola bersarang Cantor (Buku 05).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa aksioma jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Digunakan kembali pada Bab 10 (jarak antarhimpunan). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis diam(B(x, r)) = 2r sebagai kesamaan pasti di semua ruang metrik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa aksioma jarak</h3></summary>
-
+  <summary><h3>E. Sfera kosong dan degenerasi pada subruang</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa sfera S(x, r) dapat menjadi himpunan kosong untuk nilai r tertentu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa aksioma jarak secara tepat dalam rangkaian bola tertutup dan sfera. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa aksioma jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memberikan contoh di (Z, d_2) dan ruang diskret tempat S(x, r) = ∅.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa aksioma jarak dalam bola tertutup dan sfera</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Sfera kosong bila tidak ada y ∈ X berjarak tepat r dari x; contoh r = 1/2 di (Z, d_2) dan r = 0,5 di ruang diskret.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa aksioma jarak, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa aksioma jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bola tertutup dan sfera, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Di (Z, d_2): S(0, 0,5) = ∅ karena jarak antar bilangan bulat selalu bulat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa aksioma jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa aksioma jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji apakah himpunan nilai d(X × X) memuat bilangan r sebelum menggambar sfera S(x, r).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bola tertutup dan sfera yang memuat latihan memeriksa aksioma jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada latihan memeriksa aksioma jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa aksioma jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa aksioma jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada ruang diskret, S(x, r) = ∅ untuk semua r > 0 kecuali r = 1. Latihan: tentukan himpunan semua r > 0 sehingga S(0, r) ≠ ∅ di (Z, d_2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini bola tertutup dan sfera dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas geometri diferensial sfera.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa aksioma jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bola tertutup dan sfera untuk dipakai pada bab berikutnya, "Persekitaran titik". Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 6 menuju konsep persekitaran Bab 7. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sfera S(x, r) selalu tak kosong untuk setiap r > 0.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Persekitaran titik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan persekitaran titik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini merumuskan konsep persekitaran (neighborhood) titik sebagai langkah transisi langsung menuju topologi.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Definisi persekitaran-ε dan persekitaran umum</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan bola terbuka B(x, ε) dari sembarang himpunan N yang memuat B(x, ε).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian persekitaran titik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyatakan syarat agar suatu himpunan N ⊆ X disebut persekitaran dari titik x.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam persekitaran titik</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>N disebut persekitaran x bila ∃ ε > 0 sehingga B(x, ε) ⊆ N; fakta bahwa setiap bola terbuka B(x, r) adalah persekitaran semua titiknya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — Banach kontraksi titik tetap dan Baire kategori. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada persekitaran titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>N ∈ N(x) ⇔ ∃ ε > 0, B(x, ε) ⊆ N.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: himpunan terbuka-tertutup, interior, closure, dan titik limit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membuktikan N persekitaran x, konstruksikan secara eksplisit ε > 0 lalu tunjukkan ∀ y, d(x, y) < ε ⇒ y ∈ N.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persekitaran titik diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di R, [0, 2] adalah persekitaran dari x = 1 (pilih ε = 1 sehingga (0, 2) ⊆ [0, 2]), tetapi bukan persekitaran dari x = 0. Latihan: uji apakah [-1, 1] persekitaran dari 0,5 dan 1 di R.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persekitaran titik. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas perbedaan konvensi buku teks yang mewajibkan persekitaran selalu terbuka (dicatat sebagai variasi).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian persekitaran titik. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan persekitaran titik dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jembatan langsung dari Bab 5 ke definisi himpunan terbuka di Bab 8. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira persekitaran titik x wajib berupa himpunan terbuka atau wajib berbentuk bola.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Empat sifat sistem persekitaran di ruang metrik</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan aksioma filter persekitaran pada titik x.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian persekitaran titik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan bahwa N(x) tertutup terhadap superset dan irisan berhingga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam persekitaran titik</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sifat: (1) x ∈ N; (2) N ⊆ M ⇒ M ∈ N(x); (3) N_1, N_2 ∈ N(x) ⇒ N_1 ∩ N_2 ∈ N(x); (4) ∃ V ∈ N(x) yang menjadi persekitaran bagi setiap y ∈ V.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persekitaran titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk irisan: jika B(x, ε_1) ⊆ N_1 dan B(x, ε_2) ⊆ N_2, pilih ε = min(ε_1, ε_2) > 0.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil ε = min(ε_1, ε_2) untuk membuktikan B(x, ε) ⊆ N_1 ∩ N_2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di R, (-1, 1) dan [-0,5, 2] keduanya persekitaran 0; ambil ε = min(1, 0,5) = 0,5 sehingga (-0,5, 0,5) berada di irisan keduanya. Latihan: buktikan sifat (4) menggunakan V = B(x, ε) dan Subbab 5.E.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persekitaran titik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas filter Cartan umum pada ruang topologi.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan bukti tertutup terhadap irisan berhingga pada Bab 9. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira irisan tak hingga persekitaran titik x selalu tetap menjadi persekitaran x (gagal: ⋂ (-1/n, 1/n) = {0}!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Sifat Hausdorff pada ruang metrik</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa dua titik berbeda selalu dapat dipisahkan oleh dua bola terbuka saling lepas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian persekitaran titik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengonstruksi dua bola terbuka disjoin B(x, r) dan B(y, r) untuk sembarang x ≠ y.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam persekitaran titik</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Pilih r = d(x, y)/2 > 0; pembuktian disjoin memakai ketidaksamaan segitiga.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persekitaran titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>∀ x ≠ y ∈ X, r = d(x, y)/2 > 0 ⇒ B(x, r) ∩ B(y, r) = ∅.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Andaikan z ∈ B(x, r) ∩ B(y, r); maka d(x, y) ≤ d(x, z) + d(z, y) < r + r = d(x, y) (kontradiksi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di R^2, x = (0, 0) dan y = (6, 0) dipisahkan oleh B(x, 3) dan B(y, 3) yang saling lepas. Latihan: pilih r eksplisit untuk memisahkan x = (1, 1) dan y = (4, 5) di (R^2, d_1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persekitaran titik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas aksioma separasi T_3, T_4 (Urysohn) secara penuh (Rumpun 04).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Menjelaskan mengapa ruang non-Hausdorff tidak pernah dapat dimetrisasi. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih r = d(x, y) sehingga kedua bola justru saling beririsan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Persekitaran terhapus (deleted neighborhood)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan B*(x, ε) = B(x, ε) \ {x} sebagai bekal konsep limit dan titik kumpul.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian persekitaran titik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan kapan suatu persekitaran terhapus menjadi himpunan kosong (titik terisolasi).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam persekitaran titik</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Definisi B*(x, ε) = {y : 0 < d(x, y) < ε}; titik terisolasi di ruang diskret dan Z.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada persekitaran titik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>x disebut titik terisolasi bila ∃ ε > 0 sehingga B*(x, ε) = ∅.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Buang titik pusat x dari B(x, ε); cek apakah masih tersisa minimal satu titik lain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persekitaran titik diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di ruang diskret, B*(x, 1) = ∅ sehingga setiap titik adalah titik terisolasi. Di (R, d_2), B*(x, ε) = (x - ε, x) ∪ (x, x + ε) selalu tak kosong. Latihan: uji apakah 2 titik terisolasi di (Z, d_2) dan di (Q, d_2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam persekitaran titik. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas definisi lengkap limit fungsi (Buku 03).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa aksioma jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan persekitaran titik dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 5–6 ke konsep titik kumpul di Buku 02. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap persekitaran terhapus B*(x, ε) selalu tak kosong di semua ruang metrik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa aksioma jarak</h3></summary>
-
+  <summary><h3>E. Membandingkan persekitaran pada dua metrik berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan bagaimana mengubah metrik mengubah bentuk (atau bahkan keberadaan) persekitaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa aksioma jarak secara tepat dalam rangkaian persekitaran titik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa aksioma jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memeriksa apakah setiap bola B_1(x, ε) memuat suatu bola B_2(x, δ) di R^2 dan apakah itu gagal pada C[0, 1].</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa aksioma jarak dalam persekitaran titik</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Inklusi bersarang B_∞(x, ε/2) ⊆ B_1(x, ε) di R^2; kegagalan inklusi bola d_∞ di dalam bola d_1 pada C[0, 1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa aksioma jarak sebagaimana dirumuskan pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa aksioma jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persekitaran titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Di R^2: d_1 ≤ 2 d_∞ ⇒ B_∞(x, r/2) ⊆ B_1(x, r).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa aksioma jarak diringkas oleh pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa aksioma jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Untuk menguji apakah dua metrik punya 'persekitaran sama', periksa saling muat kedua arah: B_{d}(x, r) ⊇ B_{d'}(x, δ_1) dan sebaliknya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa aksioma jarak dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada latihan memeriksa aksioma jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa aksioma jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa aksioma jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di R^2, belah ketupat B_1(0, 1) memuat persegi B_∞(0, 0,5) di dalamnya. Latihan: cari δ > 0 terbesar agar B_2(0, δ) ⊆ B_1(0, 1) di R^2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini persekitaran titik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema ekuivalensi semua norma di ruang vektor berdimensi hingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa aksioma jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa aksioma jarak sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 7 sebagai pembuka langsung menuju topologi induksi Bab 8. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa satu arah inklusi bola saat menyatakan dua metrik ekuivalen.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa bola</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian persekitaran titik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa bola — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam persekitaran titik</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa bola dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bola — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di persekitaran titik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bola bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi persekitaran titik diambil kasus yang memuat memeriksa bola, lalu memeriksa bola dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam persekitaran titik. Ruang subbab sebelumnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa aksioma jarak" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal persekitaran titik untuk dipakai pada bab berikutnya, "Topologi yang terinduksi metrik". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan persekitaran titik dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Topologi yang terinduksi metrik</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui himpunan terbuka dari bola; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan topologi yang terinduksi metrik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menunjukkan cara bola terbuka membangun keluarga himpunan terbuka yang disebut topologi metrik T_d.</p>
   <details>
-  <summary><h3>A. Himpunan terbuka dari bola</h3></summary>
-
+  <summary><h3>A. Definisi himpunan terbuka via bola terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Mengangkat sifat 'memuat bola di sekitar setiap titik' menjadi definisi himpunan terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan himpunan terbuka dari bola secara tepat dalam rangkaian topologi yang terinduksi metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok himpunan terbuka dari bola tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan definisi himpunan U ⊆ X terbuka di (X, d) dan menguji contoh sederhana.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok himpunan terbuka dari bola dalam topologi yang terinduksi metrik</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>U terbuka ⇔ ∀ x ∈ U, ∃ ε > 0 sehingga B(x, ε) ⊆ U; himpunan kosong ∅ terbuka secara hampa (vacuously true).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: himpunan terbuka dari bola dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (himpunan terbuka dari bola) diurai lebih dulu, sebab kekeliruan pada topologi yang terinduksi metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>T_d = {U ⊆ X : ∀ x ∈ U, ∃ ε > 0, B_d(x, ε) ⊆ U}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada himpunan terbuka dari bola bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal himpunan terbuka dari bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ambil sebarang x ∈ U; konstruksikan ε(x) > 0 yang mungkin bergantung pada x; buktikan d(x, y) < ε ⇒ y ∈ U.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi topologi yang terinduksi metrik diambil kasus yang memuat himpunan terbuka dari bola, lalu himpunan terbuka dari bola dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data himpunan terbuka dari bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga himpunan terbuka dari bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di R, U = (0, 1) terbuka (pilih ε = min(x, 1 - x)); sedangkan [0, 1) tidak terbuka (di x = 0 tak ada ε > 0 agar (-ε, ε) ⊆ [0, 1)). Latihan: buktikan sumbu-x tidak terbuka di (R^2, d_2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam topologi yang terinduksi metrik. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas operasi penutup dan batas himpunan secara mendalam (Buku 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, himpunan terbuka dari bola meletakkan bekal bagi seluruh rangkaian topologi yang terinduksi metrik. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan topologi yang terinduksi metrik dengan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Inti konseptual penghubung antara ruang metrik dan topologi. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira nilai ε > 0 harus sama (seragam) untuk semua titik x ∈ U.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Topologi metrik sebagai koleksi semua gabungan bola terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan ekuivalensi antara definisi ε-bola dan definisi gabungan bola terbuka.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian topologi yang terinduksi metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan U terbuka ⇔ U dapat ditulis sebagai gabungan (bisa tak hingga) bola terbuka.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam topologi yang terinduksi metrik</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>U = ⋃_{x ∈ U} B(x, ε_x); peran bola terbuka sebagai basis topologi T_d.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di topologi yang terinduksi metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Keluarga B = {B_d(x, r) : x ∈ X, r > 0} membangkitkan T_d.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Arah (⇒): untuk setiap x ∈ U ambil B(x, ε_x) ⊆ U, maka U = ⋃ B(x, ε_x). Arah (⇐): tiap titik di gabungan berada di salah satu bola sehingga memuat bola kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: interval (0, 1) = ⋃_{n=3}^∞ (1/n, 1 - 1/n) adalah gabungan bola terbuka. Latihan: tuliskan himpunan {a, b} di ruang diskret sebagai gabungan bola terbuka.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam topologi yang terinduksi metrik. Ruang subbab sebelumnya ("Himpunan terbuka dari bola") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas subbasis topologi umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Himpunan terbuka dari bola" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan bukti basis formal Munkres pada Bab 9. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gabungan harus berhingga atau terhitung.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Topologi terinduksi metrik diskret: topologi diskret 2^X</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa semua himpunan bagian X terbuka di ruang metrik diskret.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian topologi yang terinduksi metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan mengapa T_{d_diskret} = P(X) (himpunan kuasa dari X).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam topologi yang terinduksi metrik</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Setiap singleton {x} = B(x, 1) terbuka; setiap A ⊆ X adalah gabungan singleton {x} untuk x ∈ A.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada topologi yang terinduksi metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada (X, d_diskret): ∀ A ⊆ X, A ∈ T_d.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk setiap x ∈ A, pilih ε = 1 maka B(x, 1) = {x} ⊆ A ⇒ A terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang topologi yang terinduksi metrik yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada X = {1, 2, 3}, T_d memiliki 2^3 = 8 himpunan terbuka. Latihan: periksa apakah {0} terbuka di (Z, d_2) (ya, pilih ε = 1!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam topologi yang terinduksi metrik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat keterhubungan atau kekompakan ruang diskret (Buku 02/Rumpun 03).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Subbab 3.C ke topologi ekstrem. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hanya (X, d_diskret) yang memiliki {x} terbuka (padahal (Z, d_2) juga diskret secara topologis!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Ekuivalensi topologis dua metrik berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan dua metrik berbeda d_1 dan d_2 menghasilkan topologi T_{d_1} = T_{d_2} yang persis sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian topologi yang terinduksi metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan d_1, d_2, dan d_∞ di R^2 menginduksi topologi yang sama persis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam topologi yang terinduksi metrik</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kriteria saling muat bola: d_1 ~ d_2 (topologis) ⇔ T_{d_1} = T_{d_2}; cukup bila c d_1 ≤ d_2 ≤ C d_1 (ekuivalensi kuat/Lipschitz).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada topologi yang terinduksi metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Di R^2: d_∞ ≤ d_2 ≤ d_1 ≤ 2 d_∞ ⇒ T_{d_∞} = T_{d_2} = T_{d_1}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Untuk membuktikan T_{d_a} = T_{d_b}, tunjukkan setiap bola B_a(x, r) memuat suatu B_b(x, δ) dan sebaliknya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi topologi yang terinduksi metrik diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: meski d_1 ≠ d_2, kedua metrik menghasilkan himpunan terbuka yang identik di R^2. Demikian pula d dan d̄ = min(d, 1) menginduksi topologi identik. Latihan: buktikan T_d = T_{d̄} untuk sembarang ruang metrik (X, d).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam topologi yang terinduksi metrik. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan bahwa ekuivalensi topologis memelihara kelengkapan Cauchy (salah! R dan (-1, 1) homeomorfik namun berbeda kelengkapan).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan topologi yang terinduksi metrik dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Puncak konseptual hubungan antara metrik (Bab 3) dan topologi (Bab 8). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua metrik yang menginduksi topologi sama pasti mempunyai nilai jarak yang sama.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa bola</h3></summary>
-
+  <summary><h3>E. Contoh metrik tak ekuivalen: d_∞ vs d_1 di C[0, 1]</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara tegas bahwa dua metrik di C[0, 1] melahirkan topologi yang berbeda.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian topologi yang terinduksi metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa bola — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menunjukkan B_∞(0, 1) terbuka di (C[0, 1], d_∞) tetapi tidak terbuka di (C[0, 1], d_1).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam topologi yang terinduksi metrik</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Penggunaan fungsi tenda tinggi 1 dan alas 2/n yang selalu berada di B_1(0, δ) untuk n cukup besar namun keluar dari B_∞(0, 1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa bola, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — memeriksa bola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam topologi yang terinduksi metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>T_{d_1} ⊊ T_{d_∞} (topologi d_∞ lebih halus daripada d_1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa bola.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa bola, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ambil f = 0 ∈ B_∞(0, 1); untuk sembarang δ > 0 pilih n > 1/δ sehingga f_n ∈ B_1(0, δ) namun d_∞(f_n, 0) = 1 ≥ 1 ⇒ f_n ∉ B_∞(0, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang topologi yang terinduksi metrik yang memuat memeriksa bola: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada memeriksa bola baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa bola diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa bola, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: setiap himpunan terbuka di d_1 tetap terbuka di d_∞ (karena d_1 ≤ d_∞), tetapi tidak sebaliknya. Latihan: jelaskan arah mana inklusi T_{d_1} ⊂ T_{d_∞} berlangsung.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam topologi yang terinduksi metrik. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas topologi lemah (weak topology) pada ruang Banach.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal topologi yang terinduksi metrik untuk dipakai pada bab berikutnya, "Memeriksa aksioma topologi pada metrik". Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 8 menuju verifikasi aksioma topologi di Bab 9. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Terbalik menyatakan bahwa d_1 lebih halus daripada d_∞ karena nilai d_1 lebih kecil.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Memeriksa aksioma topologi pada metrik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa aksioma topologi pada metrik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membuktikan secara formal bahwa T_d benar-benar memenuhi seluruh aksioma ruang topologi.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Tiga aksioma ruang topologi umum</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan definisi standar ruang topologi (X, T) sebagai target pembuktian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian memeriksa aksioma topologi pada metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menuliskan ketiga aksioma topologi (T1)–(T3) dan membandingkannya dengan sifat bola.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam memeriksa aksioma topologi pada metrik</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>(T1) ∅, X ∈ T; (T2) gabungan sembarang anggota T tetap di T; (T3) irisan berhingga anggota T tetap di T.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa aksioma topologi pada metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pasangan (X, T) adalah ruang topologi bila T ⊆ P(X) memenuhi (T1), (T2), dan (T3).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa ketiga aksioma secara terpisah; waspadai bahwa (T2) berlaku untuk gabungan sembarang (tak hingga tak terhitung), sedangkan (T3) hanya untuk irisan berhingga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa aksioma topologi pada metrik diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di R, irisan tak hingga ⋂_{n=1}^∞ (-1/n, 1/n) = {0} tidak terbuka, menegaskan mengapa (T3) wajib terbatas pada irisan berhingga. Latihan: berikan contoh irisan tak hingga bola terbuka di R^2 yang tidak terbuka.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa aksioma topologi pada metrik. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas klasifikasi semua topologi abstrak non-metrisabel (Rumpun 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian memeriksa aksioma topologi pada metrik. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan memeriksa aksioma topologi pada metrik dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 8 ke definisi formal cabang Topologi. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §12–13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis (T3) berlaku untuk irisan sembarang anggota T.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Bukti ∅ dan X terbuka di T_d</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi aksioma (T1) bagi topologi metrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memeriksa aksioma topologi pada metrik. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memeriksa aksioma topologi pada metrik.</p>
-
+  <p>Membuktikan ∅ ∈ T_d secara hampa dan X ∈ T_d dengan memilih ε = 1.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam memeriksa aksioma topologi pada metrik</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Logika kuantifier universal pada himpunan kosong; inklusi B(x, 1) ⊆ X berdasarkan kodomain definisi bola.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa aksioma topologi pada metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>∅ ∈ T_d (vacuous truth); ∀ x ∈ X, B(x, 1) ⊆ X ⇒ X ∈ T_d.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tulis alasan singkat satu kalimat yang tepat bagi ∅ dan pilih ε > 0 mana pun (misalnya ε = 1) bagi X.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di (R, d_2), untuk setiap x ∈ R berlaku B(x, 1) = (x - 1, x + 1) ⊆ R. Latihan: cek apakah pembuktian X ∈ T_d berubah pada ruang diskret.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa aksioma topologi pada metrik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kasus khusus X = ∅ secara berkepanjangan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Langkah pertama dari verifikasi lengkap (T1)–(T3). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba membuktikan ∅ ∈ T_d dengan mengambil 'sebarang x ∈ ∅'.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Bukti gabungan sembarang himpunan terbuka tetap terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi aksioma (T2) bagi topologi metrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memeriksa aksioma topologi pada metrik. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memeriksa aksioma topologi pada metrik.</p>
-
+  <p>Membuktikan ⋃_{α ∈ I} U_α ∈ T_d bila setiap U_α ∈ T_d.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam memeriksa aksioma topologi pada metrik</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Mengambil x ∈ ⋃ U_α ⇒ ∃ α_0 dengan x ∈ U_{α_0}; pakai keterbukaan U_{α_0} untuk memperoleh B(x, ε) ⊆ U_{α_0} ⊆ ⋃ U_α.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada memeriksa aksioma topologi pada metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>∀ x ∈ ⋃_{α ∈ I} U_α, ∃ α_0 ∈ I, ∃ ε > 0 : B(x, ε) ⊆ U_{α_0} ⊆ ⋃_{α ∈ I} U_α.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ikuti rantai 3 baris: pilih titik x → temukan satu indeks α_0 → ambil bola di U_{α_0} lalu perluas ke gabungan penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa aksioma topologi pada metrik diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: gabungan tak hingga ⋃_{n=1}^∞ (n - 0,4, n + 0,4) tetap terbuka di R karena tiap titik x berada di salah satu interval terbuka. Latihan: terapkan bukti ini pada gabungan sembarang himpunan terbuka di (R^2, d_2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa aksioma topologi pada metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas sifat himpunan terbuka pada topologi ko-hingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan memeriksa aksioma topologi pada metrik dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Langkah kedua dari verifikasi lengkap (T1)–(T3). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan indeks n = 1, 2, ... saja sehingga seolah bukti hanya berlaku untuk gabungan terhitung.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Bukti irisan berhingga himpunan terbuka tetap terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi aksioma (T3) bagi topologi metrik menggunakan min(ε_1, ..., ε_k).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian memeriksa aksioma topologi pada metrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan ⋂_{i=1}^k U_i ∈ T_d bila masing-masing U_i ∈ T_d.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam memeriksa aksioma topologi pada metrik</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Mengambil ε = min{ε_1, ..., ε_k}; alasan mengapa ε > 0 dijamin karena k berhingga.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada memeriksa aksioma topologi pada metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika x ∈ ⋂_{i=1}^k U_i dengan B(x, ε_i) ⊆ U_i, pilih ε = min_{1≤i≤k} ε_i > 0 ⇒ B(x, ε) ⊆ ⋂_{i=1}^k U_i.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pastikan ε > 0 hanya terjamin bila himpunan {ε_1, ..., ε_k} berhingga; jika tak hingga, infimumnya bisa menjadi 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa aksioma topologi pada metrik diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk U_1 = (-2, 2) dan U_2 = (-0,5, 3) di sekitar x = 0, pilih ε = min(2, 0,5) = 0,5 ⇒ (-0,5, 0,5) ⊆ U_1 ∩ U_2. Latihan: jelaskan di baris mana bukti gagal bila diterapkan pada ⋂_{n=1}^∞ (-1/n, 1/n).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa aksioma topologi pada metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat irisan berhingga pada aksioma filter.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa aksioma jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan memeriksa aksioma topologi pada metrik dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Langkah ketiga yang menuntaskan pembuktian bahwa (X, T_d) adalah ruang topologi. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis min{ε_n} > 0 untuk barisan tak hingga (seharusnya inf, yang bisa bernilai 0!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa aksioma jarak</h3></summary>
-
+  <summary><h3>E. Kriteria basis topologi dan gagasan ruang metrisabel</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum syarat basis Munkres dan mendefinisikan arti 'metrisabel'.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa aksioma jarak secara tepat dalam rangkaian memeriksa aksioma topologi pada metrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa aksioma jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memverifikasi bahwa bola terbuka B membentuk basis dan memperkenalkan pertanyaan metrisabilitas.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa aksioma jarak dalam memeriksa aksioma topologi pada metrik</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Dua syarat basis: (B1) mencakup X; (B2) irisan dua bola memuat bola ketiga di sekitar tiap titik irisan. Definisi metrisabel.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa aksioma jarak, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (latihan memeriksa aksioma jarak) diurai lebih dulu, sebab kekeliruan pada memeriksa aksioma topologi pada metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Ruang topologi (X, T) disebut metrisabel jika ∃ metrik d pada X sehingga T = T_d.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa aksioma jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa aksioma jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan Subbab 5.E untuk memverifikasi (B2): untuk x ∈ B_1 ∩ B_2 ambil δ = min(r_1 - d(x, p_1), r_2 - d(x, p_2)) > 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memeriksa aksioma topologi pada metrik yang memuat latihan memeriksa aksioma jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada latihan memeriksa aksioma jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa aksioma jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa aksioma jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: ruang diskret metrisabel (lewat d_diskret); sebaliknya ruang dengan topologi trivial (hanya ∅ dan X) pada |X| ≥ 2 tidak metrisabel karena gagal Hausdorff (Subbab 7.C). Latihan: buktikan topologi trivial pada {a, b} tidak metrisabel.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa aksioma topologi pada metrik. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan Teorema Metrisasi Urysohn (Rumpun 04).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa aksioma jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memeriksa aksioma topologi pada metrik untuk dipakai pada bab berikutnya, "Metrik dan jarak antarhimpunan". Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup Bab 9 dan memberi panggung ke Bab 10. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §12–13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap ruang topologi pasti berasal dari suatu metrik.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Metrik dan jarak antarhimpunan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan metrik dan jarak antarhimpunan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperluas fungsi jarak dari dua titik menjadi jarak titik ke himpunan dan jarak antar dua himpunan.</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Jarak titik ke himpunan d(x, A)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan d(x, A) = inf_{a ∈ A} d(x, a) bagi himpunan tak kosong A ⊆ X.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian metrik dan jarak antarhimpunan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung d(x, A) dan menjelaskan mengapa infimum tidak selalu tercapai.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam metrik dan jarak antarhimpunan</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Syarat A ≠ ∅; sifat d(x, A) = 0 bila x ∈ A (dan konversnya gagal bila A tidak tertutup!); contoh A = (0, 1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metrik dan jarak antarhimpunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>d(x, A) = inf{d(x, a) : a ∈ A} untuk A ⊆ X, A ≠ ∅.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ambil himpunan nilai jarak {d(x, a) : a ∈ A}; cari batas bawah terbesarnya (infimum), lalu cek apakah nilai itu tercapai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di R, untuk A = (0, 1) dan x = 0, diperoleh d(0, A) = 0 meskipun 0 ∉ A. Untuk A = [1, 3] dan x = -1, d(-1, A) = 2 (tercapai di a = 1). Latihan: hitung d((0, 0), A) di (R^2, d_2) untuk A = {(x, y) : x + y = 2}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam metrik dan jarak antarhimpunan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat penutup Ā = {x : d(x, A) = 0} secara penuh (Buku 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian metrik dan jarak antarhimpunan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Memperluas aksioma jarak Bab 2 ke objek himpunan. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan d(x, A) = 0 ⇒ x ∈ A tanpa syarat himpunan A tertutup.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Sifat |d(x, A) - d(y, A)| ≤ d(x, y)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan fungsi x ↦ d(x, A) bersifat 1-Lipschitz (kontinu seragam).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian metrik dan jarak antarhimpunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menurunkan ketimpangan segitiga untuk jarak titik ke himpunan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam metrik dan jarak antarhimpunan</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>d(x, A) ≤ d(x, a) ≤ d(x, y) + d(y, a) untuk semua a ∈ A; ambil infimum atas a ∈ A; tukar x dan y.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada metrik dan jarak antarhimpunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>∀ x, y ∈ X dan A ≠ ∅: |d(x, A) - d(y, A)| ≤ d(x, y).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan ketidaksamaan segitiga pada tiap a ∈ A; ambil infimum di sisi kanan; ulangi dengan x dan y ditukar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di R^2, jarak titik (0, 0) dan (3, 0) berjarak 3; selisih jarak keduanya ke garis x = 5 adalah |5 - 2| = 3 ≤ 3. Latihan: uji ketimpangan untuk x = (1, 0), y = (2, 1), dan A = {(0, 2)} pada d_1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini metrik dan jarak antarhimpunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teori pemetaan kontinu umum (Buku 03).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi langsung dari Bab 2.C. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap d(x, A) ≤ d(x, y) + d(y, A) menuntut infimum dicapai oleh suatu titik a_0 ∈ A.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Jarak antar dua himpunan d(A, B)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan d(A, B) = inf{d(a, b) : a ∈ A, b ∈ B} dan memeriksa apakah ia membentuk metrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian metrik dan jarak antarhimpunan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menunjukkan bahwa d(A, B) gagal memenuhi aksioma identitas (M2) dan ketidaksamaan segitiga (M4).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam metrik dan jarak antarhimpunan</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Dua himpunan disjoin bisa berjarak 0 (A = {0}, B = (0, 1)); kegagalan (M4) lewat himpunan perantara B yang lebar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada metrik dan jarak antarhimpunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>d(A, B) = inf_{a ∈ A, b ∈ B} d(a, b) untuk A, B ≠ ∅.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Buat contoh tandingan eksplisit: pilih A = {0}, B = [1, 2], C = {3} di R; hitung d(A, B) = 1, d(B, C) = 1, d(A, C) = 3 > 1 + 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metrik dan jarak antarhimpunan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk A = {0}, B = [1, 2], dan C = {3} di R, diperoleh d(A, C) = 3 > 1 + 1 = d(A, B) + d(B, C), sehingga d(A, B) bukan metrik. Latihan: beri contoh dua himpunan tertutup saling lepas di R^2 dengan d(A, B) = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metrik dan jarak antarhimpunan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema jarak positif antara dua himpunan kompak dan tertutup.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan metrik dan jarak antarhimpunan dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat pentingnya uji aksioma Bab 2.E. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap d(A, B) = 0 ⇒ A ∩ B ≠ ∅.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Pengantar ringkas jarak Hausdorff</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan cara memperbaiki kegagalan d(A, B) menjadi metrik pada himpunan kompak tak kosong.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian metrik dan jarak antarhimpunan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung jarak Hausdorff d_H(A, B) = max(sup_{a∈A} d(a, B), sup_{b∈B} d(b, A)) untuk himpunan hingga kecil.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam metrik dan jarak antarhimpunan</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Definisi asimetris h(A, B) = sup_{a∈A} d(a, B); penyimetrian dengan max(h(A, B), h(B, A)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metrik dan jarak antarhimpunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>d_H(A, B) = max(sup_{a ∈ A} d(a, B), sup_{b ∈ B} d(b, A)).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Hitung jarak tiap titik a ∈ A ke B lalu ambil max; ulangi untuk tiap b ∈ B ke A; ambil maksimum dari kedua nilai.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metrik dan jarak antarhimpunan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem homologi singular rantai-batas-siklus dan karakteristik Euler diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: di R, untuk A = {0, 1} dan B = {0, 3}: h(A, B) = max(0, 1) = 1; h(B, A) = max(0, 2) = 2 ⇒ d_H(A, B) = 2. Latihan: hitung d_H(A, B) di (R^2, d_2) untuk A = {(0, 0), (1, 0)} dan B = {(0, 2), (2, 0)}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini metrik dan jarak antarhimpunan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membuktikan kelengkapan ruang Hausdorff bagi himpunan kompak (di luar ruang lingkup Buku 01).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa aksioma jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Solusi konseptual bagi kegagalan Subbab 10.C. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyimetrikan h(A, B) dengan h(B, A) sehingga melanggar (M3).</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa aksioma jarak</h3></summary>
-
+  <summary><h3>E. Hubungan d(x, A) dengan persekitaran dan bola</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan d(x, A) > 0 menjadi keberadaan bola terbuka yang bebas dari A.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa aksioma jarak secara tepat dalam rangkaian metrik dan jarak antarhimpunan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa aksioma jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan jika d(x, A) = r > 0, maka B(x, r) ∩ A = ∅.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa aksioma jarak dalam metrik dan jarak antarhimpunan</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Hubungan ε-ketetanggaan dari himpunan A; uji cepat apakah x terpisah dari A.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa aksioma jarak dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (latihan memeriksa aksioma jarak) diurai lebih dulu, sebab kekeliruan pada metrik dan jarak antarhimpunan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>d(x, A) = r > 0 ⇒ B(x, r) ∩ A = ∅.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa aksioma jarak bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa aksioma jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Andaikan ∃ a ∈ B(x, r) ∩ A; maka d(x, a) < r = d(x, A) = inf_{y ∈ A} d(x, y) (kontradiksi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metrik dan jarak antarhimpunan diambil kasus yang memuat latihan memeriksa aksioma jarak, lalu latihan memeriksa aksioma jarak dikerjakan mengikuti pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa aksioma jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa aksioma jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di R, x = 0 dan A = [2, 5] memberi d(0, A) = 2, sehingga B(0, 2) = (-2, 2) saling lepas dari [2, 5]. Latihan: periksa apakah B(x, r) ∩ A = ∅ berlaku untuk himpunan A = (2, 5) dan r = 2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam metrik dan jarak antarhimpunan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat komplemen himpunan tertutup secara penuh (Buku 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa aksioma jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan metrik dan jarak antarhimpunan dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menutup Bab 10 menuju tabel acuan Bab 11. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap B(x, r) ∩ A = ∅ gagal pada A = (2, 5) padahal bola terbuka tidak memuat titik 2.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa bola</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian metrik dan jarak antarhimpunan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa bola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam metrik dan jarak antarhimpunan</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa bola sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bola — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metrik dan jarak antarhimpunan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa bola diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa bola pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa bola dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada memeriksa bola, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa bola yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa bola dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam metrik dan jarak antarhimpunan. Ruang subbab sebelumnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa aksioma jarak" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal metrik dan jarak antarhimpunan untuk dipakai pada bab berikutnya, "Tabel contoh ruang metrik". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa bola sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel contoh ruang metrik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui kolom ruang; Kolom rumus jarak; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel contoh ruang metrik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menghimpun tabel acuan terverifikasi bagi metrik baku, bentuk bola, dan ekuivalensi topologis.</p>
   <details>
-  <summary><h3>A. Kolom ruang</h3></summary>
-
+  <summary><h3>A. Tabel metrik klasik pada R^n dan perbandingannya</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum rumus d_1, d_2, d_∞, dan d̄ beserta ketimpangan utamanya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom ruang secara tepat dalam rangkaian tabel contoh ruang metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom ruang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan rumus, rentang nilai, bentuk bola di R^2, dan luas bola satuan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom ruang dalam tabel contoh ruang metrik</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>d_1 (belah ketupat, luas 2); d_2 (lingkaran, luas π); d_∞ (persegi, luas 4); d̄ = min(d_2, 1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom ruang sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (kolom ruang) diurai lebih dulu, sebab kekeliruan pada tabel contoh ruang metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada R^2: d_∞ ≤ d_2 ≤ d_1 ≤ 2 d_∞; luas B_1 = 2 < B_2 = π < B_∞ = 4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom ruang diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom ruang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Cocokkan kasus uji (0, 0) dan (3, 4) untuk memverifikasi seluruh baris tabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom ruang dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada kolom ruang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom ruang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom ruang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: untuk (0, 0) dan (3, 4), berturut-turut d_1 = 7, d_2 = 5, d_∞ = 4, d̄ = 1. Latihan: tambahkan baris nilai untuk (0, 0) dan (0,6, 0,8).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel contoh ruang metrik. Ruang subbab berikutnya ("Kolom rumus jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencantumkan metrik hiperbolik atau Riemann.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom ruang meletakkan bekal bagi seluruh rangkaian tabel contoh ruang metrik. Ke depan, hasilnya diteruskan ke "Kolom rumus jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom ruang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom rumus jarak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom rumus jarak secara tepat dalam rangkaian tabel contoh ruang metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom rumus jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom rumus jarak dalam tabel contoh ruang metrik</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom rumus jarak dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — kolom rumus jarak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel contoh ruang metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom rumus jarak bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom rumus jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel contoh ruang metrik diambil kasus yang memuat kolom rumus jarak, lalu kolom rumus jarak dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom rumus jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom rumus jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel contoh ruang metrik. Ruang subbab sebelumnya ("Kolom ruang") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom ruang" sebagai bekal masuk; tanpa bekal itu, kolom rumus jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel contoh ruang metrik dengan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Rujukan cepat bagi Bab 3, 5, 8, dan 18. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kolom rumus jarak, kekeliruan khas pembaca adalah tertukar antara kolom rumus jarak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menukar rumus d_1 (jumlah nilai mutlak) dengan d_∞ (maksimum nilai mutlak).</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>B. Tabel metrik non-geometris (diskret, Hamming, dan fungsi)</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum rumus, sifat bola satuan, dan status ekuivalensi dari metrik non-standar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel contoh ruang metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan d_diskret, d_H, d_∞ di C[0, 1], d_1 di C[0, 1], dan d_∞ di ℓ^∞.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel contoh ruang metrik</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Kolom: himpunan X, rumus d, contoh B(x, r), apakah berasal dari norma, catatan khusus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel contoh ruang metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>d_diskret dan d_H bukan dari norma; d_∞ dan d_1 pada C[0, 1] keduanya berasal dari norma namun tak ekuivalen.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah himpunan X mempunyai struktur ruang vektor sebelum menilai status norma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel contoh ruang metrik diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada C[0, 1], f(t) = t dan g(t) = t^2 memberi d_∞ = 0,25 dan d_1 = 1/6. Latihan: lengkapi nilai metrik pada f(t) = 1 dan g(t) = t di [0, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel contoh ruang metrik. Ruang subbab sebelumnya ("Kolom rumus jarak") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memasukkan ruang L^p atau Sobolev.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom rumus jarak" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel contoh ruang metrik dengan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi Subbab 11.A. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira d_H pada {0, 1}^n berasal dari norma vektor atas R.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Tabel sifat bola terbuka, bola tertutup, dan sfera</h3></summary>
+  <p><strong>Catatan:</strong> Menyandingkan ketiga himpunan pada R, R^2, Z, dan ruang diskret.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel contoh ruang metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membandingkan B(x, 1), B̄(x, 1), S(x, 1), serta diam(B(x, 1)).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel contoh ruang metrik</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Di R^2 (d_2): S = lingkaran, diam = 2; di Z (d_2): B(0, 1) = {0}, S(0, 1) = {-1, 1}, B̄(0, 1) = {-1, 0, 1}; di diskret: diam(B(x, 1)) = 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel contoh ruang metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Perbedaan mencolok di r = 1: pada ruang diskret B(x, 1) = {x}, S(x, 1) = X \ {x}, B̄(x, 1) = X.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji langsung tiap kondisi < 1, = 1, dan ≤ 1 pada ruang masing-masing.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel contoh ruang metrik yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: di (Z, d_2), diam(B(0, 1)) = 0 tetapi diam(B̄(0, 1)) = 2. Latihan: isi baris serupa untuk r = 1,5 pada (Z, d_2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel contoh ruang metrik. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penutup topologis cl(B) secara rinci (Buku 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Rujukan langsung bagi Bab 6 dan Bab 14. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira B̄(0, 1) di (Z, d_2) hanya berisi {0}.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa bola</h3></summary>
-
+  <summary><h3>D. Tabel uji cepat kegagalan aksioma pada kandidat fungsi jarak</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan contoh fungsi populer yang gagal menjadi metrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian tabel contoh ruang metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa bola tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengidentifikasi aksioma pertama yang gagal pada (x - y)^2, |x_1 - y_1|, x - y, dan |x - y|/(1 + x + y).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam tabel contoh ruang metrik</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>(x - y)^2 gagal (M4); |x_1 - y_1| di R^2 gagal (M2); x - y gagal (M1)/(M3); max(|x - y| - 1, 0) gagal (M2) dan (M4).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa bola dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (memeriksa bola) diurai lebih dulu, sebab kekeliruan pada tabel contoh ruang metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satu contoh tandingan cukup untuk mendiskualifikasi kandidat dari status metrik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bola bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji secara berurutan (M2) → (M3) → (M4); catat contoh konkret pelanggaran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel contoh ruang metrik diambil kasus yang memuat memeriksa bola, lalu memeriksa bola dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: max(|x - y| - 1, 0) di R bernilai 0 untuk x = 0, y = 0,5 padahal 0 ≠ 0,5 (gagal M2!). Latihan: cari contoh tandingan pelanggaran (M4) pada d(x, y) = |x - y|^{2} di R.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel contoh ruang metrik. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas konstruksi perbaikan pseudometrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel contoh ruang metrik untuk dipakai pada bab berikutnya, "Kesalahan umum ruang metrik". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel contoh ruang metrik dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Acuan diagnosis bagi Bab 12 dan Bab 13. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis 'gagal (M4)' tanpa menyertakan tiga titik x, y, z konkret.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Tabel ekuivalensi topologis pasangan metrik</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum pasangan metrik yang menghasilkan topologi sama versus berbeda.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan (d_1, d_2, d_∞ di R^n), (d, min(d, 1)), (d_2, d_diskret di R), dan (d_1, d_∞ di C[0, 1]).</p>
+  <h4>Poin bahasan</h4>
+  <p>Ekuivalen: (d_1, d_2, d_∞ di R^n), (d, d̄), (d_2, d_diskret di Z); Tidak ekuivalen: (d_2, d_diskret di R), (d_1, d_∞ di C[0, 1]).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada Z, d_2 dan d_diskret sama-sama menginduksi topologi diskret P(Z)!</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah tiap bola di metrik pertama memuat bola di metrik kedua dan sebaliknya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di R, T_{d_2} ⊊ T_{d_diskret} (tidak ekuivalen karena {0} terbuka di diskret tapi tidak di d_2). Latihan: jelaskan mengapa di Z keduanya justru ekuivalen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ekuivalensi seragam atau bi-Lipschitz secara umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 menuju diagnosis kesalahan Bab 12. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira d_2 dan d_diskret tidak pernah ekuivalen pada himpunan tak hingga mana pun (gagal pada Z!).</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum ruang metrik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui menganggap setiap jarak memenuhi segitiga; Lupa syarat jarak nol hanya di titik sama; Salah menulis bola pada metrik diskret; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum ruang metrik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mendokumentasikan kekeliruan teknis dan konseptual paling sering saat mempelajari ruang metrik.</p>
   <details>
-  <summary><h3>A. Menganggap setiap jarak memenuhi segitiga</h3></summary>
-
+  <summary><h3>A. Salah menguji aksioma identitas (M2) dan simetri (M3)</h3></summary>
+  <p><strong>Catatan:</strong> Menyoroti kegagalan membuktikan dua arah pada (M2) dan asumsi tersembunyi pada (M3).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganggap setiap jarak memenuhi segitiga secara tepat dalam rangkaian kesalahan umum ruang metrik. Pada akhir subbab, pembaca sanggup membedakan menganggap setiap jarak memenuhi segitiga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum ruang metrik.</p>
-
+  <p>Mendeteksi bukti (M2) yang pincang serta contoh jarak berarah yang gagal (M3).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganggap setiap jarak memenuhi segitiga dalam kesalahan umum ruang metrik</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Arah d(x, y) = 0 ⇒ x = y sering terlewat pada d_1(f, g) = ∫ |f - g| dt; waktu tempuh satu arah melanggar (M3).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganggap setiap jarak memenuhi segitiga, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menganggap setiap jarak memenuhi segitiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum ruang metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>d(x, y) = 0 ⇔ x = y wajib dibuktikan ke kanan dan ke kiri.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganggap setiap jarak memenuhi segitiga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganggap setiap jarak memenuhi segitiga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Audit setiap bukti metrik: tandai dua baris terpisah untuk (⇒) dan (⇐) pada (M2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum ruang metrik yang memuat menganggap setiap jarak memenuhi segitiga: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada menganggap setiap jarak memenuhi segitiga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganggap setiap jarak memenuhi segitiga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganggap setiap jarak memenuhi segitiga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada fungsi f(t) = t^2 dan g(t) = t^2 + 1_{t=0} (tak kontinu), ∫ |f - g| dt = 0 meski f ≠ g. Latihan: periksa apakah d(x, y) = max(y - x, 0) di R memenuhi (M3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum ruang metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Lupa syarat jarak nol hanya di titik sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang quasi-metrik berarah.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menganggap setiap jarak memenuhi segitiga meletakkan bekal bagi seluruh rangkaian kesalahan umum ruang metrik. Ke depan, hasilnya diteruskan ke "Lupa syarat jarak nol hanya di titik sama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan Bab 2.A dan Bab 4.B. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengklaim 'jelas nol bila sama' sebagai bukti lengkap aksioma (M2).</p>
   </details>
-
   <details>
-  <summary><h3>B. Lupa syarat jarak nol hanya di titik sama</h3></summary>
-
+  <summary><h3>B. Menukar arah ketidaksamaan segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah pemakaian (M4) terbalik dalam pembuktian inklusi bola atau batas jarak.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa syarat jarak nol hanya di titik sama secara tepat dalam rangkaian kesalahan umum ruang metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai lupa syarat jarak nol hanya di titik sama — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengoreksi langkah salah d(x, z) ≥ d(x, y) + d(y, z) dan penggunaan akar √(a + b) ≤ √a + √b.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa syarat jarak nol hanya di titik sama dalam kesalahan umum ruang metrik</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Fakta sah: √(a + b) ≤ √a + √b untuk a, b ≥ 0 (subaditif); salah bila ditulis untuk a^2 + b^2 tanpa nilai mutlak.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa syarat jarak nol hanya di titik sama, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (lupa syarat jarak nol hanya di titik sama) diurai lebih dulu, sebab kekeliruan pada kesalahan umum ruang metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>d(x, z) ≤ d(x, y) + d(y, z); jangan pernah membalik tanda ≤ menjadi ≥.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa syarat jarak nol hanya di titik sama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa syarat jarak nol hanya di titik sama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Uji tanda ketimpangan dengan kasus khusus x = z (harus menghasilkan 0 ≤ 2d(x, y)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum ruang metrik yang memuat lupa syarat jarak nol hanya di titik sama: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada lupa syarat jarak nol hanya di titik sama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa syarat jarak nol hanya di titik sama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa syarat jarak nol hanya di titik sama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: untuk d*(x, y) = √d(x, y), ketidaksamaan segitiga sah karena √(a + b) ≤ √a + √b untuk a, b ≥ 0. Latihan: buktikan √(a + b) ≤ √a + √b dengan mengkuadratkan kedua ruas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum ruang metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganggap setiap jarak memenuhi segitiga") dan subbab berikutnya ("Salah menulis bola pada metrik diskret") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ketidaksamaan Minkowski umum untuk p > 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganggap setiap jarak memenuhi segitiga" sebagai bekal masuk; tanpa bekal itu, lupa syarat jarak nol hanya di titik sama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menulis bola pada metrik diskret", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menguatkan Bab 2.B dan Bab 2.F. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap fungsi naik f dengan f(0) = 0 otomatis menjaga aksioma (M4) (gagal pada f(t) = t^2!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah menulis bola pada metrik diskret</h3></summary>
-
+  <summary><h3>C. Mengira penutup bola terbuka selalu sama dengan bola tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar bias geometri Euclid di ruang metrik diskret dan subruang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menulis bola pada metrik diskret secara tepat dalam rangkaian kesalahan umum ruang metrik. Pada akhir subbab, pembaca sanggup membedakan salah menulis bola pada metrik diskret dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum ruang metrik.</p>
-
+  <p>Menunjukkan contoh tandingan B(x, 1) = {x} tetapi B̄(x, 1) = X di ruang diskret.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menulis bola pada metrik diskret dalam kesalahan umum ruang metrik</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Perbedaan definisi '< r' versus '≤ r'; sifat bola pada ruang diskret dan (Z, d_2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah menulis bola pada metrik diskret dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — salah menulis bola pada metrik diskret — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum ruang metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada ruang diskret beranggota ≥ 2: B(x, 1) = {x} ≠ B̄(x, 1) = X.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah menulis bola pada metrik diskret bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah menulis bola pada metrik diskret dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji selalu klaim 'penutup bola = bola tertutup' di ruang metrik diskret sebelum menerimanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum ruang metrik diambil kasus yang memuat salah menulis bola pada metrik diskret, lalu salah menulis bola pada metrik diskret dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah menulis bola pada metrik diskret dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah menulis bola pada metrik diskret harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di (Z, d_2), bola terbuka B(0, 1) = {0} hanya memiliki satu titik sehingga tidak menyentuh -1 dan 1 di B̄(0, 1) = {-1, 0, 1}. Latihan: cek apakah S(0, 1) bisa dicapai dari B(0, 1) di (Z, d_2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum ruang metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa syarat jarak nol hanya di titik sama") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas definisi lengkap penutup topologis (Buku 02).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa syarat jarak nol hanya di titik sama" sebagai bekal masuk; tanpa bekal itu, salah menulis bola pada metrik diskret kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum ruang metrik dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguatkan Bab 6.B. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin rumus cl(B(x, r)) = B̄(x, r) dari R^n ke sembarang ruang metrik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Menyamakan ε seragam dengan ε bergantung titik</h3></summary>
+  <p><strong>Catatan:</strong> Memperjelas kuantifier pada definisi himpunan terbuka dan irisan tak hingga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum ruang metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan ∀ x ∈ U, ∃ ε_x > 0 (benar) dari ∃ ε > 0, ∀ x ∈ U (salah, terlalu kuat).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum ruang metrik</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Untuk U = (0, 1), ε bergantung pada jarak x ke tepi; untuk irisan tak hingga ⋂ (-1/n, 1/n), tak ada ε_0 > 0 yang muat di semuanya.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum ruang metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>U terbuka ⇔ ∀ x ∈ U, ∃ ε > 0, B(x, ε) ⊆ U.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Tulis secara eksplisit rumus ε sebagai fungsi dari x (misalnya ε(x) = min(x, 1 - x)).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum ruang metrik diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: jika kita memaksa ε konstan pada U = (0, 1), tak ada satu pun ε > 0 yang bekerja untuk x = ε/2! Latihan: tulis rumus ε(x) untuk membuktikan daerah {(x, y) : x^2 + y^2 < 4} terbuka di (R^2, d_2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum ruang metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah menulis bola pada metrik diskret") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kekontinuan seragam (Buku 03).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menulis bola pada metrik diskret" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum ruang metrik dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguatkan Bab 8.A dan Bab 9.D. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap himpunan terbuka tak terbatas seperti (0, ∞) gagal terbuka karena ε tak seragam.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Mengira topologi sama berarti semua sifat metrik ikut sama</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga batas pembedaan antara sifat topologis dan sifat metrik murni.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum ruang metrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menunjukkan bahwa keterbatasan (boundedness) tidak terpelihara meski topologi T_d = T_{d̄} sama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum ruang metrik</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>d(x, y) = |x - y| (R tak terbatas) versus d̄(x, y) = min(|x - y|, 1) (R terbatas), namun T_d = T_{d̄}.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum ruang metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Sifat keterbatasan dan diam(X) < ∞ adalah sifat metrik, bukan sifat topologis.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Tanyakan apakah suatu sifat masih sama bila d diganti d̄ = min(d, 1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: diam(R) = ∞ di d_2 tetapi diam(R) = 1 di d̄, walaupun keduanya memiliki himpunan terbuka yang identik. Latihan: periksa apakah sifat Hausdorff terpelihara saat d diganti d̄.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum ruang metrik. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kelengkapan Cauchy secara detail (Buku 05).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum ruang metrik untuk dipakai pada bab berikutnya, "Latihan aksioma metrik". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 12 menuju latihan Bab 13–14. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut 'ruang terbatas' sebagai invarian topologis.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan aksioma metrik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui soal metrik sah; Soal metrik tak sah; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan aksioma metrik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyediakan paket latihan bertahap untuk menguji apakah kandidat fungsi jarak merupakan metrik.</p>
   <details>
-  <summary><h3>A. Soal metrik sah</h3></summary>
-
+  <summary><h3>A. Latihan menguji metrik dasar pada R dan R^2</h3></summary>
+  <p><strong>Catatan:</strong> Mengasah ketelitian pembuktian (M1)–(M4) pada fungsi aljabar sederhana.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal metrik sah secara tepat dalam rangkaian latihan aksioma metrik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal metrik sah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguji apakah d_a(x, y) = |x^3 - y^3|, d_b(x, y) = |x - y|^{1/2}, dan d_c(x, y) = |x_1 - y_1| + 2|x_2 - y_2| adalah metrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal metrik sah dalam latihan aksioma metrik</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sifat injektif x ↦ x^3 untuk (M2); sifat subaditif √(a + b) ≤ √a + √b untuk (M4); bobot positif pada d_1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal metrik sah sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — soal metrik sah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan aksioma metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Ketiga fungsi di atas adalah metrik valid pada domain masing-masing.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal metrik sah diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal metrik sah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Verifikasi keempat aksioma; gunakan f(x) = x^3 injektif untuk d_a dan pembobotan koordinat untuk d_c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal metrik sah dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada soal metrik sah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal metrik sah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal metrik sah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada d_a(x, y) = |x^3 - y^3|, d_a(x, y) = 0 ⇔ x^3 = y^3 ⇔ x = y (karena fungsi kubik injektif di R). Latihan: buktikan d_b(x, y) = |x - y|^{1/2} memenuhi ketidaksamaan segitiga.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan aksioma metrik. Ruang subbab berikutnya ("Soal metrik tak sah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas metrik Riemannian.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal metrik sah meletakkan bekal bagi seluruh rangkaian latihan aksioma metrik. Ke depan, hasilnya diteruskan ke "Soal metrik tak sah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal metrik sah sebagai bahan mentahnya.</p>
-
+  <p>Melatih Bab 2.A–2.D. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira d(x, y) = |x^2 - y^2| juga metrik di R (gagal (M2) karena d(1, -1) = 0!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal metrik tak sah</h3></summary>
-
+  <summary><h3>B. Latihan menolak kandidat fungsi yang gagal menjadi metrik</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pencarian contoh tandingan cepat dan rapi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal metrik tak sah secara tepat dalam rangkaian latihan aksioma metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal metrik tak sah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menemukan aksioma pertama yang gagal pada d_1(x, y) = (x - y)^2, d_2(x, y) = |x^2 - y^2|, dan d_3(x, y) = sin|x - y|.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal metrik tak sah dalam latihan aksioma metrik</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Contoh tandingan eksplisit (x, y) atau (x, y, z) dengan hitungan kedua ruas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal metrik tak sah, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — soal metrik tak sah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan aksioma metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>d_1 gagal (M4); d_2 gagal (M2); d_3 gagal (M1) (negatif saat |x - y| = 3π/2) dan (M2) (nol saat |x - y| = π).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal metrik tak sah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal metrik tak sah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pilih nilai sederhana seperti (0, 1, 2), (1, -1), atau (0, π) untuk menguji aksioma secara langsung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan aksioma metrik yang memuat soal metrik tak sah: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada soal metrik tak sah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal metrik tak sah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal metrik tak sah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: pada d_2(x, y) = |x^2 - y^2|, d_2(1, -1) = |1 - 1| = 0 padahal 1 ≠ -1 ⇒ gagal (M2). Latihan: berikan contoh tandingan (x, y, z) yang membuktikan d_1(x, y) = (x - y)^2 gagal (M4).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan aksioma metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal metrik sah") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas metode modifikasi agar fungsi tersebut menjadi metrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal metrik sah" sebagai bekal masuk; tanpa bekal itu, soal metrik tak sah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melatih Bab 2.E dan Bab 11.D. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menolak suatu kandidat hanya dengan menyatakan 'tampak tidak linier'.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan menguji metrik terbatas d/(1 + d) dan min(d, c)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkuat penguasaan transformasi metrik naik dan subaditif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan aksioma metrik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membuktikan bahwa jika d metrik dan c > 0, maka d_c(x, y) = min(d(x, y), c) dan d*(x, y) = d(x, y)/(1 + d(x, y)) adalah metrik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan aksioma metrik</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>Uji sifat monoton f(t) = t/(1 + t) dan f(a + b) ≤ f(a) + f(b) untuk a, b ≥ 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan aksioma metrik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk a, b ≥ 0: (a + b)/(1 + a + b) = a/(1 + a + b) + b/(1 + a + b) ≤ a/(1 + a) + b/(1 + b).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pecah pembilang a + b lalu kecilkan penyebut masing-masing suku sehingga nilai pecahan naik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: untuk d(x, y) = 2 dan d(y, z) = 3, d*(x, z) ≤ 5/6 = 0,833 ≤ 2/3 + 3/4 = 1,417. Latihan: selesaikan pembuktian pemisahan kasus untuk d_c(x, y) = min(d(x, y), 5).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan aksioma metrik. Ruang subbab sebelumnya ("Soal metrik tak sah") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas teorema umum fungsi concave pada metrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal metrik tak sah" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <p>Melatih Bab 2.F. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menyederhanakan (a + b)/(1 + a + b) menjadi a/(1 + a) + b/(1 + b) sebagai kesamaan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan metrik pada ruang fungsi dan barisan</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan penguasaan aksioma pada domain tak hingga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan aksioma metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung d_∞ dan d_1 pada C[0, 1] untuk pasangan polinomial dan menguji d_w(x, y) = ∑_{n=1}^∞ 2^{-n} |x_n - y_n| pada ℓ^∞.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan aksioma metrik</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Konvergensi deret geometri ∑ 2^{-n} = 1; perhitungan integral dan titik kritis fungsi selisih.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan aksioma metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk f(t) = 1 dan g(t) = t pada [0, 1]: d_∞(f, g) = 1 dan d_1(f, g) = 1/2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung titik kritis |f(t) - g(t)| pada [a, b] beserta kedua titik ujung a, b; untuk d_1, pecah integral bila kurva berpotongan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada C[0, 1], f(t) = t dan g(t) = 1 - t berpotongan di t = 1/2, sehingga d_1 = ∫_0^{1/2} (1 - 2t) dt + ∫_{1/2}^1 (2t - 1) dt = 1/4 + 1/4 = 1/2. Latihan: hitung d_∞ dan d_1 untuk f(t) = t^2 dan g(t) = t^3 pada [0, 1].</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan aksioma metrik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ruang ℓ^2 atau konvergensi deret L^2.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa aksioma jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <p>Melatih Bab 4.A–4.D. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memecah integral di titik potong kurva saat menghitung ∫_0^1 |f(t) - g(t)| dt.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa aksioma jarak</h3></summary>
-
+  <summary><h3>E. Latihan metrik diskret dan Hamming</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketangkasan berhitung dan pembuktian di ruang diskret hingga.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa aksioma jarak secara tepat dalam rangkaian latihan aksioma metrik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa aksioma jarak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung matriks jarak Hamming antar 4 kata biner panjang 4 serta memverifikasi (M4).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa aksioma jarak dalam latihan aksioma metrik</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Pencacahan beda bit per posisi; pemeriksaan d_H(s, u) ≤ d_H(s, t) + d_H(t, u).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa aksioma jarak dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — latihan memeriksa aksioma jarak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan aksioma metrik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Misal s = "0000", t = "0011", u = "1111" ⇒ d_H(s, t) = 2, d_H(t, u) = 2, d_H(s, u) = 4.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa aksioma jarak bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa aksioma jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan bit demi bit dari kiri ke kanan; catat jumlah indeks berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan aksioma metrik diambil kasus yang memuat latihan memeriksa aksioma jarak, lalu latihan memeriksa aksioma jarak dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa aksioma jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa aksioma jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk s = "0000", t = "0011", u = "1111", ketidaksamaan segitiga tercapai sebagai kesamaan 4 = 2 + 2. Latihan: susun tabel jarak Hamming untuk {"000", "101", "110", "011"}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan aksioma metrik. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas jarak Levenshtein (panjang string berbeda).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa aksioma jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan aksioma metrik dengan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melatih Bab 3.C–3.D. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jumlah 1 pada string sama dengan jarak Hamming antar dua string sembarang.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa bola</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian latihan aksioma metrik. Pada akhir subbab, pembaca sanggup membedakan memeriksa bola dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan aksioma metrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam latihan aksioma metrik</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa bola dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (memeriksa bola) diurai lebih dulu, sebab kekeliruan pada latihan aksioma metrik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bola bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan aksioma metrik diambil kasus yang memuat memeriksa bola, lalu memeriksa bola dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan aksioma metrik. Ruang subbab sebelumnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa aksioma jarak" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan aksioma metrik untuk dipakai pada bab berikutnya, "Latihan bola dan persekitaran". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan aksioma metrik dengan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan bola dan persekitaran</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui soal garis bilangan; Soal bidang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan bola dan persekitaran sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih menggambar, menentukan inklusi, dan menghitung jari-jari δ pada bola dan persekitaran.</p>
   <details>
-  <summary><h3>A. Soal garis bilangan</h3></summary>
-
+  <summary><h3>A. Latihan menggambar bola B_1, B_2, dan B_∞ di R^2</h3></summary>
+  <p><strong>Catatan:</strong> Memperkuat intuisi visual perbedaan ketiga bola di sekitar titik pusat bukan nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal garis bilangan secara tepat dalam rangkaian latihan bola dan persekitaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal garis bilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengidentifikasi titik sudut dan sumbu bagi B_1((1, 2), 2), B_2((1, 2), 2), dan B_∞((1, 2), 2).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal garis bilangan dalam latihan bola dan persekitaran</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Translasi titik asal ke pusat (1, 2); uji keanggotaan titik-titik uji (2, 3), (3, 2), (2,5, 3,5).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal garis bilangan sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — soal garis bilangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan bola dan persekitaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>B_∞((1, 2), 2) = (-1, 3) × (0, 4); sudut B_1((1, 2), 2) di (3, 2), (-1, 2), (1, 4), (1, 0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal garis bilangan diringkas oleh pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal garis bilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Substitusikan koordinat titik uji ke rumus metrik masing-masing dan bandingkan ketat terhadap 2.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal garis bilangan dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada soal garis bilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal garis bilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal garis bilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: titik (2, 3) berjarak d_1 = 2 (di batas, tidak masuk B_1), d_2 = √2 < 2 (masuk B_2), d_∞ = 1 < 2 (masuk B_∞). Latihan: uji keanggotaan titik (2,5, 3,5) terhadap ketiga bola tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan bola dan persekitaran. Ruang subbab berikutnya ("Soal bidang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas penggambaran bola di R^3 secara perspektif.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal garis bilangan meletakkan bekal bagi seluruh rangkaian latihan bola dan persekitaran. Ke depan, hasilnya diteruskan ke "Soal bidang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal garis bilangan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal bidang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bidang secara tepat dalam rangkaian latihan bola dan persekitaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal bidang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bidang dalam latihan bola dan persekitaran</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal bidang dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (soal bidang) diurai lebih dulu, sebab kekeliruan pada latihan bola dan persekitaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal bidang bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal bidang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan bola dan persekitaran diambil kasus yang memuat soal bidang, lalu soal bidang dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal bidang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal bidang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan bola dan persekitaran. Ruang subbab sebelumnya ("Soal garis bilangan") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal garis bilangan" sebagai bekal masuk; tanpa bekal itu, soal bidang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan bola dan persekitaran dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan bola dan persekitaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan bola dan persekitaran</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan bola dan persekitaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan bola dan persekitaran diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan bola dan persekitaran. Ruang subbab sebelumnya ("Soal bidang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bidang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan bola dan persekitaran dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan bola dan persekitaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan bola dan persekitaran</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan bola dan persekitaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan bola dan persekitaran yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan bola dan persekitaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa bola</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian latihan bola dan persekitaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa bola tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam latihan bola dan persekitaran</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa bola sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (memeriksa bola) diurai lebih dulu, sebab kekeliruan pada latihan bola dan persekitaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa bola diringkas oleh pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa bola pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa bola dari awal sampai akhir: rumusan soal, penerapan pakem homologi singular rantai-batas-siklus dan karakteristik Euler pada memeriksa bola, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa bola yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa bola dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan bola dan persekitaran. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan bola dan persekitaran untuk dipakai pada bab berikutnya, "Soal cerita jarak pada jaringan kota". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa bola sebagai bahan mentahnya.</p>
-
+  <p>Melatih Bab 5.B. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa bola rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan bola dan persekitaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan titik di batas tepat r = 2 ke dalam bola terbuka.</p>
   </details>
-
+  <details>
+  <summary><h3>B. Latihan mencari δ untuk bola kecil di dalam bola besar</h3></summary>
+  <p><strong>Catatan:</strong> Melatih keterampilan memilih jari-jari pengaman δ dalam pembuktian keterbukaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan nilai δ > 0 terbesar agar B(y, δ) ⊆ B(x, r) pada beberapa titik y.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemakaian rumus δ = r - d(x, y) pada d_1, d_2, dan d_∞.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada R^2 dengan d_1: x = (0, 0), r = 4, y = (1, 1) ⇒ d_1(x, y) = 2 ⇒ δ = 2.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung d(x, y) dulu; kurangkan dari r; periksa dengan mengambil satu titik batas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada B_2((0, 0), 5) dan y = (3, 4)... perhatikan y berjarak tepat 5 sehingga y ∉ B_2((0, 0), 5)! Baru untuk y = (3, 0) diperoleh δ = 5 - 3 = 2. Latihan: tentukan δ bagi y = (1, -2) di dalam B_∞((0, 0), 3).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas konstruksi bola bersarang tak hingga.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih Bab 5.E dan Bab 8.A. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memastikan y ∈ B(x, r) sebelum menghitung r - d(x, y).</p>
+  </details>
+  <details>
+  <summary><h3>C. Latihan bola tertutup, sfera, dan diameter di ruang diskret serta Z</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketelitian dalam menghadapi ruang metrik non-Euclid.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung B(x, r), B̄(x, r), S(x, r), dan diam(B) pada (Z, d_2) dan ruang diskret.</p>
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan r = 0,5, r = 1, dan r = 2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di (Z, d_2): B(0, 2) = {-1, 0, 1}, S(0, 2) = {-2, 2}, B̄(0, 2) = {-2, -1, 0, 1, 2}.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Daftar seluruh elemen himpunan secara eksplisit lalu hitung jarak terjauh antar dua elemennya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di (Z, d_2), diam(B(0, 2)) = d(-1, 1) = 2 < 2r = 4, sedangkan diam(B̄(0, 2)) = d(-2, 2) = 4. Latihan: lakukan perhitungan sama untuk r = 1,5 pada (Z, d_2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sifat kompak dari bola tertutup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih Bab 6.A–6.E. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis diam(B(0, 2)) = 4 di (Z, d_2) dengan menyalin rumus R.</p>
+  </details>
+  <details>
+  <summary><h3>D. Latihan menguji persekitaran dan memisahkan titik (Hausdorff)</h3></summary>
+  <p><strong>Catatan:</strong> Mempraktikkan definisi N(x) dan pemisahan dua bola saling lepas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji apakah himpunan yang diberikan adalah persekitaran dari x, serta memilih r pemisah untuk pasangan titik x ≠ y.</p>
+  <h4>Poin bahasan</h4>
+  <p>Konstruksi ε > 0 agar B(x, ε) ⊆ N; pemilihan r = d(x, y)/2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk x = (1, 1) dan y = (4, 5) di (R^2, d_2): d_2 = 5 ⇒ r = 2,5.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tentukan jarak x ke batas luar N untuk ε; untuk Hausdorff, bagi jarak x ke y dengan 2.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di R^2, setengah bidang tertutup {(x, y) : x ≥ 0} adalah persekitaran (1, 0) (pilih ε = 1), tetapi bukan persekitaran (0, 0). Latihan: pisahkan x = (1, 1) dan y = (4, 5) memakai bola d_1 yang disjoin.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas aksioma separasi T_3 atau T_4.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih Bab 7.A–7.C. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih ε negatif atau nol saat mengklaim suatu himpunan adalah persekitaran titik tepi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan inklusi bola silang antara d_1, d_2, dan d_∞ di R^2</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan penguasaan pembuktian ekuivalensi topologis melalui saling muat bola.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan jari-jari δ terbesar agar B_a(0, δ) ⊆ B_b(0, 1) untuk seluruh 6 pasangan berbeda dari {d_1, d_2, d_∞}.</p>
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan konstanta 1, 1/√2, 1/2, √2, dan 2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>B_2(0, 1/√2) ⊆ B_∞(0, 1/√2) ⊆ B_1(0, 1); B_∞(0, 1/√2) ⊆ B_2(0, 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan ketimpangan d_∞ ≤ d_2 ≤ d_1 ≤ 2 d_∞ dan d_2 ≤ √2 d_∞ untuk menurunkan δ langsung.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karena d_2(0, p) ≤ √2 d_∞(0, p), maka untuk p ∈ B_∞(0, 1/√2) berlaku d_2(0, p) < √2 · (1/√2) = 1 ⇒ B_∞(0, 1/√2) ⊆ B_2(0, 1). Latihan: cari δ terbesar agar B_1(0, δ) ⊆ B_∞(0, 1) dan B_2(0, δ) ⊆ B_1(0, 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kasus dimensi umum n ≥ 3 secara panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melatih Bab 7.E dan Bab 8.D. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jari-jari δ terbesar untuk B_∞ ⊆ B_1 adalah 1 (seharusnya 1/2).</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita jarak pada jaringan kota</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui membaca data; Menyusun metrik; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jarak pada jaringan kota sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep metrik pada pemodelan tata kota grid, layanan darurat, dan rute jaringan.</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Pemilihan rute ambulans pada jaringan jalan grid</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa metrik d_1 lebih realistis daripada d_2 untuk kota berblok persegi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita jarak pada jaringan kota. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membandingkan jarak lurus dan jarak jalan raya antara rumah sakit dan lokasi darurat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita jarak pada jaringan kota</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Koordinat blok (x, y); rute memutar sama panjangnya di d_1; ketidakunikan lintasan terpendek di metrik Manhattan.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak pada jaringan kota. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Antara (0, 0) dan (3, 4), panjang d_1 = 7 blok dicapai oleh banyak rute berbeda (C(7, 3) = 35 rute monoton).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung selisih horizontal dan vertikal; jumlahkan keduanya untuk jarak blok tempuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jarak pada jaringan kota diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem homologi singular rantai-batas-siklus dan karakteristik Euler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: ambulans dari (1, 2) ke (5, 7) menempuh |5 - 1| + |7 - 2| = 9 blok, bukan √(16 + 25) ≈ 6,40. Latihan: hitung banyak rute monoton terpendek antara (0, 0) dan (2, 3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak pada jaringan kota dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun metrik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas pengaruh kemacetan atau lampu lalu lintas satu arah (yang merusak simetri).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita jarak pada jaringan kota. Ke depan, hasilnya diteruskan ke "Menyusun metrik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan soal cerita jarak pada jaringan kota dengan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun metrik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun metrik secara tepat dalam rangkaian soal cerita jarak pada jaringan kota. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun metrik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun metrik dalam soal cerita jarak pada jaringan kota</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun metrik, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — menyusun metrik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak pada jaringan kota. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun metrik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun metrik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak pada jaringan kota yang memuat menyusun metrik: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada menyusun metrik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun metrik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun metrik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jarak pada jaringan kota. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun metrik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghidupkan Bab 3.B dalam konteks spasial nyata. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun metrik ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan jarak garis lurus untuk menghitung waktu tempuh mobil di jaringan blok.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
+  <summary><h3>B. Area jangkauan 5 menit: belah ketupat versus lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Menafsirkan bola terbuka B_1(pos, R) sebagai zona layanan maksimum R blok.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita jarak pada jaringan kota. Pada akhir subbab, pembaca sanggup membedakan menghitung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jarak pada jaringan kota.</p>
-
+  <p>Membandingkan luas area cakupan pos pemadam berdasarkan d_1 (2R^2) versus taksiran naif d_2 (πR^2).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam soal cerita jarak pada jaringan kota</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Rasio cakupan luas 2R^2 / (πR^2) = 2/π ≈ 63,7%; titik pojok yang tak terjangkau meski tampak dekat secara garis lurus.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Topologi — terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada soal cerita jarak pada jaringan kota umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Luas B_1(p, R) = 2R^2; luas B_2(p, R) = πR^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Substitusikan R ke rumus luas kedua bola; hitung selisih persentase titik yang 'salah dikira terjangkau'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jarak pada jaringan kota diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: untuk R = 5 blok, model lingkaran memperkirakan luas ≈ 78,5 blok^2, padahal jangkauan nyata grid hanya 2(25) = 50 blok^2! Latihan: uji apakah titik (3, 3) terjangkau dalam R = 5 blok dari (0, 0).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak pada jaringan kota dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun metrik") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas optimasi lokasi fasilitas multi-pos (operations research).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun metrik" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan soal cerita jarak pada jaringan kota dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi langsung geometri bola Bab 5.B. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan peta lingkaran radius R untuk menentukan cakupan layanan di kota grid.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Pergerakan drone pengantar dan metrik Chebyshev d_∞</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan kendaraan yang dapat bergerak diagonal dan lurus dengan kecepatan sumbu independen.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jarak pada jaringan kota. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan kapan d_∞(x, y) = max(|Δx|, |Δy|) tepat memodelkan waktu tempuh.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jarak pada jaringan kota</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Dua motor sumbu-x dan sumbu-y independen (seperti plotter CNC atau mesin cetak 2D); waktu tempuh ditentukan sumbu yang paling jauh.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak pada jaringan kota. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika kedua sumbu bergerak bersamaan berkecepatan 1 satuan/detik, waktu dari p ke q tepat d_∞(p, q).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Hitung |x_2 - x_1| dan |y_2 - y_1|; ambil nilai maksimumnya sebagai waktu tempuh minimum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jarak pada jaringan kota diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem homologi singular rantai-batas-siklus dan karakteristik Euler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: kepala cetak bergerak dari (1, 1) ke (6, 3) membutuhkan max(5, 2) = 5 detik, bukan 7 detik (d_1) atau √29 ≈ 5,39 detik (d_2). Latihan: hitung waktu tempuh dari (2, 7) ke (5, 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak pada jaringan kota dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas akselerasi dan inersia fisik mesin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan soal cerita jarak pada jaringan kota dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperjelas makna fisik metrik d_∞ dari Bab 3.B. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira pergerakan diagonal bebas selalu menempuh jarak Euclid.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Jarak terpendek pada graf tak berarah berbobot positif</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan perluasan alami jarak grid ke jaringan jalan sembarang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita jarak pada jaringan kota. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memverifikasi bahwa jarak graf terhubung tak berarah berbobot positif memenuhi (M1)–(M4).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita jarak pada jaringan kota</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>d_G(u, v) = bobot minimum semua lintasan dari u ke v; peran syarat tak berarah bagi (M3) dan bobot > 0 bagi (M2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jarak pada jaringan kota, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Graf terhubung G = (V, E) dengan w(e) > 0 mendefinisikan ruang metrik (V, d_G).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Untuk (M4): sambungkan lintasan terpendek u → v dengan v → w untuk mendapat suatu lintasan u → w; jarak minimum u → w pasti ≤ bobot gabungan tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak pada jaringan kota yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jalan satu arah (graf berarah) melanggar simetri d(u, v) = d(v, u) sehingga bukan metrik. Latihan: hitung matriks jarak pada graf segitiga berbobot sisi 2, 3, 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak pada jaringan kota dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas algoritma Dijkstra atau Floyd–Warshall (cabang Ilmu Komputer).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jarak pada jaringan kota untuk dipakai pada bab berikutnya, "Menaksir bentuk bola". Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menghubungkan Bab 2.D (ketidaksamaan rantai) ke teori graf. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan bobot sisi nol atau negatif lalu menganggap d_G masih memenuhi (M1) dan (M2).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Merancang masalah pemodelan jarak untuk kota hibrida</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembaca menentukan fungsi metrik paling tepat untuk situasi campuran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merancang satu soal cerita membandingkan dua moda transportasi (mobil grid vs drone d_∞) beserta verifikasi metriknya.</p>
+  <h4>Poin bahasan</h4>
+  <p>Pemilihan moda; perbandingan d_1 versus d_∞; penentuan kapan dua titik sama-sama terjangkau.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Irisan dua zona jangkauan B_1(pos, R) ∩ B_∞(pos, R) = B_1(pos, R) karena B_1 ⊆ B_∞.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis parameter pos dan batas R; bandingkan daerah jangkauan kedua moda memakai inklusi bola.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila batas sama-sama R = 4 satuan, setiap titik yang terjangkau ambulans grid pasti juga terjangkau plotter/drone sumbu independen. Latihan: rancang soal serupa dengan batas waktu berbeda (R_1 = 6, R_∞ = 4).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyertakan data lalu lintas dunia nyata.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 15 sebagai sintesis aplikatif. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan d_1 dan d_∞ tanpa menyamakan satuan waktu atau jarak.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir bentuk bola</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir bentuk bola sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membangun intuisi geometris untuk memperkirakan bentuk, luas, dan perbandingan ukuran bola di berbagai metrik.</p>
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Pola bola L_p di R^2 untuk p = 1, 2, 4, hingga ∞</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri perubahan mulus dari belah ketupat (p = 1) menuju lingkaran (p = 2) hingga persegi (p = ∞).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir bentuk bola. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pembanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan secara visual bagaimana bola |x|^p + |y|^p < 1 'menggembung' ke arah sudut (±1, ±1) saat p membesar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir bentuk bola</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Empat titik sumbu (±1, 0), (0, ±1) selalu tetap; nilai di diagonal x = y bergerak dari 1/2 (p = 1) ke 1/√2 (p = 2) ke 2^{-1/p} → 1 (p → ∞).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada menaksir bentuk bola umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk p ≥ 1: d_p((0, 0), (t, t)) = 2^{1/p} |t| = 1 ⇔ |t| = 2^{-1/p}.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Substitusikan (t, t) ke |x|^p + |y|^p = 1; hitung |t| = 2^{-1/p} untuk p = 1, 2, 4, 10, ∞.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir bentuk bola diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di diagonal pertama, batas bola bergerak dari 0,5 (p = 1), 0,707 (p = 2), 0,841 (p = 4), hingga mendekati 1 (p = ∞). Latihan: hitung nilai t untuk p = 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir bentuk bola. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat tak cembung bola L_p untuk 0 < p < 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir bentuk bola. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir bentuk bola dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir bentuk bola. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir bentuk bola</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir bentuk bola umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir bentuk bola diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir bentuk bola dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir bentuk bola dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir bentuk bola. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir bentuk bola</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir bentuk bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir bentuk bola yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir bentuk bola dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir bentuk bola. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir bentuk bola</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir bentuk bola, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir bentuk bola dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa aksioma jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Memperluas visualisasi Bab 5.B secara kontinu. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir bentuk bola. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira bola p = 1 dan p = 2 memiliki perpotongan hanya di dua titik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan memeriksa aksioma jarak</h3></summary>
-
+  <summary><h3>B. Menaksir efek translasi dan penskalaan pada bola</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perilaku homogenitas pada metrik dari norma versus metrik non-norma.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa aksioma jarak secara tepat dalam rangkaian menaksir bentuk bola. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa aksioma jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan luas bola B(x, kr) terhadap k^2 · luas(B(x, r)) pada d_2 vs d̄ = min(d_2, 1).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa aksioma jarak dalam menaksir bentuk bola</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Pada metrik dari norma di R^2, luas berskala k^2; pada d̄ = min(d_2, 1), bola berjari-jari r > 1 tiba-tiba melompat menjadi seluruh R^2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa aksioma jarak dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — latihan memeriksa aksioma jarak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir bentuk bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada R^2: luas(B_2(x, kr)) = k^2 π r^2; pada d̄: B̄(x, 1,1) = R^2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa aksioma jarak bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa aksioma jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Uji apakah d(kx, ky) = |k| d(x, y) berlaku; bila ya, bentuk bola hanya diperbesar atau digeser.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir bentuk bola diambil kasus yang memuat latihan memeriksa aksioma jarak, lalu latihan memeriksa aksioma jarak dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa aksioma jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa aksioma jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: pada metrik terbatas d̄ = min(d_2, 1), bola B(0, 0,5) berluas 0,25π, namun B(0, 1,01) meluap menjadi tak hingga. Latihan: cek bentuk bola B_d(0, r) untuk d(x, y) = |x_1 - y_1| + 2|x_2 - y_2|.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir bentuk bola. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas ukuran volume bola n-dimensi dengan fungsi Gamma.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa aksioma jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir bentuk bola dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 1.D dan Bab 2.F ke intuisi skala. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bentuk bola selalu serupa (similar) saat r diperbesar pada setiap ruang metrik.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa bola</h3></summary>
-
+  <summary><h3>C. Menaksir volume dan sudut bola di dimensi tinggi n</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan fenomena tak terduga saat membandingkan B_2(0, 1) terhadap kubus B_∞(0, 1) di R^n.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian menaksir bentuk bola. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa bola — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menjelaskan mengapa rasio panjang diagonal √n membuat kubus B_∞(0, 1) jauh melampaui bola B_2(0, 1) saat n besar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam menaksir bentuk bola</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Titik sudut kubus (1, 1, ..., 1) berjarak Euclid √n dari titik asal; untuk n = 100, jarak sudut = 10 kali jari-jari bola!</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa bola dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — memeriksa bola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir bentuk bola. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Di R^n: d_2(0, (1, ..., 1)) = √n, sedangkan d_∞(0, (1, ..., 1)) = 1.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bola bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Bandingkan jarak titik sudut (1, ..., 1) terhadap jari-jari bola satuan 1 pada tiap dimensi n = 2, 4, 9, 100.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir bentuk bola diambil kasus yang memuat memeriksa bola, lalu memeriksa bola dikerjakan mengikuti pakem Banach kontraksi titik tetap dan Baire kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: di R^4, titik sudut (1, 1, 1, 1) berjarak d_2 = 2 (dua kali lipat jari-jari bola satuan); di R^100 jaraknya 10. Latihan: hitung perbandingan d_1 / d_∞ untuk titik sudut (1, ..., 1) di R^n.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir bentuk bola dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa aksioma jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menurunkan rumus tepat volume bola satuan ω_n.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa aksioma jarak" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir bentuk bola untuk dipakai pada bab berikutnya, "Metrik dan topologi". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir bentuk bola dengan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memperkuat kewaspadaan terhadap intuisi 2D/3D (persiapan analisis dimensi tinggi). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira B_2(0, 1) tetap mengisi sebagian besar volume kubus B_∞(0, 1) di dimensi tinggi.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Menaksir bentuk pita pada bola ruang fungsi C[0, 1]</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan secara kualitatif kendala bola B_∞(0, ε) terhadap B_1(0, ε).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan apakah suatu fungsi berlonjakan tajam dapat masuk ke B_1(0, 0,1) sekaligus keluar dari B_∞(0, 0,1).</p>
+  <h4>Poin bahasan</h4>
+  <p>Fungsi tinggi 10 dan alas 0,01 memiliki luas 0,05 (masuk B_1(0, 0,1)) tetapi tinggi 10 (jauh keluar dari B_∞(0, 0,1)).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>B_∞(0, ε) membatasi tinggi di semua titik; B_1(0, ε) hanya membatasi luas total.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung puncak |f(t)| untuk B_∞ dan luas ∫ |f(t)| dt untuk B_1 secara terpisah.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sebuah segitiga tinggi 10 dan alas 0,01 berjarak d_1 = 0,05 < 0,1 namun d_∞ = 10 ≫ 0,1. Latihan: rancang segitiga yang masuk ke B_1(0, 0,01) namun mempunyai puncak d_∞ = 100.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ukuran atau teori probabilitas di ruang fungsi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memvisualisasikan kembali ketidaksetaraan Bab 4.C dan Bab 8.E. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membayangkan bola B_1(0, ε) di C[0, 1] sebagai pita tipis di sekitar sumbu-t.</p>
+  </details>
+  <details>
+  <summary><h3>E. Strategi cepat menaksir bentuk bola dari rumus metrik</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum alur 3 langkah mengenali bentuk bola tanpa harus menghitung banyak titik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan uji titik potong sumbu, uji simetri kuadran, dan uji titik diagonal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Langkah: (1) uji titik (±a, 0) dan (0, ±b); (2) uji simetri tanda (±x, ±y); (3) uji titik diagonal (t, t).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dari 3 uji tersebut, kita langsung membedakan belah ketupat, elips/lingkaran, persegi, atau bentuk miring.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jalankan ketiga uji singkat sebelum menggambar kurva batas bola d(0, p) = r.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk d((0, 0), (x, y)) = |x| + 2|y| = 2, titik sumbu berada di (±2, 0) dan (0, ±1), simetris 4 kuadran, dan berupa garis lurus ⇒ belah ketupat lebar. Latihan: taksir bentuk bola satuan bagi d = max(|x|, 2|y|).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas bola pada ruang metrik kurva atau fraktal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 16 menuju sintesis teoretis Bab 17. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menebak bentuk bola tanpa menguji titik sumbu dan titik diagonal.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Metrik dan topologi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan metrik dan topologi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyintesiskan hubungan antara struktur jarak (kuantitatif) dan struktur topologi (kualitatif).</p>
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Informasi apa yang hilang saat pindah dari metrik ke topologi?</h3></summary>
+  <p><strong>Catatan:</strong> Memperjelas abstraksi yang terjadi ketika kita hanya mempertahankan keluarga himpunan terbuka T_d.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian metrik dan topologi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam metrik dan topologi.</p>
-
+  <p>Membedakan sifat metrik (jarak tepat, diameter, keterbatasan) dari sifat topologis (keterbukaan, Hausdorff, kekontinuan).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam metrik dan topologi</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Topologi melupakan skala metrik exact; R dengan d_2 dan d̄ = min(d_2, 1) punya topologi sama tetapi diameter berbeda (∞ vs 1).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada metrik dan topologi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sifat topologis terpelihara di bawah kesamaan T_{d_1} = T_{d_2}; sifat metrik belum tentu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan uji pergantian d → d̄ = min(d, 1) untuk melihat sifat mana yang bertahan dan mana yang hilang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pernyataan 'R terbatas' berubah dari salah (di d_2) menjadi benar (di d̄), sehingga keterbatasan bukan sifat topologis. Latihan: periksa apakah pernyataan 'setiap dua titik berbeda terpisah bola terbuka disjoin' bertahan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metrik dan topologi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas kelengkapan Cauchy secara teknis (Buku 05).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian metrik dan topologi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Menjembatani Buku 01 menuju Rumpun 02 (Ruang Topologi Umum). Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua ruang metrik bertopologi sama pasti isometrik.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Keterkaitan konsep metrik dengan homeomorfisme dan isometri</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan sekilas dua gagasan kesamaan struktur yang akan sering dipakai di bab lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian metrik dan topologi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan syarat isometri (d_Y(f(x), f(y)) = d_X(x, y)) dari kesamaan topologi (f dan f^{-1} kontinu).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam metrik dan topologi</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Setiap isometri adalah homeomorfisme, namun konversnya gagal (contoh (0, 1) dan R).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metrik dan topologi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Isometri menjaga jarak persis; homeomorfisme hanya menjaga himpunan terbuka.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Periksa apakah jarak persis dipertahankan atau hanya kedekatan kualitatifnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi metrik dan topologi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Banach kontraksi titik tetap dan Baire kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: f(x) = tan(π(x - 1/2)) memetakan (0, 1) ke R secara homeomorfik, tetapi (0, 1) berdiameter 1 sedangkan R berdiameter ∞ sehingga bukan isometri. Latihan: beri contoh isometri sederhana di R^2 selain translasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metrik dan topologi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas klasifikasi ruang hingga homeomorfisme.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan metrik dan topologi dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Memberi pandangan ke depan menuju Rumpun 02–04. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan kata 'sama secara topologi' dan 'isometrik' sebagai sinonim.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Mengapa banyak sifat topologi lahir dari ruang metrik</h3></summary>
+  <p><strong>Catatan:</strong> Memberi konteks historis lahirnya topologi dari analisis riil dan ruang fungsi (Fréchet 1906, Hausdorff 1914).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian metrik dan topologi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjelaskan bagaimana aksioma jarak mengilhami aksioma himpunan terbuka dan aksioma separasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam metrik dan topologi</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Evolusi konsep: kalkulus R^n → ruang metrik abstrak (Fréchet) → aksioma persekitaran (Hausdorff) → topologi terbuka (Kuratowski/Alexandroff).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada metrik dan topologi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Tiga aksioma topologi (T1)–(T3) merupakan ekstraksi minimal dari sifat-sifat bola terbuka di ruang metrik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Cocokkan setiap aksioma (T1), (T2), (T3) kembali ke bukti padanannya pada Bab 9.B–9.D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang metrik dan topologi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: sifat pemisahan Hausdorff (Bab 7.C) langsung diangkat dari r = d(x, y)/2 menjadi aksioma T_2 bagi ruang topologi abstrak. Latihan: sebutkan sifat bola terbuka mana yang melahirkan aksioma (T3).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini metrik dan topologi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menulis sejarah biografis panjang para tokoh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyambung Bab 7 dan Bab 9 ke perkembangan cabang Topologi. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §12–13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap aksioma topologi (T1)–(T3) dirumuskan secara acak tanpa motivasi analitik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Ruang non-metrisabel sederhana sebagai pengingat batas metrik</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa topologi umum jauh lebih luas daripada topologi metrik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian metrik dan topologi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan dua topologi non-metrisabel kecil (topologi trivial pada {a, b} dan topologi Sierpiński).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam metrik dan topologi</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Kegagalan sifat Hausdorff langsung mematahkan metrisabilitas.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam metrik dan topologi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Topologi trivial T = {∅, X} pada |X| ≥ 2 dan topologi Sierpiński T = {∅, {1}, {0, 1}} keduanya gagal T_2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan kontraposisi dari Subbab 7.C: ¬Hausdorff ⇒ ¬metrisabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: pada {0, 1} dengan T = {∅, {1}, {0, 1}}, tidak ada himpunan terbuka yang memuat 0 selain {0, 1} yang juga memuat 1; jadi gagal Hausdorff dan pasti tak metrisabel. Latihan: buktikan topologi ko-hingga pada R gagal Hausdorff (sehingga tak metrisabel).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metrik dan topologi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas Teorema Metrisasi Urysohn atau Nagata–Smirnov (Rumpun 04).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan keterbukaan wawasan menuju Rumpun 02. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §12–13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencari metrik aneh untuk membuktikan topologi trivial metrisabel (mustahil!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa bola</h3></summary>
-
+  <summary><h3>E. Ringkasan transisi menuju Buku 02 (Himpunan Terbuka dan Tertutup)</h3></summary>
+  <p><strong>Catatan:</strong> Menyiapkan bekal konseptual pembaca sebelum melangkah ke Buku 02.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bola secara tepat dalam rangkaian metrik dan topologi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa bola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Merangkum lima prasyarat wajib yang dibawa dari Buku 01 ke Buku 02.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bola dalam metrik dan topologi</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Prasyarat: (M1)–(M4), contoh klasik &amp; diskret, bola terbuka/tertutup, persekitaran, dan (T1)–(T3).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa bola sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bola — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di metrik dan topologi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Estafet Rumpun 01: Buku 01 (jarak &amp; bola) → Buku 02 (terbuka/tertutup, interior, penutup, batas, padat).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa bola diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa bola pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pastikan kelima prasyarat dapat dibuktikan ulang tanpa membuka catatan sebelum memulai Buku 02.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa bola dari awal sampai akhir: rumusan soal, penerapan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien pada memeriksa bola, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa bola yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa bola dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: di Buku 02, komplemen himpunan terbuka akan langsung didefinisikan sebagai himpunan tertutup, dan d(x, A) = 0 akan mengkarakterisasi titik penutup Ā. Latihan: tulis satu kalimat definisi bagi masing-masing dari lima prasyarat di atas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam metrik dan topologi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas isi rinci bab-bab Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa bola kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal metrik dan topologi untuk dipakai pada bab berikutnya, "Kajian kasus metrik kota dan bolanya". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa bola sebagai bahan mentahnya.</p>
-
+  <p>Menutup Bab 17 menuju kajian kasus penutup Bab 18. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat ke konsep titik batas dan himpunan padat tanpa menguasai definisi bola terbuka.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus metrik kota dan bolanya</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks" (Bidang Matematika, cabang Topologi, kelompok 01. Ruang Metrik). Isi bab bergerak melalui membaca data; Memeriksa; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus metrik kota dan bolanya sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh perangkat Buku 01 melalui kajian kasus lengkap pada ruang metrik kota (R^2, d_1).</p>
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-
+  <summary><h3>A. Verifikasi penuh aksioma metrik kota (R^2, d_1)</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan pembuktian formal (M1)–(M4) bagi d_1((x_1, y_1), (x_2, y_2)) = |x_1 - x_2| + |y_1 - y_2|.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus metrik kota dan bolanya. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus metrik kota dan bolanya.</p>
-
+  <p>Membuktikan secara utuh bahwa (R^2, d_1) adalah ruang metrik tanpa satu pun celah logika.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus metrik kota dan bolanya</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Tak negatif dari nilai mutlak; identitas dua arah; simetri; ketidaksamaan segitiga per koordinat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus metrik kota dan bolanya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>d_1(p, q) = |x_1 - x_2| + |y_1 - y_2| memenuhi (M1)–(M4) dan berasal dari norma ∥(x, y)∥_1 = |x| + |y|.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Selesaikan keempat langkah berurutan dan tutup dengan kesimpulan bahwa (R^2, d_1) ruang metrik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus metrik kota dan bolanya yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: jumlah dua bilangan tak negatif bernilai 0 jika dan hanya jika keduanya 0 ⇒ (x_1 = x_2 dan y_1 = y_2) ⇒ p = q. Latihan: tuliskan bukti dua arah lengkap bagi aksioma (M2) pada d_1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus metrik kota dan bolanya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas varian metrik kota dengan hambatan fisik (misalnya sungai/taman).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus metrik kota dan bolanya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian kajian kasus metrik kota dan bolanya. Pada akhir subbab, pembaca sanggup membedakan memeriksa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus metrik kota dan bolanya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam kajian kasus metrik kota dan bolanya</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus metrik kota dan bolanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus metrik kota dan bolanya. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus metrik kota dan bolanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus metrik kota dan bolanya</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus metrik kota dan bolanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus metrik kota dan bolanya. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus metrik kota dan bolanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus metrik kota dan bolanya</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus metrik kota dan bolanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus metrik kota dan bolanya yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus metrik kota dan bolanya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem himpunan terbuka-tertutup, interior, closure, dan titik limit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mengikat Bab 2 dan Bab 3.B dalam satu bukti utuh. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira |x_1 - x_2| + |y_1 - y_2| = 0 masih mengizinkan x_1 - x_2 = -(y_1 - y_2) ≠ 0.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>B. Anatomi bola terbuka, bola tertutup, dan sfera di (R^2, d_1)</h3></summary>
+  <p><strong>Catatan:</strong> Membedah semua besaran geometris bola belah ketupat pusat p = (0, 0) berjari-jari r.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus metrik kota dan bolanya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung titik sudut, panjang sisi, keliling, luas, dan diameter dari B_1(0, r), B̄_1(0, r), dan S_1(0, r).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus metrik kota dan bolanya</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Sudut (±r, 0), (0, ±r); panjang sisi (secara Euclid) r√2; panjang sisi (secara d_1!) = 2r; luas 2r^2; diameter d_1 = 2r.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus metrik kota dan bolanya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk r = 1: B_1(0, 1) = {(x, y) : |x| + |y| < 1}, luas = 2, keliling d_1 = 4(2) = 8, diam_1 = 2.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Hitung jarak antara dua sudut berdekatan (1, 0) dan (0, 1) baik memakai d_2 (√2) maupun d_1 (2).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: keliling sfera satuan S_1(0, 1) dihitung dalam metrik d_1 sendiri adalah 4 × 2 = 8, dan rasio keliling/diameter = 8/2 = 4 (analog 'π = 4' pada metrik kota!). Latihan: verifikasi rasio keliling/diameter yang sama bagi bola d_∞ satuan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus metrik kota dan bolanya. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sifat geodesik lengkung pada sfera kota.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Ruang Metrik. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Mengikat Bab 5.B, Bab 6.A, dan Bab 6.D. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan panjang sisi Euclid (r√2) dengan panjang sisi dalam metrik kota sendiri (2r).</p>
   </details>
-
+  <details>
+  <summary><h3>C. Uji persekitaran, Hausdorff, dan basis bola di (R^2, d_1)</h3></summary>
+  <p><strong>Catatan:</strong> Memperagakan seluruh sifat topologis Bab 7–9 secara konkret pada (R^2, d_1).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi pemisahan Hausdorff dua titik dan verifikasi inklusi δ pada B_1.</p>
+  <h4>Poin bahasan</h4>
+  <p>Untuk p = (0, 0) dan q = (3, 4), d_1 = 7 ⇒ pilih r = 3,5 untuk dua belah ketupat disjoin; untuk y = (1, 1) ∈ B_1(0, 4), δ = 2.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>B_1(p, 3,5) ∩ B_1(q, 3,5) = ∅ karena d_1(p, q) = 7.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai rumus r = d_1(p, q)/2 untuk Hausdorff dan δ = r - d_1(x, y) untuk bola di dalam bola.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: setiap titik z ∈ B_1((1, 1), 2) memenuhi d_1(0, z) ≤ 2 + d_1((1, 1), z) < 4 ⇒ B_1((1, 1), 2) ⊆ B_1(0, 4). Latihan: uji secara numerik apakah (3, 0) berada di dalam B_1((1, 1), 2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penutup himpunan terbuka di (R^2, d_1) (Buku 02).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengikat Bab 5.E, Bab 7.C, dan Bab 9.E. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar dua bola d_1 yang berjarak r = 3,5 lalu keliru menggambar sudutnya saling tumpang tindih.</p>
+  </details>
+  <details>
+  <summary><h3>D. Ekuivalensi topologis penuh (R^2, d_1) dengan (R^2, d_2) dan (R^2, d_∞)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan secara eksplisit saling muat ketiga bola satuan di sekitar titik asal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan T_{d_1} = T_{d_2} = T_{d_∞} memakai rantai ketimpangan eksplisit.</p>
+  <h4>Poin bahasan</h4>
+  <p>Rantai: d_∞ ≤ d_2 ≤ d_1 ≤ 2 d_∞ ⇒ B_∞(x, r/2) ⊆ B_1(x, r) ⊆ B_2(x, r) ⊆ B_∞(x, r).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Inklusi bersarang untuk sembarang x ∈ R^2 dan r > 0: B_∞(x, r/2) ⊆ B_1(x, r) ⊆ B_2(x, r) ⊆ B_∞(x, r).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan rantai inklusi tiga bola untuk membuktikan setiap himpunan terbuka di satu metrik langsung terbuka di dua metrik lainnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk r = 1 di titik asal, persegi (-0,5, 0,5)^2 termuat di belah ketupat B_1(0, 1), yang termuat di cakram B_2(0, 1), yang termuat di persegi (-1, 1)^2. Latihan: cek titik sudut (0,5, 0,5) berada pada batas belah ketupat B_1(0, 1).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memperluas ke pembuktian umum ekuivalensi semua norma di R^n.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengikat Bab 3.B, Bab 7.E, dan Bab 8.D. Sumber: Munkres, J. R. (2000), Topology (Ed. 2), Bab 2 §20–21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan faktor 1/2 pada B_∞(x, r/2) sehingga sudut persegi mencuat keluar dari belah ketupat.</p>
+  </details>
+  <details>
+  <summary><h3>E. Evaluasi menyeluruh dan transisi menuju Buku 02</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Buku 01 dengan refleksi menyeluruh atas kekuatan dan batas ruang metrik kota.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Merangkum capaian kompetensi Buku 01 dan mengarahkan pembaca ke Buku 02 (Himpunan Terbuka dan Tertutup pada Ruang Metrik).</p>
+  <h4>Poin bahasan</h4>
+  <p>Checklist tuntas: bukti (M1)–(M4), perbandingan bola d_1/d_2/d_∞, anomali diskret, pembuktian (T1)–(T3), ekuivalensi topologis.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Target lanjut: Buku 02 akan memakai seluruh hasil (R^2, d_1), (R^2, d_2), dan (X, d_diskret) dari buku ini untuk membangun interior, penutup, dan titik batas.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan uji mandiri 10 menit: buktikan kembali T_d memenuhi (T1)–(T3) dan gambarkan B_1, B_2, B_∞ satuan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: setelah menuntaskan kajian kasus (R^2, d_1), pembaca siap menguji apakah persegi terbuka B_∞(0, 1) memiliki titik batas berupa empat segmen garis di Buku 02. Latihan: tuliskan satu paragraf perbandingan antara ruang metrik kota (R^2, d_1) dan ruang metrik diskret.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas ulang daftar bab Buku 02.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 18 dan seluruh Buku 01 secara utuh. Sumber: Kreyszig, E. (1989), Introductory Functional Analysis with Applications, Bab 1 §1.1.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung melanjutkan ke Buku 02 tanpa mampu membuktikan ketidaksamaan segitiga dan (T1)–(T3) secara mandiri.</p>
+  </details>
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Kreyszig, E. (1989). <em>Introductory Functional Analysis with Applications</em> (Wiley Classics Library). New York: John Wiley &amp; Sons.</li>
+  <li>Munkres, J. R. (2000). <em>Topology</em> (Edisi ke-2). Upper Saddle River, NJ: Prentice Hall.</li>
+</ul>
